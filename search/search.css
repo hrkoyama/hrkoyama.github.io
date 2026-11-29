@@ -3,3 +3,10 @@
 .search-filters{display:flex;flex-wrap:wrap;align-items:center;gap:.75rem;margin:1rem 0}.search-filters label{font-size:1rem}.search-filters select{min-height:44px;max-width:100%;padding:.6rem 2rem .6rem .75rem;font:inherit;border:1px solid #729382;border-radius:4px;background:#fff;color:#25382f;appearance:none;background-image:linear-gradient(45deg,transparent 50%,#25382f 50%),linear-gradient(135deg,#25382f 50%,transparent 50%);background-position:calc(100% - 16px) 50%,calc(100% - 11px) 50%;background-size:5px 5px;background-repeat:no-repeat}.search-filters select:focus-visible{outline:3px solid #97601e;outline-offset:3px}#search-related[hidden]{display:none!important}
 
 .profile-page .search-main{padding-top:2rem;padding-bottom:2rem}.search-main>h1{font-size:2rem;margin:.5rem 0 1rem}.search-main .search-form{margin:1.2rem 0 .8rem}
+
+/* Keep the full search form primary on the search page; shared markup and
+   its submission contract remain available to the site chrome generator. */
+@media screen {
+  body:has(> .search-main) > .site-top .site-search { display: none; }
+  .search-main .search-browse-link { margin: .75rem 0 1.25rem; }
+}

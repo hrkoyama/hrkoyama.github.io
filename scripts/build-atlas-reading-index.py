@@ -65,6 +65,23 @@ def chapter_title(atlas, ident, language, documents):
     raise ValueError('Missing chapter title: '+language+'/'+ident)
 
 
+def learning_package_entry(package, language):
+    # Presentation labels do not change the existing catalog, JSON or Markdown.
+    presentation = {
+        'numerical-foundations': {
+            'title': {'ja': '分野を超えて使う 数値計算の基礎',
+                      'en': 'Numerical Foundations Across Disciplines'},
+            'pdf': {'ja': BASE+'learn/numerical-foundations/books/2026-11-25/numerical-foundations-ja-a4.pdf',
+                    'en': BASE+'learn/numerical-foundations/books/2026-11-25/numerical-foundations-en-letter.pdf'},
+        },
+    }.get(package['id'])
+    title = presentation['title'][language] if presentation else package['title'][language]
+    actions = ''
+    if presentation:
+        actions = '<p class="reading-related"><a href="'+package['url']+'">'+('Webで読む' if language=='ja' else 'Read on the Web')+'</a> · <a href="'+presentation['pdf'][language]+'">'+('PDFを開く（A4）' if language=='ja' else 'Open PDF (US Letter)')+'</a></p>'
+    return '<section class="reading-group"><h2><a href="'+package['url']+'">'+escape(title)+'</a></h2><p>'+escape(package['description'][language])+'</p>'+actions+'</section>'
+
+
 def build(root=ROOT):
     atlas = root / 'numerical-methods-atlas'
     source_path = root / 'catalog/atlas-reading-index.json'
@@ -121,7 +138,7 @@ def build(root=ROOT):
         packages = [dict(p, url=p.get('localized_urls', {}).get(language, p['url']),
                          language=language if language in p.get('available_languages', []) else p['language'])
                     for p in catalog.get('learning_packages', [])]
-        featured = ''.join('<section class="reading-group"><h2><a href="'+p['url']+'">'+escape(p['title'][language])+'</a></h2><p>'+escape(p['description'][language])+'</p></section>' for p in packages)
+        featured = ''.join(learning_package_entry(p, language) for p in packages)
         tail = '<footer class="reading-footer"><a href="index.json">JSON</a><a href="index.md">Markdown</a><a href="'+BASE+'methods/?lang='+language+'">'+('全手法一覧' if ja else 'All methods')+'</a></footer>'
         page = '<!doctype html><html lang="'+language+'"><head>'+head+'</head><body class="atlas-reading-index"><main class="reading-index" id="reading-index" data-language="'+language+'">'+intro+featured+controls+jump+''.join(body)+tail+'</main></body></html>\n'
         directory = atlas / language / 'read'
