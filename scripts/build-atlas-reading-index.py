@@ -76,10 +76,11 @@ def learning_package_entry(package, language):
         },
     }.get(package['id'])
     title = presentation['title'][language] if presentation else package['title'][language]
+    title_style = ' style="word-break:keep-all;overflow-wrap:anywhere;text-wrap:balance"' if presentation else ''
     actions = ''
     if presentation:
         actions = '<p class="reading-related"><a href="'+package['url']+'">'+('Webで読む' if language=='ja' else 'Read on the Web')+'</a> · <a href="'+presentation['pdf'][language]+'">'+('PDFを開く（A4）' if language=='ja' else 'Open PDF (US Letter)')+'</a></p>'
-    return '<section class="reading-group"><h2><a href="'+package['url']+'">'+escape(title)+'</a></h2><p>'+escape(package['description'][language])+'</p>'+actions+'</section>'
+    return '<section class="reading-group"><h2'+title_style+'><a href="'+package['url']+'">'+escape(title)+'</a></h2><p>'+escape(package['description'][language])+'</p>'+actions+'</section>'
 
 
 def build(root=ROOT):
