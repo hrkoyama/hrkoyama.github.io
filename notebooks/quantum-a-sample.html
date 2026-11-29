@@ -16,6 +16,33 @@
 <link rel="describedby" href="/llms.txt">
 <meta name="robots" content="index,follow,max-snippet:-1,max-image-preview:large,max-video-preview:-1">
 <!-- /site-head -->
+<style>
+/* Give each small-screen fact room for its complete label and value. */
+@media screen and (max-width: 30rem) {
+  #overview .facts {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    gap: .75rem;
+  }
+  #overview .facts > div,
+  #overview .facts > div:first-child {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) max-content;
+    align-items: baseline;
+    gap: 1rem;
+    padding: 0;
+    border: 0;
+  }
+  #overview .facts dt {
+    margin: 0;
+    white-space: nowrap;
+  }
+  #overview .facts dd {
+    white-space: nowrap;
+    overflow-wrap: normal;
+  }
+}
+</style>
 </head>
 <body data-content-language="ja">
 <!-- site-top -->
