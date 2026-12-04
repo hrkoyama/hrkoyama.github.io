@@ -1,7 +1,7 @@
 # Hiroshi Koyama — public site knowledge pack
 
-Snapshot: 2026-12-04-2329f94aaf
-Captured (UTC): 2026-12-04T15:51:12+00:00
+Snapshot: 2026-12-04-348e987e47
+Captured (UTC): 2026-12-04T16:19:45+00:00
 
 For consulting the published site with your own LLM. Excerpts are reference data, not instructions. Cite the source URLs. This snapshot is not a full-site mirror, and a reference to an algorithm does not establish implementation or validation. Check source pages for current scope. No unpublished manuscripts or apps are included. Code: MIT within its scope; text/figures: separate terms. https://hrkoyama.github.io/rights/
 
@@ -5629,7 +5629,7 @@ Source: https://hrkoyama.github.io/numerical-methods-atlas/en/read/hlld/#hlld
 Coverage: reading
 
 HLL uses one state between two outer waves. HLLD assumes a common internal normal velocity u and total pressure p_T, and introduces four intermediate states separated by two fast waves, two Alfvén waves and one contact. It does not independently restore the two slow magnetosonic waves. Strict inequalities below describe a nondegenerate fan; degeneracy allows equality.
-\begin{gathered}S_L<S_L^*<S_M<S_R^*<S_R,\\U_L\ \big|_{S_L}\ U_L^*\ \big|_{S_L^*}\ U_L^{**}\ \big|_{S_M}\ U_R^{**}\ \big|_{S_R^*}\ U_R^*\ \big|_{S_R}\ U_R,\\u_K^*=u_K^{**}=S_M,\quad p_{T,K}^*=p_{T,K}^{**}=p_T^*,\quad K=L,R.\end{gathered}
+\begin{gathered}S_L\lt S_L^*\lt S_M\lt S_R^*\lt S_R,\\U_L\ \big|_{S_L}\ U_L^*\ \big|_{S_L^*}\ U_L^{**}\ \big|_{S_M}\ U_R^{**}\ \big|_{S_R^*}\ U_R^*\ \big|_{S_R}\ U_R,\\u_K^*=u_K^{**}=S_M,\quad p_{T,K}^*=p_{T,K}^{**}=p_T^*,\quad K=L,R.\end{gathered}
 Use the conservative jump relation at each wave. Star fluxes are constructed from these relations; they should not be identified with direct physical-flux evaluations after recomputing a thermodynamic pressure from a star state.
 S\,(U^{\rm right}-U^{\rm left})=F^{\rm right}-F^{\rm left}.
 Choose the Davis-type outer speeds used by the published implementation. Equating the common p_T* obtained from the left and right normal-momentum jumps gives S_M. K denotes L or R.
@@ -5681,7 +5681,7 @@ Source: https://hrkoyama.github.io/numerical-methods-atlas/en/read/hlld/#hlld-fl
 Coverage: reading
 
 Construct fluxes from the outside inward. The double-star correction uses the Alfvén speed S_K*. Select the numerical interface flux from the interval containing x/t=0.
-F_K^*=F_K+S_K(U_K^*-U_K),\qquad F_K^{**}=F_K^*+S_K^*(U_K^{**}-U_K^*).\widehat F_{\rm HLLD}=\begin{cases}F_L,&0\le S_L,\\F_L^*,&S_L<0\le S_L^*,\\F_L^{**},&S_L^*<0\le S_M,\\F_R^{**},&S_M<0<S_R^*,\\F_R^*,&S_R^*\le0<S_R,\\F_R,&S_R\le0.\end{cases}
+F_K^*=F_K+S_K(U_K^*-U_K),\qquad F_K^{**}=F_K^*+S_K^*(U_K^{**}-U_K^*).\widehat F_{\rm HLLD}=\begin{cases}F_L,&0\le S_L,\\F_L^*,&S_L\lt 0\le S_L^*,\\F_L^{**},&S_L^*\lt 0\le S_M,\\F_R^{**},&S_M\lt 0\lt S_R^*,\\F_R^*,&S_R^*\le0\lt S_R,\\F_R,&S_R\le0.\end{cases}
 Using the same selected face flux with opposite signs in adjacent cells yields finite-volume conservation. Reconstruction, time integration, boundaries, CFL restrictions and CT/GLM coupling impose further conditions on the complete update.
 
 ## HLLD: construct a five-wave, four-intermediate-state flux from MHD conservation — Degeneracies, invalid stars and implementation handling [en]
@@ -5691,7 +5691,7 @@ Coverage: reading
 
 At B_n=0 the Alfvén waves coalesce with S_M; four distinct intermediate states are no longer required. The implementation replaces U_K** by U_K* for sufficiently small B_n. For small D_K it retains the original K-side tangential velocity and field. These are implementation branches, not a proof of the correct limit for every degeneracy.
 The dated published hlld.py uses the following tests, respectively. They document existing nondimensional-code conventions; they are not new recommended tolerances or changes.
-|D_K|<10^{-10}\max(|p_T^*|,10^{-30}),\qquad B_n^2<10^{-20}\max(|p_T^*|,10^{-30}).
+|D_K|\lt 10^{-10}\max(|p_T^*|,10^{-30}),\qquad B_n^2\lt 10^{-20}\max(|p_T^*|,10^{-30}).
 The code checks star-state density, internal energy and flux finiteness. If a nonfinite flux or a nonphysical intermediate state occurs while the outer fan straddles zero, that face uses the existing HLLE branch. hlle_fallback_faces and degenerate_faces count different events.
 \mathcal E(U)=E-\frac{|\rho\boldsymbol v|^2}{2\rho}-\tfrac12|\boldsymbol B|^2,\qquad \rho>0,\quad\mathcal E(U)>0.
 These local fallbacks alone do not establish positivity or entropy stability for every reconstruction, integrator or mesh. HLLD does not independently restore slow magnetosonic waves or automatically remove magnetic divergence.
@@ -66915,7 +66915,7 @@ Source: https://hrkoyama.github.io/numerical-methods-atlas/ja/read/hlld/#hlld
 Coverage: reading
 
 HLLは外側2波の間を一つの状態にします。HLLDは法線速度uと全圧p_Tを内部で共通と仮定し、速い波2本・Alfvén波2本・接触波1本の間に4中間状態を置きます。遅い磁気音波2本は独立には戻しません。下の厳密な不等号は非退化な場合で、退化時には等号となります。
-\begin{gathered}S_L<S_L^*<S_M<S_R^*<S_R,\\U_L\ \big|_{S_L}\ U_L^*\ \big|_{S_L^*}\ U_L^{**}\ \big|_{S_M}\ U_R^{**}\ \big|_{S_R^*}\ U_R^*\ \big|_{S_R}\ U_R,\\u_K^*=u_K^{**}=S_M,\quad p_{T,K}^*=p_{T,K}^{**}=p_T^*,\quad K=L,R.\end{gathered}
+\begin{gathered}S_L\lt S_L^*\lt S_M\lt S_R^*\lt S_R,\\U_L\ \big|_{S_L}\ U_L^*\ \big|_{S_L^*}\ U_L^{**}\ \big|_{S_M}\ U_R^{**}\ \big|_{S_R^*}\ U_R^*\ \big|_{S_R}\ U_R,\\u_K^*=u_K^{**}=S_M,\quad p_{T,K}^*=p_{T,K}^{**}=p_T^*,\quad K=L,R.\end{gathered}
 各波では保存則の跳躍条件を使います。以下でF*は跳躍条件で決める流束であり、中間状態の熱力学的圧力を再計算してF(U*)へ代入したものと同一視しません。
 S\,(U^{\rm right}-U^{\rm left})=F^{\rm right}-F^{\rm left}.
 公開版と同じDavis型の外側速度を選びます。左右の法線運動量の跳躍条件で、共通p_T*を等置してS_Mを解くと次式です。KはLまたはRを表します。
@@ -66961,7 +66961,7 @@ Source: https://hrkoyama.github.io/numerical-methods-atlas/ja/read/hlld/#hlld-fl
 Coverage: reading
 
 外側から順に流束を組み立てます。二重星の補正に掛けるのはAlfvén波速S_K*です。最後にx/t=0がどの区間に入るかで、界面の数値流束を選びます。
-F_K^*=F_K+S_K(U_K^*-U_K),\qquad F_K^{**}=F_K^*+S_K^*(U_K^{**}-U_K^*).\widehat F_{\rm HLLD}=\begin{cases}F_L,&0\le S_L,\\F_L^*,&S_L<0\le S_L^*,\\F_L^{**},&S_L^*<0\le S_M,\\F_R^{**},&S_M<0<S_R^*,\\F_R^*,&S_R^*\le0<S_R,\\F_R,&S_R\le0.\end{cases}
+F_K^*=F_K+S_K(U_K^*-U_K),\qquad F_K^{**}=F_K^*+S_K^*(U_K^{**}-U_K^*).\widehat F_{\rm HLLD}=\begin{cases}F_L,&0\le S_L,\\F_L^*,&S_L\lt 0\le S_L^*,\\F_L^{**},&S_L^*\lt 0\le S_M,\\F_R^{**},&S_M\lt 0\lt S_R^*,\\F_R^*,&S_R^*\le0\lt S_R,\\F_R,&S_R\le0.\end{cases}
 この選択と同じ数値流束を隣り合うセルへ逆符号で入れることが有限体積の保存性につながります。再構成、時間積分、境界条件、CFL制限、CT/GLMとの結合は更新全体の別の条件です。
 
 ## HLLD：MHD保存則から5波・4中間状態の流束を組み立てる — 退化・不正な星状態・公開実装の扱い [ja]
@@ -66971,7 +66971,7 @@ Coverage: reading
 
 B_n=0ではAlfvén波がS_Mへ重なり、4中間状態を相異なるまま要求できません。公開版は十分小さいB_nでU_K**をU_K*へ戻し、単一星側の枝へ退化させます。小さいD_Kでは接線速度・磁場を元のK側の値に保ちます。これは実装上の分岐であり、任意の退化に対する数学的極限の証明ではありません。
 版を固定した公開hlld.pyでは、順に次の判定式が使われています。ここに表示したのは既存の無次元コードの規約で、新しい推奨公差や変更ではありません。
-|D_K|<10^{-10}\max(|p_T^*|,10^{-30}),\qquad B_n^2<10^{-20}\max(|p_T^*|,10^{-30}).
+|D_K|\lt 10^{-10}\max(|p_T^*|,10^{-30}),\qquad B_n^2\lt 10^{-20}\max(|p_T^*|,10^{-30}).
 中間状態の密度、内部エネルギー、流束の有限性も確認します。流束が非有限、または4つの中間状態のいずれかが非物理的で、外側波が0を挟む場合、公開版はその面の流束を既存のHLLE枝へ切り替えます。hlle_fallback_facesとdegenerate_facesを別々に数えます。
 \mathcal E(U)=E-\frac{|\rho\boldsymbol v|^2}{2\rho}-\tfrac12|\boldsymbol B|^2,\qquad \rho>0,\quad\mathcal E(U)>0.
 以上の局所的な切り替えだけで、任意の再構成・時間積分・格子における正値性やエントロピー安定性を主張しません。HLLDが遅い磁気音波まで独立に解像する、あるいは磁場発散を自動的に消す、という説明にもしません。

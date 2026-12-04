@@ -38,7 +38,9 @@ HLL uses one state between two outer waves. HLLD assumes a common internal norma
 
 
 $$
-\begin{gathered}S_LUse the conservative jump relation at each wave. Star fluxes are constructed from these relations; they should not be identified with direct physical-flux evaluations after recomputing a thermodynamic pressure from a star state.
+\begin{gathered}S_L\lt S_L^*\lt S_M\lt S_R^*\lt S_R,\\U_L\ \big|_{S_L}\ U_L^*\ \big|_{S_L^*}\ U_L^{**}\ \big|_{S_M}\ U_R^{**}\ \big|_{S_R^*}\ U_R^*\ \big|_{S_R}\ U_R,\\u_K^*=u_K^{**}=S_M,\quad p_{T,K}^*=p_{T,K}^{**}=p_T^*,\quad K=L,R.\end{gathered}
+$$
+Use the conservative jump relation at each wave. Star fluxes are constructed from these relations; they should not be identified with direct physical-flux evaluations after recomputing a thermodynamic pressure from a star state.
 
 
 $$
@@ -116,7 +118,9 @@ F_K^*=F_K+S_K(U_K^*-U_K),\qquad F_K^{**}=F_K^*+S_K^*(U_K^{**}-U_K^*).
 $$
 
 $$
-\widehat F_{\rm HLLD}=\begin{cases}F_L,&0\le S_L,\\F_L^*,&S_LUsing the same selected face flux with opposite signs in adjacent cells yields finite-volume conservation. Reconstruction, time integration, boundaries, CFL restrictions and CT/GLM coupling impose further conditions on the complete update.
+\widehat F_{\rm HLLD}=\begin{cases}F_L,&0\le S_L,\\F_L^*,&S_L\lt 0\le S_L^*,\\F_L^{**},&S_L^*\lt 0\le S_M,\\F_R^{**},&S_M\lt 0\lt S_R^*,\\F_R^*,&S_R^*\le0\lt S_R,\\F_R,&S_R\le0.\end{cases}
+$$
+Using the same selected face flux with opposite signs in adjacent cells yields finite-volume conservation. Reconstruction, time integration, boundaries, CFL restrictions and CT/GLM coupling impose further conditions on the complete update.
 
 Degeneracies, invalid stars and implementation handling
 
@@ -126,7 +130,9 @@ The dated published hlld.py uses the following tests, respectively. They documen
 
 
 $$
-|D_K|The code checks star-state density, internal energy and flux finiteness. If a nonfinite flux or a nonphysical intermediate state occurs while the outer fan straddles zero, that face uses the existing HLLE branch. hlle_fallback_faces and degenerate_faces count different events.
+|D_K|\lt 10^{-10}\max(|p_T^*|,10^{-30}),\qquad B_n^2\lt 10^{-20}\max(|p_T^*|,10^{-30}).
+$$
+The code checks star-state density, internal energy and flux finiteness. If a nonfinite flux or a nonphysical intermediate state occurs while the outer fan straddles zero, that face uses the existing HLLE branch. hlle_fallback_faces and degenerate_faces count different events.
 
 
 $$

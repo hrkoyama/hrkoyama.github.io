@@ -11489,7 +11489,7 @@
   },
   "source_sha256": {
     "catalog/atlas-benchmark-backlog.json": "118eb6fd76f038af15fc0504b72847100ceac39fd2fc0f1ce53188b6ecf0b314",
-    "catalog/atlas-detailed-reading.json": "d91f743e92f7d97759ee925341bff885e7d73bb36a64fb8d86da82b2ea0241be",
+    "catalog/atlas-detailed-reading.json": "cb2b696ecda8eca6d1a5901edb9b346ae0409a9bb39af40661fc5559fad97194",
     "catalog/atlas-execution-examples.json": "b67c3635f42660eaa208073af8addf82777b26337e1b7f2792987f4116fb37c2",
     "catalog/atlas-legacy-reference-contracts-2026-11-25.json": "7d4f7625c72e3c29547834d36e34dc24290a1f7f7149cbeaae3698274089684e",
     "catalog/atlas-legacy-reference-registry-2026-11-25.json": "4e1a167ca9c78210532ee49006f2a54ff5bb3f6cbf05cc9fe8d614d3f46ef8b3",
