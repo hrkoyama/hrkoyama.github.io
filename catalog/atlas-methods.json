@@ -1130,8 +1130,8 @@
       "status": "educational-example",
       "origin": "existing-coverage-catalog",
       "reading": {
-        "ja": "/numerical-methods-atlas/ja/read/benchmarks/",
-        "en": "/numerical-methods-atlas/en/read/benchmarks/"
+        "ja": "/numerical-methods-atlas/ja/read/dg-muscl-weno/#muscl",
+        "en": "/numerical-methods-atlas/en/read/dg-muscl-weno/#muscl"
       },
       "code_modules": [
         "solvers",
@@ -1260,8 +1260,8 @@
       "status": "educational-example",
       "origin": "existing-coverage-catalog",
       "reading": {
-        "ja": "/numerical-methods-atlas/ja/read/benchmarks/",
-        "en": "/numerical-methods-atlas/en/read/benchmarks/"
+        "ja": "/numerical-methods-atlas/ja/read/dg-muscl-weno/#weno",
+        "en": "/numerical-methods-atlas/en/read/dg-muscl-weno/#weno"
       },
       "code_modules": [
         "solvers",
@@ -1346,8 +1346,8 @@
       "status": "educational-example",
       "origin": "existing-coverage-catalog",
       "reading": {
-        "ja": "/numerical-methods-atlas/ja/read/benchmarks/",
-        "en": "/numerical-methods-atlas/en/read/benchmarks/"
+        "ja": "/numerical-methods-atlas/ja/read/dg-muscl-weno/#dg",
+        "en": "/numerical-methods-atlas/en/read/dg-muscl-weno/#dg"
       },
       "code_modules": [
         "solvers",
@@ -10023,8 +10023,8 @@
       "status": "educational-example",
       "origin": "existing-coverage-catalog",
       "reading": {
-        "ja": "/numerical-methods-atlas/ja/read/reconstruction/",
-        "en": "/numerical-methods-atlas/en/read/reconstruction/"
+        "ja": "/numerical-methods-atlas/ja/read/dg-muscl-weno/#weno-weights",
+        "en": "/numerical-methods-atlas/en/read/dg-muscl-weno/#weno-weights"
       },
       "code_modules": [
         "reconstruction"

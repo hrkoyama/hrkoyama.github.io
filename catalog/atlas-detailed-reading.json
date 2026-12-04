@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_on": "2026-11-24",
+  "updated_on": "2026-12-04",
   "scope": {
     "ja": "既存23候補からの詳細解説、基底関数章の翻訳、回転Riemann法の出典整理、自動微分を数値計算の共通基盤として扱う独立章。自動微分には2026年11月22日の前進モード・Bratu比較の配布物と実測検証を追加し、他の手法の既存配布版・測定結果は保持します。 Bratu合成観測の逆問題を独立章として追加し、随伴勾配による1次元の箱制約つき推定だけを新たに教育用実装とします。",
     "en": "Detailed reading for 23 original candidates, translation of the basis chapter, source clarification for rotated Riemann methods, and an independent automatic-differentiation foundation chapter. AD links a November 22, 2026 forward-mode/Bratu supplement with measured verification; existing releases and measurements for other methods are preserved. An independent Bratu synthetic inverse chapter adds measured verification of a scalar box-constrained adjoint-gradient fit only."
@@ -186,7 +186,23 @@
     "vef-fourier-reference": "R(k)=\\frac{\\tan^{-1}(k/\\sigma_t)}{k},\\quad A_m=\\frac{b_m}{1-\\sigma_sR(|\\boldsymbol k_m|)},\\quad E_{\\rm ref}=\\frac{q_0}{\\sigma_a}+\\operatorname{Re}\\sum_m A_mR(|\\boldsymbol k_m|)e^{i\\boldsymbol k_m\\cdot\\boldsymbol x}",
     "wall-heating-noh-state": "\\gamma=5/3,\\quad \\rho_0=1,\\quad u_0=-1,\\quad p_0=0:\\quad r_s=t/3,\\quad(\\rho,p,u)_2=(4^d,4^d/3,0),\\quad e_2=1/2",
     "wall-heating-local-diagnostics": "e(U)=\\frac{\\mathcal E}{\\rho}-\\frac{|\\boldsymbol m|^2}{2\\rho^2},\\qquad \\delta_e=\\frac{e(U)}{e_2}-1,\\quad\\delta_\\rho=\\frac{\\rho}{\\rho_2}-1",
-    "wall-heating-budget": "F_{\\mathcal E}=(\\mathcal E+p)u_n=0\\quad\\hbox{at a stationary impermeable reflecting wall}"
+    "wall-heating-budget": "F_{\\mathcal E}=(\\mathcal E+p)u_n=0\\quad\\hbox{at a stationary impermeable reflecting wall}",
+    "dmw-law": "\\partial_tu+\\partial_x f(u)=0,\\quad I_i=[x_{i-1/2},x_{i+1/2}],\\quad \\bar u_i=\\frac1h\\int_{I_i}u(x,t)\\,dx",
+    "dmw-balance": "\\frac{d\\bar u_i}{dt}=-\\frac{\\widehat F_{i+1/2}-\\widehat F_{i-1/2}}h,\\qquad \\frac d{dt}\\sum_i h\\bar u_i=\\widehat F_{1/2}-\\widehat F_{N+1/2}",
+    "dmw-flux": "\\widehat F_{i+1/2}=\\mathcal F(u^-_{i+1/2},u^+_{i+1/2}),\\qquad \\mathcal F_{\\rm Rus}(v,w)=\\frac{f(v)+f(w)}2-\\frac{\\alpha_{i+1/2}}2(w-v)",
+    "dmw-muscl": "\\begin{aligned}a_i&=\\bar u_i-\\bar u_{i-1},\\quad b_i=\\bar u_{i+1}-\\bar u_i,\\quad s_i=\\operatorname{minmod}(a_i,b_i),\\\\u_i^{\\rm rec}(\\xi)&=\\bar u_i+\\tfrac12s_i\\xi,\\quad u^-_{i+1/2}=\\bar u_i+\\tfrac12s_i,\\quad u^+_{i-1/2}=\\bar u_i-\\tfrac12s_i,\\\\\\operatorname{minmod}(a,b)&=\\begin{cases}\\operatorname{sign}(a)\\min(|a|,|b|),&ab>0,\\\\0,&ab\\le0.\\end{cases}\\end{aligned}",
+    "dmw-candidates": "\\begin{aligned}p_0&=(2\\bar u_{i-2}-7\\bar u_{i-1}+11\\bar u_i)/6,\\\\p_1&=(-\\bar u_{i-1}+5\\bar u_i+2\\bar u_{i+1})/6,\\\\p_2&=(2\\bar u_i+5\\bar u_{i+1}-\\bar u_{i+2})/6,\\\\u^-_{i+1/2}&=\\sum_{k=0}^2\\omega_kp_k,\\quad \\sum_k\\omega_k=1.\\end{aligned}",
+    "dmw-beta": "\\begin{aligned}\\beta_0&=\\tfrac{13}{12}(\\bar u_{i-2}-2\\bar u_{i-1}+\\bar u_i)^2+\\tfrac14(\\bar u_{i-2}-4\\bar u_{i-1}+3\\bar u_i)^2,\\\\\\beta_1&=\\tfrac{13}{12}(\\bar u_{i-1}-2\\bar u_i+\\bar u_{i+1})^2+\\tfrac14(\\bar u_{i-1}-\\bar u_{i+1})^2,\\\\\\beta_2&=\\tfrac{13}{12}(\\bar u_i-2\\bar u_{i+1}+\\bar u_{i+2})^2+\\tfrac14(3\\bar u_i-4\\bar u_{i+1}+\\bar u_{i+2})^2.\\end{aligned}",
+    "dmw-weights": "\\begin{gathered}d=(1/10,6/10,3/10),\\quad \\omega_k=\\frac{\\alpha_k}{\\sum_{j=0}^2\\alpha_j},\\\\\\alpha_k^{\\rm JS}=\\frac{d_k}{(\\epsilon+\\beta_k)^2},\\qquad \\alpha_k^{\\rm Z}=d_k\\left[1+\\left(\\frac{\\tau_5}{\\epsilon+\\beta_k}\\right)^2\\right],\\quad \\tau_5=|\\beta_0-\\beta_2|.\\end{gathered}",
+    "dmw-fd": "\\frac{du_i}{dt}=-\\frac{\\widehat f_{i+1/2}-\\widehat f_{i-1/2}}h,\\quad f_i^\\pm=\\tfrac12\\bigl(f(u_i)\\pm\\alpha u_i\\bigr),\\quad \\widehat f_{i+1/2}=\\widehat f^+_{i+1/2}+\\widehat f^-_{i+1/2}",
+    "dmw-auxiliary-flux": "f(u(x))=\\frac1h\\int_{x-h/2}^{x+h/2}H(s)\\,ds\\quad\\Longrightarrow\\quad \\partial_x f(u(x))=\\frac{H(x+h/2)-H(x-h/2)}h",
+    "dmw-dg-space": "u_h|_{I_i}=\\sum_{m=0}^p U_{i,m}(t)P_m(\\xi),\\quad \\xi=\\frac{2(x-x_i)}h,\\quad \\int_{-1}^1P_mP_n\\,d\\xi=\\frac{2\\delta_{mn}}{2m+1},\\quad \\bar u_i=U_{i,0}",
+    "dmw-dg-weak": "\\int_{I_i}v\\,\\partial_tu_h\\,dx-\\int_{I_i}f(u_h)\\partial_xv\\,dx+\\widehat F_{i+1/2}v(x_{i+1/2}^-)-\\widehat F_{i-1/2}v(x_{i-1/2}^+)=0",
+    "dmw-dg-modes": "\\frac{h}{2m+1}\\frac{dU_{i,m}}{dt}=\\int_{-1}^1 f(u_h(\\xi))P_m^{\\prime}(\\xi)\\,d\\xi-\\widehat F_{i+1/2}+(-1)^m\\widehat F_{i-1/2},\\quad m=0,\\ldots,p",
+    "dmw-dg-p1": "f(u)=au:\\qquad h\\dot U_{i,0}=-(\\widehat F_{i+1/2}-\\widehat F_{i-1/2}),\\qquad \\frac h3\\dot U_{i,1}=2aU_{i,0}-\\widehat F_{i+1/2}-\\widehat F_{i-1/2}",
+    "dmw-linear-example": "\\bar u_{i+j}=2+j:\\quad s_i=1,\\quad (p_0,p_1,p_2)=(5/2,5/2,5/2),\\quad u_{h,i}(1)=U_{i,0}+U_{i,1}\\quad(p=1)",
+    "dmw-quadratic-example": "\\begin{gathered}\\bar u_{i+j}=j^2+1/12,\\quad u(1/2)=1/4,\\quad u_{\\rm MUSCL}^-=1/12,\\quad p_0=p_1=p_2=1/4,\\\\x^2=\\frac1{12}P_0(\\xi)+\\frac16P_2(\\xi),\\quad \\xi=2x.\\end{gathered}",
+    "dmw-rk": "\\begin{aligned}U^{(1)}&=U^n+\\Delta t L(U^n),\\\\U^{(2)}&=\\tfrac34U^n+\\tfrac14[U^{(1)}+\\Delta t L(U^{(1)})],\\\\U^{n+1}&=\\tfrac13U^n+\\tfrac23[U^{(2)}+\\Delta t L(U^{(2)})].\\end{aligned}"
   },
   "chapters": [
     {
@@ -3388,6 +3404,60 @@
         "ja": "既存のNoh配布版・図・入力・参照・検証履歴を保持した説明章です。Wall heatingを測定する例であり、解消した例ではありません。",
         "en": "An explanatory chapter preserving the existing Noh releases, figures, inputs, references and verification history. These examples measure wall heating; they do not eliminate it."
       }
+    },
+    {
+      "id": "dg-muscl-weno",
+      "methods": [
+        "dg",
+        "muscl",
+        "weno-js",
+        "weno-z"
+      ],
+      "title": {
+        "ja": "同じ保存則から比べるDG・MUSCL・WENO：未知数・界面値・更新式",
+        "en": "DG, MUSCL and WENO from one conservation law: unknowns, traces and updates"
+      },
+      "html": {
+        "ja": "<h1>同じ保存則から比べるDG・MUSCL・WENO：未知数・界面値・更新式</h1><p>同じ保存則を解いても、何を未知数として保持し、界面の値をどう作り、何を時間発展させるかは異なります。共通の保存形からMUSCL・有限体積WENO・DGの式を導き、有限差分WENOとの違いも整理します。</p><p>式へ進む：<a href=\"#muscl\">MUSCL</a> · <a href=\"#weno\">WENO</a> · <a href=\"#dg\">DG</a> · <a href=\"#dg-versus-muscl\">DG / MUSCL</a> · <a href=\"#worked-example\">計算例</a></p><h2 id=\"same-law\">同じ保存則とセル平均から始める</h2><p>1次元のスカラー保存則を、幅hの一様セルIᵢで考えます。uは保存される量の密度、f(u)は右向きの物理流束です。周期境界か、指定された流入・流出境界を用います。線形移流ならf(u)=au、Burgers方程式ならf(u)=u²/2です。以下は空間離散化の比較であり、同じ精度・自由度・計算時間を仮定した優劣表ではありません。</p><math-placeholder id=\"dmw-law\"></math-placeholder><p>セルで積分すると、平均の変化は右端から出る流束と左端から入る流束だけで決まります。不連続を許す計算では、共有界面に一つの数値流束F̂を定めます。有限体積MUSCLと有限体積WENOはこの平均の更新式を使い、DGでも定数の試験関数を選ぶと同じ式になります。</p><math-placeholder id=\"dmw-balance\"></math-placeholder><p>内部界面の流束は隣接する2セルで符号だけを変えて使うため、総和では相殺します。周期境界なら総量は一定です。この保存構造が共通でも、保持する未知数と界面値の作り方は異なります。</p><h2 id=\"numerical-flux\">再構成と数値流束を分ける</h2><p>界面には左セルの右端値u⁻と、右セルの左端値u⁺があります。上付きの−と＋は界面への左右の近づき方であり、値の正負ではありません。MUSCL・WENOでは近傍データから作り、DGでは進めている多項式を端で評価します。整合的な数値流束はF̂(v,v)=f(v)を満たします。</p><math-placeholder id=\"dmw-flux\"></math-placeholder><p>例としてRusanov流束を示しました。スカラーではαを左右状態を結ぶ範囲の|f′|の上界に選びます。f(u)=auならα=|a|で通常の風上流束となり、a&gt;0ではa u⁻です。同じ流束を選んでも、MUSCL・WENO・DGの内部表現までは同じになりません。Euler系では状態ベクトル・波速・特性変数などの選択がさらに必要です。</p><h2 id=\"muscl\">MUSCL：平均から制限付きの直線を毎回作る</h2><p>有限体積MUSCLが時間発展させる未知数は各セルの平均です。ξ=2(x−xᵢ)/hとし、平均を変えない直線を作ります。sᵢは微分ではなく、セル幅に対応する増分です。例としてminmodを用います。</p><math-placeholder id=\"dmw-muscl\"></math-placeholder><p>右側状態u⁺ᵢ₊₁/₂には、隣のセルの平均と勾配sᵢ₊₁を使います。左右状態から数値流束を計算し、共通の平均更新式へ戻します。Runge–Kutta法なら各段の平均から再び勾配を作り、sᵢを独立な未知数として積分しません。MCなど別の制限関数でも、この「平均から再構成する」という役割は同じです。</p><p>滑らかな単調領域では通常2次の空間精度を狙えますが、minmodは極値で勾配をゼロにすることがあります。TVDや正値性は制限関数の名前だけでは決まらず、流束・時間積分・境界・CFL条件を含む更新全体で確認します。ここで示すmethod-of-lines版と、半時間予測を組み込むMUSCL–Hancock版は区別します。</p><h2 id=\"weno\">有限体積WENO：複数の候補から界面値を作る</h2><p>ここではMUSCLとの共通点を明確にするため、まずセル平均を未知数とするWENO5を示します。左側界面値には3個ずつの平均を使う3候補p₀,p₁,p₂を作り、全体としてi−2からi+2までを参照します。各候補はその3セルの平均を再現する2次多項式の、右界面での値です。</p><math-placeholder id=\"dmw-candidates\"></math-placeholder><p>右側状態はステンシルを左右反転して作ります。有限体積WENOも時間発展させるのは平均であり、候補多項式の係数を独立には進めません。5次という名称は滑らかな領域で適切な重みに近づく場合の空間近似を指し、不連続位置での5次精度を意味しません。</p><h2 id=\"weno-weights\">滑らかさ指標とJS・Zの重み</h2><p>Jiang–Shu指標βは各候補の変動を測ります。ここでは一様格子の標準的な指標を明示します。βの単位はuの二乗です。</p><math-placeholder id=\"dmw-beta\"></math-placeholder><p>線形重みd=(1/10,6/10,3/10)を基に、JSではβの大きい候補を抑えます。Zにはτ₅=|β₀−β₂|を加えます。以下のZは指数2を選んだ変種です。</p><math-placeholder id=\"dmw-weights\"></math-placeholder><p>ε&gt;0はゼロ除算を避ける正則化で、βと同じ単位を持つ必要があります。振幅・単位・格子幅に対するεの選び方や、導関数が消える臨界点は重みと誤差へ影響します。WENO-Zという名前だけで全臨界点の次数回復、TVD、正値性、エントロピー安定性を保証しません。既存の臨界点検証は、固定された限られた入力を比較したものです。</p><h2 id=\"finite-difference\">有限差分WENOは点値と数値流束を進める</h2><p>このアトラスの従来Euler WENO5-JS／Zは、上で説明した有限体積状態再構成ではなく、点値Uᵢを使う有限差分版です。保存形の流束差で書けることと、未知数がセル平均であることは別です。</p><math-placeholder id=\"dmw-fd\"></math-placeholder><p>大域LF流束分離ではαを計算領域の適切な波速上界に選び、正流束は左寄り、負流束は右寄りに再構成します。同じ候補係数が現れても、作用させる入力はセル平均ūではなく分離した流束の点値です。非線形流束ではf(ū)は平均f(u)とも一致しません。</p><math-placeholder id=\"dmw-auxiliary-flux\"></math-placeholder><p>補助流束Hをこのように考えると、流束の点値をHのセル平均として再構成する理由が分かります。Hは物理流束f(u)そのものの界面値とは一般には異なります。Eulerの特性再構成では界面ごとに固定した固有ベクトル基底へ分離流束を射影し、各成分を再構成して戻します。有限体積の状態再構成・リーマン流束との違いを保ったまま比較します。</p><h2 id=\"dg\">DG：多項式の係数そのものを時間発展させる</h2><p>DGでは要素ごとにp次多項式を保持し、隣の要素との連続性を課しません。ここではモード型Legendre基底を選びます。P₀=1、P₁=ξ、P₂=(3ξ²−1)/2です。Uᵢ,₀が平均、Uᵢ,₁以降が要素内部の形を表します。スカラーの自由度はN要素でN(p+1)個です。</p><math-placeholder id=\"dmw-dg-space\"></math-placeholder><p>保存則に、要素内のp次以下の任意の試験関数vを掛けて積分します。流束項を部分積分し、境界の物理流束を共有数値流束へ置き換えると、次の半離散弱形式になります。左端には要素内からの値v(xᵢ₋₁/₂⁺)、右端にはv(xᵢ₊₁/₂⁻)を使います。</p><math-placeholder id=\"dmw-dg-weak\"></math-placeholder><p>v=Pₘを順に選び、参照座標へ写します。Legendre直交性により質量行列はこのアフィン1次元・厳密積分の場合には対角です。各モードの式は、体積積分と左右の数値流束を含みます。</p><math-placeholder id=\"dmw-dg-modes\"></math-placeholder><p>界面状態は端点評価u⁻ᵢ₊₁/₂=ΣₘUᵢ,ₘ、u⁺ᵢ₊₁/₂=Σₘ(−1)ᵐUᵢ₊₁,ₘで得ます。非線形f(u_h)の体積項には求積の次数やaliasingの扱いが必要です。節点型DGでは同じ近似空間を解点の値で表せますが、求積・質量行列・流束・安定化まで含めて対応を確かめます。</p><h2 id=\"dg-versus-muscl\">p=0の一致と、p=1がMUSCLと異なる理由</h2><p>m=0ではP₀′=0なので体積項が消え、DGの平均は最初の有限体積更新式を満たします。p=0なら平均以外の自由度がなく、同じ数値流束・初期平均・境界・時間積分を選んだ区分一定有限体積法と一致します。</p><math-placeholder id=\"dmw-dg-p1\"></math-placeholder><p>p=1のDGもセル内では直線ですが、平均U₀と傾きモードU₁の2本の微分方程式を解きます。MUSCLならU₁に相当する量は毎段sᵢ/2へ作り直します。この違いのため、同じ直線を初期化し同じ流束を用いても、次の段の界面値が一般に一致するとは限りません。DGにリミターを加えれば高次モードを修正できますが、素のDGが自動的にTVDになるわけではありません。</p><h2 id=\"worked-example\">同じ平均を使う小さな計算例</h2><p>まず平均がūᵢ₊ⱼ=2+jと直線状に並ぶ場合です。中央セルのminmod増分は1、MUSCLの右端値は2.5です。WENOの3候補もすべて2.5で、正規化した重みの選択によらず同じ値になります。一方、DGでは平均U₀=2だけでは右端値が定まらず、U₁も必要です。</p><math-placeholder id=\"dmw-linear-example\"></math-placeholder><p>次に幅h=1、セル中心xᵢ=0でu(x)=x²を考えます。ūᵢ₊ⱼ=j²+1/12なので、中央平均は1/12、点値u(0)は0、右界面の厳密値は1/4です。minmodは左右増分の符号が違うためゼロとなり、MUSCLの右端値は1/12です。WENOの各2次候補はこの2次関数を再現するので、すべて1/4になります。</p><math-placeholder id=\"dmw-quadratic-example\"></math-placeholder><p>正確に射影したp=2のDGはU₀=1/12、U₁=0、U₂=1/6で、この初期多項式をそのまま持てます。p=1では曲率を表せません。ここで比較したのは一つの再構成・表現の代数例であり、時間発展の誤差測定や衝撃波計算の順位ではありません。</p><h2 id=\"time-and-cost\">時間積分・自由度・安定化をそろえて考える</h2><p>空間離散化の後はdU/dt=L(U)です。有限体積MUSCL／WENOならUは平均の列、DGなら全モードの列です。同じSSPRK(3,3)を使う例を示します。各段で必要な再構成・流束・境界・制限処理を行います。</p><math-placeholder id=\"dmw-rk\"></math-placeholder><p>滑らかな解での一般的な空間精度の目安は、MUSCLが2次、WENO5が5次、p次DGがp+1次です。実際にはリミター・臨界点・求積・境界・解の正則性が影響します。SSPRK3をΔt∝hで使えば、WENO5でも時間誤差O(Δt³)が全体を支配し得ます。高い空間次数を測るなら時間誤差を別に抑えます。</p><p>Nセルのスカラー有限体積法はN平均、DGはN(p+1)係数を進めます。DGの陽的刻みは次数を上げると通常厳しくなり、よく使う目安は|a|Δt/hが1/(2p+1)程度ですが、定数と有効範囲は積分器・流束・基底・次元で変わります。ステンシルの広さだけでも、同じNだけでも、計算費用はそろいません。</p><p>MUSCLは勾配の制限、WENOは候補の非線形重み、DGは多項式モードの発展という役割の違いがあります。組合せも可能で、例えばDGの問題要素だけをWENO型に再構成する方法があります。したがって三つを排他的なソルバー名として扱うのではなく、未知数・再構成・流束・時間積分・安定化を明示して比較します。</p><h2 id=\"existing-reading\">既存の解説・計算例へ進む</h2><p>この章は同じ記号で定式化をつなぐための解説です。新しい科学コード、測定結果、独立参照や精度保証を追加したものではありません。既存の各例は、その版の未知数・入力・境界・公差・時間刻みの範囲で読みます。</p><ul><li><a href=\"/numerical-methods-atlas/ja/read/limiters/\">MUSCLの勾配制限</a></li><li><a href=\"/numerical-methods-atlas/ja/read/reconstruction/\">特性変数と有限差分WENO-Z</a></li><li><a href=\"/numerical-methods-atlas/ja/read/validation-weno-critical/\">WENOの臨界点・ε依存性</a></li><li><a href=\"/numerical-methods-atlas/ja/read/basis-functions/\">Legendre基底・節点基底・質量行列</a></li><li><a href=\"/numerical-methods-atlas/ja/read/flux-reconstruction/\">FRとDGの対応</a></li><li><a href=\"/numerical-methods-atlas/ja/read/validation-sem-fr/\">既存modal DGとFRの周期移流検証</a></li><li><a href=\"/numerical-methods-atlas/ja/read/runge-kutta/\">Runge–Kuttaの段・次数・SSP</a></li><li><a href=\"/numerical-methods-atlas/ja/read/benchmarks/\">テスト問題と従来コードの条件</a></li></ul>",
+        "en": "<h1>DG, MUSCL and WENO from one conservation law: unknowns, traces and updates</h1><p>Even for the same conservation law, methods differ in what they store, how they form interface values and what they evolve. Derive MUSCL, finite-volume WENO and DG from a common balance, then distinguish finite-difference WENO.</p><p>Jump to the equations: <a href=\"#muscl\">MUSCL</a> · <a href=\"#weno\">WENO</a> · <a href=\"#dg\">DG</a> · <a href=\"#dg-versus-muscl\">DG / MUSCL</a> · <a href=\"#worked-example\">Worked example</a></p><h2 id=\"same-law\">Start from one conservation law and its cell means</h2><p>Consider a scalar conservation law on uniform one-dimensional cells of width h. Here u is the conserved density and f(u) is its physical flux to the right. Use periodic boundaries or specified inflow/outflow data. Linear advection has f(u)=au; Burgers has f(u)=u²/2. We compare spatial constructions, without assuming equal accuracy, degrees of freedom or runtime.</p><math-placeholder id=\"dmw-law\"></math-placeholder><p>Integration over a cell leaves only its outgoing and incoming boundary fluxes. A numerical solution that permits jumps uses one shared numerical flux at each interface. Finite-volume MUSCL and finite-volume WENO use this mean update; DG gives the same balance when its test function is constant.</p><math-placeholder id=\"dmw-balance\"></math-placeholder><p>Adjacent cells use the same interface flux with opposite signs, so internal contributions telescope. Total mass is constant under periodic boundaries. This common conservation structure does not make the stored unknowns or interface constructions identical.</p><h2 id=\"numerical-flux\">Separate reconstruction from the numerical flux</h2><p>At an interface, u⁻ is the right trace of the left cell and u⁺ the left trace of the right cell. The superscripts indicate sides, not signs. MUSCL/WENO reconstruct these states from neighboring data; DG evaluates its evolved polynomial at the boundary. A consistent numerical flux satisfies F̂(v,v)=f(v).</p><math-placeholder id=\"dmw-flux\"></math-placeholder><p>For this Rusanov example, take α to bound |f′| over the interval between the scalar states. For f(u)=au, α=|a| yields the upwind flux, equal to a u⁻ when a&gt;0. Sharing a flux does not equate the internal representations of MUSCL, WENO and DG. Euler systems require further choices of state vectors, wave speeds and characteristic variables.</p><h2 id=\"muscl\">MUSCL: rebuild a limited line from cell means</h2><p>The evolved finite-volume MUSCL unknown is the mean in each cell. With ξ=2(x−xᵢ)/h, reconstruct a line that preserves that mean. Here sᵢ is a cell-width increment, not a physical derivative. We use minmod as an example.</p><math-placeholder id=\"dmw-muscl\"></math-placeholder><p>The right state u⁺ at i+1/2 uses the next cell’s mean and slope. Feed both states to the flux and return to the shared mean balance. With Runge–Kutta, recompute slopes from each stage’s means; sᵢ is not independently time integrated. Other limiters such as MC change the slope rule while retaining this reconstruction role.</p><p>The usual spatial target is second order in smooth monotone regions; minmod can set the slope to zero at extrema. TVD and positivity depend on the complete flux/time/boundary/CFL construction. The method-of-lines version shown here is distinct from a MUSCL–Hancock half-step predictor.</p><h2 id=\"weno\">Finite-volume WENO: combine candidate interface values</h2><p>To make the finite-volume comparison explicit, first consider WENO5 with cell means as unknowns. Three candidates use three means each, spanning cells i−2 through i+2 overall. Each candidate is the right-interface value of a quadratic matching the three cell means on its substencil.</p><math-placeholder id=\"dmw-candidates\"></math-placeholder><p>Mirror the stencils for the right state. Finite-volume WENO still evolves means, rather than independently advancing polynomial coefficients. Fifth order describes the smooth-region spatial construction when the weights approach the required optimal values; it is not fifth-order accuracy at a discontinuity.</p><h2 id=\"weno-weights\">Smoothness indicators and JS/Z weights</h2><p>Jiang–Shu indicators measure variation within each candidate stencil. The standard uniform-grid expressions below have units of u squared.</p><math-placeholder id=\"dmw-beta\"></math-placeholder><p>Starting from optimal linear weights d=(1/10,6/10,3/10), JS reduces the contribution of candidates with large indicators. Z also uses τ₅=|β₀−β₂|. The Z variant below uses exponent two.</p><math-placeholder id=\"dmw-weights\"></math-placeholder><p>Positive ε regularizes the denominator and must have the same units as β. Its relation to amplitude, units and mesh size, as well as critical points where derivatives vanish, affects weights and errors. The WENO-Z name alone guarantees neither order recovery at every critical point nor TVD, positivity or entropy stability. The existing critical-point supplement checks a bounded set of fixed inputs.</p><h2 id=\"finite-difference\">Finite-difference WENO uses point values and reconstructed fluxes</h2><p>The atlas’s original Euler WENO5-JS/Z solvers are finite-difference schemes on point states Uᵢ, rather than the finite-volume state reconstruction above. A conservative flux-difference form does not by itself make its unknowns cell averages.</p><math-placeholder id=\"dmw-fd\"></math-placeholder><p>For global Lax–Friedrichs splitting, choose α as an appropriate wave-speed bound across the domain. Reconstruct positive fluxes with left-biased stencils and negative fluxes with right-biased stencils. The same candidate coefficients now act on split-flux samples, not on state cell means. With nonlinear fluxes, f of a mean also differs from the mean of f.</p><math-placeholder id=\"dmw-auxiliary-flux\"></math-placeholder><p>The auxiliary-flux interpretation explains why flux samples can be reconstructed as cell means of H. In general H at an interface is not the physical interface flux f(u) itself. Characteristic Euler reconstruction projects split fluxes into an eigenvector basis frozen at each interface, reconstructs components and transforms back. Keep this distinct from finite-volume state reconstruction followed by a Riemann flux.</p><h2 id=\"dg\">DG: evolve the polynomial coefficients themselves</h2><p>DG stores a degree-p polynomial in each element without requiring continuity between elements. Choose modal Legendre polynomials: P₀=1, P₁=ξ and P₂=(3ξ²−1)/2. Uᵢ,₀ is the mean; higher coefficients describe its internal shape. A scalar mesh with N elements has N(p+1) unknowns.</p><math-placeholder id=\"dmw-dg-space\"></math-placeholder><p>Multiply the conservation law by any test polynomial v of degree at most p within the element. Integrate the flux term by parts and replace its boundary fluxes by shared numerical fluxes. The semidiscrete weak form uses the element’s own test-function trace at each boundary.</p><math-placeholder id=\"dmw-dg-weak\"></math-placeholder><p>Choose v=Pₘ in turn and map to the reference interval. Legendre orthogonality gives a diagonal mass matrix for this affine one-dimensional setting with exact integration. Each modal equation contains a volume integral and both boundary fluxes.</p><math-placeholder id=\"dmw-dg-modes\"></math-placeholder><p>Endpoint evaluation gives u⁻ at i+1/2 as ΣₘUᵢ,ₘ and u⁺ as Σₘ(−1)ᵐUᵢ₊₁,ₘ. Nonlinear volume fluxes require choices of quadrature and aliasing treatment. Nodal DG can represent the same polynomial space by values at solution points, but quadrature, mass matrices, fluxes and stabilization remain part of the comparison.</p><h2 id=\"dg-versus-muscl\">The p=0 limit and why p=1 differs from MUSCL</h2><p>For m=0, P₀′=0 removes the volume term and DG’s mean satisfies the original finite-volume balance. At p=0 there are no other modes: with matching numerical fluxes, initial means, boundaries and time integration, it equals piecewise-constant finite volumes.</p><math-placeholder id=\"dmw-dg-p1\"></math-placeholder><p>Degree-one DG also uses a line, but solves separate differential equations for its mean and slope mode. MUSCL instead rebuilds the analogous mode as sᵢ/2 at each stage. Identical initial lines and fluxes therefore do not generally produce identical subsequent interface states. DG limiters can modify higher modes; unlimited DG is not automatically TVD.</p><h2 id=\"worked-example\">A small calculation with the same cell means</h2><p>First take means ūᵢ₊ⱼ=2+j. The central minmod increment is one and MUSCL’s right value is 2.5. All three WENO candidates equal 2.5, regardless of normalized weights. A DG mean U₀=2 alone does not determine its right trace; the slope mode is also needed.</p><math-placeholder id=\"dmw-linear-example\"></math-placeholder><p>Next take u(x)=x², h=1 and central cell center zero. The means are ūᵢ₊ⱼ=j²+1/12: the central mean is 1/12, the central point value is zero, and the exact right-interface value is 1/4. Opposite-sign increments make minmod zero, so MUSCL gives 1/12. Each quadratic WENO candidate reproduces this quadratic and gives 1/4.</p><math-placeholder id=\"dmw-quadratic-example\"></math-placeholder><p>An exactly projected degree-two DG polynomial stores U₀=1/12, U₁=0 and U₂=1/6 and represents this initial quadratic exactly; degree one cannot represent its curvature. This is a reconstruction/representation identity, not a measured time-dependent error or a shock-capturing ranking.</p><h2 id=\"time-and-cost\">Account for time integration, unknowns and stabilization</h2><p>After spatial discretization, dU/dt=L(U). U collects means for finite-volume MUSCL/WENO and all modes for DG. For example, apply the same SSPRK(3,3) below, with the required reconstruction, fluxes, boundaries and limiting at every stage.</p><math-placeholder id=\"dmw-rk\"></math-placeholder><p>Typical smooth-solution spatial targets are order two for MUSCL, five for WENO5 and p+1 for degree-p DG, subject to limiting, critical points, quadrature, boundaries and regularity. SSPRK3 with Δt proportional to h can make its O(Δt³) time error dominate WENO5. Isolate time error when measuring spatial order.</p><p>Scalar finite volumes advance N means; DG advances N(p+1) coefficients. Explicit DG timesteps typically become more restrictive as p rises, often with a scale like |a|Δt/h proportional to 1/(2p+1); constants and validity depend on integrator, flux, basis and dimension. Neither stencil width nor equal cell counts establish matched cost.</p><p>MUSCL limits reconstructed slopes, WENO adapts candidate weights, and DG evolves polynomial modes. They can be combined: for example, a DG troubled-cell treatment can use a WENO-type reconstruction. Compare explicit choices of unknowns, reconstruction, flux, time stepping and stabilization rather than treating the three names as mutually exclusive complete solvers.</p><h2 id=\"existing-reading\">Continue to the existing explanations and examples</h2><p>This chapter connects formulations using common notation. It adds no scientific solver, measured results, independent reference or accuracy guarantee. Read existing examples under their own dated choices of unknowns, inputs, boundaries, tolerances and timesteps.</p><ul><li><a href=\"/numerical-methods-atlas/en/read/limiters/\">MUSCL slope limiters</a></li><li><a href=\"/numerical-methods-atlas/en/read/reconstruction/\">Characteristic finite-difference WENO-Z</a></li><li><a href=\"/numerical-methods-atlas/en/read/validation-weno-critical/\">WENO critical points and epsilon</a></li><li><a href=\"/numerical-methods-atlas/en/read/basis-functions/\">Legendre/nodal bases and mass matrices</a></li><li><a href=\"/numerical-methods-atlas/en/read/flux-reconstruction/\">FR and DG correspondence</a></li><li><a href=\"/numerical-methods-atlas/en/read/validation-sem-fr/\">Periodic advection with modal DG and FR</a></li><li><a href=\"/numerical-methods-atlas/en/read/runge-kutta/\">Runge–Kutta stages, order and SSP</a></li><li><a href=\"/numerical-methods-atlas/en/read/benchmarks/\">Test definitions and original solver scope</a></li></ul>"
+      },
+      "keywords": [
+        "DG",
+        "MUSCL",
+        "WENO",
+        "DG法",
+        "MUSCL法",
+        "WENO法",
+        "discontinuous Galerkin",
+        "有限体積",
+        "有限差分",
+        "cell average",
+        "weak form",
+        "弱形式",
+        "Legendre"
+      ],
+      "references": [
+        "dmw-shu1997",
+        "dmw-cockburn2001",
+        "huynh2014-fr",
+        "dmw-vanleer1979",
+        "dmw-borges2008"
+      ],
+      "linked_from": [
+        "benchmarks",
+        "limiters",
+        "reconstruction",
+        "flux-reconstruction",
+        "basis-functions"
+      ],
+      "followup_note": {
+        "ja": "同じ保存則からDG・MUSCL・WENOの違いを式で追う：セル平均、再構成、弱形式、多項式モードの更新を一つの章で比較します。",
+        "en": "Follow DG, MUSCL and WENO from the same conservation law: compare cell means, reconstruction, weak forms and evolved polynomial modes in one chapter."
+      },
+      "publication_scope": {
+        "ja": "数式による比較解説の追加です。既存の科学コード・固定入力・測定・公差・不変配布版は変更していません。本文の代数例は時間発展の数値検証ではありません。",
+        "en": "This update adds a mathematical comparison. Existing scientific code, fixed inputs, measurements, tolerances and immutable releases are unchanged. Algebraic illustrations are not time-dependent numerical validation."
+      }
     }
   ],
   "references": [
@@ -5044,6 +5114,77 @@
         "scope_ja": "固定commitの公式Noh評価器でγ=5/3の衝撃位置・密度・圧力・比内部エネルギーの式を選択確認。既存の独立照合を参照し、新しいExactPack実行や論文全体の監査は行いません。"
       },
       "source": "https://doi.org/10.1016/j.softx.2023.101560"
+    },
+    {
+      "id": "dmw-shu1997",
+      "author": "Chi-Wang Shu",
+      "year": 1997,
+      "title": "Essentially Non-Oscillatory and Weighted Essentially Non-Oscillatory Schemes for Hyperbolic Conservation Laws",
+      "type": "techreport",
+      "source": "https://ntrs.nasa.gov/api/citations/19980007543/downloads/19980007543.pdf",
+      "url": "https://ntrs.nasa.gov/api/citations/19980007543/downloads/19980007543.pdf",
+      "journal": "NASA/CR-97-206253; ICASE 97-65",
+      "source_review": {
+        "level": "full-text",
+        "checked_on": "2026-12-04",
+        "url": "https://ntrs.nasa.gov/api/citations/19980007543/downloads/19980007543.pdf",
+        "scope_ja": "著者の講義ノートの有限体積・有限差分再構成とWENO候補・滑らかさ指標に関する該当箇所を参照。全ノートの監査や原著計算の再現ではない。",
+        "scope": "Selected author lecture-note passages on finite-volume/finite-difference reconstruction, WENO candidates and smoothness indicators; no whole-document audit or reproduction of original experiments."
+      }
+    },
+    {
+      "id": "dmw-cockburn2001",
+      "author": "Bernardo Cockburn and Chi-Wang Shu",
+      "year": 2001,
+      "title": "Runge–Kutta Discontinuous Galerkin Methods for Convection-Dominated Problems",
+      "type": "article",
+      "source": "https://helper.ipam.ucla.edu/publications/pcatut2005/pcatut_5473_reprint2.pdf",
+      "url": "https://helper.ipam.ucla.edu/publications/pcatut2005/pcatut_5473_reprint2.pdf",
+      "journal": "Journal of Scientific Computing 16, 173–261",
+      "source_review": {
+        "level": "full-text",
+        "checked_on": "2026-12-04",
+        "url": "https://helper.ipam.ucla.edu/publications/pcatut2005/pcatut_5473_reprint2.pdf",
+        "scope_ja": "著者による総説の第2節、1次元スカラー保存則とDG空間離散化・Runge–Kutta法の該当箇所を参照。全総説や多次元・拡散系の検証ではない。",
+        "scope": "Selected Section 2 passages on one-dimensional scalar laws, DG spatial discretization and Runge–Kutta time integration; no full-review audit or validation of multidimensional/diffusive extensions."
+      },
+      "doi": "10.1023/A:1012873910884"
+    },
+    {
+      "id": "dmw-vanleer1979",
+      "author": "Bram van Leer",
+      "year": 1979,
+      "title": "Towards the ultimate conservative difference scheme. V. A second-order sequel to Godunov’s method",
+      "type": "article",
+      "source": "https://www.sciencedirect.com/science/article/abs/pii/0021999179901451",
+      "url": "https://www.sciencedirect.com/science/article/abs/pii/0021999179901451",
+      "journal": "Journal of Computational Physics 32, 101–136",
+      "source_review": {
+        "level": "metadata",
+        "checked_on": "2026-12-04",
+        "url": "https://www.sciencedirect.com/science/article/abs/pii/0021999179901451",
+        "scope_ja": "出版社の検索索引で題名・著者・出版年を確認。本文のMUSCLは勾配制限付きmethod-of-linesの代表形で、原報のLagrange型時間更新の完全再現ではない。",
+        "scope": "Title, author and year checked in the publisher search record. The chapter specifies a limited method-of-lines representative, not a complete reproduction of the original Lagrangian update."
+      },
+      "doi": "10.1016/0021-9991(79)90145-1"
+    },
+    {
+      "id": "dmw-borges2008",
+      "author": "Rafael Borges, Monique Carmona, Bruno Costa and Wai Sun Don",
+      "year": 2008,
+      "title": "An improved weighted essentially non-oscillatory scheme for hyperbolic conservation laws",
+      "type": "article",
+      "source": "https://doi.org/10.1016/j.jcp.2007.11.038",
+      "url": "https://doi.org/10.1016/j.jcp.2007.11.038",
+      "journal": "Journal of Computational Physics 227, 3191–3211",
+      "source_review": {
+        "level": "metadata",
+        "checked_on": "2026-12-04",
+        "url": "https://doi.org/10.1016/j.jcp.2007.11.038",
+        "scope_ja": "既存WENO-Z解説の原報書誌を継承。ここでの指数2・正則化・有限体積候補は本文で明示した代表形と既存固定入力の規約であり、最終論文の全方式・全実験の再現ではない。",
+        "scope": "Bibliographic identity retained from the existing WENO-Z chapter. Exponent two, regularization and finite-volume candidates are explicitly chosen representative/local conventions, not a reproduction of all formulations or experiments in the journal article."
+      },
+      "doi": "10.1016/j.jcp.2007.11.038"
     }
   ],
   "reviewed_on": "2026-11-25"

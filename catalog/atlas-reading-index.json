@@ -106,6 +106,7 @@
         "en": "Read about reconstruction, limiting and shock robustness, followed by low-Mach conditions and steady iterations."
       },
       "chapters": [
+        "dg-muscl-weno",
         "reconstruction",
         "limiters",
         "advanced-limiters",
