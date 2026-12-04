@@ -40,6 +40,9 @@ DOC_CATALOGS = frozenset("catalog/" + name for name in (
 # imported by the public-only numerical job. Numerical tests inside code/ and
 # the public verifier/template/registry/packagers are deliberately not exempt.
 SITE_TOOLS = frozenset("scripts/" + name for name in (
+    "atlas-bratu-multinverse.test.mjs", "atlas-operator-splitting.test.mjs",
+    "atlas-periodic.test.mjs", "atlas-resources.test.mjs",
+    "fixtures/legacy_overlay_presentation.py",
     "atlas-all-method-equations.test.mjs",
     "fixtures/atlas-all-method-equations-2026-12-05.json",
     "fixtures/atlas-all-method-equations-projection.mjs",

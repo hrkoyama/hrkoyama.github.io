@@ -2,6 +2,7 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import {readFileSync,existsSync} from 'node:fs';
 import {createHash} from 'node:crypto';
+import {equationReadingRoute} from './fixtures/atlas-all-method-equations-projection.mjs';
 const root=new URL('../',import.meta.url);
 const read=p=>readFileSync(new URL(p,root),'utf8');
 const data=JSON.parse(read('catalog/atlas-methods.json'));
@@ -103,7 +104,7 @@ test('thermostat overview is bilingual and distinguishes comparisons from execut
   }
   const html=read('numerical-methods-atlas/methods/nose-hoover/index.html');
   assert.ok(html.includes('のせフーバー')&&html.includes('教育用例・関連コードあり'));
-  assert.ok(html.includes('/ja/read/thermostats/'));
+  assert.ok(html.includes(equationReadingRoute('nose-hoover','ja','/numerical-methods-atlas/ja/read/thermostats/')));
 });
 
 test('the atlas purpose statement remains available on the detailed page and in its generated module',async()=>{

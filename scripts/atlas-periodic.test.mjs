@@ -8,6 +8,7 @@ import {readFileSync} from 'node:fs';
 import {createHash} from 'node:crypto';
 import {searchChapters} from '../numerical-methods-atlas/home-search.js';
 import {findMethods} from '../search/method-search.mjs';
+import {equationReadingRoute} from './fixtures/atlas-all-method-equations-projection.mjs';
 
 const root = new URL('../', import.meta.url);
 const bytes = path => readFileSync(new URL(path, root));
@@ -231,7 +232,7 @@ test('BOMD and CPMD distinguish chapter-local reading from the fixed two-state m
     const individual = json(`numerical-methods-atlas/methods/${id}/index.json`);
     assertScopedMDMethod(individual);
     for (const lang of ['ja', 'en']) {
-      assert.ok(method.reading[lang].endsWith('/read/periodic-dft/#first-principles-md'));
+      assert.equal(method.reading[lang], 'https://hrkoyama.github.io'+equationReadingRoute(id,lang,`/numerical-methods-atlas/${lang}/read/periodic-dft/#first-principles-md`));
       assert.equal(findMethods(methods, alias, lang)[0]?.method.id, id);
       const page = text(`numerical-methods-atlas/${lang}/read/periodic-dft/index.html`);
       assert.ok(page.includes('id="first-principles-md"'));

@@ -6,6 +6,7 @@ import {fileURLToPath} from 'node:url';
 import {findMethods} from '../search/method-search.mjs';
 import {makeSearch} from '../search/engine.mjs';
 import {searchChapters} from '../numerical-methods-atlas/home-search.js';
+import {equationReadingRoute} from './fixtures/atlas-all-method-equations-projection.mjs';
 
 const root = new URL('../', import.meta.url);
 const text = path => readFileSync(new URL(path, root), 'utf8');
@@ -98,7 +99,7 @@ test('both methods and their Japanese/Unicode aliases are canonical hits in both
       for(const caseId of release.case_ids)assert.ok(metadata.find(x=>x.id===caseId)?.method_ids.includes(id),caseId+'/actual-method-owner');
     }
     for (const lang of ['ja','en']) {
-      assert.equal(method.reading[lang], `https://hrkoyama.github.io/numerical-methods-atlas/${lang}/read/operator-splitting/`);
+      assert.equal(method.reading[lang], 'https://hrkoyama.github.io'+equationReadingRoute(id,lang,`/numerical-methods-atlas/${lang}/read/operator-splitting/`));
       for (const query of queries) {
         assert.equal(findMethods(published,query,lang)[0]?.id, id, query);
         assert.equal(searchChapters(inline,query,lang)[0]?.method?.id, id, query);

@@ -3,6 +3,7 @@ import assert from 'node:assert/strict';
 import {createHash} from 'node:crypto';
 import {readFileSync} from 'node:fs';
 import {execFileSync} from 'node:child_process';
+import {equationReadingRoute} from './fixtures/atlas-all-method-equations-projection.mjs';
 
 const root = new URL('../', import.meta.url);
 const base = 'code/bratu-multinverse/2026-11-22/';
@@ -123,6 +124,6 @@ test('public multi-parameter entry links the new edition and retains the indepen
     const html = readFileSync(new URL(`numerical-methods-atlas/${lang}/read/bratu-multi-inverse/index.html`, root), 'utf8');
     assert.ok(html.includes('bratu-multinverse.png'));
     assert.ok(html.includes(manifest.public_base_url.slice('https://hrkoyama.github.io'.length)));
-    assert.equal(record.reading[lang], `https://hrkoyama.github.io/numerical-methods-atlas/${lang}/read/bratu-multi-inverse/`);
+    assert.equal(record.reading[lang], 'https://hrkoyama.github.io'+equationReadingRoute('optimization',lang,`/numerical-methods-atlas/${lang}/read/bratu-multi-inverse/`));
   }
 });

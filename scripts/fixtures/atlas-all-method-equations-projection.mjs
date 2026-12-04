@@ -7,6 +7,12 @@ const raw=readFileSync(new URL('./atlas-all-method-equations-2026-12-05.json',im
 assert.equal(sha(raw),'e5e914b2313b1a003ed4d9ed4d65dbf9820e1166167321379a273c093ba3cb0d');
 const fixture=JSON.parse(raw),hash=x=>sha(JSON.stringify(x)),bytesHash=x=>sha(JSON.stringify(x,null,2)+'\n');
 const local=p=>String(p).replace(/^https:\/\/hrkoyama\.github\.io\//,'').replace(/^\//,'');
+export function equationReadingRoute(id,lang,historicalRoute){
+ const before=fixture.methods[id]?.before[lang]??fixture.all_routes[id]?.[lang];
+ assert.equal(before,historicalRoute,id+'/retain the exact preceding reading route');
+ const current=fixture.all_routes[id]?.[lang];
+ assert.ok(current,id+'/reviewed current equation-section route');return current;
+}
 export function projectAllMethodsMethod(row){
  const change=fixture.methods[row?.id];if(!change)return structuredClone(row);
  if(hash(row)===change.before_hash)return structuredClone(row);

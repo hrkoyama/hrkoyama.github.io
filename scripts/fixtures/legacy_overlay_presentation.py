@@ -38,6 +38,7 @@ def check_builder(module, source):
             path.parent.mkdir(parents=True, exist_ok=True)
             path.write_bytes((source/name).read_bytes())
         original = {name: (root/name).read_bytes() for name in names}
+        verified_json_bytes = {}
         def loader(actual_root, identifiers):
             assert Path(actual_root) == root
             assert identifiers == config['supplemental_examples']
@@ -50,8 +51,13 @@ def check_builder(module, source):
                     # The existing builder writes pretty JSON; the final
                     # pipeline later compacts it. Keep that I/O behavior and
                     # compare every typed value here, with no ignored fields.
-                    assert (json.dumps(json.loads(actual), sort_keys=True, allow_nan=False) ==
-                            json.dumps(json.loads(value), sort_keys=True, allow_nan=False)), 'Renderer changed JSON typed values: '+name
+                    # Repeated byte-identical encodings retain the same exact
+                    # typed values. Any changed byte re-enters the full check.
+                    pair = (value, actual)
+                    if verified_json_bytes.get(name) != pair:
+                        assert (json.dumps(json.loads(actual), sort_keys=True, allow_nan=False) ==
+                                json.dumps(json.loads(value), sort_keys=True, allow_nan=False)), 'Renderer changed JSON typed values: '+name
+                        verified_json_bytes[name] = pair
                 else:
                     assert actual == value, 'Renderer changed saved bytes: '+name
         with patch.object(module, 'load_supplemental_examples', side_effect=loader):

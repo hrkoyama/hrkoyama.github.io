@@ -2,6 +2,7 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
 import {projectReadingCatalog, projectReadingMethod} from './fixtures/atlas-reading-routes-projection.mjs';
+import {equationReadingRoute} from './fixtures/atlas-all-method-equations-projection.mjs';
 
 const root = new URL('../', import.meta.url);
 const text = path => fs.readFileSync(new URL(path, root), 'utf8');
@@ -31,7 +32,7 @@ test('DG, MUSCL and WENO explanation links reach their defining equations instea
   }
 });
 
-test('five misplaced method links reach their existing algorithm sections in both languages', () => {
+test('five corrected method links retain their example sections and reach reviewed equation sections in both languages', () => {
   const methods = json('numerical-methods-atlas/methods/index.json').methods;
   const targets = {
     pchip:['validation-approximation-controls','spline-shape-controls-algorithm'],
@@ -41,7 +42,7 @@ test('five misplaced method links reach their existing algorithm sections in bot
     rattle:['validation-geometric-controls','shake-rattle-pendulum-algorithm'],
   };
   for (const language of ['ja','en']) for (const [id,[chapter,anchor]] of Object.entries(targets)) {
-    const expected = `https://hrkoyama.github.io/numerical-methods-atlas/${language}/read/${chapter}/#${anchor}`;
+    const expected = 'https://hrkoyama.github.io'+equationReadingRoute(id,language,`/numerical-methods-atlas/${language}/read/${chapter}/#${anchor}`);
     assert.equal(methods.find(m => m.id === id).reading[language], expected);
     assert.ok(text(`numerical-methods-atlas/${language}/read/${chapter}/index.html`).includes(`id="${anchor}"`));
   }
