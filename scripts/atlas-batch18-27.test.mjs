@@ -46,6 +46,17 @@ test('the ten-item addition preserves 2755 baseline payload files, one audited i
  // Only these two presentation wrappers can gain the reviewed common-footer link.
  // The dated report scientific payload/body and every other original byte stay fixed.
  const historicalPayloadSha=p=>{
+  if(p==='.github/workflows/rkdg-agent-kit-linux.yml'){
+   // The user-authorized CI selector is independent of the frozen scientific job.
+   // Reconstruct every original workflow byte; keep the historical hash itself.
+   const raw=bytes(p).toString('utf8');
+   const start=raw.indexOf('\n  classify-changes:'),end=raw.indexOf('\n  downloaded-kit:');
+   assert.ok(start>0&&end>start);
+   const original=(raw.slice(0,start)+raw.slice(end))
+    .replace('\n    needs: classify-changes','')
+    .replace("needs.classify-changes.outputs.run_full == 'true' && ",'');
+   return createHash('sha256').update(original).digest('hex');
+  }
   const presentationHashes=new Map([[incomingAudit.path,incomingAudit.incoming_sha256],['numerical-methods-atlas/agent-kits/rkdg2d/results/2026-11-23-v1/index.html','f5a20e8c0fe182063c39ca8aad7d78f41e647782b88fe360449e4791c5e8ca03']]);
   if(!presentationHashes.has(p))return sha(p);
   const raw=bytes(p).toString('utf8');

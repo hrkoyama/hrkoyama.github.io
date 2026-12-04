@@ -315,6 +315,15 @@ class AuxiliaryScopeTests(unittest.TestCase):
             self.snapshot.rows=[change(path)]
             self.assertEqual(self.choose()['mode'],'not-required')
 
+    def test_rkdg_selector_reconstructs_every_frozen_workflow_byte(self):
+        raw=(Path(__file__).resolve().parents[1]/'.github/workflows/rkdg-agent-kit-linux.yml').read_text()
+        def original(text):
+            start=text.index('\n  classify-changes:');end=text.index('\n  downloaded-kit:')
+            return (text[:start]+text[end:]).replace('\n    needs: classify-changes','').replace("needs.classify-changes.outputs.run_full == 'true' && ",'').encode()
+        expected='c9d58f78a9d3bdc483e9ce95cc30b1a9290350ca500f9744133395e93deca3f6'
+        self.assertEqual(hashlib.sha256(original(raw)).hexdigest(),expected)
+        self.assertNotEqual(hashlib.sha256(original(raw.replace('numpy==2.0.2','numpy==2.0.3'))).hexdigest(),expected)
+
     def test_auxiliary_cli_uses_push_policy(self):
         spec=importlib.util.spec_from_file_location('aux_scope_cli',Path(__file__).with_name('plan-atlas-depth-ci.py'))
         cli=importlib.util.module_from_spec(spec);spec.loader.exec_module(cli)
