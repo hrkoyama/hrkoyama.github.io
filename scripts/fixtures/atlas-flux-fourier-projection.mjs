@@ -1,3 +1,4 @@
+import {projectKrylovHlldCatalog,projectKrylovHlldMethod} from './atlas-krylov-hlld-projection.mjs';
 // Only the six reviewed reading links and two appended explanatory chapters.
 // Reconstruct the preceding complete catalog bytes; science goldens stay fixed.
 import {readFileSync} from 'node:fs';
@@ -12,6 +13,7 @@ const bytesHash = value => sha(JSON.stringify(value,null,2)+'\n');
 const local = path => String(path).replace(/^https:\/\/hrkoyama\.github\.io\//,'').replace(/^\//,'');
 
 export function projectFluxFourierMethod(row) {
+  row=projectKrylovHlldMethod(row);
   const change=fixture.methods[row?.id];
   if(!change)return structuredClone(row);
   if(hash(row)===change.before_hash)return structuredClone(row);
@@ -22,6 +24,7 @@ export function projectFluxFourierMethod(row) {
 }
 
 export function projectFluxFourierCatalog(path,value) {
+  value=projectKrylovHlldCatalog(path,value);
   path=local(path);
   const expected=fixture.catalogs[path];if(!expected)return value;
   if(bytesHash(value)===expected.before_sha256)return structuredClone(value);

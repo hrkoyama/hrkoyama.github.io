@@ -1,0 +1,139 @@
+{
+  "schema_version": 1,
+  "checked_on": "2026-12-05",
+  "catalogs": {
+    "catalog/atlas-methods.json": {
+      "before_sha256": "f3ce4cfd4f2272686bfc68a8108c4ef7a01f3c74997bf961ae47a9d5ce8803f3",
+      "after_sha256": "5fccfecb7495e9782f234ad42a661d232ae3192d397fa205497593da8a373751"
+    },
+    "catalog/atlas-detailed-reading.json": {
+      "before_sha256": "acf00914e7481177c6f0a7f5d895a1cea8073b24673bb057202f8de192c1996a",
+      "after_sha256": "d91f743e92f7d97759ee925341bff885e7d73bb36a64fb8d86da82b2ea0241be"
+    },
+    "catalog/atlas-reading-index.json": {
+      "before_sha256": "7f7b2b7733d14ab888fdc669cfdc4d88cfb2bb29ebc77c633fa3440466a0e41e",
+      "after_sha256": "d1d48d5f83c7dce3787cd9a3a6ce21f14f020e03d61c2ae463476ad1ae03c96d"
+    }
+  },
+  "methods": {
+    "cg": {
+      "before": {
+        "ja": "/numerical-methods-atlas/ja/read/elliptic/",
+        "en": "/numerical-methods-atlas/en/read/elliptic/"
+      },
+      "after": {
+        "ja": "/numerical-methods-atlas/ja/read/krylov-methods/#cg",
+        "en": "/numerical-methods-atlas/en/read/krylov-methods/#cg"
+      },
+      "before_hash": "73ff1563388b0037a25da7aa380424cf43251e12b7105604e2dffe6e3f1467ff",
+      "after_hash": "8033bfce4e66bdf57acc3d43ac221a05fb12e088b3faa8e2bdfaea068b3b4c7e"
+    },
+    "gmres": {
+      "before": {
+        "ja": "/numerical-methods-atlas/ja/read/sparse-nonlinear/",
+        "en": "/numerical-methods-atlas/en/read/sparse-nonlinear/"
+      },
+      "after": {
+        "ja": "/numerical-methods-atlas/ja/read/krylov-methods/#gmres",
+        "en": "/numerical-methods-atlas/en/read/krylov-methods/#gmres"
+      },
+      "before_hash": "75d9ef37281dad928d36aee397f5cbf631d99c73f42773ddc9dc1c2aa02dc6d7",
+      "after_hash": "f7b140e98290a3e77f50b39138e839b3bd91b96de82d9aa8e0f7ad62cc133410"
+    },
+    "bicgstab": {
+      "before": {
+        "ja": "/numerical-methods-atlas/ja/read/sparse-nonlinear/",
+        "en": "/numerical-methods-atlas/en/read/sparse-nonlinear/"
+      },
+      "after": {
+        "ja": "/numerical-methods-atlas/ja/read/krylov-methods/#bicgstab",
+        "en": "/numerical-methods-atlas/en/read/krylov-methods/#bicgstab"
+      },
+      "before_hash": "2599706fc21192cb663b28a3090bf7a98300250298e33a0d92c198d82d5c407d",
+      "after_hash": "d5096f8ddda9c50665367f903e4a99ce3285dc64fa2c8c5919c9f7a4d244e352"
+    },
+    "hlld": {
+      "before": {
+        "ja": "/numerical-methods-atlas/ja/read/mhd/",
+        "en": "/numerical-methods-atlas/en/read/mhd/"
+      },
+      "after": {
+        "ja": "/numerical-methods-atlas/ja/read/hlld/#hlld",
+        "en": "/numerical-methods-atlas/en/read/hlld/#hlld"
+      },
+      "before_hash": "cfe2dcf6ef59a1631b06072bc1e6b35e15a831a69921a9ad3401f5711d31712c",
+      "after_hash": "a4163aa462f0ca791a73a3fdf3c52760990328679d202db2f5db62235bc979ef"
+    }
+  },
+  "added_chapters": [
+    "krylov-methods",
+    "hlld"
+  ],
+  "added_formulas": [
+    "kl-system",
+    "kl-space",
+    "kl-cg-energy",
+    "kl-cg-alpha",
+    "kl-cg-recurrence",
+    "kl-cg-orthogonality",
+    "kl-cg-bound",
+    "kl-pcg",
+    "kl-gmres-arnoldi",
+    "kl-gmres-relation",
+    "kl-gmres-minimum",
+    "kl-gmres-restart",
+    "kl-bicg-initial",
+    "kl-bicg-first",
+    "kl-bicg-second",
+    "kl-bicg-minimum",
+    "kl-rotation",
+    "kl-rotation-residual",
+    "kl-stop",
+    "kl-cg-stop",
+    "hd-conservation",
+    "hd-state",
+    "hd-physical-flux",
+    "hd-speeds",
+    "hd-fan",
+    "hd-jump",
+    "hd-contact",
+    "hd-pressure-density",
+    "hd-tangential-jump",
+    "hd-star",
+    "hd-star-energy",
+    "hd-alfven",
+    "hd-alfven-jump",
+    "hd-double-tangent",
+    "hd-double-energy",
+    "hd-star-states",
+    "hd-flux-build",
+    "hd-flux-select",
+    "hd-degenerate",
+    "hd-internal"
+  ],
+  "added_references": [
+    "kh-hestenes1952",
+    "kh-netlib-cg",
+    "kh-saad-schultz1986",
+    "kh-saad-lecture",
+    "kh-vorst1992",
+    "kh-netlib-bicgstab",
+    "kh-miyoshi2005",
+    "kh-cans-hlld"
+  ],
+  "contents_insertions": [
+    {
+      "group": "linear-approximation",
+      "chapter": "krylov-methods",
+      "position": 0
+    },
+    {
+      "group": "conservation-shocks",
+      "chapter": "hlld",
+      "position": 1
+    }
+  ],
+  "before_updated_on": "2026-12-04",
+  "before_chapters": 38,
+  "before_references": 94
+}
