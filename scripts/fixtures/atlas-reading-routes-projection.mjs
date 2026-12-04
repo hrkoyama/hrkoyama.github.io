@@ -6,6 +6,9 @@ const sha = bytes => createHash('sha256').update(bytes).digest('hex');
 const bytes = readFileSync(new URL('./atlas-reading-routes-2026-12-04.json', import.meta.url));
 assert.equal(sha(bytes), 'aef3a54fbeebfaf5894f0841f20a35510bd41c76617254cd5368cb2cd580275b');
 const frozen = JSON.parse(bytes);
+const chapterBytes = readFileSync(new URL('./atlas-conservation-chapter-2026-12-04.json', import.meta.url));
+assert.equal(sha(chapterBytes), 'de00267e1b058a57356ba84eaccca5c2d72a89994cd776f6dd2b34d52181e381');
+const chapter = JSON.parse(chapterBytes);
 const hash = value => sha(JSON.stringify(value));
 const local = path => String(path).replace(/^https:\/\/hrkoyama\.github\.io\//, '').replace(/^\//, '');
 
@@ -22,6 +25,22 @@ export function projectReadingMethod(row) {
 }
 
 export function projectReadingCatalog(path, value) {
+  if (local(path) === chapter.path) {
+    const raw = Buffer.from(JSON.stringify(value,null,2)+'\n');
+    if (sha(raw) === chapter.before_sha256) return structuredClone(value);
+    if (!value.chapters?.some(row => row.id === chapter.new_chapter)) return value;
+    assert.equal(sha(raw), chapter.after_sha256, 'complete exact conservation chapter addition');
+    const copy = structuredClone(value);
+    assert.equal(copy.chapters.length, chapter.before_chapters+1);
+    assert.equal(copy.chapters.at(-1).id, chapter.new_chapter);
+    copy.chapters.pop();
+    assert.equal(copy.references.length, chapter.before_references+4);
+    copy.references = copy.references.slice(0,chapter.before_references);
+    for (const key of chapter.added_formulas) delete copy.formulas[key];
+    copy.updated_on = chapter.before_updated_on;
+    assert.equal(sha(JSON.stringify(copy,null,2)+'\n'), chapter.before_sha256);
+    return copy;
+  }
   if (local(path) !== 'catalog/atlas-methods.json') return value;
   const raw = Buffer.from(JSON.stringify(value, null, 2)+'\n');
   if (sha(raw) === frozen.source_before_sha256) return structuredClone(value);
@@ -37,9 +56,9 @@ export function projectReadingCatalog(path, value) {
 }
 
 export function projectReadingSourceBytes(path, raw) {
-  if (local(path) !== 'catalog/atlas-methods.json') return raw;
+  if (![chapter.path,'catalog/atlas-methods.json'].includes(local(path))) return raw;
   const copy = projectReadingCatalog(path, JSON.parse(raw));
   const bytes = Buffer.from(JSON.stringify(copy,null,2)+'\n');
-  assert.equal(sha(bytes), frozen.source_before_sha256, 'original source bytes remain reproducible');
+  assert.equal(sha(bytes), local(path) === chapter.path ? chapter.before_sha256 : frozen.source_before_sha256, 'original source bytes remain reproducible');
   return bytes;
 }

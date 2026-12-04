@@ -1,0 +1,27 @@
+{
+  "path": "catalog/atlas-detailed-reading.json",
+  "before_sha256": "4007e15667be0a365768c9e6b178b15c98af79e6129bace990df563114c5b545",
+  "after_sha256": "2c8192eaade43f272e7abba93afbeee1a5c710857e3c7e0121cda41e4f137e63",
+  "before_updated_on": "2026-11-24",
+  "new_chapter": "dg-muscl-weno",
+  "before_chapters": 35,
+  "before_references": 86,
+  "added_formulas": [
+    "dmw-law",
+    "dmw-balance",
+    "dmw-flux",
+    "dmw-muscl",
+    "dmw-candidates",
+    "dmw-beta",
+    "dmw-weights",
+    "dmw-fd",
+    "dmw-auxiliary-flux",
+    "dmw-dg-space",
+    "dmw-dg-weak",
+    "dmw-dg-modes",
+    "dmw-dg-p1",
+    "dmw-linear-example",
+    "dmw-quadratic-example",
+    "dmw-rk"
+  ]
+}

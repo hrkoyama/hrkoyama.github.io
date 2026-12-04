@@ -57,3 +57,18 @@ test('dated reading-route inverse rejects unrelated science and unapproved expla
   row.reading.en += '#unreviewed';
   assert.throws(() => projectReadingMethod(row));
 });
+
+
+test('dated chapter inverse preserves all previous equations and rejects unknown content', () => {
+  const path = 'catalog/atlas-detailed-reading.json', source = json(path);
+  const old = projectReadingCatalog(path, source);
+  assert.equal(old.chapters.length,35);
+  assert.equal(old.formulas['dmw-law'],undefined);
+  assert.deepEqual(source.chapters.slice(0,35),old.chapters);
+  for (const [id,formula] of Object.entries(old.formulas)) assert.deepEqual(source.formulas[id],formula);
+  assert.deepEqual(source.references.slice(0,old.references.length),old.references);
+  const bad = structuredClone(source); bad.chapters[0].title.ja += ' changed';
+  assert.throws(() => projectReadingCatalog(path,bad));
+  const changed = structuredClone(source); changed.formulas['dmw-law'] += ' changed';
+  assert.throws(() => projectReadingCatalog(path,changed));
+});
