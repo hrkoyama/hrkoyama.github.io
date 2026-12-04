@@ -10,8 +10,8 @@ This measures temporal error of the adopted compositions at fixed space, includi
 
 Other names: Strang splitting, Strang splitting method, Strang分割法, ストラング分割, ストラング分割法, symmetric Strang splitting, Strang–Marchuk splitting, 2次作用素分割
 
-- Reading (ja): https://hrkoyama.github.io/numerical-methods-atlas/ja/read/operator-splitting/
-- Reading (en): https://hrkoyama.github.io/numerical-methods-atlas/en/read/operator-splitting/
+- Reading (ja): https://hrkoyama.github.io/numerical-methods-atlas/ja/read/operator-splitting/#strang
+- Reading (en): https://hrkoyama.github.io/numerical-methods-atlas/en/read/operator-splitting/#strang
 
 
 
@@ -153,7 +153,7 @@ w=u−1で未補正(Lw,w+1)、補正(Lw+1,w)に分割。実DirichletDST-I指数�
 
 資料ごとの役割と適用条件・照合方法を確認してください。
 
-- 解説: [手法の解説・条件](https://hrkoyama.github.io/numerical-methods-atlas/ja/read/operator-splitting/)
+- 解説: [手法の解説・条件](https://hrkoyama.github.io/numerical-methods-atlas/ja/read/operator-splitting/#strang)
 - 保存結果: [この配布版の保存結果](https://hrkoyama.github.io/code/validated-examples/2026-11-22/splitting/results/result.json)
 - 検証記録: [配布版の検証記録](https://hrkoyama.github.io/code/validated-examples/2026-11-22/splitting/verification.json)
 
@@ -363,7 +363,7 @@ This short small-amplitude study does not establish general pattern selection, m
 
 Check each resource’s role, applicable conditions and comparison procedure.
 
-- Explanation: [Method explanation and conditions](https://hrkoyama.github.io/numerical-methods-atlas/en/read/operator-splitting/)
+- Explanation: [Method explanation and conditions](https://hrkoyama.github.io/numerical-methods-atlas/en/read/operator-splitting/#strang)
 - Saved result: [Saved results from this edition](https://hrkoyama.github.io/code/validated-examples/2026-11-22/splitting/results/result.json)
 - Verification receipt: [Edition verification receipt](https://hrkoyama.github.io/code/validated-examples/2026-11-22/splitting/verification.json)
 

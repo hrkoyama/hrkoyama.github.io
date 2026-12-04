@@ -10,8 +10,8 @@ Actual Gaussian linear-specific-volume GSPH overlap with symmetric variable h, i
 
 Other names: GSPH法, Godunov SPH, Godunov smoothed particle hydrodynamics, ゴドノフSPH, Inutsuka GSPH, Inutuka GSPH, 犬塚のGSPH
 
-- Reading (ja): https://hrkoyama.github.io/numerical-methods-atlas/ja/read/gsph/
-- Reading (en): https://hrkoyama.github.io/numerical-methods-atlas/en/read/gsph/
+- Reading (ja): https://hrkoyama.github.io/numerical-methods-atlas/ja/read/coupled-field-steps/#gsph
+- Reading (en): https://hrkoyama.github.io/numerical-methods-atlas/en/read/coupled-field-steps/#gsph
 
 
 
@@ -103,7 +103,7 @@ GSPH、摂動した128粒子、t=0.2。初期カーネル再構成誤差は最�
 
 資料ごとの役割と適用条件・照合方法を確認してください。
 
-- 解説: [手法の解説・条件](https://hrkoyama.github.io/numerical-methods-atlas/ja/read/gsph/)
+- 解説: [手法の解説・条件](https://hrkoyama.github.io/numerical-methods-atlas/ja/read/coupled-field-steps/#gsph)
 - 保存結果: [この配布版の保存結果](https://hrkoyama.github.io/code/validated-examples/2026-11-25/continuum-particle-controls/results/result.json)
 - 検証記録: [配布版の検証記録](https://hrkoyama.github.io/code/validated-examples/2026-11-25/continuum-particle-controls/verification.json)
 
@@ -228,7 +228,7 @@ Bind the fixed-input formula, reference, figure and executable code. GSPH with 1
 
 Check each resource’s role, applicable conditions and comparison procedure.
 
-- Explanation: [Method explanation and conditions](https://hrkoyama.github.io/numerical-methods-atlas/en/read/gsph/)
+- Explanation: [Method explanation and conditions](https://hrkoyama.github.io/numerical-methods-atlas/en/read/coupled-field-steps/#gsph)
 - Saved result: [Saved results from this edition](https://hrkoyama.github.io/code/validated-examples/2026-11-25/continuum-particle-controls/results/result.json)
 - Verification receipt: [Edition verification receipt](https://hrkoyama.github.io/code/validated-examples/2026-11-25/continuum-particle-controls/verification.json)
 

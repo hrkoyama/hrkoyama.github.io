@@ -8,7 +8,6 @@ Resources explicitly registered to the methods, problems and executions of this 
 
 ## Methods
 
-- [Dogleg trust regions for fixed small systems](<https://hrkoyama.github.io/numerical-methods-atlas/methods/dogleg-trust-region/?lang=en>)
 - [Armijo-damped Newton](<https://hrkoyama.github.io/numerical-methods-atlas/methods/newton/?lang=en>)
 
   Separate the original residual from the scaled merit and retain Euclidean dogleg and trial ledgers.
@@ -16,6 +15,7 @@ Resources explicitly registered to the methods, problems and executions of this 
 
   Separate the original residual from the scaled merit and retain Euclidean dogleg and trial ledgers.
 - [Armijo-damped Newton](<https://hrkoyama.github.io/numerical-methods-atlas/methods/newton/?lang=en>)
+- [Dogleg trust regions for fixed small systems](<https://hrkoyama.github.io/numerical-methods-atlas/methods/dogleg-trust-region/?lang=en>)
 
 ## Equations
 
@@ -77,7 +77,3 @@ Resources explicitly registered to the methods, problems and executions of this 
   availability: run
 
   Compare Newton, Armijo and dogleg from identical fixed starts, distinguishing roots from stationary nonroots and budget exhaustion.
-- [Dogleg trust regions for fixed small systems — code and checks](<https://hrkoyama.github.io/numerical-methods-atlas/methods/dogleg-trust-region/?lang=en#method-execution-en>)
-  availability: source
-
-  Method-specific editions and related sources; fixed-input runs are listed separately.

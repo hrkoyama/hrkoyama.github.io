@@ -116,8 +116,8 @@ References:
   full-text (2026-11-22); Sections II–IV, Eqs. (2.1)–(2.5), (4.1)–(4.8), and Appendix A surface-term discussion; https://biomolmd.org/mw/images/e/e0/Spme.pdf
 
 
-- Reading (ja): https://hrkoyama.github.io/numerical-methods-atlas/ja/read/pme/
-- Reading (en): https://hrkoyama.github.io/numerical-methods-atlas/en/read/pme/
+- Reading (ja): https://hrkoyama.github.io/numerical-methods-atlas/ja/read/particle-field-steps/#pme
+- Reading (en): https://hrkoyama.github.io/numerical-methods-atlas/en/read/particle-field-steps/#pme
 
 
 
@@ -188,7 +188,7 @@ BスプラインSPMEを同じ独立theta参照へ照合し、格子・次数・�
 
 資料ごとの役割と適用条件・照合方法を確認してください。
 
-- 解説: [手法の解説・条件](https://hrkoyama.github.io/numerical-methods-atlas/ja/read/pme/)
+- 解説: [手法の解説・条件](https://hrkoyama.github.io/numerical-methods-atlas/ja/read/particle-field-steps/#pme)
 - 保存結果: [この配布版の保存結果](https://hrkoyama.github.io/code/validated-examples/2026-11-22/particles/results/result.json)
 - 検証記録: [配布版の検証記録](https://hrkoyama.github.io/code/validated-examples/2026-11-22/particles/verification.json)
 
@@ -294,7 +294,7 @@ No corresponding reference-library card is registered. The problem’s reference
 
 Check each resource’s role, applicable conditions and comparison procedure.
 
-- Explanation: [Method explanation and conditions](https://hrkoyama.github.io/numerical-methods-atlas/en/read/pme/)
+- Explanation: [Method explanation and conditions](https://hrkoyama.github.io/numerical-methods-atlas/en/read/particle-field-steps/#pme)
 - Saved result: [Saved results from this edition](https://hrkoyama.github.io/code/validated-examples/2026-11-22/particles/results/result.json)
 - Verification receipt: [Edition verification receipt](https://hrkoyama.github.io/code/validated-examples/2026-11-22/particles/verification.json)
 

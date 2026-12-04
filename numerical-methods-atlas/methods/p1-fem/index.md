@@ -106,8 +106,8 @@ References:
   full-text (2026-11-22); Section III, paragraph on linear functions on triangles, PDF p. 15 (reprint printed p. 2179); primary-paper reprint.; https://web.stanford.edu/class/cme324/classics/courant.pdf
 
 
-- Reading (ja): https://hrkoyama.github.io/numerical-methods-atlas/ja/read/fem/
-- Reading (en): https://hrkoyama.github.io/numerical-methods-atlas/en/read/fem/
+- Reading (ja): https://hrkoyama.github.io/numerical-methods-atlas/ja/read/spatial-assembly-steps/#p1-fem
+- Reading (en): https://hrkoyama.github.io/numerical-methods-atlas/en/read/spatial-assembly-steps/#p1-fem
 
 - Code: https://hrkoyama.github.io/code/numerical-methods-atlas/2026-11-21/numart/fem.py
 
@@ -199,7 +199,7 @@ Edition and terms: https://hrkoyama.github.io/numerical-methods-atlas/code-and-d
 
 資料ごとの役割と適用条件・照合方法を確認してください。
 
-- 解説: [手法の解説・条件](https://hrkoyama.github.io/numerical-methods-atlas/ja/read/fem/)
+- 解説: [手法の解説・条件](https://hrkoyama.github.io/numerical-methods-atlas/ja/read/spatial-assembly-steps/#p1-fem)
 
 
 #### コード・検証 (`method-execution-ja`)
@@ -335,7 +335,7 @@ No smooth-square L2 order is imposed on the singular field. Fixed a-priori gradi
 
 Check each resource’s role, applicable conditions and comparison procedure.
 
-- Explanation: [Method explanation and conditions](https://hrkoyama.github.io/numerical-methods-atlas/en/read/fem/)
+- Explanation: [Method explanation and conditions](https://hrkoyama.github.io/numerical-methods-atlas/en/read/spatial-assembly-steps/#p1-fem)
 
 
 #### Code and validation (`method-execution-en`)

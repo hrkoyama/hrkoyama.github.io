@@ -14,8 +14,8 @@ Comparison notes: Finite deterministic-start transients are not stationary. Inte
 
 有限時間の決定論的初期状態を定常分布とは呼びません。区間の保証は理想IID法則の参照に限り、PRNG・対数演算を含むソフトウェア全体の被覆率保証や単一軌跡の代表性を主張しません。
 
-- Reading (ja): https://hrkoyama.github.io/numerical-methods-atlas/ja/read/validation-biology-ode-controls/#immigration-death-ssa
-- Reading (en): https://hrkoyama.github.io/numerical-methods-atlas/en/read/validation-biology-ode-controls/#immigration-death-ssa
+- Reading (ja): https://hrkoyama.github.io/numerical-methods-atlas/ja/read/probability-learning-steps/#gillespie-ssa
+- Reading (en): https://hrkoyama.github.io/numerical-methods-atlas/en/read/probability-learning-steps/#gillespie-ssa
 
 
 
@@ -80,7 +80,7 @@ Gillespie direct SSAで、次の事象時刻を観測点の間で保持します
 
 資料ごとの役割と適用条件・照合方法を確認してください。
 
-- 解説: [手法の解説・条件](https://hrkoyama.github.io/numerical-methods-atlas/ja/read/validation-biology-ode-controls/#immigration-death-ssa)
+- 解説: [手法の解説・条件](https://hrkoyama.github.io/numerical-methods-atlas/ja/read/probability-learning-steps/#gillespie-ssa)
 - 保存結果: [この配布版の保存結果](https://hrkoyama.github.io/code/validated-examples/2026-11-25/biology-ode-controls/results/result.json)
 - 検証記録: [配布版の検証記録](https://hrkoyama.github.io/code/validated-examples/2026-11-25/biology-ode-controls/verification.json)
 
@@ -168,7 +168,7 @@ Finite deterministic-start transients are not stationary. Interval qualification
 
 Check each resource’s role, applicable conditions and comparison procedure.
 
-- Explanation: [Method explanation and conditions](https://hrkoyama.github.io/numerical-methods-atlas/en/read/validation-biology-ode-controls/#immigration-death-ssa)
+- Explanation: [Method explanation and conditions](https://hrkoyama.github.io/numerical-methods-atlas/en/read/probability-learning-steps/#gillespie-ssa)
 - Saved result: [Saved results from this edition](https://hrkoyama.github.io/code/validated-examples/2026-11-25/biology-ode-controls/results/result.json)
 - Verification receipt: [Edition verification receipt](https://hrkoyama.github.io/code/validated-examples/2026-11-25/biology-ode-controls/verification.json)
 

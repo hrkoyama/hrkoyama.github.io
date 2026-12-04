@@ -115,6 +115,9 @@
     <loc>https://hrkoyama.github.io/numerical-methods-atlas/en/read/amg/</loc>
   </url>
   <url>
+    <loc>https://hrkoyama.github.io/numerical-methods-atlas/en/read/approximation-quadrature-steps/</loc>
+  </url>
+  <url>
     <loc>https://hrkoyama.github.io/numerical-methods-atlas/en/read/automatic-differentiation/</loc>
   </url>
   <url>
@@ -145,7 +148,13 @@
     <loc>https://hrkoyama.github.io/numerical-methods-atlas/en/read/cip/</loc>
   </url>
   <url>
+    <loc>https://hrkoyama.github.io/numerical-methods-atlas/en/read/constrained-time-steps/</loc>
+  </url>
+  <url>
     <loc>https://hrkoyama.github.io/numerical-methods-atlas/en/read/coordinates-viscosity/</loc>
+  </url>
+  <url>
+    <loc>https://hrkoyama.github.io/numerical-methods-atlas/en/read/coupled-field-steps/</loc>
   </url>
   <url>
     <loc>https://hrkoyama.github.io/numerical-methods-atlas/en/read/dae/</loc>
@@ -161,6 +170,9 @@
   </url>
   <url>
     <loc>https://hrkoyama.github.io/numerical-methods-atlas/en/read/eigensolvers/</loc>
+  </url>
+  <url>
+    <loc>https://hrkoyama.github.io/numerical-methods-atlas/en/read/electronic-structure-steps/</loc>
   </url>
   <url>
     <loc>https://hrkoyama.github.io/numerical-methods-atlas/en/read/elliptic/</loc>
@@ -226,6 +238,9 @@
     <loc>https://hrkoyama.github.io/numerical-methods-atlas/en/read/limiters/</loc>
   </url>
   <url>
+    <loc>https://hrkoyama.github.io/numerical-methods-atlas/en/read/linear-algebra-steps/</loc>
+  </url>
+  <url>
     <loc>https://hrkoyama.github.io/numerical-methods-atlas/en/read/low-mach-preconditioning/</loc>
   </url>
   <url>
@@ -247,10 +262,16 @@
     <loc>https://hrkoyama.github.io/numerical-methods-atlas/en/read/nasa-2d/</loc>
   </url>
   <url>
+    <loc>https://hrkoyama.github.io/numerical-methods-atlas/en/read/nonlinear-equation-steps/</loc>
+  </url>
+  <url>
     <loc>https://hrkoyama.github.io/numerical-methods-atlas/en/read/operator-splitting/</loc>
   </url>
   <url>
     <loc>https://hrkoyama.github.io/numerical-methods-atlas/en/read/optimization/</loc>
+  </url>
+  <url>
+    <loc>https://hrkoyama.github.io/numerical-methods-atlas/en/read/particle-field-steps/</loc>
   </url>
   <url>
     <loc>https://hrkoyama.github.io/numerical-methods-atlas/en/read/particle-gravity/</loc>
@@ -274,6 +295,9 @@
     <loc>https://hrkoyama.github.io/numerical-methods-atlas/en/read/pme/</loc>
   </url>
   <url>
+    <loc>https://hrkoyama.github.io/numerical-methods-atlas/en/read/probability-learning-steps/</loc>
+  </url>
+  <url>
     <loc>https://hrkoyama.github.io/numerical-methods-atlas/en/read/qr-svd/</loc>
   </url>
   <url>
@@ -287,6 +311,9 @@
   </url>
   <url>
     <loc>https://hrkoyama.github.io/numerical-methods-atlas/en/read/radiation-transport/</loc>
+  </url>
+  <url>
+    <loc>https://hrkoyama.github.io/numerical-methods-atlas/en/read/reconstruction-flux-steps/</loc>
   </url>
   <url>
     <loc>https://hrkoyama.github.io/numerical-methods-atlas/en/read/reconstruction/</loc>
@@ -334,6 +361,12 @@
     <loc>https://hrkoyama.github.io/numerical-methods-atlas/en/read/sparse-nonlinear/</loc>
   </url>
   <url>
+    <loc>https://hrkoyama.github.io/numerical-methods-atlas/en/read/spatial-assembly-steps/</loc>
+  </url>
+  <url>
+    <loc>https://hrkoyama.github.io/numerical-methods-atlas/en/read/spatial-differences/</loc>
+  </url>
+  <url>
     <loc>https://hrkoyama.github.io/numerical-methods-atlas/en/read/spectral-element/</loc>
   </url>
   <url>
@@ -346,7 +379,13 @@
     <loc>https://hrkoyama.github.io/numerical-methods-atlas/en/read/stability/</loc>
   </url>
   <url>
+    <loc>https://hrkoyama.github.io/numerical-methods-atlas/en/read/stationary-linear/</loc>
+  </url>
+  <url>
     <loc>https://hrkoyama.github.io/numerical-methods-atlas/en/read/steady-runge-kutta/</loc>
+  </url>
+  <url>
+    <loc>https://hrkoyama.github.io/numerical-methods-atlas/en/read/stiff-adaptive-steps/</loc>
   </url>
   <url>
     <loc>https://hrkoyama.github.io/numerical-methods-atlas/en/read/stiff-integration/</loc>
@@ -358,10 +397,16 @@
     <loc>https://hrkoyama.github.io/numerical-methods-atlas/en/read/textbooks/</loc>
   </url>
   <url>
+    <loc>https://hrkoyama.github.io/numerical-methods-atlas/en/read/thermostat-equations/</loc>
+  </url>
+  <url>
     <loc>https://hrkoyama.github.io/numerical-methods-atlas/en/read/thermostats/</loc>
   </url>
   <url>
     <loc>https://hrkoyama.github.io/numerical-methods-atlas/en/read/time-integration/</loc>
+  </url>
+  <url>
+    <loc>https://hrkoyama.github.io/numerical-methods-atlas/en/read/time-step-updates/</loc>
   </url>
   <url>
     <loc>https://hrkoyama.github.io/numerical-methods-atlas/en/read/validation-adjoint/</loc>
@@ -610,6 +655,9 @@
     <loc>https://hrkoyama.github.io/numerical-methods-atlas/ja/read/amg/</loc>
   </url>
   <url>
+    <loc>https://hrkoyama.github.io/numerical-methods-atlas/ja/read/approximation-quadrature-steps/</loc>
+  </url>
+  <url>
     <loc>https://hrkoyama.github.io/numerical-methods-atlas/ja/read/automatic-differentiation/</loc>
   </url>
   <url>
@@ -640,7 +688,13 @@
     <loc>https://hrkoyama.github.io/numerical-methods-atlas/ja/read/cip/</loc>
   </url>
   <url>
+    <loc>https://hrkoyama.github.io/numerical-methods-atlas/ja/read/constrained-time-steps/</loc>
+  </url>
+  <url>
     <loc>https://hrkoyama.github.io/numerical-methods-atlas/ja/read/coordinates-viscosity/</loc>
+  </url>
+  <url>
+    <loc>https://hrkoyama.github.io/numerical-methods-atlas/ja/read/coupled-field-steps/</loc>
   </url>
   <url>
     <loc>https://hrkoyama.github.io/numerical-methods-atlas/ja/read/dae/</loc>
@@ -656,6 +710,9 @@
   </url>
   <url>
     <loc>https://hrkoyama.github.io/numerical-methods-atlas/ja/read/eigensolvers/</loc>
+  </url>
+  <url>
+    <loc>https://hrkoyama.github.io/numerical-methods-atlas/ja/read/electronic-structure-steps/</loc>
   </url>
   <url>
     <loc>https://hrkoyama.github.io/numerical-methods-atlas/ja/read/elliptic/</loc>
@@ -721,6 +778,9 @@
     <loc>https://hrkoyama.github.io/numerical-methods-atlas/ja/read/limiters/</loc>
   </url>
   <url>
+    <loc>https://hrkoyama.github.io/numerical-methods-atlas/ja/read/linear-algebra-steps/</loc>
+  </url>
+  <url>
     <loc>https://hrkoyama.github.io/numerical-methods-atlas/ja/read/low-mach-preconditioning/</loc>
   </url>
   <url>
@@ -742,10 +802,16 @@
     <loc>https://hrkoyama.github.io/numerical-methods-atlas/ja/read/nasa-2d/</loc>
   </url>
   <url>
+    <loc>https://hrkoyama.github.io/numerical-methods-atlas/ja/read/nonlinear-equation-steps/</loc>
+  </url>
+  <url>
     <loc>https://hrkoyama.github.io/numerical-methods-atlas/ja/read/operator-splitting/</loc>
   </url>
   <url>
     <loc>https://hrkoyama.github.io/numerical-methods-atlas/ja/read/optimization/</loc>
+  </url>
+  <url>
+    <loc>https://hrkoyama.github.io/numerical-methods-atlas/ja/read/particle-field-steps/</loc>
   </url>
   <url>
     <loc>https://hrkoyama.github.io/numerical-methods-atlas/ja/read/particle-gravity/</loc>
@@ -769,6 +835,9 @@
     <loc>https://hrkoyama.github.io/numerical-methods-atlas/ja/read/pme/</loc>
   </url>
   <url>
+    <loc>https://hrkoyama.github.io/numerical-methods-atlas/ja/read/probability-learning-steps/</loc>
+  </url>
+  <url>
     <loc>https://hrkoyama.github.io/numerical-methods-atlas/ja/read/qr-svd/</loc>
   </url>
   <url>
@@ -782,6 +851,9 @@
   </url>
   <url>
     <loc>https://hrkoyama.github.io/numerical-methods-atlas/ja/read/radiation-transport/</loc>
+  </url>
+  <url>
+    <loc>https://hrkoyama.github.io/numerical-methods-atlas/ja/read/reconstruction-flux-steps/</loc>
   </url>
   <url>
     <loc>https://hrkoyama.github.io/numerical-methods-atlas/ja/read/reconstruction/</loc>
@@ -829,6 +901,12 @@
     <loc>https://hrkoyama.github.io/numerical-methods-atlas/ja/read/sparse-nonlinear/</loc>
   </url>
   <url>
+    <loc>https://hrkoyama.github.io/numerical-methods-atlas/ja/read/spatial-assembly-steps/</loc>
+  </url>
+  <url>
+    <loc>https://hrkoyama.github.io/numerical-methods-atlas/ja/read/spatial-differences/</loc>
+  </url>
+  <url>
     <loc>https://hrkoyama.github.io/numerical-methods-atlas/ja/read/spectral-element/</loc>
   </url>
   <url>
@@ -841,7 +919,13 @@
     <loc>https://hrkoyama.github.io/numerical-methods-atlas/ja/read/stability/</loc>
   </url>
   <url>
+    <loc>https://hrkoyama.github.io/numerical-methods-atlas/ja/read/stationary-linear/</loc>
+  </url>
+  <url>
     <loc>https://hrkoyama.github.io/numerical-methods-atlas/ja/read/steady-runge-kutta/</loc>
+  </url>
+  <url>
+    <loc>https://hrkoyama.github.io/numerical-methods-atlas/ja/read/stiff-adaptive-steps/</loc>
   </url>
   <url>
     <loc>https://hrkoyama.github.io/numerical-methods-atlas/ja/read/stiff-integration/</loc>
@@ -853,10 +937,16 @@
     <loc>https://hrkoyama.github.io/numerical-methods-atlas/ja/read/textbooks/</loc>
   </url>
   <url>
+    <loc>https://hrkoyama.github.io/numerical-methods-atlas/ja/read/thermostat-equations/</loc>
+  </url>
+  <url>
     <loc>https://hrkoyama.github.io/numerical-methods-atlas/ja/read/thermostats/</loc>
   </url>
   <url>
     <loc>https://hrkoyama.github.io/numerical-methods-atlas/ja/read/time-integration/</loc>
+  </url>
+  <url>
+    <loc>https://hrkoyama.github.io/numerical-methods-atlas/ja/read/time-step-updates/</loc>
   </url>
   <url>
     <loc>https://hrkoyama.github.io/numerical-methods-atlas/ja/read/validation-adjoint/</loc>

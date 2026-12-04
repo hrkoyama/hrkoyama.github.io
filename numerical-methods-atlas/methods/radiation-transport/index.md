@@ -10,8 +10,8 @@ Discrete-ordinate radiation transport through an absorbing slab: Multiple scatte
 
 Other names: 放射輸送法, radiative transfer, radiation transport, 放射モーメント法, 輻射輸送法, 輻射モーメント法, 放射輸送・モーメント法, グレー近似, 灰色近似, grey approximation, gray approximation, 輻射拡散近似, 放射拡散近似, radiation diffusion approximation
 
-- Reading (ja): https://hrkoyama.github.io/numerical-methods-atlas/ja/read/radiation-transport/
-- Reading (en): https://hrkoyama.github.io/numerical-methods-atlas/en/read/radiation-transport/
+- Reading (ja): https://hrkoyama.github.io/numerical-methods-atlas/ja/read/coupled-field-steps/#radiation-transport
+- Reading (en): https://hrkoyama.github.io/numerical-methods-atlas/en/read/coupled-field-steps/#radiation-transport
 
 
 
@@ -204,7 +204,7 @@ Edition and terms: https://hrkoyama.github.io/numerical-methods-atlas/code-and-d
 
 資料ごとの役割と適用条件・照合方法を確認してください。
 
-- 解説: [手法の解説・条件](https://hrkoyama.github.io/numerical-methods-atlas/ja/read/radiation-transport/)
+- 解説: [手法の解説・条件](https://hrkoyama.github.io/numerical-methods-atlas/ja/read/coupled-field-steps/#radiation-transport)
 - 保存結果: [この配布版の保存結果](https://hrkoyama.github.io/code/validated-examples/2026-11-22/particles/results/result.json)
 - 検証記録: [配布版の検証記録](https://hrkoyama.github.io/code/validated-examples/2026-11-22/particles/verification.json)
 
@@ -489,7 +489,7 @@ Six aligned directions do not demonstrate general angular convergence. The M1 op
 
 Check each resource’s role, applicable conditions and comparison procedure.
 
-- Explanation: [Method explanation and conditions](https://hrkoyama.github.io/numerical-methods-atlas/en/read/radiation-transport/)
+- Explanation: [Method explanation and conditions](https://hrkoyama.github.io/numerical-methods-atlas/en/read/coupled-field-steps/#radiation-transport)
 - Saved result: [Saved results from this edition](https://hrkoyama.github.io/code/validated-examples/2026-11-22/particles/results/result.json)
 - Verification receipt: [Edition verification receipt](https://hrkoyama.github.io/code/validated-examples/2026-11-22/particles/verification.json)
 

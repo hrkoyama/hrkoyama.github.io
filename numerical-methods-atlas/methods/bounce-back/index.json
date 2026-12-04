@@ -16,8 +16,8 @@
   "status": "educational-example",
   "origin": "existing-coverage-catalog",
   "reading": {
-    "ja": "https://hrkoyama.github.io/numerical-methods-atlas/ja/read/lattice-boltzmann/",
-    "en": "https://hrkoyama.github.io/numerical-methods-atlas/en/read/lattice-boltzmann/"
+    "ja": "https://hrkoyama.github.io/numerical-methods-atlas/ja/read/coupled-field-steps/#bounce-back",
+    "en": "https://hrkoyama.github.io/numerical-methods-atlas/en/read/coupled-field-steps/#bounce-back"
   },
   "code_modules": [
     "lattice_boltzmann"

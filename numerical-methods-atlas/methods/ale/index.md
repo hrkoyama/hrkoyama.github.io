@@ -10,8 +10,8 @@ See the chapter and implementation for equations, boundaries and checked scope. 
 
 Other names: ALE法, 任意ラグランジュ・オイラー法, 任意ラグランジュオイラー法, Arbitrary Lagrangian Eulerian, arbitrary Lagrangian Eulerian method
 
-- Reading (ja): https://hrkoyama.github.io/numerical-methods-atlas/ja/read/ale/
-- Reading (en): https://hrkoyama.github.io/numerical-methods-atlas/en/read/ale/
+- Reading (ja): https://hrkoyama.github.io/numerical-methods-atlas/ja/read/ale/#the-flux-is-relative-to-the-moving-face
+- Reading (en): https://hrkoyama.github.io/numerical-methods-atlas/en/read/ale/#the-flux-is-relative-to-the-moving-face
 
 - Code: https://hrkoyama.github.io/code/numerical-methods-atlas/2026-11-21/numart/geometry.py
 
@@ -100,7 +100,7 @@ Tan–Lv–Zhu (2023) Example 8 の e0=10^-4 を明示した有限圧力版。�
 
 資料ごとの役割と適用条件・照合方法を確認してください。
 
-- 解説: [手法の解説・条件](https://hrkoyama.github.io/numerical-methods-atlas/ja/read/ale/)
+- 解説: [手法の解説・条件](https://hrkoyama.github.io/numerical-methods-atlas/ja/read/ale/#the-flux-is-relative-to-the-moving-face)
 
 
 #### コード・検証 (`method-execution-ja`)
@@ -222,7 +222,7 @@ Bind the fixed-input formula, reference, figure and executable code. Tan–Lv–
 
 Check each resource’s role, applicable conditions and comparison procedure.
 
-- Explanation: [Method explanation and conditions](https://hrkoyama.github.io/numerical-methods-atlas/en/read/ale/)
+- Explanation: [Method explanation and conditions](https://hrkoyama.github.io/numerical-methods-atlas/en/read/ale/#the-flux-is-relative-to-the-moving-face)
 
 
 #### Code and validation (`method-execution-en`)

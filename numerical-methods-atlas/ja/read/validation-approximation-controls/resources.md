@@ -8,7 +8,6 @@ https://hrkoyama.github.io/numerical-methods-atlas/ja/read/validation-approximat
 
 ## 手法
 
-- [PCHIP単調3次Hermite補間](<https://hrkoyama.github.io/numerical-methods-atlas/methods/pchip/?lang=ja>)
 - [Chebyshev近似](<https://hrkoyama.github.io/numerical-methods-atlas/methods/chebyshev/?lang=ja>)
 
   第2重心公式と全係数Clenshaw漸化式を自作。丸め済み節点上の閉形式重みと有限Chebyshev変換をそのまま保存します。
@@ -23,6 +22,7 @@ https://hrkoyama.github.io/numerical-methods-atlas/ja/read/validation-approximat
   和差フィルタ・間引き・逆ピラミッドを自作。閾値なし・hard・softの3条件を同じ解析係数から再構成します。
 - [Chebyshev近似](<https://hrkoyama.github.io/numerical-methods-atlas/methods/chebyshev/?lang=ja>)
 - [スプライン補間](<https://hrkoyama.github.io/numerical-methods-atlas/methods/splines/?lang=ja>)
+- [PCHIP単調3次Hermite補間](<https://hrkoyama.github.io/numerical-methods-atlas/methods/pchip/?lang=ja>)
 - [ウェーブレット](<https://hrkoyama.github.io/numerical-methods-atlas/methods/wavelets/?lang=ja>)
 
 ## 方程式
@@ -153,19 +153,15 @@ https://hrkoyama.github.io/numerical-methods-atlas/ja/read/validation-approximat
 
 ## コード・検証
 
-- [自然・端点微分指定スプラインとPCHIP](<https://hrkoyama.github.io/numerical-methods-atlas/validation/spline-shape-controls/?lang=ja>)
-  availability: run
-
-  平坦部を持つ単調データ・3次式・直線の固定3組で、C2連続性と形状保存を比較します。
 - [節点・表現・丸めを分けるRunge補間](<https://hrkoyama.github.io/numerical-methods-atlas/validation/runge-barycentric-clenshaw/?lang=ja>)
   availability: run
 
   Runge関数と絶対値関数を等間隔・Lobatto型の固定節点で補間し、Clenshaw評価と比較します。
+- [自然・端点微分指定スプラインとPCHIP](<https://hrkoyama.github.io/numerical-methods-atlas/validation/spline-shape-controls/?lang=ja>)
+  availability: run
+
+  平坦部を持つ単調データ・3次式・直線の固定3組で、C2連続性と形状保存を比較します。
 - [Haar多重解像度の境界・シフト・閾値](<https://hrkoyama.github.io/numerical-methods-atlas/validation/haar-mallat-boundary-threshold/?lang=ja>)
   availability: run
 
   長さ17・32の小信号に3段Haar分解を適用。1標本シフトと奇数長の境界処理を分けて比較します。
-- [PCHIP単調3次Hermite補間：コード・検証](<https://hrkoyama.github.io/numerical-methods-atlas/methods/pchip/?lang=ja#method-execution-ja>)
-  availability: source
-
-  手法固有の配布版と関連ソースを案内します。固定入力例は別の項目で区別します。

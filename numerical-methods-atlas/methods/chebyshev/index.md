@@ -10,8 +10,8 @@ A sampled maximum error is not a proof of a continuous uniform norm. Closed weig
 
 Other names: チェビシェフ近似, チェビシェフ多項式, Chebyshev polynomials, Chebyshev approximation
 
-- Reading (ja): https://hrkoyama.github.io/numerical-methods-atlas/ja/read/chebyshev/
-- Reading (en): https://hrkoyama.github.io/numerical-methods-atlas/en/read/chebyshev/
+- Reading (ja): https://hrkoyama.github.io/numerical-methods-atlas/ja/read/approximation-quadrature-steps/#chebyshev
+- Reading (en): https://hrkoyama.github.io/numerical-methods-atlas/en/read/approximation-quadrature-steps/#chebyshev
 
 
 
@@ -78,7 +78,7 @@ Runge関数と絶対値関数を等間隔・Lobatto型の固定節点で補間�
 
 資料ごとの役割と適用条件・照合方法を確認してください。
 
-- 解説: [手法の解説・条件](https://hrkoyama.github.io/numerical-methods-atlas/ja/read/chebyshev/)
+- 解説: [手法の解説・条件](https://hrkoyama.github.io/numerical-methods-atlas/ja/read/approximation-quadrature-steps/#chebyshev)
 - 保存結果: [この配布版の保存結果](https://hrkoyama.github.io/code/validated-examples/2026-11-25/approximation-controls/results/result.json)
 - 検証記録: [配布版の検証記録](https://hrkoyama.github.io/code/validated-examples/2026-11-25/approximation-controls/verification.json)
 
@@ -170,7 +170,7 @@ A sampled maximum error is not a proof of a continuous uniform norm. Closed weig
 
 Check each resource’s role, applicable conditions and comparison procedure.
 
-- Explanation: [Method explanation and conditions](https://hrkoyama.github.io/numerical-methods-atlas/en/read/chebyshev/)
+- Explanation: [Method explanation and conditions](https://hrkoyama.github.io/numerical-methods-atlas/en/read/approximation-quadrature-steps/#chebyshev)
 - Saved result: [Saved results from this edition](https://hrkoyama.github.io/code/validated-examples/2026-11-25/approximation-controls/results/result.json)
 - Verification receipt: [Edition verification receipt](https://hrkoyama.github.io/code/validated-examples/2026-11-25/approximation-controls/verification.json)
 

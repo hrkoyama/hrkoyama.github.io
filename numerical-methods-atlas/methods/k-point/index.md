@@ -14,8 +14,8 @@ Comparison notes: Distinguish metallic occupation/smearing dependence, finite-te
 
 金属の占有とsmearing幅の依存、有限温度の自由エネルギーと零温度エネルギーを区別します。Γ点だけで十分かは系とセルに依存します。
 
-- Reading (ja): https://hrkoyama.github.io/numerical-methods-atlas/ja/read/quantum-chemistry/#k-point
-- Reading (en): https://hrkoyama.github.io/numerical-methods-atlas/en/read/quantum-chemistry/#k-point
+- Reading (ja): https://hrkoyama.github.io/numerical-methods-atlas/ja/read/periodic-dft/#kpoint-quadrature
+- Reading (en): https://hrkoyama.github.io/numerical-methods-atlas/en/read/periodic-dft/#kpoint-quadrature
 
 
 
@@ -141,7 +141,7 @@ Edition and terms: https://hrkoyama.github.io/numerical-methods-atlas/code-and-d
 
 資料ごとの役割と適用条件・照合方法を確認してください。
 
-- 解説: [手法の解説・条件](https://hrkoyama.github.io/numerical-methods-atlas/ja/read/quantum-chemistry/#k-point)
+- 解説: [手法の解説・条件](https://hrkoyama.github.io/numerical-methods-atlas/ja/read/periodic-dft/#kpoint-quadrature)
 - 独立参照: [独立参照の保存データ](https://hrkoyama.github.io/code/periodic-dft/2026-11-22/reference-dftk.json)
 - 保存結果: [この配布版の保存結果](https://hrkoyama.github.io/code/periodic-dft/2026-11-22/results/result.json)
 - 検証記録: [配布版の検証記録](https://hrkoyama.github.io/code/periodic-dft/2026-11-22/verification.json)
@@ -256,7 +256,7 @@ Audit of stored6force components, energy differences and Gaussian/PW comparisons
 
 Check each resource’s role, applicable conditions and comparison procedure.
 
-- Explanation: [Method explanation and conditions](https://hrkoyama.github.io/numerical-methods-atlas/en/read/quantum-chemistry/#k-point)
+- Explanation: [Method explanation and conditions](https://hrkoyama.github.io/numerical-methods-atlas/en/read/periodic-dft/#kpoint-quadrature)
 - Independent reference: [Saved independent-reference data](https://hrkoyama.github.io/code/periodic-dft/2026-11-22/reference-dftk.json)
 - Saved result: [Saved results from this edition](https://hrkoyama.github.io/code/periodic-dft/2026-11-22/results/result.json)
 - Verification receipt: [Edition verification receipt](https://hrkoyama.github.io/code/periodic-dft/2026-11-22/verification.json)

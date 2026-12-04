@@ -108,8 +108,8 @@ References:
   abstract-and-metadata (2026-11-22); Abstract on printed p. 333 available in indexed primary-paper text; full PDF fetched but no readable body extracted. Author bibliography separately checked.; https://web.stanford.edu/class/cme324/classics/brandt.pdf
 
 
-- Reading (ja): https://hrkoyama.github.io/numerical-methods-atlas/ja/read/elliptic/
-- Reading (en): https://hrkoyama.github.io/numerical-methods-atlas/en/read/elliptic/
+- Reading (ja): https://hrkoyama.github.io/numerical-methods-atlas/ja/read/stationary-linear/#multigrid
+- Reading (en): https://hrkoyama.github.io/numerical-methods-atlas/en/read/stationary-linear/#multigrid
 
 - Code: https://hrkoyama.github.io/code/numerical-methods-atlas/2026-11-21/numart/linear.py
 - Code: https://hrkoyama.github.io/code/numerical-methods-atlas/2026-11-21/numart/multigrid.py
@@ -267,7 +267,7 @@ Edition and terms: https://hrkoyama.github.io/numerical-methods-atlas/code-and-d
 
 資料ごとの役割と適用条件・照合方法を確認してください。
 
-- 解説: [手法の解説・条件](https://hrkoyama.github.io/numerical-methods-atlas/ja/read/elliptic/)
+- 解説: [手法の解説・条件](https://hrkoyama.github.io/numerical-methods-atlas/ja/read/stationary-linear/#multigrid)
 
 
 #### コード・検証 (`method-execution-ja`)
@@ -469,7 +469,7 @@ One angle/anisotropy only. Scalar TPFA is not extended to rotated tensors; arbit
 
 Check each resource’s role, applicable conditions and comparison procedure.
 
-- Explanation: [Method explanation and conditions](https://hrkoyama.github.io/numerical-methods-atlas/en/read/elliptic/)
+- Explanation: [Method explanation and conditions](https://hrkoyama.github.io/numerical-methods-atlas/en/read/stationary-linear/#multigrid)
 
 
 #### Code and validation (`method-execution-en`)

@@ -8,7 +8,6 @@ https://hrkoyama.github.io/numerical-methods-atlas/ja/read/validation-mesh-bound
 
 ## 手法
 
-- [Q1有限要素法（スカラー拡散・曲線座標ベクトルBVP）](<https://hrkoyama.github.io/numerical-methods-atlas/methods/q1-fem/?lang=ja>)
 - [連続P1 Galerkin有限要素法](<https://hrkoyama.github.io/numerical-methods-atlas/methods/p1-fem/?lang=ja>)
 
   面積と物理勾配からP1剛性を組み、境界を消去して疎直接法で解きます。隅要素は原点をDuffy写像の頂点に移し、Gauss48/96を比較。
@@ -25,6 +24,7 @@ https://hrkoyama.github.io/numerical-methods-atlas/ja/read/validation-mesh-bound
 
   半セル距離を用いてRobin境界値を消去し、外向きgradientの面積積分を離散式と同じ重みで評価。
 - [連続P1 Galerkin有限要素法](<https://hrkoyama.github.io/numerical-methods-atlas/methods/p1-fem/?lang=ja>)
+- [Q1有限要素法（スカラー拡散・曲線座標ベクトルBVP）](<https://hrkoyama.github.io/numerical-methods-atlas/methods/q1-fem/?lang=ja>)
 - [空間中心差分](<https://hrkoyama.github.io/numerical-methods-atlas/methods/centered-difference/?lang=ja>)
 - [共役勾配法](<https://hrkoyama.github.io/numerical-methods-atlas/methods/cg/?lang=ja>)
 
@@ -189,18 +189,14 @@ https://hrkoyama.github.io/numerical-methods-atlas/ja/read/validation-mesh-bound
 
 ## コード・検証
 
-- [環状領域の可変粘性・真2DベクトルMMS](<https://hrkoyama.github.io/numerical-methods-atlas/validation/annular-viscous-mms/?lang=ja>)
-  availability: run
-
-  軸を除く円環で可変粘性の応力発散方程式を実際に解き、速度・歪み・境界tractionと仕事を照合します。
-- [回転異方性拡散：完全テンソルQ1とMG・AMG](<https://hrkoyama.github.io/numerical-methods-atlas/validation/rotated-anisotropic-diffusion/?lang=ja>)
-  availability: run
-
-  非零Kxyを保つQ1弱形式で、解析解への収束と同じ行列のMG・AMG収束を比較します。
 - [L字領域P1特異解：graded格子と歪みの分離](<https://hrkoyama.github.io/numerical-methods-atlas/validation/lshape-fem/?lang=ja>)
   availability: run
 
   再入隅の調和特異解を真の2D P1で解き、同じ未知数の一様/graded格子と、独立した滑らかな正方形の歪みを比較します。
+- [環状領域の可変粘性・真2DベクトルMMS](<https://hrkoyama.github.io/numerical-methods-atlas/validation/annular-viscous-mms/?lang=ja>)
+  availability: run
+
+  軸を除く円環で可変粘性の応力発散方程式を実際に解き、速度・歪み・境界tractionと仕事を照合します。
 - [純Neumannの互換条件と平均値ゲージ](<https://hrkoyama.github.io/numerical-methods-atlas/validation/poisson-neumann/?lang=ja>)
   availability: run
 
@@ -209,7 +205,3 @@ https://hrkoyama.github.io/numerical-methods-atlas/ja/read/validation-mesh-bound
   availability: run
 
   2D PoissonのNeumann/Robin面を実際に組み、連続製造解と境界fluxを照合します。
-- [Q1有限要素法（スカラー拡散・曲線座標ベクトルBVP）：コード・検証](<https://hrkoyama.github.io/numerical-methods-atlas/methods/q1-fem/?lang=ja#method-execution-ja>)
-  availability: source
-
-  手法固有の配布版と関連ソースを案内します。固定入力例は別の項目で区別します。

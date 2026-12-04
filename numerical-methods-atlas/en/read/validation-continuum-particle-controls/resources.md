@@ -8,7 +8,6 @@ Resources explicitly registered to the methods, problems and executions of this 
 
 ## Methods
 
-- [Semi-Lagrangian transport: a limited prescribed sphere rotation](<https://hrkoyama.github.io/numerical-methods-atlas/methods/semi-lagrangian/?lang=en>)
 - [ALE uniform-state / geometric-conservation model](<https://hrkoyama.github.io/numerical-methods-atlas/methods/ale/?lang=en>)
 
   Tan–Lv–Zhu (2023) Example 8 variant with e0=1e-4 and finite initial pressure. Prescribed affine ALE, 2D Euler and Rusanov; not their material Lagrangian mesh, WENO/remap scheme or a full reproduction of the unread 1985 report.
@@ -32,6 +31,7 @@ Resources explicitly registered to the methods, problems and executions of this 
   GSPH with 128 jittered particles at t=0.2. The initial kernel reconstruction error reaches 0.011834, exceeding the acoustic amplitude 0.001 and remaining visible in the left density profile; the right panel shows that initial error. Acceptance concerns the fundamental Fourier mode phase/amplitude and other fixed conservation controls, not pointwise high accuracy or general superiority.
 - [ALE uniform-state / geometric-conservation model](<https://hrkoyama.github.io/numerical-methods-atlas/methods/ale/?lang=en>)
 - [Rusanov / local Lax–Friedrichs flux](<https://hrkoyama.github.io/numerical-methods-atlas/methods/rusanov/?lang=en>)
+- [Semi-Lagrangian transport: a limited prescribed sphere rotation](<https://hrkoyama.github.io/numerical-methods-atlas/methods/semi-lagrangian/?lang=en>)
 - [Centered spatial difference](<https://hrkoyama.github.io/numerical-methods-atlas/methods/centered-difference/?lang=en>)
 - [Classical RK4](<https://hrkoyama.github.io/numerical-methods-atlas/methods/rk4/?lang=en>)
 - [Godunov SPH / GSPH](<https://hrkoyama.github.io/numerical-methods-atlas/methods/gsph/?lang=en>)
@@ -244,14 +244,14 @@ Resources explicitly registered to the methods, problems and executions of this 
 
 ## Code and validation
 
-- [Williamson-type spherical rotation: tilted axes and pole crossing](<https://hrkoyama.github.io/numerical-methods-atlas/validation/williamson-sphere-transport/?lang=en>)
-  availability: run
-
-  Limitedprescribedscalartransport, radius1/3 nondimensionalvariant; not nonlinearSWE or exact1992fullpaperreproduction. Nair1999 selectedformulascrosscheck; bilinear method isAtlasoriginal.
 - [Saltzman-type skew-grid piston: 2D Euler and ALE](<https://hrkoyama.github.io/numerical-methods-atlas/validation/saltzman-ale-piston/?lang=en>)
   availability: run
 
   Tan–Lv–Zhu2023 Example8 e0=1e-4 initialvariant. PrescribedaffineALEmesh, not theirWENO/materialLagrangian/remap scheme. Finitepressure RH cellaverages.
+- [Williamson-type spherical rotation: tilted axes and pole crossing](<https://hrkoyama.github.io/numerical-methods-atlas/validation/williamson-sphere-transport/?lang=en>)
+  availability: run
+
+  Limitedprescribedscalartransport, radius1/3 nondimensionalvariant; not nonlinearSWE or exact1992fullpaperreproduction. Nair1999 selectedformulascrosscheck; bilinear method isAtlasoriginal.
 - [Time evolution of axisymmetric spherical shallow-water balance](<https://hrkoyama.github.io/numerical-methods-atlas/validation/sphere-zonal-balance/?lang=en>)
   availability: run
 
@@ -264,7 +264,3 @@ Resources explicitly registered to the methods, problems and executions of this 
   availability: run
 
   ActualInutsuka-linear-overlap variablehGSPH approximation withfirstorderpair states, comparedwithdistinctstandardSPHcontrol. Periodictwointerfaces; centralwindowbeforeouterwaves. Not cubic/MUSCLpaperreproduction or plainSPH-pressure-star surrogate.
-- [Semi-Lagrangian transport: a limited prescribed sphere rotation — code and checks](<https://hrkoyama.github.io/numerical-methods-atlas/methods/semi-lagrangian/?lang=en#method-execution-en>)
-  availability: source
-
-  Method-specific editions and related sources; fixed-input runs are listed separately.

@@ -14,8 +14,8 @@ Comparison notes: Bare ground-state KS eigenvalue differences are not TDDFT exci
 
 基底状態のKS固有値差だけをTDDFTの励起エネルギーと呼びません。二重励起・長距離電荷移動等は選んだ近似の限界を確認します。
 
-- Reading (ja): https://hrkoyama.github.io/numerical-methods-atlas/ja/read/quantum-chemistry/#tddft
-- Reading (en): https://hrkoyama.github.io/numerical-methods-atlas/en/read/quantum-chemistry/#tddft
+- Reading (ja): https://hrkoyama.github.io/numerical-methods-atlas/ja/read/electronic-structure-steps/#tddft
+- Reading (en): https://hrkoyama.github.io/numerical-methods-atlas/en/read/electronic-structure-steps/#tddft
 
 
 
@@ -47,7 +47,7 @@ Edition and terms: https://hrkoyama.github.io/numerical-methods-atlas/code-and-d
 
 資料ごとの役割と適用条件・照合方法を確認してください。
 
-- 解説: [手法の解説・条件](https://hrkoyama.github.io/numerical-methods-atlas/ja/read/quantum-chemistry/#tddft)
+- 解説: [手法の解説・条件](https://hrkoyama.github.io/numerical-methods-atlas/ja/read/electronic-structure-steps/#tddft)
 
 
 #### コード・検証 (`method-execution-ja`)
@@ -78,7 +78,7 @@ No reference context is registered for this method’s problem figures.
 
 Check each resource’s role, applicable conditions and comparison procedure.
 
-- Explanation: [Method explanation and conditions](https://hrkoyama.github.io/numerical-methods-atlas/en/read/quantum-chemistry/#tddft)
+- Explanation: [Method explanation and conditions](https://hrkoyama.github.io/numerical-methods-atlas/en/read/electronic-structure-steps/#tddft)
 
 
 #### Code and validation (`method-execution-en`)

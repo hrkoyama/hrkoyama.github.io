@@ -10,8 +10,8 @@ See the chapter and implementation for equations, boundaries and checked scope. 
 
 Other names: ホイン法, SSPRK22, SSPRK2, SSP RK2, explicit trapezoidal method, 陽的台形則
 
-- Reading (ja): https://hrkoyama.github.io/numerical-methods-atlas/ja/read/time-integration/
-- Reading (en): https://hrkoyama.github.io/numerical-methods-atlas/en/read/time-integration/
+- Reading (ja): https://hrkoyama.github.io/numerical-methods-atlas/ja/read/runge-kutta/#rk2-is-a-family
+- Reading (en): https://hrkoyama.github.io/numerical-methods-atlas/en/read/runge-kutta/#rk2-is-a-family
 
 - Code: https://hrkoyama.github.io/code/numerical-methods-atlas/2026-11-21/numart/time_integration.py
 - Code: https://hrkoyama.github.io/code/numerical-methods-atlas/2026-11-21/numart/runge_kutta.py
@@ -494,7 +494,7 @@ Thomの壁渦度局所打切りは一次で、壁剪断の二次精度は主張�
 
 資料ごとの役割と適用条件・照合方法を確認してください。
 
-- 解説: [手法の解説・条件](https://hrkoyama.github.io/numerical-methods-atlas/ja/read/time-integration/)
+- 解説: [手法の解説・条件](https://hrkoyama.github.io/numerical-methods-atlas/ja/read/runge-kutta/#rk2-is-a-family)
 
 
 #### コード・検証 (`method-execution-ja`)
@@ -1166,7 +1166,7 @@ Six aligned directions do not demonstrate general angular convergence. The M1 op
 
 Check each resource’s role, applicable conditions and comparison procedure.
 
-- Explanation: [Method explanation and conditions](https://hrkoyama.github.io/numerical-methods-atlas/en/read/time-integration/)
+- Explanation: [Method explanation and conditions](https://hrkoyama.github.io/numerical-methods-atlas/en/read/runge-kutta/#rk2-is-a-family)
 
 
 #### Code and validation (`method-execution-en`)

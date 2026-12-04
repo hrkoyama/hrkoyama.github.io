@@ -9,7 +9,6 @@ https://hrkoyama.github.io/numerical-methods-atlas/ja/read/advanced/
 ## 手法
 
 - [二重時間積分](<https://hrkoyama.github.io/numerical-methods-atlas/methods/dual-time/?lang=ja>)
-- [スカラー残差分配法](<https://hrkoyama.github.io/numerical-methods-atlas/methods/residual-distribution/?lang=ja>)
 
 ## 方程式
 
@@ -26,10 +25,6 @@ https://hrkoyama.github.io/numerical-methods-atlas/ja/read/advanced/
 ## コード・検証
 
 - [二重時間積分：コード・検証](<https://hrkoyama.github.io/numerical-methods-atlas/methods/dual-time/?lang=ja#method-execution-ja>)
-  availability: source
-
-  手法固有の配布版と関連ソースを案内します。固定入力例は別の項目で区別します。
-- [スカラー残差分配法：コード・検証](<https://hrkoyama.github.io/numerical-methods-atlas/methods/residual-distribution/?lang=ja#method-execution-ja>)
   availability: source
 
   手法固有の配布版と関連ソースを案内します。固定入力例は別の項目で区別します。

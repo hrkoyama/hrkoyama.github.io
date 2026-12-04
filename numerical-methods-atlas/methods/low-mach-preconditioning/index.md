@@ -10,8 +10,8 @@ A scoped numerical-dissipation implementation. Steady acceleration, dual time st
 
 Other names: low Mach preconditioning, 低マッハ数前処理, 低Mach数前処理, PDE preconditioning
 
-- Reading (ja): https://hrkoyama.github.io/numerical-methods-atlas/ja/read/low-mach-preconditioning/
-- Reading (en): https://hrkoyama.github.io/numerical-methods-atlas/en/read/low-mach-preconditioning/
+- Reading (ja): https://hrkoyama.github.io/numerical-methods-atlas/ja/read/low-mach-preconditioning/#weiss-smith-example
+- Reading (en): https://hrkoyama.github.io/numerical-methods-atlas/en/read/low-mach-preconditioning/#weiss-smith-example
 
 
 
@@ -80,7 +80,7 @@ Edition and terms: https://hrkoyama.github.io/numerical-methods-atlas/code-and-d
 
 資料ごとの役割と適用条件・照合方法を確認してください。
 
-- 解説: [手法の解説・条件](https://hrkoyama.github.io/numerical-methods-atlas/ja/read/low-mach-preconditioning/)
+- 解説: [手法の解説・条件](https://hrkoyama.github.io/numerical-methods-atlas/ja/read/low-mach-preconditioning/#weiss-smith-example)
 - 保存結果: [この配布版の保存結果](https://hrkoyama.github.io/code/validated-examples/2026-11-23/low-mach/results/result.json)
 - 検証記録: [配布版の検証記録](https://hrkoyama.github.io/code/validated-examples/2026-11-23/low-mach/verification.json)
 
@@ -168,7 +168,7 @@ Analytic field for the same translating isentropic-vortex family. Pressure and v
 
 Check each resource’s role, applicable conditions and comparison procedure.
 
-- Explanation: [Method explanation and conditions](https://hrkoyama.github.io/numerical-methods-atlas/en/read/low-mach-preconditioning/)
+- Explanation: [Method explanation and conditions](https://hrkoyama.github.io/numerical-methods-atlas/en/read/low-mach-preconditioning/#weiss-smith-example)
 - Saved result: [Saved results from this edition](https://hrkoyama.github.io/code/validated-examples/2026-11-23/low-mach/results/result.json)
 - Verification receipt: [Edition verification receipt](https://hrkoyama.github.io/code/validated-examples/2026-11-23/low-mach/verification.json)
 

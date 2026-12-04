@@ -8,8 +8,6 @@ Resources explicitly registered to the methods, problems and executions of this 
 
 ## Methods
 
-- [Tanh–sinh double-exponential quadrature](<https://hrkoyama.github.io/numerical-methods-atlas/methods/tanh-sinh/?lang=en>)
-- [Smolyak sparse-grid quadrature](<https://hrkoyama.github.io/numerical-methods-atlas/methods/smolyak-sparse-grid/?lang=en>)
 - [Gaussian and adaptive quadrature](<https://hrkoyama.github.io/numerical-methods-atlas/methods/quadrature/?lang=en>)
 
   Explicit domain/weight dispatch retains active full_output prefixes. The existing Simpson function is unchanged.
@@ -30,6 +28,8 @@ Resources explicitly registered to the methods, problems and executions of this 
   Canonical dyadic angle keys own shared nodes; signed weights and call ledgers are retained.
 - [Gaussian and adaptive quadrature](<https://hrkoyama.github.io/numerical-methods-atlas/methods/quadrature/?lang=en>)
 - [Gauss–Kronrod G7/K15](<https://hrkoyama.github.io/numerical-methods-atlas/methods/gauss-kronrod/?lang=en>)
+- [Tanh–sinh double-exponential quadrature](<https://hrkoyama.github.io/numerical-methods-atlas/methods/tanh-sinh/?lang=en>)
+- [Smolyak sparse-grid quadrature](<https://hrkoyama.github.io/numerical-methods-atlas/methods/smolyak-sparse-grid/?lang=en>)
 
 ## Equations
 
@@ -153,6 +153,10 @@ Resources explicitly registered to the methods, problems and executions of this 
 
 ## Code and validation
 
+- [QUADPACK dispatch and finite Simpson companions](<https://hrkoyama.github.io/numerical-methods-atlas/validation/quadpack-domain-selection/?lang=en>)
+  availability: run
+
+  Fifteen specialized quadratures and fifteen Simpson companions use fixed inputs.
 - [G7/K15 and finite-interval tanh-sinh](<https://hrkoyama.github.io/numerical-methods-atlas/validation/gk15-double-exponential/?lang=en>)
   availability: run
 
@@ -161,15 +165,3 @@ Resources explicitly registered to the methods, problems and executions of this 
   availability: run
 
   Forty-two fixed cubatures compare a smooth product and an interaction product.
-- [QUADPACK dispatch and finite Simpson companions](<https://hrkoyama.github.io/numerical-methods-atlas/validation/quadpack-domain-selection/?lang=en>)
-  availability: run
-
-  Fifteen specialized quadratures and fifteen Simpson companions use fixed inputs.
-- [Tanh–sinh double-exponential quadrature — code and checks](<https://hrkoyama.github.io/numerical-methods-atlas/methods/tanh-sinh/?lang=en#method-execution-en>)
-  availability: source
-
-  Method-specific editions and related sources; fixed-input runs are listed separately.
-- [Smolyak sparse-grid quadrature — code and checks](<https://hrkoyama.github.io/numerical-methods-atlas/methods/smolyak-sparse-grid/?lang=en#method-execution-en>)
-  availability: source
-
-  Method-specific editions and related sources; fixed-input runs are listed separately.

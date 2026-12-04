@@ -9,8 +9,6 @@ https://hrkoyama.github.io/numerical-methods-atlas/ja/read/validation-bratu-cont
 ## 手法
 
 - [重み付き擬似弧長継続](<https://hrkoyama.github.io/numerical-methods-atlas/methods/pseudo-arclength-continuation/?lang=ja>)
-- [Jacobian不要Newton–Krylov](<https://hrkoyama.github.io/numerical-methods-atlas/methods/jacobian-free-newton-krylov/?lang=ja>)
-- [重み付き擬似弧長継続](<https://hrkoyama.github.io/numerical-methods-atlas/methods/pseudo-arclength-continuation/?lang=ja>)
 
   hΣdu²+dλ²の重み付き単位接線、予測点と接線超平面によるNewton補正。別の拡大系でfoldと正規化null vectorを解きます。このcaseは疎Jacobianを明示的に組み立てます。
 - [Armijo減衰Newton法](<https://hrkoyama.github.io/numerical-methods-atlas/methods/newton/?lang=ja>)
@@ -34,8 +32,10 @@ https://hrkoyama.github.io/numerical-methods-atlas/ja/read/validation-bratu-cont
 - [空間中心差分](<https://hrkoyama.github.io/numerical-methods-atlas/methods/centered-difference/?lang=ja>)
 
   解析Jv、残差2評価の中央差分、または方向1本のforward ADを使います。PoissonのThomas右前処理、2回の再直交化とGivensによるGMRES。η0=.3、その後η=clamp(.9(Fk/Fk−1)^1.5,.001,.5)。これはEW Choice 2型の明示的な変形で、原著のsafeguard全体やPETSc既定値ではありません。
+- [重み付き擬似弧長継続](<https://hrkoyama.github.io/numerical-methods-atlas/methods/pseudo-arclength-continuation/?lang=ja>)
 - [Armijo減衰Newton法](<https://hrkoyama.github.io/numerical-methods-atlas/methods/newton/?lang=ja>)
 - [空間中心差分](<https://hrkoyama.github.io/numerical-methods-atlas/methods/centered-difference/?lang=ja>)
+- [Jacobian不要Newton–Krylov](<https://hrkoyama.github.io/numerical-methods-atlas/methods/jacobian-free-newton-krylov/?lang=ja>)
 - [再始動GMRES](<https://hrkoyama.github.io/numerical-methods-atlas/methods/gmres/?lang=ja>)
 - [Thomas法／三重対角消去](<https://hrkoyama.github.io/numerical-methods-atlas/methods/thomas/?lang=ja>)
 - [自動微分](<https://hrkoyama.github.io/numerical-methods-atlas/methods/automatic-differentiation/?lang=ja>)
@@ -134,11 +134,3 @@ https://hrkoyama.github.io/numerical-methods-atlas/ja/read/validation-bratu-cont
   availability: run
 
   非線形Jacobianを組み立てずにBratuの上下枝を3種類のJvで解き、forcingと実際の残差・評価回数を保存します。
-- [重み付き擬似弧長継続：コード・検証](<https://hrkoyama.github.io/numerical-methods-atlas/methods/pseudo-arclength-continuation/?lang=ja#method-execution-ja>)
-  availability: source
-
-  手法固有の配布版と関連ソースを案内します。固定入力例は別の項目で区別します。
-- [Jacobian不要Newton–Krylov：コード・検証](<https://hrkoyama.github.io/numerical-methods-atlas/methods/jacobian-free-newton-krylov/?lang=ja#method-execution-ja>)
-  availability: source
-
-  手法固有の配布版と関連ソースを案内します。固定入力例は別の項目で区別します。

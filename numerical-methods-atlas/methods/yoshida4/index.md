@@ -10,8 +10,8 @@ See the chapter and implementation for equations, boundaries and checked scope. 
 
 Other names: Yoshida4, Yoshida fourth order, 吉田法, 吉田4次法
 
-- Reading (ja): https://hrkoyama.github.io/numerical-methods-atlas/ja/read/symplectic/
-- Reading (en): https://hrkoyama.github.io/numerical-methods-atlas/en/read/symplectic/
+- Reading (ja): https://hrkoyama.github.io/numerical-methods-atlas/ja/read/symplectic/#fourth-order-by-composition
+- Reading (en): https://hrkoyama.github.io/numerical-methods-atlas/en/read/symplectic/#fourth-order-by-composition
 
 - Code: https://hrkoyama.github.io/code/numerical-methods-atlas/2026-11-21/numart/hamiltonian.py
 
@@ -54,7 +54,7 @@ Edition and terms: https://hrkoyama.github.io/numerical-methods-atlas/code-and-d
 
 資料ごとの役割と適用条件・照合方法を確認してください。
 
-- 解説: [手法の解説・条件](https://hrkoyama.github.io/numerical-methods-atlas/ja/read/symplectic/)
+- 解説: [手法の解説・条件](https://hrkoyama.github.io/numerical-methods-atlas/ja/read/symplectic/#fourth-order-by-composition)
 
 
 #### コード・検証 (`method-execution-ja`)
@@ -117,7 +117,7 @@ No corresponding reference-library card is registered. The problem’s reference
 
 Check each resource’s role, applicable conditions and comparison procedure.
 
-- Explanation: [Method explanation and conditions](https://hrkoyama.github.io/numerical-methods-atlas/en/read/symplectic/)
+- Explanation: [Method explanation and conditions](https://hrkoyama.github.io/numerical-methods-atlas/en/read/symplectic/#fourth-order-by-composition)
 
 
 #### Code and validation (`method-execution-en`)

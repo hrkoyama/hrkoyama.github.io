@@ -10,8 +10,8 @@ See the chapter and implementation for equations, boundaries and checked scope. 
 
 Other names: Newton Krylov, Newton-Krylov法, ニュートン・クリロフ法, Newton Krylov method
 
-- Reading (ja): https://hrkoyama.github.io/numerical-methods-atlas/ja/read/sparse-nonlinear/
-- Reading (en): https://hrkoyama.github.io/numerical-methods-atlas/en/read/sparse-nonlinear/
+- Reading (ja): https://hrkoyama.github.io/numerical-methods-atlas/ja/read/nonlinear-equation-steps/#newton-krylov
+- Reading (en): https://hrkoyama.github.io/numerical-methods-atlas/en/read/nonlinear-equation-steps/#newton-krylov
 
 - Code: https://hrkoyama.github.io/code/numerical-methods-atlas/2026-11-21/numart/krylov.py
 
@@ -42,7 +42,7 @@ Edition and terms: https://hrkoyama.github.io/numerical-methods-atlas/code-and-d
 
 資料ごとの役割と適用条件・照合方法を確認してください。
 
-- 解説: [手法の解説・条件](https://hrkoyama.github.io/numerical-methods-atlas/ja/read/sparse-nonlinear/)
+- 解説: [手法の解説・条件](https://hrkoyama.github.io/numerical-methods-atlas/ja/read/nonlinear-equation-steps/#newton-krylov)
 
 
 #### コード・検証 (`method-execution-ja`)
@@ -93,7 +93,7 @@ No reference context is registered for this method’s problem figures.
 
 Check each resource’s role, applicable conditions and comparison procedure.
 
-- Explanation: [Method explanation and conditions](https://hrkoyama.github.io/numerical-methods-atlas/en/read/sparse-nonlinear/)
+- Explanation: [Method explanation and conditions](https://hrkoyama.github.io/numerical-methods-atlas/en/read/nonlinear-equation-steps/#newton-krylov)
 
 
 #### Code and validation (`method-execution-en`)

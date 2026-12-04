@@ -10,8 +10,8 @@ An authored finite-interval adaptive worklist uses QUADPACK-origin coefficients.
 
 Other names: Gauss–Kronrod G7/K15
 
-- Reading (ja): https://hrkoyama.github.io/numerical-methods-atlas/ja/read/quadrature/
-- Reading (en): https://hrkoyama.github.io/numerical-methods-atlas/en/read/quadrature/
+- Reading (ja): https://hrkoyama.github.io/numerical-methods-atlas/ja/read/approximation-quadrature-steps/#gauss-kronrod
+- Reading (en): https://hrkoyama.github.io/numerical-methods-atlas/en/read/approximation-quadrature-steps/#gauss-kronrod
 
 
 
@@ -75,7 +75,7 @@ Edition and terms: https://hrkoyama.github.io/numerical-methods-atlas/code-and-d
 
 資料ごとの役割と適用条件・照合方法を確認してください。
 
-- 解説: [手法の解説・条件](https://hrkoyama.github.io/numerical-methods-atlas/ja/read/quadrature/)
+- 解説: [手法の解説・条件](https://hrkoyama.github.io/numerical-methods-atlas/ja/read/approximation-quadrature-steps/#gauss-kronrod)
 - 保存結果: [この配布版の保存結果](https://hrkoyama.github.io/code/validated-examples/2026-11-25/quadrature-controls/results/result.json)
 - 検証記録: [配布版の検証記録](https://hrkoyama.github.io/code/validated-examples/2026-11-25/quadrature-controls/verification.json)
 
@@ -171,7 +171,7 @@ Half-line exp-sinh and whole-line sinh-sinh are unimplemented; no omitted infini
 
 Check each resource’s role, applicable conditions and comparison procedure.
 
-- Explanation: [Method explanation and conditions](https://hrkoyama.github.io/numerical-methods-atlas/en/read/quadrature/)
+- Explanation: [Method explanation and conditions](https://hrkoyama.github.io/numerical-methods-atlas/en/read/approximation-quadrature-steps/#gauss-kronrod)
 - Saved result: [Saved results from this edition](https://hrkoyama.github.io/code/validated-examples/2026-11-25/quadrature-controls/results/result.json)
 - Verification receipt: [Edition verification receipt](https://hrkoyama.github.io/code/validated-examples/2026-11-25/quadrature-controls/verification.json)
 

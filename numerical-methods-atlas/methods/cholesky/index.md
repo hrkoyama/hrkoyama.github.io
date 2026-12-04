@@ -10,8 +10,8 @@ No indefinite or complex systems, pivoted Cholesky, or arbitrary extreme-scaling
 
 Other names: コレスキー分解, 平方根法
 
-- Reading (ja): https://hrkoyama.github.io/numerical-methods-atlas/ja/read/validation-linear-algebra-spectral/
-- Reading (en): https://hrkoyama.github.io/numerical-methods-atlas/en/read/validation-linear-algebra-spectral/
+- Reading (ja): https://hrkoyama.github.io/numerical-methods-atlas/ja/read/linear-algebra-steps/#cholesky
+- Reading (en): https://hrkoyama.github.io/numerical-methods-atlas/en/read/linear-algebra-steps/#cholesky
 
 
 
@@ -73,7 +73,7 @@ Edition and terms: https://hrkoyama.github.io/numerical-methods-atlas/code-and-d
 
 資料ごとの役割と適用条件・照合方法を確認してください。
 
-- 解説: [手法の解説・条件](https://hrkoyama.github.io/numerical-methods-atlas/ja/read/validation-linear-algebra-spectral/)
+- 解説: [手法の解説・条件](https://hrkoyama.github.io/numerical-methods-atlas/ja/read/linear-algebra-steps/#cholesky)
 - 保存結果: [この配布版の保存結果](https://hrkoyama.github.io/code/validated-examples/2026-11-24-r3/linear-algebra-spectral/results/result.json)
 - 検証記録: [配布版の検証記録](https://hrkoyama.github.io/code/validated-examples/2026-11-24-r3/linear-algebra-spectral/verification.json)
 
@@ -161,7 +161,7 @@ Small fixed examples only; convergence of mixed-precision refinement is not guar
 
 Check each resource’s role, applicable conditions and comparison procedure.
 
-- Explanation: [Method explanation and conditions](https://hrkoyama.github.io/numerical-methods-atlas/en/read/validation-linear-algebra-spectral/)
+- Explanation: [Method explanation and conditions](https://hrkoyama.github.io/numerical-methods-atlas/en/read/linear-algebra-steps/#cholesky)
 - Saved result: [Saved results from this edition](https://hrkoyama.github.io/code/validated-examples/2026-11-24-r3/linear-algebra-spectral/results/result.json)
 - Verification receipt: [Edition verification receipt](https://hrkoyama.github.io/code/validated-examples/2026-11-24-r3/linear-algebra-spectral/verification.json)
 

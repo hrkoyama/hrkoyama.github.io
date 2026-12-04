@@ -10,8 +10,8 @@ See the chapter and implementation for equations, boundaries and checked scope. 
 
 Other names: AUSM法, AUSM流束, advection upstream splitting method
 
-- Reading (ja): https://hrkoyama.github.io/numerical-methods-atlas/ja/read/shock-expansion/
-- Reading (en): https://hrkoyama.github.io/numerical-methods-atlas/en/read/shock-expansion/
+- Reading (ja): https://hrkoyama.github.io/numerical-methods-atlas/ja/read/reconstruction-flux-steps/#ausm
+- Reading (en): https://hrkoyama.github.io/numerical-methods-atlas/en/read/reconstruction-flux-steps/#ausm
 
 - Code: https://hrkoyama.github.io/code/numerical-methods-atlas/2026-11-21/numart/ppm_traced.py
 - Code: https://hrkoyama.github.io/code/numerical-methods-atlas/2026-11-21/numart/ausm_plus.py
@@ -89,7 +89,7 @@ Edition and terms: https://hrkoyama.github.io/numerical-methods-atlas/code-and-d
 
 資料ごとの役割と適用条件・照合方法を確認してください。
 
-- 解説: [手法の解説・条件](https://hrkoyama.github.io/numerical-methods-atlas/ja/read/shock-expansion/)
+- 解説: [手法の解説・条件](https://hrkoyama.github.io/numerical-methods-atlas/ja/read/reconstruction-flux-steps/#ausm)
 
 
 #### コード・検証 (`method-execution-ja`)
@@ -184,7 +184,7 @@ No corresponding reference-library card is registered. The problem’s reference
 
 Check each resource’s role, applicable conditions and comparison procedure.
 
-- Explanation: [Method explanation and conditions](https://hrkoyama.github.io/numerical-methods-atlas/en/read/shock-expansion/)
+- Explanation: [Method explanation and conditions](https://hrkoyama.github.io/numerical-methods-atlas/en/read/reconstruction-flux-steps/#ausm)
 
 
 #### Code and validation (`method-execution-en`)

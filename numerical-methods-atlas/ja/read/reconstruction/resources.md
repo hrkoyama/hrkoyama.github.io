@@ -8,7 +8,6 @@ https://hrkoyama.github.io/numerical-methods-atlas/ja/read/reconstruction/
 
 ## 手法
 
-- [Eulerの特性変数再構成](<https://hrkoyama.github.io/numerical-methods-atlas/methods/characteristic-reconstruction/?lang=ja>)
 - [有限差分WENO5-Z](<https://hrkoyama.github.io/numerical-methods-atlas/methods/weno-z/?lang=ja>)
 
   この問題に明示的に結び付けられた補助実行例と、存在する場合は共通実行例の手法です。別問題の配布物を借用していません。
@@ -105,10 +104,6 @@ https://hrkoyama.github.io/numerical-methods-atlas/ja/read/reconstruction/
   availability: run
 
   衝撃波と密度正弦波の相互作用を、同じPython実装の細格子ではなく、別に実行したAthena++の参照と照合します。
-- [Eulerの特性変数再構成：コード・検証](<https://hrkoyama.github.io/numerical-methods-atlas/methods/characteristic-reconstruction/?lang=ja#method-execution-ja>)
-  availability: source
-
-  手法固有の配布版と関連ソースを案内します。固定入力例は別の項目で区別します。
 - [2次元の滑らかなEulerエントロピー波：コード・検証状況](<https://hrkoyama.github.io/numerical-methods-atlas/problems/entropy-2d/?lang=ja#code-ja>)
   availability: source
 

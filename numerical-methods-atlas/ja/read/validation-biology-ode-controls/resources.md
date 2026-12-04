@@ -8,7 +8,6 @@ https://hrkoyama.github.io/numerical-methods-atlas/ja/read/validation-biology-od
 
 ## 手法
 
-- [Gillespie直接確率シミュレーション（SSA）](<https://hrkoyama.github.io/numerical-methods-atlas/methods/gillespie-ssa/?lang=ja>)
 - [古典的RK4](<https://hrkoyama.github.io/numerical-methods-atlas/methods/rk4/?lang=ja>)
 
   古典RK4を用い、電流の切り替わりでは全段の片側値を区間に帰属させます。ゲートの可除特異点、Decimal静止根、独立なDP5(4)/Cash–Karp参照を別に照合します。
@@ -20,6 +19,7 @@ https://hrkoyama.github.io/numerical-methods-atlas/ja/read/validation-biology-od
   Gillespie direct SSAで、次の事象時刻を観測点の間で保持します。生のPCG64から開区間一様数を作り、初期Poissonの有限格子逆CDFと全ストリームを記録します。
 - [古典的RK4](<https://hrkoyama.github.io/numerical-methods-atlas/methods/rk4/?lang=ja>)
 - [Dormand–Prince RK45](<https://hrkoyama.github.io/numerical-methods-atlas/methods/rk45/?lang=ja>)
+- [Gillespie直接確率シミュレーション（SSA）](<https://hrkoyama.github.io/numerical-methods-atlas/methods/gillespie-ssa/?lang=ja>)
 
 ## 方程式
 
@@ -116,15 +116,11 @@ https://hrkoyama.github.io/numerical-methods-atlas/ja/read/validation-biology-od
 
 ## コード・検証
 
-- [移入–死亡SSA：有限時刻の厳密分布](<https://hrkoyama.github.io/numerical-methods-atlas/validation/immigration-death-ssa/?lang=ja>)
-  availability: run
-
-  1本の軌跡と12,288本の固定アンサンブルを分けて検証します。
 - [Hodgkin–Huxley：電位固定・静止平衡・発火](<https://hrkoyama.github.io/numerical-methods-atlas/validation/hodgkin-huxley-controls/?lang=ja>)
   availability: run
 
   固定電位の解析ゲート解と、区分電流下の4状態系を照合します。
-- [Gillespie直接確率シミュレーション（SSA）：コード・検証](<https://hrkoyama.github.io/numerical-methods-atlas/methods/gillespie-ssa/?lang=ja#method-execution-ja>)
-  availability: source
+- [移入–死亡SSA：有限時刻の厳密分布](<https://hrkoyama.github.io/numerical-methods-atlas/validation/immigration-death-ssa/?lang=ja>)
+  availability: run
 
-  手法固有の配布版と関連ソースを案内します。固定入力例は別の項目で区別します。
+  1本の軌跡と12,288本の固定アンサンブルを分けて検証します。

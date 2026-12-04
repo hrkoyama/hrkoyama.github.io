@@ -14,8 +14,8 @@ Comparison notes: Distinguish from independent-particle Andersen collisions. Col
 
 独立な粒子速度を引き直すAndersen法と区別する。衝突頻度や近傍半径は粘性・拡散などの輸送に影響する。
 
-- Reading (ja): https://hrkoyama.github.io/numerical-methods-atlas/ja/read/thermostats/
-- Reading (en): https://hrkoyama.github.io/numerical-methods-atlas/en/read/thermostats/
+- Reading (ja): https://hrkoyama.github.io/numerical-methods-atlas/ja/read/thermostat-equations/#lowe-andersen
+- Reading (en): https://hrkoyama.github.io/numerical-methods-atlas/en/read/thermostat-equations/#lowe-andersen
 
 
 
@@ -47,7 +47,7 @@ Edition and terms: https://hrkoyama.github.io/numerical-methods-atlas/code-and-d
 
 資料ごとの役割と適用条件・照合方法を確認してください。
 
-- 解説: [手法の解説・条件](https://hrkoyama.github.io/numerical-methods-atlas/ja/read/thermostats/)
+- 解説: [手法の解説・条件](https://hrkoyama.github.io/numerical-methods-atlas/ja/read/thermostat-equations/#lowe-andersen)
 
 
 #### コード・検証 (`method-execution-ja`)
@@ -78,7 +78,7 @@ No reference context is registered for this method’s problem figures.
 
 Check each resource’s role, applicable conditions and comparison procedure.
 
-- Explanation: [Method explanation and conditions](https://hrkoyama.github.io/numerical-methods-atlas/en/read/thermostats/)
+- Explanation: [Method explanation and conditions](https://hrkoyama.github.io/numerical-methods-atlas/en/read/thermostat-equations/#lowe-andersen)
 
 
 #### Code and validation (`method-execution-en`)

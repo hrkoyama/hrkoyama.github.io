@@ -8,8 +8,6 @@ https://hrkoyama.github.io/numerical-methods-atlas/ja/read/validation-quadrature
 
 ## 手法
 
-- [tanh–sinh二重指数求積](<https://hrkoyama.github.io/numerical-methods-atlas/methods/tanh-sinh/?lang=ja>)
-- [Smolyak疎格子求積](<https://hrkoyama.github.io/numerical-methods-atlas/methods/smolyak-sparse-grid/?lang=ja>)
 - [Gauss求積・適応積分](<https://hrkoyama.github.io/numerical-methods-atlas/methods/quadrature/?lang=ja>)
 
   領域と重みを明示しfull_outputの活動prefixを保持。既存Simpson関数は不変。
@@ -30,6 +28,8 @@ https://hrkoyama.github.io/numerical-methods-atlas/ja/read/validation-quadrature
   正規化dyadic角キーで同一節点を所有し、符号付き重みと評価台帳を保持。
 - [Gauss求積・適応積分](<https://hrkoyama.github.io/numerical-methods-atlas/methods/quadrature/?lang=ja>)
 - [Gauss–Kronrod G7/K15](<https://hrkoyama.github.io/numerical-methods-atlas/methods/gauss-kronrod/?lang=ja>)
+- [tanh–sinh二重指数求積](<https://hrkoyama.github.io/numerical-methods-atlas/methods/tanh-sinh/?lang=ja>)
+- [Smolyak疎格子求積](<https://hrkoyama.github.io/numerical-methods-atlas/methods/smolyak-sparse-grid/?lang=ja>)
 
 ## 方程式
 
@@ -153,6 +153,10 @@ https://hrkoyama.github.io/numerical-methods-atlas/ja/read/validation-quadrature
 
 ## コード・検証
 
+- [領域別QUADPACKと有限Simpson対照](<https://hrkoyama.github.io/numerical-methods-atlas/validation/quadpack-domain-selection/?lang=ja>)
+  availability: run
+
+  15本の特殊化求積と15本のSimpson対照を固定入力で比較します。
 - [G7/K15と有限区間tanh-sinh](<https://hrkoyama.github.io/numerical-methods-atlas/validation/gk15-double-exponential/?lang=ja>)
   availability: run
 
@@ -161,15 +165,3 @@ https://hrkoyama.github.io/numerical-methods-atlas/ja/read/validation-quadrature
   availability: run
 
   滑らかな積と相互作用積の42本の固定cubatureを比較します。
-- [領域別QUADPACKと有限Simpson対照](<https://hrkoyama.github.io/numerical-methods-atlas/validation/quadpack-domain-selection/?lang=ja>)
-  availability: run
-
-  15本の特殊化求積と15本のSimpson対照を固定入力で比較します。
-- [tanh–sinh二重指数求積：コード・検証](<https://hrkoyama.github.io/numerical-methods-atlas/methods/tanh-sinh/?lang=ja#method-execution-ja>)
-  availability: source
-
-  手法固有の配布版と関連ソースを案内します。固定入力例は別の項目で区別します。
-- [Smolyak疎格子求積：コード・検証](<https://hrkoyama.github.io/numerical-methods-atlas/methods/smolyak-sparse-grid/?lang=ja#method-execution-ja>)
-  availability: source
-
-  手法固有の配布版と関連ソースを案内します。固定入力例は別の項目で区別します。

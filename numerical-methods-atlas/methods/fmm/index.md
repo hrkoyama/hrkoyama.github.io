@@ -10,8 +10,8 @@ Limits of existing releases: 2D logarithmic FMM with M2M, M2L and L2L: No 3D 1/r
 
 Other names: FMM法, fast multipole method, 高速多重極法, 高速多重極展開法
 
-- Reading (ja): https://hrkoyama.github.io/numerical-methods-atlas/ja/read/particle-gravity/
-- Reading (en): https://hrkoyama.github.io/numerical-methods-atlas/en/read/particle-gravity/
+- Reading (ja): https://hrkoyama.github.io/numerical-methods-atlas/ja/read/particle-field-steps/#fmm
+- Reading (en): https://hrkoyama.github.io/numerical-methods-atlas/en/read/particle-field-steps/#fmm
 
 
 
@@ -108,7 +108,7 @@ P2M/M2M/M2L/L2Lと局所基底の物理勾配、近接P2P。全非自己対を�
 
 資料ごとの役割と適用条件・照合方法を確認してください。
 
-- 解説: [手法の解説・条件](https://hrkoyama.github.io/numerical-methods-atlas/ja/read/particle-gravity/)
+- 解説: [手法の解説・条件](https://hrkoyama.github.io/numerical-methods-atlas/ja/read/particle-field-steps/#fmm)
 - 保存結果: [この配布版の保存結果](https://hrkoyama.github.io/code/validated-examples/2026-11-22/particles/results/result.json)
 - 検証記録: [配布版の検証記録](https://hrkoyama.github.io/code/validated-examples/2026-11-22/particles/verification.json)
 
@@ -251,7 +251,7 @@ Small-N uncompressed teaching example; reportp^6M2L cost. No SVD/spherical-harmo
 
 Check each resource’s role, applicable conditions and comparison procedure.
 
-- Explanation: [Method explanation and conditions](https://hrkoyama.github.io/numerical-methods-atlas/en/read/particle-gravity/)
+- Explanation: [Method explanation and conditions](https://hrkoyama.github.io/numerical-methods-atlas/en/read/particle-field-steps/#fmm)
 - Saved result: [Saved results from this edition](https://hrkoyama.github.io/code/validated-examples/2026-11-22/particles/results/result.json)
 - Verification receipt: [Edition verification receipt](https://hrkoyama.github.io/code/validated-examples/2026-11-22/particles/verification.json)
 

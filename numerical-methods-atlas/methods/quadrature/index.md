@@ -10,8 +10,8 @@ Gauss–Legendre and adaptive quadrature: exactness, error estimates and budgets
 
 Other names: 数値求積, 数値積分, Gauss求積, Gaussian quadrature, ガウス求積, 適応積分
 
-- Reading (ja): https://hrkoyama.github.io/numerical-methods-atlas/ja/read/quadrature/
-- Reading (en): https://hrkoyama.github.io/numerical-methods-atlas/en/read/quadrature/
+- Reading (ja): https://hrkoyama.github.io/numerical-methods-atlas/ja/read/approximation-quadrature-steps/#quadrature
+- Reading (en): https://hrkoyama.github.io/numerical-methods-atlas/en/read/approximation-quadrature-steps/#quadrature
 
 
 
@@ -154,7 +154,7 @@ Simpsonの特異節点失敗と未達精度を保存し、推定誤差の一般�
 
 資料ごとの役割と適用条件・照合方法を確認してください。
 
-- 解説: [手法の解説・条件](https://hrkoyama.github.io/numerical-methods-atlas/ja/read/quadrature/)
+- 解説: [手法の解説・条件](https://hrkoyama.github.io/numerical-methods-atlas/ja/read/approximation-quadrature-steps/#quadrature)
 - 保存結果: [この配布版の保存結果](https://hrkoyama.github.io/code/validated-examples/2026-11-22/foundations/results/result.json)
 - 検証記録: [配布版の検証記録](https://hrkoyama.github.io/code/validated-examples/2026-11-22/foundations/verification.json)
 
@@ -359,7 +359,7 @@ No general error monotonicity, positive-weight or cost-superiority claim; these 
 
 Check each resource’s role, applicable conditions and comparison procedure.
 
-- Explanation: [Method explanation and conditions](https://hrkoyama.github.io/numerical-methods-atlas/en/read/quadrature/)
+- Explanation: [Method explanation and conditions](https://hrkoyama.github.io/numerical-methods-atlas/en/read/approximation-quadrature-steps/#quadrature)
 - Saved result: [Saved results from this edition](https://hrkoyama.github.io/code/validated-examples/2026-11-22/foundations/results/result.json)
 - Verification receipt: [Edition verification receipt](https://hrkoyama.github.io/code/validated-examples/2026-11-22/foundations/verification.json)
 

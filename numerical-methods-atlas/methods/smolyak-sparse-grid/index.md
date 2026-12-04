@@ -10,8 +10,8 @@ Low sparse levels can miss interactions. No general high-dimensional optimality 
 
 Other names: Smolyak疎格子求積, Smolyak sparse-grid quadrature
 
-- Reading (ja): https://hrkoyama.github.io/numerical-methods-atlas/ja/read/validation-quadrature-controls/#tensor-smolyak-dimensions-algorithm
-- Reading (en): https://hrkoyama.github.io/numerical-methods-atlas/en/read/validation-quadrature-controls/#tensor-smolyak-dimensions-algorithm
+- Reading (ja): https://hrkoyama.github.io/numerical-methods-atlas/ja/read/approximation-quadrature-steps/#smolyak-sparse-grid
+- Reading (en): https://hrkoyama.github.io/numerical-methods-atlas/en/read/approximation-quadrature-steps/#smolyak-sparse-grid
 
 
 
@@ -75,7 +75,7 @@ Edition and terms: https://hrkoyama.github.io/numerical-methods-atlas/code-and-d
 
 資料ごとの役割と適用条件・照合方法を確認してください。
 
-- 解説: [手法の解説・条件](https://hrkoyama.github.io/numerical-methods-atlas/ja/read/validation-quadrature-controls/#tensor-smolyak-dimensions-algorithm)
+- 解説: [手法の解説・条件](https://hrkoyama.github.io/numerical-methods-atlas/ja/read/approximation-quadrature-steps/#smolyak-sparse-grid)
 - 保存結果: [この配布版の保存結果](https://hrkoyama.github.io/code/validated-examples/2026-11-25/quadrature-controls/results/result.json)
 - 検証記録: [配布版の検証記録](https://hrkoyama.github.io/code/validated-examples/2026-11-25/quadrature-controls/verification.json)
 
@@ -171,7 +171,7 @@ No general error monotonicity, positive-weight or cost-superiority claim; these 
 
 Check each resource’s role, applicable conditions and comparison procedure.
 
-- Explanation: [Method explanation and conditions](https://hrkoyama.github.io/numerical-methods-atlas/en/read/validation-quadrature-controls/#tensor-smolyak-dimensions-algorithm)
+- Explanation: [Method explanation and conditions](https://hrkoyama.github.io/numerical-methods-atlas/en/read/approximation-quadrature-steps/#smolyak-sparse-grid)
 - Saved result: [Saved results from this edition](https://hrkoyama.github.io/code/validated-examples/2026-11-25/quadrature-controls/results/result.json)
 - Verification receipt: [Edition verification receipt](https://hrkoyama.github.io/code/validated-examples/2026-11-25/quadrature-controls/verification.json)
 

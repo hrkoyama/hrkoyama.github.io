@@ -9,10 +9,6 @@ Resources explicitly registered to the methods, problems and executions of this 
 ## Methods
 
 - [Partial-pivot LU and mixed-precision refinement](<https://hrkoyama.github.io/numerical-methods-atlas/methods/lu-partial-pivoting/?lang=en>)
-- [Cholesky factorization and triangular solves](<https://hrkoyama.github.io/numerical-methods-atlas/methods/cholesky/?lang=en>)
-- [Educational MINRES for symmetric-indefinite systems](<https://hrkoyama.github.io/numerical-methods-atlas/methods/minres/?lang=en>)
-- [Generalized eigenpairs with SciPy LOBPCG](<https://hrkoyama.github.io/numerical-methods-atlas/methods/lobpcg/?lang=en>)
-- [Partial-pivot LU and mixed-precision refinement](<https://hrkoyama.github.io/numerical-methods-atlas/methods/lu-partial-pivoting/?lang=en>)
 
   Original implementations of LU with partial pivoting, lower Cholesky factorization and triangular substitution.
 - [Cholesky factorization and triangular solves](<https://hrkoyama.github.io/numerical-methods-atlas/methods/cholesky/?lang=en>)
@@ -33,8 +29,12 @@ Resources explicitly registered to the methods, problems and executions of this 
 - [Generalized eigenpairs with SciPy LOBPCG](<https://hrkoyama.github.io/numerical-methods-atlas/methods/lobpcg/?lang=en>)
 
   Elementwise K and M assembly, M-inner-product Krylov iteration on K^-1 M, and actual SciPy LOBPCG with a small exact-K-inverse preconditioner. LOBPCG starts from {1, x^3, x^6}; degree-plus-two images avoid the structural rank defect of {1, x, x^2}. The same M is applied through a qualified einsum LinearOperator, avoiding the dense-B adapter. The eigensolver itself remains SciPy LOBPCG.
+- [Partial-pivot LU and mixed-precision refinement](<https://hrkoyama.github.io/numerical-methods-atlas/methods/lu-partial-pivoting/?lang=en>)
+- [Cholesky factorization and triangular solves](<https://hrkoyama.github.io/numerical-methods-atlas/methods/cholesky/?lang=en>)
+- [Educational MINRES for symmetric-indefinite systems](<https://hrkoyama.github.io/numerical-methods-atlas/methods/minres/?lang=en>)
 - [Restarted GMRES](<https://hrkoyama.github.io/numerical-methods-atlas/methods/gmres/?lang=en>)
 - [Krylov eigenvalue solvers](<https://hrkoyama.github.io/numerical-methods-atlas/methods/eigensolvers/?lang=en>)
+- [Generalized eigenpairs with SciPy LOBPCG](<https://hrkoyama.github.io/numerical-methods-atlas/methods/lobpcg/?lang=en>)
 
 ## Equations
 
@@ -208,27 +208,11 @@ Resources explicitly registered to the methods, problems and executions of this 
   availability: run
 
   MINRES and GMRES use the same original-system residual criterion and are checked against the ideal Schur three-point spectrum.
-- [Consistent-mass FEM string eigenpairs](<https://hrkoyama.github.io/numerical-methods-atlas/validation/fem-mass-eigen/?lang=en>)
-  availability: run
-
-  Consistent-mass P1 string eigenpairs compare an M-inner-product Krylov method and actual SciPy LOBPCG with an independent discrete spectrum.
 - [Explicitly restarted Krylov and interior eigenvalues](<https://hrkoyama.github.io/numerical-methods-atlas/validation/restarted-shift-invert/?lang=en>)
   availability: run
 
   Explicit restarting and shift-invert are compared using original eigenproblem residuals and counted operator actions.
-- [Partial-pivot LU and mixed-precision refinement — code and checks](<https://hrkoyama.github.io/numerical-methods-atlas/methods/lu-partial-pivoting/?lang=en#method-execution-en>)
-  availability: source
+- [Consistent-mass FEM string eigenpairs](<https://hrkoyama.github.io/numerical-methods-atlas/validation/fem-mass-eigen/?lang=en>)
+  availability: run
 
-  Method-specific editions and related sources; fixed-input runs are listed separately.
-- [Cholesky factorization and triangular solves — code and checks](<https://hrkoyama.github.io/numerical-methods-atlas/methods/cholesky/?lang=en#method-execution-en>)
-  availability: source
-
-  Method-specific editions and related sources; fixed-input runs are listed separately.
-- [Educational MINRES for symmetric-indefinite systems — code and checks](<https://hrkoyama.github.io/numerical-methods-atlas/methods/minres/?lang=en#method-execution-en>)
-  availability: source
-
-  Method-specific editions and related sources; fixed-input runs are listed separately.
-- [Generalized eigenpairs with SciPy LOBPCG — code and checks](<https://hrkoyama.github.io/numerical-methods-atlas/methods/lobpcg/?lang=en#method-execution-en>)
-  availability: source
-
-  Method-specific editions and related sources; fixed-input runs are listed separately.
+  Consistent-mass P1 string eigenpairs compare an M-inner-product Krylov method and actual SciPy LOBPCG with an independent discrete spectrum.

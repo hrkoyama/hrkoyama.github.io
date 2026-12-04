@@ -14,8 +14,8 @@ Comparison notes: Extrapolation guarantees neither convergence nor monotonic ene
 
 外挿は収束やエネルギーの単調減少を保証しません。残差が見かけ上小さい場合、初期値依存や停留解の不安定性も確認します。
 
-- Reading (ja): https://hrkoyama.github.io/numerical-methods-atlas/ja/read/quantum-chemistry/#diis
-- Reading (en): https://hrkoyama.github.io/numerical-methods-atlas/en/read/quantum-chemistry/#diis
+- Reading (ja): https://hrkoyama.github.io/numerical-methods-atlas/ja/read/electronic-structure-steps/#diis
+- Reading (en): https://hrkoyama.github.io/numerical-methods-atlas/en/read/electronic-structure-steps/#diis
 
 
 
@@ -47,7 +47,7 @@ Edition and terms: https://hrkoyama.github.io/numerical-methods-atlas/code-and-d
 
 資料ごとの役割と適用条件・照合方法を確認してください。
 
-- 解説: [手法の解説・条件](https://hrkoyama.github.io/numerical-methods-atlas/ja/read/quantum-chemistry/#diis)
+- 解説: [手法の解説・条件](https://hrkoyama.github.io/numerical-methods-atlas/ja/read/electronic-structure-steps/#diis)
 
 
 #### コード・検証 (`method-execution-ja`)
@@ -78,7 +78,7 @@ No reference context is registered for this method’s problem figures.
 
 Check each resource’s role, applicable conditions and comparison procedure.
 
-- Explanation: [Method explanation and conditions](https://hrkoyama.github.io/numerical-methods-atlas/en/read/quantum-chemistry/#diis)
+- Explanation: [Method explanation and conditions](https://hrkoyama.github.io/numerical-methods-atlas/en/read/electronic-structure-steps/#diis)
 
 
 #### Code and validation (`method-execution-en`)

@@ -649,6 +649,10 @@ export const homeReadingLanguages = {
     "ja",
     "en"
   ],
+  "approximation-quadrature-steps": [
+    "ja",
+    "en"
+  ],
   "automatic-differentiation": [
     "ja",
     "en"
@@ -689,7 +693,15 @@ export const homeReadingLanguages = {
     "ja",
     "en"
   ],
+  "constrained-time-steps": [
+    "ja",
+    "en"
+  ],
   "coordinates-viscosity": [
+    "ja",
+    "en"
+  ],
+  "coupled-field-steps": [
     "ja",
     "en"
   ],
@@ -710,6 +722,10 @@ export const homeReadingLanguages = {
     "en"
   ],
   "eigensolvers": [
+    "ja",
+    "en"
+  ],
+  "electronic-structure-steps": [
     "ja",
     "en"
   ],
@@ -797,6 +813,10 @@ export const homeReadingLanguages = {
     "ja",
     "en"
   ],
+  "linear-algebra-steps": [
+    "ja",
+    "en"
+  ],
   "low-mach-preconditioning": [
     "ja",
     "en"
@@ -825,11 +845,19 @@ export const homeReadingLanguages = {
     "ja",
     "en"
   ],
+  "nonlinear-equation-steps": [
+    "ja",
+    "en"
+  ],
   "operator-splitting": [
     "ja",
     "en"
   ],
   "optimization": [
+    "ja",
+    "en"
+  ],
+  "particle-field-steps": [
     "ja",
     "en"
   ],
@@ -861,6 +889,10 @@ export const homeReadingLanguages = {
     "ja",
     "en"
   ],
+  "probability-learning-steps": [
+    "ja",
+    "en"
+  ],
   "qr-svd": [
     "ja",
     "en"
@@ -882,6 +914,10 @@ export const homeReadingLanguages = {
     "en"
   ],
   "reconstruction": [
+    "ja",
+    "en"
+  ],
+  "reconstruction-flux-steps": [
     "ja",
     "en"
   ],
@@ -941,6 +977,14 @@ export const homeReadingLanguages = {
     "ja",
     "en"
   ],
+  "spatial-assembly-steps": [
+    "ja",
+    "en"
+  ],
+  "spatial-differences": [
+    "ja",
+    "en"
+  ],
   "spectral-element": [
     "ja",
     "en"
@@ -957,7 +1001,15 @@ export const homeReadingLanguages = {
     "ja",
     "en"
   ],
+  "stationary-linear": [
+    "ja",
+    "en"
+  ],
   "steady-runge-kutta": [
+    "ja",
+    "en"
+  ],
+  "stiff-adaptive-steps": [
     "ja",
     "en"
   ],
@@ -973,11 +1025,19 @@ export const homeReadingLanguages = {
     "ja",
     "en"
   ],
+  "thermostat-equations": [
+    "ja",
+    "en"
+  ],
   "thermostats": [
     "ja",
     "en"
   ],
   "time-integration": [
+    "ja",
+    "en"
+  ],
+  "time-step-updates": [
     "ja",
     "en"
   ],

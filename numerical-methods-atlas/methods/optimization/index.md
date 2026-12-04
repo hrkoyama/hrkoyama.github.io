@@ -10,8 +10,8 @@ Educational tests use small smooth lower-branch Bratu problems and fixed synthet
 
 Other names: 数値最適化, 勾配降下法, 準Newton法, 準ニュートン法, gradient descent, quasi Newton, Bratu, λ推定, パラメータ推定, 逆問題, inverse problem, parameter identification, projected gradient, Armijo, 複数パラメータ推定, 正則化, 識別可能性, Tikhonov regularization, identifiability, singular values, multi-parameter inverse problem
 
-- Reading (ja): https://hrkoyama.github.io/numerical-methods-atlas/ja/read/bratu-multi-inverse/
-- Reading (en): https://hrkoyama.github.io/numerical-methods-atlas/en/read/bratu-multi-inverse/
+- Reading (ja): https://hrkoyama.github.io/numerical-methods-atlas/ja/read/nonlinear-equation-steps/#optimization
+- Reading (en): https://hrkoyama.github.io/numerical-methods-atlas/en/read/nonlinear-equation-steps/#optimization
 
 
 
@@ -201,7 +201,7 @@ Edition and terms: https://hrkoyama.github.io/numerical-methods-atlas/code-and-d
 
 資料ごとの役割と適用条件・照合方法を確認してください。
 
-- 解説: [手法の解説・条件](https://hrkoyama.github.io/numerical-methods-atlas/ja/read/bratu-multi-inverse/)
+- 解説: [手法の解説・条件](https://hrkoyama.github.io/numerical-methods-atlas/ja/read/nonlinear-equation-steps/#optimization)
 - 保存結果: [この配布版の保存結果](https://hrkoyama.github.io/code/bratu-multinverse/2026-11-22/docs/figures/bratu-multinverse.json)
 - 検証記録: [配布版の検証記録](https://hrkoyama.github.io/code/bratu-multinverse/2026-11-22/verification.json)
 
@@ -383,7 +383,7 @@ Ellipses are plug-in noise propagation for a local Gauss–Newton linear model w
 
 Check each resource’s role, applicable conditions and comparison procedure.
 
-- Explanation: [Method explanation and conditions](https://hrkoyama.github.io/numerical-methods-atlas/en/read/bratu-multi-inverse/)
+- Explanation: [Method explanation and conditions](https://hrkoyama.github.io/numerical-methods-atlas/en/read/nonlinear-equation-steps/#optimization)
 - Saved result: [Saved results from this edition](https://hrkoyama.github.io/code/bratu-multinverse/2026-11-22/docs/figures/bratu-multinverse.json)
 - Verification receipt: [Edition verification receipt](https://hrkoyama.github.io/code/bratu-multinverse/2026-11-22/verification.json)
 

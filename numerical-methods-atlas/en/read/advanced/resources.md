@@ -9,7 +9,6 @@ Resources explicitly registered to the methods, problems and executions of this 
 ## Methods
 
 - [Dual time stepping](<https://hrkoyama.github.io/numerical-methods-atlas/methods/dual-time/?lang=en>)
-- [Scalar residual distribution](<https://hrkoyama.github.io/numerical-methods-atlas/methods/residual-distribution/?lang=en>)
 
 ## Equations
 
@@ -26,10 +25,6 @@ No chapter-specific association is registered. Atlas-wide index: [Exact and refe
 ## Code and validation
 
 - [Dual time stepping — code and checks](<https://hrkoyama.github.io/numerical-methods-atlas/methods/dual-time/?lang=en#method-execution-en>)
-  availability: source
-
-  Method-specific editions and related sources; fixed-input runs are listed separately.
-- [Scalar residual distribution — code and checks](<https://hrkoyama.github.io/numerical-methods-atlas/methods/residual-distribution/?lang=en#method-execution-en>)
   availability: source
 
   Method-specific editions and related sources; fixed-input runs are listed separately.

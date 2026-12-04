@@ -425,12 +425,12 @@
   "source_sha256": {
     "catalog/atlas-chapter-links.json": "25052f683597a0f4ad507eaed60c1e3d076628bdbd6501968998b1cbb7a194fe",
     "catalog/atlas-depth-expansion.json": "95872774fa0a0cca0340226eca5f953996e634fcc7674197892e1eae7537ca96",
-    "catalog/atlas-detailed-reading.json": "cb2b696ecda8eca6d1a5901edb9b346ae0409a9bb39af40661fc5559fad97194",
+    "catalog/atlas-detailed-reading.json": "37f91292a8c8bd2348beb3d88be69396a991c7c0b8d908d9ef672250a17dbdbd",
     "catalog/atlas-equations.json": "ecf174410cb43ef1f584f0c3cb50dd790ecc5a41db7bc0040e63b14ba91716a8",
     "catalog/atlas-execution-discovery.json": "59d15442970b7141e411d7d9095476afcb49f7407489f8d1fc727cd965f37f2f",
     "catalog/atlas-execution-examples.json": "b67c3635f42660eaa208073af8addf82777b26337e1b7f2792987f4116fb37c2",
     "catalog/atlas-goals.json": "c91c79682df6d474d166520060d7890cc8b6384a2626ede9c28085fd39b580c5",
-    "catalog/atlas-methods.json": "5fccfecb7495e9782f234ad42a661d232ae3192d397fa205497593da8a373751",
+    "catalog/atlas-methods.json": "0cc0a7140dd7fbf6563ce88d986f2333a931a6bfc44a6f4da5dae8c6e280292a",
     "catalog/atlas-problem-links.json": "aa740ae9edb3fa0f5038cfb8be9acc0c7c1b57f8b8f0b5ff11592b993ed02d7c",
     "catalog/atlas-reference-metadata.json": "67e404b2c1aef9aa5f1cccb16a3ce5c7a35335fc7a5195a63c03e77e2bf3064c",
     "catalog/atlas-reference-supplements.json": "4cf39043693c70e4134cea6de19b89b5c371c910ea5d85a90dcd3e1b2fbb4fef",
@@ -948,13 +948,13 @@
     "numerical-methods-atlas/assets/reference-solutions.json": "c33118198faa7b35b4f66d7aad6353206f6d90c848f12e0a059874b91f897edc",
     "numerical-methods-atlas/code-and-data/examples.json": "3fd85a15483d2a8abcd06fc9523da0f4cc7e45d4a835f06355ac424fd5af8cb7",
     "numerical-methods-atlas/code-and-data/verification/2026-11-22-forces.json": "f8fb4b768093f44190180933ec248b6d44a263671431803fddc76ecc7b83a30b",
-    "numerical-methods-atlas/equations/index.json": "e30e688da64a09e6a1417ed6666b1dddb92a3ae45f6e09623a9fb39fd3fa8860",
+    "numerical-methods-atlas/equations/index.json": "fbd63d8a1957d378de44d20a5e4e431eae50e275948ab9dc0e810ba2f0dc448d",
     "numerical-methods-atlas/gallery/preview-manifest.json": "6909b78d8e82a326d7e415d89c1d424be0112b715e55ac751f651117fd9e9e28",
     "numerical-methods-atlas/locales/messages.json": "5afdb797b5d4cd4464220baa7112e0c0a68fbb1e344c35182c58bd9111b91253",
-    "numerical-methods-atlas/methods/index.json": "67891ba76befabb268299beda395b9d007da3ac1ab4ff5f19d5f9519a00c827e",
-    "numerical-methods-atlas/problems/index.json": "22af39c92473b27a9f7fbe26f3bb39f8f6beecbeb93cf46ea07caa49193dcf24",
-    "numerical-methods-atlas/solutions/index.json": "7233934025848d50e64877fd62643c23ca33a020b47d69315404e09de7d0eea3",
-    "numerical-methods-atlas/validation/index.json": "c46a5d786bd1712a571f2413d8ecc2e19fbc969ac1369e9c8e83ccc4f63784f5",
+    "numerical-methods-atlas/methods/index.json": "a145c46a71bc9ae67d09ba0b0bf6b52c45c4920d2d5d379706d8b28a460ddcba",
+    "numerical-methods-atlas/problems/index.json": "780d9011c092b37d6a3dc8d47af03a985731150864e8353a46cb844c299ccfe2",
+    "numerical-methods-atlas/solutions/index.json": "7b6b7cfb86170692d93c3e476bbe0db7a1f2c2908f324ae819cd9c3dde83767b",
+    "numerical-methods-atlas/validation/index.json": "4034ae3ba25485de7dc6b42817b8a512df0cdf6d2556498a208fbd318aa6358d",
     "scripts/atlas_terminology.py": "3abe65776c82d3f0c3fd01396ad9efb799ebba3515b50fe7844db0f01778779c"
   }
 }

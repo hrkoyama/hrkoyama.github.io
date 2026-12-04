@@ -437,8 +437,8 @@
                 },
                 "status": "educational-example",
                 "reading": {
-                  "ja": "https://hrkoyama.github.io/numerical-methods-atlas/ja/read/quantum-chemistry/#pseudopotentials",
-                  "en": "https://hrkoyama.github.io/numerical-methods-atlas/en/read/quantum-chemistry/#pseudopotentials"
+                  "ja": "https://hrkoyama.github.io/numerical-methods-atlas/ja/read/electronic-structure-steps/#pseudopotentials",
+                  "en": "https://hrkoyama.github.io/numerical-methods-atlas/en/read/electronic-structure-steps/#pseudopotentials"
                 },
                 "code_urls": [
                   "https://hrkoyama.github.io/code/periodic-dft/2026-11-22/periodic_dft.py",
@@ -469,8 +469,8 @@
                 },
                 "status": "educational-example",
                 "reading": {
-                  "ja": "https://hrkoyama.github.io/numerical-methods-atlas/ja/read/quantum-chemistry/#k-point",
-                  "en": "https://hrkoyama.github.io/numerical-methods-atlas/en/read/quantum-chemistry/#k-point"
+                  "ja": "https://hrkoyama.github.io/numerical-methods-atlas/ja/read/periodic-dft/#kpoint-quadrature",
+                  "en": "https://hrkoyama.github.io/numerical-methods-atlas/en/read/periodic-dft/#kpoint-quadrature"
                 },
                 "code_urls": [
                   "https://hrkoyama.github.io/code/periodic-dft/2026-11-22/periodic_dft.py",
@@ -719,8 +719,8 @@
                 },
                 "status": "educational-example",
                 "reading": {
-                  "ja": "https://hrkoyama.github.io/numerical-methods-atlas/ja/read/periodic-dft/#first-principles-md",
-                  "en": "https://hrkoyama.github.io/numerical-methods-atlas/en/read/periodic-dft/#first-principles-md"
+                  "ja": "https://hrkoyama.github.io/numerical-methods-atlas/ja/read/quantum-chemistry/#born-oppenheimer-md",
+                  "en": "https://hrkoyama.github.io/numerical-methods-atlas/en/read/quantum-chemistry/#born-oppenheimer-md"
                 },
                 "code_urls": [
                   "https://hrkoyama.github.io/code/validated-examples/2026-11-25/quantum-small/run.py",
@@ -744,8 +744,8 @@
                 },
                 "status": "educational-example",
                 "reading": {
-                  "ja": "https://hrkoyama.github.io/numerical-methods-atlas/ja/read/periodic-dft/#first-principles-md",
-                  "en": "https://hrkoyama.github.io/numerical-methods-atlas/en/read/periodic-dft/#first-principles-md"
+                  "ja": "https://hrkoyama.github.io/numerical-methods-atlas/ja/read/electronic-structure-steps/#car-parrinello-md",
+                  "en": "https://hrkoyama.github.io/numerical-methods-atlas/en/read/electronic-structure-steps/#car-parrinello-md"
                 },
                 "code_urls": [
                   "https://hrkoyama.github.io/code/validated-examples/2026-11-25/quantum-small/run.py",
@@ -843,8 +843,8 @@
                 },
                 "status": "educational-example",
                 "reading": {
-                  "ja": "https://hrkoyama.github.io/numerical-methods-atlas/ja/read/thermostats/",
-                  "en": "https://hrkoyama.github.io/numerical-methods-atlas/en/read/thermostats/"
+                  "ja": "https://hrkoyama.github.io/numerical-methods-atlas/ja/read/thermostat-equations/#nose-hoover",
+                  "en": "https://hrkoyama.github.io/numerical-methods-atlas/en/read/thermostat-equations/#nose-hoover"
                 },
                 "code_urls": [
                   "https://hrkoyama.github.io/code/validated-examples/2026-11-25/thermostat-constraint-controls/run.py",
@@ -865,8 +865,8 @@
                 },
                 "status": "educational-example",
                 "reading": {
-                  "ja": "https://hrkoyama.github.io/numerical-methods-atlas/ja/read/thermostats/",
-                  "en": "https://hrkoyama.github.io/numerical-methods-atlas/en/read/thermostats/"
+                  "ja": "https://hrkoyama.github.io/numerical-methods-atlas/ja/read/thermostat-equations/#nose-hoover-chains",
+                  "en": "https://hrkoyama.github.io/numerical-methods-atlas/en/read/thermostat-equations/#nose-hoover-chains"
                 },
                 "code_urls": [
                   "https://hrkoyama.github.io/code/validated-examples/2026-11-25/thermostat-constraint-controls/run.py",
@@ -887,8 +887,8 @@
                 },
                 "status": "educational-example",
                 "reading": {
-                  "ja": "https://hrkoyama.github.io/numerical-methods-atlas/ja/read/thermostats/",
-                  "en": "https://hrkoyama.github.io/numerical-methods-atlas/en/read/thermostats/"
+                  "ja": "https://hrkoyama.github.io/numerical-methods-atlas/ja/read/thermostat-equations/#langevin-thermostat",
+                  "en": "https://hrkoyama.github.io/numerical-methods-atlas/en/read/thermostat-equations/#langevin-thermostat"
                 },
                 "code_urls": [
                   "https://hrkoyama.github.io/code/validated-examples/2026-11-22/models/run.py",
@@ -923,8 +923,8 @@
                 },
                 "status": "educational-example",
                 "reading": {
-                  "ja": "https://hrkoyama.github.io/numerical-methods-atlas/ja/read/thermostats/",
-                  "en": "https://hrkoyama.github.io/numerical-methods-atlas/en/read/thermostats/"
+                  "ja": "https://hrkoyama.github.io/numerical-methods-atlas/ja/read/thermostats/#csvr-exact",
+                  "en": "https://hrkoyama.github.io/numerical-methods-atlas/en/read/thermostats/#csvr-exact"
                 },
                 "code_urls": [
                   "https://hrkoyama.github.io/code/validated-examples/2026-11-22/thermostats/run.py",
@@ -1521,8 +1521,8 @@
                 },
                 "status": "educational-example",
                 "reading": {
-                  "ja": "https://hrkoyama.github.io/numerical-methods-atlas/ja/read/stability/",
-                  "en": "https://hrkoyama.github.io/numerical-methods-atlas/en/read/stability/"
+                  "ja": "https://hrkoyama.github.io/numerical-methods-atlas/ja/read/spatial-differences/#centered-difference",
+                  "en": "https://hrkoyama.github.io/numerical-methods-atlas/en/read/spatial-differences/#centered-difference"
                 },
                 "code_urls": [
                   "https://hrkoyama.github.io/code/numerical-methods-atlas/2026-11-21/numart/advection.py",
@@ -1626,8 +1626,8 @@
                 },
                 "status": "educational-example",
                 "reading": {
-                  "ja": "https://hrkoyama.github.io/numerical-methods-atlas/ja/read/time-integration/",
-                  "en": "https://hrkoyama.github.io/numerical-methods-atlas/en/read/time-integration/"
+                  "ja": "https://hrkoyama.github.io/numerical-methods-atlas/ja/read/time-step-updates/#rk4",
+                  "en": "https://hrkoyama.github.io/numerical-methods-atlas/en/read/time-step-updates/#rk4"
                 },
                 "code_urls": [
                   "https://hrkoyama.github.io/code/numerical-methods-atlas/2026-11-21/numart/time_integration.py",
@@ -1693,8 +1693,8 @@
                 },
                 "status": "educational-example",
                 "reading": {
-                  "ja": "https://hrkoyama.github.io/numerical-methods-atlas/ja/read/time-integration/",
-                  "en": "https://hrkoyama.github.io/numerical-methods-atlas/en/read/time-integration/"
+                  "ja": "https://hrkoyama.github.io/numerical-methods-atlas/ja/read/time-step-updates/#implicit-midpoint",
+                  "en": "https://hrkoyama.github.io/numerical-methods-atlas/en/read/time-step-updates/#implicit-midpoint"
                 },
                 "code_urls": [
                   "https://hrkoyama.github.io/code/numerical-methods-atlas/2026-11-21/numart/time_integration.py",
@@ -2164,8 +2164,8 @@
                 },
                 "status": "educational-example",
                 "reading": {
-                  "ja": "https://hrkoyama.github.io/numerical-methods-atlas/ja/read/stability/",
-                  "en": "https://hrkoyama.github.io/numerical-methods-atlas/en/read/stability/"
+                  "ja": "https://hrkoyama.github.io/numerical-methods-atlas/ja/read/spatial-differences/#centered-difference",
+                  "en": "https://hrkoyama.github.io/numerical-methods-atlas/en/read/spatial-differences/#centered-difference"
                 },
                 "code_urls": [
                   "https://hrkoyama.github.io/code/numerical-methods-atlas/2026-11-21/numart/advection.py",
@@ -2269,8 +2269,8 @@
                 },
                 "status": "educational-example",
                 "reading": {
-                  "ja": "https://hrkoyama.github.io/numerical-methods-atlas/ja/read/time-integration/",
-                  "en": "https://hrkoyama.github.io/numerical-methods-atlas/en/read/time-integration/"
+                  "ja": "https://hrkoyama.github.io/numerical-methods-atlas/ja/read/time-step-updates/#rk4",
+                  "en": "https://hrkoyama.github.io/numerical-methods-atlas/en/read/time-step-updates/#rk4"
                 },
                 "code_urls": [
                   "https://hrkoyama.github.io/code/numerical-methods-atlas/2026-11-21/numart/time_integration.py",
@@ -2336,8 +2336,8 @@
                 },
                 "status": "educational-example",
                 "reading": {
-                  "ja": "https://hrkoyama.github.io/numerical-methods-atlas/ja/read/time-integration/",
-                  "en": "https://hrkoyama.github.io/numerical-methods-atlas/en/read/time-integration/"
+                  "ja": "https://hrkoyama.github.io/numerical-methods-atlas/ja/read/time-step-updates/#implicit-midpoint",
+                  "en": "https://hrkoyama.github.io/numerical-methods-atlas/en/read/time-step-updates/#implicit-midpoint"
                 },
                 "code_urls": [
                   "https://hrkoyama.github.io/code/numerical-methods-atlas/2026-11-21/numart/time_integration.py",
@@ -2760,8 +2760,8 @@
                 },
                 "status": "educational-example",
                 "reading": {
-                  "ja": "https://hrkoyama.github.io/numerical-methods-atlas/ja/read/time-integration/",
-                  "en": "https://hrkoyama.github.io/numerical-methods-atlas/en/read/time-integration/"
+                  "ja": "https://hrkoyama.github.io/numerical-methods-atlas/ja/read/time-step-updates/#rk4",
+                  "en": "https://hrkoyama.github.io/numerical-methods-atlas/en/read/time-step-updates/#rk4"
                 },
                 "code_urls": [
                   "https://hrkoyama.github.io/code/numerical-methods-atlas/2026-11-21/numart/time_integration.py",
@@ -2911,8 +2911,8 @@
                 },
                 "status": "educational-example",
                 "reading": {
-                  "ja": "https://hrkoyama.github.io/numerical-methods-atlas/ja/read/stability/",
-                  "en": "https://hrkoyama.github.io/numerical-methods-atlas/en/read/stability/"
+                  "ja": "https://hrkoyama.github.io/numerical-methods-atlas/ja/read/spatial-differences/#upwind",
+                  "en": "https://hrkoyama.github.io/numerical-methods-atlas/en/read/spatial-differences/#upwind"
                 },
                 "code_urls": [
                   "https://hrkoyama.github.io/code/numerical-methods-atlas/2026-11-21/numart/advection.py",
@@ -2967,8 +2967,8 @@
                 },
                 "status": "educational-example",
                 "reading": {
-                  "ja": "https://hrkoyama.github.io/numerical-methods-atlas/ja/read/incompressible/",
-                  "en": "https://hrkoyama.github.io/numerical-methods-atlas/en/read/incompressible/"
+                  "ja": "https://hrkoyama.github.io/numerical-methods-atlas/ja/read/incompressible/#1968-the-projection-branch",
+                  "en": "https://hrkoyama.github.io/numerical-methods-atlas/en/read/incompressible/#1968-the-projection-branch"
                 },
                 "code_urls": [
                   "https://hrkoyama.github.io/code/numerical-methods-atlas/2026-11-21/numart/incompressible.py"
@@ -3273,8 +3273,8 @@
                 },
                 "status": "educational-example",
                 "reading": {
-                  "ja": "https://hrkoyama.github.io/numerical-methods-atlas/ja/read/elliptic/",
-                  "en": "https://hrkoyama.github.io/numerical-methods-atlas/en/read/elliptic/"
+                  "ja": "https://hrkoyama.github.io/numerical-methods-atlas/ja/read/stationary-linear/#thomas",
+                  "en": "https://hrkoyama.github.io/numerical-methods-atlas/en/read/stationary-linear/#thomas"
                 },
                 "code_urls": [
                   "https://hrkoyama.github.io/code/numerical-methods-atlas/2026-11-21/numart/linear.py",
@@ -3373,8 +3373,8 @@
                 },
                 "status": "educational-example",
                 "reading": {
-                  "ja": "https://hrkoyama.github.io/numerical-methods-atlas/ja/read/elliptic/",
-                  "en": "https://hrkoyama.github.io/numerical-methods-atlas/en/read/elliptic/"
+                  "ja": "https://hrkoyama.github.io/numerical-methods-atlas/ja/read/stationary-linear/#multigrid",
+                  "en": "https://hrkoyama.github.io/numerical-methods-atlas/en/read/stationary-linear/#multigrid"
                 },
                 "code_urls": [
                   "https://hrkoyama.github.io/code/numerical-methods-atlas/2026-11-21/numart/linear.py",
@@ -3402,8 +3402,8 @@
                 },
                 "status": "educational-example",
                 "reading": {
-                  "ja": "https://hrkoyama.github.io/numerical-methods-atlas/ja/read/fem/",
-                  "en": "https://hrkoyama.github.io/numerical-methods-atlas/en/read/fem/"
+                  "ja": "https://hrkoyama.github.io/numerical-methods-atlas/ja/read/spatial-assembly-steps/#p1-fem",
+                  "en": "https://hrkoyama.github.io/numerical-methods-atlas/en/read/spatial-assembly-steps/#p1-fem"
                 },
                 "code_urls": [
                   "https://hrkoyama.github.io/code/numerical-methods-atlas/2026-11-21/numart/fem.py",
@@ -3500,8 +3500,8 @@
                 },
                 "status": "educational-example",
                 "reading": {
-                  "ja": "https://hrkoyama.github.io/numerical-methods-atlas/ja/read/incompressible/",
-                  "en": "https://hrkoyama.github.io/numerical-methods-atlas/en/read/incompressible/"
+                  "ja": "https://hrkoyama.github.io/numerical-methods-atlas/ja/read/incompressible/#1968-the-projection-branch",
+                  "en": "https://hrkoyama.github.io/numerical-methods-atlas/en/read/incompressible/#1968-the-projection-branch"
                 },
                 "code_urls": [
                   "https://hrkoyama.github.io/code/numerical-methods-atlas/2026-11-21/numart/incompressible.py"
@@ -3740,8 +3740,8 @@
                 },
                 "status": "educational-example",
                 "reading": {
-                  "ja": "https://hrkoyama.github.io/numerical-methods-atlas/ja/read/particle-gravity/",
-                  "en": "https://hrkoyama.github.io/numerical-methods-atlas/en/read/particle-gravity/"
+                  "ja": "https://hrkoyama.github.io/numerical-methods-atlas/ja/read/particle-field-steps/#cic",
+                  "en": "https://hrkoyama.github.io/numerical-methods-atlas/en/read/particle-field-steps/#cic"
                 },
                 "code_urls": [
                   "https://hrkoyama.github.io/code/numerical-methods-atlas/2026-11-21/numart/particle_gravity.py",
@@ -3770,8 +3770,8 @@
                 },
                 "status": "educational-example",
                 "reading": {
-                  "ja": "https://hrkoyama.github.io/numerical-methods-atlas/ja/read/particle-gravity/",
-                  "en": "https://hrkoyama.github.io/numerical-methods-atlas/en/read/particle-gravity/"
+                  "ja": "https://hrkoyama.github.io/numerical-methods-atlas/ja/read/particle-field-steps/#pm",
+                  "en": "https://hrkoyama.github.io/numerical-methods-atlas/en/read/particle-field-steps/#pm"
                 },
                 "code_urls": [
                   "https://hrkoyama.github.io/code/numerical-methods-atlas/2026-11-21/numart/particle_gravity.py"
@@ -4172,8 +4172,8 @@
   "verification_receipt": "https://hrkoyama.github.io/numerical-methods-atlas/code-and-data/verification/2026-11-22-forces.json",
   "source_sha256": {
     "catalog/atlas-crossovers.json": "e9d521da62c793a9d2b2cc8da1f98571a7a1ad2b0353ccda461aff9ba0da62dd",
-    "catalog/atlas-methods.json": "5fccfecb7495e9782f234ad42a661d232ae3192d397fa205497593da8a373751",
-    "numerical-methods-atlas/methods/index.json": "67891ba76befabb268299beda395b9d007da3ac1ab4ff5f19d5f9519a00c827e",
+    "catalog/atlas-methods.json": "0cc0a7140dd7fbf6563ce88d986f2333a931a6bfc44a6f4da5dae8c6e280292a",
+    "numerical-methods-atlas/methods/index.json": "a145c46a71bc9ae67d09ba0b0bf6b52c45c4920d2d5d379706d8b28a460ddcba",
     "numerical-methods-atlas/code-and-data/examples.json": "3fd85a15483d2a8abcd06fc9523da0f4cc7e45d4a835f06355ac424fd5af8cb7",
     "numerical-methods-atlas/code-and-data/verification/2026-11-22-forces.json": "f8fb4b768093f44190180933ec248b6d44a263671431803fddc76ecc7b83a30b",
     "numerical-methods-atlas/assets/biological-models.json": "bf5fc19ef07d4c979a55706ff39904b3a7db020b4aa145b4a33bc89e681e40cb"

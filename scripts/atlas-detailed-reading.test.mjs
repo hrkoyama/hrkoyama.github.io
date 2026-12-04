@@ -1,4 +1,5 @@
 import {methodCount,methodStatusCounts} from './fixtures/atlas-inventory.mjs';
+import {projectAllMethodsMethod} from './fixtures/atlas-all-method-equations-projection.mjs';
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
@@ -101,7 +102,8 @@ test('all 23 formerly unlinked methods have substantive bilingual reading while 
     }
     assert.equal(sections.length,4);assert.ok(chapter.intro[lang].length>40);for(const section of sections)assert.ok(section.paragraphs[lang].join(' ').length>65,id+' '+lang+' '+section.id);
    }
-   assert.equal(m.reading[lang],`/numerical-methods-atlas/${lang}/read/${id==='optimization'?'bratu-multi-inverse':id}/`);
+   // Preserve original URLs through the pinned inverse; current equation fragments are checked for all 171 methods.
+   assert.equal(projectAllMethodsMethod(m).reading[lang],`/numerical-methods-atlas/${lang}/read/${id==='optimization'?'bratu-multi-inverse':id}/`);
   }
  }
  for(const m of methods)assert.ok(m.reading.ja&&m.reading.en,m.id+' has both languages');

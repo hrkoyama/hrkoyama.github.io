@@ -14,8 +14,8 @@ Comparison notes: Assess equilibrium distributions separately from real-time dyn
 
 分布の正しさと実時間の運動の再現を別々に調べる。結合時間・積分刻み・自由度数を明記する。
 
-- Reading (ja): https://hrkoyama.github.io/numerical-methods-atlas/ja/read/thermostats/
-- Reading (en): https://hrkoyama.github.io/numerical-methods-atlas/en/read/thermostats/
+- Reading (ja): https://hrkoyama.github.io/numerical-methods-atlas/ja/read/thermostats/#csvr-exact
+- Reading (en): https://hrkoyama.github.io/numerical-methods-atlas/en/read/thermostats/#csvr-exact
 
 
 
@@ -131,7 +131,7 @@ dX=1.5(.2-X)dt+.8dW,X0=.7。無次元T=1、8/16/32/64刻み、独立32seed×1024
 
 資料ごとの役割と適用条件・照合方法を確認してください。
 
-- 解説: [手法の解説・条件](https://hrkoyama.github.io/numerical-methods-atlas/ja/read/thermostats/)
+- 解説: [手法の解説・条件](https://hrkoyama.github.io/numerical-methods-atlas/ja/read/thermostats/#csvr-exact)
 - 保存結果: [この配布版の保存結果](https://hrkoyama.github.io/code/validated-examples/2026-11-22/thermostats/results/result.json)
 - 検証記録: [配布版の検証記録](https://hrkoyama.github.io/code/validated-examples/2026-11-22/thermostats/verification.json)
 
@@ -288,7 +288,7 @@ These fixed linear constraints do not cover nonlinear molecular constraints,Fixm
 
 Check each resource’s role, applicable conditions and comparison procedure.
 
-- Explanation: [Method explanation and conditions](https://hrkoyama.github.io/numerical-methods-atlas/en/read/thermostats/)
+- Explanation: [Method explanation and conditions](https://hrkoyama.github.io/numerical-methods-atlas/en/read/thermostats/#csvr-exact)
 - Saved result: [Saved results from this edition](https://hrkoyama.github.io/code/validated-examples/2026-11-22/thermostats/results/result.json)
 - Verification receipt: [Edition verification receipt](https://hrkoyama.github.io/code/validated-examples/2026-11-22/thermostats/verification.json)
 

@@ -10,8 +10,8 @@ Scope is limited to small fixed systems and inputs. The coarse Robertson schedul
 
 Other names: DAE法, differential algebraic equation, 微分代数方程式法
 
-- Reading (ja): https://hrkoyama.github.io/numerical-methods-atlas/ja/read/dae/
-- Reading (en): https://hrkoyama.github.io/numerical-methods-atlas/en/read/dae/
+- Reading (ja): https://hrkoyama.github.io/numerical-methods-atlas/ja/read/constrained-time-steps/#dae
+- Reading (en): https://hrkoyama.github.io/numerical-methods-atlas/en/read/constrained-time-steps/#dae
 
 
 
@@ -137,7 +137,7 @@ Robertsonの保存制約DAEと全ODEを同じ固定時間格子で比較し、�
 
 資料ごとの役割と適用条件・照合方法を確認してください。
 
-- 解説: [手法の解説・条件](https://hrkoyama.github.io/numerical-methods-atlas/ja/read/dae/)
+- 解説: [手法の解説・条件](https://hrkoyama.github.io/numerical-methods-atlas/ja/read/constrained-time-steps/#dae)
 - 保存結果: [この配布版の保存結果](https://hrkoyama.github.io/code/validated-examples/2026-11-24/dae-controls/results/result.json)
 - 検証記録: [配布版の検証記録](https://hrkoyama.github.io/code/validated-examples/2026-11-24/dae-controls/verification.json)
 
@@ -301,7 +301,7 @@ Original SHAKE and RATTLE full texts remain unread; selected author lecture note
 
 Check each resource’s role, applicable conditions and comparison procedure.
 
-- Explanation: [Method explanation and conditions](https://hrkoyama.github.io/numerical-methods-atlas/en/read/dae/)
+- Explanation: [Method explanation and conditions](https://hrkoyama.github.io/numerical-methods-atlas/en/read/constrained-time-steps/#dae)
 - Saved result: [Saved results from this edition](https://hrkoyama.github.io/code/validated-examples/2026-11-24/dae-controls/results/result.json)
 - Verification receipt: [Edition verification receipt](https://hrkoyama.github.io/code/validated-examples/2026-11-24/dae-controls/verification.json)
 

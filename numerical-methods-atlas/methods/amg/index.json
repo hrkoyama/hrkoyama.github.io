@@ -16,8 +16,8 @@
   "status": "educational-example",
   "origin": "development-candidate",
   "reading": {
-    "ja": "https://hrkoyama.github.io/numerical-methods-atlas/ja/read/amg/",
-    "en": "https://hrkoyama.github.io/numerical-methods-atlas/en/read/amg/"
+    "ja": "https://hrkoyama.github.io/numerical-methods-atlas/ja/read/linear-algebra-steps/#amg",
+    "en": "https://hrkoyama.github.io/numerical-methods-atlas/en/read/linear-algebra-steps/#amg"
   },
   "code_modules": [],
   "test_files": [],

@@ -10,8 +10,8 @@ Limits of existing releases: Mapped Q1 vector BVP on this annulus only; not P1,g
 
 Other names: Q1 FEM, bilinear finite elements, 双線形有限要素法, mapped Q1, Q1有限要素法
 
-- Reading (ja): https://hrkoyama.github.io/numerical-methods-atlas/ja/read/validation-mesh-boundary/
-- Reading (en): https://hrkoyama.github.io/numerical-methods-atlas/en/read/validation-mesh-boundary/
+- Reading (ja): https://hrkoyama.github.io/numerical-methods-atlas/ja/read/spatial-assembly-steps/#q1-fem
+- Reading (en): https://hrkoyama.github.io/numerical-methods-atlas/en/read/spatial-assembly-steps/#q1-fem
 
 
 
@@ -100,7 +100,7 @@ polarのmapped Q1にCartesian速度2成分を置き、r dr dthetaで2mu epsilon�
 
 資料ごとの役割と適用条件・照合方法を確認してください。
 
-- 解説: [手法の解説・条件](https://hrkoyama.github.io/numerical-methods-atlas/ja/read/validation-mesh-boundary/)
+- 解説: [手法の解説・条件](https://hrkoyama.github.io/numerical-methods-atlas/ja/read/spatial-assembly-steps/#q1-fem)
 - 保存結果: [この配布版の保存結果](https://hrkoyama.github.io/code/validated-examples/2026-11-23/mesh-boundary/results/result.json)
 - 検証記録: [配布版の検証記録](https://hrkoyama.github.io/code/validated-examples/2026-11-23/mesh-boundary/verification.json)
 
@@ -226,7 +226,7 @@ One angle/anisotropy only. Scalar TPFA is not extended to rotated tensors; arbit
 
 Check each resource’s role, applicable conditions and comparison procedure.
 
-- Explanation: [Method explanation and conditions](https://hrkoyama.github.io/numerical-methods-atlas/en/read/validation-mesh-boundary/)
+- Explanation: [Method explanation and conditions](https://hrkoyama.github.io/numerical-methods-atlas/en/read/spatial-assembly-steps/#q1-fem)
 - Saved result: [Saved results from this edition](https://hrkoyama.github.io/code/validated-examples/2026-11-23/mesh-boundary/results/result.json)
 - Verification receipt: [Edition verification receipt](https://hrkoyama.github.io/code/validated-examples/2026-11-23/mesh-boundary/verification.json)
 

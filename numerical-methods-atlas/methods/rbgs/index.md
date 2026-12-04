@@ -10,8 +10,8 @@ See the chapter and implementation for equations, boundaries and checked scope. 
 
 Other names: RBGS法, red black Gauss Seidel, レッドブラックGauss-Seidel法, 赤黒Gauss-Seidel法, 赤黒ガウスザイデル法
 
-- Reading (ja): https://hrkoyama.github.io/numerical-methods-atlas/ja/read/elliptic/
-- Reading (en): https://hrkoyama.github.io/numerical-methods-atlas/en/read/elliptic/
+- Reading (ja): https://hrkoyama.github.io/numerical-methods-atlas/ja/read/stationary-linear/#rbgs
+- Reading (en): https://hrkoyama.github.io/numerical-methods-atlas/en/read/stationary-linear/#rbgs
 
 - Code: https://hrkoyama.github.io/code/numerical-methods-atlas/2026-11-21/numart/linear.py
 - Code: https://hrkoyama.github.io/code/numerical-methods-atlas/2026-11-21/numart/multigrid.py
@@ -75,7 +75,7 @@ Edition and terms: https://hrkoyama.github.io/numerical-methods-atlas/code-and-d
 
 資料ごとの役割と適用条件・照合方法を確認してください。
 
-- 解説: [手法の解説・条件](https://hrkoyama.github.io/numerical-methods-atlas/ja/read/elliptic/)
+- 解説: [手法の解説・条件](https://hrkoyama.github.io/numerical-methods-atlas/ja/read/stationary-linear/#rbgs)
 
 
 #### コード・検証 (`method-execution-ja`)
@@ -160,7 +160,7 @@ No corresponding reference-library card is registered. The problem’s reference
 
 Check each resource’s role, applicable conditions and comparison procedure.
 
-- Explanation: [Method explanation and conditions](https://hrkoyama.github.io/numerical-methods-atlas/en/read/elliptic/)
+- Explanation: [Method explanation and conditions](https://hrkoyama.github.io/numerical-methods-atlas/en/read/stationary-linear/#rbgs)
 
 
 #### Code and validation (`method-execution-en`)

@@ -16,8 +16,8 @@
   "status": "educational-example",
   "origin": "development-candidate",
   "reading": {
-    "ja": "https://hrkoyama.github.io/numerical-methods-atlas/ja/read/validation-geometric-controls/#shake-rattle-pendulum-algorithm",
-    "en": "https://hrkoyama.github.io/numerical-methods-atlas/en/read/validation-geometric-controls/#shake-rattle-pendulum-algorithm"
+    "ja": "https://hrkoyama.github.io/numerical-methods-atlas/ja/read/constrained-time-steps/#rattle",
+    "en": "https://hrkoyama.github.io/numerical-methods-atlas/en/read/constrained-time-steps/#rattle"
   },
   "code_modules": [],
   "test_files": [],

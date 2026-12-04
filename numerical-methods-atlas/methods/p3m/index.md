@@ -10,8 +10,8 @@ See the chapter and implementation for equations, boundaries and checked scope. 
 
 Other names: P3M, P^3M, P³M法, particle particle particle mesh
 
-- Reading (ja): https://hrkoyama.github.io/numerical-methods-atlas/ja/read/particle-gravity/
-- Reading (en): https://hrkoyama.github.io/numerical-methods-atlas/en/read/particle-gravity/
+- Reading (ja): https://hrkoyama.github.io/numerical-methods-atlas/ja/read/particle-field-steps/#p3m
+- Reading (en): https://hrkoyama.github.io/numerical-methods-atlas/en/read/particle-field-steps/#p3m
 
 
 
@@ -43,7 +43,7 @@ Edition and terms: https://hrkoyama.github.io/numerical-methods-atlas/code-and-d
 
 資料ごとの役割と適用条件・照合方法を確認してください。
 
-- 解説: [手法の解説・条件](https://hrkoyama.github.io/numerical-methods-atlas/ja/read/particle-gravity/)
+- 解説: [手法の解説・条件](https://hrkoyama.github.io/numerical-methods-atlas/ja/read/particle-field-steps/#p3m)
 
 
 #### コード・検証 (`method-execution-ja`)
@@ -74,7 +74,7 @@ No reference context is registered for this method’s problem figures.
 
 Check each resource’s role, applicable conditions and comparison procedure.
 
-- Explanation: [Method explanation and conditions](https://hrkoyama.github.io/numerical-methods-atlas/en/read/particle-gravity/)
+- Explanation: [Method explanation and conditions](https://hrkoyama.github.io/numerical-methods-atlas/en/read/particle-field-steps/#p3m)
 
 
 #### Code and validation (`method-execution-en`)

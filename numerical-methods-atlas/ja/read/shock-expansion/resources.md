@@ -9,8 +9,6 @@ https://hrkoyama.github.io/numerical-methods-atlas/ja/read/shock-expansion/
 ## 手法
 
 - [制限付きPPM再構成](<https://hrkoyama.github.io/numerical-methods-atlas/methods/ppm/?lang=ja>)
-- [AUSM系列の流束分割](<https://hrkoyama.github.io/numerical-methods-atlas/methods/ausm/?lang=ja>)
-- [制限付きPPM再構成](<https://hrkoyama.github.io/numerical-methods-atlas/methods/ppm/?lang=ja>)
 
   この問題の保存済み比較データまたは対応する公開検査で使われる手法です。一般的な適用可能性だけでは追加していません。
 - [HLLC](<https://hrkoyama.github.io/numerical-methods-atlas/methods/hllc/?lang=ja>)
@@ -68,11 +66,4 @@ https://hrkoyama.github.io/numerical-methods-atlas/ja/read/shock-expansion/
 
 ## コード・検証
 
-- [制限付きPPM再構成：コード・検証](<https://hrkoyama.github.io/numerical-methods-atlas/methods/ppm/?lang=ja#method-execution-ja>)
-  availability: source
-
-  手法固有の配布版と関連ソースを案内します。固定入力例は別の項目で区別します。
-- [AUSM系列の流束分割：コード・検証](<https://hrkoyama.github.io/numerical-methods-atlas/methods/ausm/?lang=ja#method-execution-ja>)
-  availability: source
-
-  手法固有の配布版と関連ソースを案内します。固定入力例は別の項目で区別します。
+章固有の対応は未登録です。全体一覧：[コード・入力・検証](https://hrkoyama.github.io/numerical-methods-atlas/code-and-data/?lang=ja)

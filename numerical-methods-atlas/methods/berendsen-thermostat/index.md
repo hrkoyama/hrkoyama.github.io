@@ -14,8 +14,8 @@ Comparison notes: Treat as a historical relaxation method; do not assume correct
 
 歴史的な温度緩和法として扱い、NVTでの揺らぎ・応答の測定にはそのまま使わない。
 
-- Reading (ja): https://hrkoyama.github.io/numerical-methods-atlas/ja/read/thermostats/
-- Reading (en): https://hrkoyama.github.io/numerical-methods-atlas/en/read/thermostats/
+- Reading (ja): https://hrkoyama.github.io/numerical-methods-atlas/ja/read/thermostat-equations/#berendsen-thermostat
+- Reading (en): https://hrkoyama.github.io/numerical-methods-atlas/en/read/thermostat-equations/#berendsen-thermostat
 
 
 
@@ -81,7 +81,7 @@ Edition and terms: https://hrkoyama.github.io/numerical-methods-atlas/code-and-d
 
 資料ごとの役割と適用条件・照合方法を確認してください。
 
-- 解説: [手法の解説・条件](https://hrkoyama.github.io/numerical-methods-atlas/ja/read/thermostats/)
+- 解説: [手法の解説・条件](https://hrkoyama.github.io/numerical-methods-atlas/ja/read/thermostat-equations/#berendsen-thermostat)
 - 保存結果: [この配布版の保存結果](https://hrkoyama.github.io/code/validated-examples/2026-11-25/thermostat-constraint-controls/results/result.json)
 - 検証記録: [配布版の検証記録](https://hrkoyama.github.io/code/validated-examples/2026-11-25/thermostat-constraint-controls/verification.json)
 
@@ -169,7 +169,7 @@ Same two-mode quartic system plus a harmonic control; short-time and finite-samp
 
 Check each resource’s role, applicable conditions and comparison procedure.
 
-- Explanation: [Method explanation and conditions](https://hrkoyama.github.io/numerical-methods-atlas/en/read/thermostats/)
+- Explanation: [Method explanation and conditions](https://hrkoyama.github.io/numerical-methods-atlas/en/read/thermostat-equations/#berendsen-thermostat)
 - Saved result: [Saved results from this edition](https://hrkoyama.github.io/code/validated-examples/2026-11-25/thermostat-constraint-controls/results/result.json)
 - Verification receipt: [Edition verification receipt](https://hrkoyama.github.io/code/validated-examples/2026-11-25/thermostat-constraint-controls/verification.json)
 

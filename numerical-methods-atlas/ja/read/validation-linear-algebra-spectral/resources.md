@@ -9,10 +9,6 @@ https://hrkoyama.github.io/numerical-methods-atlas/ja/read/validation-linear-alg
 ## 手法
 
 - [部分ピボットLUと混合精度反復改良](<https://hrkoyama.github.io/numerical-methods-atlas/methods/lu-partial-pivoting/?lang=ja>)
-- [Cholesky分解と三角代入](<https://hrkoyama.github.io/numerical-methods-atlas/methods/cholesky/?lang=ja>)
-- [対称不定値系の教育用MINRES](<https://hrkoyama.github.io/numerical-methods-atlas/methods/minres/?lang=ja>)
-- [SciPy LOBPCGによる一般化固有値比較](<https://hrkoyama.github.io/numerical-methods-atlas/methods/lobpcg/?lang=ja>)
-- [部分ピボットLUと混合精度反復改良](<https://hrkoyama.github.io/numerical-methods-atlas/methods/lu-partial-pivoting/?lang=ja>)
 
   手書き部分ピボットLU・下三角Cholesky・前後代入。
 - [Cholesky分解と三角代入](<https://hrkoyama.github.io/numerical-methods-atlas/methods/cholesky/?lang=ja>)
@@ -33,8 +29,12 @@ https://hrkoyama.github.io/numerical-methods-atlas/ja/read/validation-linear-alg
 - [SciPy LOBPCGによる一般化固有値比較](<https://hrkoyama.github.io/numerical-methods-atlas/methods/lobpcg/?lang=ja>)
 
   要素からK,Mを組み立て、M内積のK^-1M KrylovとSciPy LOBPCGを比較。小規模な厳密K逆前処理。 LOBPCG初期列は{1,x³,x⁶}。K逆Mの次数+2像を初期spanから独立にし、{1,x,x²}の構造的階数欠落を避ける。 同じMの作用を資格済einsumのLinearOperatorで与え、dense-B adapterを通さない。固有値solver自体はSciPy LOBPCG。
+- [部分ピボットLUと混合精度反復改良](<https://hrkoyama.github.io/numerical-methods-atlas/methods/lu-partial-pivoting/?lang=ja>)
+- [Cholesky分解と三角代入](<https://hrkoyama.github.io/numerical-methods-atlas/methods/cholesky/?lang=ja>)
+- [対称不定値系の教育用MINRES](<https://hrkoyama.github.io/numerical-methods-atlas/methods/minres/?lang=ja>)
 - [再始動GMRES](<https://hrkoyama.github.io/numerical-methods-atlas/methods/gmres/?lang=ja>)
 - [Krylov固有値解法](<https://hrkoyama.github.io/numerical-methods-atlas/methods/eigensolvers/?lang=ja>)
+- [SciPy LOBPCGによる一般化固有値比較](<https://hrkoyama.github.io/numerical-methods-atlas/methods/lobpcg/?lang=ja>)
 
 ## 方程式
 
@@ -208,27 +208,11 @@ https://hrkoyama.github.io/numerical-methods-atlas/ja/read/validation-linear-alg
   availability: run
 
   同じ元残差の基準でMINRESとGMRESを比較し、理想Schurの三点スペクトルを検査します。
-- [整合質量FEM弦の一般化固有値](<https://hrkoyama.github.io/numerical-methods-atlas/validation/fem-mass-eigen/?lang=ja>)
-  availability: run
-
-  整合質量のP1弦で、M内積Krylovと実際のSciPy LOBPCGを独立離散スペクトルへ照合します。
 - [明示的再始動Krylovと内部固有値](<https://hrkoyama.github.io/numerical-methods-atlas/validation/restarted-shift-invert/?lang=ja>)
   availability: run
 
   固定長の明示的再始動とshift-invertを、元の固有値問題の残差と作用回数で比較します。
-- [部分ピボットLUと混合精度反復改良：コード・検証](<https://hrkoyama.github.io/numerical-methods-atlas/methods/lu-partial-pivoting/?lang=ja#method-execution-ja>)
-  availability: source
+- [整合質量FEM弦の一般化固有値](<https://hrkoyama.github.io/numerical-methods-atlas/validation/fem-mass-eigen/?lang=ja>)
+  availability: run
 
-  手法固有の配布版と関連ソースを案内します。固定入力例は別の項目で区別します。
-- [Cholesky分解と三角代入：コード・検証](<https://hrkoyama.github.io/numerical-methods-atlas/methods/cholesky/?lang=ja#method-execution-ja>)
-  availability: source
-
-  手法固有の配布版と関連ソースを案内します。固定入力例は別の項目で区別します。
-- [対称不定値系の教育用MINRES：コード・検証](<https://hrkoyama.github.io/numerical-methods-atlas/methods/minres/?lang=ja#method-execution-ja>)
-  availability: source
-
-  手法固有の配布版と関連ソースを案内します。固定入力例は別の項目で区別します。
-- [SciPy LOBPCGによる一般化固有値比較：コード・検証](<https://hrkoyama.github.io/numerical-methods-atlas/methods/lobpcg/?lang=ja#method-execution-ja>)
-  availability: source
-
-  手法固有の配布版と関連ソースを案内します。固定入力例は別の項目で区別します。
+  整合質量のP1弦で、M内積Krylovと実際のSciPy LOBPCGを独立離散スペクトルへ照合します。

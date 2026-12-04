@@ -10,22 +10,14 @@ Resources explicitly registered to the methods, problems and executions of this 
 
 - [Schrodinger eigenproblems](<https://hrkoyama.github.io/numerical-methods-atlas/methods/schrodinger/?lang=en>)
 - [Electronic-structure basis sets](<https://hrkoyama.github.io/numerical-methods-atlas/methods/electronic-bases/?lang=en>)
-- [Hartree–Fock](<https://hrkoyama.github.io/numerical-methods-atlas/methods/hartree-fock/?lang=en>)
 - [Kohn–Sham density functional theory / DFT](<https://hrkoyama.github.io/numerical-methods-atlas/methods/kohn-sham-dft/?lang=en>)
 - [Self-consistent field iteration / SCF](<https://hrkoyama.github.io/numerical-methods-atlas/methods/scf/?lang=en>)
-- [Pulay / DIIS acceleration](<https://hrkoyama.github.io/numerical-methods-atlas/methods/diis/?lang=en>)
 - [Coulomb and Hartree potentials](<https://hrkoyama.github.io/numerical-methods-atlas/methods/hartree-poisson/?lang=en>)
 - [LDA, GGA and hybrid functionals](<https://hrkoyama.github.io/numerical-methods-atlas/methods/xc-functionals/?lang=en>)
-- [Pseudopotentials and PAW](<https://hrkoyama.github.io/numerical-methods-atlas/methods/pseudopotentials/?lang=en>)
-- [Periodic electronic structure and k-point sampling](<https://hrkoyama.github.io/numerical-methods-atlas/methods/k-point/?lang=en>)
 - [Band symmetry groups and irreducible representations](<https://hrkoyama.github.io/numerical-methods-atlas/methods/band-symmetry/?lang=en>)
 - [MP2 perturbation theory](<https://hrkoyama.github.io/numerical-methods-atlas/methods/mp2/?lang=en>)
 - [Configuration interaction / CI](<https://hrkoyama.github.io/numerical-methods-atlas/methods/configuration-interaction/?lang=en>)
-- [Coupled cluster / CCSD(T)](<https://hrkoyama.github.io/numerical-methods-atlas/methods/coupled-cluster/?lang=en>)
-- [CASSCF and multireference methods](<https://hrkoyama.github.io/numerical-methods-atlas/methods/multireference/?lang=en>)
-- [Time-dependent density functional theory / TDDFT](<https://hrkoyama.github.io/numerical-methods-atlas/methods/tddft/?lang=en>)
-- [Quantum Monte Carlo](<https://hrkoyama.github.io/numerical-methods-atlas/methods/quantum-monte-carlo/?lang=en>)
-- [DMRG and tensor networks](<https://hrkoyama.github.io/numerical-methods-atlas/methods/dmrg/?lang=en>)
+- [Born–Oppenheimer molecular dynamics / BOMD](<https://hrkoyama.github.io/numerical-methods-atlas/methods/born-oppenheimer-md/?lang=en>)
 
 ## Equations
 
@@ -84,6 +76,10 @@ No chapter-specific association is registered. Atlas-wide index: [Exact and refe
   availability: run
 
   Compare spherical 1s² closed-shell helium HF and spin-unpolarized Dirac exchange-only LDA. No electron correlation, molecules or periodic systems.
+- [Immutable periodic-helium energy and force reference audit](<https://hrkoyama.github.io/numerical-methods-atlas/validation/periodic-he-reference-cards/?lang=en>)
+  availability: run
+
+  Map saved periodic-He energies and six-coordinate forces to unchanged independent references and criteria.
 - [Minimal-basis H2: RHF, broken-spin UHF and finite-basis FCI](<https://hrkoyama.github.io/numerical-methods-atlas/validation/h2-rhf-uhf-fci/?lang=en>)
   availability: run
 
@@ -92,19 +88,15 @@ No chapter-specific association is registered. Atlas-wide index: [Exact and refe
   availability: run
 
   Demonstrate RHF, MP2 and finite-basis FCI for a tiny fixed three-center H3+ molecule.
-- [Immutable periodic-helium energy and force reference audit](<https://hrkoyama.github.io/numerical-methods-atlas/validation/periodic-he-reference-cards/?lang=en>)
+- [A two-state BO / CP-type model with a short nuclear thermostat coupling](<https://hrkoyama.github.io/numerical-methods-atlas/validation/two-state-bo-cp-ou/?lang=en>)
   availability: run
 
-  Map saved periodic-He energies and six-coordinate forces to unchanged independent references and criteria.
+  Compare a normalized two-state electronic degree of freedom coupled to a nuclear coordinate, short NVE and one nuclear OU bath.
 - [Schrodinger eigenproblems — code and checks](<https://hrkoyama.github.io/numerical-methods-atlas/methods/schrodinger/?lang=en#method-execution-en>)
   availability: source
 
   Method-specific editions and related sources; fixed-input runs are listed separately.
 - [Electronic-structure basis sets — code and checks](<https://hrkoyama.github.io/numerical-methods-atlas/methods/electronic-bases/?lang=en#method-execution-en>)
-  availability: source
-
-  Method-specific editions and related sources; fixed-input runs are listed separately.
-- [Hartree–Fock — code and checks](<https://hrkoyama.github.io/numerical-methods-atlas/methods/hartree-fock/?lang=en#method-execution-en>)
   availability: source
 
   Method-specific editions and related sources; fixed-input runs are listed separately.
@@ -124,19 +116,15 @@ No chapter-specific association is registered. Atlas-wide index: [Exact and refe
   availability: source
 
   Method-specific editions and related sources; fixed-input runs are listed separately.
-- [Pseudopotentials and PAW — code and checks](<https://hrkoyama.github.io/numerical-methods-atlas/methods/pseudopotentials/?lang=en#method-execution-en>)
-  availability: source
-
-  Method-specific editions and related sources; fixed-input runs are listed separately.
-- [Periodic electronic structure and k-point sampling — code and checks](<https://hrkoyama.github.io/numerical-methods-atlas/methods/k-point/?lang=en#method-execution-en>)
-  availability: source
-
-  Method-specific editions and related sources; fixed-input runs are listed separately.
 - [MP2 perturbation theory — code and checks](<https://hrkoyama.github.io/numerical-methods-atlas/methods/mp2/?lang=en#method-execution-en>)
   availability: source
 
   Method-specific editions and related sources; fixed-input runs are listed separately.
 - [Configuration interaction / CI — code and checks](<https://hrkoyama.github.io/numerical-methods-atlas/methods/configuration-interaction/?lang=en#method-execution-en>)
+  availability: source
+
+  Method-specific editions and related sources; fixed-input runs are listed separately.
+- [Born–Oppenheimer molecular dynamics / BOMD — code and checks](<https://hrkoyama.github.io/numerical-methods-atlas/methods/born-oppenheimer-md/?lang=en#method-execution-en>)
   availability: source
 
   Method-specific editions and related sources; fixed-input runs are listed separately.

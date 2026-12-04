@@ -10,8 +10,8 @@ See the chapter and implementation for equations, boundaries and checked scope. 
 
 Other names: SPH法, smoothed particle hydrodynamics, 平滑化粒子法, SPH kernel interpolation, 平滑化粒子流体力学, 粒子法と平滑化粒子流体力学
 
-- Reading (ja): https://hrkoyama.github.io/numerical-methods-atlas/ja/read/particles-sph/
-- Reading (en): https://hrkoyama.github.io/numerical-methods-atlas/en/read/particles-sph/
+- Reading (ja): https://hrkoyama.github.io/numerical-methods-atlas/ja/read/particles-sph/#from-an-integral-to-particles
+- Reading (en): https://hrkoyama.github.io/numerical-methods-atlas/en/read/particles-sph/#from-an-integral-to-particles
 
 - Code: https://hrkoyama.github.io/code/numerical-methods-atlas/2026-11-21/numart/geometry.py
 
@@ -101,7 +101,7 @@ GSPH、摂動した128粒子、t=0.2。初期カーネル再構成誤差は最�
 
 資料ごとの役割と適用条件・照合方法を確認してください。
 
-- 解説: [手法の解説・条件](https://hrkoyama.github.io/numerical-methods-atlas/ja/read/particles-sph/)
+- 解説: [手法の解説・条件](https://hrkoyama.github.io/numerical-methods-atlas/ja/read/particles-sph/#from-an-integral-to-particles)
 
 
 #### コード・検証 (`method-execution-ja`)
@@ -221,7 +221,7 @@ Bind the fixed-input formula, reference, figure and executable code. GSPH with 1
 
 Check each resource’s role, applicable conditions and comparison procedure.
 
-- Explanation: [Method explanation and conditions](https://hrkoyama.github.io/numerical-methods-atlas/en/read/particles-sph/)
+- Explanation: [Method explanation and conditions](https://hrkoyama.github.io/numerical-methods-atlas/en/read/particles-sph/#from-an-integral-to-particles)
 
 
 #### Code and validation (`method-execution-en`)

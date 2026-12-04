@@ -21,54 +21,6 @@
     "groups": {
       "methods": [
         {
-          "id": "jacobi-preconditioner",
-          "name": {
-            "ja": "Jacobi／対角前処理",
-            "en": "Jacobi / diagonal preconditioning"
-          },
-          "url": {
-            "ja": "https://hrkoyama.github.io/numerical-methods-atlas/methods/jacobi-preconditioner/?lang=ja",
-            "en": "https://hrkoyama.github.io/numerical-methods-atlas/methods/jacobi-preconditioner/?lang=en"
-          },
-          "status": "educational-example"
-        },
-        {
-          "id": "ilu0",
-          "name": {
-            "ja": "ピボット選択なしILU(0)",
-            "en": "Unpivoted ILU(0)"
-          },
-          "url": {
-            "ja": "https://hrkoyama.github.io/numerical-methods-atlas/methods/ilu0/?lang=ja",
-            "en": "https://hrkoyama.github.io/numerical-methods-atlas/methods/ilu0/?lang=en"
-          },
-          "status": "educational-example"
-        },
-        {
-          "id": "newton",
-          "name": {
-            "ja": "Armijo減衰Newton法",
-            "en": "Armijo-damped Newton"
-          },
-          "url": {
-            "ja": "https://hrkoyama.github.io/numerical-methods-atlas/methods/newton/?lang=ja",
-            "en": "https://hrkoyama.github.io/numerical-methods-atlas/methods/newton/?lang=en"
-          },
-          "status": "educational-example"
-        },
-        {
-          "id": "newton-krylov",
-          "name": {
-            "ja": "組み立てたJacobianによるNewton–Krylov法",
-            "en": "Newton–Krylov with assembled Jacobian"
-          },
-          "url": {
-            "ja": "https://hrkoyama.github.io/numerical-methods-atlas/methods/newton-krylov/?lang=ja",
-            "en": "https://hrkoyama.github.io/numerical-methods-atlas/methods/newton-krylov/?lang=en"
-          },
-          "status": "educational-example"
-        },
-        {
           "id": "newton",
           "name": {
             "ja": "Armijo減衰Newton法",
@@ -229,6 +181,19 @@
             "en": "Methods used by this problem’s stored comparison data or corresponding public checks, rather than added solely for general applicability."
           },
           "context_problem_id": "cubic-root"
+        },
+        {
+          "id": "newton",
+          "name": {
+            "ja": "Armijo減衰Newton法",
+            "en": "Armijo-damped Newton"
+          },
+          "url": {
+            "ja": "https://hrkoyama.github.io/numerical-methods-atlas/methods/newton/?lang=ja",
+            "en": "https://hrkoyama.github.io/numerical-methods-atlas/methods/newton/?lang=en"
+          },
+          "status": "educational-example",
+          "role": "execution"
         }
       ],
       "equations": [
@@ -509,44 +474,6 @@
       ],
       "code": [
         {
-          "id": "method-jacobi-preconditioner",
-          "name": {
-            "ja": "Jacobi／対角前処理：コード・検証",
-            "en": "Jacobi / diagonal preconditioning — code and checks"
-          },
-          "url": {
-            "ja": "https://hrkoyama.github.io/numerical-methods-atlas/methods/jacobi-preconditioner/?lang=ja#method-execution-ja",
-            "en": "https://hrkoyama.github.io/numerical-methods-atlas/methods/jacobi-preconditioner/?lang=en#method-execution-en"
-          },
-          "availability": "source",
-          "method_ids": [
-            "jacobi-preconditioner"
-          ],
-          "note": {
-            "ja": "手法固有の配布版と関連ソースを案内します。固定入力例は別の項目で区別します。",
-            "en": "Method-specific editions and related sources; fixed-input runs are listed separately."
-          }
-        },
-        {
-          "id": "method-ilu0",
-          "name": {
-            "ja": "ピボット選択なしILU(0)：コード・検証",
-            "en": "Unpivoted ILU(0) — code and checks"
-          },
-          "url": {
-            "ja": "https://hrkoyama.github.io/numerical-methods-atlas/methods/ilu0/?lang=ja#method-execution-ja",
-            "en": "https://hrkoyama.github.io/numerical-methods-atlas/methods/ilu0/?lang=en#method-execution-en"
-          },
-          "availability": "source",
-          "method_ids": [
-            "ilu0"
-          ],
-          "note": {
-            "ja": "手法固有の配布版と関連ソースを案内します。固定入力例は別の項目で区別します。",
-            "en": "Method-specific editions and related sources; fixed-input runs are listed separately."
-          }
-        },
-        {
           "id": "bratu",
           "name": {
             "ja": "1次元Bratu：小さい枝のNewton–GMRES",
@@ -563,237 +490,6 @@
           "note": {
             "ja": "−u''=λexp(u)、β=1・λ=2β²/cosh²(β/2)の小さい枝を零初期値から解く。31/63/127内部点で解析解、独立に再評価した非線形残差、2次格子収束を確認する。",
             "en": "Solve the lower branch of −u''=λexp(u), with β=1 and λ=2β²/cosh²(β/2), starting at zero. Check the analytic solution, recomputed nonlinear residual and second-order refinement on 31/63/127 interior nodes."
-          }
-        },
-        {
-          "id": "bratu-fold-continuation",
-          "name": {
-            "ja": "擬似弧長継続でBratuのfoldを越える",
-            "en": "Crossing the Bratu fold with pseudo-arclength continuation"
-          },
-          "url": {
-            "ja": "https://hrkoyama.github.io/numerical-methods-atlas/validation/bratu-fold-continuation/?lang=ja",
-            "en": "https://hrkoyama.github.io/numerical-methods-atlas/validation/bratu-fold-continuation/?lang=en"
-          },
-          "availability": "run",
-          "method_ids": [
-            "pseudo-arclength-continuation",
-            "newton",
-            "centered-difference"
-          ],
-          "note": {
-            "ja": "同じ1次元Bratu境界値問題の下枝から上枝までを追跡し、接線・fold・独立解析族との空間誤差を調べます。",
-            "en": "Follow the lower and upper branches of the same one-dimensional Bratu boundary-value problem; check tangents, the fold and spatial error against an independent analytic family."
-          }
-        },
-        {
-          "id": "globalization-difficult-starts",
-          "name": {
-            "ja": "同じ難しい初期値に対する線探索と信頼領域",
-            "en": "Line search and trust regions from the same difficult starts"
-          },
-          "url": {
-            "ja": "https://hrkoyama.github.io/numerical-methods-atlas/validation/globalization-difficult-starts/?lang=ja",
-            "en": "https://hrkoyama.github.io/numerical-methods-atlas/validation/globalization-difficult-starts/?lang=en"
-          },
-          "availability": "run",
-          "method_ids": [
-            "newton",
-            "dogleg-trust-region"
-          ],
-          "note": {
-            "ja": "同じ固定初期値からNewton・Armijo・doglegを比較し、真の根と非根停留・予算終了を区別します。",
-            "en": "Compare Newton, Armijo and dogleg from identical fixed starts, distinguishing roots from stationary nonroots and budget exhaustion."
-          }
-        },
-        {
-          "id": "bratu-fold-sensitivity",
-          "name": {
-            "ja": "離散fold近傍のBratu感度",
-            "en": "Bratu sensitivity near the discrete fold"
-          },
-          "url": {
-            "ja": "https://hrkoyama.github.io/numerical-methods-atlas/validation/bratu-fold-sensitivity/?lang=ja",
-            "en": "https://hrkoyama.github.io/numerical-methods-atlas/validation/bratu-fold-sensitivity/?lang=en"
-          },
-          "availability": "run",
-          "method_ids": [
-            "adjoint",
-            "gmres",
-            "centered-difference",
-            "newton"
-          ],
-          "note": {
-            "ja": "離散Bratuのfoldへ近づく6固定点で、状態誤差と線形許容差の影響を分け、独立shooting勾配と照合します。",
-            "en": "At six fixed points approaching the discrete Bratu fold, separate state error from linear-solve tolerance and compare against independent shooting gradients."
-          }
-        },
-        {
-          "id": "bratu-distributed-vjp",
-          "name": {
-            "ja": "分布係数Bratuの行列非形成VJP",
-            "en": "Matrix-free VJP for distributed Bratu coefficients"
-          },
-          "url": {
-            "ja": "https://hrkoyama.github.io/numerical-methods-atlas/validation/bratu-distributed-vjp/?lang=ja",
-            "en": "https://hrkoyama.github.io/numerical-methods-atlas/validation/bratu-distributed-vjp/?lang=en"
-          },
-          "availability": "run",
-          "method_ids": [
-            "adjoint",
-            "gmres",
-            "centered-difference",
-            "newton"
-          ],
-          "note": {
-            "ja": "2重みだけの局所hat作用で8/16/32個の空間係数を表し、目的関数ごとの随伴VJPを全感度参照と比較します。",
-            "en": "Represent8/16/32 spatial controls with two local hat weights per node; compare objective-wise adjoint VJPs with a separate full-sensitivity reference."
-          }
-        },
-        {
-          "id": "robertson-stiff-kinetics",
-          "name": {
-            "ja": "Robertson反応系の初期剛性と実誤差",
-            "en": "Robertson kinetics: initial stiffness and actual error"
-          },
-          "url": {
-            "ja": "https://hrkoyama.github.io/numerical-methods-atlas/validation/robertson-stiff-kinetics/?lang=ja",
-            "en": "https://hrkoyama.github.io/numerical-methods-atlas/validation/robertson-stiff-kinetics/?lang=en"
-          },
-          "availability": "run",
-          "method_ids": [
-            "bdf2",
-            "sdirk2",
-            "step-doubling",
-            "newton"
-          ],
-          "note": {
-            "ja": "短い固定区間でBDF2・SDIRK2・倍分割適応法を、資格済みRadau/BDF参照と比較します。",
-            "en": "Compare BDF2, SDIRK2 and adaptive step doubling on a short fixed interval against qualified Radau and BDF references."
-          }
-        },
-        {
-          "id": "robertson-conservation-dae",
-          "name": {
-            "ja": "Robertson保存制約DAEと公式IDA保存値",
-            "en": "Robertson conservation DAE and stored official IDA values"
-          },
-          "url": {
-            "ja": "https://hrkoyama.github.io/numerical-methods-atlas/validation/robertson-conservation-dae/?lang=ja",
-            "en": "https://hrkoyama.github.io/numerical-methods-atlas/validation/robertson-conservation-dae/?lang=en"
-          },
-          "availability": "run",
-          "method_ids": [
-            "dae",
-            "backward-euler",
-            "newton"
-          ],
-          "note": {
-            "ja": "Robertsonの保存制約DAEと全ODEを同じ固定時間格子で比較し、公式IDA保存値を別に照合します。 初回は元の時間精度・細分化目標4件が未達でした。",
-            "en": "Compare the Robertson conservation DAE and full ODE on the same fixed time grids, with a separate check of stored official IDA values. The first retained run missed four original time-accuracy and refinement goals."
-          }
-        },
-        {
-          "id": "van-der-pol-stiff-transition",
-          "name": {
-            "ja": "van der Polの短時間剛性遷移",
-            "en": "Van der Pol: an early stiffness transition"
-          },
-          "url": {
-            "ja": "https://hrkoyama.github.io/numerical-methods-atlas/validation/van-der-pol-stiff-transition/?lang=ja",
-            "en": "https://hrkoyama.github.io/numerical-methods-atlas/validation/van-der-pol-stiff-transition/?lang=en"
-          },
-          "availability": "run",
-          "method_ids": [
-            "bdf2",
-            "sdirk2",
-            "step-doubling",
-            "newton"
-          ],
-          "note": {
-            "ja": "局所制御と大域誤差を分離します。初回は元209目標中208達成で、μ=1の厳しい適応設定は大域目標2e-5に未達でした。",
-            "en": "Separate local control from global error. The first study met 208 of 209 original targets; the mu = 1 tight adaptive run missed the 2e-5 global goal."
-          }
-        },
-        {
-          "id": "index1-dae-consistent-initialization",
-          "name": {
-            "ja": "index-1 DAEの整合初期化と離散残差",
-            "en": "Consistent initialization and discrete residuals for an index-one DAE"
-          },
-          "url": {
-            "ja": "https://hrkoyama.github.io/numerical-methods-atlas/validation/index1-dae-consistent-initialization/?lang=ja",
-            "en": "https://hrkoyama.github.io/numerical-methods-atlas/validation/index1-dae-consistent-initialization/?lang=en"
-          },
-          "availability": "run",
-          "method_ids": [
-            "dae",
-            "backward-euler",
-            "newton"
-          ],
-          "note": {
-            "ja": "既知の正枝を持つindex-1 DAEで初期化と後退Eulerの誤差・残差を分離します。",
-            "en": "Separate initialization, backward-Euler error and residuals on a known positive index-one DAE branch."
-          }
-        },
-        {
-          "id": "enzyme-qssa",
-          "name": {
-            "ja": "酵素反応の保存と準定常近似",
-            "en": "Enzyme conservation and QSSA"
-          },
-          "url": {
-            "ja": "https://hrkoyama.github.io/numerical-methods-atlas/validation/enzyme-qssa/?lang=ja",
-            "en": "https://hrkoyama.github.io/numerical-methods-atlas/validation/enzyme-qssa/?lang=en"
-          },
-          "availability": "run",
-          "method_ids": [
-            "sdirk2",
-            "step-doubling",
-            "newton",
-            "rk4"
-          ],
-          "note": {
-            "ja": "全4状態と準定常近似を比較し、初期層と積分誤差を分けます。",
-            "en": "Separate the initial layer, integration error and QSSA modeling error in a four-state enzyme mechanism."
-          }
-        },
-        {
-          "id": "method-newton",
-          "name": {
-            "ja": "Armijo減衰Newton法：コード・検証",
-            "en": "Armijo-damped Newton — code and checks"
-          },
-          "url": {
-            "ja": "https://hrkoyama.github.io/numerical-methods-atlas/methods/newton/?lang=ja#method-execution-ja",
-            "en": "https://hrkoyama.github.io/numerical-methods-atlas/methods/newton/?lang=en#method-execution-en"
-          },
-          "availability": "source",
-          "method_ids": [
-            "newton"
-          ],
-          "note": {
-            "ja": "手法固有の配布版と関連ソースを案内します。固定入力例は別の項目で区別します。",
-            "en": "Method-specific editions and related sources; fixed-input runs are listed separately."
-          }
-        },
-        {
-          "id": "method-newton-krylov",
-          "name": {
-            "ja": "組み立てたJacobianによるNewton–Krylov法：コード・検証",
-            "en": "Newton–Krylov with assembled Jacobian — code and checks"
-          },
-          "url": {
-            "ja": "https://hrkoyama.github.io/numerical-methods-atlas/methods/newton-krylov/?lang=ja#method-execution-ja",
-            "en": "https://hrkoyama.github.io/numerical-methods-atlas/methods/newton-krylov/?lang=en#method-execution-en"
-          },
-          "availability": "source",
-          "method_ids": [
-            "newton-krylov"
-          ],
-          "note": {
-            "ja": "手法固有の配布版と関連ソースを案内します。固定入力例は別の項目で区別します。",
-            "en": "Method-specific editions and related sources; fixed-input runs are listed separately."
           }
         },
         {
@@ -903,12 +599,12 @@
   "source_sha256": {
     "catalog/atlas-chapter-links.json": "25052f683597a0f4ad507eaed60c1e3d076628bdbd6501968998b1cbb7a194fe",
     "catalog/atlas-depth-expansion.json": "95872774fa0a0cca0340226eca5f953996e634fcc7674197892e1eae7537ca96",
-    "catalog/atlas-detailed-reading.json": "cb2b696ecda8eca6d1a5901edb9b346ae0409a9bb39af40661fc5559fad97194",
+    "catalog/atlas-detailed-reading.json": "37f91292a8c8bd2348beb3d88be69396a991c7c0b8d908d9ef672250a17dbdbd",
     "catalog/atlas-equations.json": "ecf174410cb43ef1f584f0c3cb50dd790ecc5a41db7bc0040e63b14ba91716a8",
     "catalog/atlas-execution-discovery.json": "59d15442970b7141e411d7d9095476afcb49f7407489f8d1fc727cd965f37f2f",
     "catalog/atlas-execution-examples.json": "b67c3635f42660eaa208073af8addf82777b26337e1b7f2792987f4116fb37c2",
     "catalog/atlas-goals.json": "c91c79682df6d474d166520060d7890cc8b6384a2626ede9c28085fd39b580c5",
-    "catalog/atlas-methods.json": "5fccfecb7495e9782f234ad42a661d232ae3192d397fa205497593da8a373751",
+    "catalog/atlas-methods.json": "0cc0a7140dd7fbf6563ce88d986f2333a931a6bfc44a6f4da5dae8c6e280292a",
     "catalog/atlas-problem-links.json": "aa740ae9edb3fa0f5038cfb8be9acc0c7c1b57f8b8f0b5ff11592b993ed02d7c",
     "catalog/atlas-reference-metadata.json": "67e404b2c1aef9aa5f1cccb16a3ce5c7a35335fc7a5195a63c03e77e2bf3064c",
     "catalog/atlas-reference-supplements.json": "4cf39043693c70e4134cea6de19b89b5c371c910ea5d85a90dcd3e1b2fbb4fef",
@@ -1426,13 +1122,13 @@
     "numerical-methods-atlas/assets/reference-solutions.json": "c33118198faa7b35b4f66d7aad6353206f6d90c848f12e0a059874b91f897edc",
     "numerical-methods-atlas/code-and-data/examples.json": "3fd85a15483d2a8abcd06fc9523da0f4cc7e45d4a835f06355ac424fd5af8cb7",
     "numerical-methods-atlas/code-and-data/verification/2026-11-22-forces.json": "f8fb4b768093f44190180933ec248b6d44a263671431803fddc76ecc7b83a30b",
-    "numerical-methods-atlas/equations/index.json": "e30e688da64a09e6a1417ed6666b1dddb92a3ae45f6e09623a9fb39fd3fa8860",
+    "numerical-methods-atlas/equations/index.json": "fbd63d8a1957d378de44d20a5e4e431eae50e275948ab9dc0e810ba2f0dc448d",
     "numerical-methods-atlas/gallery/preview-manifest.json": "6909b78d8e82a326d7e415d89c1d424be0112b715e55ac751f651117fd9e9e28",
     "numerical-methods-atlas/locales/messages.json": "5afdb797b5d4cd4464220baa7112e0c0a68fbb1e344c35182c58bd9111b91253",
-    "numerical-methods-atlas/methods/index.json": "67891ba76befabb268299beda395b9d007da3ac1ab4ff5f19d5f9519a00c827e",
-    "numerical-methods-atlas/problems/index.json": "22af39c92473b27a9f7fbe26f3bb39f8f6beecbeb93cf46ea07caa49193dcf24",
-    "numerical-methods-atlas/solutions/index.json": "7233934025848d50e64877fd62643c23ca33a020b47d69315404e09de7d0eea3",
-    "numerical-methods-atlas/validation/index.json": "c46a5d786bd1712a571f2413d8ecc2e19fbc969ac1369e9c8e83ccc4f63784f5",
+    "numerical-methods-atlas/methods/index.json": "a145c46a71bc9ae67d09ba0b0bf6b52c45c4920d2d5d379706d8b28a460ddcba",
+    "numerical-methods-atlas/problems/index.json": "780d9011c092b37d6a3dc8d47af03a985731150864e8353a46cb844c299ccfe2",
+    "numerical-methods-atlas/solutions/index.json": "7b6b7cfb86170692d93c3e476bbe0db7a1f2c2908f324ae819cd9c3dde83767b",
+    "numerical-methods-atlas/validation/index.json": "4034ae3ba25485de7dc6b42817b8a512df0cdf6d2556498a208fbd318aa6358d",
     "scripts/atlas_terminology.py": "3abe65776c82d3f0c3fd01396ad9efb799ebba3515b50fe7844db0f01778779c"
   }
 }

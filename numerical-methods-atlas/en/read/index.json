@@ -4,8 +4,8 @@
   "title": "Complete chapter index",
   "description": "Look up every chapter of theory, derivations and worked examples, plus learning resources, by field. The learning guide suggests an order of study.",
   "source": "/catalog/atlas-reading-index.json",
-  "source_sha256": "d1d48d5f83c7dce3787cd9a3a6ce21f14f020e03d61c2ae463476ad1ae03c96d",
-  "chapter_count": 161,
+  "source_sha256": "dfe856b12bccadde77973d51cc07ebf020022204b3013fe9a9c189bb702d194c",
+  "chapter_count": 176,
   "groups": [
     {
       "id": "foundations-time",
@@ -23,6 +23,18 @@
             "en"
           ],
           "search_text": "stability 差分、CFL条件、von Neumann解析、Laxの定理 Differences, CFL, von Neumann analysis, and Lax 基礎・誤差・時間積分 Foundations, error and time integration"
+        },
+        {
+          "id": "spatial-differences",
+          "title": "Compare differences on one advection equation: Taylor expansion, upwinding, LF and LW",
+          "url": "/numerical-methods-atlas/en/read/spatial-differences/",
+          "kind": "chapter",
+          "language": "en",
+          "available_languages": [
+            "ja",
+            "en"
+          ],
+          "search_text": "spatial-differences 同じ移流方程式から差分法を比べる：Taylor展開・風上性・LF・LW Compare differences on one advection equation: Taylor expansion, upwinding, LF and LW 基礎・誤差・時間積分 Foundations, error and time integration"
         },
         {
           "id": "accuracy-stability",
@@ -47,6 +59,42 @@
             "en"
           ],
           "search_text": "time-integration 時間積分とleapfrog法 Time integration and leapfrog 基礎・誤差・時間積分 Foundations, error and time integration"
+        },
+        {
+          "id": "time-step-updates",
+          "title": "Follow Euler, Runge–Kutta and implicit midpoint on one ODE",
+          "url": "/numerical-methods-atlas/en/read/time-step-updates/",
+          "kind": "chapter",
+          "language": "en",
+          "available_languages": [
+            "ja",
+            "en"
+          ],
+          "search_text": "time-step-updates 同じODEからEuler・Runge–Kutta・陰的中点の式を追う Follow Euler, Runge–Kutta and implicit midpoint on one ODE 基礎・誤差・時間積分 Foundations, error and time integration"
+        },
+        {
+          "id": "stiff-adaptive-steps",
+          "title": "Stiff and adaptive ODE steps: stages, error and rejection",
+          "url": "/numerical-methods-atlas/en/read/stiff-adaptive-steps/",
+          "kind": "chapter",
+          "language": "en",
+          "available_languages": [
+            "ja",
+            "en"
+          ],
+          "search_text": "stiff-adaptive-steps 硬いODEと適応刻み：段階式・誤差・棄却 Stiff and adaptive ODE steps: stages, error and rejection 基礎・誤差・時間積分 Foundations, error and time integration"
+        },
+        {
+          "id": "constrained-time-steps",
+          "title": "Constrained time integration: DAE, SHAKE and RATTLE",
+          "url": "/numerical-methods-atlas/en/read/constrained-time-steps/",
+          "kind": "chapter",
+          "language": "en",
+          "available_languages": [
+            "ja",
+            "en"
+          ],
+          "search_text": "constrained-time-steps 拘束時間積分：DAE・SHAKE・RATTLE Constrained time integration: DAE, SHAKE and RATTLE 基礎・誤差・時間積分 Foundations, error and time integration"
         },
         {
           "id": "runge-kutta",
@@ -210,6 +258,42 @@
             "en"
           ],
           "search_text": "elliptic 拡散、楕円型方程式、境界条件、反復法 Diffusion, elliptic equations, boundary conditions, and iteration 楕円型問題・線形代数・近似 Elliptic problems, linear algebra and approximation"
+        },
+        {
+          "id": "stationary-linear",
+          "title": "Thomas, Jacobi, Gauss–Seidel, SOR and multigrid on one Ax=b",
+          "url": "/numerical-methods-atlas/en/read/stationary-linear/",
+          "kind": "chapter",
+          "language": "en",
+          "available_languages": [
+            "ja",
+            "en"
+          ],
+          "search_text": "stationary-linear 同じAx=bからThomas・Jacobi・Gauss–Seidel・SOR・マルチグリッドを比べる Thomas, Jacobi, Gauss–Seidel, SOR and multigrid on one Ax=b 楕円型問題・線形代数・近似 Elliptic problems, linear algebra and approximation"
+        },
+        {
+          "id": "linear-algebra-steps",
+          "title": "Linear algebra: construct factors, preconditioners and eigenspaces",
+          "url": "/numerical-methods-atlas/en/read/linear-algebra-steps/",
+          "kind": "chapter",
+          "language": "en",
+          "available_languages": [
+            "ja",
+            "en"
+          ],
+          "search_text": "linear-algebra-steps 線形代数：分解・前処理・固有空間を作る式 Linear algebra: construct factors, preconditioners and eigenspaces 楕円型問題・線形代数・近似 Elliptic problems, linear algebra and approximation"
+        },
+        {
+          "id": "approximation-quadrature-steps",
+          "title": "Interpolation, quadrature and transforms: construct coefficients and weights",
+          "url": "/numerical-methods-atlas/en/read/approximation-quadrature-steps/",
+          "kind": "chapter",
+          "language": "en",
+          "available_languages": [
+            "ja",
+            "en"
+          ],
+          "search_text": "approximation-quadrature-steps 補間・求積・変換：係数と重みを作る式 Interpolation, quadrature and transforms: construct coefficients and weights 楕円型問題・線形代数・近似 Elliptic problems, linear algebra and approximation"
         },
         {
           "id": "hyperbolic-diffusion",
@@ -483,6 +567,18 @@
           "search_text": "bratu-multi-inverse Bratu逆問題の複数パラメータ化：正則化と識別可能性 Multi-parameter Bratu inversion: regularization and identifiability 自動微分・最適化・逆問題 Differentiation, optimization and inverse problems"
         },
         {
+          "id": "nonlinear-equation-steps",
+          "title": "Nonlinear equations and optimization: linearize, accept and continue",
+          "url": "/numerical-methods-atlas/en/read/nonlinear-equation-steps/",
+          "kind": "chapter",
+          "language": "en",
+          "available_languages": [
+            "ja",
+            "en"
+          ],
+          "search_text": "nonlinear-equation-steps 非線形方程式と最適化：線形化・受理・継続の式 Nonlinear equations and optimization: linearize, accept and continue 自動微分・最適化・逆問題 Differentiation, optimization and inverse problems"
+        },
+        {
           "id": "pinn-operators",
           "title": "PINNs and neural operators",
           "url": "/numerical-methods-atlas/en/read/pinn-operators/",
@@ -608,6 +704,18 @@
             "en"
           ],
           "search_text": "reconstruction Euler再構成：PPM・特性変数・WENO-Z・AUSM Euler reconstruction: PPM, characteristics, WENO-Z and AUSM 流体・衝撃波・定常解法 Fluids, shocks and steady solvers"
+        },
+        {
+          "id": "reconstruction-flux-steps",
+          "title": "Separate reconstruction and flux: PPM, characteristics, AUSM and rotation",
+          "url": "/numerical-methods-atlas/en/read/reconstruction-flux-steps/",
+          "kind": "chapter",
+          "language": "en",
+          "available_languages": [
+            "ja",
+            "en"
+          ],
+          "search_text": "reconstruction-flux-steps 再構成と流束を式で分ける：PPM・特性基底・AUSM・回転 Separate reconstruction and flux: PPM, characteristics, AUSM and rotation 流体・衝撃波・定常解法 Fluids, shocks and steady solvers"
         },
         {
           "id": "limiters",
@@ -965,6 +1073,18 @@
           "search_text": "fem 連続有限要素法：弱形式から疎行列の組立てへ Continuous finite elements: from weak form to sparse assembly 格子・有限要素・連成方程式 Meshes, finite elements and coupled equations"
         },
         {
+          "id": "spatial-assembly-steps",
+          "title": "Spatial constructions: finite elements, residuals, characteristics and fractions",
+          "url": "/numerical-methods-atlas/en/read/spatial-assembly-steps/",
+          "kind": "chapter",
+          "language": "en",
+          "available_languages": [
+            "ja",
+            "en"
+          ],
+          "search_text": "spatial-assembly-steps 空間の構成：有限要素・残差分配・特性線・体積率 Spatial constructions: finite elements, residuals, characteristics and fractions 格子・有限要素・連成方程式 Meshes, finite elements and coupled equations"
+        },
+        {
           "id": "spectral-element",
           "title": "Spectral elements: high-order finite elements and 2D Poisson",
           "url": "/numerical-methods-atlas/en/read/spectral-element/",
@@ -1212,6 +1332,18 @@
           "search_text": "lattice-boltzmann 格子Boltzmann法：衝突、並進、流体運動の回復 Lattice Boltzmann: collide, stream, recover fluid motion 粒子・運動論・輸送 Particles, kinetic methods and transport"
         },
         {
+          "id": "coupled-field-steps",
+          "title": "Coupled fields and particles: shared edges, walls, forces and collisions",
+          "url": "/numerical-methods-atlas/en/read/coupled-field-steps/",
+          "kind": "chapter",
+          "language": "en",
+          "available_languages": [
+            "ja",
+            "en"
+          ],
+          "search_text": "coupled-field-steps 連成場と粒子：共有する辺・壁・力・衝突 Coupled fields and particles: shared edges, walls, forces and collisions 粒子・運動論・輸送 Particles, kinetic methods and transport"
+        },
+        {
           "id": "chapman-enskog",
           "title": "Chapman–Enskog expansion: from populations to transport",
           "url": "/numerical-methods-atlas/en/read/chapman-enskog/",
@@ -1246,6 +1378,18 @@
             "en"
           ],
           "search_text": "particle-gravity 粒子重力：PM、P³M、ツリー、多重極、マルチグリッド Particle gravity: PM, P³M, Tree, multipoles, and multigrid 粒子・運動論・輸送 Particles, kinetic methods and transport"
+        },
+        {
+          "id": "particle-field-steps",
+          "title": "Particles and long-range fields: assignment, kernels and translations",
+          "url": "/numerical-methods-atlas/en/read/particle-field-steps/",
+          "kind": "chapter",
+          "language": "en",
+          "available_languages": [
+            "ja",
+            "en"
+          ],
+          "search_text": "particle-field-steps 粒子と遠距離場：割当て・核・展開移動 Particles and long-range fields: assignment, kernels and translations 粒子・運動論・輸送 Particles, kinetic methods and transport"
         },
         {
           "id": "gravity-boundaries",
@@ -1567,6 +1711,18 @@
           "search_text": "quantum-chemistry 量子化学・DFT：何を近似し、何を解くか Quantum chemistry and DFT: approximations and equations 電磁場・静電場・電子状態 Electromagnetic fields, electrostatics and electronic structure"
         },
         {
+          "id": "electronic-structure-steps",
+          "title": "Electronic structure: determine operators, amplitudes and orbitals",
+          "url": "/numerical-methods-atlas/en/read/electronic-structure-steps/",
+          "kind": "chapter",
+          "language": "en",
+          "available_languages": [
+            "ja",
+            "en"
+          ],
+          "search_text": "electronic-structure-steps 電子状態：演算子・振幅・軌道を決める式 Electronic structure: determine operators, amplitudes and orbitals 電磁場・静電場・電子状態 Electromagnetic fields, electrostatics and electronic structure"
+        },
+        {
           "id": "quantum-atoms",
           "title": "Hydrogenic atoms and helium: runnable validation examples",
           "url": "/numerical-methods-atlas/en/read/quantum-atoms/",
@@ -1730,6 +1886,18 @@
           "search_text": "sde 確率微分方程式 Stochastic differential equations 確率計算・生物・温度制御 Stochastic computation, biology and temperature control"
         },
         {
+          "id": "probability-learning-steps",
+          "title": "Stochastic processes and learning: transitions, losses and updates",
+          "url": "/numerical-methods-atlas/en/read/probability-learning-steps/",
+          "kind": "chapter",
+          "language": "en",
+          "available_languages": [
+            "ja",
+            "en"
+          ],
+          "search_text": "probability-learning-steps 確率過程と学習：遷移則・損失・更新を明示する Stochastic processes and learning: transitions, losses and updates 確率計算・生物・温度制御 Stochastic computation, biology and temperature control"
+        },
+        {
           "id": "biological-models",
           "title": "Biological model equations and numerical verification",
           "url": "/numerical-methods-atlas/en/read/biological-models/",
@@ -1764,6 +1932,18 @@
             "en"
           ],
           "search_text": "thermostats サーモスタット：温度制御と分布の比較 Thermostats: temperature control and distributions 確率計算・生物・温度制御 Stochastic computation, biology and temperature control"
+        },
+        {
+          "id": "thermostat-equations",
+          "title": "Thermostat equations: fluctuations, friction and pair momentum",
+          "url": "/numerical-methods-atlas/en/read/thermostat-equations/",
+          "kind": "chapter",
+          "language": "en",
+          "available_languages": [
+            "ja",
+            "en"
+          ],
+          "search_text": "thermostat-equations 温度制御を式で比較する：揺らぎ・摩擦・対運動量 Thermostat equations: fluctuations, friction and pair momentum 確率計算・生物・温度制御 Stochastic computation, biology and temperature control"
         },
         {
           "id": "validation-models",

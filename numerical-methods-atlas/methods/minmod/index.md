@@ -10,8 +10,8 @@ See the chapter and implementation for equations, boundaries and checked scope. 
 
 Other names: minmod法, minmod limiter, minmod制限関数, minmod勾配制限
 
-- Reading (ja): https://hrkoyama.github.io/numerical-methods-atlas/ja/read/limiters/
-- Reading (en): https://hrkoyama.github.io/numerical-methods-atlas/en/read/limiters/
+- Reading (ja): https://hrkoyama.github.io/numerical-methods-atlas/ja/read/limiters/#five-limiter-functions
+- Reading (en): https://hrkoyama.github.io/numerical-methods-atlas/en/read/limiters/#five-limiter-functions
 
 - Code: https://hrkoyama.github.io/code/numerical-methods-atlas/2026-11-21/numart/limiters.py
 - Code: https://hrkoyama.github.io/code/numerical-methods-atlas/2026-11-21/numart/tvd.py
@@ -328,7 +328,7 @@ p=ρ、音速1、左右密度(1,0.125)・速度0、x0=0.5が一致します。 �
 
 資料ごとの役割と適用条件・照合方法を確認してください。
 
-- 解説: [手法の解説・条件](https://hrkoyama.github.io/numerical-methods-atlas/ja/read/limiters/)
+- 解説: [手法の解説・条件](https://hrkoyama.github.io/numerical-methods-atlas/ja/read/limiters/#five-limiter-functions)
 
 
 #### コード・検証 (`method-execution-ja`)
@@ -694,7 +694,7 @@ Use the original exact family with an independent lower-order operator; no ECHO-
 
 Check each resource’s role, applicable conditions and comparison procedure.
 
-- Explanation: [Method explanation and conditions](https://hrkoyama.github.io/numerical-methods-atlas/en/read/limiters/)
+- Explanation: [Method explanation and conditions](https://hrkoyama.github.io/numerical-methods-atlas/en/read/limiters/#five-limiter-functions)
 
 
 #### Code and validation (`method-execution-en`)

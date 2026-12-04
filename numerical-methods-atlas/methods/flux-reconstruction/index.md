@@ -10,8 +10,8 @@ DG correspondence is for these Radau/Gauss choices, a constant linear flux and a
 
 Other names: FR, FR法, Flux Reconstruction, flux reconstruction method, 流束再構成法, CPR, correction procedure via reconstruction
 
-- Reading (ja): https://hrkoyama.github.io/numerical-methods-atlas/ja/read/flux-reconstruction/
-- Reading (en): https://hrkoyama.github.io/numerical-methods-atlas/en/read/flux-reconstruction/
+- Reading (ja): https://hrkoyama.github.io/numerical-methods-atlas/ja/read/flux-reconstruction/#corrected-flux
+- Reading (en): https://hrkoyama.github.io/numerical-methods-atlas/en/read/flux-reconstruction/#corrected-flux
 
 
 
@@ -87,7 +87,7 @@ Edition and terms: https://hrkoyama.github.io/numerical-methods-atlas/code-and-d
 
 資料ごとの役割と適用条件・照合方法を確認してください。
 
-- 解説: [手法の解説・条件](https://hrkoyama.github.io/numerical-methods-atlas/ja/read/flux-reconstruction/)
+- 解説: [手法の解説・条件](https://hrkoyama.github.io/numerical-methods-atlas/ja/read/flux-reconstruction/#corrected-flux)
 - 保存結果: [この配布版の保存結果](https://hrkoyama.github.io/code/validated-examples/2026-11-23/sem-fr/results/result.json)
 - 検証記録: [配布版の検証記録](https://hrkoyama.github.io/code/validated-examples/2026-11-23/sem-fr/verification.json)
 
@@ -194,7 +194,7 @@ Dimensionless u_t+u_x=0 on[0,1), periodic boundary, initial0.4+sin(2pi x), analy
 
 Check each resource’s role, applicable conditions and comparison procedure.
 
-- Explanation: [Method explanation and conditions](https://hrkoyama.github.io/numerical-methods-atlas/en/read/flux-reconstruction/)
+- Explanation: [Method explanation and conditions](https://hrkoyama.github.io/numerical-methods-atlas/en/read/flux-reconstruction/#corrected-flux)
 - Saved result: [Saved results from this edition](https://hrkoyama.github.io/code/validated-examples/2026-11-23/sem-fr/results/result.json)
 - Verification receipt: [Edition verification receipt](https://hrkoyama.github.io/code/validated-examples/2026-11-23/sem-fr/verification.json)
 

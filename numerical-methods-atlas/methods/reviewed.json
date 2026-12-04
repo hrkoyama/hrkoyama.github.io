@@ -27,8 +27,8 @@
       "status": "educational-example",
       "origin": "existing-coverage-catalog",
       "reading": {
-        "ja": "https://hrkoyama.github.io/numerical-methods-atlas/ja/read/stability/",
-        "en": "https://hrkoyama.github.io/numerical-methods-atlas/en/read/stability/"
+        "ja": "https://hrkoyama.github.io/numerical-methods-atlas/ja/read/spatial-differences/#upwind",
+        "en": "https://hrkoyama.github.io/numerical-methods-atlas/en/read/spatial-differences/#upwind"
       },
       "code_modules": [
         "advection"
@@ -16942,8 +16942,8 @@
       "status": "educational-example",
       "origin": "existing-coverage-catalog",
       "reading": {
-        "ja": "https://hrkoyama.github.io/numerical-methods-atlas/ja/read/time-integration/",
-        "en": "https://hrkoyama.github.io/numerical-methods-atlas/en/read/time-integration/"
+        "ja": "https://hrkoyama.github.io/numerical-methods-atlas/ja/read/time-step-updates/#rk4",
+        "en": "https://hrkoyama.github.io/numerical-methods-atlas/en/read/time-step-updates/#rk4"
       },
       "code_modules": [
         "time_integration",
@@ -33137,8 +33137,8 @@
       "status": "educational-example",
       "origin": "existing-coverage-catalog",
       "reading": {
-        "ja": "https://hrkoyama.github.io/numerical-methods-atlas/ja/read/stiff-integration/",
-        "en": "https://hrkoyama.github.io/numerical-methods-atlas/en/read/stiff-integration/"
+        "ja": "https://hrkoyama.github.io/numerical-methods-atlas/ja/read/stiff-adaptive-steps/#sdirk2",
+        "en": "https://hrkoyama.github.io/numerical-methods-atlas/en/read/stiff-adaptive-steps/#sdirk2"
       },
       "code_modules": [
         "stiff"
@@ -35442,8 +35442,8 @@
       "status": "educational-example",
       "origin": "existing-coverage-catalog",
       "reading": {
-        "ja": "https://hrkoyama.github.io/numerical-methods-atlas/ja/read/symplectic/",
-        "en": "https://hrkoyama.github.io/numerical-methods-atlas/en/read/symplectic/"
+        "ja": "https://hrkoyama.github.io/numerical-methods-atlas/ja/read/symplectic/#split-the-hamiltonian-compose-exact-subflows",
+        "en": "https://hrkoyama.github.io/numerical-methods-atlas/en/read/symplectic/#split-the-hamiltonian-compose-exact-subflows"
       },
       "code_modules": [
         "hamiltonian"
@@ -44215,8 +44215,8 @@
       "status": "educational-example",
       "origin": "existing-coverage-catalog",
       "reading": {
-        "ja": "https://hrkoyama.github.io/numerical-methods-atlas/ja/read/sparse-nonlinear/",
-        "en": "https://hrkoyama.github.io/numerical-methods-atlas/en/read/sparse-nonlinear/"
+        "ja": "https://hrkoyama.github.io/numerical-methods-atlas/ja/read/nonlinear-equation-steps/#newton",
+        "en": "https://hrkoyama.github.io/numerical-methods-atlas/en/read/nonlinear-equation-steps/#newton"
       },
       "code_modules": [
         "krylov"
@@ -76349,8 +76349,8 @@
       "status": "educational-example",
       "origin": "existing-coverage-catalog",
       "reading": {
-        "ja": "https://hrkoyama.github.io/numerical-methods-atlas/ja/read/elliptic/",
-        "en": "https://hrkoyama.github.io/numerical-methods-atlas/en/read/elliptic/"
+        "ja": "https://hrkoyama.github.io/numerical-methods-atlas/ja/read/stationary-linear/#multigrid",
+        "en": "https://hrkoyama.github.io/numerical-methods-atlas/en/read/stationary-linear/#multigrid"
       },
       "code_modules": [
         "linear",
@@ -77838,8 +77838,8 @@
       "status": "educational-example",
       "origin": "existing-coverage-catalog",
       "reading": {
-        "ja": "https://hrkoyama.github.io/numerical-methods-atlas/ja/read/fem/",
-        "en": "https://hrkoyama.github.io/numerical-methods-atlas/en/read/fem/"
+        "ja": "https://hrkoyama.github.io/numerical-methods-atlas/ja/read/spatial-assembly-steps/#p1-fem",
+        "en": "https://hrkoyama.github.io/numerical-methods-atlas/en/read/spatial-assembly-steps/#p1-fem"
       },
       "code_modules": [
         "fem"
@@ -78757,8 +78757,8 @@
       "status": "educational-example",
       "origin": "existing-coverage-catalog",
       "reading": {
-        "ja": "https://hrkoyama.github.io/numerical-methods-atlas/ja/read/basis-functions/",
-        "en": "https://hrkoyama.github.io/numerical-methods-atlas/en/read/basis-functions/"
+        "ja": "https://hrkoyama.github.io/numerical-methods-atlas/ja/read/basis-functions/#legendre-modes-and-orthonormal-modes",
+        "en": "https://hrkoyama.github.io/numerical-methods-atlas/en/read/basis-functions/#legendre-modes-and-orthonormal-modes"
       },
       "code_modules": [
         "basis"
@@ -79079,8 +79079,8 @@
       "status": "educational-example",
       "origin": "existing-coverage-catalog",
       "reading": {
-        "ja": "https://hrkoyama.github.io/numerical-methods-atlas/ja/read/basis-functions/",
-        "en": "https://hrkoyama.github.io/numerical-methods-atlas/en/read/basis-functions/"
+        "ja": "https://hrkoyama.github.io/numerical-methods-atlas/ja/read/basis-functions/#nodal-lagrange-functions-represent-the-same-space",
+        "en": "https://hrkoyama.github.io/numerical-methods-atlas/en/read/basis-functions/#nodal-lagrange-functions-represent-the-same-space"
       },
       "code_modules": [
         "basis"
@@ -79403,8 +79403,8 @@
       "status": "educational-example",
       "origin": "existing-coverage-catalog",
       "reading": {
-        "ja": "https://hrkoyama.github.io/numerical-methods-atlas/ja/read/particle-gravity/",
-        "en": "https://hrkoyama.github.io/numerical-methods-atlas/en/read/particle-gravity/"
+        "ja": "https://hrkoyama.github.io/numerical-methods-atlas/ja/read/particle-field-steps/#barnes-hut",
+        "en": "https://hrkoyama.github.io/numerical-methods-atlas/en/read/particle-field-steps/#barnes-hut"
       },
       "code_modules": [
         "particle_gravity"
@@ -80134,8 +80134,8 @@
       "status": "educational-example",
       "origin": "existing-coverage-catalog",
       "reading": {
-        "ja": "https://hrkoyama.github.io/numerical-methods-atlas/ja/read/particle-gravity/",
-        "en": "https://hrkoyama.github.io/numerical-methods-atlas/en/read/particle-gravity/"
+        "ja": "https://hrkoyama.github.io/numerical-methods-atlas/ja/read/particle-field-steps/#pm",
+        "en": "https://hrkoyama.github.io/numerical-methods-atlas/en/read/particle-field-steps/#pm"
       },
       "code_modules": [
         "particle_gravity"
@@ -81851,8 +81851,8 @@
       "status": "educational-example",
       "origin": "curated-quantum-reading",
       "reading": {
-        "ja": "https://hrkoyama.github.io/numerical-methods-atlas/ja/read/quantum-chemistry/#hartree-fock",
-        "en": "https://hrkoyama.github.io/numerical-methods-atlas/en/read/quantum-chemistry/#hartree-fock"
+        "ja": "https://hrkoyama.github.io/numerical-methods-atlas/ja/read/electronic-structure-steps/#hartree-fock",
+        "en": "https://hrkoyama.github.io/numerical-methods-atlas/en/read/electronic-structure-steps/#hartree-fock"
       },
       "code_modules": [],
       "test_files": [],
@@ -86725,8 +86725,8 @@
       "status": "educational-example",
       "origin": "development-candidate",
       "reading": {
-        "ja": "https://hrkoyama.github.io/numerical-methods-atlas/ja/read/ewald/",
-        "en": "https://hrkoyama.github.io/numerical-methods-atlas/en/read/ewald/"
+        "ja": "https://hrkoyama.github.io/numerical-methods-atlas/ja/read/ewald/#model",
+        "en": "https://hrkoyama.github.io/numerical-methods-atlas/en/read/ewald/#model"
       },
       "code_modules": [],
       "test_files": [],
@@ -88219,8 +88219,8 @@
       "status": "educational-example",
       "origin": "development-candidate",
       "reading": {
-        "ja": "https://hrkoyama.github.io/numerical-methods-atlas/ja/read/pme/",
-        "en": "https://hrkoyama.github.io/numerical-methods-atlas/en/read/pme/"
+        "ja": "https://hrkoyama.github.io/numerical-methods-atlas/ja/read/particle-field-steps/#pme",
+        "en": "https://hrkoyama.github.io/numerical-methods-atlas/en/read/particle-field-steps/#pme"
       },
       "code_modules": [],
       "test_files": [],
@@ -89233,8 +89233,8 @@
       "status": "educational-example",
       "origin": "development-candidate",
       "reading": {
-        "ja": "https://hrkoyama.github.io/numerical-methods-atlas/ja/read/spme/",
-        "en": "https://hrkoyama.github.io/numerical-methods-atlas/en/read/spme/"
+        "ja": "https://hrkoyama.github.io/numerical-methods-atlas/ja/read/particle-field-steps/#spme",
+        "en": "https://hrkoyama.github.io/numerical-methods-atlas/en/read/particle-field-steps/#spme"
       },
       "code_modules": [],
       "test_files": [],

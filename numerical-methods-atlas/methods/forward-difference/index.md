@@ -10,8 +10,8 @@ See the chapter and implementation for equations, boundaries and checked scope. 
 
 Other names: 前進差分, 前進差分法, forward difference, forward finite difference
 
-- Reading (ja): https://hrkoyama.github.io/numerical-methods-atlas/ja/read/stability/
-- Reading (en): https://hrkoyama.github.io/numerical-methods-atlas/en/read/stability/
+- Reading (ja): https://hrkoyama.github.io/numerical-methods-atlas/ja/read/spatial-differences/#forward-difference
+- Reading (en): https://hrkoyama.github.io/numerical-methods-atlas/en/read/spatial-differences/#forward-difference
 
 - Code: https://hrkoyama.github.io/code/numerical-methods-atlas/2026-11-21/numart/advection.py
 
@@ -43,7 +43,7 @@ Edition and terms: https://hrkoyama.github.io/numerical-methods-atlas/code-and-d
 
 資料ごとの役割と適用条件・照合方法を確認してください。
 
-- 解説: [手法の解説・条件](https://hrkoyama.github.io/numerical-methods-atlas/ja/read/stability/)
+- 解説: [手法の解説・条件](https://hrkoyama.github.io/numerical-methods-atlas/ja/read/spatial-differences/#forward-difference)
 
 
 #### コード・検証 (`method-execution-ja`)
@@ -95,7 +95,7 @@ No reference context is registered for this method’s problem figures.
 
 Check each resource’s role, applicable conditions and comparison procedure.
 
-- Explanation: [Method explanation and conditions](https://hrkoyama.github.io/numerical-methods-atlas/en/read/stability/)
+- Explanation: [Method explanation and conditions](https://hrkoyama.github.io/numerical-methods-atlas/en/read/spatial-differences/#forward-difference)
 
 
 #### Code and validation (`method-execution-en`)

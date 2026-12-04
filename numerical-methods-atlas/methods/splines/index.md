@@ -10,8 +10,8 @@ PCHIP is generally C1, not necessarily C2. Best approximation, extrapolation and
 
 Other names: スプライン, スプライン補間法, spline interpolation
 
-- Reading (ja): https://hrkoyama.github.io/numerical-methods-atlas/ja/read/splines/
-- Reading (en): https://hrkoyama.github.io/numerical-methods-atlas/en/read/splines/
+- Reading (ja): https://hrkoyama.github.io/numerical-methods-atlas/ja/read/approximation-quadrature-steps/#splines
+- Reading (en): https://hrkoyama.github.io/numerical-methods-atlas/en/read/approximation-quadrature-steps/#splines
 
 
 
@@ -77,7 +77,7 @@ PCHIPは通常C1でありC2とは限りません。一般データの最良近�
 
 資料ごとの役割と適用条件・照合方法を確認してください。
 
-- 解説: [手法の解説・条件](https://hrkoyama.github.io/numerical-methods-atlas/ja/read/splines/)
+- 解説: [手法の解説・条件](https://hrkoyama.github.io/numerical-methods-atlas/ja/read/approximation-quadrature-steps/#splines)
 - 保存結果: [この配布版の保存結果](https://hrkoyama.github.io/code/validated-examples/2026-11-25/approximation-controls/results/result.json)
 - 検証記録: [配布版の検証記録](https://hrkoyama.github.io/code/validated-examples/2026-11-25/approximation-controls/verification.json)
 
@@ -169,7 +169,7 @@ PCHIP is generally C1, not necessarily C2. Best approximation, extrapolation and
 
 Check each resource’s role, applicable conditions and comparison procedure.
 
-- Explanation: [Method explanation and conditions](https://hrkoyama.github.io/numerical-methods-atlas/en/read/splines/)
+- Explanation: [Method explanation and conditions](https://hrkoyama.github.io/numerical-methods-atlas/en/read/approximation-quadrature-steps/#splines)
 - Saved result: [Saved results from this edition](https://hrkoyama.github.io/code/validated-examples/2026-11-25/approximation-controls/results/result.json)
 - Verification receipt: [Edition verification receipt](https://hrkoyama.github.io/code/validated-examples/2026-11-25/approximation-controls/verification.json)
 

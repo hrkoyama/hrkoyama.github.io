@@ -9,7 +9,6 @@ Resources explicitly registered to the methods, problems and executions of this 
 ## Methods
 
 - [Gaussian and adaptive quadrature](<https://hrkoyama.github.io/numerical-methods-atlas/methods/quadrature/?lang=en>)
-- [Gauss–Kronrod G7/K15](<https://hrkoyama.github.io/numerical-methods-atlas/methods/gauss-kronrod/?lang=en>)
 
 ## Equations
 
@@ -46,10 +45,6 @@ No chapter-specific association is registered. Atlas-wide index: [Exact and refe
 
   Forty-two fixed cubatures compare a smooth product and an interaction product.
 - [Gaussian and adaptive quadrature — code and checks](<https://hrkoyama.github.io/numerical-methods-atlas/methods/quadrature/?lang=en#method-execution-en>)
-  availability: source
-
-  Method-specific editions and related sources; fixed-input runs are listed separately.
-- [Gauss–Kronrod G7/K15 — code and checks](<https://hrkoyama.github.io/numerical-methods-atlas/methods/gauss-kronrod/?lang=en#method-execution-en>)
   availability: source
 
   Method-specific editions and related sources; fixed-input runs are listed separately.

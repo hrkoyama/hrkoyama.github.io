@@ -36530,8 +36530,8 @@
     "numerical-methods-atlas/code-and-data/examples.json": "3fd85a15483d2a8abcd06fc9523da0f4cc7e45d4a835f06355ac424fd5af8cb7",
     "numerical-methods-atlas/code-and-data/verification/2026-11-22-forces.json": "f8fb4b768093f44190180933ec248b6d44a263671431803fddc76ecc7b83a30b",
     "numerical-methods-atlas/gallery/index.json": "d7c2251dc5efaf9e022e0ef872bd7269fc921b04b650e9a2e3072fab2cc53344",
-    "numerical-methods-atlas/methods/index.json": "67891ba76befabb268299beda395b9d007da3ac1ab4ff5f19d5f9519a00c827e",
-    "numerical-methods-atlas/solutions/index.json": "7233934025848d50e64877fd62643c23ca33a020b47d69315404e09de7d0eea3",
+    "numerical-methods-atlas/methods/index.json": "a145c46a71bc9ae67d09ba0b0bf6b52c45c4920d2d5d379706d8b28a460ddcba",
+    "numerical-methods-atlas/solutions/index.json": "7b6b7cfb86170692d93c3e476bbe0db7a1f2c2908f324ae819cd9c3dde83767b",
     "numerical-methods-atlas/test-cases/index.json": "b36b77c8c25bbaedeab48a56bf459a1514867584e8badbd44b772fe537a1fab2",
     "scripts/atlas_terminology.py": "3abe65776c82d3f0c3fd01396ad9efb799ebba3515b50fe7844db0f01778779c"
   }

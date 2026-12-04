@@ -9,8 +9,6 @@ Resources explicitly registered to the methods, problems and executions of this 
 ## Methods
 
 - [Constrained transport / CT](<https://hrkoyama.github.io/numerical-methods-atlas/methods/ct/?lang=en>)
-- [GLM divergence cleaning](<https://hrkoyama.github.io/numerical-methods-atlas/methods/glm/?lang=en>)
-- [Constrained transport / CT](<https://hrkoyama.github.io/numerical-methods-atlas/methods/ct/?lang=en>)
 
   Methods from explicitly bound supplementary examples and, where present, the common execution example. No release for a different problem is borrowed.
 - [GLM divergence cleaning](<https://hrkoyama.github.io/numerical-methods-atlas/methods/glm/?lang=en>)
@@ -155,14 +153,6 @@ Resources explicitly registered to the methods, problems and executions of this 
   availability: run
 
   Evolve compressible ideal-MHD Orszag-Tang to T.2 and check density/pressure in interacting compression/shock structure against an independent finite-grid reference.
-- [Magnetic loop: independent 2D reference and refinement](<https://hrkoyama.github.io/numerical-methods-atlas/validation/magnetic-loop-independent/?lang=en>)
-  availability: run
-
-  Compare genuine 2D magnetic-loop transport with final conserved fields from independent Athena++, qualified in space and time.
-- [CT and GLM: mesh/time convergence of a moving magnetostatic equilibrium](<https://hrkoyama.github.io/numerical-methods-atlas/validation/ct-glm-smooth-convergence/?lang=en>)
-  availability: run
-
-  Use a constructed exact equilibrium with nonzero magnetic force balanced by a pressure gradient, matching CT/GLM initial cell states, flux speed bound and time-step sequence.
 - [Brio–Wu: HLLD and a conservatively restricted numerical reference](<https://hrkoyama.github.io/numerical-methods-atlas/code-and-data/examples/brio-wu/?lang=en>)
   availability: run
 
@@ -175,11 +165,7 @@ Resources explicitly registered to the methods, problems and executions of this 
   availability: run
 
   Evolve all eight conserved variables and compare circular polarization, including nonzero Bz/vz, against analytic cell means.
-- [Constrained transport / CT — code and checks](<https://hrkoyama.github.io/numerical-methods-atlas/methods/ct/?lang=en#method-execution-en>)
-  availability: source
+- [Magnetic loop: independent 2D reference and refinement](<https://hrkoyama.github.io/numerical-methods-atlas/validation/magnetic-loop-independent/?lang=en>)
+  availability: run
 
-  Method-specific editions and related sources; fixed-input runs are listed separately.
-- [GLM divergence cleaning — code and checks](<https://hrkoyama.github.io/numerical-methods-atlas/methods/glm/?lang=en#method-execution-en>)
-  availability: source
-
-  Method-specific editions and related sources; fixed-input runs are listed separately.
+  Compare genuine 2D magnetic-loop transport with final conserved fields from independent Athena++, qualified in space and time.

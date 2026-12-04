@@ -10,8 +10,8 @@ See the chapter and implementation for equations, boundaries and checked scope. 
 
 Other names: dual time stepping, デュアルタイムステッピング, 二重時間積分法, 二重時間法
 
-- Reading (ja): https://hrkoyama.github.io/numerical-methods-atlas/ja/read/advanced/
-- Reading (en): https://hrkoyama.github.io/numerical-methods-atlas/en/read/advanced/
+- Reading (ja): https://hrkoyama.github.io/numerical-methods-atlas/ja/read/advanced/#dual-time-stepping
+- Reading (en): https://hrkoyama.github.io/numerical-methods-atlas/en/read/advanced/#dual-time-stepping
 
 - Code: https://hrkoyama.github.io/code/numerical-methods-atlas/2026-11-21/numart/advection.py
 - Code: https://hrkoyama.github.io/code/numerical-methods-atlas/2026-11-21/numart/roe_properties.py
@@ -48,7 +48,7 @@ Edition and terms: https://hrkoyama.github.io/numerical-methods-atlas/code-and-d
 
 資料ごとの役割と適用条件・照合方法を確認してください。
 
-- 解説: [手法の解説・条件](https://hrkoyama.github.io/numerical-methods-atlas/ja/read/advanced/)
+- 解説: [手法の解説・条件](https://hrkoyama.github.io/numerical-methods-atlas/ja/read/advanced/#dual-time-stepping)
 
 
 #### コード・検証 (`method-execution-ja`)
@@ -102,7 +102,7 @@ No reference context is registered for this method’s problem figures.
 
 Check each resource’s role, applicable conditions and comparison procedure.
 
-- Explanation: [Method explanation and conditions](https://hrkoyama.github.io/numerical-methods-atlas/en/read/advanced/)
+- Explanation: [Method explanation and conditions](https://hrkoyama.github.io/numerical-methods-atlas/en/read/advanced/#dual-time-stepping)
 
 
 #### Code and validation (`method-execution-en`)

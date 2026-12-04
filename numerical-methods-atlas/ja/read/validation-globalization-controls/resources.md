@@ -8,7 +8,6 @@ https://hrkoyama.github.io/numerical-methods-atlas/ja/read/validation-globalizat
 
 ## 手法
 
-- [小固定系のdogleg信頼領域法](<https://hrkoyama.github.io/numerical-methods-atlas/methods/dogleg-trust-region/?lang=ja>)
 - [Armijo減衰Newton法](<https://hrkoyama.github.io/numerical-methods-atlas/methods/newton/?lang=ja>)
 
   原残差とスケール付きmeritを分離し、Euclidean doglegと全試行ledgerを保存します。
@@ -16,6 +15,7 @@ https://hrkoyama.github.io/numerical-methods-atlas/ja/read/validation-globalizat
 
   原残差とスケール付きmeritを分離し、Euclidean doglegと全試行ledgerを保存します。
 - [Armijo減衰Newton法](<https://hrkoyama.github.io/numerical-methods-atlas/methods/newton/?lang=ja>)
+- [小固定系のdogleg信頼領域法](<https://hrkoyama.github.io/numerical-methods-atlas/methods/dogleg-trust-region/?lang=ja>)
 
 ## 方程式
 
@@ -77,7 +77,3 @@ https://hrkoyama.github.io/numerical-methods-atlas/ja/read/validation-globalizat
   availability: run
 
   同じ固定初期値からNewton・Armijo・doglegを比較し、真の根と非根停留・予算終了を区別します。
-- [小固定系のdogleg信頼領域法：コード・検証](<https://hrkoyama.github.io/numerical-methods-atlas/methods/dogleg-trust-region/?lang=ja#method-execution-ja>)
-  availability: source
-
-  手法固有の配布版と関連ソースを案内します。固定入力例は別の項目で区別します。

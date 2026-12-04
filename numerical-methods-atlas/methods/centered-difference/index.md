@@ -10,8 +10,8 @@ See the chapter and implementation for equations, boundaries and checked scope. 
 
 Other names: 中心差分, 中心差分法, 中央差分, central difference, central finite difference
 
-- Reading (ja): https://hrkoyama.github.io/numerical-methods-atlas/ja/read/stability/
-- Reading (en): https://hrkoyama.github.io/numerical-methods-atlas/en/read/stability/
+- Reading (ja): https://hrkoyama.github.io/numerical-methods-atlas/ja/read/spatial-differences/#centered-difference
+- Reading (en): https://hrkoyama.github.io/numerical-methods-atlas/en/read/spatial-differences/#centered-difference
 
 - Code: https://hrkoyama.github.io/code/numerical-methods-atlas/2026-11-21/numart/advection.py
 
@@ -476,7 +476,7 @@ Robin問題は一意なので平均ゲージを重ねません。境界条件の
 
 資料ごとの役割と適用条件・照合方法を確認してください。
 
-- 解説: [手法の解説・条件](https://hrkoyama.github.io/numerical-methods-atlas/ja/read/stability/)
+- 解説: [手法の解説・条件](https://hrkoyama.github.io/numerical-methods-atlas/ja/read/spatial-differences/#centered-difference)
 
 
 #### コード・検証 (`method-execution-ja`)
@@ -1141,7 +1141,7 @@ Bind the fixed-input formula, reference, figure and executable code. Axisymmetri
 
 Check each resource’s role, applicable conditions and comparison procedure.
 
-- Explanation: [Method explanation and conditions](https://hrkoyama.github.io/numerical-methods-atlas/en/read/stability/)
+- Explanation: [Method explanation and conditions](https://hrkoyama.github.io/numerical-methods-atlas/en/read/spatial-differences/#centered-difference)
 
 
 #### Code and validation (`method-execution-en`)

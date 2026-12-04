@@ -14,8 +14,8 @@ Comparison notes: Relevant when momentum transport matters. Verify matched frict
 
 流体的な運動量輸送を扱う場合の候補。摩擦・雑音の対応、距離重み、有限刻みの影響を検証する。
 
-- Reading (ja): https://hrkoyama.github.io/numerical-methods-atlas/ja/read/thermostats/
-- Reading (en): https://hrkoyama.github.io/numerical-methods-atlas/en/read/thermostats/
+- Reading (ja): https://hrkoyama.github.io/numerical-methods-atlas/ja/read/thermostat-equations/#dpd-thermostat
+- Reading (en): https://hrkoyama.github.io/numerical-methods-atlas/en/read/thermostat-equations/#dpd-thermostat
 
 
 
@@ -48,7 +48,7 @@ Edition and terms: https://hrkoyama.github.io/numerical-methods-atlas/code-and-d
 
 資料ごとの役割と適用条件・照合方法を確認してください。
 
-- 解説: [手法の解説・条件](https://hrkoyama.github.io/numerical-methods-atlas/ja/read/thermostats/)
+- 解説: [手法の解説・条件](https://hrkoyama.github.io/numerical-methods-atlas/ja/read/thermostat-equations/#dpd-thermostat)
 
 
 #### コード・検証 (`method-execution-ja`)
@@ -79,7 +79,7 @@ No reference context is registered for this method’s problem figures.
 
 Check each resource’s role, applicable conditions and comparison procedure.
 
-- Explanation: [Method explanation and conditions](https://hrkoyama.github.io/numerical-methods-atlas/en/read/thermostats/)
+- Explanation: [Method explanation and conditions](https://hrkoyama.github.io/numerical-methods-atlas/en/read/thermostat-equations/#dpd-thermostat)
 
 
 #### Code and validation (`method-execution-en`)

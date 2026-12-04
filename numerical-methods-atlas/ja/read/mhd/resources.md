@@ -9,8 +9,6 @@ https://hrkoyama.github.io/numerical-methods-atlas/ja/read/mhd/
 ## 手法
 
 - [制約輸送法／CT](<https://hrkoyama.github.io/numerical-methods-atlas/methods/ct/?lang=ja>)
-- [GLM発散クリーニング](<https://hrkoyama.github.io/numerical-methods-atlas/methods/glm/?lang=ja>)
-- [制約輸送法／CT](<https://hrkoyama.github.io/numerical-methods-atlas/methods/ct/?lang=ja>)
 
   この問題に明示的に結び付けられた補助実行例と、存在する場合は共通実行例の手法です。別問題の配布物を借用していません。
 - [GLM発散クリーニング](<https://hrkoyama.github.io/numerical-methods-atlas/methods/glm/?lang=ja>)
@@ -155,14 +153,6 @@ https://hrkoyama.github.io/numerical-methods-atlas/ja/read/mhd/
   availability: run
 
   圧縮性理想MHDのOrszag–TangをT=.2まで進め、相互作用する圧縮・衝撃波構造の密度と圧力を独立有限格子参照で検査します。
-- [磁場ループ：独立2次元参照と細分化](<https://hrkoyama.github.io/numerical-methods-atlas/validation/magnetic-loop-independent/?lang=ja>)
-  availability: run
-
-  実際の2次元磁場ループ輸送を、別実装Athena++の空間・時間感度を検査した終端保存場と比較します。
-- [CT・GLM：移動する磁気静力学平衡の格子・時間収束](<https://hrkoyama.github.io/numerical-methods-atlas/validation/ct-glm-smooth-convergence/?lang=ja>)
-  availability: run
-
-  非零の磁気力と圧力勾配が釣り合う構成厳密解を使い、同じ初期セル状態・流束の速度上界・刻み列でCT/GLMを比較します。
 - [Brio–Wu：HLLDと保存的に粗視化した数値参照](<https://hrkoyama.github.io/numerical-methods-atlas/code-and-data/examples/brio-wu/?lang=ja>)
   availability: run
 
@@ -175,11 +165,7 @@ https://hrkoyama.github.io/numerical-methods-atlas/ja/read/mhd/
   availability: run
 
   全8保存変数を進め、非零のBz・vzを含む円偏波を解析セル平均と比較します。
-- [制約輸送法／CT：コード・検証](<https://hrkoyama.github.io/numerical-methods-atlas/methods/ct/?lang=ja#method-execution-ja>)
-  availability: source
+- [磁場ループ：独立2次元参照と細分化](<https://hrkoyama.github.io/numerical-methods-atlas/validation/magnetic-loop-independent/?lang=ja>)
+  availability: run
 
-  手法固有の配布版と関連ソースを案内します。固定入力例は別の項目で区別します。
-- [GLM発散クリーニング：コード・検証](<https://hrkoyama.github.io/numerical-methods-atlas/methods/glm/?lang=ja#method-execution-ja>)
-  availability: source
-
-  手法固有の配布版と関連ソースを案内します。固定入力例は別の項目で区別します。
+  実際の2次元磁場ループ輸送を、別実装Athena++の空間・時間感度を検査した終端保存場と比較します。

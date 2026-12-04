@@ -29,8 +29,8 @@
   "status": "educational-example",
   "origin": "development-candidate",
   "reading": {
-    "ja": "https://hrkoyama.github.io/numerical-methods-atlas/ja/read/thermostats/",
-    "en": "https://hrkoyama.github.io/numerical-methods-atlas/en/read/thermostats/"
+    "ja": "https://hrkoyama.github.io/numerical-methods-atlas/ja/read/thermostats/#csvr-exact",
+    "en": "https://hrkoyama.github.io/numerical-methods-atlas/en/read/thermostats/#csvr-exact"
   },
   "code_modules": [],
   "test_files": [],

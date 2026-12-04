@@ -114,8 +114,8 @@ References:
   full-text (2026-11-22); LStableDirk2 description, Notes and References; equation images were not extracted by the text browser.; https://mooseframework.inl.gov/source/timeintegrators/LStableDirk2.html
 
 
-- Reading (ja): https://hrkoyama.github.io/numerical-methods-atlas/ja/read/stiff-integration/
-- Reading (en): https://hrkoyama.github.io/numerical-methods-atlas/en/read/stiff-integration/
+- Reading (ja): https://hrkoyama.github.io/numerical-methods-atlas/ja/read/stiff-adaptive-steps/#sdirk2
+- Reading (en): https://hrkoyama.github.io/numerical-methods-atlas/en/read/stiff-adaptive-steps/#sdirk2
 
 - Code: https://hrkoyama.github.io/code/numerical-methods-atlas/2026-11-21/numart/stiff.py
 
@@ -268,7 +268,7 @@ BDF2/SDIRK2と倍分割適応法。解析Jacobian・段階内だけの因子再�
 
 資料ごとの役割と適用条件・照合方法を確認してください。
 
-- 解説: [手法の解説・条件](https://hrkoyama.github.io/numerical-methods-atlas/ja/read/stiff-integration/)
+- 解説: [手法の解説・条件](https://hrkoyama.github.io/numerical-methods-atlas/ja/read/stiff-adaptive-steps/#sdirk2)
 
 
 #### コード・検証 (`method-execution-ja`)
@@ -488,7 +488,7 @@ These two small-ε fixed-rate examples are educational. ε is a scale ratio, not
 
 Check each resource’s role, applicable conditions and comparison procedure.
 
-- Explanation: [Method explanation and conditions](https://hrkoyama.github.io/numerical-methods-atlas/en/read/stiff-integration/)
+- Explanation: [Method explanation and conditions](https://hrkoyama.github.io/numerical-methods-atlas/en/read/stiff-adaptive-steps/#sdirk2)
 
 
 #### Code and validation (`method-execution-en`)

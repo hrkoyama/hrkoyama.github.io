@@ -10,8 +10,8 @@ The tangency residual of reconstructed centered momentum is distinct from the RA
 
 Other names: SHAKE, SHAKE algorithm
 
-- Reading (ja): https://hrkoyama.github.io/numerical-methods-atlas/ja/read/validation-geometric-controls/#shake-rattle-pendulum-algorithm
-- Reading (en): https://hrkoyama.github.io/numerical-methods-atlas/en/read/validation-geometric-controls/#shake-rattle-pendulum-algorithm
+- Reading (ja): https://hrkoyama.github.io/numerical-methods-atlas/ja/read/constrained-time-steps/#shake
+- Reading (en): https://hrkoyama.github.io/numerical-methods-atlas/en/read/constrained-time-steps/#shake
 
 
 
@@ -82,7 +82,7 @@ Edition and terms: https://hrkoyama.github.io/numerical-methods-atlas/code-and-d
 
 資料ごとの役割と適用条件・照合方法を確認してください。
 
-- 解説: [手法の解説・条件](https://hrkoyama.github.io/numerical-methods-atlas/ja/read/validation-geometric-controls/#shake-rattle-pendulum-algorithm)
+- 解説: [手法の解説・条件](https://hrkoyama.github.io/numerical-methods-atlas/ja/read/constrained-time-steps/#shake)
 - 保存結果: [この配布版の保存結果](https://hrkoyama.github.io/code/validated-examples/2026-11-24/geometric-controls/results/result.json)
 - 検証記録: [配布版の検証記録](https://hrkoyama.github.io/code/validated-examples/2026-11-24/geometric-controls/verification.json)
 
@@ -177,7 +177,7 @@ Original SHAKE and RATTLE full texts remain unread; selected author lecture note
 
 Check each resource’s role, applicable conditions and comparison procedure.
 
-- Explanation: [Method explanation and conditions](https://hrkoyama.github.io/numerical-methods-atlas/en/read/validation-geometric-controls/#shake-rattle-pendulum-algorithm)
+- Explanation: [Method explanation and conditions](https://hrkoyama.github.io/numerical-methods-atlas/en/read/constrained-time-steps/#shake)
 - Saved result: [Saved results from this edition](https://hrkoyama.github.io/code/validated-examples/2026-11-24/geometric-controls/results/result.json)
 - Verification receipt: [Edition verification receipt](https://hrkoyama.github.io/code/validated-examples/2026-11-24/geometric-controls/verification.json)
 

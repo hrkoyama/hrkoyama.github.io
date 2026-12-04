@@ -8,10 +8,6 @@ https://hrkoyama.github.io/numerical-methods-atlas/ja/read/stiff-integration/
 
 ## 手法
 
-- [BDF2](<https://hrkoyama.github.io/numerical-methods-atlas/methods/bdf2/?lang=ja>)
-- [L安定なSDIRK2](<https://hrkoyama.github.io/numerical-methods-atlas/methods/sdirk2/?lang=ja>)
-- [IMEX Euler](<https://hrkoyama.github.io/numerical-methods-atlas/methods/imex-euler/?lang=ja>)
-- [適応SDIRK2／ステップ倍分割](<https://hrkoyama.github.io/numerical-methods-atlas/methods/step-doubling/?lang=ja>)
 - [L安定なSDIRK2](<https://hrkoyama.github.io/numerical-methods-atlas/methods/sdirk2/?lang=ja>)
 
   この問題への対応が共通の固定入力・実行例で明示された手法です。図と実行例の条件の違いは入力で確認してください。
@@ -27,6 +23,7 @@ https://hrkoyama.github.io/numerical-methods-atlas/ja/read/stiff-integration/
 - [IMEX Euler](<https://hrkoyama.github.io/numerical-methods-atlas/methods/imex-euler/?lang=ja>)
 
   公開検査に後退Euler・BDF2・SDIRK2・IMEX Eulerがあり、保存プレビューはSDIRK2です。
+- [L安定なSDIRK2](<https://hrkoyama.github.io/numerical-methods-atlas/methods/sdirk2/?lang=ja>)
 
 ## 方程式
 
@@ -81,38 +78,10 @@ https://hrkoyama.github.io/numerical-methods-atlas/ja/read/stiff-integration/
 
 ## コード・検証
 
-- [Robertson反応系の初期剛性と実誤差](<https://hrkoyama.github.io/numerical-methods-atlas/validation/robertson-stiff-kinetics/?lang=ja>)
-  availability: run
-
-  短い固定区間でBDF2・SDIRK2・倍分割適応法を、資格済みRadau/BDF参照と比較します。
-- [van der Polの短時間剛性遷移](<https://hrkoyama.github.io/numerical-methods-atlas/validation/van-der-pol-stiff-transition/?lang=ja>)
-  availability: run
-
-  局所制御と大域誤差を分離します。初回は元209目標中208達成で、μ=1の厳しい適応設定は大域目標2e-5に未達でした。
 - [硬い余弦追従ODE：SDIRK2](<https://hrkoyama.github.io/numerical-methods-atlas/code-and-data/examples/stiff-cosine/?lang=ja>)
   availability: run
 
   既存のL安定2段SDIRK2でy′=−1000(y−cos t)−sin t、y(0)=1をt=1まで解く。解析解、固定刻み細分化、別の強減衰1段問題を検査。
-- [酵素反応の保存と準定常近似](<https://hrkoyama.github.io/numerical-methods-atlas/validation/enzyme-qssa/?lang=ja>)
-  availability: run
-
-  全4状態と準定常近似を比較し、初期層と積分誤差を分けます。
-- [BDF2：コード・検証](<https://hrkoyama.github.io/numerical-methods-atlas/methods/bdf2/?lang=ja#method-execution-ja>)
-  availability: source
-
-  手法固有の配布版と関連ソースを案内します。固定入力例は別の項目で区別します。
-- [L安定なSDIRK2：コード・検証](<https://hrkoyama.github.io/numerical-methods-atlas/methods/sdirk2/?lang=ja#method-execution-ja>)
-  availability: source
-
-  手法固有の配布版と関連ソースを案内します。固定入力例は別の項目で区別します。
-- [IMEX Euler：コード・検証](<https://hrkoyama.github.io/numerical-methods-atlas/methods/imex-euler/?lang=ja#method-execution-ja>)
-  availability: source
-
-  手法固有の配布版と関連ソースを案内します。固定入力例は別の項目で区別します。
-- [適応SDIRK2／ステップ倍分割：コード・検証](<https://hrkoyama.github.io/numerical-methods-atlas/methods/step-doubling/?lang=ja#method-execution-ja>)
-  availability: source
-
-  手法固有の配布版と関連ソースを案内します。固定入力例は別の項目で区別します。
 - [硬い余弦追従ODE：コード・検証状況](<https://hrkoyama.github.io/numerical-methods-atlas/problems/stiff-cosine/?lang=ja#code-ja>)
   availability: source
 

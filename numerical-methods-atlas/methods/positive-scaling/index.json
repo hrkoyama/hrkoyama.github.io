@@ -16,8 +16,8 @@
   "status": "educational-example",
   "origin": "existing-coverage-catalog",
   "reading": {
-    "ja": "https://hrkoyama.github.io/numerical-methods-atlas/ja/read/advanced-limiters/",
-    "en": "https://hrkoyama.github.io/numerical-methods-atlas/en/read/advanced-limiters/"
+    "ja": "https://hrkoyama.github.io/numerical-methods-atlas/ja/read/advanced-limiters/#a-mean-preserving-scaling-building-block",
+    "en": "https://hrkoyama.github.io/numerical-methods-atlas/en/read/advanced-limiters/#a-mean-preserving-scaling-building-block"
   },
   "code_modules": [
     "limiters"

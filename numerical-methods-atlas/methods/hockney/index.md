@@ -10,8 +10,8 @@ See the chapter and implementation for equations, boundaries and checked scope. 
 
 Other names: Hockney法, Hockney-Eastwood法, ホックニー法, isolated boundary FFT, isolated FFT convolution
 
-- Reading (ja): https://hrkoyama.github.io/numerical-methods-atlas/ja/read/gravity-boundaries/
-- Reading (en): https://hrkoyama.github.io/numerical-methods-atlas/en/read/gravity-boundaries/
+- Reading (ja): https://hrkoyama.github.io/numerical-methods-atlas/ja/read/gravity-boundaries/#isolated-gravity-linear-convolution-on-a-doubled-grid
+- Reading (en): https://hrkoyama.github.io/numerical-methods-atlas/en/read/gravity-boundaries/#isolated-gravity-linear-convolution-on-a-doubled-grid
 
 - Code: https://hrkoyama.github.io/code/numerical-methods-atlas/2026-11-21/numart/gravity_boundaries.py
 
@@ -55,7 +55,7 @@ Edition and terms: https://hrkoyama.github.io/numerical-methods-atlas/code-and-d
 
 資料ごとの役割と適用条件・照合方法を確認してください。
 
-- 解説: [手法の解説・条件](https://hrkoyama.github.io/numerical-methods-atlas/ja/read/gravity-boundaries/)
+- 解説: [手法の解説・条件](https://hrkoyama.github.io/numerical-methods-atlas/ja/read/gravity-boundaries/#isolated-gravity-linear-convolution-on-a-doubled-grid)
 
 
 #### コード・検証 (`method-execution-ja`)
@@ -118,7 +118,7 @@ No corresponding reference-library card is registered. The problem’s reference
 
 Check each resource’s role, applicable conditions and comparison procedure.
 
-- Explanation: [Method explanation and conditions](https://hrkoyama.github.io/numerical-methods-atlas/en/read/gravity-boundaries/)
+- Explanation: [Method explanation and conditions](https://hrkoyama.github.io/numerical-methods-atlas/en/read/gravity-boundaries/#isolated-gravity-linear-convolution-on-a-doubled-grid)
 
 
 #### Code and validation (`method-execution-en`)

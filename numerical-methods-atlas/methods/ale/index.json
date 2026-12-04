@@ -16,8 +16,8 @@
   "status": "educational-example",
   "origin": "existing-coverage-catalog",
   "reading": {
-    "ja": "https://hrkoyama.github.io/numerical-methods-atlas/ja/read/ale/",
-    "en": "https://hrkoyama.github.io/numerical-methods-atlas/en/read/ale/"
+    "ja": "https://hrkoyama.github.io/numerical-methods-atlas/ja/read/ale/#the-flux-is-relative-to-the-moving-face",
+    "en": "https://hrkoyama.github.io/numerical-methods-atlas/en/read/ale/#the-flux-is-relative-to-the-moving-face"
   },
   "code_modules": [
     "geometry"

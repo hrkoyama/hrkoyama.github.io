@@ -25,8 +25,8 @@
   "status": "planned",
   "origin": "development-candidate",
   "reading": {
-    "ja": "https://hrkoyama.github.io/numerical-methods-atlas/ja/read/thermostats/",
-    "en": "https://hrkoyama.github.io/numerical-methods-atlas/en/read/thermostats/"
+    "ja": "https://hrkoyama.github.io/numerical-methods-atlas/ja/read/thermostat-equations/#gaussian-isokinetic",
+    "en": "https://hrkoyama.github.io/numerical-methods-atlas/en/read/thermostat-equations/#gaussian-isokinetic"
   },
   "code_modules": [],
   "test_files": [],

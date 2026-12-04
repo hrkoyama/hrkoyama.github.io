@@ -14,8 +14,8 @@ Comparison notes: Active-space dependence is distinct from grid error. Track orb
 
 活性空間依存を数値格子の誤差と混同しません。異なる核配置で活性軌道の性質が変わっていないかも追跡します。
 
-- Reading (ja): https://hrkoyama.github.io/numerical-methods-atlas/ja/read/quantum-chemistry/#multireference
-- Reading (en): https://hrkoyama.github.io/numerical-methods-atlas/en/read/quantum-chemistry/#multireference
+- Reading (ja): https://hrkoyama.github.io/numerical-methods-atlas/ja/read/electronic-structure-steps/#multireference
+- Reading (en): https://hrkoyama.github.io/numerical-methods-atlas/en/read/electronic-structure-steps/#multireference
 
 
 
@@ -47,7 +47,7 @@ Edition and terms: https://hrkoyama.github.io/numerical-methods-atlas/code-and-d
 
 資料ごとの役割と適用条件・照合方法を確認してください。
 
-- 解説: [手法の解説・条件](https://hrkoyama.github.io/numerical-methods-atlas/ja/read/quantum-chemistry/#multireference)
+- 解説: [手法の解説・条件](https://hrkoyama.github.io/numerical-methods-atlas/ja/read/electronic-structure-steps/#multireference)
 
 
 #### コード・検証 (`method-execution-ja`)
@@ -78,7 +78,7 @@ No reference context is registered for this method’s problem figures.
 
 Check each resource’s role, applicable conditions and comparison procedure.
 
-- Explanation: [Method explanation and conditions](https://hrkoyama.github.io/numerical-methods-atlas/en/read/quantum-chemistry/#multireference)
+- Explanation: [Method explanation and conditions](https://hrkoyama.github.io/numerical-methods-atlas/en/read/electronic-structure-steps/#multireference)
 
 
 #### Code and validation (`method-execution-en`)

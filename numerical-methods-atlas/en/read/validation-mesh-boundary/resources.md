@@ -8,7 +8,6 @@ Resources explicitly registered to the methods, problems and executions of this 
 
 ## Methods
 
-- [Q1 FEM for scalar diffusion and mapped vector BVPs](<https://hrkoyama.github.io/numerical-methods-atlas/methods/q1-fem/?lang=en>)
 - [Continuous P1 Galerkin FEM](<https://hrkoyama.github.io/numerical-methods-atlas/methods/p1-fem/?lang=en>)
 
   Assemble physical P1 gradients/areas, eliminate boundary data and solve sparse systems. Corner triangles use origin-based Duffy quadrature48/96.
@@ -25,6 +24,7 @@ Resources explicitly registered to the methods, problems and executions of this 
 
   Eliminate Robin trace at half-cell distance, using the same outward-gradient face weights in the discrete PDE and budget.
 - [Continuous P1 Galerkin FEM](<https://hrkoyama.github.io/numerical-methods-atlas/methods/p1-fem/?lang=en>)
+- [Q1 FEM for scalar diffusion and mapped vector BVPs](<https://hrkoyama.github.io/numerical-methods-atlas/methods/q1-fem/?lang=en>)
 - [Centered spatial difference](<https://hrkoyama.github.io/numerical-methods-atlas/methods/centered-difference/?lang=en>)
 - [Conjugate gradients](<https://hrkoyama.github.io/numerical-methods-atlas/methods/cg/?lang=en>)
 
@@ -189,18 +189,14 @@ Resources explicitly registered to the methods, problems and executions of this 
 
 ## Code and validation
 
-- [Annular variable-viscosity vector PDE MMS](<https://hrkoyama.github.io/numerical-methods-atlas/validation/annular-viscous-mms/?lang=en>)
-  availability: run
-
-  Actually solve variable-viscosity stress divergence on an annulus; check velocity, strain, physical traction and work.
-- [Rotated diffusion: full-tensor Q1, MG and AMG](<https://hrkoyama.github.io/numerical-methods-atlas/validation/rotated-anisotropic-diffusion/?lang=en>)
-  availability: run
-
-  Retain nonzero Kxy in the Q1 weak form and compare analytic refinement with MG/AMG convergence for the same matrix.
 - [L-corner P1 FEM: grading and separate mesh distortion](<https://hrkoyama.github.io/numerical-methods-atlas/validation/lshape-fem/?lang=en>)
   availability: run
 
   Solve a harmonic reentrant-corner field with actual2D P1 FEM; compare matched-DOF uniform/grading and separate smooth-square mesh distortion.
+- [Annular variable-viscosity vector PDE MMS](<https://hrkoyama.github.io/numerical-methods-atlas/validation/annular-viscous-mms/?lang=en>)
+  availability: run
+
+  Actually solve variable-viscosity stress divergence on an annulus; check velocity, strain, physical traction and work.
 - [Pure Neumann compatibility and mean gauge](<https://hrkoyama.github.io/numerical-methods-atlas/validation/poisson-neumann/?lang=en>)
   availability: run
 
@@ -209,7 +205,3 @@ Resources explicitly registered to the methods, problems and executions of this 
   availability: run
 
   Assemble actual2D Neumann/Robin faces and compare the manufactured field and boundary flux.
-- [Q1 FEM for scalar diffusion and mapped vector BVPs — code and checks](<https://hrkoyama.github.io/numerical-methods-atlas/methods/q1-fem/?lang=en#method-execution-en>)
-  availability: source
-
-  Method-specific editions and related sources; fixed-input runs are listed separately.

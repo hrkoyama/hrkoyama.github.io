@@ -16,8 +16,8 @@
   "status": "educational-example",
   "origin": "development-candidate",
   "reading": {
-    "ja": "https://hrkoyama.github.io/numerical-methods-atlas/ja/read/steady-runge-kutta/",
-    "en": "https://hrkoyama.github.io/numerical-methods-atlas/en/read/steady-runge-kutta/"
+    "ja": "https://hrkoyama.github.io/numerical-methods-atlas/ja/read/steady-runge-kutta/#jameson-four-stage",
+    "en": "https://hrkoyama.github.io/numerical-methods-atlas/en/read/steady-runge-kutta/#jameson-four-stage"
   },
   "code_modules": [],
   "test_files": [],

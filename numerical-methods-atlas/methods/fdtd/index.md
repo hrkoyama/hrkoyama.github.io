@@ -10,8 +10,8 @@ Educational Yee FDTD: retained vacuum/Fresnel/s-p/PML examples plus r6 1D normal
 
 Other names: FDTD法, finite difference time domain, 有限差分時間領域法, Yee法
 
-- Reading (ja): https://hrkoyama.github.io/numerical-methods-atlas/ja/read/fdtd/
-- Reading (en): https://hrkoyama.github.io/numerical-methods-atlas/en/read/fdtd/
+- Reading (ja): https://hrkoyama.github.io/numerical-methods-atlas/ja/read/fdtd/#algorithm
+- Reading (en): https://hrkoyama.github.io/numerical-methods-atlas/en/read/fdtd/#algorithm
 
 
 
@@ -205,7 +205,7 @@ Ezの無損失2D円柱のみで、3D球ではありません。階段状形状�
 
 資料ごとの役割と適用条件・照合方法を確認してください。
 
-- 解説: [手法の解説・条件](https://hrkoyama.github.io/numerical-methods-atlas/ja/read/fdtd/)
+- 解説: [手法の解説・条件](https://hrkoyama.github.io/numerical-methods-atlas/ja/read/fdtd/#algorithm)
 - 保存結果: [periodic-wave の保存結果](https://hrkoyama.github.io/code/fdtd/2026-11-22-r6/results/periodic-wave/result.json)
 - 保存結果: [pec-cavity の保存結果](https://hrkoyama.github.io/code/fdtd/2026-11-22-r6/results/pec-cavity/result.json)
 - 保存結果: [dielectric-interface の保存結果](https://hrkoyama.github.io/code/fdtd/2026-11-22-r6/results/dielectric-interface/result.json)
@@ -400,7 +400,7 @@ The central angle is 80 degrees; finite kx bandwidth gives neighboring angles. T
 
 Check each resource’s role, applicable conditions and comparison procedure.
 
-- Explanation: [Method explanation and conditions](https://hrkoyama.github.io/numerical-methods-atlas/en/read/fdtd/)
+- Explanation: [Method explanation and conditions](https://hrkoyama.github.io/numerical-methods-atlas/en/read/fdtd/#algorithm)
 - Saved result: [Saved results: periodic-wave](https://hrkoyama.github.io/code/fdtd/2026-11-22-r6/results/periodic-wave/result.json)
 - Saved result: [Saved results: pec-cavity](https://hrkoyama.github.io/code/fdtd/2026-11-22-r6/results/pec-cavity/result.json)
 - Saved result: [Saved results: dielectric-interface](https://hrkoyama.github.io/code/fdtd/2026-11-22-r6/results/dielectric-interface/result.json)

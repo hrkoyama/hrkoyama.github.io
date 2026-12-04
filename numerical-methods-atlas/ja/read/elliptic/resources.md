@@ -9,12 +9,6 @@ https://hrkoyama.github.io/numerical-methods-atlas/ja/read/elliptic/
 ## 手法
 
 - [Crank–Nicolson法](<https://hrkoyama.github.io/numerical-methods-atlas/methods/crank-nicolson/?lang=ja>)
-- [Thomas法／三重対角消去](<https://hrkoyama.github.io/numerical-methods-atlas/methods/thomas/?lang=ja>)
-- [Jacobi反復](<https://hrkoyama.github.io/numerical-methods-atlas/methods/jacobi-iteration/?lang=ja>)
-- [Gauss–Seidel反復](<https://hrkoyama.github.io/numerical-methods-atlas/methods/gauss-seidel/?lang=ja>)
-- [逐次過緩和法／SOR](<https://hrkoyama.github.io/numerical-methods-atlas/methods/sor/?lang=ja>)
-- [赤黒Gauss–Seidel法](<https://hrkoyama.github.io/numerical-methods-atlas/methods/rbgs/?lang=ja>)
-- [幾何マルチグリッドVサイクル](<https://hrkoyama.github.io/numerical-methods-atlas/methods/multigrid/?lang=ja>)
 - [空間中心差分](<https://hrkoyama.github.io/numerical-methods-atlas/methods/centered-difference/?lang=ja>)
 
   この問題の保存済み比較データまたは対応する公開検査で使われる手法です。一般的な適用可能性だけでは追加していません。 入力(u₀,ν)を幅2へ写し、局所線形項・DCと1–4モードの複素Fourier項・tanhからなる2ブロックを適用します。L-BFGS-Bの固定予算で学習し、同じ重みをN=32/64へ転送。非線形項は各格子上で評価しdealiasingしません。
@@ -102,6 +96,7 @@ https://hrkoyama.github.io/numerical-methods-atlas/ja/read/elliptic/
 - [共役勾配法](<https://hrkoyama.github.io/numerical-methods-atlas/methods/cg/?lang=ja>)
 
   この問題の保存済み比較データまたは対応する公開検査で使われる手法です。一般的な適用可能性だけでは追加していません。
+- [Thomas法／三重対角消去](<https://hrkoyama.github.io/numerical-methods-atlas/methods/thomas/?lang=ja>)
 
 ## 方程式
 
@@ -295,6 +290,10 @@ https://hrkoyama.github.io/numerical-methods-atlas/ja/read/elliptic/
   availability: run
 
   2つのNeumann摂動とDirichlet摂動を独立な非線形Galerkin参照と比較します。
+- [小型FNOの問題単位検証](<https://hrkoyama.github.io/numerical-methods-atlas/validation/fno-periodic-heat/?lang=ja>)
+  availability: run
+
+  同じ重みで32/64点・未見関数・OODを分けて評価します。
 - [1次元Poisson：Dirichlet正弦解と2次収束](<https://hrkoyama.github.io/numerical-methods-atlas/code-and-data/examples/poisson-1d-dirichlet/?lang=ja>)
   availability: run
 
@@ -303,55 +302,7 @@ https://hrkoyama.github.io/numerical-methods-atlas/ja/read/elliptic/
   availability: run
 
   3固定seedの49パラメータPINNを解析解・FDと比較します。
-- [解析・中央差分・方向ADによるJacobian不要Newton–Krylov](<https://hrkoyama.github.io/numerical-methods-atlas/validation/bratu-matrix-free-jfnk/?lang=ja>)
-  availability: run
-
-  非線形Jacobianを組み立てずにBratuの上下枝を3種類のJvで解き、forcingと実際の残差・評価回数を保存します。
-- [時間離散拡散の随伴とcheckpoint](<https://hrkoyama.github.io/numerical-methods-atlas/validation/diffusion-discrete-adjoint/?lang=ja>)
-  availability: run
-
-  後退Eulerの離散写像を実際に逆伝播し、接線・独立高精度mode解・block replayと比較します。
-- [2次元Poisson：CG・多重格子とP1 FEM](<https://hrkoyama.github.io/numerical-methods-atlas/code-and-data/examples/poisson-2d-sine/?lang=ja>)
-  availability: run
-
-  単位正方形のsin(πx)sin(πy)を参照し、CG/MGは15/31/63内部点、P1 FEMは4/8/16分割で細分化。FDの最大誤差と真の残差、FEMの要素内L2誤差とH1半ノルムを独立に評価する。
-- [係数ジャンプ拡散：共有流束とMG・AMG](<https://hrkoyama.github.io/numerical-methods-atlas/validation/checkerboard-diffusion/?lang=ja>)
-  availability: run
-
-  不連続係数のFV解を独立なP1参照と比較し、線形系の残差・前進誤差と連続問題の誤差を分けます。
-- [回転異方性拡散：完全テンソルQ1とMG・AMG](<https://hrkoyama.github.io/numerical-methods-atlas/validation/rotated-anisotropic-diffusion/?lang=ja>)
-  availability: run
-
-  非零Kxyを保つQ1弱形式で、解析解への収束と同じ行列のMG・AMG収束を比較します。
-- [小型FNOの問題単位検証](<https://hrkoyama.github.io/numerical-methods-atlas/validation/fno-periodic-heat/?lang=ja>)
-  availability: run
-
-  同じ重みで32/64点・未見関数・OODを分けて評価します。
 - [Crank–Nicolson法：コード・検証](<https://hrkoyama.github.io/numerical-methods-atlas/methods/crank-nicolson/?lang=ja#method-execution-ja>)
-  availability: source
-
-  手法固有の配布版と関連ソースを案内します。固定入力例は別の項目で区別します。
-- [Thomas法／三重対角消去：コード・検証](<https://hrkoyama.github.io/numerical-methods-atlas/methods/thomas/?lang=ja#method-execution-ja>)
-  availability: source
-
-  手法固有の配布版と関連ソースを案内します。固定入力例は別の項目で区別します。
-- [Jacobi反復：コード・検証](<https://hrkoyama.github.io/numerical-methods-atlas/methods/jacobi-iteration/?lang=ja#method-execution-ja>)
-  availability: source
-
-  手法固有の配布版と関連ソースを案内します。固定入力例は別の項目で区別します。
-- [Gauss–Seidel反復：コード・検証](<https://hrkoyama.github.io/numerical-methods-atlas/methods/gauss-seidel/?lang=ja#method-execution-ja>)
-  availability: source
-
-  手法固有の配布版と関連ソースを案内します。固定入力例は別の項目で区別します。
-- [逐次過緩和法／SOR：コード・検証](<https://hrkoyama.github.io/numerical-methods-atlas/methods/sor/?lang=ja#method-execution-ja>)
-  availability: source
-
-  手法固有の配布版と関連ソースを案内します。固定入力例は別の項目で区別します。
-- [赤黒Gauss–Seidel法：コード・検証](<https://hrkoyama.github.io/numerical-methods-atlas/methods/rbgs/?lang=ja#method-execution-ja>)
-  availability: source
-
-  手法固有の配布版と関連ソースを案内します。固定入力例は別の項目で区別します。
-- [幾何マルチグリッドVサイクル：コード・検証](<https://hrkoyama.github.io/numerical-methods-atlas/methods/multigrid/?lang=ja#method-execution-ja>)
   availability: source
 
   手法固有の配布版と関連ソースを案内します。固定入力例は別の項目で区別します。

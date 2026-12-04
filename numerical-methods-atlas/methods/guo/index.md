@@ -10,8 +10,8 @@ See the chapter and implementation for equations, boundaries and checked scope. 
 
 Other names: Guo forcing, Guo外力法, Guo forcing scheme
 
-- Reading (ja): https://hrkoyama.github.io/numerical-methods-atlas/ja/read/lattice-boltzmann/
-- Reading (en): https://hrkoyama.github.io/numerical-methods-atlas/en/read/lattice-boltzmann/
+- Reading (ja): https://hrkoyama.github.io/numerical-methods-atlas/ja/read/lattice-boltzmann/#1954-1992-2002
+- Reading (en): https://hrkoyama.github.io/numerical-methods-atlas/en/read/lattice-boltzmann/#1954-1992-2002
 
 - Code: https://hrkoyama.github.io/code/numerical-methods-atlas/2026-11-21/numart/lattice_boltzmann.py
 
@@ -60,7 +60,7 @@ Edition and terms: https://hrkoyama.github.io/numerical-methods-atlas/code-and-d
 
 資料ごとの役割と適用条件・照合方法を確認してください。
 
-- 解説: [手法の解説・条件](https://hrkoyama.github.io/numerical-methods-atlas/ja/read/lattice-boltzmann/)
+- 解説: [手法の解説・条件](https://hrkoyama.github.io/numerical-methods-atlas/ja/read/lattice-boltzmann/#1954-1992-2002)
 
 
 #### コード・検証 (`method-execution-ja`)
@@ -128,7 +128,7 @@ Both have parabolic profiles, but the computation uses lattice height ny and for
 
 Check each resource’s role, applicable conditions and comparison procedure.
 
-- Explanation: [Method explanation and conditions](https://hrkoyama.github.io/numerical-methods-atlas/en/read/lattice-boltzmann/)
+- Explanation: [Method explanation and conditions](https://hrkoyama.github.io/numerical-methods-atlas/en/read/lattice-boltzmann/#1954-1992-2002)
 
 
 #### Code and validation (`method-execution-en`)

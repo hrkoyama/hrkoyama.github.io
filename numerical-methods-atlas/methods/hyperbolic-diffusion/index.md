@@ -10,8 +10,8 @@ See the chapter and implementation for equations, boundaries and checked scope. 
 
 Other names: 双曲型拡散法, 双曲型拡散, hyperbolic diffusion method, Nishikawa hyperbolic diffusion, 西川の双曲型拡散法
 
-- Reading (ja): https://hrkoyama.github.io/numerical-methods-atlas/ja/read/hyperbolic-diffusion/
-- Reading (en): https://hrkoyama.github.io/numerical-methods-atlas/en/read/hyperbolic-diffusion/
+- Reading (ja): https://hrkoyama.github.io/numerical-methods-atlas/ja/read/hyperbolic-diffusion/#evolve-the-solution-and-its-gradient
+- Reading (en): https://hrkoyama.github.io/numerical-methods-atlas/en/read/hyperbolic-diffusion/#evolve-the-solution-and-its-gradient
 
 - Code: https://hrkoyama.github.io/code/numerical-methods-atlas/2026-11-21/numart/hyperbolic_diffusion.py
 
@@ -55,7 +55,7 @@ Edition and terms: https://hrkoyama.github.io/numerical-methods-atlas/code-and-d
 
 資料ごとの役割と適用条件・照合方法を確認してください。
 
-- 解説: [手法の解説・条件](https://hrkoyama.github.io/numerical-methods-atlas/ja/read/hyperbolic-diffusion/)
+- 解説: [手法の解説・条件](https://hrkoyama.github.io/numerical-methods-atlas/ja/read/hyperbolic-diffusion/#evolve-the-solution-and-its-gradient)
 
 
 #### コード・検証 (`method-execution-ja`)
@@ -119,7 +119,7 @@ No corresponding reference-library card is registered. The problem’s reference
 
 Check each resource’s role, applicable conditions and comparison procedure.
 
-- Explanation: [Method explanation and conditions](https://hrkoyama.github.io/numerical-methods-atlas/en/read/hyperbolic-diffusion/)
+- Explanation: [Method explanation and conditions](https://hrkoyama.github.io/numerical-methods-atlas/en/read/hyperbolic-diffusion/#evolve-the-solution-and-its-gradient)
 
 
 #### Code and validation (`method-execution-en`)

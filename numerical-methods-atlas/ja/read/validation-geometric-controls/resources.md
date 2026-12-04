@@ -8,14 +8,14 @@ https://hrkoyama.github.io/numerical-methods-atlas/ja/read/validation-geometric-
 
 ## 手法
 
-- [SHAKE拘束積分](<https://hrkoyama.github.io/numerical-methods-atlas/methods/shake/?lang=ja>)
-- [RATTLE拘束積分](<https://hrkoyama.github.io/numerical-methods-atlas/methods/rattle/?lang=ja>)
 - [速度Verlet／粒子leapfrog法](<https://hrkoyama.github.io/numerical-methods-atlas/methods/verlet/?lang=ja>)
 
   全ポテンシャルVerletと、B半kick・A厳密flow・B半kickのStrang impulse。Aには高速調和振動子と低速自由流、Bには低速位置項と結合を含めます。
 - [Strang分割](<https://hrkoyama.github.io/numerical-methods-atlas/methods/strang-splitting/?lang=ja>)
 
   全ポテンシャルVerletと、B半kick・A厳密flow・B半kickのStrang impulse。Aには高速調和振動子と低速自由流、Bには低速位置項と結合を含めます。
+- [SHAKE拘束積分](<https://hrkoyama.github.io/numerical-methods-atlas/methods/shake/?lang=ja>)
+- [RATTLE拘束積分](<https://hrkoyama.github.io/numerical-methods-atlas/methods/rattle/?lang=ja>)
 - [速度Verlet／粒子leapfrog法](<https://hrkoyama.github.io/numerical-methods-atlas/methods/verlet/?lang=ja>)
 - [Strang分割](<https://hrkoyama.github.io/numerical-methods-atlas/methods/strang-splitting/?lang=ja>)
 
@@ -170,23 +170,15 @@ https://hrkoyama.github.io/numerical-methods-atlas/ja/read/validation-geometric-
 
 ## コード・検証
 
-- [SHAKEとRATTLE：拘束と運動量の違い](<https://hrkoyama.github.io/numerical-methods-atlas/validation/shake-rattle-pendulum/?lang=ja>)
-  availability: run
-
-  単振り子の10固定軌道で、位置拘束、全時刻の接線運動量と内部点の中心化運動量を区別します。
 - [結合した2周波数系と共鳴の有限窓](<https://hrkoyama.github.io/numerical-methods-atlas/validation/multifrequency-resonance/?lang=ja>)
   availability: run
 
   2自由度の実結合系で、12の64刻みprobeと6の精度軌道を使い、真のモード、座標間交換、離散写像と丸めを分けます。
+- [SHAKEとRATTLE：拘束と運動量の違い](<https://hrkoyama.github.io/numerical-methods-atlas/validation/shake-rattle-pendulum/?lang=ja>)
+  availability: run
+
+  単振り子の10固定軌道で、位置拘束、全時刻の接線運動量と内部点の中心化運動量を区別します。
 - [離心率を変えたKepler軌道と時間刻み](<https://hrkoyama.github.io/numerical-methods-atlas/validation/kepler-eccentricity/?lang=ja>)
   availability: run
 
   e=0.1/0.7の16固定軌道で、保存量と同時刻の位相誤差、実際の近日点時刻と逆積分を比較します。
-- [SHAKE拘束積分：コード・検証](<https://hrkoyama.github.io/numerical-methods-atlas/methods/shake/?lang=ja#method-execution-ja>)
-  availability: source
-
-  手法固有の配布版と関連ソースを案内します。固定入力例は別の項目で区別します。
-- [RATTLE拘束積分：コード・検証](<https://hrkoyama.github.io/numerical-methods-atlas/methods/rattle/?lang=ja#method-execution-ja>)
-  availability: source
-
-  手法固有の配布版と関連ソースを案内します。固定入力例は別の項目で区別します。

@@ -10,7 +10,6 @@ https://hrkoyama.github.io/numerical-methods-atlas/ja/read/lattice-boltzmann/
 
 - [D2Q9–BGK衝突・並進](<https://hrkoyama.github.io/numerical-methods-atlas/methods/d2q9-bgk/?lang=ja>)
 - [Guo外力](<https://hrkoyama.github.io/numerical-methods-atlas/methods/guo/?lang=ja>)
-- [中間壁バウンスバック](<https://hrkoyama.github.io/numerical-methods-atlas/methods/bounce-back/?lang=ja>)
 - [D2Q9–BGK衝突・並進](<https://hrkoyama.github.io/numerical-methods-atlas/methods/d2q9-bgk/?lang=ja>)
 
   この問題の保存済み比較データまたは対応する公開検査で使われる手法です。一般的な適用可能性だけでは追加していません。
@@ -97,10 +96,6 @@ https://hrkoyama.github.io/numerical-methods-atlas/ja/read/lattice-boltzmann/
 
   手法固有の配布版と関連ソースを案内します。固定入力例は別の項目で区別します。
 - [Guo外力：コード・検証](<https://hrkoyama.github.io/numerical-methods-atlas/methods/guo/?lang=ja#method-execution-ja>)
-  availability: source
-
-  手法固有の配布版と関連ソースを案内します。固定入力例は別の項目で区別します。
-- [中間壁バウンスバック：コード・検証](<https://hrkoyama.github.io/numerical-methods-atlas/methods/bounce-back/?lang=ja#method-execution-ja>)
   availability: source
 
   手法固有の配布版と関連ソースを案内します。固定入力例は別の項目で区別します。

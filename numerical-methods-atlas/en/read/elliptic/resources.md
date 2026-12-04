@@ -9,12 +9,6 @@ Resources explicitly registered to the methods, problems and executions of this 
 ## Methods
 
 - [Crank–Nicolson](<https://hrkoyama.github.io/numerical-methods-atlas/methods/crank-nicolson/?lang=en>)
-- [Thomas tridiagonal elimination](<https://hrkoyama.github.io/numerical-methods-atlas/methods/thomas/?lang=en>)
-- [Jacobi iteration](<https://hrkoyama.github.io/numerical-methods-atlas/methods/jacobi-iteration/?lang=en>)
-- [Gauss–Seidel iteration](<https://hrkoyama.github.io/numerical-methods-atlas/methods/gauss-seidel/?lang=en>)
-- [Successive over-relaxation / SOR](<https://hrkoyama.github.io/numerical-methods-atlas/methods/sor/?lang=en>)
-- [Red-black Gauss–Seidel](<https://hrkoyama.github.io/numerical-methods-atlas/methods/rbgs/?lang=en>)
-- [Geometric multigrid V-cycle](<https://hrkoyama.github.io/numerical-methods-atlas/methods/multigrid/?lang=en>)
 - [Centered spatial difference](<https://hrkoyama.github.io/numerical-methods-atlas/methods/centered-difference/?lang=en>)
 
   Methods used by this problem’s stored comparison data or corresponding public checks, rather than added solely for general applicability. Lift (u₀,ν) to width two and apply two blocks containing a local linear map, real DC and complex Fourier modes 1–4, then tanh. Train with a fixed L-BFGS-B budget and evaluate the same weights at N=32 and 64. Nonlinear terms are evaluated on each native grid without dealiasing.
@@ -102,6 +96,7 @@ Resources explicitly registered to the methods, problems and executions of this 
 - [Conjugate gradients](<https://hrkoyama.github.io/numerical-methods-atlas/methods/cg/?lang=en>)
 
   Methods used by this problem’s stored comparison data or corresponding public checks, rather than added solely for general applicability.
+- [Thomas tridiagonal elimination](<https://hrkoyama.github.io/numerical-methods-atlas/methods/thomas/?lang=en>)
 
 ## Equations
 
@@ -295,6 +290,10 @@ Resources explicitly registered to the methods, problems and executions of this 
   availability: run
 
   Compare two Neumann perturbations and a Dirichlet perturbation against nonlinear Galerkin references.
+- [Tiny FNO on held-out heat problems](<https://hrkoyama.github.io/numerical-methods-atlas/validation/fno-periodic-heat/?lang=en>)
+  availability: run
+
+  Evaluate the same learned weights on 32/64-point grids, held-out functions and separate OOD inputs.
 - [1D Poisson: Dirichlet sine solution and second-order refinement](<https://hrkoyama.github.io/numerical-methods-atlas/code-and-data/examples/poisson-1d-dirichlet/?lang=en>)
   availability: run
 
@@ -303,55 +302,7 @@ Resources explicitly registered to the methods, problems and executions of this 
   availability: run
 
   Compare a 49-parameter PINN for three fixed seeds with analytic and finite-difference solutions.
-- [Jacobian-free Newton–Krylov with analytic, central-FD and directional-AD products](<https://hrkoyama.github.io/numerical-methods-atlas/validation/bratu-matrix-free-jfnk/?lang=en>)
-  availability: run
-
-  Solve both Bratu branches with three Jv choices without assembling the nonlinear Jacobian; retain forcing, actual residuals and evaluation counts.
-- [Discrete diffusion adjoint and checkpoint replay](<https://hrkoyama.github.io/numerical-methods-atlas/validation/diffusion-discrete-adjoint/?lang=en>)
-  availability: run
-
-  Reverse the actual backward-Euler map and compare tangent derivatives, independent high-precision modes and block replay.
-- [2D Poisson: CG, multigrid and P1 FEM](<https://hrkoyama.github.io/numerical-methods-atlas/code-and-data/examples/poisson-2d-sine/?lang=en>)
-  availability: run
-
-  Reference sin(πx)sin(πy) on the unit square; refine CG/MG through 15/31/63 interior nodes and P1 FEM through 4/8/16 subdivisions. Independently evaluate FD maximum errors/true residuals and FEM element-interior L2/H1-seminorm errors.
-- [Checkerboard diffusion: shared flux, MG and AMG](<https://hrkoyama.github.io/numerical-methods-atlas/validation/checkerboard-diffusion/?lang=en>)
-  availability: run
-
-  Compare discontinuous-coefficient FV with independent P1 reference fields, separating linear-system residual/forward errors from continuum error.
-- [Rotated diffusion: full-tensor Q1, MG and AMG](<https://hrkoyama.github.io/numerical-methods-atlas/validation/rotated-anisotropic-diffusion/?lang=en>)
-  availability: run
-
-  Retain nonzero Kxy in the Q1 weak form and compare analytic refinement with MG/AMG convergence for the same matrix.
-- [Tiny FNO on held-out heat problems](<https://hrkoyama.github.io/numerical-methods-atlas/validation/fno-periodic-heat/?lang=en>)
-  availability: run
-
-  Evaluate the same learned weights on 32/64-point grids, held-out functions and separate OOD inputs.
 - [Crank–Nicolson — code and checks](<https://hrkoyama.github.io/numerical-methods-atlas/methods/crank-nicolson/?lang=en#method-execution-en>)
-  availability: source
-
-  Method-specific editions and related sources; fixed-input runs are listed separately.
-- [Thomas tridiagonal elimination — code and checks](<https://hrkoyama.github.io/numerical-methods-atlas/methods/thomas/?lang=en#method-execution-en>)
-  availability: source
-
-  Method-specific editions and related sources; fixed-input runs are listed separately.
-- [Jacobi iteration — code and checks](<https://hrkoyama.github.io/numerical-methods-atlas/methods/jacobi-iteration/?lang=en#method-execution-en>)
-  availability: source
-
-  Method-specific editions and related sources; fixed-input runs are listed separately.
-- [Gauss–Seidel iteration — code and checks](<https://hrkoyama.github.io/numerical-methods-atlas/methods/gauss-seidel/?lang=en#method-execution-en>)
-  availability: source
-
-  Method-specific editions and related sources; fixed-input runs are listed separately.
-- [Successive over-relaxation / SOR — code and checks](<https://hrkoyama.github.io/numerical-methods-atlas/methods/sor/?lang=en#method-execution-en>)
-  availability: source
-
-  Method-specific editions and related sources; fixed-input runs are listed separately.
-- [Red-black Gauss–Seidel — code and checks](<https://hrkoyama.github.io/numerical-methods-atlas/methods/rbgs/?lang=en#method-execution-en>)
-  availability: source
-
-  Method-specific editions and related sources; fixed-input runs are listed separately.
-- [Geometric multigrid V-cycle — code and checks](<https://hrkoyama.github.io/numerical-methods-atlas/methods/multigrid/?lang=en#method-execution-en>)
   availability: source
 
   Method-specific editions and related sources; fixed-input runs are listed separately.

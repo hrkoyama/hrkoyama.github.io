@@ -27,7 +27,7 @@
     "biological_entries": 22,
     "gallery_cases": 9,
     "gallery_equations": 7,
-    "reading_chapters": 161,
+    "reading_chapters": 176,
     "test_problems": 174,
     "saved_test_problems": 174,
     "code_test_problems": 0
@@ -4276,7 +4276,7 @@
   },
   "public_extension_sha256": {
     "catalog/atlas-quantum.json": "3feb53116924e72bf9ff8dd952a87ec6b287d3623ce024294b37933d495dc195",
-    "catalog/atlas-methods.json": "5fccfecb7495e9782f234ad42a661d232ae3192d397fa205497593da8a373751",
+    "catalog/atlas-methods.json": "0cc0a7140dd7fbf6563ce88d986f2333a931a6bfc44a6f4da5dae8c6e280292a",
     "catalog/atlas-equations.json": "ecf174410cb43ef1f584f0c3cb50dd790ecc5a41db7bc0040e63b14ba91716a8",
     "catalog/atlas-method-primary-references.json": "93639412281f3796c1ccc1d8ba4c68a2459c0b818219feef271f6ba0ded0cf90"
   },

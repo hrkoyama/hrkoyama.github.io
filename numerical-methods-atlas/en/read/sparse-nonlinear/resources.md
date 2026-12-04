@@ -8,10 +8,6 @@ Resources explicitly registered to the methods, problems and executions of this 
 
 ## Methods
 
-- [Jacobi / diagonal preconditioning](<https://hrkoyama.github.io/numerical-methods-atlas/methods/jacobi-preconditioner/?lang=en>)
-- [Unpivoted ILU(0)](<https://hrkoyama.github.io/numerical-methods-atlas/methods/ilu0/?lang=en>)
-- [Armijo-damped Newton](<https://hrkoyama.github.io/numerical-methods-atlas/methods/newton/?lang=en>)
-- [Newton–Krylov with assembled Jacobian](<https://hrkoyama.github.io/numerical-methods-atlas/methods/newton-krylov/?lang=en>)
 - [Armijo-damped Newton](<https://hrkoyama.github.io/numerical-methods-atlas/methods/newton/?lang=en>)
 
   The common example solves the forward boundary-value problem with damped Newton. Related method pages lead to separate editions for automatic differentiation, sensitivities, adjoints and coefficient fitting. Sensitivity and inverse problems with one or two coefficients have separate inputs and acceptance checks; they are not added to the common forward execution entry.
@@ -39,6 +35,7 @@ Resources explicitly registered to the methods, problems and executions of this 
 - [Armijo-damped Newton](<https://hrkoyama.github.io/numerical-methods-atlas/methods/newton/?lang=en>)
 
   Methods used by this problem’s stored comparison data or corresponding public checks, rather than added solely for general applicability.
+- [Armijo-damped Newton](<https://hrkoyama.github.io/numerical-methods-atlas/methods/newton/?lang=en>)
 
 ## Equations
 
@@ -111,58 +108,6 @@ Resources explicitly registered to the methods, problems and executions of this 
   availability: run
 
   Solve the lower branch of −u''=λexp(u), with β=1 and λ=2β²/cosh²(β/2), starting at zero. Check the analytic solution, recomputed nonlinear residual and second-order refinement on 31/63/127 interior nodes.
-- [Crossing the Bratu fold with pseudo-arclength continuation](<https://hrkoyama.github.io/numerical-methods-atlas/validation/bratu-fold-continuation/?lang=en>)
-  availability: run
-
-  Follow the lower and upper branches of the same one-dimensional Bratu boundary-value problem; check tangents, the fold and spatial error against an independent analytic family.
-- [Line search and trust regions from the same difficult starts](<https://hrkoyama.github.io/numerical-methods-atlas/validation/globalization-difficult-starts/?lang=en>)
-  availability: run
-
-  Compare Newton, Armijo and dogleg from identical fixed starts, distinguishing roots from stationary nonroots and budget exhaustion.
-- [Bratu sensitivity near the discrete fold](<https://hrkoyama.github.io/numerical-methods-atlas/validation/bratu-fold-sensitivity/?lang=en>)
-  availability: run
-
-  At six fixed points approaching the discrete Bratu fold, separate state error from linear-solve tolerance and compare against independent shooting gradients.
-- [Matrix-free VJP for distributed Bratu coefficients](<https://hrkoyama.github.io/numerical-methods-atlas/validation/bratu-distributed-vjp/?lang=en>)
-  availability: run
-
-  Represent8/16/32 spatial controls with two local hat weights per node; compare objective-wise adjoint VJPs with a separate full-sensitivity reference.
-- [Robertson kinetics: initial stiffness and actual error](<https://hrkoyama.github.io/numerical-methods-atlas/validation/robertson-stiff-kinetics/?lang=en>)
-  availability: run
-
-  Compare BDF2, SDIRK2 and adaptive step doubling on a short fixed interval against qualified Radau and BDF references.
-- [Robertson conservation DAE and stored official IDA values](<https://hrkoyama.github.io/numerical-methods-atlas/validation/robertson-conservation-dae/?lang=en>)
-  availability: run
-
-  Compare the Robertson conservation DAE and full ODE on the same fixed time grids, with a separate check of stored official IDA values. The first retained run missed four original time-accuracy and refinement goals.
-- [Van der Pol: an early stiffness transition](<https://hrkoyama.github.io/numerical-methods-atlas/validation/van-der-pol-stiff-transition/?lang=en>)
-  availability: run
-
-  Separate local control from global error. The first study met 208 of 209 original targets; the mu = 1 tight adaptive run missed the 2e-5 global goal.
-- [Consistent initialization and discrete residuals for an index-one DAE](<https://hrkoyama.github.io/numerical-methods-atlas/validation/index1-dae-consistent-initialization/?lang=en>)
-  availability: run
-
-  Separate initialization, backward-Euler error and residuals on a known positive index-one DAE branch.
-- [Enzyme conservation and QSSA](<https://hrkoyama.github.io/numerical-methods-atlas/validation/enzyme-qssa/?lang=en>)
-  availability: run
-
-  Separate the initial layer, integration error and QSSA modeling error in a four-state enzyme mechanism.
-- [Jacobi / diagonal preconditioning — code and checks](<https://hrkoyama.github.io/numerical-methods-atlas/methods/jacobi-preconditioner/?lang=en#method-execution-en>)
-  availability: source
-
-  Method-specific editions and related sources; fixed-input runs are listed separately.
-- [Unpivoted ILU(0) — code and checks](<https://hrkoyama.github.io/numerical-methods-atlas/methods/ilu0/?lang=en#method-execution-en>)
-  availability: source
-
-  Method-specific editions and related sources; fixed-input runs are listed separately.
-- [Armijo-damped Newton — code and checks](<https://hrkoyama.github.io/numerical-methods-atlas/methods/newton/?lang=en#method-execution-en>)
-  availability: source
-
-  Method-specific editions and related sources; fixed-input runs are listed separately.
-- [Newton–Krylov with assembled Jacobian — code and checks](<https://hrkoyama.github.io/numerical-methods-atlas/methods/newton-krylov/?lang=en#method-execution-en>)
-  availability: source
-
-  Method-specific editions and related sources; fixed-input runs are listed separately.
 - [One-dimensional Bratu boundary-value problem — code and validation status](<https://hrkoyama.github.io/numerical-methods-atlas/problems/bratu/?lang=en#code-en>)
   availability: source
 

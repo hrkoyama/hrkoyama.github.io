@@ -14,8 +14,8 @@ Comparison notes: Do not compare absolute energy zeroes across different pseudop
 
 異なる擬ポテンシャルの全エネルギーの零点を無条件に比較しません。平面波カットオフの収束だけで移植性が証明されるわけではありません。
 
-- Reading (ja): https://hrkoyama.github.io/numerical-methods-atlas/ja/read/quantum-chemistry/#pseudopotentials
-- Reading (en): https://hrkoyama.github.io/numerical-methods-atlas/en/read/quantum-chemistry/#pseudopotentials
+- Reading (ja): https://hrkoyama.github.io/numerical-methods-atlas/ja/read/electronic-structure-steps/#pseudopotentials
+- Reading (en): https://hrkoyama.github.io/numerical-methods-atlas/en/read/electronic-structure-steps/#pseudopotentials
 
 
 
@@ -181,7 +181,7 @@ rank1核のHermitian行列を解き、固定NのFermi占有と自由エネルギ
 
 資料ごとの役割と適用条件・照合方法を確認してください。
 
-- 解説: [手法の解説・条件](https://hrkoyama.github.io/numerical-methods-atlas/ja/read/quantum-chemistry/#pseudopotentials)
+- 解説: [手法の解説・条件](https://hrkoyama.github.io/numerical-methods-atlas/ja/read/electronic-structure-steps/#pseudopotentials)
 - 独立参照: [独立参照の保存データ](https://hrkoyama.github.io/code/periodic-dft/2026-11-22/reference-dftk.json)
 - 保存結果: [この配布版の保存結果](https://hrkoyama.github.io/code/periodic-dft/2026-11-22/results/result.json)
 - 検証記録: [配布版の検証記録](https://hrkoyama.github.io/code/periodic-dft/2026-11-22/verification.json)
@@ -351,7 +351,7 @@ Authored linear3-wave Hamiltonian with independent-particle mean Fermi occupatio
 
 Check each resource’s role, applicable conditions and comparison procedure.
 
-- Explanation: [Method explanation and conditions](https://hrkoyama.github.io/numerical-methods-atlas/en/read/quantum-chemistry/#pseudopotentials)
+- Explanation: [Method explanation and conditions](https://hrkoyama.github.io/numerical-methods-atlas/en/read/electronic-structure-steps/#pseudopotentials)
 - Independent reference: [Saved independent-reference data](https://hrkoyama.github.io/code/periodic-dft/2026-11-22/reference-dftk.json)
 - Saved result: [Saved results from this edition](https://hrkoyama.github.io/code/periodic-dft/2026-11-22/results/result.json)
 - Verification receipt: [Edition verification receipt](https://hrkoyama.github.io/code/periodic-dft/2026-11-22/verification.json)

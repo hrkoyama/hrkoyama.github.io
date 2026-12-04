@@ -110,8 +110,8 @@ References:
   full-text (2026-11-22); Runge–Kutta definitions and p. 196 fourth-order conditions; relevant portions read, not every proof.; https://www.cambridge.org/core/services/aop-cambridge-core/content/view/457E8B0413C29B9D7BBCD7D2A45A23D5/S1446788700027932a.pdf/div-class-title-coefficients-for-the-study-of-runge-kutta-integration-processes-div.pdf
 
 
-- Reading (ja): https://hrkoyama.github.io/numerical-methods-atlas/ja/read/time-integration/
-- Reading (en): https://hrkoyama.github.io/numerical-methods-atlas/en/read/time-integration/
+- Reading (ja): https://hrkoyama.github.io/numerical-methods-atlas/ja/read/time-step-updates/#rk4
+- Reading (en): https://hrkoyama.github.io/numerical-methods-atlas/en/read/time-step-updates/#rk4
 
 - Code: https://hrkoyama.github.io/code/numerical-methods-atlas/2026-11-21/numart/time_integration.py
 - Code: https://hrkoyama.github.io/code/numerical-methods-atlas/2026-11-21/numart/runge_kutta.py
@@ -528,7 +528,7 @@ a=g=1, Ω=2, u0=.5, h0=10 の軸対称な無次元部分問題。運動量中心
 
 資料ごとの役割と適用条件・照合方法を確認してください。
 
-- 解説: [手法の解説・条件](https://hrkoyama.github.io/numerical-methods-atlas/ja/read/time-integration/)
+- 解説: [手法の解説・条件](https://hrkoyama.github.io/numerical-methods-atlas/ja/read/time-step-updates/#rk4)
 
 
 #### コード・検証 (`method-execution-ja`)
@@ -1088,7 +1088,7 @@ Bind the fixed-input formula, reference, figure and executable code. Axisymmetri
 
 Check each resource’s role, applicable conditions and comparison procedure.
 
-- Explanation: [Method explanation and conditions](https://hrkoyama.github.io/numerical-methods-atlas/en/read/time-integration/)
+- Explanation: [Method explanation and conditions](https://hrkoyama.github.io/numerical-methods-atlas/en/read/time-step-updates/#rk4)
 
 
 #### Code and validation (`method-execution-en`)

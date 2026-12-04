@@ -16,8 +16,8 @@
   "status": "educational-example",
   "origin": "curated-quantum-reading",
   "reading": {
-    "ja": "https://hrkoyama.github.io/numerical-methods-atlas/ja/read/quantum-chemistry/#k-point",
-    "en": "https://hrkoyama.github.io/numerical-methods-atlas/en/read/quantum-chemistry/#k-point"
+    "ja": "https://hrkoyama.github.io/numerical-methods-atlas/ja/read/periodic-dft/#kpoint-quadrature",
+    "en": "https://hrkoyama.github.io/numerical-methods-atlas/en/read/periodic-dft/#kpoint-quadrature"
   },
   "code_modules": [],
   "test_files": [],

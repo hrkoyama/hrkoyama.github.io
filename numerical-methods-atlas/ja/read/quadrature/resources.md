@@ -9,7 +9,6 @@ https://hrkoyama.github.io/numerical-methods-atlas/ja/read/quadrature/
 ## 手法
 
 - [Gauss求積・適応積分](<https://hrkoyama.github.io/numerical-methods-atlas/methods/quadrature/?lang=ja>)
-- [Gauss–Kronrod G7/K15](<https://hrkoyama.github.io/numerical-methods-atlas/methods/gauss-kronrod/?lang=ja>)
 
 ## 方程式
 
@@ -46,10 +45,6 @@ https://hrkoyama.github.io/numerical-methods-atlas/ja/read/quadrature/
 
   滑らかな積と相互作用積の42本の固定cubatureを比較します。
 - [Gauss求積・適応積分：コード・検証](<https://hrkoyama.github.io/numerical-methods-atlas/methods/quadrature/?lang=ja#method-execution-ja>)
-  availability: source
-
-  手法固有の配布版と関連ソースを案内します。固定入力例は別の項目で区別します。
-- [Gauss–Kronrod G7/K15：コード・検証](<https://hrkoyama.github.io/numerical-methods-atlas/methods/gauss-kronrod/?lang=ja#method-execution-ja>)
   availability: source
 
   手法固有の配布版と関連ソースを案内します。固定入力例は別の項目で区別します。

@@ -16,8 +16,8 @@
   "status": "educational-example",
   "origin": "curated-mapped-q1-vector-bvp",
   "reading": {
-    "ja": "https://hrkoyama.github.io/numerical-methods-atlas/ja/read/validation-mesh-boundary/",
-    "en": "https://hrkoyama.github.io/numerical-methods-atlas/en/read/validation-mesh-boundary/"
+    "ja": "https://hrkoyama.github.io/numerical-methods-atlas/ja/read/spatial-assembly-steps/#q1-fem",
+    "en": "https://hrkoyama.github.io/numerical-methods-atlas/en/read/spatial-assembly-steps/#q1-fem"
   },
   "code_modules": [],
   "test_files": [],

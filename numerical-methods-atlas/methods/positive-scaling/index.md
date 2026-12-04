@@ -10,8 +10,8 @@ Distinguish the earlier standalone helper checks from the new scoped one-dimensi
 
 Other names: 正値性スケーリング, 正値性保持スケーリング, positive state scaling, mean preserving scaling
 
-- Reading (ja): https://hrkoyama.github.io/numerical-methods-atlas/ja/read/advanced-limiters/
-- Reading (en): https://hrkoyama.github.io/numerical-methods-atlas/en/read/advanced-limiters/
+- Reading (ja): https://hrkoyama.github.io/numerical-methods-atlas/ja/read/advanced-limiters/#a-mean-preserving-scaling-building-block
+- Reading (en): https://hrkoyama.github.io/numerical-methods-atlas/en/read/advanced-limiters/#a-mean-preserving-scaling-building-block
 
 - Code: https://hrkoyama.github.io/code/numerical-methods-atlas/2026-11-21/numart/limiters.py
 
@@ -74,7 +74,7 @@ Edition and terms: https://hrkoyama.github.io/numerical-methods-atlas/code-and-d
 
 資料ごとの役割と適用条件・照合方法を確認してください。
 
-- 解説: [手法の解説・条件](https://hrkoyama.github.io/numerical-methods-atlas/ja/read/advanced-limiters/)
+- 解説: [手法の解説・条件](https://hrkoyama.github.io/numerical-methods-atlas/ja/read/advanced-limiters/#a-mean-preserving-scaling-building-block)
 
 
 #### コード・検証 (`method-execution-ja`)
@@ -158,7 +158,7 @@ Evolve the existing strong double rarefaction on 128/256/512 cells, connecting m
 
 Check each resource’s role, applicable conditions and comparison procedure.
 
-- Explanation: [Method explanation and conditions](https://hrkoyama.github.io/numerical-methods-atlas/en/read/advanced-limiters/)
+- Explanation: [Method explanation and conditions](https://hrkoyama.github.io/numerical-methods-atlas/en/read/advanced-limiters/#a-mean-preserving-scaling-building-block)
 
 
 #### Code and validation (`method-execution-en`)

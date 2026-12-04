@@ -10,8 +10,8 @@ Euler–Maruyama for scalar geometric Brownian motion. Coarse/fine steps and ana
 
 Other names: SDE, SDE法, stochastic differential equation, 確率微分方程式法
 
-- Reading (ja): https://hrkoyama.github.io/numerical-methods-atlas/ja/read/sde/
-- Reading (en): https://hrkoyama.github.io/numerical-methods-atlas/en/read/sde/
+- Reading (ja): https://hrkoyama.github.io/numerical-methods-atlas/ja/read/sde/#model
+- Reading (en): https://hrkoyama.github.io/numerical-methods-atlas/en/read/sde/#model
 
 
 
@@ -120,7 +120,7 @@ dX=1.5(.2-X)dt+.8dW,X0=.7。無次元T=1、8/16/32/64刻み、独立32seed×1024
 
 資料ごとの役割と適用条件・照合方法を確認してください。
 
-- 解説: [手法の解説・条件](https://hrkoyama.github.io/numerical-methods-atlas/ja/read/sde/)
+- 解説: [手法の解説・条件](https://hrkoyama.github.io/numerical-methods-atlas/ja/read/sde/#model)
 - 検証記録: [配布版の検証記録](https://hrkoyama.github.io/code/model-benchmarks/2026-11-22/verification.json)
 
 
@@ -275,7 +275,7 @@ dX=1.5(.2-X)dt+.8dW,X0=.7;dimensionlessT1;8/16/32/64steps;32independent seeds×1
 
 Check each resource’s role, applicable conditions and comparison procedure.
 
-- Explanation: [Method explanation and conditions](https://hrkoyama.github.io/numerical-methods-atlas/en/read/sde/)
+- Explanation: [Method explanation and conditions](https://hrkoyama.github.io/numerical-methods-atlas/en/read/sde/#model)
 - Verification receipt: [Edition verification receipt](https://hrkoyama.github.io/code/model-benchmarks/2026-11-22/verification.json)
 
 

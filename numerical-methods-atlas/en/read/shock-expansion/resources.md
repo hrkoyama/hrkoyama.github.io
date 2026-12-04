@@ -9,8 +9,6 @@ Resources explicitly registered to the methods, problems and executions of this 
 ## Methods
 
 - [Limited PPM reconstruction](<https://hrkoyama.github.io/numerical-methods-atlas/methods/ppm/?lang=en>)
-- [AUSM-family flux splitting](<https://hrkoyama.github.io/numerical-methods-atlas/methods/ausm/?lang=en>)
-- [Limited PPM reconstruction](<https://hrkoyama.github.io/numerical-methods-atlas/methods/ppm/?lang=en>)
 
   Methods used by this problem’s stored comparison data or corresponding public checks, rather than added solely for general applicability.
 - [HLLC](<https://hrkoyama.github.io/numerical-methods-atlas/methods/hllc/?lang=en>)
@@ -68,11 +66,4 @@ Resources explicitly registered to the methods, problems and executions of this 
 
 ## Code and validation
 
-- [Limited PPM reconstruction — code and checks](<https://hrkoyama.github.io/numerical-methods-atlas/methods/ppm/?lang=en#method-execution-en>)
-  availability: source
-
-  Method-specific editions and related sources; fixed-input runs are listed separately.
-- [AUSM-family flux splitting — code and checks](<https://hrkoyama.github.io/numerical-methods-atlas/methods/ausm/?lang=en#method-execution-en>)
-  availability: source
-
-  Method-specific editions and related sources; fixed-input runs are listed separately.
+No chapter-specific association is registered. Atlas-wide index: [Code, inputs and validation](https://hrkoyama.github.io/numerical-methods-atlas/code-and-data/?lang=en)

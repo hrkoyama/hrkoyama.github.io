@@ -8,10 +8,6 @@ https://hrkoyama.github.io/numerical-methods-atlas/ja/read/sparse-nonlinear/
 
 ## 手法
 
-- [Jacobi／対角前処理](<https://hrkoyama.github.io/numerical-methods-atlas/methods/jacobi-preconditioner/?lang=ja>)
-- [ピボット選択なしILU(0)](<https://hrkoyama.github.io/numerical-methods-atlas/methods/ilu0/?lang=ja>)
-- [Armijo減衰Newton法](<https://hrkoyama.github.io/numerical-methods-atlas/methods/newton/?lang=ja>)
-- [組み立てたJacobianによるNewton–Krylov法](<https://hrkoyama.github.io/numerical-methods-atlas/methods/newton-krylov/?lang=ja>)
 - [Armijo減衰Newton法](<https://hrkoyama.github.io/numerical-methods-atlas/methods/newton/?lang=ja>)
 
   共通実行例では減衰Newton法で前進の境界値問題を解きます。関連する自動微分・感度・随伴・係数推定の検証は各手法の別配布版へ進めます。感度・逆問題（1個または2個の係数）の入力と判定は別であり、共通の前進実行例に合算しません。
@@ -39,6 +35,7 @@ https://hrkoyama.github.io/numerical-methods-atlas/ja/read/sparse-nonlinear/
 - [Armijo減衰Newton法](<https://hrkoyama.github.io/numerical-methods-atlas/methods/newton/?lang=ja>)
 
   この問題の保存済み比較データまたは対応する公開検査で使われる手法です。一般的な適用可能性だけでは追加していません。
+- [Armijo減衰Newton法](<https://hrkoyama.github.io/numerical-methods-atlas/methods/newton/?lang=ja>)
 
 ## 方程式
 
@@ -111,58 +108,6 @@ https://hrkoyama.github.io/numerical-methods-atlas/ja/read/sparse-nonlinear/
   availability: run
 
   −u''=λexp(u)、β=1・λ=2β²/cosh²(β/2)の小さい枝を零初期値から解く。31/63/127内部点で解析解、独立に再評価した非線形残差、2次格子収束を確認する。
-- [擬似弧長継続でBratuのfoldを越える](<https://hrkoyama.github.io/numerical-methods-atlas/validation/bratu-fold-continuation/?lang=ja>)
-  availability: run
-
-  同じ1次元Bratu境界値問題の下枝から上枝までを追跡し、接線・fold・独立解析族との空間誤差を調べます。
-- [同じ難しい初期値に対する線探索と信頼領域](<https://hrkoyama.github.io/numerical-methods-atlas/validation/globalization-difficult-starts/?lang=ja>)
-  availability: run
-
-  同じ固定初期値からNewton・Armijo・doglegを比較し、真の根と非根停留・予算終了を区別します。
-- [離散fold近傍のBratu感度](<https://hrkoyama.github.io/numerical-methods-atlas/validation/bratu-fold-sensitivity/?lang=ja>)
-  availability: run
-
-  離散Bratuのfoldへ近づく6固定点で、状態誤差と線形許容差の影響を分け、独立shooting勾配と照合します。
-- [分布係数Bratuの行列非形成VJP](<https://hrkoyama.github.io/numerical-methods-atlas/validation/bratu-distributed-vjp/?lang=ja>)
-  availability: run
-
-  2重みだけの局所hat作用で8/16/32個の空間係数を表し、目的関数ごとの随伴VJPを全感度参照と比較します。
-- [Robertson反応系の初期剛性と実誤差](<https://hrkoyama.github.io/numerical-methods-atlas/validation/robertson-stiff-kinetics/?lang=ja>)
-  availability: run
-
-  短い固定区間でBDF2・SDIRK2・倍分割適応法を、資格済みRadau/BDF参照と比較します。
-- [Robertson保存制約DAEと公式IDA保存値](<https://hrkoyama.github.io/numerical-methods-atlas/validation/robertson-conservation-dae/?lang=ja>)
-  availability: run
-
-  Robertsonの保存制約DAEと全ODEを同じ固定時間格子で比較し、公式IDA保存値を別に照合します。 初回は元の時間精度・細分化目標4件が未達でした。
-- [van der Polの短時間剛性遷移](<https://hrkoyama.github.io/numerical-methods-atlas/validation/van-der-pol-stiff-transition/?lang=ja>)
-  availability: run
-
-  局所制御と大域誤差を分離します。初回は元209目標中208達成で、μ=1の厳しい適応設定は大域目標2e-5に未達でした。
-- [index-1 DAEの整合初期化と離散残差](<https://hrkoyama.github.io/numerical-methods-atlas/validation/index1-dae-consistent-initialization/?lang=ja>)
-  availability: run
-
-  既知の正枝を持つindex-1 DAEで初期化と後退Eulerの誤差・残差を分離します。
-- [酵素反応の保存と準定常近似](<https://hrkoyama.github.io/numerical-methods-atlas/validation/enzyme-qssa/?lang=ja>)
-  availability: run
-
-  全4状態と準定常近似を比較し、初期層と積分誤差を分けます。
-- [Jacobi／対角前処理：コード・検証](<https://hrkoyama.github.io/numerical-methods-atlas/methods/jacobi-preconditioner/?lang=ja#method-execution-ja>)
-  availability: source
-
-  手法固有の配布版と関連ソースを案内します。固定入力例は別の項目で区別します。
-- [ピボット選択なしILU(0)：コード・検証](<https://hrkoyama.github.io/numerical-methods-atlas/methods/ilu0/?lang=ja#method-execution-ja>)
-  availability: source
-
-  手法固有の配布版と関連ソースを案内します。固定入力例は別の項目で区別します。
-- [Armijo減衰Newton法：コード・検証](<https://hrkoyama.github.io/numerical-methods-atlas/methods/newton/?lang=ja#method-execution-ja>)
-  availability: source
-
-  手法固有の配布版と関連ソースを案内します。固定入力例は別の項目で区別します。
-- [組み立てたJacobianによるNewton–Krylov法：コード・検証](<https://hrkoyama.github.io/numerical-methods-atlas/methods/newton-krylov/?lang=ja#method-execution-ja>)
-  availability: source
-
-  手法固有の配布版と関連ソースを案内します。固定入力例は別の項目で区別します。
 - [1次元Bratu非線形境界値問題：コード・検証状況](<https://hrkoyama.github.io/numerical-methods-atlas/problems/bratu/?lang=ja#code-ja>)
   availability: source
 

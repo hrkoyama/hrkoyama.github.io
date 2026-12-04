@@ -8,7 +8,6 @@ https://hrkoyama.github.io/numerical-methods-atlas/ja/read/validation-continuum-
 
 ## 手法
 
-- [セミラグランジュ法：所与球面回転の限定例](<https://hrkoyama.github.io/numerical-methods-atlas/methods/semi-lagrangian/?lang=ja>)
 - [ALE一様状態・幾何保存モデル](<https://hrkoyama.github.io/numerical-methods-atlas/methods/ale/?lang=ja>)
 
   Tan–Lv–Zhu (2023) Example 8 の e0=10^-4 を明示した有限圧力版。所与のアフィンALE格子を使う2D Euler/Rusanov例で、物質追従格子、WENO、remapや1985原報の全面再現ではありません。
@@ -32,6 +31,7 @@ https://hrkoyama.github.io/numerical-methods-atlas/ja/read/validation-continuum-
   GSPH、摂動した128粒子、t=0.2。初期カーネル再構成誤差は最大0.011834で、音波振幅0.001より大きく、左の密度分布にその影響が残ります。右は初期誤差です。判定は基本Fourierモードの位相・振幅と保存量などの固定条件であり、点ごとの高精度や一般的な優位性を示しません。
 - [ALE一様状態・幾何保存モデル](<https://hrkoyama.github.io/numerical-methods-atlas/methods/ale/?lang=ja>)
 - [Rusanov／局所Lax–Friedrichs流束](<https://hrkoyama.github.io/numerical-methods-atlas/methods/rusanov/?lang=ja>)
+- [セミラグランジュ法：所与球面回転の限定例](<https://hrkoyama.github.io/numerical-methods-atlas/methods/semi-lagrangian/?lang=ja>)
 - [空間中心差分](<https://hrkoyama.github.io/numerical-methods-atlas/methods/centered-difference/?lang=ja>)
 - [古典的RK4](<https://hrkoyama.github.io/numerical-methods-atlas/methods/rk4/?lang=ja>)
 - [Godunov SPH／GSPH](<https://hrkoyama.github.io/numerical-methods-atlas/methods/gsph/?lang=ja>)
@@ -244,14 +244,14 @@ https://hrkoyama.github.io/numerical-methods-atlas/ja/read/validation-continuum-
 
 ## コード・検証
 
-- [Williamson型の球面固体回転輸送：傾いた軸と極通過](<https://hrkoyama.github.io/numerical-methods-atlas/validation/williamson-sphere-transport/?lang=ja>)
-  availability: run
-
-  所与の固体回転速度で球面上のcosine bellを輸送し、傾いた軸・極通過・1周後の誤差を調べる限定例。
 - [Saltzman型の歪み格子ピストン：2次元EulerとALE](<https://hrkoyama.github.io/numerical-methods-atlas/validation/saltzman-ale-piston/?lang=ja>)
   availability: run
 
   2023年版の歪み格子と有限初期圧力を明示した、所与の格子移動による2次元Eulerピストン計算。
+- [Williamson型の球面固体回転輸送：傾いた軸と極通過](<https://hrkoyama.github.io/numerical-methods-atlas/validation/williamson-sphere-transport/?lang=ja>)
+  availability: run
+
+  所与の固体回転速度で球面上のcosine bellを輸送し、傾いた軸・極通過・1周後の誤差を調べる限定例。
 - [球面浅水波の軸対称定常釣合いを時間積分](<https://hrkoyama.github.io/numerical-methods-atlas/validation/sphere-zonal-balance/?lang=ja>)
   availability: run
 
@@ -264,7 +264,3 @@ https://hrkoyama.github.io/numerical-methods-atlas/ja/read/validation-continuum-
   availability: run
 
   Gaussian畳込みの線形比体積近似と対称な可変平滑化長を使う、限定GSPH粒子流体計算。
-- [セミラグランジュ法：所与球面回転の限定例：コード・検証](<https://hrkoyama.github.io/numerical-methods-atlas/methods/semi-lagrangian/?lang=ja#method-execution-ja>)
-  availability: source
-
-  手法固有の配布版と関連ソースを案内します。固定入力例は別の項目で区別します。

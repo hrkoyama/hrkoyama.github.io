@@ -8,8 +8,7 @@ Resources explicitly registered to the methods, problems and executions of this 
 
 ## Methods
 
-- [Born–Oppenheimer molecular dynamics / BOMD](<https://hrkoyama.github.io/numerical-methods-atlas/methods/born-oppenheimer-md/?lang=en>)
-- [Car–Parrinello molecular dynamics / CPMD](<https://hrkoyama.github.io/numerical-methods-atlas/methods/car-parrinello-md/?lang=en>)
+- [Periodic electronic structure and k-point sampling](<https://hrkoyama.github.io/numerical-methods-atlas/methods/k-point/?lang=en>)
 - [Kohn–Sham density functional theory / DFT](<https://hrkoyama.github.io/numerical-methods-atlas/methods/kohn-sham-dft/?lang=en>)
 
   Methods explicitly bound to this problem by the common fixed-input execution example. Inspect its input for differences from the figure’s conditions.
@@ -33,7 +32,6 @@ Resources explicitly registered to the methods, problems and executions of this 
 - [Self-consistent field iteration / SCF](<https://hrkoyama.github.io/numerical-methods-atlas/methods/scf/?lang=en>)
 - [LDA, GGA and hybrid functionals](<https://hrkoyama.github.io/numerical-methods-atlas/methods/xc-functionals/?lang=en>)
 - [Pseudopotentials and PAW](<https://hrkoyama.github.io/numerical-methods-atlas/methods/pseudopotentials/?lang=en>)
-- [Periodic electronic structure and k-point sampling](<https://hrkoyama.github.io/numerical-methods-atlas/methods/k-point/?lang=en>)
 
 ## Equations
 
@@ -76,19 +74,15 @@ Resources explicitly registered to the methods, problems and executions of this 
 
 ## Code and validation
 
-- [A two-state BO / CP-type model with a short nuclear thermostat coupling](<https://hrkoyama.github.io/numerical-methods-atlas/validation/two-state-bo-cp-ou/?lang=en>)
-  availability: run
-
-  Compare a normalized two-state electronic degree of freedom coupled to a nuclear coordinate, short NVE and one nuclear OU bath.
 - [Periodic-He KS-LDA: Gamma, k meshes, basis and SCF](<https://hrkoyama.github.io/numerical-methods-atlas/code-and-data/examples/periodic-he-dft/?lang=en>)
   availability: run
 
   Fixed one-atom simple-cubic He cell (lattice constant 4 bohr, two valence electrons, unpolarized LDA_X plus VWN5, local GTH). A PySCF execution/validation workflow. Eleven settings separately compare k sampling, Gaussian orbital basis, auxiliary FFT grid and SCF; Gamma and 2³ are compared with independent DFTK plane waves. Equilibrium helium, complete-basis, metals and general materials remain unvalidated.
-- [Born–Oppenheimer molecular dynamics / BOMD — code and checks](<https://hrkoyama.github.io/numerical-methods-atlas/methods/born-oppenheimer-md/?lang=en#method-execution-en>)
-  availability: source
+- [Periodic-He₂ forces: analytic derivatives, finite differences and BOMD interface](<https://hrkoyama.github.io/numerical-methods-atlas/code-and-data/examples/periodic-he-forces/?lang=en>)
+  availability: run
 
-  Method-specific editions and related sources; fixed-input runs are listed separately.
-- [Car–Parrinello molecular dynamics / CPMD — code and checks](<https://hrkoyama.github.io/numerical-methods-atlas/methods/car-parrinello-md/?lang=en#method-execution-en>)
+  Asymmetric two-He periodic cell with local GTH and LDA exchange plus VWN5. Compare PySCF analytic forces, including Gaussian-basis derivatives, with energy finite differences for all six coordinates and independent DFTK plane waves. Separate force basis, k-point, SCF and FFT refinement. BOMD coverage is a force interface and short step comparison; long NVE, CPMD and general materials remain unvalidated.
+- [Periodic electronic structure and k-point sampling — code and checks](<https://hrkoyama.github.io/numerical-methods-atlas/methods/k-point/?lang=en#method-execution-en>)
   availability: source
 
   Method-specific editions and related sources; fixed-input runs are listed separately.

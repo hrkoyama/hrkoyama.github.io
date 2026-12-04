@@ -10,8 +10,8 @@ No general guarantee is provided for stiff systems, tangential roots, multiple c
 
 Other names: RK45, Dormand-Prince 5(4), DOPRI5, 埋込みRunge–Kutta
 
-- Reading (ja): https://hrkoyama.github.io/numerical-methods-atlas/ja/read/runge-kutta/
-- Reading (en): https://hrkoyama.github.io/numerical-methods-atlas/en/read/runge-kutta/
+- Reading (ja): https://hrkoyama.github.io/numerical-methods-atlas/ja/read/stiff-adaptive-steps/#rk45
+- Reading (en): https://hrkoyama.github.io/numerical-methods-atlas/en/read/stiff-adaptive-steps/#rk45
 
 
 
@@ -172,7 +172,7 @@ Edition and terms: https://hrkoyama.github.io/numerical-methods-atlas/code-and-d
 
 資料ごとの役割と適用条件・照合方法を確認してください。
 
-- 解説: [手法の解説・条件](https://hrkoyama.github.io/numerical-methods-atlas/ja/read/runge-kutta/)
+- 解説: [手法の解説・条件](https://hrkoyama.github.io/numerical-methods-atlas/ja/read/stiff-adaptive-steps/#rk45)
 - 保存結果: [この配布版の保存結果](https://hrkoyama.github.io/code/validated-examples/2026-11-24-r2/ode-adaptivity/results/result.json)
 - 検証記録: [配布版の検証記録](https://hrkoyama.github.io/code/validated-examples/2026-11-24-r2/ode-adaptivity/verification.json)
 
@@ -407,7 +407,7 @@ This authored forced two-field model does not reproduce the full original biolog
 
 Check each resource’s role, applicable conditions and comparison procedure.
 
-- Explanation: [Method explanation and conditions](https://hrkoyama.github.io/numerical-methods-atlas/en/read/runge-kutta/)
+- Explanation: [Method explanation and conditions](https://hrkoyama.github.io/numerical-methods-atlas/en/read/stiff-adaptive-steps/#rk45)
 - Saved result: [Saved results from this edition](https://hrkoyama.github.io/code/validated-examples/2026-11-24-r2/ode-adaptivity/results/result.json)
 - Verification receipt: [Edition verification receipt](https://hrkoyama.github.io/code/validated-examples/2026-11-24-r2/ode-adaptivity/verification.json)
 

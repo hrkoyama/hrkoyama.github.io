@@ -10,8 +10,8 @@ Limited to Haar, without longer filters or image compression. General symmetric 
 
 Other names: ウェーブレット変換, wavelet transform, wavelet method
 
-- Reading (ja): https://hrkoyama.github.io/numerical-methods-atlas/ja/read/wavelets/
-- Reading (en): https://hrkoyama.github.io/numerical-methods-atlas/en/read/wavelets/
+- Reading (ja): https://hrkoyama.github.io/numerical-methods-atlas/ja/read/approximation-quadrature-steps/#wavelets
+- Reading (en): https://hrkoyama.github.io/numerical-methods-atlas/en/read/approximation-quadrature-steps/#wavelets
 
 
 
@@ -77,7 +77,7 @@ Haarに限定し長いフィルタや画像圧縮は対象外。一般の対称�
 
 資料ごとの役割と適用条件・照合方法を確認してください。
 
-- 解説: [手法の解説・条件](https://hrkoyama.github.io/numerical-methods-atlas/ja/read/wavelets/)
+- 解説: [手法の解説・条件](https://hrkoyama.github.io/numerical-methods-atlas/ja/read/approximation-quadrature-steps/#wavelets)
 - 保存結果: [この配布版の保存結果](https://hrkoyama.github.io/code/validated-examples/2026-11-25/approximation-controls/results/result.json)
 - 検証記録: [配布版の検証記録](https://hrkoyama.github.io/code/validated-examples/2026-11-25/approximation-controls/verification.json)
 
@@ -169,7 +169,7 @@ Limited to Haar, without longer filters or image compression. General symmetric 
 
 Check each resource’s role, applicable conditions and comparison procedure.
 
-- Explanation: [Method explanation and conditions](https://hrkoyama.github.io/numerical-methods-atlas/en/read/wavelets/)
+- Explanation: [Method explanation and conditions](https://hrkoyama.github.io/numerical-methods-atlas/en/read/approximation-quadrature-steps/#wavelets)
 - Saved result: [Saved results from this edition](https://hrkoyama.github.io/code/validated-examples/2026-11-25/approximation-controls/results/result.json)
 - Verification receipt: [Edition verification receipt](https://hrkoyama.github.io/code/validated-examples/2026-11-25/approximation-controls/verification.json)
 

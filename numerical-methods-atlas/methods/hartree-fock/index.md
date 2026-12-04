@@ -132,8 +132,8 @@ References:
   abstract-and-metadata (2026-11-22); Publisher-indexed abstract/bibliography and author preprint abstract https://arxiv.org/abs/2002.12531; full paper not read; https://pubs.aip.org/aip/jcp/article-abstract/153/2/024109/1061482/Recent-developments-in-the-PySCF-program-package?redirectedFrom=fulltext
 
 
-- Reading (ja): https://hrkoyama.github.io/numerical-methods-atlas/ja/read/quantum-chemistry/#hartree-fock
-- Reading (en): https://hrkoyama.github.io/numerical-methods-atlas/en/read/quantum-chemistry/#hartree-fock
+- Reading (ja): https://hrkoyama.github.io/numerical-methods-atlas/ja/read/electronic-structure-steps/#hartree-fock
+- Reading (en): https://hrkoyama.github.io/numerical-methods-atlas/en/read/electronic-structure-steps/#hartree-fock
 
 
 
@@ -306,7 +306,7 @@ Heの球対称1s²・閉殻HFとスピン非偏極Dirac交換のみLDAを比較�
 
 資料ごとの役割と適用条件・照合方法を確認してください。
 
-- 解説: [手法の解説・条件](https://hrkoyama.github.io/numerical-methods-atlas/ja/read/quantum-chemistry/#hartree-fock)
+- 解説: [手法の解説・条件](https://hrkoyama.github.io/numerical-methods-atlas/ja/read/electronic-structure-steps/#hartree-fock)
 - 独立参照: [独立参照の保存データ](https://hrkoyama.github.io/code/quantum-atoms/2026-11-21/reference-pyscf.json)
 - 保存結果: [この配布版の保存結果](https://hrkoyama.github.io/code/quantum-atoms/2026-11-21/results/results.json)
 - 検証記録: [配布版の検証記録](https://hrkoyama.github.io/code/quantum-atoms/2026-11-21/verification.json)
@@ -492,7 +492,7 @@ Independent operator assembly and two-electron RS2 identity qualify this fixed t
 
 Check each resource’s role, applicable conditions and comparison procedure.
 
-- Explanation: [Method explanation and conditions](https://hrkoyama.github.io/numerical-methods-atlas/en/read/quantum-chemistry/#hartree-fock)
+- Explanation: [Method explanation and conditions](https://hrkoyama.github.io/numerical-methods-atlas/en/read/electronic-structure-steps/#hartree-fock)
 - Independent reference: [Saved independent-reference data](https://hrkoyama.github.io/code/quantum-atoms/2026-11-21/reference-pyscf.json)
 - Saved result: [Saved results from this edition](https://hrkoyama.github.io/code/quantum-atoms/2026-11-21/results/results.json)
 - Verification receipt: [Edition verification receipt](https://hrkoyama.github.io/code/quantum-atoms/2026-11-21/verification.json)

@@ -10,8 +10,8 @@ This measures temporal error of the adopted compositions at fixed space, includi
 
 Other names: Lie-Trotter splitting, Lie Trotter splitting, Lie splitting, Trotter splitting, Lie–Trotter分割法, リー・トロッター分割, リートロッター分割, リー・トロッタ分割, 1次作用素分割
 
-- Reading (ja): https://hrkoyama.github.io/numerical-methods-atlas/ja/read/operator-splitting/
-- Reading (en): https://hrkoyama.github.io/numerical-methods-atlas/en/read/operator-splitting/
+- Reading (ja): https://hrkoyama.github.io/numerical-methods-atlas/ja/read/operator-splitting/#lie-trotter
+- Reading (en): https://hrkoyama.github.io/numerical-methods-atlas/en/read/operator-splitting/#lie-trotter
 
 
 
@@ -99,7 +99,7 @@ w=u−1で未補正(Lw,w+1)、補正(Lw+1,w)に分割。実DirichletDST-I指数�
 
 資料ごとの役割と適用条件・照合方法を確認してください。
 
-- 解説: [手法の解説・条件](https://hrkoyama.github.io/numerical-methods-atlas/ja/read/operator-splitting/)
+- 解説: [手法の解説・条件](https://hrkoyama.github.io/numerical-methods-atlas/ja/read/operator-splitting/#lie-trotter)
 - 保存結果: [この配布版の保存結果](https://hrkoyama.github.io/code/validated-examples/2026-11-22/splitting/results/result.json)
 - 検証記録: [配布版の検証記録](https://hrkoyama.github.io/code/validated-examples/2026-11-22/splitting/verification.json)
 
@@ -233,7 +233,7 @@ This is an authored linear specialization, not a reproduction of the original no
 
 Check each resource’s role, applicable conditions and comparison procedure.
 
-- Explanation: [Method explanation and conditions](https://hrkoyama.github.io/numerical-methods-atlas/en/read/operator-splitting/)
+- Explanation: [Method explanation and conditions](https://hrkoyama.github.io/numerical-methods-atlas/en/read/operator-splitting/#lie-trotter)
 - Saved result: [Saved results from this edition](https://hrkoyama.github.io/code/validated-examples/2026-11-22/splitting/results/result.json)
 - Verification receipt: [Edition verification receipt](https://hrkoyama.github.io/code/validated-examples/2026-11-22/splitting/verification.json)
 

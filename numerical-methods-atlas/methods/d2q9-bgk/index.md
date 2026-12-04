@@ -10,8 +10,8 @@ See the chapter and implementation for equations, boundaries and checked scope. 
 
 Other names: LBM, LBM法, lattice Boltzmann, lattice Boltzmann method, 格子Boltzmann法, 格子ボルツマン法, D2Q9 BGK, D2Q9-BGK法, D2Q9, BGK collision
 
-- Reading (ja): https://hrkoyama.github.io/numerical-methods-atlas/ja/read/lattice-boltzmann/
-- Reading (en): https://hrkoyama.github.io/numerical-methods-atlas/en/read/lattice-boltzmann/
+- Reading (ja): https://hrkoyama.github.io/numerical-methods-atlas/ja/read/lattice-boltzmann/#1954-1992-2002
+- Reading (en): https://hrkoyama.github.io/numerical-methods-atlas/en/read/lattice-boltzmann/#1954-1992-2002
 
 - Code: https://hrkoyama.github.io/code/numerical-methods-atlas/2026-11-21/numart/lattice_boltzmann.py
 
@@ -202,7 +202,7 @@ Re=100・3固定格子の教育用検査です。蓋と側壁の角に速度の�
 
 資料ごとの役割と適用条件・照合方法を確認してください。
 
-- 解説: [手法の解説・条件](https://hrkoyama.github.io/numerical-methods-atlas/ja/read/lattice-boltzmann/)
+- 解説: [手法の解説・条件](https://hrkoyama.github.io/numerical-methods-atlas/ja/read/lattice-boltzmann/#1954-1992-2002)
 
 
 #### コード・検証 (`method-execution-ja`)
@@ -548,7 +548,7 @@ Originalpp3/7allow selectingoutflow. AdoptedNEEis independently derived finite r
 
 Check each resource’s role, applicable conditions and comparison procedure.
 
-- Explanation: [Method explanation and conditions](https://hrkoyama.github.io/numerical-methods-atlas/en/read/lattice-boltzmann/)
+- Explanation: [Method explanation and conditions](https://hrkoyama.github.io/numerical-methods-atlas/en/read/lattice-boltzmann/#1954-1992-2002)
 
 
 #### Code and validation (`method-execution-en`)

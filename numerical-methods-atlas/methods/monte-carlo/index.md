@@ -10,8 +10,8 @@ Integrate x² under U[0,1]. Compare 256 independent seeds with analytic integral
 
 Other names: モンテカルロ法, モンテカルロ積分, Monte Carlo method, Monte Carlo integration
 
-- Reading (ja): https://hrkoyama.github.io/numerical-methods-atlas/ja/read/monte-carlo/
-- Reading (en): https://hrkoyama.github.io/numerical-methods-atlas/en/read/monte-carlo/
+- Reading (ja): https://hrkoyama.github.io/numerical-methods-atlas/ja/read/monte-carlo/#model
+- Reading (en): https://hrkoyama.github.io/numerical-methods-atlas/en/read/monte-carlo/#model
 
 
 
@@ -98,7 +98,7 @@ Y=1(X>a)exp(-aX+a²/2)の通常平均。ランダムな重み総和で割らず�
 
 資料ごとの役割と適用条件・照合方法を確認してください。
 
-- 解説: [手法の解説・条件](https://hrkoyama.github.io/numerical-methods-atlas/ja/read/monte-carlo/)
+- 解説: [手法の解説・条件](https://hrkoyama.github.io/numerical-methods-atlas/ja/read/monte-carlo/#model)
 - 検証記録: [配布版の検証記録](https://hrkoyama.github.io/code/model-benchmarks/2026-11-22/verification.json)
 
 
@@ -220,7 +220,7 @@ Bernoulli exact intervals are not applied to weighted IS.64trials do not prove g
 
 Check each resource’s role, applicable conditions and comparison procedure.
 
-- Explanation: [Method explanation and conditions](https://hrkoyama.github.io/numerical-methods-atlas/en/read/monte-carlo/)
+- Explanation: [Method explanation and conditions](https://hrkoyama.github.io/numerical-methods-atlas/en/read/monte-carlo/#model)
 - Verification receipt: [Edition verification receipt](https://hrkoyama.github.io/code/model-benchmarks/2026-11-22/verification.json)
 
 

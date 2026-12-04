@@ -10,8 +10,8 @@ See the chapter and implementation for equations, boundaries and checked scope. 
 
 Other names: leapfrog法, リープフロッグ法, two step leapfrog
 
-- Reading (ja): https://hrkoyama.github.io/numerical-methods-atlas/ja/read/time-integration/
-- Reading (en): https://hrkoyama.github.io/numerical-methods-atlas/en/read/time-integration/
+- Reading (ja): https://hrkoyama.github.io/numerical-methods-atlas/ja/read/time-integration/#leapfrog-needs-two-roots
+- Reading (en): https://hrkoyama.github.io/numerical-methods-atlas/en/read/time-integration/#leapfrog-needs-two-roots
 
 - Code: https://hrkoyama.github.io/code/numerical-methods-atlas/2026-11-21/numart/time_integration.py
 - Code: https://hrkoyama.github.io/code/numerical-methods-atlas/2026-11-21/numart/runge_kutta.py
@@ -128,7 +128,7 @@ Ezの無損失2D円柱のみで、3D球ではありません。階段状形状�
 
 資料ごとの役割と適用条件・照合方法を確認してください。
 
-- 解説: [手法の解説・条件](https://hrkoyama.github.io/numerical-methods-atlas/ja/read/time-integration/)
+- 解説: [手法の解説・条件](https://hrkoyama.github.io/numerical-methods-atlas/ja/read/time-integration/#leapfrog-needs-two-roots)
 
 
 #### コード・検証 (`method-execution-ja`)
@@ -292,7 +292,7 @@ The central angle is 80 degrees; finite kx bandwidth gives neighboring angles. T
 
 Check each resource’s role, applicable conditions and comparison procedure.
 
-- Explanation: [Method explanation and conditions](https://hrkoyama.github.io/numerical-methods-atlas/en/read/time-integration/)
+- Explanation: [Method explanation and conditions](https://hrkoyama.github.io/numerical-methods-atlas/en/read/time-integration/#leapfrog-needs-two-roots)
 
 
 #### Code and validation (`method-execution-en`)

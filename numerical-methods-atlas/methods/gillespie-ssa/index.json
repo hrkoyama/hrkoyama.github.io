@@ -28,8 +28,8 @@
   "status": "educational-example",
   "origin": "development-candidate",
   "reading": {
-    "ja": "https://hrkoyama.github.io/numerical-methods-atlas/ja/read/validation-biology-ode-controls/#immigration-death-ssa",
-    "en": "https://hrkoyama.github.io/numerical-methods-atlas/en/read/validation-biology-ode-controls/#immigration-death-ssa"
+    "ja": "https://hrkoyama.github.io/numerical-methods-atlas/ja/read/probability-learning-steps/#gillespie-ssa",
+    "en": "https://hrkoyama.github.io/numerical-methods-atlas/en/read/probability-learning-steps/#gillespie-ssa"
   },
   "code_modules": [],
   "test_files": [],

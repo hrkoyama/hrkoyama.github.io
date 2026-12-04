@@ -16,8 +16,8 @@
   "status": "educational-example",
   "origin": "existing-coverage-catalog",
   "reading": {
-    "ja": "https://hrkoyama.github.io/numerical-methods-atlas/ja/read/low-mach-preconditioning/",
-    "en": "https://hrkoyama.github.io/numerical-methods-atlas/en/read/low-mach-preconditioning/"
+    "ja": "https://hrkoyama.github.io/numerical-methods-atlas/ja/read/low-mach-preconditioning/#transonic-entropy-fix",
+    "en": "https://hrkoyama.github.io/numerical-methods-atlas/en/read/low-mach-preconditioning/#transonic-entropy-fix"
   },
   "code_modules": [
     "advection",

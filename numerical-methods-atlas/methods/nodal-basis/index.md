@@ -106,8 +106,8 @@ References:
   full-text (2026-11-22); Author preprint: Section 2, equations (1)–(18), and Section 3.1, equations (19)–(23); journal DOI/year/pages checked against publisher metadata.; https://arxiv.org/html/1412.2276
 
 
-- Reading (ja): https://hrkoyama.github.io/numerical-methods-atlas/ja/read/basis-functions/
-- Reading (en): https://hrkoyama.github.io/numerical-methods-atlas/en/read/basis-functions/
+- Reading (ja): https://hrkoyama.github.io/numerical-methods-atlas/ja/read/basis-functions/#nodal-lagrange-functions-represent-the-same-space
+- Reading (en): https://hrkoyama.github.io/numerical-methods-atlas/en/read/basis-functions/#nodal-lagrange-functions-represent-the-same-space
 
 - Code: https://hrkoyama.github.io/code/numerical-methods-atlas/2026-11-21/numart/basis.py
 
@@ -167,7 +167,7 @@ exp(x)を次数2/4/6/8でL2射影し、同じ次数のGLL節点補間と比較�
 
 資料ごとの役割と適用条件・照合方法を確認してください。
 
-- 解説: [手法の解説・条件](https://hrkoyama.github.io/numerical-methods-atlas/ja/read/basis-functions/)
+- 解説: [手法の解説・条件](https://hrkoyama.github.io/numerical-methods-atlas/ja/read/basis-functions/#nodal-lagrange-functions-represent-the-same-space)
 
 
 #### コード・検証 (`method-execution-ja`)
@@ -254,7 +254,7 @@ No corresponding reference-library card is registered. The problem’s reference
 
 Check each resource’s role, applicable conditions and comparison procedure.
 
-- Explanation: [Method explanation and conditions](https://hrkoyama.github.io/numerical-methods-atlas/en/read/basis-functions/)
+- Explanation: [Method explanation and conditions](https://hrkoyama.github.io/numerical-methods-atlas/en/read/basis-functions/#nodal-lagrange-functions-represent-the-same-space)
 
 
 #### Code and validation (`method-execution-en`)

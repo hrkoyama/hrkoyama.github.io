@@ -106,8 +106,8 @@ References:
   abstract-and-metadata (2026-11-22); Publisher abstract and metadata returned by web search; full text not reviewed.; https://www.sciencedirect.com/science/article/pii/0021999174900448
 
 
-- Reading (ja): https://hrkoyama.github.io/numerical-methods-atlas/ja/read/particle-gravity/
-- Reading (en): https://hrkoyama.github.io/numerical-methods-atlas/en/read/particle-gravity/
+- Reading (ja): https://hrkoyama.github.io/numerical-methods-atlas/ja/read/particle-field-steps/#pm
+- Reading (en): https://hrkoyama.github.io/numerical-methods-atlas/en/read/particle-field-steps/#pm
 
 - Code: https://hrkoyama.github.io/code/numerical-methods-atlas/2026-11-21/numart/particle_gravity.py
 
@@ -168,7 +168,7 @@ Edition and terms: https://hrkoyama.github.io/numerical-methods-atlas/code-and-d
 
 資料ごとの役割と適用条件・照合方法を確認してください。
 
-- 解説: [手法の解説・条件](https://hrkoyama.github.io/numerical-methods-atlas/ja/read/particle-gravity/)
+- 解説: [手法の解説・条件](https://hrkoyama.github.io/numerical-methods-atlas/ja/read/particle-field-steps/#pm)
 
 
 #### コード・検証 (`method-execution-ja`)
@@ -256,7 +256,7 @@ No corresponding reference-library card is registered. The problem’s reference
 
 Check each resource’s role, applicable conditions and comparison procedure.
 
-- Explanation: [Method explanation and conditions](https://hrkoyama.github.io/numerical-methods-atlas/en/read/particle-gravity/)
+- Explanation: [Method explanation and conditions](https://hrkoyama.github.io/numerical-methods-atlas/en/read/particle-field-steps/#pm)
 
 
 #### Code and validation (`method-execution-en`)

@@ -8,8 +8,7 @@ https://hrkoyama.github.io/numerical-methods-atlas/ja/read/periodic-dft/
 
 ## 手法
 
-- [Born–Oppenheimer分子動力学（BOMD）](<https://hrkoyama.github.io/numerical-methods-atlas/methods/born-oppenheimer-md/?lang=ja>)
-- [カー–パリネロ法（CPMD）](<https://hrkoyama.github.io/numerical-methods-atlas/methods/car-parrinello-md/?lang=ja>)
+- [周期電子状態とk点](<https://hrkoyama.github.io/numerical-methods-atlas/methods/k-point/?lang=ja>)
 - [Kohn–Sham密度汎関数法](<https://hrkoyama.github.io/numerical-methods-atlas/methods/kohn-sham-dft/?lang=ja>)
 
   この問題への対応が共通の固定入力・実行例で明示された手法です。図と実行例の条件の違いは入力で確認してください。
@@ -33,7 +32,6 @@ https://hrkoyama.github.io/numerical-methods-atlas/ja/read/periodic-dft/
 - [自己無撞着場反復（SCF）](<https://hrkoyama.github.io/numerical-methods-atlas/methods/scf/?lang=ja>)
 - [LDA・GGA・hybrid汎関数](<https://hrkoyama.github.io/numerical-methods-atlas/methods/xc-functionals/?lang=ja>)
 - [擬ポテンシャル・PAW](<https://hrkoyama.github.io/numerical-methods-atlas/methods/pseudopotentials/?lang=ja>)
-- [周期電子状態とk点](<https://hrkoyama.github.io/numerical-methods-atlas/methods/k-point/?lang=ja>)
 
 ## 方程式
 
@@ -76,19 +74,15 @@ https://hrkoyama.github.io/numerical-methods-atlas/ja/read/periodic-dft/
 
 ## コード・検証
 
-- [2準位模型のBO/CP型連成と短い核熱浴](<https://hrkoyama.github.io/numerical-methods-atlas/validation/two-state-bo-cp-ou/?lang=ja>)
-  availability: run
-
-  電子角と核座標を実際に結合した2準位模型を、短いNVEと核熱浴で比較します。
 - [周期HeのKS-LDA：Γ点・kメッシュ・基底・SCF](<https://hrkoyama.github.io/numerical-methods-atlas/code-and-data/examples/periodic-he-dft/?lang=ja>)
   availability: run
 
   固定した1原子単純立方Heセル（格子定数4 bohr、価電子2、非偏極LDA_X＋VWN5、局所GTH）。PySCFを使う実行・検証ワークフロー。11設定でk点・Gaussian軌道基底・FFT補助格子・SCFを別々に比較し、Γ／2³は独立DFTK平面波参照と照合。平衡He結晶・完全基底・金属・一般物質は未検証。
-- [Born–Oppenheimer分子動力学（BOMD）：コード・検証](<https://hrkoyama.github.io/numerical-methods-atlas/methods/born-oppenheimer-md/?lang=ja#method-execution-ja>)
-  availability: source
+- [周期He₂の原子間力：解析力・有限差分・BOMD接続](<https://hrkoyama.github.io/numerical-methods-atlas/code-and-data/examples/periodic-he-forces/?lang=ja>)
+  availability: run
 
-  手法固有の配布版と関連ソースを案内します。固定入力例は別の項目で区別します。
-- [カー–パリネロ法（CPMD）：コード・検証](<https://hrkoyama.github.io/numerical-methods-atlas/methods/car-parrinello-md/?lang=ja#method-execution-ja>)
+  非対称な2原子He周期セル・局所GTH・LDA交換＋VWN5。PySCFの解析力（Gaussian基底の微分を含む）を全6座標のエネルギー有限差分とDFTK平面波参照で照合し、力の基底・k点・SCF・FFT収束を分離。BOMDの力供給と短い刻み比較に限定し、長時間NVE・CPMD・一般物質は未検証。
+- [周期電子状態とk点：コード・検証](<https://hrkoyama.github.io/numerical-methods-atlas/methods/k-point/?lang=ja#method-execution-ja>)
   availability: source
 
   手法固有の配布版と関連ソースを案内します。固定入力例は別の項目で区別します。

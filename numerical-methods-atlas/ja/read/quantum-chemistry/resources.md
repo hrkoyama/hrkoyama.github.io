@@ -10,22 +10,14 @@ https://hrkoyama.github.io/numerical-methods-atlas/ja/read/quantum-chemistry/
 
 - [Schrödinger固有値問題](<https://hrkoyama.github.io/numerical-methods-atlas/methods/schrodinger/?lang=ja>)
 - [電子状態計算の基底](<https://hrkoyama.github.io/numerical-methods-atlas/methods/electronic-bases/?lang=ja>)
-- [Hartree–Fock法](<https://hrkoyama.github.io/numerical-methods-atlas/methods/hartree-fock/?lang=ja>)
 - [Kohn–Sham密度汎関数法](<https://hrkoyama.github.io/numerical-methods-atlas/methods/kohn-sham-dft/?lang=ja>)
 - [自己無撞着場反復（SCF）](<https://hrkoyama.github.io/numerical-methods-atlas/methods/scf/?lang=ja>)
-- [Pulay / DIIS加速](<https://hrkoyama.github.io/numerical-methods-atlas/methods/diis/?lang=ja>)
 - [Coulomb・Hartreeポテンシャル](<https://hrkoyama.github.io/numerical-methods-atlas/methods/hartree-poisson/?lang=ja>)
 - [LDA・GGA・hybrid汎関数](<https://hrkoyama.github.io/numerical-methods-atlas/methods/xc-functionals/?lang=ja>)
-- [擬ポテンシャル・PAW](<https://hrkoyama.github.io/numerical-methods-atlas/methods/pseudopotentials/?lang=ja>)
-- [周期電子状態とk点](<https://hrkoyama.github.io/numerical-methods-atlas/methods/k-point/?lang=ja>)
 - [バンド計算の対称群・既約表現](<https://hrkoyama.github.io/numerical-methods-atlas/methods/band-symmetry/?lang=ja>)
 - [MP2摂動論](<https://hrkoyama.github.io/numerical-methods-atlas/methods/mp2/?lang=ja>)
 - [配置間相互作用（CI）](<https://hrkoyama.github.io/numerical-methods-atlas/methods/configuration-interaction/?lang=ja>)
-- [結合クラスター・CCSD(T)](<https://hrkoyama.github.io/numerical-methods-atlas/methods/coupled-cluster/?lang=ja>)
-- [CASSCF・多参照法](<https://hrkoyama.github.io/numerical-methods-atlas/methods/multireference/?lang=ja>)
-- [時間依存DFT](<https://hrkoyama.github.io/numerical-methods-atlas/methods/tddft/?lang=ja>)
-- [量子Monte Carlo](<https://hrkoyama.github.io/numerical-methods-atlas/methods/quantum-monte-carlo/?lang=ja>)
-- [DMRG・テンソルネットワーク](<https://hrkoyama.github.io/numerical-methods-atlas/methods/dmrg/?lang=ja>)
+- [Born–Oppenheimer分子動力学（BOMD）](<https://hrkoyama.github.io/numerical-methods-atlas/methods/born-oppenheimer-md/?lang=ja>)
 
 ## 方程式
 
@@ -84,6 +76,10 @@ https://hrkoyama.github.io/numerical-methods-atlas/ja/read/quantum-chemistry/
   availability: run
 
   Heの球対称1s²・閉殻HFとスピン非偏極Dirac交換のみLDAを比較します。電子相関・分子・周期系は含みません。
+- [保存周期Heエネルギー・力の参照台帳](<https://hrkoyama.github.io/numerical-methods-atlas/validation/periodic-he-reference-cards/?lang=ja>)
+  availability: run
+
+  既存周期Heのエネルギーと6座標力を、保存参照と元の受入基準へ対応付けます。
 - [最小基底H2のRHF/UHF/FCI・2固定幾何](<https://hrkoyama.github.io/numerical-methods-atlas/validation/h2-rhf-uhf-fci/?lang=ja>)
   availability: run
 
@@ -92,19 +88,15 @@ https://hrkoyama.github.io/numerical-methods-atlas/ja/read/quantum-chemistry/
   availability: run
 
   固定三角形H3+の3中心小分子で、RHF/MP2/有限基底FCIを示します。
-- [保存周期Heエネルギー・力の参照台帳](<https://hrkoyama.github.io/numerical-methods-atlas/validation/periodic-he-reference-cards/?lang=ja>)
+- [2準位模型のBO/CP型連成と短い核熱浴](<https://hrkoyama.github.io/numerical-methods-atlas/validation/two-state-bo-cp-ou/?lang=ja>)
   availability: run
 
-  既存周期Heのエネルギーと6座標力を、保存参照と元の受入基準へ対応付けます。
+  電子角と核座標を実際に結合した2準位模型を、短いNVEと核熱浴で比較します。
 - [Schrödinger固有値問題：コード・検証](<https://hrkoyama.github.io/numerical-methods-atlas/methods/schrodinger/?lang=ja#method-execution-ja>)
   availability: source
 
   手法固有の配布版と関連ソースを案内します。固定入力例は別の項目で区別します。
 - [電子状態計算の基底：コード・検証](<https://hrkoyama.github.io/numerical-methods-atlas/methods/electronic-bases/?lang=ja#method-execution-ja>)
-  availability: source
-
-  手法固有の配布版と関連ソースを案内します。固定入力例は別の項目で区別します。
-- [Hartree–Fock法：コード・検証](<https://hrkoyama.github.io/numerical-methods-atlas/methods/hartree-fock/?lang=ja#method-execution-ja>)
   availability: source
 
   手法固有の配布版と関連ソースを案内します。固定入力例は別の項目で区別します。
@@ -124,19 +116,15 @@ https://hrkoyama.github.io/numerical-methods-atlas/ja/read/quantum-chemistry/
   availability: source
 
   手法固有の配布版と関連ソースを案内します。固定入力例は別の項目で区別します。
-- [擬ポテンシャル・PAW：コード・検証](<https://hrkoyama.github.io/numerical-methods-atlas/methods/pseudopotentials/?lang=ja#method-execution-ja>)
-  availability: source
-
-  手法固有の配布版と関連ソースを案内します。固定入力例は別の項目で区別します。
-- [周期電子状態とk点：コード・検証](<https://hrkoyama.github.io/numerical-methods-atlas/methods/k-point/?lang=ja#method-execution-ja>)
-  availability: source
-
-  手法固有の配布版と関連ソースを案内します。固定入力例は別の項目で区別します。
 - [MP2摂動論：コード・検証](<https://hrkoyama.github.io/numerical-methods-atlas/methods/mp2/?lang=ja#method-execution-ja>)
   availability: source
 
   手法固有の配布版と関連ソースを案内します。固定入力例は別の項目で区別します。
 - [配置間相互作用（CI）：コード・検証](<https://hrkoyama.github.io/numerical-methods-atlas/methods/configuration-interaction/?lang=ja#method-execution-ja>)
+  availability: source
+
+  手法固有の配布版と関連ソースを案内します。固定入力例は別の項目で区別します。
+- [Born–Oppenheimer分子動力学（BOMD）：コード・検証](<https://hrkoyama.github.io/numerical-methods-atlas/methods/born-oppenheimer-md/?lang=ja#method-execution-ja>)
   availability: source
 
   手法固有の配布版と関連ソースを案内します。固定入力例は別の項目で区別します。

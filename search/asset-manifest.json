@@ -6,9 +6,9 @@
       "source": "frontend/search/home-search.js",
       "output": "numerical-methods-atlas/home-search.js",
       "source_sha256": "bdaf2dfdb9ea693d04280c81d69f7e4ede482ba1f91d42a46e952e2f84ed04ed",
-      "sha256": "d1b7f3bd3eab6d7ef87cf74f75c41b5d5eed1d608a8a2b50cfc9ec3e45a88197",
+      "sha256": "c3ce590f61092074085d053a9e0a25a383269af5dca7c52b111e18c33a1a864a",
       "dependencies": {
-        "search/atlas-query-index.json": "01b4b0ff512438b4fb3eb1779eb39708f4bc133adf60ec3c53fa1a6258390e4a",
+        "search/atlas-query-index.json": "95c177ac4b075fb9c2c232ec9ce7a834d22d2bae862fd704013010b4edff3226",
         "search/engine.mjs": "92d6becd8046ef668f4c7552ed85c0190b44e2258857a0c342025dd40ef79332",
         "search/method-search.mjs": "4e232938761de6d7845a176aa773846480bb3dd51f9552e77d963d339fbc1374",
         "search/navigation.mjs": "cbd24e09fe0584a5e25143938746ebc2e3ffd5e276fdceb6fb9d324b64dad74b"

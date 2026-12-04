@@ -10,8 +10,8 @@ See the chapter and implementation for equations, boundaries and checked scope. 
 
 Other names: superbee法, superbee limiter, superbee制限関数, スーパービー制限関数
 
-- Reading (ja): https://hrkoyama.github.io/numerical-methods-atlas/ja/read/limiters/
-- Reading (en): https://hrkoyama.github.io/numerical-methods-atlas/en/read/limiters/
+- Reading (ja): https://hrkoyama.github.io/numerical-methods-atlas/ja/read/limiters/#five-limiter-functions
+- Reading (en): https://hrkoyama.github.io/numerical-methods-atlas/en/read/limiters/#five-limiter-functions
 
 - Code: https://hrkoyama.github.io/code/numerical-methods-atlas/2026-11-21/numart/limiters.py
 - Code: https://hrkoyama.github.io/code/numerical-methods-atlas/2026-11-21/numart/tvd.py
@@ -59,7 +59,7 @@ Edition and terms: https://hrkoyama.github.io/numerical-methods-atlas/code-and-d
 
 資料ごとの役割と適用条件・照合方法を確認してください。
 
-- 解説: [手法の解説・条件](https://hrkoyama.github.io/numerical-methods-atlas/ja/read/limiters/)
+- 解説: [手法の解説・条件](https://hrkoyama.github.io/numerical-methods-atlas/ja/read/limiters/#five-limiter-functions)
 
 
 #### コード・検証 (`method-execution-ja`)
@@ -128,7 +128,7 @@ The equation and periodic transport are shared, but the reference uses smooth si
 
 Check each resource’s role, applicable conditions and comparison procedure.
 
-- Explanation: [Method explanation and conditions](https://hrkoyama.github.io/numerical-methods-atlas/en/read/limiters/)
+- Explanation: [Method explanation and conditions](https://hrkoyama.github.io/numerical-methods-atlas/en/read/limiters/#five-limiter-functions)
 
 
 #### Code and validation (`method-execution-en`)

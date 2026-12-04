@@ -10,8 +10,8 @@ See the chapter and implementation for equations, boundaries and checked scope. 
 
 Other names: 後退オイラー法, 陰的Euler法, 陰的オイラー法, implicit Euler, backward Euler method
 
-- Reading (ja): https://hrkoyama.github.io/numerical-methods-atlas/ja/read/time-integration/
-- Reading (en): https://hrkoyama.github.io/numerical-methods-atlas/en/read/time-integration/
+- Reading (ja): https://hrkoyama.github.io/numerical-methods-atlas/ja/read/time-step-updates/#backward-euler
+- Reading (en): https://hrkoyama.github.io/numerical-methods-atlas/en/read/time-step-updates/#backward-euler
 
 - Code: https://hrkoyama.github.io/code/numerical-methods-atlas/2026-11-21/numart/time_integration.py
 - Code: https://hrkoyama.github.io/code/numerical-methods-atlas/2026-11-21/numart/runge_kutta.py
@@ -189,7 +189,7 @@ Robertsonの保存制約DAEと全ODEを同じ固定時間格子で比較し、�
 
 資料ごとの役割と適用条件・照合方法を確認してください。
 
-- 解説: [手法の解説・条件](https://hrkoyama.github.io/numerical-methods-atlas/ja/read/time-integration/)
+- 解説: [手法の解説・条件](https://hrkoyama.github.io/numerical-methods-atlas/ja/read/time-step-updates/#backward-euler)
 
 
 #### コード・検証 (`method-execution-ja`)
@@ -444,7 +444,7 @@ One authored positive branch and fixed BE runs; no IDA execution or general DAE-
 
 Check each resource’s role, applicable conditions and comparison procedure.
 
-- Explanation: [Method explanation and conditions](https://hrkoyama.github.io/numerical-methods-atlas/en/read/time-integration/)
+- Explanation: [Method explanation and conditions](https://hrkoyama.github.io/numerical-methods-atlas/en/read/time-step-updates/#backward-euler)
 
 
 #### Code and validation (`method-execution-en`)

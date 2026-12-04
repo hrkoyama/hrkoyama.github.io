@@ -8,7 +8,6 @@ Resources explicitly registered to the methods, problems and executions of this 
 
 ## Methods
 
-- [PCHIP monotone cubic Hermite interpolation](<https://hrkoyama.github.io/numerical-methods-atlas/methods/pchip/?lang=en>)
 - [Chebyshev approximation](<https://hrkoyama.github.io/numerical-methods-atlas/methods/chebyshev/?lang=en>)
 
   Implement the second barycentric formula and a full-coefficient Clenshaw recurrence. Retain the closed weights and finite Chebyshev transform on rounded nodes.
@@ -23,6 +22,7 @@ Resources explicitly registered to the methods, problems and executions of this 
   Implement pair-sum and pair-difference filters, downsampling and inverse pyramids. Reconstruct with no threshold, hard thresholding and soft thresholding from the same analysis coefficients.
 - [Chebyshev approximation](<https://hrkoyama.github.io/numerical-methods-atlas/methods/chebyshev/?lang=en>)
 - [Spline interpolation](<https://hrkoyama.github.io/numerical-methods-atlas/methods/splines/?lang=en>)
+- [PCHIP monotone cubic Hermite interpolation](<https://hrkoyama.github.io/numerical-methods-atlas/methods/pchip/?lang=en>)
 - [Wavelets](<https://hrkoyama.github.io/numerical-methods-atlas/methods/wavelets/?lang=en>)
 
 ## Equations
@@ -153,19 +153,15 @@ Resources explicitly registered to the methods, problems and executions of this 
 
 ## Code and validation
 
-- [Natural and clamped splines versus PCHIP](<https://hrkoyama.github.io/numerical-methods-atlas/validation/spline-shape-controls/?lang=en>)
-  availability: run
-
-  Compare C2 continuity and shape preservation on three fixed data sets: a monotone plateau, a cubic and a straight line.
 - [Runge interpolation: nodes, representation and rounding](<https://hrkoyama.github.io/numerical-methods-atlas/validation/runge-barycentric-clenshaw/?lang=en>)
   availability: run
 
   Interpolate the Runge and absolute-value functions on fixed equispaced and Lobatto-like nodes, and compare with Clenshaw evaluation.
+- [Natural and clamped splines versus PCHIP](<https://hrkoyama.github.io/numerical-methods-atlas/validation/spline-shape-controls/?lang=en>)
+  availability: run
+
+  Compare C2 continuity and shape preservation on three fixed data sets: a monotone plateau, a cubic and a straight line.
 - [Haar multiresolution: boundaries, shifts and thresholds](<https://hrkoyama.github.io/numerical-methods-atlas/validation/haar-mallat-boundary-threshold/?lang=en>)
   availability: run
 
   Apply three-level Haar analysis to short signals of lengths 17 and 32, separating one-sample shifts from odd-length boundary handling.
-- [PCHIP monotone cubic Hermite interpolation — code and checks](<https://hrkoyama.github.io/numerical-methods-atlas/methods/pchip/?lang=en#method-execution-en>)
-  availability: source
-
-  Method-specific editions and related sources; fixed-input runs are listed separately.

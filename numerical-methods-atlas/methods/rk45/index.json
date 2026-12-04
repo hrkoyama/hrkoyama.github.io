@@ -16,8 +16,8 @@
   "status": "educational-example",
   "origin": "development-candidate",
   "reading": {
-    "ja": "https://hrkoyama.github.io/numerical-methods-atlas/ja/read/runge-kutta/",
-    "en": "https://hrkoyama.github.io/numerical-methods-atlas/en/read/runge-kutta/"
+    "ja": "https://hrkoyama.github.io/numerical-methods-atlas/ja/read/stiff-adaptive-steps/#rk45",
+    "en": "https://hrkoyama.github.io/numerical-methods-atlas/en/read/stiff-adaptive-steps/#rk45"
   },
   "code_modules": [],
   "test_files": [],

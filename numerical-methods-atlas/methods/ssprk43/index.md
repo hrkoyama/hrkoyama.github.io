@@ -10,8 +10,8 @@ See the chapter and implementation for equations, boundaries and checked scope. 
 
 Other names: SSPRK43, SSP RK(4,3), 4段3次SSPRK
 
-- Reading (ja): https://hrkoyama.github.io/numerical-methods-atlas/ja/read/time-integration/
-- Reading (en): https://hrkoyama.github.io/numerical-methods-atlas/en/read/time-integration/
+- Reading (ja): https://hrkoyama.github.io/numerical-methods-atlas/ja/read/time-step-updates/#ssprk43
+- Reading (en): https://hrkoyama.github.io/numerical-methods-atlas/en/read/time-step-updates/#ssprk43
 
 - Code: https://hrkoyama.github.io/code/numerical-methods-atlas/2026-11-21/numart/time_integration.py
 - Code: https://hrkoyama.github.io/code/numerical-methods-atlas/2026-11-21/numart/runge_kutta.py
@@ -69,7 +69,7 @@ Edition and terms: https://hrkoyama.github.io/numerical-methods-atlas/code-and-d
 
 資料ごとの役割と適用条件・照合方法を確認してください。
 
-- 解説: [手法の解説・条件](https://hrkoyama.github.io/numerical-methods-atlas/ja/read/time-integration/)
+- 解説: [手法の解説・条件](https://hrkoyama.github.io/numerical-methods-atlas/ja/read/time-step-updates/#ssprk43)
 
 
 #### コード・検証 (`method-execution-ja`)
@@ -150,7 +150,7 @@ No corresponding reference-library card is registered. The problem’s reference
 
 Check each resource’s role, applicable conditions and comparison procedure.
 
-- Explanation: [Method explanation and conditions](https://hrkoyama.github.io/numerical-methods-atlas/en/read/time-integration/)
+- Explanation: [Method explanation and conditions](https://hrkoyama.github.io/numerical-methods-atlas/en/read/time-step-updates/#ssprk43)
 
 
 #### Code and validation (`method-execution-en`)

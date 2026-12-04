@@ -16,8 +16,8 @@
   "status": "educational-example",
   "origin": "curated-quantum-reading",
   "reading": {
-    "ja": "https://hrkoyama.github.io/numerical-methods-atlas/ja/read/quantum-chemistry/#pseudopotentials",
-    "en": "https://hrkoyama.github.io/numerical-methods-atlas/en/read/quantum-chemistry/#pseudopotentials"
+    "ja": "https://hrkoyama.github.io/numerical-methods-atlas/ja/read/electronic-structure-steps/#pseudopotentials",
+    "en": "https://hrkoyama.github.io/numerical-methods-atlas/en/read/electronic-structure-steps/#pseudopotentials"
   },
   "code_modules": [],
   "test_files": [],

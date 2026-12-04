@@ -10,8 +10,8 @@ See the chapter and implementation for equations, boundaries and checked scope. 
 
 Other names: TVB法, TVB limiter, TVB制限関数, TVB modified minmod
 
-- Reading (ja): https://hrkoyama.github.io/numerical-methods-atlas/ja/read/advanced-limiters/
-- Reading (en): https://hrkoyama.github.io/numerical-methods-atlas/en/read/advanced-limiters/
+- Reading (ja): https://hrkoyama.github.io/numerical-methods-atlas/ja/read/advanced-limiters/#tvb-modified-minmod
+- Reading (en): https://hrkoyama.github.io/numerical-methods-atlas/en/read/advanced-limiters/#tvb-modified-minmod
 
 - Code: https://hrkoyama.github.io/code/numerical-methods-atlas/2026-11-21/numart/limiters.py
 
@@ -58,7 +58,7 @@ Edition and terms: https://hrkoyama.github.io/numerical-methods-atlas/code-and-d
 
 資料ごとの役割と適用条件・照合方法を確認してください。
 
-- 解説: [手法の解説・条件](https://hrkoyama.github.io/numerical-methods-atlas/ja/read/advanced-limiters/)
+- 解説: [手法の解説・条件](https://hrkoyama.github.io/numerical-methods-atlas/ja/read/advanced-limiters/#tvb-modified-minmod)
 
 
 #### コード・検証 (`method-execution-ja`)
@@ -125,7 +125,7 @@ The equation and periodic transport are shared, but the reference uses smooth si
 
 Check each resource’s role, applicable conditions and comparison procedure.
 
-- Explanation: [Method explanation and conditions](https://hrkoyama.github.io/numerical-methods-atlas/en/read/advanced-limiters/)
+- Explanation: [Method explanation and conditions](https://hrkoyama.github.io/numerical-methods-atlas/en/read/advanced-limiters/#tvb-modified-minmod)
 
 
 #### Code and validation (`method-execution-en`)

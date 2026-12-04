@@ -112,8 +112,8 @@ References:
   abstract-and-metadata (2026-11-22); Publisher abstract and bibliographic metadata returned by web search; full article body not reviewed.; https://www.nature.com/articles/324446a0
 
 
-- Reading (ja): https://hrkoyama.github.io/numerical-methods-atlas/ja/read/particle-gravity/
-- Reading (en): https://hrkoyama.github.io/numerical-methods-atlas/en/read/particle-gravity/
+- Reading (ja): https://hrkoyama.github.io/numerical-methods-atlas/ja/read/particle-field-steps/#barnes-hut
+- Reading (en): https://hrkoyama.github.io/numerical-methods-atlas/en/read/particle-field-steps/#barnes-hut
 
 - Code: https://hrkoyama.github.io/code/numerical-methods-atlas/2026-11-21/numart/particle_gravity.py
 
@@ -202,7 +202,7 @@ Edition and terms: https://hrkoyama.github.io/numerical-methods-atlas/code-and-d
 
 資料ごとの役割と適用条件・照合方法を確認してください。
 
-- 解説: [手法の解説・条件](https://hrkoyama.github.io/numerical-methods-atlas/ja/read/particle-gravity/)
+- 解説: [手法の解説・条件](https://hrkoyama.github.io/numerical-methods-atlas/ja/read/particle-field-steps/#barnes-hut)
 
 
 #### コード・検証 (`method-execution-ja`)
@@ -313,7 +313,7 @@ Cold finite-N initial value,not an equilibrium Plummer DF or exact continuum orb
 
 Check each resource’s role, applicable conditions and comparison procedure.
 
-- Explanation: [Method explanation and conditions](https://hrkoyama.github.io/numerical-methods-atlas/en/read/particle-gravity/)
+- Explanation: [Method explanation and conditions](https://hrkoyama.github.io/numerical-methods-atlas/en/read/particle-field-steps/#barnes-hut)
 
 
 #### Code and validation (`method-execution-en`)

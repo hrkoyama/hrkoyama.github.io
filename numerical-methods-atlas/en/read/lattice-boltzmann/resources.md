@@ -10,7 +10,6 @@ Resources explicitly registered to the methods, problems and executions of this 
 
 - [D2Q9–BGK collision and streaming](<https://hrkoyama.github.io/numerical-methods-atlas/methods/d2q9-bgk/?lang=en>)
 - [Guo forcing](<https://hrkoyama.github.io/numerical-methods-atlas/methods/guo/?lang=en>)
-- [Half-way bounce-back](<https://hrkoyama.github.io/numerical-methods-atlas/methods/bounce-back/?lang=en>)
 - [D2Q9–BGK collision and streaming](<https://hrkoyama.github.io/numerical-methods-atlas/methods/d2q9-bgk/?lang=en>)
 
   Methods used by this problem’s stored comparison data or corresponding public checks, rather than added solely for general applicability.
@@ -97,10 +96,6 @@ Resources explicitly registered to the methods, problems and executions of this 
 
   Method-specific editions and related sources; fixed-input runs are listed separately.
 - [Guo forcing — code and checks](<https://hrkoyama.github.io/numerical-methods-atlas/methods/guo/?lang=en#method-execution-en>)
-  availability: source
-
-  Method-specific editions and related sources; fixed-input runs are listed separately.
-- [Half-way bounce-back — code and checks](<https://hrkoyama.github.io/numerical-methods-atlas/methods/bounce-back/?lang=en#method-execution-en>)
   availability: source
 
   Method-specific editions and related sources; fixed-input runs are listed separately.

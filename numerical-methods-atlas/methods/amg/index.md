@@ -10,8 +10,8 @@ Limits of existing releases: Matrix-based AMG: distinguish residual and solution
 
 Other names: AMG法, algebraic multigrid, 代数マルチグリッド, 代数的多重格子法
 
-- Reading (ja): https://hrkoyama.github.io/numerical-methods-atlas/ja/read/amg/
-- Reading (en): https://hrkoyama.github.io/numerical-methods-atlas/en/read/amg/
+- Reading (ja): https://hrkoyama.github.io/numerical-methods-atlas/ja/read/linear-algebra-steps/#amg
+- Reading (en): https://hrkoyama.github.io/numerical-methods-atlas/en/read/linear-algebra-steps/#amg
 
 
 
@@ -135,7 +135,7 @@ Edition and terms: https://hrkoyama.github.io/numerical-methods-atlas/code-and-d
 
 資料ごとの役割と適用条件・照合方法を確認してください。
 
-- 解説: [手法の解説・条件](https://hrkoyama.github.io/numerical-methods-atlas/ja/read/amg/)
+- 解説: [手法の解説・条件](https://hrkoyama.github.io/numerical-methods-atlas/ja/read/linear-algebra-steps/#amg)
 - 保存結果: [この配布版の保存結果](https://hrkoyama.github.io/code/validated-examples/2026-11-22/foundations/results/result.json)
 - 検証記録: [配布版の検証記録](https://hrkoyama.github.io/code/validated-examples/2026-11-22/foundations/verification.json)
 
@@ -303,7 +303,7 @@ One angle/anisotropy only. Scalar TPFA is not extended to rotated tensors; arbit
 
 Check each resource’s role, applicable conditions and comparison procedure.
 
-- Explanation: [Method explanation and conditions](https://hrkoyama.github.io/numerical-methods-atlas/en/read/amg/)
+- Explanation: [Method explanation and conditions](https://hrkoyama.github.io/numerical-methods-atlas/en/read/linear-algebra-steps/#amg)
 - Saved result: [Saved results from this edition](https://hrkoyama.github.io/code/validated-examples/2026-11-22/foundations/results/result.json)
 - Verification receipt: [Edition verification receipt](https://hrkoyama.github.io/code/validated-examples/2026-11-22/foundations/verification.json)
 

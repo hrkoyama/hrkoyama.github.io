@@ -10,8 +10,8 @@ VOF/CLSVOF comparisons describe formulations and conditions. No VOF implementati
 
 Other names: VOF, volume of fluid, volume-of-fluid method, 体積流体法, 体積率法, VOF法
 
-- Reading (ja): https://hrkoyama.github.io/numerical-methods-atlas/ja/read/level-set/
-- Reading (en): https://hrkoyama.github.io/numerical-methods-atlas/en/read/level-set/
+- Reading (ja): https://hrkoyama.github.io/numerical-methods-atlas/ja/read/spatial-assembly-steps/#vof
+- Reading (en): https://hrkoyama.github.io/numerical-methods-atlas/en/read/spatial-assembly-steps/#vof
 
 
 
@@ -44,7 +44,7 @@ Edition and terms: https://hrkoyama.github.io/numerical-methods-atlas/code-and-d
 
 資料ごとの役割と適用条件・照合方法を確認してください。
 
-- 解説: [手法の解説・条件](https://hrkoyama.github.io/numerical-methods-atlas/ja/read/level-set/)
+- 解説: [手法の解説・条件](https://hrkoyama.github.io/numerical-methods-atlas/ja/read/spatial-assembly-steps/#vof)
 
 
 #### コード・検証 (`method-execution-ja`)
@@ -75,7 +75,7 @@ No reference context is registered for this method’s problem figures.
 
 Check each resource’s role, applicable conditions and comparison procedure.
 
-- Explanation: [Method explanation and conditions](https://hrkoyama.github.io/numerical-methods-atlas/en/read/level-set/)
+- Explanation: [Method explanation and conditions](https://hrkoyama.github.io/numerical-methods-atlas/en/read/spatial-assembly-steps/#vof)
 
 
 #### Code and validation (`method-execution-en`)

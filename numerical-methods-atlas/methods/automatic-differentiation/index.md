@@ -10,8 +10,8 @@ Limited to educational real forward mode and small dense-Newton Bratu comparison
 
 Other names: AD, 自動微分法, automatic differentiation, アルゴリズム微分, Bratu, JVP, forward mode, 前進モード, 双対数
 
-- Reading (ja): https://hrkoyama.github.io/numerical-methods-atlas/ja/read/automatic-differentiation/
-- Reading (en): https://hrkoyama.github.io/numerical-methods-atlas/en/read/automatic-differentiation/
+- Reading (ja): https://hrkoyama.github.io/numerical-methods-atlas/ja/read/automatic-differentiation/#forward-mode
+- Reading (en): https://hrkoyama.github.io/numerical-methods-atlas/en/read/automatic-differentiation/#forward-mode
 
 
 
@@ -202,7 +202,7 @@ strict nondifferentiableを明示し、停止前<=判定の実行分岐だけを
 
 資料ごとの役割と適用条件・照合方法を確認してください。
 
-- 解説: [手法の解説・条件](https://hrkoyama.github.io/numerical-methods-atlas/ja/read/automatic-differentiation/)
+- 解説: [手法の解説・条件](https://hrkoyama.github.io/numerical-methods-atlas/ja/read/automatic-differentiation/#forward-mode)
 - 保存結果: [この配布版の保存結果](https://hrkoyama.github.io/code/autodiff/2026-11-22/docs/figures/autodiff-bratu.json)
 - 検証記録: [配布版の検証記録](https://hrkoyama.github.io/code/autodiff/2026-11-22/verification.json)
 
@@ -413,7 +413,7 @@ An executed-branch derivative is not a universal subgradient or a linear derivat
 
 Check each resource’s role, applicable conditions and comparison procedure.
 
-- Explanation: [Method explanation and conditions](https://hrkoyama.github.io/numerical-methods-atlas/en/read/automatic-differentiation/)
+- Explanation: [Method explanation and conditions](https://hrkoyama.github.io/numerical-methods-atlas/en/read/automatic-differentiation/#forward-mode)
 - Saved result: [Saved results from this edition](https://hrkoyama.github.io/code/autodiff/2026-11-22/docs/figures/autodiff-bratu.json)
 - Verification receipt: [Edition verification receipt](https://hrkoyama.github.io/code/autodiff/2026-11-22/verification.json)
 

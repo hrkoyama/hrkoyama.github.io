@@ -8,7 +8,6 @@ Resources explicitly registered to the methods, problems and executions of this 
 
 ## Methods
 
-- [Gillespie direct stochastic simulation (SSA)](<https://hrkoyama.github.io/numerical-methods-atlas/methods/gillespie-ssa/?lang=en>)
 - [Classical RK4](<https://hrkoyama.github.io/numerical-methods-atlas/methods/rk4/?lang=en>)
 
   Use classicalRK4 with all stages owned by each current segment. Separately qualify removable rate singularities, a Decimal rest root and independently written DP5(4)/Cash–Karp references.
@@ -20,6 +19,7 @@ Resources explicitly registered to the methods, problems and executions of this 
   Use direct GillespieSSA with pending event times preserved across observations. Draw open-grid uniforms from rawPCG64; record finite-grid Poisson initialization and all RNG streams.
 - [Classical RK4](<https://hrkoyama.github.io/numerical-methods-atlas/methods/rk4/?lang=en>)
 - [Dormand–Prince RK45](<https://hrkoyama.github.io/numerical-methods-atlas/methods/rk45/?lang=en>)
+- [Gillespie direct stochastic simulation (SSA)](<https://hrkoyama.github.io/numerical-methods-atlas/methods/gillespie-ssa/?lang=en>)
 
 ## Equations
 
@@ -116,15 +116,11 @@ Resources explicitly registered to the methods, problems and executions of this 
 
 ## Code and validation
 
-- [Immigration–death SSA: exact transient laws](<https://hrkoyama.github.io/numerical-methods-atlas/validation/immigration-death-ssa/?lang=en>)
-  availability: run
-
-  Separate one displayed path from12,288fixed ensemble paths.
 - [Hodgkin–Huxley: clamps, rest and firing](<https://hrkoyama.github.io/numerical-methods-atlas/validation/hodgkin-huxley-controls/?lang=en>)
   availability: run
 
   Compare analytic clamp gates and a four-state system with segment-owned current.
-- [Gillespie direct stochastic simulation (SSA) — code and checks](<https://hrkoyama.github.io/numerical-methods-atlas/methods/gillespie-ssa/?lang=en#method-execution-en>)
-  availability: source
+- [Immigration–death SSA: exact transient laws](<https://hrkoyama.github.io/numerical-methods-atlas/validation/immigration-death-ssa/?lang=en>)
+  availability: run
 
-  Method-specific editions and related sources; fixed-input runs are listed separately.
+  Separate one displayed path from12,288fixed ensemble paths.

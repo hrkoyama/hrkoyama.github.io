@@ -8,14 +8,14 @@ Resources explicitly registered to the methods, problems and executions of this 
 
 ## Methods
 
-- [SHAKE constrained integration](<https://hrkoyama.github.io/numerical-methods-atlas/methods/shake/?lang=en>)
-- [RATTLE constrained integration](<https://hrkoyama.github.io/numerical-methods-atlas/methods/rattle/?lang=en>)
 - [Velocity Verlet / particle leapfrog](<https://hrkoyama.github.io/numerical-methods-atlas/methods/verlet/?lang=en>)
 
   Full-potential Verlet and a Strang impulse composition: half B kick, exact A flow, half B kick. A contains the fast oscillator and slow free drift; B contains the slow potential and the coupling.
 - [Strang splitting](<https://hrkoyama.github.io/numerical-methods-atlas/methods/strang-splitting/?lang=en>)
 
   Full-potential Verlet and a Strang impulse composition: half B kick, exact A flow, half B kick. A contains the fast oscillator and slow free drift; B contains the slow potential and the coupling.
+- [SHAKE constrained integration](<https://hrkoyama.github.io/numerical-methods-atlas/methods/shake/?lang=en>)
+- [RATTLE constrained integration](<https://hrkoyama.github.io/numerical-methods-atlas/methods/rattle/?lang=en>)
 - [Velocity Verlet / particle leapfrog](<https://hrkoyama.github.io/numerical-methods-atlas/methods/verlet/?lang=en>)
 - [Strang splitting](<https://hrkoyama.github.io/numerical-methods-atlas/methods/strang-splitting/?lang=en>)
 
@@ -170,23 +170,15 @@ Resources explicitly registered to the methods, problems and executions of this 
 
 ## Code and validation
 
-- [SHAKE and RATTLE: constraints and momentum ownership](<https://hrkoyama.github.io/numerical-methods-atlas/validation/shake-rattle-pendulum/?lang=en>)
-  availability: run
-
-  Ten fixed pendulum evolutions distinguish position constraints, full-time tangent momentum and interior centered momentum.
 - [Coupled frequencies and finite-window resonance](<https://hrkoyama.github.io/numerical-methods-atlas/validation/multifrequency-resonance/?lang=en>)
   availability: run
 
   A genuinely coupled two-degree-of-freedom system uses twelve 64-step probes and six accuracy trajectories to separate normal modes, coordinate exchange, discrete maps and roundoff.
+- [SHAKE and RATTLE: constraints and momentum ownership](<https://hrkoyama.github.io/numerical-methods-atlas/validation/shake-rattle-pendulum/?lang=en>)
+  availability: run
+
+  Ten fixed pendulum evolutions distinguish position constraints, full-time tangent momentum and interior centered momentum.
 - [Kepler eccentricity and time-step controls](<https://hrkoyama.github.io/numerical-methods-atlas/validation/kepler-eccentricity/?lang=en>)
   availability: run
 
   Sixteen fixed evolutions at e=0.1/0.7 compare invariants, same-time phase error, physical periapsis times and reversal.
-- [SHAKE constrained integration — code and checks](<https://hrkoyama.github.io/numerical-methods-atlas/methods/shake/?lang=en#method-execution-en>)
-  availability: source
-
-  Method-specific editions and related sources; fixed-input runs are listed separately.
-- [RATTLE constrained integration — code and checks](<https://hrkoyama.github.io/numerical-methods-atlas/methods/rattle/?lang=en#method-execution-en>)
-  availability: source
-
-  Method-specific editions and related sources; fixed-input runs are listed separately.

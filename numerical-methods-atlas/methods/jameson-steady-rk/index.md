@@ -10,8 +10,8 @@ The chosen stability polynomial matches classical RK4 on linear problems, but th
 
 Other names: Jameson multistage, steady Runge-Kutta, 定常多段RK
 
-- Reading (ja): https://hrkoyama.github.io/numerical-methods-atlas/ja/read/steady-runge-kutta/
-- Reading (en): https://hrkoyama.github.io/numerical-methods-atlas/en/read/steady-runge-kutta/
+- Reading (ja): https://hrkoyama.github.io/numerical-methods-atlas/ja/read/steady-runge-kutta/#jameson-four-stage
+- Reading (en): https://hrkoyama.github.io/numerical-methods-atlas/en/read/steady-runge-kutta/#jameson-four-stage
 
 
 
@@ -74,7 +74,7 @@ Edition and terms: https://hrkoyama.github.io/numerical-methods-atlas/code-and-d
 
 資料ごとの役割と適用条件・照合方法を確認してください。
 
-- 解説: [手法の解説・条件](https://hrkoyama.github.io/numerical-methods-atlas/ja/read/steady-runge-kutta/)
+- 解説: [手法の解説・条件](https://hrkoyama.github.io/numerical-methods-atlas/ja/read/steady-runge-kutta/#jameson-four-stage)
 - 保存結果: [この配布版の保存結果](https://hrkoyama.github.io/code/validated-examples/2026-11-24/steady-rk/results/result.json)
 - 検証記録: [配布版の検証記録](https://hrkoyama.github.io/code/validated-examples/2026-11-24/steady-rk/verification.json)
 
@@ -162,7 +162,7 @@ Limited to a fixed linear example; no JST compressible flux, nonlinear fourth-or
 
 Check each resource’s role, applicable conditions and comparison procedure.
 
-- Explanation: [Method explanation and conditions](https://hrkoyama.github.io/numerical-methods-atlas/en/read/steady-runge-kutta/)
+- Explanation: [Method explanation and conditions](https://hrkoyama.github.io/numerical-methods-atlas/en/read/steady-runge-kutta/#jameson-four-stage)
 - Saved result: [Saved results from this edition](https://hrkoyama.github.io/code/validated-examples/2026-11-24/steady-rk/results/result.json)
 - Verification receipt: [Edition verification receipt](https://hrkoyama.github.io/code/validated-examples/2026-11-24/steady-rk/verification.json)
 

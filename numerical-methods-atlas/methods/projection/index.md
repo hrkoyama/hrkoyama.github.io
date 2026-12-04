@@ -10,8 +10,8 @@ See the chapter and implementation for equations, boundaries and checked scope. 
 
 Other names: 射影法, 圧力射影法, projection method, MAC projection, pressure projection
 
-- Reading (ja): https://hrkoyama.github.io/numerical-methods-atlas/ja/read/incompressible/
-- Reading (en): https://hrkoyama.github.io/numerical-methods-atlas/en/read/incompressible/
+- Reading (ja): https://hrkoyama.github.io/numerical-methods-atlas/ja/read/incompressible/#1968-the-projection-branch
+- Reading (en): https://hrkoyama.github.io/numerical-methods-atlas/en/read/incompressible/#1968-the-projection-branch
 
 - Code: https://hrkoyama.github.io/code/numerical-methods-atlas/2026-11-21/numart/incompressible.py
 
@@ -68,7 +68,7 @@ Edition and terms: https://hrkoyama.github.io/numerical-methods-atlas/code-and-d
 
 資料ごとの役割と適用条件・照合方法を確認してください。
 
-- 解説: [手法の解説・条件](https://hrkoyama.github.io/numerical-methods-atlas/ja/read/incompressible/)
+- 解説: [手法の解説・条件](https://hrkoyama.github.io/numerical-methods-atlas/ja/read/incompressible/#1968-the-projection-branch)
 
 
 #### コード・検証 (`method-execution-ja`)
@@ -152,7 +152,7 @@ Periodic[0,2pi)²,nu.1,baseU.2,N24/32/64,dt=.2dx²,tau.56,T=.2pi²and144/256/102
 
 Check each resource’s role, applicable conditions and comparison procedure.
 
-- Explanation: [Method explanation and conditions](https://hrkoyama.github.io/numerical-methods-atlas/en/read/incompressible/)
+- Explanation: [Method explanation and conditions](https://hrkoyama.github.io/numerical-methods-atlas/en/read/incompressible/#1968-the-projection-branch)
 
 
 #### Code and validation (`method-execution-en`)

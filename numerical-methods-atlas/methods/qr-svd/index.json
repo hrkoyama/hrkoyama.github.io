@@ -16,8 +16,8 @@
   "status": "educational-example",
   "origin": "development-candidate",
   "reading": {
-    "ja": "https://hrkoyama.github.io/numerical-methods-atlas/ja/read/qr-svd/",
-    "en": "https://hrkoyama.github.io/numerical-methods-atlas/en/read/qr-svd/"
+    "ja": "https://hrkoyama.github.io/numerical-methods-atlas/ja/read/linear-algebra-steps/#qr-svd",
+    "en": "https://hrkoyama.github.io/numerical-methods-atlas/en/read/linear-algebra-steps/#qr-svd"
   },
   "code_modules": [],
   "test_files": [],

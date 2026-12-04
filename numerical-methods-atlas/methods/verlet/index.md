@@ -112,8 +112,8 @@ References:
   abstract-and-metadata (2026-11-22); Publisher abstract and metadata; author-hosted PDF was inaccessible.; https://www.cambridge.org/core/journals/acta-numerica/article/abs/geometric-numerical-integration-illustrated-by-the-stormerverlet-method/E55395D5DD7A4E0526D10EA74DA6C46B
 
 
-- Reading (ja): https://hrkoyama.github.io/numerical-methods-atlas/ja/read/symplectic/
-- Reading (en): https://hrkoyama.github.io/numerical-methods-atlas/en/read/symplectic/
+- Reading (ja): https://hrkoyama.github.io/numerical-methods-atlas/ja/read/symplectic/#split-the-hamiltonian-compose-exact-subflows
+- Reading (en): https://hrkoyama.github.io/numerical-methods-atlas/en/read/symplectic/#split-the-hamiltonian-compose-exact-subflows
 
 - Code: https://hrkoyama.github.io/code/numerical-methods-atlas/2026-11-21/numart/hamiltonian.py
 
@@ -373,7 +373,7 @@ e=0.1/0.7の16固定軌道で、保存量と同時刻の位相誤差、実際の
 
 資料ごとの役割と適用条件・照合方法を確認してください。
 
-- 解説: [手法の解説・条件](https://hrkoyama.github.io/numerical-methods-atlas/ja/read/symplectic/)
+- 解説: [手法の解説・条件](https://hrkoyama.github.io/numerical-methods-atlas/ja/read/symplectic/#split-the-hamiltonian-compose-exact-subflows)
 
 
 #### コード・検証 (`method-execution-ja`)
@@ -735,7 +735,7 @@ Long first-principles NVE, general multi-orbital orthonormality/SCF errors, gene
 
 Check each resource’s role, applicable conditions and comparison procedure.
 
-- Explanation: [Method explanation and conditions](https://hrkoyama.github.io/numerical-methods-atlas/en/read/symplectic/)
+- Explanation: [Method explanation and conditions](https://hrkoyama.github.io/numerical-methods-atlas/en/read/symplectic/#split-the-hamiltonian-compose-exact-subflows)
 
 
 #### Code and validation (`method-execution-en`)

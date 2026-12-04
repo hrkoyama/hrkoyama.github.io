@@ -8,7 +8,6 @@ Resources explicitly registered to the methods, problems and executions of this 
 
 ## Methods
 
-- [Euler characteristic reconstruction](<https://hrkoyama.github.io/numerical-methods-atlas/methods/characteristic-reconstruction/?lang=en>)
 - [FD WENO5-Z](<https://hrkoyama.github.io/numerical-methods-atlas/methods/weno-z/?lang=en>)
 
   Methods from explicitly bound supplementary examples and, where present, the common execution example. No release for a different problem is borrowed.
@@ -105,10 +104,6 @@ Resources explicitly registered to the methods, problems and executions of this 
   availability: run
 
   Compare shock–density-wave interaction against separately executed Athena++ reference data rather than a finer grid of the same Python code.
-- [Euler characteristic reconstruction — code and checks](<https://hrkoyama.github.io/numerical-methods-atlas/methods/characteristic-reconstruction/?lang=en#method-execution-en>)
-  availability: source
-
-  Method-specific editions and related sources; fixed-input runs are listed separately.
 - [Smooth two-dimensional Euler entropy wave — code and validation status](<https://hrkoyama.github.io/numerical-methods-atlas/problems/entropy-2d/?lang=en#code-en>)
   availability: source
 

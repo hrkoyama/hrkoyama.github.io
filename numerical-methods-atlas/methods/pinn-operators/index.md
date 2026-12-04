@@ -10,8 +10,8 @@ This fixed-budget study covers one smooth Poisson problem and three seeds. A sma
 
 Other names: PINN, PINN法, physics informed neural network, 物理情報ニューラルネットワーク, neural operator, ニューラルオペレーター
 
-- Reading (ja): https://hrkoyama.github.io/numerical-methods-atlas/ja/read/pinn-operators/
-- Reading (en): https://hrkoyama.github.io/numerical-methods-atlas/en/read/pinn-operators/
+- Reading (ja): https://hrkoyama.github.io/numerical-methods-atlas/ja/read/probability-learning-steps/#pinn-operators
+- Reading (en): https://hrkoyama.github.io/numerical-methods-atlas/en/read/probability-learning-steps/#pinn-operators
 
 
 
@@ -112,7 +112,7 @@ Edition and terms: https://hrkoyama.github.io/numerical-methods-atlas/code-and-d
 
 資料ごとの役割と適用条件・照合方法を確認してください。
 
-- 解説: [手法の解説・条件](https://hrkoyama.github.io/numerical-methods-atlas/ja/read/pinn-operators/)
+- 解説: [手法の解説・条件](https://hrkoyama.github.io/numerical-methods-atlas/ja/read/probability-learning-steps/#pinn-operators)
 - 保存結果: [この配布版の保存結果](https://hrkoyama.github.io/code/validated-examples/2026-11-25/small-models/results/result.json)
 - 検証記録: [配布版の検証記録](https://hrkoyama.github.io/code/validated-examples/2026-11-25/small-models/verification.json)
 
@@ -248,7 +248,7 @@ This fixed-budget study covers one smooth Poisson problem and three seeds. A sma
 
 Check each resource’s role, applicable conditions and comparison procedure.
 
-- Explanation: [Method explanation and conditions](https://hrkoyama.github.io/numerical-methods-atlas/en/read/pinn-operators/)
+- Explanation: [Method explanation and conditions](https://hrkoyama.github.io/numerical-methods-atlas/en/read/probability-learning-steps/#pinn-operators)
 - Saved result: [Saved results from this edition](https://hrkoyama.github.io/code/validated-examples/2026-11-25/small-models/results/result.json)
 - Verification receipt: [Edition verification receipt](https://hrkoyama.github.io/code/validated-examples/2026-11-25/small-models/verification.json)
 

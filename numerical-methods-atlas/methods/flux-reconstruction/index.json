@@ -16,8 +16,8 @@
   "status": "educational-example",
   "origin": "dedicated-sem-fr-addition",
   "reading": {
-    "ja": "https://hrkoyama.github.io/numerical-methods-atlas/ja/read/flux-reconstruction/",
-    "en": "https://hrkoyama.github.io/numerical-methods-atlas/en/read/flux-reconstruction/"
+    "ja": "https://hrkoyama.github.io/numerical-methods-atlas/ja/read/flux-reconstruction/#corrected-flux",
+    "en": "https://hrkoyama.github.io/numerical-methods-atlas/en/read/flux-reconstruction/#corrected-flux"
   },
   "code_modules": [],
   "test_files": [],
