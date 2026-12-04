@@ -741,6 +741,10 @@ export const homeReadingLanguages = {
     "ja",
     "en"
   ],
+  "fourier-spectral": [
+    "ja",
+    "en"
+  ],
   "geophysical-grids": [
     "ja",
     "en"
@@ -886,6 +890,10 @@ export const homeReadingLanguages = {
     "en"
   ],
   "release-notes-v0.1.0": [
+    "ja",
+    "en"
+  ],
+  "riemann-fluxes": [
     "ja",
     "en"
   ],

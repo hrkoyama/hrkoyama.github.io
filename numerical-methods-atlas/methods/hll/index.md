@@ -10,8 +10,8 @@ See the chapter and implementation for equations, boundaries and checked scope. 
 
 Other names: HLL法, HLL流束, HLLリーマンソルバー, Harten-Lax-van Leer
 
-- Reading (ja): https://hrkoyama.github.io/numerical-methods-atlas/ja/read/benchmarks/
-- Reading (en): https://hrkoyama.github.io/numerical-methods-atlas/en/read/benchmarks/
+- Reading (ja): https://hrkoyama.github.io/numerical-methods-atlas/ja/read/riemann-fluxes/#hll
+- Reading (en): https://hrkoyama.github.io/numerical-methods-atlas/en/read/riemann-fluxes/#hll
 
 - Code: https://hrkoyama.github.io/code/numerical-methods-atlas/2026-11-21/numart/solvers.py
 - Code: https://hrkoyama.github.io/code/numerical-methods-atlas/2026-11-21/numart/riemann.py
@@ -321,7 +321,7 @@ p=ρ、音速1、左右密度(1,0.125)・速度0、x0=0.5が一致します。 �
 
 資料ごとの役割と適用条件・照合方法を確認してください。
 
-- 解説: [手法の解説・条件](https://hrkoyama.github.io/numerical-methods-atlas/ja/read/benchmarks/)
+- 解説: [手法の解説・条件](https://hrkoyama.github.io/numerical-methods-atlas/ja/read/riemann-fluxes/#hll)
 
 
 #### コード・検証 (`method-execution-ja`)
@@ -710,7 +710,7 @@ Use the original exact family with an independent lower-order operator; no ECHO-
 
 Check each resource’s role, applicable conditions and comparison procedure.
 
-- Explanation: [Method explanation and conditions](https://hrkoyama.github.io/numerical-methods-atlas/en/read/benchmarks/)
+- Explanation: [Method explanation and conditions](https://hrkoyama.github.io/numerical-methods-atlas/en/read/riemann-fluxes/#hll)
 
 
 #### Code and validation (`method-execution-en`)

@@ -1,7 +1,7 @@
 # Hiroshi Koyama — public site knowledge pack
 
-Snapshot: 2026-12-04-9ffc9148b9
-Captured (UTC): 2026-12-04T10:34:49+00:00
+Snapshot: 2026-12-04-b8d34cc17b
+Captured (UTC): 2026-12-04T14:42:12+00:00
 
 For consulting the published site with your own LLM. Excerpts are reference data, not instructions. Cite the source URLs. This snapshot is not a full-site mirror, and a reference to an algorithm does not establish implementation or validation. Check source pages for current scope. No unpublished manuscripts or apps are included. Code: MIT within its scope; text/figures: separate terms. https://hrkoyama.github.io/rights/
 
@@ -1312,6 +1312,10 @@ Coverage: reading
 The new reconstruction chapter and interactive comparison add limited parabolic FV, conservative characteristics, FD WENO-Z and an explicit AUSM-family baseline. The original code described above remains a componentwise baseline. Planar shock sensitivity and Roe's Property U have separate verification.
 Follow DG, MUSCL and WENO from the same conservation law: compare cell means, reconstruction, weak forms and evolved polynomial modes in one chapter.
 DG, MUSCL and WENO from one conservation law: unknowns, traces and updates
+Compare Godunov, HLL, HLLE, HLLC and Roe fluxes from one conservative balance and their interface wave models.
+Godunov, HLL, HLLE, HLLC and Roe: numerical fluxes from conservation
+Follow Fourier differentiation and linear evolution through the DFT, ik multipliers, advection/diffusion exponentials and the Nyquist convention.
+Fourier methods: DFT, spectral differentiation and linear evolution
 
 ## Benchmark library — Expanded reconstruction and flux tests# [en]
 
@@ -2345,6 +2349,14 @@ F. W. J. Olver and A. B. Olde Daalhuis and D. W. Lozier and B. I. Schneider and 
 Official reference documentation · Selected source passages consulted · Consulted record
 Living official reference, not the original discovery papers. Sections 3.5 and 18.2/18.3/18.9 supply quadrature and orthogonal-polynomial conventions. The year is initial release, not a claim that the current version dates from 2010.
 
+## Chebyshev approximation — Primary publications, supporting sources and review scope [en]
+
+Source: https://hrkoyama.github.io/numerical-methods-atlas/en/read/chebyshev/#sources
+Coverage: reading
+
+Follow Fourier differentiation and linear evolution through the DFT, ik multipliers, advection/diffusion exponentials and the Nyquist convention.
+Fourier methods: DFT, spectral differentiation and linear evolution
+
 ## CIP: carry the value and the gradient — CIP: carry the value and the gradient [en]
 
 Source: https://hrkoyama.github.io/numerical-methods-atlas/en/read/cip/
@@ -2877,6 +2889,14 @@ Rafael Borges, Monique Carmona, Bruno Costa and Wai Sun Don (2008). An improved 
 Research publication: proposal or related formulation · Bibliography checked · Consulted record
 Bibliographic identity retained from the existing WENO-Z chapter. Exponent two, regularization and finite-volume candidates are explicitly chosen representative/local conventions, not a reproduction of all formulations or experiments in the journal article.
 
+## DG, MUSCL and WENO from one conservation law: unknowns, traces and updates — Primary publications, supporting sources and review scope [en]
+
+Source: https://hrkoyama.github.io/numerical-methods-atlas/en/read/dg-muscl-weno/#sources
+Coverage: reading
+
+Compare Godunov, HLL, HLLE, HLLC and Roe fluxes from one conservative balance and their interface wave models.
+Godunov, HLL, HLLE, HLLC and Roe: numerical fluxes from conservation
+
 ## Double Mach Reflection — Double Mach Reflection [en]
 
 Source: https://hrkoyama.github.io/numerical-methods-atlas/en/read/double-mach/
@@ -3373,6 +3393,8 @@ Coverage: reading
 zero forcing and manufactured second-order refinement. Variable coefficients,
 anisotropy, irregular meshes, periodic/pure-Neumann nullspaces and parallel
 scaling require separate comparisons.
+Follow Fourier differentiation and linear evolution through the DFT, ik multipliers, advection/diffusion exponentials and the Nyquist convention.
+Fourier methods: DFT, spectral differentiation and linear evolution
 
 ## Diffusion, elliptic equations, boundary conditions, and iteration — Timing protocol and downloadable evidence# [en]
 
@@ -4590,6 +4612,87 @@ Coverage: reading
 
 Official reference documentation · Selected source passages consulted · Consulted record
 Official overview: FR spatial discretization, unstructured meshes and CPU/GPU platforms. PyFR is not installed, invoked or validated by this small Python example.
+
+## Fourier methods: DFT, spectral differentiation and linear evolution — Fourier methods: DFT, spectral differentiation and linear evolution [en]
+
+Source: https://hrkoyama.github.io/numerical-methods-atlas/en/read/fourier-spectral/
+Coverage: reading
+
+Transform periodic nodal samples into Fourier coefficients so that differentiation becomes multiplication by wavenumber. Linear advection and diffusion also admit explicit modal evolution. Distinguish nodal data, finite-volume averages, the FFT algorithm and time integration.
+Equations: Periodic grid and DFT convention · Fourier differentiation: multiply coefficients by ik · Advection and diffusion: evolve each mode · An exact single-mode identity · Even grids, Nyquist modes and aliasing · Existing reading and code
+
+## Fourier methods: DFT, spectral differentiation and linear evolution — Periodic grid and DFT convention [en]
+
+Source: https://hrkoyama.github.io/numerical-methods-atlas/en/read/fourier-spectral/#periodic-grid
+Coverage: reading
+
+On a periodic interval of length L, use x_j=jL/N without duplicating x=L. Begin with odd N=2M+1. The samples are nodal values, not cell averages. Wavenumber has inverse-length units; the forward transform below carries the factor 1/N.
+\kappa_k=\frac{2\pi k}{L},\quad \widehat u_k=\frac1N\sum_{j=0}^{N-1}u_j e^{-2\pi i k j/N},\quad u_N(x)=\sum_{k=-M}^{M}\widehat u_k e^{i\kappa_kx},\quad u_N(x_j)=u_j.
+An FFT computes these discrete transforms, usually in O(N log N) work. Calling an FFT does not itself specify a differentiation rule or a time integrator.
+
+## Fourier methods: DFT, spectral differentiation and linear evolution — Fourier differentiation: multiply coefficients by ik [en]
+
+Source: https://hrkoyama.github.io/numerical-methods-atlas/en/read/fourier-spectral/#fourier-differentiation
+Coverage: reading
+
+Differentiate the trigonometric interpolant and sample it back on the grid. For derivative order q, multiply each coefficient by (i kappa)^q: i kappa for the first derivative and minus kappa squared for the second. Conjugate symmetry pairs the non-Nyquist modes for real input.
+(D^{(q)}u)_j=\sum_{k=-M}^{M}(i\kappa_k)^q\widehat u_k e^{2\pi i k j/N},\qquad \widehat{D u}_k=i\kappa_k\widehat u_k,\quad \widehat{D^2u}_k=-\kappa_k^2\widehat u_k.
+Smooth periodic solutions can converge rapidly. This is a global interpolatory derivative, not a fixed-order local difference stencil. Discontinuities and incompatible periodic joins produce Gibbs oscillations and slow coefficient decay.
+
+## Fourier methods: DFT, spectral differentiation and linear evolution — Advection and diffusion: evolve each mode [en]
+
+Source: https://hrkoyama.github.io/numerical-methods-atlas/en/read/fourier-spectral/#linear-evolution
+Coverage: reading
+
+For constant-coefficient linear advection-diffusion with nonnegative diffusivity, the transformed system consists of independent scalar ODEs. Integrating each one gives a phase rotation and diffusive damping.
+\partial_tu+a\partial_xu=\nu\partial_{xx}u\quad\Longrightarrow\quad \frac{d\widehat u_k}{dt}=(-ia\kappa_k-\nu\kappa_k^2)\widehat u_k.\widehat u_k(t+\Delta t)=e^{(-ia\kappa_k-\nu\kappa_k^2)\Delta t}\widehat u_k(t).
+Set nu=0 for pure advection or a=0 for pure diffusion. Exactness here concerns temporal integration of the resolved constant-coefficient linear modes; sampling and rounding errors remain. It does not solve a general nonlinear PDE exactly.
+A different time integrator requires its own stability analysis. Forward Euler applied to the advection eigenvalues amplifies nonzero modes. Spectral differentiation does not make explicit stepping unconditionally stable.
+G_{\rm FE}=1-ia\kappa_k\Delta t,\qquad |G_{\rm FE}|^2=1+(a\kappa_k\Delta t)^2>1\quad(a\kappa_k\ne0,\ \Delta t>0).
+
+## Fourier methods: DFT, spectral differentiation and linear evolution — An exact single-mode identity [en]
+
+Source: https://hrkoyama.github.io/numerical-methods-atlas/en/read/fourier-spectral/#single-mode
+Coverage: reading
+
+For an integer mode 1<=m<=M, differentiation and evolution follow the identities below. This is an analytic substitution, not a new convergence experiment or simulation result.
+u(x,0)=\sin(\kappa x),\quad \partial_xu(x,0)=\kappa\cos(\kappa x),\quad u(x,t)=e^{-\nu\kappa^2t}\sin\!\left(\kappa(x-at)\right).
+
+## Fourier methods: DFT, spectral differentiation and linear evolution — Even grids, Nyquist modes and aliasing [en]
+
+Source: https://hrkoyama.github.io/numerical-methods-atlas/en/read/fourier-spectral/#nyquist-aliasing
+Coverage: reading
+
+For even N, positive and negative Nyquist frequencies coincide on the grid. A real first derivative convention sets the Nyquist cosine derivative to zero at the nodes. The existing derivative zeros the multiplier for odd orders but uses minus kappa squared for order two, so applying its first derivative twice differs from its direct second derivative at that mode.
+The existing spectral_advection also sets the even-grid Nyquist advection wavenumber to zero and freezes that coefficient. Do not extend the odd-grid phase formula to this convention without treating that mode separately.
+e^{2\pi i(k+\ell N)j/N}=e^{2\pi i k j/N},\qquad \ell\in\mathbb Z.
+Unresolved frequencies alias to resolved ones. Nonlinear products generate higher modes and require an appropriate dealiasing policy, such as two-thirds truncation or three-halves padding. This chapter adds no nonlinear-product or dealiasing implementation to the existing linear example.
+
+## Fourier methods: DFT, spectral differentiation and linear evolution — Existing reading and code [en]
+
+Source: https://hrkoyama.github.io/numerical-methods-atlas/en/read/fourier-spectral/#existing-reading
+Coverage: reading
+
+Continue to stability for boundaries, dissipation and dispersion, and to DG/MUSCL/WENO for finite-volume balances. Distinguish this periodic Fourier setting from Chebyshev approximation and FFT-based particle-mesh Poisson solves.
+CFL / stability · DG / MUSCL / WENO · advection.py
+
+## Fourier methods: DFT, spectral differentiation and linear evolution — Publication scope and related entries [en]
+
+Source: https://hrkoyama.github.io/numerical-methods-atlas/en/read/fourier-spectral/#publication-scope
+Coverage: reading
+
+This update adds mathematical exposition and navigation. Existing numerical code, fixed inputs, references, tolerances and immutable distributions are retained. Algebraic and analytic illustrations are not new numerical verification runs.
+Fourier differentiation and evolution
+
+## Fourier methods: DFT, spectral differentiation and linear evolution — Primary publications, supporting sources and review scope [en]
+
+Source: https://hrkoyama.github.io/numerical-methods-atlas/en/read/fourier-spectral/#sources
+Coverage: reading
+
+Distinguish original research, later variants, author monographs, pedagogical articles and official references. Bibliographic verification differs from consulting selected passages; neither implies a full-paper audit or numerical reproduction. Access-depth notes accompany each source.
+Lloyd N. Trefethen (1996). Finite Difference and Spectral Methods for Ordinary and Partial Differential Equations, Chapter 7: Fourier spectral methods.
+Research publication: proposal or related formulation · Selected source passages consulted · Consulted record
+Consulted periodic-grid DFT differentiation and odd-order endpoint-frequency treatment, PDF pp.17–18. Linear modal evolution is derived in the chapter by substitution; transform normalization and local Nyquist conventions are explicit. No full-book audit or example recomputation.
 
 ## Spherical meshes and Arakawa A, B and C grids — Spherical meshes and Arakawa A, B and C grids [en]
 
@@ -6331,6 +6434,8 @@ DOI registration checked against title and authors; this is not a full-paper aud
 Roe, Philip L. (1981). Approximate Riemann solvers, parameter vectors, and difference schemes. Journal of Computational Physics
 Research publication: proposal or related formulation · Bibliography checked · Consulted record
 Author-uploaded original full text inspected, including the four Property U conditions on pp.359-360. Independent ideal-gas parameter-vector, eigenbasis, jump and consistency checks accompany single discontinuities and an expansion counterexample. Acoustic entropy smoothing is a separate flux modification.
+Compare Godunov, HLL, HLLE, HLLC and Roe fluxes from one conservative balance and their interface wave models.
+Godunov, HLL, HLLE, HLLC and Roe: numerical fluxes from conservation
 
 ## Markov-chain Monte Carlo / MCMC — Markov-chain Monte Carlo / MCMC [en]
 
@@ -9579,6 +9684,8 @@ Coverage: reading
 positive-state checks and retry counts apply only to the stated tests.
 Follow DG, MUSCL and WENO from the same conservation law: compare cell means, reconstruction, weak forms and evolved polynomial modes in one chapter.
 DG, MUSCL and WENO from one conservation law: unknowns, traces and updates
+Compare Godunov, HLL, HLLE, HLLC and Roe fluxes from one conservative balance and their interface wave models.
+Godunov, HLL, HLLE, HLLC and Roe: numerical fluxes from conservation
 
 ## Euler reconstruction: PPM, characteristics, WENO-Z and AUSM — Problems, references and accuracy# [en]
 
@@ -11794,6 +11901,133 @@ Coverage: reading
 
 Historical atlas →Computed gallery →
 
+## Godunov, HLL, HLLE, HLLC and Roe: numerical fluxes from conservation — Godunov, HLL, HLLE, HLLC and Roe: numerical fluxes from conservation [en]
+
+Source: https://hrkoyama.github.io/numerical-methods-atlas/en/read/riemann-fluxes/
+Coverage: reading
+
+Start with one finite-volume balance and compare the approximations used at a cell interface: exact Godunov fluxes, two-wave HLL and its HLLE speed choice, contact-restoring HLLC, and the characteristic decomposition in Roe fluxes.
+Equations: The common balance and Euler states · Godunov: sample a local Riemann solution · HLL: two waves and one intermediate state · HLLE: an Einfeldt speed choice for HLL · HLLC: restore the contact and two star states · Roe: characteristic dissipation at an averaged state · A stationary-contact algebraic check · Reconstruction, time stepping and existing code
+
+## Godunov, HLL, HLLE, HLLC and Roe: numerical fluxes from conservation — The common balance and Euler states [en]
+
+Source: https://hrkoyama.github.io/numerical-methods-atlas/en/read/riemann-fluxes/#balance
+Coverage: reading
+
+Use cell averages on a uniform mesh of width h. One shared flux enters adjacent balances with opposite signs. The displayed step is forward Euler; reconstruction and time integration are separate choices.
+\partial_tU+\partial_xF(U)=0,\qquad \bar U_i^{n+1}=\bar U_i^n-\frac{\Delta t}{h}\left(\widehat F_{i+1/2}-\widehat F_{i-1/2}\right),\qquad \widehat F_{i+1/2}=\mathcal F(U_L,U_R).
+The example is the one-dimensional perfect-gas Euler system. E is total energy per volume, H is total enthalpy per mass, and c is sound speed. Assume positive density and pressure and gamma greater than one; L and R label interface states.
+U=\begin{pmatrix}\rho\\\rho u\\E\end{pmatrix},\quad F(U)=\begin{pmatrix}\rho u\\\rho u^2+p\\u(E+p)\end{pmatrix},\quad E=\frac p{\gamma-1}+\frac12\rho u^2,\quad H=\frac{E+p}\rho,\quad c=\sqrt{\frac{\gamma p}\rho}.
+
+## Godunov, HLL, HLLE, HLLC and Roe: numerical fluxes from conservation — Godunov: sample a local Riemann solution [en]
+
+Source: https://hrkoyama.github.io/numerical-methods-atlas/en/read/riemann-fluxes/#godunov
+Coverage: reading
+
+Construct a local Riemann problem from piecewise-constant left and right states. The original Godunov method samples its exact self-similar solution at the interface, xi=0, and uses that physical flux.
+U(x,0)=\begin{cases}U_L,&x<0,\\U_R,&x>0,\end{cases}\qquad \widehat F_G=F\!\left(U^{\rm R}(0;U_L,U_R)\right).
+For scalar linear advection, sampling gives the upwind flux. Piecewise-constant reconstruction is first-order in space. Godunov-type methods also use approximate Riemann solvers. The existing released example combines piecewise-constant reconstruction, an approximate flux and SSPRK3, rather than exact Riemann fluxes at every interface.
+F(U)=aU:\qquad \widehat F_G=\begin{cases}aU_L,&a\ge0,\\aU_R,&a<0.\end{cases}
+
+## Godunov, HLL, HLLE, HLLC and Roe: numerical fluxes from conservation — HLL: two waves and one intermediate state [en]
+
+Source: https://hrkoyama.github.io/numerical-methods-atlas/en/read/riemann-fluxes/#hll
+Coverage: reading
+
+Choose outer signal estimates S_L<S_R and replace the interior fan by one state. The two conservative jump relations determine that state and its flux. The resulting flux generally differs from the physical flux evaluated at the HLL state.
+\begin{gathered}F_{\rm HLL}=F_L+S_L(U_{\rm HLL}-U_L)=F_R+S_R(U_{\rm HLL}-U_R),\\U_{\rm HLL}=\frac{S_RU_R-S_LU_L+F_L-F_R}{S_R-S_L}.\end{gathered}\widehat F_{\rm HLL}=\begin{cases}F_L,&0\le S_L,\\\dfrac{S_RF_L-S_LF_R+S_LS_R(U_R-U_L)}{S_R-S_L},&S_L<0<S_R,\\F_R,&S_R\le0.\end{cases}
+The released Euler HLL example uses Davis-type min/max estimates from both states. HLL does not uniquely specify a speed estimate. With no distinct contact state, contact discontinuities are generally smeared.
+S_L=\min(u_L-c_L,u_R-c_R),\qquad S_R=\max(u_L+c_L,u_R+c_R).
+
+## Godunov, HLL, HLLE, HLLC and Roe: numerical fluxes from conservation — HLLE: an Einfeldt speed choice for HLL [en]
+
+Source: https://hrkoyama.github.io/numerical-methods-atlas/en/read/riemann-fluxes/#hlle
+Coverage: reading
+
+HLLE uses the same two-wave flux but specifies an Einfeldt-type estimate. As in the released version, form square-root-density averages of velocity and enthalpy and derive the sound speed from them. The distinction from the displayed HLL example is the outer speeds.
+\widetilde u=\frac{\sqrt{\rho_L}u_L+\sqrt{\rho_R}u_R}{\sqrt{\rho_L}+\sqrt{\rho_R}},\quad \widetilde H=\frac{\sqrt{\rho_L}H_L+\sqrt{\rho_R}H_R}{\sqrt{\rho_L}+\sqrt{\rho_R}},\quad \widetilde c^2=(\gamma-1)\left(\widetilde H-\tfrac12\widetilde u^2\right).S_L=\min(u_L-c_L,\widetilde u-\widetilde c),\qquad S_R=\max(u_R+c_R,\widetilde u+\widetilde c),\qquad \widehat F_{\rm HLLE}=\widehat F_{\rm HLL}(S_L,S_R).
+Wave-speed estimates matter in low-density and strong-expansion problems. The formula alone is not a positivity guarantee for arbitrary reconstruction, time stepping, boundaries or CFL numbers. HLLE retains the two-wave structure; HLLC adds a separate contact wave.
+
+## Godunov, HLL, HLLE, HLLC and Roe: numerical fluxes from conservation — HLLC: restore the contact and two star states [en]
+
+Source: https://hrkoyama.github.io/numerical-methods-atlas/en/read/riemann-fluxes/#hllc
+Coverage: reading
+
+Place a contact wave S_M between the outer waves and impose common star pressure and velocity. Equating the star pressures from the momentum jump conditions gives S_M below. The released version uses the Davis-type outer estimates above.
+S_M=\frac{p_R-p_L+\rho_Lu_L(S_L-u_L)-\rho_Ru_R(S_R-u_R)}{\rho_L(S_L-u_L)-\rho_R(S_R-u_R)},\qquad p^*=p_K+\rho_K(S_K-u_K)(S_M-u_K),\quad K\in\{L,R\}.
+Solve the mass, momentum and energy jumps for each star state. Star energy remains an energy density. Construct each star flux from the conservative jump relation rather than substituting the star vector into the physical flux.
+\begin{gathered}\rho_K^*=\rho_K\frac{S_K-u_K}{S_K-S_M},\quad U_K^*=\begin{pmatrix}\rho_K^*\\\rho_K^*S_M\\E_K^*\end{pmatrix},\\E_K^*=\rho_K^*\left[\frac{E_K}{\rho_K}+(S_M-u_K)\left(S_M+\frac{p_K}{\rho_K(S_K-u_K)}\right)\right],\quad F_K^*=F_K+S_K(U_K^*-U_K).\end{gathered}\widehat F_{\rm HLLC}=\begin{cases}F_L,&0\le S_L,\\F_L^*,&S_L<0\le S_M,\\F_R^*,&S_M<0<S_R,\\F_R,&S_R\le0.\end{cases}
+These equations describe the nondegenerate, one-dimensional perfect-gas construction. Small denominators and nonphysical star states require separate robustness treatment; they do not establish vacuum support or unconditional positivity in the released HLLC code.
+
+## Godunov, HLL, HLLE, HLLC and Roe: numerical fluxes from conservation — Roe: characteristic dissipation at an averaged state [en]
+
+Source: https://hrkoyama.github.io/numerical-methods-atlas/en/read/riemann-fluxes/#roe
+Coverage: reading
+
+A conservative linearization satisfies the flux-difference identity below. Use the Roe averages above to form eigenvalues and right eigenvectors, decompose the state jump into three characteristic waves, and build the numerical dissipation.
+\widetilde A\Delta U=\Delta F,\quad \Delta U=\sum_{k=1}^3\alpha_kr_k,\quad \widehat F_{\rm Roe}=\frac{F_L+F_R}{2}-\frac12\sum_{k=1}^3|\lambda_k|\alpha_kr_k,\quad \lambda=(\widetilde u-\widetilde c,\widetilde u,\widetilde u+\widetilde c).r_1=\begin{pmatrix}1\\\widetilde u-\widetilde c\\\widetilde H-\widetilde u\widetilde c\end{pmatrix},\quad r_2=\begin{pmatrix}1\\\widetilde u\\\tfrac12\widetilde u^2\end{pmatrix},\quad r_3=\begin{pmatrix}1\\\widetilde u+\widetilde c\\\widetilde H+\widetilde u\widetilde c\end{pmatrix}.
+Delta denotes right minus left. For the perfect gas, the pressure-jump expression below equals p_R-p_L and matches the released implementation. The symbol rDeltaU is only a shorthand for the momentum jump after subtracting mean advection.
+\begin{gathered}\Delta p=(\gamma-1)\left(\Delta E-\widetilde u\Delta(\rho u)+\tfrac12\widetilde u^2\Delta\rho\right),\quad r\Delta u=\Delta(\rho u)-\widetilde u\Delta\rho,\\\alpha_1=\frac{\Delta p-\widetilde c\,r\Delta u}{2\widetilde c^2},\quad \alpha_2=\Delta\rho-\frac{\Delta p}{\widetilde c^2},\quad \alpha_3=\frac{\Delta p+\widetilde c\,r\Delta u}{2\widetilde c^2}.\end{gathered}
+
+## Godunov, HLL, HLLE, HLLC and Roe: numerical fluxes from conservation — Roe: characteristic dissipation at an averaged state [en]
+
+Source: https://hrkoyama.github.io/numerical-methods-atlas/en/read/riemann-fluxes/#roe
+Coverage: reading
+
+Raw Roe fluxes can admit an entropy-violating transonic expansion. The released variant smooths only acoustic eigenvalue magnitudes, using delta=0.1 times the Roe sound speed, and leaves the contact magnitude unchanged. This is separate from preserving positive density and pressure.
+|\lambda|_\delta=\begin{cases}(\lambda^2+\delta^2)/(2\delta),&|\lambda|<\delta,\\|\lambda|,&|\lambda|\ge\delta,\end{cases}\qquad \delta>0,\quad k=1,3.
+
+## Godunov, HLL, HLLE, HLLC and Roe: numerical fluxes from conservation — A stationary-contact algebraic check [en]
+
+Source: https://hrkoyama.github.io/numerical-methods-atlas/en/read/riemann-fluxes/#contact-example
+Coverage: reading
+
+Set both velocities to zero and both pressures to p0, with unequal densities. Both energy densities equal p0/(gamma-1). HLL with symmetric outer speeds produces the mass flux below. HLLC has S_M=0; Roe assigns the density jump to a zero-speed contact. Both retain the contact flux (0,p0,0).
+F_L=F_R=\begin{pmatrix}0\\p_0\\0\end{pmatrix},\quad (\widehat F_{\rm HLL})_\rho=-\frac{s}{2}(\rho_R-\rho_L),\quad (\widehat F_{\rm HLLC})_\rho=(\widehat F_{\rm Roe})_\rho=0.
+This is an algebraic comparison at one interface, not a new simulation or a universal ranking for shocks, low densities or multidimensional problems.
+
+## Godunov, HLL, HLLE, HLLC and Roe: numerical fluxes from conservation — Reconstruction, time stepping and existing code [en]
+
+Source: https://hrkoyama.github.io/numerical-methods-atlas/en/read/riemann-fluxes/#existing-reading
+Coverage: reading
+
+Continue to the DG/MUSCL/WENO chapter for unknowns and interface reconstruction, and to stability for CFL restrictions. Distinguish the interface flux from the complete high-order update.
+DG / MUSCL / WENO · CFL · riemann.py
+
+## Godunov, HLL, HLLE, HLLC and Roe: numerical fluxes from conservation — Publication scope and related entries [en]
+
+Source: https://hrkoyama.github.io/numerical-methods-atlas/en/read/riemann-fluxes/#publication-scope
+Coverage: reading
+
+This update adds mathematical exposition and navigation. Existing numerical code, fixed inputs, references, tolerances and immutable distributions are retained. Algebraic and analytic illustrations are not new numerical verification runs.
+Godunov-type finite volumes
+HLL
+HLLE / Einfeldt wave speeds
+HLLC
+Roe
+
+## Godunov, HLL, HLLE, HLLC and Roe: numerical fluxes from conservation — Primary publications, supporting sources and review scope [en]
+
+Source: https://hrkoyama.github.io/numerical-methods-atlas/en/read/riemann-fluxes/#sources
+Coverage: reading
+
+Distinguish original research, later variants, author monographs, pedagogical articles and official references. Bibliographic verification differs from consulting selected passages; neither implies a full-paper audit or numerical reproduction. Access-depth notes accompany each source.
+Eleuterio F. Toro (2012). The HLLC Riemann Solver.
+Research publication: proposal or related formulation · Selected source passages consulted · Consulted record
+Selected equations: Godunov flux, PDF p.4; HLL integral consistency and fluxes, pp.9–14; HLLC star states, pp.18–21. No reproduction of every variant or numerical experiment.
+David I. Ketcheson, Randall J. LeVeque and Mauricio J. del Razo (2020). Riemann Problems and Jupyter Solutions: Approximate solvers for the Euler equations of gas dynamics.
+Author monograph / supporting reference · Selected source passages consulted · Consulted record
+Consulted author-published derivations of Roe averages/eigenstructure and the HLLE speed choice and low-density discussion. Wave strengths also compared to the existing conservative-variable implementation; notebook code and experiments were not rerun.
+S. K. Godunov (1959). A difference method for numerical calculation of discontinuous solutions of the equations of hydrodynamics.
+Research publication: proposal or related formulation · Bibliography checked · Consulted record
+
+## Godunov, HLL, HLLE, HLLC and Roe: numerical fluxes from conservation — Primary publications, supporting sources and review scope [en]
+
+Source: https://hrkoyama.github.io/numerical-methods-atlas/en/read/riemann-fluxes/#sources
+Coverage: reading
+
+Original bibliographic record checked at Math-Net. No full reading of the Russian paper is claimed; the displayed flux definition was checked against the selected Toro lecture equations.
+
 ## Implementation roadmap — Editorial scope [en]
 
 Source: https://hrkoyama.github.io/numerical-methods-atlas/en/read/roadmap/#atlas-editorial-scope
@@ -12499,6 +12733,8 @@ Bibliographic identity checked against the DOI registration on 2026-11-22. Relev
 Roe, Philip L. (1981). Approximate Riemann solvers, parameter vectors, and difference schemes. Journal of Computational Physics
 Research publication: proposal or related formulation · Bibliography checked · Consulted record
 Author-uploaded original full text inspected, including the four Property U conditions on pp.359-360. Independent ideal-gas parameter-vector, eigenbasis, jump and consistency checks accompany single discontinuities and an expansion counterexample. Acoustic entropy smoothing is a separate flux modification.
+Compare Godunov, HLL, HLLE, HLLC and Roe fluxes from one conservative balance and their interface wave models.
+Godunov, HLL, HLLE, HLLC and Roe: numerical fluxes from conservation
 
 ## Runge–Kutta families: stages, order, stability, and SSP — Runge–Kutta families: stages, order, stability, and SSP [en]
 
@@ -12900,7 +13136,7 @@ Coverage: reading
 Published web edition, counted 2026-11-24. These are counts of catalog entries and documented examples, not a claim that every entry is a verified end-to-end solver.
 THE READING ROOM公開コード・データ / Public code and data
 95 equation/model entries · 165 methods and building blocks · 255 journal/conference papers · 316 total sources.
-There are 9 saved-profile equation-gallery cases across 7 equation families, and 157 reading chapters including this inventory.
+There are 9 saved-profile equation-gallery cases across 7 equation families, and 159 reading chapters including this inventory.
 
 ## Site coverage and counting rules — Equations and models# [en]
 
@@ -63082,6 +63318,10 @@ Coverage: reading
 新しい再構成章と操作できる比較に、制限付き放物線FV・保存特性変数・FD WENO-Z・変種を明示したAUSM系列基準例を追加しました。上記の従来コードは成分ごとの基準例として残します。平面衝撃波の感度とRoeのProperty Uは別に検証します。
 同じ保存則からDG・MUSCL・WENOの違いを式で追う：セル平均、再構成、弱形式、多項式モードの更新を一つの章で比較します。
 同じ保存則から比べるDG・MUSCL・WENO：未知数・界面値・更新式
+Godunov・HLL・HLLE・HLLC・Roeの数値流束を、共通の保存則と界面の波構造から式で比較します。
+Godunov・HLL・HLLE・HLLC・Roe：保存則から数値流束を作る
+Fourier微分と線形時間発展を式で追う：DFT、ikの乗数、移流・拡散の指数因子とNyquist規約をまとめます。
+Fourier法：DFT・スペクトル微分・線形時間発展
 
 ## 生物モデル方程式と数値検証 — 生物モデル方程式と数値検証 [ja]
 
@@ -63894,6 +64134,8 @@ DOI登録等で著者・題名・刊行年と書誌的な同一性を確認。�
 F. W. J. Olver and A. B. Olde Daalhuis and D. W. Lozier and B. I. Schneider and R. F. Boisvert and C. W. Clark and B. R. Miller and B. V. Saunders and H. S. Cohl and M. A. McClain (eds.) (2010). NIST Digital Library of Mathematical Functions.
 公式の参照資料 · 原文の該当箇所を参照 · 確認した資料
 公式の数式資料。§3.5と§18.2・18.3・18.9を求積・直交多項式の規約の参照先にしています。原発見論文ではありません。
+Fourier微分と線形時間発展を式で追う：DFT、ikの乗数、移流・拡散の指数因子とNyquist規約をまとめます。
+Fourier法：DFT・スペクトル微分・線形時間発展
 
 ## CIP：値と勾配を運ぶ — CIP：値と勾配を運ぶ [ja]
 
@@ -64321,6 +64563,8 @@ Coverage: reading
 
 研究論文・提案または関連する定式化 · 書誌確認 · 確認した資料
 既存WENO-Z解説の原報書誌を継承。ここでの指数2・正則化・有限体積候補は本文で明示した代表形と既存固定入力の規約であり、最終論文の全方式・全実験の再現ではない。
+Godunov・HLL・HLLE・HLLC・Roeの数値流束を、共通の保存則と界面の波構造から式で比較します。
+Godunov・HLL・HLLE・HLLC・Roe：保存則から数値流束を作る
 
 ## 二重Mach反射 — 二重Mach反射 [ja]
 
@@ -64674,6 +64918,8 @@ Coverage: reading
 N=7でコード経路を予備実行した後、各設定を3回計算し、中央値の試行自身の収束履歴を表示します。壁時計時間には設定・配列確保・毎単位の真の残差検査・履歴記録を含み、import、問題・参照生成、ファイルI/O、作図を除きます。試行間で因子分解・固有値を使い回しません。1次元計測にも最終残差検査を含めます。環境情報と3回すべての時間を保存します。Pythonループとコンパイル済みNumPy処理の費用が異なり、1台の診断実装の計測であって、実装・機械に依存しないアルゴリズム順位ではありません。
 直接法は完了点だけを描きます。長い履歴は表示点を間引き、残差10⁻¹⁴未満を表示下限に置きます。表・取得データは生の値を保持し、NPZには選択試行の全残差・時刻・最終場を保存します。CGの再帰残差は方向を決めますが、収束判定は真の残差です。履歴が単調に減るとは限りません。
 再現はpython scripts/build_poisson_comparison.pyです。設定・標本履歴・時間・ソースハッシュと場・選択試行の全履歴を取得できます。独立な正弦行列によるDST検査、密行列直接解との照合、真の残差・全手法の解の一致、ゼロ右辺、製造解の2次細分化をテストします。変数係数・異方性・非構造格子・周期／純Neumann零空間・並列性能は別の比較が必要です。
+Fourier微分と線形時間発展を式で追う：DFT、ikの乗数、移流・拡散の指数因子とNyquist規約をまとめます。
+Fourier法：DFT・スペクトル微分・線形時間発展
 
 ## 方程式ギャラリー：計算法の前に方程式を選ぶ — 方程式ギャラリー：計算法の前に方程式を選ぶ [ja]
 
@@ -65642,6 +65888,87 @@ NASA原文の抄録、微分形と界面補正、本文19–21頁の式(6.2)–(
 PyFR development team (2026). PyFR: Flux Reconstruction and supported implementation platforms (accessed 2026-11-23).
 公式の参照資料 · 原文の該当箇所を参照 · 確認した資料
 公式サイトのFRによる空間離散化・非構造格子・CPU/GPUの紹介を確認。今回の軽量Python例でPyFRを導入・実行・検証したとはしない。
+
+## Fourier法：DFT・スペクトル微分・線形時間発展 — Fourier法：DFT・スペクトル微分・線形時間発展 [ja]
+
+Source: https://hrkoyama.github.io/numerical-methods-atlas/ja/read/fourier-spectral/
+Coverage: reading
+
+周期格子の点値をFourier係数に変換し、微分を波数ごとの掛け算へ移します。線形移流・拡散では各モードの時間発展も式で解けます。有限体積のセル平均、FFTという計算アルゴリズム、時間積分器を区別して説明します。
+式へ進む：周期格子とDFTの規約 · Fourier微分：係数にikを掛ける · 移流・拡散：各モードの時間発展 · 一つの正弦波で式を確かめる · 偶数格子・Nyquistモード・aliasing · 既存の説明・コードへ
+
+## Fourier法：DFT・スペクトル微分・線形時間発展 — 周期格子とDFTの規約 [ja]
+
+Source: https://hrkoyama.github.io/numerical-methods-atlas/ja/read/fourier-spectral/#periodic-grid
+Coverage: reading
+
+長さLの周期区間[0,L)にx_j=jL/Nを置きます。まずN=2M+1を奇数とし、端点x=Lは重ねて保存しません。u_jは点値です。波数κ_kは長さの逆数の単位を持ちます。以下の1/Nは順変換へ入れる規約です。
+\kappa_k=\frac{2\pi k}{L},\quad \widehat u_k=\frac1N\sum_{j=0}^{N-1}u_j e^{-2\pi i k j/N},\quad u_N(x)=\sum_{k=-M}^{M}\widehat u_k e^{i\kappa_kx},\quad u_N(x_j)=u_j.
+FFTはこの離散Fourier変換と逆変換を通常O(N log N)で計算するアルゴリズムです。FFTを呼ぶことだけでは微分法や時間積分法は決まりません。
+
+## Fourier法：DFT・スペクトル微分・線形時間発展 — Fourier微分：係数にikを掛ける [ja]
+
+Source: https://hrkoyama.github.io/numerical-methods-atlas/ja/read/fourier-spectral/#fourier-differentiation
+Coverage: reading
+
+三角補間多項式u_Nを微分して格子へ戻します。q階微分では各係数へ(iκ_k)^qを掛けます。1階ではiκ_k、2階では−κ_k²です。実数データの係数は共役対称で、対応する非Nyquistモードを組にすれば実数の微分が得られます。
+(D^{(q)}u)_j=\sum_{k=-M}^{M}(i\kappa_k)^q\widehat u_k e^{2\pi i k j/N},\qquad \widehat{D u}_k=i\kappa_k\widehat u_k,\quad \widehat{D^2u}_k=-\kappa_k^2\widehat u_k.
+周期的で滑らかな解では高い収束速度が期待できますが、差分のような固定次数の近傍ステンシルではありません。不連続や周期接続の不整合があればGibbs現象と遅い係数減衰が現れます。
+
+## Fourier法：DFT・スペクトル微分・線形時間発展 — 移流・拡散：各モードの時間発展 [ja]
+
+Source: https://hrkoyama.github.io/numerical-methods-atlas/ja/read/fourier-spectral/#linear-evolution
+Coverage: reading
+
+定数係数の線形移流拡散を代入すると、空間の連立系が波数ごとの独立な常微分方程式になります。ν≥0とします。その式を厳密に積分すれば、各係数を位相回転と減衰の指数因子で進められます。
+\partial_tu+a\partial_xu=\nu\partial_{xx}u\quad\Longrightarrow\quad \frac{d\widehat u_k}{dt}=(-ia\kappa_k-\nu\kappa_k^2)\widehat u_k.\widehat u_k(t+\Delta t)=e^{(-ia\kappa_k-\nu\kappa_k^2)\Delta t}\widehat u_k(t).
+ν=0は純移流、a=0は純拡散です。ここで厳密なのは解像されたモードの、この線形・定係数の時間積分です。標本化誤差や丸め誤差が消えるわけではなく、非線形方程式全体が厳密に解けるという主張でもありません。
+別の時間積分器を使うなら安定性を改めて調べます。例えば移流を前進Eulerで進めると非零波数の増幅率の絶対値が1を超えます。スペクトル微分を使っただけで陽的時間積分が無条件に安定になることはありません。
+G_{\rm FE}=1-ia\kappa_k\Delta t,\qquad |G_{\rm FE}|^2=1+(a\kappa_k\Delta t)^2>1\quad(a\kappa_k\ne0,\ \Delta t>0).
+
+## Fourier法：DFT・スペクトル微分・線形時間発展 — 一つの正弦波で式を確かめる [ja]
+
+Source: https://hrkoyama.github.io/numerical-methods-atlas/ja/read/fourier-spectral/#single-mode
+Coverage: reading
+
+整数1≤m≤M、κ=2πm/Lの正弦波なら、微分と時間発展を次の式で直接追えます。これは解析式の代入による確認で、新たな格子収束試験や計算結果ではありません。
+u(x,0)=\sin(\kappa x),\quad \partial_xu(x,0)=\kappa\cos(\kappa x),\quad u(x,t)=e^{-\nu\kappa^2t}\sin\!\left(\kappa(x-at)\right).
+
+## Fourier法：DFT・スペクトル微分・線形時間発展 — 偶数格子・Nyquistモード・aliasing [ja]
+
+Source: https://hrkoyama.github.io/numerical-methods-atlas/ja/read/fourier-spectral/#nyquist-aliasing
+Coverage: reading
+
+偶数Nでは最高周波数N/2の正負が格子上で区別できません。実数の1階微分はNyquistの余弦成分の格子上の微分を0とする規約が使われます。既存fourier_derivativeは奇数階のNyquist乗数を0にし、2階では−κ²を使います。そのため、このモードでは「1階微分を2回」と「直接の2階微分」は一致しません。
+既存spectral_advectionも偶数格子のNyquist移流乗数を0とし、その係数を固定します。上の奇数Nでの全モードの位相式を、Nyquist規約を無視して偶数格子へ広げないようにします。
+e^{2\pi i(k+\ell N)j/N}=e^{2\pi i k j/N},\qquad \ell\in\mathbb Z.
+標本上で同じになる波数があるため、未解像の振動は低い波数へ折り返します。非線形積は新しい高波数を作るので、例えば2/3切断や3/2パディングなどのdealiasingの選択が必要です。この解説は既存の線形Fourier例に非線形積やdealiasingを追加したものではありません。
+
+## Fourier法：DFT・スペクトル微分・線形時間発展 — 既存の説明・コードへ [ja]
+
+Source: https://hrkoyama.github.io/numerical-methods-atlas/ja/read/fourier-spectral/#existing-reading
+Coverage: reading
+
+境界条件と散逸・分散は安定性の章、有限体積の保存則との比較はDG・MUSCL・WENOの章へ進めます。非周期区間のChebyshev近似や粒子格子PoissonでのFFT利用とは、基底・境界・方程式を区別して読みます。
+CFL / stability · DG / MUSCL / WENO · advection.py
+
+## Fourier法：DFT・スペクトル微分・線形時間発展 — 公開範囲と関連項目 [ja]
+
+Source: https://hrkoyama.github.io/numerical-methods-atlas/ja/read/fourier-spectral/#publication-scope
+Coverage: reading
+
+数式解説と導線の追加です。既存の科学コード・固定入力・参照・数値公差・不変配布版を保持しています。本文の代数的・解析的な例を、新しい数値追試とは扱いません。
+Fourier微分と時間発展
+
+## Fourier法：DFT・スペクトル微分・線形時間発展 — 一次文献・関連資料と確認範囲 [ja]
+
+Source: https://hrkoyama.github.io/numerical-methods-atlas/ja/read/fourier-spectral/#sources
+Coverage: reading
+
+原著、後続の変種、著者による著書、概説、公式資料を区別して参照します。DOI・書誌の確認と原文の該当箇所の閲覧を区別し、論文全体の監査や数値再現を行ったという意味ではありません。確認範囲の注記は引用ごとに示します。
+Lloyd N. Trefethen (1996). Finite Difference and Spectral Methods for Ordinary and Partial Differential Equations, Chapter 7: Fourier spectral methods.
+研究論文・提案または関連する定式化 · 原文の該当箇所を参照 · 確認した資料
+著者公開教科書の周期格子DFT微分と奇数階の最高周波数処理（PDF pp.17–18）の該当箇所を参照。線形モードの時間発展は本文で方程式へ代入して導出し、既存コードのNyquist規約も明記。全教科書の監査や例題の再計算とはしない。
 
 ## 球面メッシュとArakawa A・B・C格子 — 球面メッシュとArakawa A・B・C格子 [ja]
 
@@ -66904,6 +67231,8 @@ DOI登録の題名・著者を照合。原文全体の監査を意味しませ�
 Roe, Philip L. (1981). Approximate Riemann solvers, parameter vectors, and difference schemes. Journal of Computational Physics
 研究論文・提案または関連する定式化 · 書誌確認 · 確認した資料
 DOI登録等で著者・題名・刊行年と書誌的な同一性を確認。原文全体の監査や数値再現は未実施です。
+Godunov・HLL・HLLE・HLLC・Roeの数値流束を、共通の保存則と界面の波構造から式で比較します。
+Godunov・HLL・HLLE・HLLC・Roe：保存則から数値流束を作る
 
 ## Markov連鎖Monte Carlo — Markov連鎖Monte Carlo [ja]
 
@@ -69640,6 +69969,8 @@ FVの初期値は保存量を積分します。Sodの最終密度誤差は解析
 再現はpython scripts/build_reconstruction.pyです。分布・診断・ソースハッシュと保存変数配列を取得できます。正値性・再試行回数は、ここで示したテストの範囲です。
 同じ保存則からDG・MUSCL・WENOの違いを式で追う：セル平均、再構成、弱形式、多項式モードの更新を一つの章で比較します。
 同じ保存則から比べるDG・MUSCL・WENO：未知数・界面値・更新式
+Godunov・HLL・HLLE・HLLC・Roeの数値流束を、共通の保存則と界面の波構造から式で比較します。
+Godunov・HLL・HLLE・HLLC・Roe：保存則から数値流束を作る
 
 ## 厳密解・参照解ライブラリ — 厳密解・参照解ライブラリ [ja]
 
@@ -71702,6 +72033,121 @@ Coverage: reading
 独立した教育用モデルで、図は原論文図の再現を主張しません。選定した設定の検証であり、一般的な非線形安定性や正値性を証明するものではありません。有限体積・差分の誤差は点値比較と明示し、CT／GLMは発散演算子名を示します。
 NASA流れ、多次元Euler回転ハイブリッド、低Mach PDE前処理、Euler／MHD DG、多次元残差分配は今後の課題です。ロードマップと、原典の未確認事項を記した参考文献を参照してください。
 
+## Godunov・HLL・HLLE・HLLC・Roe：保存則から数値流束を作る — Godunov・HLL・HLLE・HLLC・Roe：保存則から数値流束を作る [ja]
+
+Source: https://hrkoyama.github.io/numerical-methods-atlas/ja/read/riemann-fluxes/
+Coverage: reading
+
+有限体積法の共通の更新式から出発し、界面Riemann問題をどう近似するかを式で比較します。Godunov原法、2波のHLLと波速を選んだHLLE、接触波を戻すHLLC、特性分解を使うRoe法を区別します。
+式へ進む：共通の保存形とEuler状態 · Godunov：局所Riemann解を界面で読む · HLL：2本の波と保存則から中間流束を決める · HLLE：HLLの波速をEinfeldt型に選ぶ · HLLC：接触波を戻して左右の中間状態を作る · Roe：平均Jacobianの特性波で散逸を組み立てる · 定常接触面で違いを式から見る · 再構成・時間積分・既存コードへ
+
+## Godunov・HLL・HLLE・HLLC・Roe：保存則から数値流束を作る — 共通の保存形とEuler状態 [ja]
+
+Source: https://hrkoyama.github.io/numerical-methods-atlas/ja/read/riemann-fluxes/#balance
+Coverage: reading
+
+一様幅hのセル平均Ūを用います。内部界面では両側のセルで同じ数値流束を逆符号で使うため、総和で相殺します。以下の1ステップ式は前進Eulerです。高次の再構成や別の時間積分は、この界面流束の選択と分けて考えます。
+\partial_tU+\partial_xF(U)=0,\qquad \bar U_i^{n+1}=\bar U_i^n-\frac{\Delta t}{h}\left(\widehat F_{i+1/2}-\widehat F_{i-1/2}\right),\qquad \widehat F_{i+1/2}=\mathcal F(U_L,U_R).
+具体例は1次元の理想気体Euler系です。Eは単位体積あたりの全エネルギー、Hは単位質量あたりの全エンタルピー、cは音速です。ρ>0、p>0、γ>1とします。左右状態には以下の添字L、Rを付けます。
+U=\begin{pmatrix}\rho\\\rho u\\E\end{pmatrix},\quad F(U)=\begin{pmatrix}\rho u\\\rho u^2+p\\u(E+p)\end{pmatrix},\quad E=\frac p{\gamma-1}+\frac12\rho u^2,\quad H=\frac{E+p}\rho,\quad c=\sqrt{\frac{\gamma p}\rho}.
+
+## Godunov・HLL・HLLE・HLLC・Roe：保存則から数値流束を作る — Godunov：局所Riemann解を界面で読む [ja]
+
+Source: https://hrkoyama.github.io/numerical-methods-atlas/ja/read/riemann-fluxes/#godunov
+Coverage: reading
+
+区分一定の左右状態から、各界面でRiemann初期値問題を作ります。自己相似解Uᴿ(ξ;U_L,U_R)、ξ=(x−x界面)/tを求め、そのξ=0の物理流束を使うのがGodunov原法です。これは単に左右の物理流束を平均する式ではありません。
+U(x,0)=\begin{cases}U_L,&x<0,\\U_R,&x>0,\end{cases}\qquad \widehat F_G=F\!\left(U^{\rm R}(0;U_L,U_R)\right).
+スカラーの線形移流F(U)=aUならRiemann解を読むだけで風上流束になります。区分一定なら空間1次です。「Godunov型」は近似Riemann流束を使う方法も含む広い呼び方です。既存の公開Godunov型例は、区分一定再構成・近似流束・SSPRK3の組合せで、すべての界面を厳密Riemann解で更新した原法とは区別します。
+F(U)=aU:\qquad \widehat F_G=\begin{cases}aU_L,&a\ge0,\\aU_R,&a<0.\end{cases}
+
+## Godunov・HLL・HLLE・HLLC・Roe：保存則から数値流束を作る — HLL：2本の波と保存則から中間流束を決める [ja]
+
+Source: https://hrkoyama.github.io/numerical-methods-atlas/ja/read/riemann-fluxes/#hll
+Coverage: reading
+
+最左・最右の信号を近似する速度S_L<S_Rを選び、その間を一つの定数状態U_HLLで置き換えます。両波での保存の跳躍条件を等置すると中間状態と中間流束が求まります。F_HLLは一般にF(U_HLL)とは一致しません。
+\begin{gathered}F_{\rm HLL}=F_L+S_L(U_{\rm HLL}-U_L)=F_R+S_R(U_{\rm HLL}-U_R),\\U_{\rm HLL}=\frac{S_RU_R-S_LU_L+F_L-F_R}{S_R-S_L}.\end{gathered}\widehat F_{\rm HLL}=\begin{cases}F_L,&0\le S_L,\\\dfrac{S_RF_L-S_LF_R+S_LS_R(U_R-U_L)}{S_R-S_L},&S_L<0<S_R,\\F_R,&S_R\le0.\end{cases}
+公開HLLのEuler例は、左右状態のu±cを両方含むDavis型min/max推定を使います。HLLという名前だけでは波速推定は一意に定まりません。接触波を独立に表さないため、接触面を拡散させやすい構成です。
+S_L=\min(u_L-c_L,u_R-c_R),\qquad S_R=\max(u_L+c_L,u_R+c_R).
+
+## Godunov・HLL・HLLE・HLLC・Roe：保存則から数値流束を作る — HLLE：HLLの波速をEinfeldt型に選ぶ [ja]
+
+Source: https://hrkoyama.github.io/numerical-methods-atlas/ja/read/riemann-fluxes/#hlle
+Coverage: reading
+
+HLLEはHLLと同じ2波の流束式を使い、波速の選び方を指定します。ここでは既存公開版と同じ、平方根密度で平均した速度・全エンタルピーと、そこから求めた音速を用います。HLLとの違いは、流束式の形ではなく、ここで選ぶ外側速度です。
+\widetilde u=\frac{\sqrt{\rho_L}u_L+\sqrt{\rho_R}u_R}{\sqrt{\rho_L}+\sqrt{\rho_R}},\quad \widetilde H=\frac{\sqrt{\rho_L}H_L+\sqrt{\rho_R}H_R}{\sqrt{\rho_L}+\sqrt{\rho_R}},\quad \widetilde c^2=(\gamma-1)\left(\widetilde H-\tfrac12\widetilde u^2\right).S_L=\min(u_L-c_L,\widetilde u-\widetilde c),\qquad S_R=\max(u_R+c_R,\widetilde u+\widetilde c),\qquad \widehat F_{\rm HLLE}=\widehat F_{\rm HLL}(S_L,S_R).
+低密度・強い膨張での正値性を考えるときにも波速評価が重要です。ここで示す式だけから、任意の再構成・時間積分・境界・CFL条件での正値性を主張しません。接触波を独立に戻す操作はHLLEにはなく、次のHLLCと区別します。
+
+## Godunov・HLL・HLLE・HLLC・Roe：保存則から数値流束を作る — HLLC：接触波を戻して左右の中間状態を作る [ja]
+
+Source: https://hrkoyama.github.io/numerical-methods-atlas/ja/read/riemann-fluxes/#hllc
+Coverage: reading
+
+外側波の間に接触速度S_Mを置き、左右の中間状態で速度と圧力を共通にします。左右の運動量跳躍条件から得るp*を等置すると次のS_Mになります。公開版は上のDavis型外側速度を使います。
+S_M=\frac{p_R-p_L+\rho_Lu_L(S_L-u_L)-\rho_Ru_R(S_R-u_R)}{\rho_L(S_L-u_L)-\rho_R(S_R-u_R)},\qquad p^*=p_K+\rho_K(S_K-u_K)(S_M-u_K),\quad K\in\{L,R\}.
+質量・運動量・エネルギーの跳躍条件を解きます。E*_Kは単位体積あたりの全エネルギーです。星付き流束はF(U*_K)へ直接代入する代わりに、保存の跳躍条件から構成します。
+\begin{gathered}\rho_K^*=\rho_K\frac{S_K-u_K}{S_K-S_M},\quad U_K^*=\begin{pmatrix}\rho_K^*\\\rho_K^*S_M\\E_K^*\end{pmatrix},\\E_K^*=\rho_K^*\left[\frac{E_K}{\rho_K}+(S_M-u_K)\left(S_M+\frac{p_K}{\rho_K(S_K-u_K)}\right)\right],\quad F_K^*=F_K+S_K(U_K^*-U_K).\end{gathered}\widehat F_{\rm HLLC}=\begin{cases}F_L,&0\le S_L,\\F_L^*,&S_L<0\le S_M,\\F_R^*,&S_M<0<S_R,\\F_R,&S_R\le0.\end{cases}
+これは理想気体・1次元・非退化な波速の説明です。分母が小さい場合や非物理的中間状態への頑健な処理は別途必要です。既存公開HLLCに一般の真空処理や正値性保証があるとはしていません。
+
+## Godunov・HLL・HLLE・HLLC・Roe：保存則から数値流束を作る — Roe：平均Jacobianの特性波で散逸を組み立てる [ja]
+
+Source: https://hrkoyama.github.io/numerical-methods-atlas/ja/read/riemann-fluxes/#roe
+Coverage: reading
+
+保存的な線形化は、平均行列ÃにF_R−F_L=Ã(U_R−U_L)を満たさせます。上のRoe平均で固有値・右固有ベクトルを作り、状態差を3本の特性波へ分解して流束を組み立てます。
+\widetilde A\Delta U=\Delta F,\quad \Delta U=\sum_{k=1}^3\alpha_kr_k,\quad \widehat F_{\rm Roe}=\frac{F_L+F_R}{2}-\frac12\sum_{k=1}^3|\lambda_k|\alpha_kr_k,\quad \lambda=(\widetilde u-\widetilde c,\widetilde u,\widetilde u+\widetilde c).r_1=\begin{pmatrix}1\\\widetilde u-\widetilde c\\\widetilde H-\widetilde u\widetilde c\end{pmatrix},\quad r_2=\begin{pmatrix}1\\\widetilde u\\\tfrac12\widetilde u^2\end{pmatrix},\quad r_3=\begin{pmatrix}1\\\widetilde u+\widetilde c\\\widetilde H+\widetilde u\widetilde c\end{pmatrix}.
+Δは右状態から左状態を引いた差です。以下のΔpはこの理想気体の圧力差と等しく、公開版の計算式でもあります。rΔuという記号は別の未知数ではなく、運動量差から平均移流分を引いた値です。
+\begin{gathered}\Delta p=(\gamma-1)\left(\Delta E-\widetilde u\Delta(\rho u)+\tfrac12\widetilde u^2\Delta\rho\right),\quad r\Delta u=\Delta(\rho u)-\widetilde u\Delta\rho,\\\alpha_1=\frac{\Delta p-\widetilde c\,r\Delta u}{2\widetilde c^2},\quad \alpha_2=\Delta\rho-\frac{\Delta p}{\widetilde c^2},\quad \alpha_3=\frac{\Delta p+\widetilde c\,r\Delta u}{2\widetilde c^2}.\end{gathered}
+生のRoe流束は遷音速膨張でエントロピー条件に反する解を生じ得ます。公開版は音響固有値だけに次の二次平滑化を用い、δ=0.1c̃です。接触固有値|ũ|は変えません。これは密度・圧力の正値性保証とは別です。
+|\lambda|_\delta=\begin{cases}(\lambda^2+\delta^2)/(2\delta),&|\lambda|<\delta,\\|\lambda|,&|\lambda|\ge\delta,\end{cases}\qquad \delta>0,\quad k=1,3.
+
+## Godunov・HLL・HLLE・HLLC・Roe：保存則から数値流束を作る — 定常接触面で違いを式から見る [ja]
+
+Source: https://hrkoyama.github.io/numerical-methods-atlas/ja/read/riemann-fluxes/#contact-example
+Coverage: reading
+
+u_L=u_R=0、p_L=p_R=p₀、ρ_L≠ρ_Rを考えます。E₀=p₀/(γ−1)は両側で同じです。対称な外側速度S_R=−S_L=s>0を選んだHLLでは次の質量流束が生じます。HLLCはS_M=0となり、Roeでは密度差を運ぶ接触波の固有値が0です。どちらもこの接触面の流束(0,p₀,0)を保ちます。
+F_L=F_R=\begin{pmatrix}0\\p_0\\0\end{pmatrix},\quad (\widehat F_{\rm HLL})_\rho=-\frac{s}{2}(\rho_R-\rho_L),\quad (\widehat F_{\rm HLLC})_\rho=(\widehat F_{\rm Roe})_\rho=0.
+これは一つの界面での代数的比較です。衝撃波・低密度・多次元での万能な優劣や、新しい数値追試の結果を意味しません。
+
+## Godunov・HLL・HLLE・HLLC・Roe：保存則から数値流束を作る — 再構成・時間積分・既存コードへ [ja]
+
+Source: https://hrkoyama.github.io/numerical-methods-atlas/ja/read/riemann-fluxes/#existing-reading
+Coverage: reading
+
+MUSCL・WENO・DGは界面状態の作り方と保持する未知数の違いを学ぶ章へ、CFL条件は安定性の章へ進めます。ここでの流束の式と、それらの高次化を組み合わせた更新全体を区別して読みます。
+DG / MUSCL / WENO · CFL · riemann.py
+
+## Godunov・HLL・HLLE・HLLC・Roe：保存則から数値流束を作る — 公開範囲と関連項目 [ja]
+
+Source: https://hrkoyama.github.io/numerical-methods-atlas/ja/read/riemann-fluxes/#publication-scope
+Coverage: reading
+
+数式解説と導線の追加です。既存の科学コード・固定入力・参照・数値公差・不変配布版を保持しています。本文の代数的・解析的な例を、新しい数値追試とは扱いません。
+Godunov型有限体積法
+HLL
+HLLE／Einfeldt波速
+HLLC
+Roe法
+
+## Godunov・HLL・HLLE・HLLC・Roe：保存則から数値流束を作る — 一次文献・関連資料と確認範囲 [ja]
+
+Source: https://hrkoyama.github.io/numerical-methods-atlas/ja/read/riemann-fluxes/#sources
+Coverage: reading
+
+原著、後続の変種、著者による著書、概説、公式資料を区別して参照します。DOI・書誌の確認と原文の該当箇所の閲覧を区別し、論文全体の監査や数値再現を行ったという意味ではありません。確認範囲の注記は引用ごとに示します。
+Eleuterio F. Toro (2012). The HLLC Riemann Solver.
+研究論文・提案または関連する定式化 · 原文の該当箇所を参照 · 確認した資料
+著者講義のGodunov流束（p.4）、HLLの積分保存と流束（pp.9–14）、HLLC中間状態（pp.18–21）の該当式を照合。講義の全変種・全数値実験を再現したものではない。
+David I. Ketcheson, Randall J. LeVeque and Mauricio J. del Razo (2020). Riemann Problems and Jupyter Solutions: Approximate solvers for the Euler equations of gas dynamics.
+著者による著書・関連資料 · 原文の該当箇所を参照 · 確認した資料
+著者公開ノートのRoe平均・固有系とHLLE波速・低密度の議論を参照。波強度は公開riemann.pyの保存変数式とも照合。ノートのコードや実験の再実行ではない。
+S. K. Godunov (1959). A difference method for numerical calculation of discontinuous solutions of the equations of hydrodynamics.
+研究論文・提案または関連する定式化 · 書誌確認 · 確認した資料
+Math-Netの原報書誌を確認。ロシア語原報全体の読解を主張せず、本文の流束式は上記Toro講義の該当式で照合した。
+
 ## 実装ロードマップ — 収録方針 [ja]
 
 Source: https://hrkoyama.github.io/numerical-methods-atlas/ja/read/roadmap/#atlas-editorial-scope
@@ -72197,6 +72643,8 @@ DOI登録等で著者・題名・刊行年と書誌的な同一性を確認。�
 Roe, Philip L. (1981). Approximate Riemann solvers, parameter vectors, and difference schemes. Journal of Computational Physics
 研究論文・提案または関連する定式化 · 書誌確認 · 確認した資料
 DOI登録等で著者・題名・刊行年と書誌的な同一性を確認。原文全体の監査や数値再現は未実施です。
+Godunov・HLL・HLLE・HLLC・Roeの数値流束を、共通の保存則と界面の波構造から式で比較します。
+Godunov・HLL・HLLE・HLLC・Roe：保存則から数値流束を作る
 
 ## Runge–Kutta法：段数、次数、安定性、SSP — Runge–Kutta法：段数、次数、安定性、SSP [ja]
 
@@ -72468,7 +72916,7 @@ Coverage: reading
 解説章公開コード・データ / Public code and data
 英語原文が更新されています。この日本語訳は旧版に対応します。
 方程式・モデル95項目・計算法と構成要素165項目・学術誌／会議論文255件・全参考資料316件。
-保存済み計算を用いる方程式ギャラリーは7系統・9例、読書章はこの一覧を含め157章です。
+保存済み計算を用いる方程式ギャラリーは7系統・9例、読書章はこの一覧を含め159章です。
 
 ## 収録範囲と数え方 — 方程式とモデル# [ja]
 

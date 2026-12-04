@@ -32,6 +32,7 @@
 
 境界値問題と疎行列の解法から、固有値・基底・補間・数値積分へ進みます。
 
+- [Fourier法：DFT・スペクトル微分・線形時間発展](https://hrkoyama.github.io/numerical-methods-atlas/ja/read/fourier-spectral/)
 - [拡散、楕円型方程式、境界条件、反復法](https://hrkoyama.github.io/numerical-methods-atlas/ja/read/elliptic/)
 - [西川の双曲型拡散法：1階系を反復する](https://hrkoyama.github.io/numerical-methods-atlas/ja/read/hyperbolic-diffusion/)
 - [疎行列・非線形方程式系：真の残差を測る](https://hrkoyama.github.io/numerical-methods-atlas/ja/read/sparse-nonlinear/)
@@ -71,6 +72,7 @@
 
 保存則の再構成、勾配制限、衝撃波の頑健性、低Mach数と定常反復の条件を読みます。
 
+- [Godunov・HLL・HLLE・HLLC・Roe：保存則から数値流束を作る](https://hrkoyama.github.io/numerical-methods-atlas/ja/read/riemann-fluxes/)
 - [同じ保存則から比べるDG・MUSCL・WENO：未知数・界面値・更新式](https://hrkoyama.github.io/numerical-methods-atlas/ja/read/dg-muscl-weno/)
 - [Euler再構成：PPM・特性変数・WENO-Z・AUSM](https://hrkoyama.github.io/numerical-methods-atlas/ja/read/reconstruction/)
 - [勾配制限：minmod、Superbee、MC、van Leer、van Albada](https://hrkoyama.github.io/numerical-methods-atlas/ja/read/limiters/)

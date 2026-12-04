@@ -351,7 +351,7 @@
     "code/validated-examples/2026-11-25/quantum-small/cases.json": "4db1de209977cdc525037ebb1221db185dae82c042f241e2b7277569b10674a4",
     "code/validated-examples/2026-11-25/quantum-small/results/result.json": "750fa3e7f3fe79a96aaacd46039bf00f18b7623d7c4b09035b3c850bfd5d2c20",
     "code/validated-examples/2026-11-25/quantum-small/atlas-quantum-small-2026-11-25.zip": "b332d168c00bd46862a4b5a98e42054e1749e0b734318e96af0049ab9d255cfc",
-    "catalog/atlas-methods.json": "2a0b762a0e7a2b3f4c217d21595c1208c04bdaa8b49085078756252750003c38",
+    "catalog/atlas-methods.json": "f3ce4cfd4f2272686bfc68a8108c4ef7a01f3c74997bf961ae47a9d5ce8803f3",
     "scripts/atlas_md_scope.py": "b76c73e6baade491644fd2bad79bc6e81b947bca2941eda36c4431fc96608423"
   },
   "measurements": {

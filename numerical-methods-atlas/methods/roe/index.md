@@ -10,8 +10,8 @@ See the chapter and implementation for equations, boundaries and checked scope. 
 
 Other names: Roe法, Roeスキーム, Roe solver, Roe method, Roeリーマンソルバー, ロー法
 
-- Reading (ja): https://hrkoyama.github.io/numerical-methods-atlas/ja/read/benchmarks/
-- Reading (en): https://hrkoyama.github.io/numerical-methods-atlas/en/read/benchmarks/
+- Reading (ja): https://hrkoyama.github.io/numerical-methods-atlas/ja/read/riemann-fluxes/#roe
+- Reading (en): https://hrkoyama.github.io/numerical-methods-atlas/en/read/riemann-fluxes/#roe
 
 - Code: https://hrkoyama.github.io/code/numerical-methods-atlas/2026-11-21/numart/solvers.py
 - Code: https://hrkoyama.github.io/code/numerical-methods-atlas/2026-11-21/numart/riemann.py
@@ -110,7 +110,7 @@ Edition and terms: https://hrkoyama.github.io/numerical-methods-atlas/code-and-d
 
 資料ごとの役割と適用条件・照合方法を確認してください。
 
-- 解説: [手法の解説・条件](https://hrkoyama.github.io/numerical-methods-atlas/ja/read/benchmarks/)
+- 解説: [手法の解説・条件](https://hrkoyama.github.io/numerical-methods-atlas/ja/read/riemann-fluxes/#roe)
 
 
 #### コード・検証 (`method-execution-ja`)
@@ -227,7 +227,7 @@ Analytic field for the same translating isentropic-vortex family. Pressure and v
 
 Check each resource’s role, applicable conditions and comparison procedure.
 
-- Explanation: [Method explanation and conditions](https://hrkoyama.github.io/numerical-methods-atlas/en/read/benchmarks/)
+- Explanation: [Method explanation and conditions](https://hrkoyama.github.io/numerical-methods-atlas/en/read/riemann-fluxes/#roe)
 
 
 #### Code and validation (`method-execution-en`)

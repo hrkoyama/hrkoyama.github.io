@@ -10,8 +10,8 @@ See the chapter and implementation for equations, boundaries and checked scope. 
 
 Other names: HLLE法, HLLE流束, Einfeldt, Einfeldt波速, HLLE solver, アインフェルト波速
 
-- Reading (ja): https://hrkoyama.github.io/numerical-methods-atlas/ja/read/benchmarks/
-- Reading (en): https://hrkoyama.github.io/numerical-methods-atlas/en/read/benchmarks/
+- Reading (ja): https://hrkoyama.github.io/numerical-methods-atlas/ja/read/riemann-fluxes/#hlle
+- Reading (en): https://hrkoyama.github.io/numerical-methods-atlas/en/read/riemann-fluxes/#hlle
 
 - Code: https://hrkoyama.github.io/code/numerical-methods-atlas/2026-11-21/numart/solvers.py
 - Code: https://hrkoyama.github.io/code/numerical-methods-atlas/2026-11-21/numart/riemann.py
@@ -143,7 +143,7 @@ Edition and terms: https://hrkoyama.github.io/numerical-methods-atlas/code-and-d
 
 資料ごとの役割と適用条件・照合方法を確認してください。
 
-- 解説: [手法の解説・条件](https://hrkoyama.github.io/numerical-methods-atlas/ja/read/benchmarks/)
+- 解説: [手法の解説・条件](https://hrkoyama.github.io/numerical-methods-atlas/ja/read/riemann-fluxes/#hlle)
 
 
 #### コード・検証 (`method-execution-ja`)
@@ -293,7 +293,7 @@ Periodic[-1,1]x[-.5,.5],rho=p1,Az=.001max(.3-r,0),T1,(Nx,Ny)=(16,8),(32,16),(64,
 
 Check each resource’s role, applicable conditions and comparison procedure.
 
-- Explanation: [Method explanation and conditions](https://hrkoyama.github.io/numerical-methods-atlas/en/read/benchmarks/)
+- Explanation: [Method explanation and conditions](https://hrkoyama.github.io/numerical-methods-atlas/en/read/riemann-fluxes/#hlle)
 
 
 #### Code and validation (`method-execution-en`)

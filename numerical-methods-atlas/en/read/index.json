@@ -4,8 +4,8 @@
   "title": "Complete chapter index",
   "description": "Look up every chapter of theory, derivations and worked examples, plus learning resources, by field. The learning guide suggests an order of study.",
   "source": "/catalog/atlas-reading-index.json",
-  "source_sha256": "1673dd896b8617217dc6f478fd8305cfcd62abb45ce3dfbd6d95aca4a8cfce0b",
-  "chapter_count": 157,
+  "source_sha256": "7f7b2b7733d14ab888fdc669cfdc4d88cfb2bb29ebc77c633fa3440466a0e41e",
+  "chapter_count": 159,
   "groups": [
     {
       "id": "foundations-time",
@@ -175,6 +175,18 @@
       "title": "Elliptic problems, linear algebra and approximation",
       "description": "Go from boundary-value problems and sparse solvers to eigenvalues, basis functions, interpolation and quadrature.",
       "chapters": [
+        {
+          "id": "fourier-spectral",
+          "title": "Fourier methods: DFT, spectral differentiation and linear evolution",
+          "url": "/numerical-methods-atlas/en/read/fourier-spectral/",
+          "kind": "chapter",
+          "language": "en",
+          "available_languages": [
+            "ja",
+            "en"
+          ],
+          "search_text": "fourier-spectral Fourier法：DFT・スペクトル微分・線形時間発展 Fourier methods: DFT, spectral differentiation and linear evolution 楕円型問題・線形代数・近似 Elliptic problems, linear algebra and approximation"
+        },
         {
           "id": "elliptic",
           "title": "Diffusion, elliptic equations, boundary conditions, and iteration",
@@ -537,6 +549,18 @@
       "title": "Fluids, shocks and steady solvers",
       "description": "Read about reconstruction, limiting and shock robustness, followed by low-Mach conditions and steady iterations.",
       "chapters": [
+        {
+          "id": "riemann-fluxes",
+          "title": "Godunov, HLL, HLLE, HLLC and Roe: numerical fluxes from conservation",
+          "url": "/numerical-methods-atlas/en/read/riemann-fluxes/",
+          "kind": "chapter",
+          "language": "en",
+          "available_languages": [
+            "ja",
+            "en"
+          ],
+          "search_text": "riemann-fluxes Godunov・HLL・HLLE・HLLC・Roe：保存則から数値流束を作る Godunov, HLL, HLLE, HLLC and Roe: numerical fluxes from conservation 流体・衝撃波・定常解法 Fluids, shocks and steady solvers"
+        },
         {
           "id": "dg-muscl-weno",
           "title": "DG, MUSCL and WENO from one conservation law: unknowns, traces and updates",

@@ -16,8 +16,8 @@
   "status": "educational-example",
   "origin": "existing-coverage-catalog",
   "reading": {
-    "ja": "https://hrkoyama.github.io/numerical-methods-atlas/ja/read/benchmarks/",
-    "en": "https://hrkoyama.github.io/numerical-methods-atlas/en/read/benchmarks/"
+    "ja": "https://hrkoyama.github.io/numerical-methods-atlas/ja/read/fourier-spectral/#fourier-differentiation",
+    "en": "https://hrkoyama.github.io/numerical-methods-atlas/en/read/fourier-spectral/#fourier-differentiation"
   },
   "code_modules": [
     "solvers",

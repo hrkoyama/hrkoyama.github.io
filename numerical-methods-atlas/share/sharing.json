@@ -137,7 +137,7 @@
     "biological_entries": 22,
     "gallery_cases": 9,
     "gallery_equations": 7,
-    "reading_chapters": 157,
+    "reading_chapters": 159,
     "test_problems": 174,
     "saved_test_problems": 174,
     "code_test_problems": 0,
@@ -149,8 +149,8 @@
   },
   "sources": {
     "catalog/atlas-sharing.json": "02a601049a95a056a831609a70f09e143b1c5d921697bb925bb71b0a70821fb9",
-    "catalog/atlas-methods.json": "2a0b762a0e7a2b3f4c217d21595c1208c04bdaa8b49085078756252750003c38",
-    "numerical-methods-atlas/coverage.json": "4955d8b996b51a1667bec7b141d7e6de5ad1bf61ac145855d5478ffe97c5a116",
+    "catalog/atlas-methods.json": "f3ce4cfd4f2272686bfc68a8108c4ef7a01f3c74997bf961ae47a9d5ce8803f3",
+    "numerical-methods-atlas/coverage.json": "b44da7f2f13a55b8c2162db35f2df97d6c297d2eaade864b988da8952442a3c3",
     "catalog/atlas-execution-examples.json": "b67c3635f42660eaa208073af8addf82777b26337e1b7f2792987f4116fb37c2",
     "catalog/atlas-execution-discovery.json": "59d15442970b7141e411d7d9095476afcb49f7407489f8d1fc727cd965f37f2f"
   },
