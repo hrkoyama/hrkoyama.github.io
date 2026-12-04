@@ -51,6 +51,7 @@
         "en": "Go from boundary-value problems and sparse solvers to eigenvalues, basis functions, interpolation and quadrature."
       },
       "chapters": [
+        "fourier-spectral",
         "elliptic",
         "hyperbolic-diffusion",
         "sparse-nonlinear",
@@ -106,6 +107,7 @@
         "en": "Read about reconstruction, limiting and shock robustness, followed by low-Mach conditions and steady iterations."
       },
       "chapters": [
+        "riemann-fluxes",
         "dg-muscl-weno",
         "reconstruction",
         "limiters",

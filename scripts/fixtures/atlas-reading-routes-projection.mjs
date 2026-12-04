@@ -2,6 +2,7 @@
 import {readFileSync} from 'node:fs';
 import {createHash} from 'node:crypto';
 import assert from 'node:assert/strict';
+import {projectFluxFourierCatalog,projectFluxFourierMethod} from './atlas-flux-fourier-projection.mjs';
 const sha = bytes => createHash('sha256').update(bytes).digest('hex');
 const bytes = readFileSync(new URL('./atlas-reading-routes-2026-12-04.json', import.meta.url));
 assert.equal(sha(bytes), 'aef3a54fbeebfaf5894f0841f20a35510bd41c76617254cd5368cb2cd580275b');
@@ -16,6 +17,7 @@ const hash = value => sha(JSON.stringify(value));
 const local = path => String(path).replace(/^https:\/\/hrkoyama\.github\.io\//, '').replace(/^\//, '');
 
 export function projectReadingMethod(row) {
+  row=projectFluxFourierMethod(row);
   const change = frozen.methods[row?.id];
   if (!change) return structuredClone(row);
   const actual = hash(row);
@@ -28,6 +30,7 @@ export function projectReadingMethod(row) {
 }
 
 export function projectReadingCatalog(path, value) {
+  value=projectFluxFourierCatalog(path,value);
   if (local(path) === contents.path) {
     const raw = Buffer.from(JSON.stringify(value,null,2)+'\n');
     if (sha(raw) === contents.before_sha256) return structuredClone(value);

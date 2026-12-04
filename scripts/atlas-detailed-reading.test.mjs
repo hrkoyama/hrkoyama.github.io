@@ -46,10 +46,10 @@ except ValueError:pass
 else:raise AssertionError('Missing original lead must fail rather than inventing prose')
 print(json.dumps({'checked_editions':checked,'original_bytes_reconstructed':True}))
 `],{cwd:root,encoding:'utf8'});
- assert.deepEqual(JSON.parse(result),{checked_editions:72,original_bytes_reconstructed:true});
+ assert.deepEqual(JSON.parse(result),{checked_editions:76,original_bytes_reconstructed:true});
 });
 test('all 23 formerly unlinked methods have substantive bilingual reading while implementation states remain honest',()=>{
- assert.equal(source.chapters.length,36);
+ assert.equal(source.chapters.length,38);
  assert.deepEqual(source.chapters.find(c=>c.id==='wall-heating').methods,['rusanov','heun','muscl','minmod']);
  assert.deepEqual(source.chapters.find(c=>c.id==='variable-eddington').methods,['variable-eddington-factor','variable-eddington-tensor']);
  assert.equal(methods.length,methodCount);assert.equal(methods.filter(m=>m.status==='planned').length,methodStatusCounts.planned);assert.equal(methods.filter(m=>m.status==='educational-example').length,methodStatusCounts['educational-example']);assert.equal(methods.filter(m=>m.status==='reading-only').length,methodStatusCounts['reading-only']);
