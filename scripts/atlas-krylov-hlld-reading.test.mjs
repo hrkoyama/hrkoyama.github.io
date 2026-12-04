@@ -43,10 +43,16 @@ test('the exact four-method inverse composes with every previous immutable readi
 });
 test('generated method search routes reach rendered defining equations for all four methods',()=>{
  const methods=read('numerical-methods-atlas/methods/index.json').methods;
+ const source=read('catalog/atlas-detailed-reading.json');
  for(const id of ['cg','gmres','bicgstab','hlld'])for(const lang of ['ja','en']){
   const chapter=chapterFor(id),expected=`https://hrkoyama.github.io/numerical-methods-atlas/${lang}/read/${chapter}/#${id}`;
   assert.equal(methods.find(m=>m.id===id).reading[lang],expected);
   const html=readFileSync(new URL(`numerical-methods-atlas/${lang}/read/${chapter}/index.html`,root),'utf8');
   const section=html.split(`<h2 id="${id}">`)[1]?.split('<h2')[0];assert.ok(section?.includes('katex-mathml'));assert.ok(!html.includes('katex-error'));
+  const markdown=readFileSync(new URL(`numerical-methods-atlas/${lang}/read/${chapter}/index.md`,root),'utf8');
+  const formulas=[...source.chapters.find(c=>c.id===chapter).html[lang].matchAll(/math-placeholder id="([^"]+)"/g)].map(m=>source.formulas[m[1]]);
+  const blocks=[...markdown.matchAll(/^\$\$\n([\s\S]*?)\n\$\$$/gm)].map(m=>m[1]);
+  assert.equal(blocks.length,formulas.length,`${lang}/${chapter}: every Markdown formula remains complete`);
+  assert.deepEqual(blocks,formulas,`${lang}/${chapter}: Markdown preserves the exact defining equations`);
  }
 });

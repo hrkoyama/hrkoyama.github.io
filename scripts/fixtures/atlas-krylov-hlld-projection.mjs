@@ -4,7 +4,7 @@ import {createHash} from 'node:crypto';
 import assert from 'node:assert/strict';
 const sha=v=>createHash('sha256').update(v).digest('hex');
 const raw=readFileSync(new URL('./atlas-krylov-hlld-reading-2026-12-05.json',import.meta.url));
-assert.equal(sha(raw),'90e62fc778ab4b8b8e8837d88ed9af52b44f1361ff71122d0270da0c12ebc43e');
+assert.equal(sha(raw),'66b7f35d915224cf6e8373179c777dd522eea2ac28425ff68d0e2bb4ea4570fe');
 const fixture=JSON.parse(raw),hash=v=>sha(JSON.stringify(v)),bytesHash=v=>sha(JSON.stringify(v,null,2)+'\n');
 const local=p=>String(p).replace(/^https:\/\/hrkoyama\.github\.io\//,'').replace(/^\//,'');
 export function projectKrylovHlldMethod(row){

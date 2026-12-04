@@ -251,7 +251,7 @@
     "hd-state": "\\begin{gathered}U=(\\rho,\\rho u,\\rho v,\\rho w,E,B_n,B_y,B_z)^T,\\quad\\boldsymbol v=(u,v,w),\\quad\\boldsymbol B=(B_n,B_y,B_z),\\\\E=\\frac{p}{\\gamma-1}+\\tfrac12\\rho|\\boldsymbol v|^2+\\tfrac12|\\boldsymbol B|^2,\\qquad p_T=p+\\tfrac12|\\boldsymbol B|^2.\\end{gathered}",
     "hd-physical-flux": "F(U)=\\begin{pmatrix}\\rho u\\\\\\rho u^2+p_T-B_n^2\\\\\\rho uv-B_nB_y\\\\\\rho uw-B_nB_z\\\\(E+p_T)u-B_n(\\boldsymbol v\\cdot\\boldsymbol B)\\\\0\\\\uB_y-vB_n\\\\uB_z-wB_n\\end{pmatrix}.",
     "hd-speeds": "\\begin{gathered}a^2=\\gamma p/\\rho,\\quad b^2=|\\boldsymbol B|^2/\\rho,\\quad b_n^2=B_n^2/\\rho,\\\\c_{f,s}^{\\,2}=\\tfrac12\\left[a^2+b^2\\pm\\sqrt{(a^2+b^2)^2-4a^2b_n^2}\\right],\\quad c_a=|B_n|/\\sqrt\\rho,\\\\\\lambda=(u-c_f,u-c_a,u-c_s,u,u+c_s,u+c_a,u+c_f).\\end{gathered}",
-    "hd-fan": "\\begin{gathered}S_L<S_L^*<S_M<S_R^*<S_R,\\\\U_L\\ \\big|_{S_L}\\ U_L^*\\ \\big|_{S_L^*}\\ U_L^{**}\\ \\big|_{S_M}\\ U_R^{**}\\ \\big|_{S_R^*}\\ U_R^*\\ \\big|_{S_R}\\ U_R,\\\\u_K^*=u_K^{**}=S_M,\\quad p_{T,K}^*=p_{T,K}^{**}=p_T^*,\\quad K=L,R.\\end{gathered}",
+    "hd-fan": "\\begin{gathered}S_L\\lt S_L^*\\lt S_M\\lt S_R^*\\lt S_R,\\\\U_L\\ \\big|_{S_L}\\ U_L^*\\ \\big|_{S_L^*}\\ U_L^{**}\\ \\big|_{S_M}\\ U_R^{**}\\ \\big|_{S_R^*}\\ U_R^*\\ \\big|_{S_R}\\ U_R,\\\\u_K^*=u_K^{**}=S_M,\\quad p_{T,K}^*=p_{T,K}^{**}=p_T^*,\\quad K=L,R.\\end{gathered}",
     "hd-jump": "S\\,(U^{\\rm right}-U^{\\rm left})=F^{\\rm right}-F^{\\rm left}.",
     "hd-contact": "\\begin{gathered}S_L=\\min(u_L-c_{f,L},u_R-c_{f,R}),\\quad S_R=\\max(u_L+c_{f,L},u_R+c_{f,R}),\\\\d_K=S_K-u_K,\\qquad S_M=\\frac{\\rho_Rd_Ru_R-\\rho_Ld_Lu_L+p_{T,L}-p_{T,R}}{\\rho_Rd_R-\\rho_Ld_L}.\\end{gathered}",
     "hd-pressure-density": "p_T^*=p_{T,K}+\\rho_Kd_K(S_M-u_K),\\qquad\\rho_K^*=\\rho_K\\frac{d_K}{S_K-S_M}.",
@@ -264,8 +264,8 @@
     "hd-double-energy": "\\begin{gathered}E_L^{**}=E_L^*-\\sigma q_L(\\boldsymbol v_L^*\\cdot\\boldsymbol B_L^*-\\boldsymbol v^{**}\\cdot\\boldsymbol B^{**}),\\\\E_R^{**}=E_R^*+\\sigma q_R(\\boldsymbol v_R^*\\cdot\\boldsymbol B_R^*-\\boldsymbol v^{**}\\cdot\\boldsymbol B^{**}).\\end{gathered}",
     "hd-star-states": "U_K^*=(\\rho_K^*,\\rho_K^*S_M,\\rho_K^*\\boldsymbol v_{t,K}^*,E_K^*,B_n,\\boldsymbol B_{t,K}^*)^T,\\quad U_K^{**}=(\\rho_K^*,\\rho_K^*S_M,\\rho_K^*\\boldsymbol v_t^{**},E_K^{**},B_n,\\boldsymbol B_t^{**})^T.",
     "hd-flux-build": "F_K^*=F_K+S_K(U_K^*-U_K),\\qquad F_K^{**}=F_K^*+S_K^*(U_K^{**}-U_K^*).",
-    "hd-flux-select": "\\widehat F_{\\rm HLLD}=\\begin{cases}F_L,&0\\le S_L,\\\\F_L^*,&S_L<0\\le S_L^*,\\\\F_L^{**},&S_L^*<0\\le S_M,\\\\F_R^{**},&S_M<0<S_R^*,\\\\F_R^*,&S_R^*\\le0<S_R,\\\\F_R,&S_R\\le0.\\end{cases}",
-    "hd-degenerate": "|D_K|<10^{-10}\\max(|p_T^*|,10^{-30}),\\qquad B_n^2<10^{-20}\\max(|p_T^*|,10^{-30}).",
+    "hd-flux-select": "\\widehat F_{\\rm HLLD}=\\begin{cases}F_L,&0\\le S_L,\\\\F_L^*,&S_L\\lt 0\\le S_L^*,\\\\F_L^{**},&S_L^*\\lt 0\\le S_M,\\\\F_R^{**},&S_M\\lt 0\\lt S_R^*,\\\\F_R^*,&S_R^*\\le0\\lt S_R,\\\\F_R,&S_R\\le0.\\end{cases}",
+    "hd-degenerate": "|D_K|\\lt 10^{-10}\\max(|p_T^*|,10^{-30}),\\qquad B_n^2\\lt 10^{-20}\\max(|p_T^*|,10^{-30}).",
     "hd-internal": "\\mathcal E(U)=E-\\frac{|\\rho\\boldsymbol v|^2}{2\\rho}-\\tfrac12|\\boldsymbol B|^2,\\qquad \\rho>0,\\quad\\mathcal E(U)>0."
   },
   "chapters": [
