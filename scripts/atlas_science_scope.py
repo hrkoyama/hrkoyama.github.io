@@ -324,7 +324,9 @@ def auxiliary_plan(scope, event_name, event, sha, ref, repo, run_id, client, run
             source = event.get("workflow_run", {})
             require(ref == "refs/heads/main" and type(source.get("id")) is int, "invalid-upstream-event")
             run = client.get(f'/actions/runs/{source["id"]}')
-            require(run.get("head_sha") == sha == source.get("head_sha") and
+            require(run.get("id") == source["id"] and type(run.get("run_attempt")) is int
+                    and run["run_attempt"] == source.get("run_attempt") and source.get("head_branch") == "main"
+                    and run.get("head_sha") == sha == source.get("head_sha") and
                     run.get("head_branch") == "main" and run.get("head_repository", {}).get("full_name") == repo
                     and run.get("path") == WORKFLOW_PATH and run.get("status") == "completed"
                     and source.get("head_repository", {}).get("full_name") == repo, "untrusted-upstream-run")

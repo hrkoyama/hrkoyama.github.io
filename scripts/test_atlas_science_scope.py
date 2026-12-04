@@ -273,7 +273,7 @@ class AuxiliaryScopeTests(unittest.TestCase):
         r=self.choose();self.assertEqual(r['mode'],'blocked');self.assertFalse(r['run_full'])
 
     def upstream(self, conclusion='skipped', gate='success'):
-        self.event={'workflow_run':{'id':700,'head_sha':TARGET,'head_repository':{'full_name':REPO}}}
+        self.event={'workflow_run':{'id':700,'run_attempt':2,'head_branch':'main','head_sha':TARGET,'head_repository':{'full_name':REPO}}}
         self.client.responses['/actions/runs/700']={'id':700,'head_sha':TARGET,'head_branch':'main',
             'head_repository':{'full_name':REPO},'path':scope.WORKFLOW_PATH,'status':'completed','run_attempt':2}
         self.client.responses['/actions/runs/700/attempts/2/jobs?per_page=100']={'total_count':2,'jobs':[
@@ -294,6 +294,8 @@ class AuxiliaryScopeTests(unittest.TestCase):
         self.assertEqual(self.upstream('cancelled')['mode'],'blocked')
         self.upstream()
         self.client.responses['/actions/runs/700']['head_repository']={'full_name':'other/repo'}
+        self.assertEqual(self.choose(scope='upstream-atlas',event_name='workflow_run')['mode'],'blocked')
+        self.upstream();self.event['workflow_run']['run_attempt']=1
         self.assertEqual(self.choose(scope='upstream-atlas',event_name='workflow_run')['mode'],'blocked')
 
     def test_manual_auxiliary_execution_remains_full(self):
