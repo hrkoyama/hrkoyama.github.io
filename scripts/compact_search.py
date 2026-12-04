@@ -431,6 +431,26 @@ def pack_term_memberships(rows, term_count):
     }
 
 
+def order_vocabulary(words, rows):
+    """Keep short prefixes together and cluster long tokens by exact channels.
+
+    Long unspaced Japanese passages otherwise separate related substrings by
+    more than gzip's dictionary window. This changes internal term IDs only;
+    every complete token, channel, record and source text remains unchanged.
+    """
+    memberships = [[] for _ in words]
+    channel = 0
+    for row in rows:
+        values = row['search_terms']
+        for indices in (values.values() if isinstance(values, dict) else [values]):
+            for index in indices:
+                memberships[index].append(channel)
+            channel += 1
+    return sorted(words, key=lambda word: (
+        len(word) > 32,
+        tuple(memberships[words[word]]) if len(word) > 32 else (), word))
+
+
 def write_compact(root, source, kind):
     """Project source records without executing or changing any scientific asset."""
     if kind not in ('atlas', 'site'):
@@ -497,10 +517,9 @@ def write_compact(root, source, kind):
         if long:
             row['text_ref'] = detail({'text': text})
         rows.append(row)
-    # Nearby terms share UTF-8 prefixes; ascending per-record IDs have small
-    # deltas. This is a lossless set of normalized whitespace tokens, including
-    # Japanese substrings, punctuation and scientific symbols.
-    ordered = sorted(words)
+    # Short terms share prefixes; long terms share exact text-channel locality.
+    # Remap all references before transposing the unchanged token memberships.
+    ordered = order_vocabulary(words, rows)
     positions = {word: index for index, word in enumerate(ordered)}
     remap = {old: positions[word] for word, old in words.items()}
 

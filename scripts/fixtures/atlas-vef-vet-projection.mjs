@@ -1,3 +1,4 @@
+import {projectReadingMethod,projectReadingCatalog} from './atlas-reading-routes-projection.mjs';
 // Dated-test presentation metadata only: exact current extension -> cleanup8c.
 // Current UI/science tests use their unprojected full inventories.
 import {readFileSync} from 'node:fs';
@@ -19,6 +20,7 @@ function typed(v){
 }
 const hash=v=>createHash('sha256').update(typed(v)).digest('hex');
 export function projectMethodBeforeVefVet(row){
+ row=projectReadingMethod(row);
  assert.ok(row&&typeof row.id==='string','method identity');
  const expected=frozen.baseline_method_hashes[row.id]||frozen.new_method_rows[row.id]?.sha256;
  assert.ok(expected,row.id+'/known cleanup or exact VEF/VET method');
@@ -26,6 +28,7 @@ export function projectMethodBeforeVefVet(row){
  return structuredClone(row); // New IDs are explicitly excluded only by dated callers.
 }
 export function projectCatalogBeforeVefVet(path,value){
+ value=projectReadingCatalog(path,value);
  path=String(path).replace(/^https:\/\/hrkoyama\.github\.io\//,'').replace(/^\//,'');
  const record=frozen.catalogs[path];if(!record)return value;
  const actual=hash(value);if(actual===record.before)return structuredClone(value);

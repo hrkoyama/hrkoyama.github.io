@@ -1,0 +1,128 @@
+{
+  "base_commit": "320044750255c8957c910abbb34217d10ff0d89f",
+  "scope": "Only the two-language reading field of these ten methods; all other metadata and historical fixtures remain exact.",
+  "source_before_sha256": "3095535ca89db064b599679b06ca59d7d4bf093677c99af0ebd5a1896e834ec5",
+  "source_after_sha256": "2a0b762a0e7a2b3f4c217d21595c1208c04bdaa8b49085078756252750003c38",
+  "methods": {
+    "muscl": {
+      "before": {
+        "ja": "/numerical-methods-atlas/ja/read/benchmarks/",
+        "en": "/numerical-methods-atlas/en/read/benchmarks/"
+      },
+      "after": {
+        "ja": "/numerical-methods-atlas/ja/read/dg-muscl-weno/#muscl",
+        "en": "/numerical-methods-atlas/en/read/dg-muscl-weno/#muscl"
+      },
+      "before_hash": "dd8ff69660580b7af5fa3c9787b99ed723f6d8337049babda11130bdb8f1a5b2",
+      "after_hash": "31855c3a799b7f1e081d7c82708aba40bb6cc6a8d9e31b104b4da73d20bce188"
+    },
+    "weno-js": {
+      "before": {
+        "ja": "/numerical-methods-atlas/ja/read/benchmarks/",
+        "en": "/numerical-methods-atlas/en/read/benchmarks/"
+      },
+      "after": {
+        "ja": "/numerical-methods-atlas/ja/read/dg-muscl-weno/#weno",
+        "en": "/numerical-methods-atlas/en/read/dg-muscl-weno/#weno"
+      },
+      "before_hash": "95aaa451eb009b95b6ca3387d152125c7ab610a2ccfb0d934af037aeb65f890d",
+      "after_hash": "b6e2335e76617fe11873aeb24283c2f26a5f2d755ef1360797c7f6b56d2ec23c"
+    },
+    "dg": {
+      "before": {
+        "ja": "/numerical-methods-atlas/ja/read/benchmarks/",
+        "en": "/numerical-methods-atlas/en/read/benchmarks/"
+      },
+      "after": {
+        "ja": "/numerical-methods-atlas/ja/read/dg-muscl-weno/#dg",
+        "en": "/numerical-methods-atlas/en/read/dg-muscl-weno/#dg"
+      },
+      "before_hash": "137fc99405ee952ccb2b1e999e459865afa6b61347771147f11e27f710499ec0",
+      "after_hash": "2adcf07323ef7abbd35299c64acc324fbeaa60263de608a3cb120e6170f883f7"
+    },
+    "rusanov": {
+      "before": {
+        "ja": "/numerical-methods-atlas/ja/read/benchmarks/",
+        "en": "/numerical-methods-atlas/en/read/benchmarks/"
+      },
+      "after": {
+        "ja": "/numerical-methods-atlas/ja/read/dg-muscl-weno/#numerical-flux",
+        "en": "/numerical-methods-atlas/en/read/dg-muscl-weno/#numerical-flux"
+      },
+      "before_hash": "e8f63187229aebc8637389e6897440bc7f645e9a0555dcb4d8f561b123f36221",
+      "after_hash": "bee777eb1347720e660718b57b780e6db5bcd488929728422231bec55ae58116"
+    },
+    "weno-z": {
+      "before": {
+        "ja": "/numerical-methods-atlas/ja/read/reconstruction/",
+        "en": "/numerical-methods-atlas/en/read/reconstruction/"
+      },
+      "after": {
+        "ja": "/numerical-methods-atlas/ja/read/dg-muscl-weno/#weno-weights",
+        "en": "/numerical-methods-atlas/en/read/dg-muscl-weno/#weno-weights"
+      },
+      "before_hash": "b9982dc41d37531468b5cf922507f5f3104cf9aa16122fe1e35cf0f6b61a5e96",
+      "after_hash": "6d88b95017a0c8baad45a72d496944763028faf431ef92b7b246f9ac43144288"
+    },
+    "shake": {
+      "before": {
+        "ja": "/numerical-methods-atlas/ja/read/symplectic/",
+        "en": "/numerical-methods-atlas/en/read/symplectic/"
+      },
+      "after": {
+        "ja": "/numerical-methods-atlas/ja/read/validation-geometric-controls/#shake-rattle-pendulum-algorithm",
+        "en": "/numerical-methods-atlas/en/read/validation-geometric-controls/#shake-rattle-pendulum-algorithm"
+      },
+      "before_hash": "27426093b741985f57de7b5221a816a48376c25945979397b805c29532a5b8fd",
+      "after_hash": "ca3b58f057c13412c83ffe98e25f79d6aae5be0100f8cd1d44ecb7c41a5daaa1"
+    },
+    "rattle": {
+      "before": {
+        "ja": "/numerical-methods-atlas/ja/read/symplectic/",
+        "en": "/numerical-methods-atlas/en/read/symplectic/"
+      },
+      "after": {
+        "ja": "/numerical-methods-atlas/ja/read/validation-geometric-controls/#shake-rattle-pendulum-algorithm",
+        "en": "/numerical-methods-atlas/en/read/validation-geometric-controls/#shake-rattle-pendulum-algorithm"
+      },
+      "before_hash": "646a7dfda958a98a1f90dcc9ebfafa8e6e1b59fb6df76450ac39586ffc3a20d8",
+      "after_hash": "39f0099a63bdb45ac7453ca5715d0434d6fa7262560819c43a605bce31cb6766"
+    },
+    "tanh-sinh": {
+      "before": {
+        "ja": "/numerical-methods-atlas/ja/read/quadrature/",
+        "en": "/numerical-methods-atlas/en/read/quadrature/"
+      },
+      "after": {
+        "ja": "/numerical-methods-atlas/ja/read/validation-quadrature-controls/#gk15-double-exponential-algorithm",
+        "en": "/numerical-methods-atlas/en/read/validation-quadrature-controls/#gk15-double-exponential-algorithm"
+      },
+      "before_hash": "75f4c24ca35134a5a03e17e18136d45c7bf0c2531cab991941db4a9d7d758025",
+      "after_hash": "cc8bc7f26af40371d363b1353199f1b4033b1421f7603b12769b550cbf2b333c"
+    },
+    "smolyak-sparse-grid": {
+      "before": {
+        "ja": "/numerical-methods-atlas/ja/read/quadrature/",
+        "en": "/numerical-methods-atlas/en/read/quadrature/"
+      },
+      "after": {
+        "ja": "/numerical-methods-atlas/ja/read/validation-quadrature-controls/#tensor-smolyak-dimensions-algorithm",
+        "en": "/numerical-methods-atlas/en/read/validation-quadrature-controls/#tensor-smolyak-dimensions-algorithm"
+      },
+      "before_hash": "e993d0907f46a301bfccc43996a5c03500b436da4e46aec7052ce0eca6699e05",
+      "after_hash": "51f72f9b279f0c10289a65ce5a64456b750c73fe19c69e9e72723490d693d909"
+    },
+    "pchip": {
+      "before": {
+        "ja": "/numerical-methods-atlas/ja/read/splines/",
+        "en": "/numerical-methods-atlas/en/read/splines/"
+      },
+      "after": {
+        "ja": "/numerical-methods-atlas/ja/read/validation-approximation-controls/#spline-shape-controls-algorithm",
+        "en": "/numerical-methods-atlas/en/read/validation-approximation-controls/#spline-shape-controls-algorithm"
+      },
+      "before_hash": "402a0d58a5a81986213f843d18a25e0fd981ee5438da65f4aea8aee8680e53af",
+      "after_hash": "7974c53ecacdd37fa59fd947495e86c618a897cea4d3812a35a27c1886371818"
+    }
+  }
+}

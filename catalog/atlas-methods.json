@@ -1743,8 +1743,8 @@
       "status": "educational-example",
       "origin": "existing-coverage-catalog",
       "reading": {
-        "ja": "/numerical-methods-atlas/ja/read/benchmarks/",
-        "en": "/numerical-methods-atlas/en/read/benchmarks/"
+        "ja": "/numerical-methods-atlas/ja/read/dg-muscl-weno/#numerical-flux",
+        "en": "/numerical-methods-atlas/en/read/dg-muscl-weno/#numerical-flux"
       },
       "code_modules": [
         "solvers",
@@ -19285,8 +19285,8 @@
       "status": "educational-example",
       "origin": "development-candidate",
       "reading": {
-        "ja": "/numerical-methods-atlas/ja/read/symplectic/",
-        "en": "/numerical-methods-atlas/en/read/symplectic/"
+        "ja": "/numerical-methods-atlas/ja/read/validation-geometric-controls/#shake-rattle-pendulum-algorithm",
+        "en": "/numerical-methods-atlas/en/read/validation-geometric-controls/#shake-rattle-pendulum-algorithm"
       },
       "code_modules": [],
       "test_files": [],
@@ -19396,8 +19396,8 @@
       "status": "educational-example",
       "origin": "development-candidate",
       "reading": {
-        "ja": "/numerical-methods-atlas/ja/read/symplectic/",
-        "en": "/numerical-methods-atlas/en/read/symplectic/"
+        "ja": "/numerical-methods-atlas/ja/read/validation-geometric-controls/#shake-rattle-pendulum-algorithm",
+        "en": "/numerical-methods-atlas/en/read/validation-geometric-controls/#shake-rattle-pendulum-algorithm"
       },
       "code_modules": [],
       "test_files": [],
@@ -19605,8 +19605,8 @@
       "status": "educational-example",
       "origin": "development-candidate",
       "reading": {
-        "ja": "/numerical-methods-atlas/ja/read/quadrature/",
-        "en": "/numerical-methods-atlas/en/read/quadrature/"
+        "ja": "/numerical-methods-atlas/ja/read/validation-quadrature-controls/#gk15-double-exponential-algorithm",
+        "en": "/numerical-methods-atlas/en/read/validation-quadrature-controls/#gk15-double-exponential-algorithm"
       },
       "code_modules": [],
       "test_files": [],
@@ -19704,8 +19704,8 @@
       "status": "educational-example",
       "origin": "development-candidate",
       "reading": {
-        "ja": "/numerical-methods-atlas/ja/read/quadrature/",
-        "en": "/numerical-methods-atlas/en/read/quadrature/"
+        "ja": "/numerical-methods-atlas/ja/read/validation-quadrature-controls/#tensor-smolyak-dimensions-algorithm",
+        "en": "/numerical-methods-atlas/en/read/validation-quadrature-controls/#tensor-smolyak-dimensions-algorithm"
       },
       "code_modules": [],
       "test_files": [],
@@ -19803,8 +19803,8 @@
       "status": "educational-example",
       "origin": "development-candidate",
       "reading": {
-        "ja": "/numerical-methods-atlas/ja/read/splines/",
-        "en": "/numerical-methods-atlas/en/read/splines/"
+        "ja": "/numerical-methods-atlas/ja/read/validation-approximation-controls/#spline-shape-controls-algorithm",
+        "en": "/numerical-methods-atlas/en/read/validation-approximation-controls/#spline-shape-controls-algorithm"
       },
       "code_modules": [],
       "test_files": [],
