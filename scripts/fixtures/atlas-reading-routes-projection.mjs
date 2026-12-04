@@ -9,6 +9,9 @@ const frozen = JSON.parse(bytes);
 const chapterBytes = readFileSync(new URL('./atlas-conservation-chapter-2026-12-04.json', import.meta.url));
 assert.equal(sha(chapterBytes), 'de00267e1b058a57356ba84eaccca5c2d72a89994cd776f6dd2b34d52181e381');
 const chapter = JSON.parse(chapterBytes);
+const contentsBytes = readFileSync(new URL('./atlas-conservation-contents-2026-12-04.json', import.meta.url));
+assert.equal(sha(contentsBytes), '58987f82f98c7960003ad859d9a47a0799558ff4590335c35ab191b704b356d8');
+const contents = JSON.parse(contentsBytes);
 const hash = value => sha(JSON.stringify(value));
 const local = path => String(path).replace(/^https:\/\/hrkoyama\.github\.io\//, '').replace(/^\//, '');
 
@@ -25,6 +28,16 @@ export function projectReadingMethod(row) {
 }
 
 export function projectReadingCatalog(path, value) {
+  if (local(path) === contents.path) {
+    const raw = Buffer.from(JSON.stringify(value,null,2)+'\n');
+    if (sha(raw) === contents.before_sha256) return structuredClone(value);
+    if (!value.groups?.some(row => row.chapters?.includes(contents.chapter))) return value;
+    assert.equal(sha(raw), contents.after_sha256, 'complete exact chapter contents insertion');
+    const copy = structuredClone(value), group = copy.groups.find(row => row.id === contents.group);
+    assert.equal(group.chapters.shift(), contents.chapter);
+    assert.equal(sha(JSON.stringify(copy,null,2)+'\n'), contents.before_sha256);
+    return copy;
+  }
   if (local(path) === chapter.path) {
     const raw = Buffer.from(JSON.stringify(value,null,2)+'\n');
     if (sha(raw) === chapter.before_sha256) return structuredClone(value);
@@ -56,9 +69,9 @@ export function projectReadingCatalog(path, value) {
 }
 
 export function projectReadingSourceBytes(path, raw) {
-  if (![chapter.path,'catalog/atlas-methods.json'].includes(local(path))) return raw;
+  if (![contents.path,chapter.path,'catalog/atlas-methods.json'].includes(local(path))) return raw;
   const copy = projectReadingCatalog(path, JSON.parse(raw));
   const bytes = Buffer.from(JSON.stringify(copy,null,2)+'\n');
-  assert.equal(sha(bytes), local(path) === chapter.path ? chapter.before_sha256 : frozen.source_before_sha256, 'original source bytes remain reproducible');
+  assert.equal(sha(bytes), local(path) === contents.path ? contents.before_sha256 : local(path) === chapter.path ? chapter.before_sha256 : frozen.source_before_sha256, 'original source bytes remain reproducible');
   return bytes;
 }

@@ -72,3 +72,12 @@ test('dated chapter inverse preserves all previous equations and rejects unknown
   const changed = structuredClone(source); changed.formulas['dmw-law'] += ' changed';
   assert.throws(() => projectReadingCatalog(path,changed));
 });
+
+
+test('dated contents inverse permits exactly the new chapter insertion', () => {
+  const path = 'catalog/atlas-reading-index.json', source = json(path);
+  const old = projectReadingCatalog(path,source);
+  assert.equal(old.groups.flatMap(g => g.chapters).includes('dg-muscl-weno'),false);
+  const bad = structuredClone(source); bad.groups[0].title.ja += ' changed';
+  assert.throws(() => projectReadingCatalog(path,bad));
+});

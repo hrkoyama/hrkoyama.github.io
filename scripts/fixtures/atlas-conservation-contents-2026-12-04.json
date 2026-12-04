@@ -1,0 +1,7 @@
+{
+  "path": "catalog/atlas-reading-index.json",
+  "before_sha256": "21d425f19ca530a7fa66c8c5a63d52be1d680bd935c94a914a03496b6ffbd4b3",
+  "after_sha256": "1673dd896b8617217dc6f478fd8305cfcd62abb45ce3dfbd6d95aca4a8cfce0b",
+  "group": "conservation-shocks",
+  "chapter": "dg-muscl-weno"
+}
