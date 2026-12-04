@@ -243,6 +243,90 @@ class ScienceSelectionTests(unittest.TestCase):
                 self.assertIn('run_full='+str(mode=='full').lower(),(root/'output').read_text())
 
 
+class AuxiliaryScopeTests(unittest.TestCase):
+    def setUp(self):
+        self.client=FakeClient();self.snapshot=Snapshot()
+        self.event={'repository':{'full_name':REPO},'ref':'refs/heads/codex/test','before':BASE,'after':TARGET}
+
+    def choose(self, **kwargs):
+        return scope.auxiliary_plan(kwargs.pop('scope','push'),kwargs.pop('event_name','push'),self.event,
+            TARGET,self.event.get('ref','refs/heads/main'),REPO,'10000',self.client,snapshot=self.snapshot,**kwargs)
+
+    def test_push_range_includes_every_commit_and_more_than_300_paths(self):
+        self.snapshot.rows=[change(f'docs/{i}.md')for i in range(801)]
+        self.assertEqual(self.choose()['mode'],'not-required')
+        self.assertEqual(self.snapshot.calls[-1],('changes',BASE,TARGET))
+        for path in ['code/numerical-foundations/inputs.json','code/rkdg2d/tolerance.json','scripts/verify-rkdg-agent-kit-public.py']:
+            self.snapshot.rows.append(change(path))
+            self.assertTrue(self.choose()['run_full'])
+            self.snapshot.rows.pop()
+
+    def test_new_branch_uses_immutable_main_and_invalid_push_blocks(self):
+        self.event['before']='0'*40
+        self.assertEqual(self.choose()['mode'],'not-required')
+        self.assertEqual(self.snapshot.calls[-1],('changes',TARGET,TARGET))
+        self.event['after']=BASE
+        self.assertEqual(self.choose()['mode'],'blocked')
+
+    def test_unavailable_push_diff_blocks_without_science(self):
+        self.snapshot.rows=scope.ScopeError('missing-diff')
+        r=self.choose();self.assertEqual(r['mode'],'blocked');self.assertFalse(r['run_full'])
+
+    def upstream(self, conclusion='skipped', gate='success'):
+        self.event={'workflow_run':{'id':700,'head_sha':TARGET,'head_repository':{'full_name':REPO}}}
+        self.client.responses['/actions/runs/700']={'id':700,'head_sha':TARGET,'head_branch':'main',
+            'head_repository':{'full_name':REPO},'path':scope.WORKFLOW_PATH,'status':'completed','run_attempt':2}
+        self.client.responses['/actions/runs/700/attempts/2/jobs?per_page=100']={'total_count':2,'jobs':[
+            {'name':'classify-changes','run_id':700,'head_sha':TARGET,'conclusion':gate},
+            {'name':'public-supplements','run_id':700,'head_sha':TARGET,'conclusion':conclusion}]}
+        return self.choose(scope='upstream-atlas',event_name='workflow_run')
+
+    def test_public_course_skips_when_atlas_science_skips(self):
+        r=self.upstream();self.assertEqual(r['mode'],'not-required');self.assertFalse(r['run_full'])
+        self.assertFalse(self.snapshot.calls)
+
+    def test_public_course_keeps_full_even_when_required_atlas_science_failed(self):
+        for conclusion in ['success','failure','timed_out']:
+            self.assertTrue(self.upstream(conclusion)['run_full'])
+
+    def test_untrusted_missing_or_failed_upstream_blocks(self):
+        self.assertEqual(self.upstream(gate='failure')['mode'],'blocked')
+        self.assertEqual(self.upstream('cancelled')['mode'],'blocked')
+        self.upstream()
+        self.client.responses['/actions/runs/700']['head_repository']={'full_name':'other/repo'}
+        self.assertEqual(self.choose(scope='upstream-atlas',event_name='workflow_run')['mode'],'blocked')
+
+    def test_manual_auxiliary_execution_remains_full(self):
+        self.assertTrue(self.choose(event_name='workflow_dispatch')['run_full'])
+
+    def test_all_scientific_workflows_only_exempt_independent_selection(self):
+        root=Path(__file__).resolve().parents[1]
+        for path,job in scope.WORKFLOW_JOBS.items():
+            current=(root/path).read_bytes()
+            self.assertEqual(scope.documentation_kind(path),'workflow-selector')
+            self.assertEqual(scope.scientific_workflow(current,path),scope.scientific_workflow(current.replace(b'Decide whether scientific execution is required',b'New selector label'),path))
+            self.assertNotEqual(scope.scientific_workflow(current,path),scope.scientific_workflow(current.replace(b'ubuntu-24.04',b'ubuntu-26.04'),path))
+            self.assertIn(b"needs.classify-changes.outputs.run_full == 'true'",current)
+
+    def test_course_prose_and_pdf_do_not_become_numerical_inputs(self):
+        for path in ['catalog/atlas-foundations-course.en.json','numerical-methods-atlas/learn/numerical-foundations/en/2026-11-24/book.pdf']:
+            self.snapshot.rows=[change(path)]
+            self.assertEqual(self.choose()['mode'],'not-required')
+
+    def test_auxiliary_cli_uses_push_policy(self):
+        spec=importlib.util.spec_from_file_location('aux_scope_cli',Path(__file__).with_name('plan-atlas-depth-ci.py'))
+        cli=importlib.util.module_from_spec(spec);spec.loader.exec_module(cli)
+        with tempfile.TemporaryDirectory()as temporary:
+            root=Path(temporary);(root/'event.json').write_text(json.dumps(self.event))
+            env=dict(GITHUB_EVENT_NAME='push',GITHUB_EVENT_PATH=str(root/'event.json'),GITHUB_SHA=TARGET,
+                     GITHUB_REF=self.event['ref'],GITHUB_REPOSITORY=REPO,GITHUB_RUN_ID='10000',GITHUB_RUN_ATTEMPT='1',GITHUB_TOKEN='private')
+            with mock.patch.dict(os.environ,env,clear=True),mock.patch.object(cli,'Client',return_value=self.client),\
+                 mock.patch.object(scope,'GitSnapshot',return_value=self.snapshot),\
+                 mock.patch.object(sys,'argv',['plan-atlas-depth-ci.py','--scope','push','--output',str(root/'report.json')]),redirect_stdout(io.StringIO()):
+                self.assertEqual(cli.main(),0)
+            self.assertEqual(json.loads((root/'report.json').read_text())['mode'],'not-required')
+
+
 class RealGitSnapshotTests(unittest.TestCase):
     def git(self,root,*args):
         return subprocess.check_output(['git',*args],cwd=root,stderr=subprocess.PIPE).decode().strip()

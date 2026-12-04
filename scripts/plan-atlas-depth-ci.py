@@ -15,6 +15,7 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--output", type=Path, required=True)
     parser.add_argument("--github-output", type=Path, default=os.environ.get("GITHUB_OUTPUT"))
+    parser.add_argument("--scope", choices=("atlas", "push", "upstream-atlas"), default="atlas")
     args = parser.parse_args()
     code = 0
     try:
@@ -22,7 +23,12 @@ def main():
         if event_path.stat().st_size > 8 * 1024 * 1024:
             raise InvalidEvent("event-size-exceeded")
         event = strict_json(event_path.read_bytes())
-        value = plan(os.environ.get("GITHUB_EVENT_NAME", ""), event, os.environ.get("GITHUB_SHA", ""),
+        planner = plan
+        if args.scope != "atlas":
+            from atlas_science_scope import auxiliary_plan
+            def planner(*a, **kw):
+                return auxiliary_plan(args.scope, *a, **kw)
+        value = planner(os.environ.get("GITHUB_EVENT_NAME", ""), event, os.environ.get("GITHUB_SHA", ""),
                      os.environ.get("GITHUB_REF", ""), os.environ.get("GITHUB_REPOSITORY", ""),
                      os.environ.get("GITHUB_RUN_ID", ""), Client(os.environ.get("GITHUB_TOKEN", "")),
                      run_attempt=(int(os.environ["GITHUB_RUN_ATTEMPT"])

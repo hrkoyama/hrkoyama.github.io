@@ -25,11 +25,16 @@ from atlas_presentation_scope import GENERATED_PRESENTATION_PATHS, CACHE_IMPORTS
 MAX_DIFF_BYTES = 32 * 1024 * 1024
 MAX_CHANGED_FILES = 100000
 WORKFLOW_PATH = ".github/workflows/atlas-depth-linux.yml"
+WORKFLOW_JOBS = {WORKFLOW_PATH: "public-supplements",
+    ".github/workflows/foundations-course-public.yml": "public-course",
+    ".github/workflows/foundations-course-candidate.yml": "candidate-course",
+    ".github/workflows/rkdg-agent-kit-linux.yml": "downloaded-kit"}
 DOC_CATALOGS = frozenset("catalog/" + name for name in (
     "atlas-detailed-reading.json", "atlas-reading-index.json", "atlas-methods.json",
     "atlas-home.json", "atlas-purpose.json", "atlas-sharing.json", "atlas-goals.json",
     "atlas-test-problems.json", "atlas-equations.json", "atlas-identities.json",
     "atlas-identity-history.json",
+    "atlas-foundations-course.json", "atlas-foundations-course.en.json", "atlas-foundations-books.json",
 ))
 # These tools/tests transform or check site text and CI selection, and are never
 # imported by the public-only numerical job. Numerical tests inside code/ and
@@ -218,7 +223,7 @@ def active_content(raw, json_document=False, path=None):
 def documentation_kind(path):
     if path.startswith(SCIENCE_PREFIXES) or path.lower().endswith((".zip", ".npz", ".npy", ".csv", ".h5")):
         return None
-    if path == WORKFLOW_PATH:
+    if path in WORKFLOW_JOBS:
         return "workflow-selector"
     if path in SITE_TOOLS:
         return "site-tool"
@@ -226,6 +231,10 @@ def documentation_kind(path):
         return "catalog"
     if path in DOC_PAGES:
         return "html"
+    if re.fullmatch(r"numerical-methods-atlas/learn/numerical-foundations/.+\.(?:pdf|png|svg|jpg|webp)", path):
+        return "course-document"
+    if path in {"scripts/foundations-course/build_book.py", "scripts/foundations-course/build_book_en.py"}:
+        return "site-tool"
     if path.endswith(('.md', '.rst')) or re.fullmatch(r"docs/(?!.*(?:inputs?|tolerances?|acceptance|golden|requirements)[^/]*\.txt$).+\.txt", path):
         return "document"
     if path in GENERATED_DOCS or path in CACHE_IMPORTS or re.fullmatch(
@@ -242,16 +251,102 @@ def documentation_kind(path):
     return None
 
 
-def scientific_workflow(raw):
+def scientific_workflow(raw, path=WORKFLOW_PATH):
     text = raw.decode("utf-8")
-    marker = "\n  public-supplements:"
+    marker = "\n  " + WORKFLOW_JOBS[path] + ":"
     require(text.count(marker) == 1, "unknown-scientific-workflow-layout")
     # Job runtime, pins, wheels, permissions, environment and execution steps
     # must stay exact. Only the independent selector job may change.
     job = text[text.index(marker):].replace(
         "      needs.classify-changes.outputs.run_full != 'false' &&",
         "      needs.classify-changes.outputs.run_full == 'true' &&")
-    return text.split("\njobs:", 1)[0], job
+    if path != WORKFLOW_PATH:
+        job = job.replace("\n    needs: classify-changes", "").replace(
+            "needs.classify-changes.outputs.run_full == 'true' && ", "")
+        if path.endswith("foundations-course-public.yml"):
+            job = job.replace(" && (github.event_name == 'workflow_dispatch' || github.event.workflow_run.conclusion == 'success')", "")
+    header = text.split("\njobs:", 1)[0]
+    if path.endswith("foundations-course-public.yml"):
+        header = header.replace("workflows: [Public site checks]", "workflows: ['Atlas lightweight public Linux verification']")
+    return header, job
+
+
+def compare_scope(snapshot, base, sha):
+    rows = snapshot.changes(base, sha)
+    comparison = {"source": "complete-git-tree-diff", "base": base,
+                  "head": sha, "files": len(rows), "sha256": canonical_digest(rows)}
+    changed = [{**row, "kind": documentation_kind(row["filename"]),
+                "regular": all(row[key] in {"000000", "100644"} for key in ("before_mode", "after_mode"))}
+               for row in rows]
+    if any(not row["kind"] or not row["regular"] for row in changed):
+        return "full", "scientific-or-unclassified-change", comparison, changed
+    for row in changed:
+        path, kind = row["filename"], row["kind"]
+        if kind not in {"catalog", "html", "workflow-selector"}:
+            continue
+        before = b"" if row["status"] == "A" else snapshot.blob(base, path)
+        after = b"" if row["status"] == "D" else snapshot.blob(sha, path)
+        if kind == "workflow-selector":
+            if not before or not after or scientific_workflow(before, path) != scientific_workflow(after, path):
+                return "full", "scientific-workflow-changed", comparison, changed
+        elif active_content(before or b"{}", kind == "catalog", path) != active_content(after or b"{}", kind == "catalog", path):
+            return "full", "executable-document-content-changed", comparison, changed
+    return "not-required", "only-documentation-links-or-site-selection-changes", comparison, changed
+
+
+def auxiliary_plan(scope, event_name, event, sha, ref, repo, run_id, client, run_attempt=1, snapshot=None):
+    """Scope path-triggered jobs and consume the upstream Atlas decision.
+
+    A complete push range covers all commits in a push. A new branch compares
+    against immutable current main. Public course execution follows the trusted
+    Atlas classifier, including when its full scientific job fails; it never
+    mistakes a skipped scientific job for a new full success.
+    """
+    require(type(run_attempt) is int and run_attempt > 0 and repo == REPOSITORY and SHA.fullmatch(sha or "") and
+            (ref == "refs/heads/main" or ref.startswith("refs/heads/codex/")), "unsupported-repository-ref-or-sha")
+    result = {"schema_version": 2, "mode": "blocked", "run_full": False, "target_sha": sha,
+              "event": event_name, "run_attempt": run_attempt, "repository": repo,
+              "numerical_execution_performed_by_planner": False}
+    try:
+        if event_name == "workflow_dispatch":
+            mode, reason = "full", "manual-always-full"
+        elif scope == "push" and event_name == "push":
+            require(event.get("repository", {}).get("full_name") == repo and event.get("after") == sha
+                    and event.get("ref") == ref, "untrusted-push")
+            base = event.get("before", "")
+            require(SHA.fullmatch(base), "missing-push-base")
+            if base == "0" * 40:
+                base = client.get("/git/ref/heads/main").get("object", {}).get("sha", "")
+                require(SHA.fullmatch(base), "missing-new-branch-base")
+            mode, reason, result["comparison"], result["changed_files"] = compare_scope(
+                snapshot or GitSnapshot(Path.cwd(), client), base, sha)
+        elif scope == "upstream-atlas" and event_name == "workflow_run":
+            source = event.get("workflow_run", {})
+            require(ref == "refs/heads/main" and type(source.get("id")) is int, "invalid-upstream-event")
+            run = client.get(f'/actions/runs/{source["id"]}')
+            require(run.get("head_sha") == sha == source.get("head_sha") and
+                    run.get("head_branch") == "main" and run.get("head_repository", {}).get("full_name") == repo
+                    and run.get("path") == WORKFLOW_PATH and run.get("status") == "completed"
+                    and source.get("head_repository", {}).get("full_name") == repo, "untrusted-upstream-run")
+            require(client.get("/git/ref/heads/main").get("object", {}).get("sha") == sha, "target-is-not-current-main")
+            value = client.get(f'/actions/runs/{source["id"]}/attempts/{run["run_attempt"]}/jobs?per_page=100')
+            jobs = value.get("jobs", [])
+            require(value.get("total_count") == len(jobs) < 100, "incomplete-upstream-jobs")
+            gate = [j for j in jobs if j.get("name") == "classify-changes"]
+            science = [j for j in jobs if j.get("name") == "public-supplements"]
+            require(len(gate) == len(science) == 1 and all(j.get("head_sha") == sha and j.get("run_id") == source["id"] for j in gate + science), "upstream-job-identity-mismatch")
+            require(gate[0].get("conclusion") == "success", "upstream-classifier-did-not-succeed")
+            conclusion = science[0].get("conclusion")
+            require(conclusion in {"skipped", "success", "failure", "timed_out"}, "upstream-science-decision-unavailable")
+            mode = "not-required" if conclusion == "skipped" else "full"
+            reason = "upstream-atlas-science-" + conclusion
+            result["upstream"] = {"run_id": source["id"], "run_attempt": run["run_attempt"], "scientific_job": conclusion}
+        else:
+            raise ScopeError("unsupported-event-or-scope")
+        result.update(mode=mode, run_full=mode == "full", reason=reason)
+    except Exception as error:
+        result.update(reason=str(error) if isinstance(error, ScopeError) else "scope-proof-unavailable", error_type=type(error).__name__)
+    return result
 
 
 def plan(event_name, event, sha, ref, repo, run_id, client, run_attempt=1, snapshot=None):
@@ -275,27 +370,9 @@ def plan(event_name, event, sha, ref, repo, run_id, client, run_attempt=1, snaps
         baseline = _baseline(client, run_id, failed_attempts=result["previous_science_failures"])
         result["baseline"] = baseline
         snapshot = snapshot or GitSnapshot(Path.cwd(), client)
-        rows = snapshot.changes(baseline["sha"], sha)
-        result["comparison"] = {"source": "complete-git-tree-diff", "base": baseline["sha"],
-                                "head": sha, "files": len(rows), "sha256": canonical_digest(rows)}
-        for row in rows:
-            kind = documentation_kind(row["filename"])
-            modes = (row["before_mode"], row["after_mode"])
-            regular = all(mode in {"000000", "100644"} for mode in modes)
-            result["changed_files"].append({**row, "kind": kind, "regular": regular})
-        if any(not row["kind"] or not row["regular"] for row in result["changed_files"]):
-            return decision("full", "scientific-or-unclassified-change")
-        for row in result["changed_files"]:
-            path, kind = row["filename"], row["kind"]
-            if kind not in {"catalog", "html", "workflow-selector"}:
-                continue
-            before = b"" if row["status"] == "A" else snapshot.blob(baseline["sha"], path)
-            after = b"" if row["status"] == "D" else snapshot.blob(sha, path)
-            if kind == "workflow-selector":
-                if not before or not after or scientific_workflow(before) != scientific_workflow(after):
-                    return decision("full", "scientific-workflow-changed")
-            elif active_content(before or b"{}", kind == "catalog", path) != active_content(after or b"{}", kind == "catalog", path):
-                return decision("full", "executable-document-content-changed")
+        mode, reason, result["comparison"], result["changed_files"] = compare_scope(snapshot, baseline["sha"], sha)
+        if mode == "full":
+            return decision(mode, reason)
         result["public_site_check"] = _verified_site_check(client, event, sha)
         if client.get("/git/ref/heads/main").get("object", {}).get("sha") != sha:
             raise InvalidEvent("target-is-not-current-main")

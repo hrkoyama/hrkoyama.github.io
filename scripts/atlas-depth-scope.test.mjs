@@ -40,6 +40,22 @@ test('the scope gate is source-only and the full scientific job keeps public-onl
 });
 
 // A small fixture checks manifest generation without rebuilding the atlas.
+test('all automatic scientific workflows require an explicit positive scope decision', () => {
+  for (const [file, job, mode] of [
+    ['foundations-course-public.yml', 'public-course', 'upstream-atlas'],
+    ['foundations-course-candidate.yml', 'candidate-course', 'push'],
+    ['rkdg-agent-kit-linux.yml', 'downloaded-kit', 'push'],
+  ]) {
+    const text = readFileSync(new URL(`../.github/workflows/${file}`, import.meta.url), 'utf8');
+    const [gate, science] = text.split(`\n  ${job}:`);
+    assert.match(gate, /persist-credentials: false/);
+    assert.ok(gate.includes(`--scope ${mode}`));
+    assert.match(science, /needs: classify-changes/);
+    assert.match(science, /needs\.classify-changes\.outputs\.run_full == 'true'/);
+    assert.doesNotMatch(text, /(?:contents|actions|packages|id-token): write|write-all|secrets\./);
+  }
+});
+
 test('active detail references are regenerated from the current compact index', () => {
   execFileSync('python3', ['-B', '-m', 'unittest', 'discover', '-s', 'scripts', '-p', 'test_atlas_detail_references.py', '-v'],
     {cwd: root, encoding: 'utf8', stdio: 'pipe', timeout: 30_000});
