@@ -33,42 +33,6 @@
           "status": "educational-example"
         },
         {
-          "id": "muscl",
-          "name": {
-            "ja": "MUSCL再構成",
-            "en": "MUSCL reconstruction"
-          },
-          "url": {
-            "ja": "https://hrkoyama.github.io/numerical-methods-atlas/methods/muscl/?lang=ja",
-            "en": "https://hrkoyama.github.io/numerical-methods-atlas/methods/muscl/?lang=en"
-          },
-          "status": "educational-example"
-        },
-        {
-          "id": "weno-js",
-          "name": {
-            "ja": "WENO5-JS",
-            "en": "WENO5-JS"
-          },
-          "url": {
-            "ja": "https://hrkoyama.github.io/numerical-methods-atlas/methods/weno-js/?lang=ja",
-            "en": "https://hrkoyama.github.io/numerical-methods-atlas/methods/weno-js/?lang=en"
-          },
-          "status": "educational-example"
-        },
-        {
-          "id": "dg",
-          "name": {
-            "ja": "不連続Galerkin法／Legendre",
-            "en": "Discontinuous Galerkin / Legendre"
-          },
-          "url": {
-            "ja": "https://hrkoyama.github.io/numerical-methods-atlas/methods/dg/?lang=ja",
-            "en": "https://hrkoyama.github.io/numerical-methods-atlas/methods/dg/?lang=en"
-          },
-          "status": "educational-example"
-        },
-        {
           "id": "fourier",
           "name": {
             "ja": "Fourier微分と時間発展",
@@ -77,18 +41,6 @@
           "url": {
             "ja": "https://hrkoyama.github.io/numerical-methods-atlas/methods/fourier/?lang=ja",
             "en": "https://hrkoyama.github.io/numerical-methods-atlas/methods/fourier/?lang=en"
-          },
-          "status": "educational-example"
-        },
-        {
-          "id": "rusanov",
-          "name": {
-            "ja": "Rusanov／局所Lax–Friedrichs流束",
-            "en": "Rusanov / local Lax–Friedrichs flux"
-          },
-          "url": {
-            "ja": "https://hrkoyama.github.io/numerical-methods-atlas/methods/rusanov/?lang=ja",
-            "en": "https://hrkoyama.github.io/numerical-methods-atlas/methods/rusanov/?lang=en"
           },
           "status": "educational-example"
         },
@@ -1081,340 +1033,6 @@
           }
         },
         {
-          "id": "shu-independent",
-          "name": {
-            "ja": "Shu–Osher：独立参照と格子収束",
-            "en": "Shu–Osher: independent reference and mesh refinement"
-          },
-          "url": {
-            "ja": "https://hrkoyama.github.io/numerical-methods-atlas/validation/shu-independent/?lang=ja",
-            "en": "https://hrkoyama.github.io/numerical-methods-atlas/validation/shu-independent/?lang=en"
-          },
-          "availability": "run",
-          "method_ids": [
-            "muscl"
-          ],
-          "note": {
-            "ja": "衝撃波と密度正弦波の相互作用を、同じPython実装の細格子ではなく、別に実行したAthena++の参照と照合します。",
-            "en": "Compare shock–density-wave interaction against separately executed Athena++ reference data rather than a finer grid of the same Python code."
-          }
-        },
-        {
-          "id": "euler-double-rarefaction-positivity",
-          "name": {
-            "ja": "Euler二重膨張波：段階ごとの正値性",
-            "en": "Euler double rarefaction: positivity at every stage"
-          },
-          "url": {
-            "ja": "https://hrkoyama.github.io/numerical-methods-atlas/validation/euler-double-rarefaction-positivity/?lang=ja",
-            "en": "https://hrkoyama.github.io/numerical-methods-atlas/validation/euler-double-rarefaction-positivity/?lang=en"
-          },
-          "availability": "run",
-          "method_ids": [
-            "lax-friedrichs",
-            "muscl",
-            "positive-scaling",
-            "ssprk33"
-          ],
-          "note": {
-            "ja": "既存の強い二重希薄波を128/256/512セルで計算し、平均保存型の正値性スケーリングをMUSCL・大域LF流束・SSPRK(3,3)へ接続します。各前進Euler段と各SSP凸結合の密度・圧力・境界保存収支を記録します。",
-            "en": "Evolve the existing strong double rarefaction on 128/256/512 cells, connecting mean-preserving positivity scaling to MUSCL, global LF fluxes and SSPRK(3,3). Log density, pressure and boundary budgets for every FE substep and SSP convex combination."
-          }
-        },
-        {
-          "id": "low-mach-vortex",
-          "name": {
-            "ja": "低Mach等エントロピー渦：前処理Roe流束の軽量検証",
-            "en": "Low-Mach isentropic vortex: preconditioned Roe flux verification"
-          },
-          "url": {
-            "ja": "https://hrkoyama.github.io/numerical-methods-atlas/validation/low-mach-vortex/?lang=ja",
-            "en": "https://hrkoyama.github.io/numerical-methods-atlas/validation/low-mach-vortex/?lang=en"
-          },
-          "availability": "run",
-          "method_ids": [
-            "roe",
-            "low-mach-preconditioning",
-            "muscl",
-            "ssprk33"
-          ],
-          "note": {
-            "ja": "同じ非線形2次元Euler渦をN=16/32/64、背景Mach数.1/.01でT=.1まで進め、通常RoeとMiczek型の空間流束前処理を比較します。全12計算で、速度・動圧スケールの圧力誤差、保存収支、音響刻み、実段状態を調べます。",
-            "en": "The same nonlinear 2D Euler vortex is evolved to T=0.1 on N=16/32/64 at background Mach 0.1/0.01, comparing ordinary Roe with Miczek spatial flux preconditioning. Twelve fixed runs retain velocity and dynamically scaled pressure errors, conserved budgets, acoustic steps and actual stage states."
-          }
-        },
-        {
-          "id": "postshock-orszag-tang",
-          "name": {
-            "ja": "後期Orszag–Tang：独立参照と圧縮構造",
-            "en": "Late Orszag-Tang: independent reference and compression structure"
-          },
-          "url": {
-            "ja": "https://hrkoyama.github.io/numerical-methods-atlas/validation/postshock-orszag-tang/?lang=ja",
-            "en": "https://hrkoyama.github.io/numerical-methods-atlas/validation/postshock-orszag-tang/?lang=en"
-          },
-          "availability": "run",
-          "method_ids": [
-            "hlld",
-            "muscl",
-            "heun",
-            "ct"
-          ],
-          "note": {
-            "ja": "圧縮性理想MHDのOrszag–TangをT=.2まで進め、相互作用する圧縮・衝撃波構造の密度と圧力を独立有限格子参照で検査します。",
-            "en": "Evolve compressible ideal-MHD Orszag-Tang to T.2 and check density/pressure in interacting compression/shock structure against an independent finite-grid reference."
-          }
-        },
-        {
-          "id": "brio-wu",
-          "name": {
-            "ja": "Brio–Wu：HLLDと保存的に粗視化した数値参照",
-            "en": "Brio–Wu: HLLD and a conservatively restricted numerical reference"
-          },
-          "url": {
-            "ja": "https://hrkoyama.github.io/numerical-methods-atlas/code-and-data/examples/brio-wu/?lang=ja",
-            "en": "https://hrkoyama.github.io/numerical-methods-atlas/code-and-data/examples/brio-wu/?lang=en"
-          },
-          "availability": "run",
-          "method_ids": [
-            "hlld",
-            "muscl"
-          ],
-          "note": {
-            "ja": "γ=2、Bx=0.75の1次元理想MHD衝撃波管をt=0.1まで計算。HLLD＋MC＋SSPRK2の64/128セルを512セルの数値参照と比較し、密度・圧力・縦磁場・保存収支・切替回数を記録する。",
-            "en": "Evolve the one-dimensional γ=2 ideal-MHD shock tube with Bx=0.75 to t=0.1. Compare 64/128-cell HLLD/MC/SSPRK2 with a 512-cell numerical reference, recording density, pressure, longitudinal field, balances and fallback counts."
-          }
-        },
-        {
-          "id": "circular-alfven-refinement",
-          "name": {
-            "ja": "円偏波Alfvén波：全成分の格子収束",
-            "en": "Circular Alfven wave: full-state refinement"
-          },
-          "url": {
-            "ja": "https://hrkoyama.github.io/numerical-methods-atlas/validation/circular-alfven-refinement/?lang=ja",
-            "en": "https://hrkoyama.github.io/numerical-methods-atlas/validation/circular-alfven-refinement/?lang=en"
-          },
-          "availability": "run",
-          "method_ids": [
-            "hlld",
-            "muscl",
-            "heun"
-          ],
-          "note": {
-            "ja": "全8保存変数を進め、非零のBz・vzを含む円偏波を解析セル平均と比較します。",
-            "en": "Evolve all eight conserved variables and compare circular polarization, including nonzero Bz/vz, against analytic cell means."
-          }
-        },
-        {
-          "id": "magnetic-loop-independent",
-          "name": {
-            "ja": "磁場ループ：独立2次元参照と細分化",
-            "en": "Magnetic loop: independent 2D reference and refinement"
-          },
-          "url": {
-            "ja": "https://hrkoyama.github.io/numerical-methods-atlas/validation/magnetic-loop-independent/?lang=ja",
-            "en": "https://hrkoyama.github.io/numerical-methods-atlas/validation/magnetic-loop-independent/?lang=en"
-          },
-          "availability": "run",
-          "method_ids": [
-            "hlld",
-            "muscl",
-            "heun",
-            "ct"
-          ],
-          "note": {
-            "ja": "実際の2次元磁場ループ輸送を、別実装Athena++の空間・時間感度を検査した終端保存場と比較します。",
-            "en": "Compare genuine 2D magnetic-loop transport with final conserved fields from independent Athena++, qualified in space and time."
-          }
-        },
-        {
-          "id": "noh-shock",
-          "name": {
-            "ja": "Noh衝撃波：初期圧力ゼロの平面・円筒・球対称計算",
-            "en": "Noh shocks: zero-pressure planar, cylindrical and spherical flow"
-          },
-          "url": {
-            "ja": "https://hrkoyama.github.io/numerical-methods-atlas/validation/noh-shock/?lang=ja",
-            "en": "https://hrkoyama.github.io/numerical-methods-atlas/validation/noh-shock/?lang=en"
-          },
-          "availability": "run",
-          "method_ids": [
-            "rusanov",
-            "heun",
-            "muscl",
-            "minmod"
-          ],
-          "note": {
-            "ja": "初期圧力ゼロのNoh問題を、独自の小型1D有限体積コードで平面・円筒・球対称に計算します。64/128/256/512格子の全域誤差、原点過熱、衝撃位置、保存収支を測り、球で現れる境界流入の時間積分誤差を解析式と照合します。",
-            "en": "An original small 1D finite-volume code solves zero-pressure Noh flow in planar, cylindrical and spherical symmetry. Grids 64/128/256/512 measure full-domain error, origin heating, shock location and budgets, and compare spherical boundary-inflow time-quadrature error with its analytic identity."
-          }
-        },
-        {
-          "id": "zalesak-rotation",
-          "name": {
-            "ja": "Zalesak型2D回転輸送：保存・有界性・形状誤差",
-            "en": "Zalesak-type 2D rotation: conservation, bounds and shape error"
-          },
-          "url": {
-            "ja": "https://hrkoyama.github.io/numerical-methods-atlas/validation/zalesak-rotation/?lang=ja",
-            "en": "https://hrkoyama.github.io/numerical-methods-atlas/validation/zalesak-rotation/?lang=en"
-          },
-          "availability": "run",
-          "method_ids": [
-            "upwind",
-            "muscl",
-            "minmod",
-            "ssprk33"
-          ],
-          "note": {
-            "ja": "スロット付き円盤を実際の2次元有限体積法で一回転させ、donor-cellとminmod MUSCLを比較します。3格子と、半セルの中心ずらし・45度の初期向きを含む8計算で、保存・各SSP段の有界性・形状誤差とスロットの埋まりを測ります。",
-            "en": "Rotate a slotted disk through one full turn with an actual 2D finite-volume solver, comparing donor-cell and minmod MUSCL. Eight runs combine three grids with half-cell-center and 45-degree-start probes; measure conservation, bounds at every SSP stage, shape error and slot filling."
-          }
-        },
-        {
-          "id": "srhd-collision",
-          "name": {
-            "ja": "SRHDの対称二衝撃波衝突",
-            "en": "SRHD symmetric two-shock collision"
-          },
-          "url": {
-            "ja": "https://hrkoyama.github.io/numerical-methods-atlas/validation/srhd-collision/?lang=ja",
-            "en": "https://hrkoyama.github.io/numerical-methods-atlas/validation/srhd-collision/?lang=en"
-          },
-          "availability": "run",
-          "method_ids": [
-            "hll",
-            "muscl",
-            "minmod",
-            "ssprk33"
-          ],
-          "note": {
-            "ja": "相対論的な対称衝突を、独立なTaub関係から得る厳密な保存量セル平均と比較し、実際の1D時空間場を保存します。",
-            "en": "Compare a relativistic symmetric collision with independent exact Taub-based conserved cell means; save actual1D x–t fields."
-          }
-        },
-        {
-          "id": "srmhd-alfven",
-          "name": {
-            "ja": "SRMHDの有限振幅円偏極Alfvén波",
-            "en": "SRMHD finite-amplitude circularly polarized Alfvén wave"
-          },
-          "url": {
-            "ja": "https://hrkoyama.github.io/numerical-methods-atlas/validation/srmhd-alfven/?lang=ja",
-            "en": "https://hrkoyama.github.io/numerical-methods-atlas/validation/srmhd-alfven/?lang=en"
-          },
-          "availability": "run",
-          "method_ids": [
-            "hll",
-            "muscl",
-            "minmod",
-            "ssprk33"
-          ],
-          "note": {
-            "ja": "完全な磁気応力と誘導を含むSRMHDで非線形有限振幅波を1周期進め、厳密セル平均、位相、振幅と細分化を検査します。",
-            "en": "Evolve a nonlinear finite-amplitude wave for one period with full SRMHD magnetic stress and induction; check exact cell means,phase,amplitude and refinement."
-          }
-        },
-        {
-          "id": "method-muscl",
-          "name": {
-            "ja": "MUSCL再構成：コード・検証",
-            "en": "MUSCL reconstruction — code and checks"
-          },
-          "url": {
-            "ja": "https://hrkoyama.github.io/numerical-methods-atlas/methods/muscl/?lang=ja#method-execution-ja",
-            "en": "https://hrkoyama.github.io/numerical-methods-atlas/methods/muscl/?lang=en#method-execution-en"
-          },
-          "availability": "source",
-          "method_ids": [
-            "muscl"
-          ],
-          "note": {
-            "ja": "手法固有の配布版と関連ソースを案内します。固定入力例は別の項目で区別します。",
-            "en": "Method-specific editions and related sources; fixed-input runs are listed separately."
-          }
-        },
-        {
-          "id": "weno-critical-epsilon",
-          "name": {
-            "ja": "WENO-JS／Z：臨界点とεの固定比較",
-            "en": "WENO-JS/Z: fixed critical-point and epsilon comparison"
-          },
-          "url": {
-            "ja": "https://hrkoyama.github.io/numerical-methods-atlas/validation/weno-critical-epsilon/?lang=ja",
-            "en": "https://hrkoyama.github.io/numerical-methods-atlas/validation/weno-critical-epsilon/?lang=en"
-          },
-          "availability": "run",
-          "method_ids": [
-            "weno-js",
-            "weno-z",
-            "rk4"
-          ],
-          "note": {
-            "ja": "同じセル平均からのWENO5再構成と実際の周期輸送で、JS重みとZ二乗重みを比較します。3種類の臨界性、3種類のε、固定格子と時間刻み半減を分けて保存します。",
-            "en": "Compare WENO5 JS and Z power-two weights from the same cell means, then evolve actual periodic transport. Retain three regularity classes, three epsilon choices, fixed grids and separate halved-time-step diagnostics."
-          }
-        },
-        {
-          "id": "method-weno-js",
-          "name": {
-            "ja": "WENO5-JS：コード・検証",
-            "en": "WENO5-JS — code and checks"
-          },
-          "url": {
-            "ja": "https://hrkoyama.github.io/numerical-methods-atlas/methods/weno-js/?lang=ja#method-execution-ja",
-            "en": "https://hrkoyama.github.io/numerical-methods-atlas/methods/weno-js/?lang=en#method-execution-en"
-          },
-          "availability": "source",
-          "method_ids": [
-            "weno-js"
-          ],
-          "note": {
-            "ja": "手法固有の配布版と関連ソースを案内します。固定入力例は別の項目で区別します。",
-            "en": "Method-specific editions and related sources; fixed-input runs are listed separately."
-          }
-        },
-        {
-          "id": "fr-periodic-advection",
-          "name": {
-            "ja": "FR法の1D周期移流：Radau補正と既存DGの比較",
-            "en": "1D periodic FR advection: Radau correction and published DG comparison"
-          },
-          "url": {
-            "ja": "https://hrkoyama.github.io/numerical-methods-atlas/validation/fr-periodic-advection/?lang=ja",
-            "en": "https://hrkoyama.github.io/numerical-methods-atlas/validation/fr-periodic-advection/?lang=en"
-          },
-          "availability": "run",
-          "method_ids": [
-            "flux-reconstruction",
-            "dg"
-          ],
-          "note": {
-            "ja": "0.4+sin(2πx)をT=.25まで移流。Gauss点・Radau補正のFRと既存のmodal DGをp=1/2、8/16/32セルで実行し、誤差・質量・時間積分誤差を測ります。",
-            "en": "Transport0.4+sin(2pi x) toT=.25. Execute Gauss-node/Radau FR and the existing modal DG for p=1/2 and8/16/32 cells; measure analytic error, mass and time-integration error."
-          }
-        },
-        {
-          "id": "method-dg",
-          "name": {
-            "ja": "不連続Galerkin法／Legendre：コード・検証",
-            "en": "Discontinuous Galerkin / Legendre — code and checks"
-          },
-          "url": {
-            "ja": "https://hrkoyama.github.io/numerical-methods-atlas/methods/dg/?lang=ja#method-execution-ja",
-            "en": "https://hrkoyama.github.io/numerical-methods-atlas/methods/dg/?lang=en#method-execution-en"
-          },
-          "availability": "source",
-          "method_ids": [
-            "dg"
-          ],
-          "note": {
-            "ja": "手法固有の配布版と関連ソースを案内します。固定入力例は別の項目で区別します。",
-            "en": "Method-specific editions and related sources; fixed-input runs are listed separately."
-          }
-        },
-        {
           "id": "method-fourier",
           "name": {
             "ja": "Fourier微分と時間発展：コード・検証",
@@ -1427,129 +1045,6 @@
           "availability": "source",
           "method_ids": [
             "fourier"
-          ],
-          "note": {
-            "ja": "手法固有の配布版と関連ソースを案内します。固定入力例は別の項目で区別します。",
-            "en": "Method-specific editions and related sources; fixed-input runs are listed separately."
-          }
-        },
-        {
-          "id": "noh-cartesian-2d",
-          "name": {
-            "ja": "Noh問題：実際の2次元Cartesian Euler計算",
-            "en": "Noh problem: an actual 2D Cartesian Euler calculation"
-          },
-          "url": {
-            "ja": "https://hrkoyama.github.io/numerical-methods-atlas/validation/noh-cartesian-2d/?lang=ja",
-            "en": "https://hrkoyama.github.io/numerical-methods-atlas/validation/noh-cartesian-2d/?lang=en"
-          },
-          "availability": "run",
-          "method_ids": [
-            "rusanov",
-            "heun"
-          ],
-          "note": {
-            "ja": "正方形の全域で密度・2成分運動量・全エネルギーを更新する、小型の2次元Euler有限体積計算です。32²・64²・128²の3格子で厳密Noh状態からの誤差・保存収支・格子方向の影響を測ります。図は実際の2次元保存配列で、1D半径解の回転表示ではありません。",
-            "en": "A small 2D Euler finite-volume calculation evolves density, both momenta and total energy over the full square. Three grids,32²/64²/128², measure Noh-reference errors, budgets and grid orientation effects. The picture shows the actual evolved 2D array."
-          }
-        },
-        {
-          "id": "sedov-blast",
-          "name": {
-            "ja": "Sedov–Taylor点爆発：球対称の軽量検証",
-            "en": "Sedov–Taylor point blast: lightweight spherical-radial validation"
-          },
-          "url": {
-            "ja": "https://hrkoyama.github.io/numerical-methods-atlas/validation/sedov-blast/?lang=ja",
-            "en": "https://hrkoyama.github.io/numerical-methods-atlas/validation/sedov-blast/?lang=en"
-          },
-          "availability": "run",
-          "method_ids": [
-            "rusanov",
-            "heun"
-          ],
-          "note": {
-            "ja": "球対称Euler方程式を半径方向の有限体積法で解く軽量例です。固定した半径0.03の領域に総エネルギー1を与え、128・256・512セルで点爆発の相似参照からの差と保存収支を測ります。図は1次元球対称データの断面表示で、2次元Cartesian計算ではありません。",
-            "en": "A lightweight spherical-radial Euler finite-volume example deposits unit energy inside fixed radius0.03. Three grids of128/256/512 radial cells measure differences from a point-blast similarity reference and conservation budgets. The picture is a section display of1D spherical data, not a2D Cartesian calculation."
-          }
-        },
-        {
-          "id": "shadow-absorber2d",
-          "name": {
-            "ja": "2D吸収影と保存的M1輸送",
-            "en": "Two-dimensional absorber shadow and M1 transport"
-          },
-          "url": {
-            "ja": "https://hrkoyama.github.io/numerical-methods-atlas/validation/shadow-absorber2d/?lang=ja",
-            "en": "https://hrkoyama.github.io/numerical-methods-atlas/validation/shadow-absorber2d/?lang=en"
-          },
-          "availability": "run",
-          "method_ids": [
-            "radiation-transport",
-            "upwind",
-            "heun",
-            "rusanov"
-          ],
-          "note": {
-            "ja": "実際の円形吸収体の影を、特性線の円弦減衰・角度輸送・M1で比較します。",
-            "en": "Compare the actual evolved circular-absorber shadow with characteristic chord attenuation, signed-angle transport and nonlinear M1."
-          }
-        },
-        {
-          "id": "opposing-beams2d",
-          "name": {
-            "ja": "2D反向beamとM1閉包の情報損失",
-            "en": "Opposing beams and information loss in the M1 closure"
-          },
-          "url": {
-            "ja": "https://hrkoyama.github.io/numerical-methods-atlas/validation/opposing-beams2d/?lang=ja",
-            "en": "https://hrkoyama.github.io/numerical-methods-atlas/validation/opposing-beams2d/?lang=en"
-          },
-          "availability": "run",
-          "method_ids": [
-            "radiation-transport",
-            "upwind",
-            "heun",
-            "rusanov"
-          ],
-          "note": {
-            "ja": "保存した反向packetの実進行からM1の限界を示し、別の閉M1MMSで数値実装を検証します。",
-            "en": "Show the M1 limitation in actual opposing-packet evolution; validate the same closed M1 solver independently with a manufactured solution."
-          }
-        },
-        {
-          "id": "saltzman-ale-piston",
-          "name": {
-            "ja": "Saltzman型の歪み格子ピストン：2次元EulerとALE",
-            "en": "Saltzman-type skew-grid piston: 2D Euler and ALE"
-          },
-          "url": {
-            "ja": "https://hrkoyama.github.io/numerical-methods-atlas/validation/saltzman-ale-piston/?lang=ja",
-            "en": "https://hrkoyama.github.io/numerical-methods-atlas/validation/saltzman-ale-piston/?lang=en"
-          },
-          "availability": "run",
-          "method_ids": [
-            "ale",
-            "rusanov"
-          ],
-          "note": {
-            "ja": "2023年版の歪み格子と有限初期圧力を明示した、所与の格子移動による2次元Eulerピストン計算。",
-            "en": "Tan–Lv–Zhu2023 Example8 e0=1e-4 initialvariant. PrescribedaffineALEmesh, not theirWENO/materialLagrangian/remap scheme. Finitepressure RH cellaverages."
-          }
-        },
-        {
-          "id": "method-rusanov",
-          "name": {
-            "ja": "Rusanov／局所Lax–Friedrichs流束：コード・検証",
-            "en": "Rusanov / local Lax–Friedrichs flux — code and checks"
-          },
-          "url": {
-            "ja": "https://hrkoyama.github.io/numerical-methods-atlas/methods/rusanov/?lang=ja#method-execution-ja",
-            "en": "https://hrkoyama.github.io/numerical-methods-atlas/methods/rusanov/?lang=en#method-execution-en"
-          },
-          "availability": "source",
-          "method_ids": [
-            "rusanov"
           ],
           "note": {
             "ja": "手法固有の配布版と関連ソースを案内します。固定入力例は別の項目で区別します。",
@@ -1617,6 +1112,50 @@
           }
         },
         {
+          "id": "srhd-collision",
+          "name": {
+            "ja": "SRHDの対称二衝撃波衝突",
+            "en": "SRHD symmetric two-shock collision"
+          },
+          "url": {
+            "ja": "https://hrkoyama.github.io/numerical-methods-atlas/validation/srhd-collision/?lang=ja",
+            "en": "https://hrkoyama.github.io/numerical-methods-atlas/validation/srhd-collision/?lang=en"
+          },
+          "availability": "run",
+          "method_ids": [
+            "hll",
+            "muscl",
+            "minmod",
+            "ssprk33"
+          ],
+          "note": {
+            "ja": "相対論的な対称衝突を、独立なTaub関係から得る厳密な保存量セル平均と比較し、実際の1D時空間場を保存します。",
+            "en": "Compare a relativistic symmetric collision with independent exact Taub-based conserved cell means; save actual1D x–t fields."
+          }
+        },
+        {
+          "id": "srmhd-alfven",
+          "name": {
+            "ja": "SRMHDの有限振幅円偏極Alfvén波",
+            "en": "SRMHD finite-amplitude circularly polarized Alfvén wave"
+          },
+          "url": {
+            "ja": "https://hrkoyama.github.io/numerical-methods-atlas/validation/srmhd-alfven/?lang=ja",
+            "en": "https://hrkoyama.github.io/numerical-methods-atlas/validation/srmhd-alfven/?lang=en"
+          },
+          "availability": "run",
+          "method_ids": [
+            "hll",
+            "muscl",
+            "minmod",
+            "ssprk33"
+          ],
+          "note": {
+            "ja": "完全な磁気応力と誘導を含むSRMHDで非線形有限振幅波を1周期進め、厳密セル平均、位相、振幅と細分化を検査します。",
+            "en": "Evolve a nonlinear finite-amplitude wave for one period with full SRMHD magnetic stress and induction; check exact cell means,phase,amplitude and refinement."
+          }
+        },
+        {
           "id": "method-hll",
           "name": {
             "ja": "HLL：コード・検証",
@@ -1652,6 +1191,28 @@
           "note": {
             "ja": "手法固有の配布版と関連ソースを案内します。固定入力例は別の項目で区別します。",
             "en": "Method-specific editions and related sources; fixed-input runs are listed separately."
+          }
+        },
+        {
+          "id": "low-mach-vortex",
+          "name": {
+            "ja": "低Mach等エントロピー渦：前処理Roe流束の軽量検証",
+            "en": "Low-Mach isentropic vortex: preconditioned Roe flux verification"
+          },
+          "url": {
+            "ja": "https://hrkoyama.github.io/numerical-methods-atlas/validation/low-mach-vortex/?lang=ja",
+            "en": "https://hrkoyama.github.io/numerical-methods-atlas/validation/low-mach-vortex/?lang=en"
+          },
+          "availability": "run",
+          "method_ids": [
+            "roe",
+            "low-mach-preconditioning",
+            "muscl",
+            "ssprk33"
+          ],
+          "note": {
+            "ja": "同じ非線形2次元Euler渦をN=16/32/64、背景Mach数.1/.01でT=.1まで進め、通常RoeとMiczek型の空間流束前処理を比較します。全12計算で、速度・動圧スケールの圧力誤差、保存収支、音響刻み、実段状態を調べます。",
+            "en": "The same nonlinear 2D Euler vortex is evolved to T=0.1 on N=16/32/64 at background Mach 0.1/0.01, comparing ordinary Roe with Miczek spatial flux preconditioning. Twelve fixed runs retain velocity and dynamically scaled pressure errors, conserved budgets, acoustic steps and actual stage states."
           }
         },
         {
@@ -1726,6 +1287,28 @@
           "note": {
             "ja": "対応する公開検査と配布版の条件を確認できます。",
             "en": "Inspect the corresponding public checks and distribution conditions."
+          }
+        },
+        {
+          "id": "euler-double-rarefaction-positivity",
+          "name": {
+            "ja": "Euler二重膨張波：段階ごとの正値性",
+            "en": "Euler double rarefaction: positivity at every stage"
+          },
+          "url": {
+            "ja": "https://hrkoyama.github.io/numerical-methods-atlas/validation/euler-double-rarefaction-positivity/?lang=ja",
+            "en": "https://hrkoyama.github.io/numerical-methods-atlas/validation/euler-double-rarefaction-positivity/?lang=en"
+          },
+          "availability": "run",
+          "method_ids": [
+            "lax-friedrichs",
+            "muscl",
+            "positive-scaling",
+            "ssprk33"
+          ],
+          "note": {
+            "ja": "既存の強い二重希薄波を128/256/512セルで計算し、平均保存型の正値性スケーリングをMUSCL・大域LF流束・SSPRK(3,3)へ接続します。各前進Euler段と各SSP凸結合の密度・圧力・境界保存収支を記録します。",
+            "en": "Evolve the existing strong double rarefaction on 128/256/512 cells, connecting mean-preserving positivity scaling to MUSCL, global LF fluxes and SSPRK(3,3). Log density, pressure and boundary budgets for every FE substep and SSP convex combination."
           }
         },
         {
@@ -1835,12 +1418,12 @@
   "source_sha256": {
     "catalog/atlas-chapter-links.json": "25052f683597a0f4ad507eaed60c1e3d076628bdbd6501968998b1cbb7a194fe",
     "catalog/atlas-depth-expansion.json": "95872774fa0a0cca0340226eca5f953996e634fcc7674197892e1eae7537ca96",
-    "catalog/atlas-detailed-reading.json": "4007e15667be0a365768c9e6b178b15c98af79e6129bace990df563114c5b545",
+    "catalog/atlas-detailed-reading.json": "2c8192eaade43f272e7abba93afbeee1a5c710857e3c7e0121cda41e4f137e63",
     "catalog/atlas-equations.json": "ecf174410cb43ef1f584f0c3cb50dd790ecc5a41db7bc0040e63b14ba91716a8",
     "catalog/atlas-execution-discovery.json": "59d15442970b7141e411d7d9095476afcb49f7407489f8d1fc727cd965f37f2f",
     "catalog/atlas-execution-examples.json": "b67c3635f42660eaa208073af8addf82777b26337e1b7f2792987f4116fb37c2",
     "catalog/atlas-goals.json": "c91c79682df6d474d166520060d7890cc8b6384a2626ede9c28085fd39b580c5",
-    "catalog/atlas-methods.json": "3095535ca89db064b599679b06ca59d7d4bf093677c99af0ebd5a1896e834ec5",
+    "catalog/atlas-methods.json": "2a0b762a0e7a2b3f4c217d21595c1208c04bdaa8b49085078756252750003c38",
     "catalog/atlas-problem-links.json": "aa740ae9edb3fa0f5038cfb8be9acc0c7c1b57f8b8f0b5ff11592b993ed02d7c",
     "catalog/atlas-reference-metadata.json": "67e404b2c1aef9aa5f1cccb16a3ce5c7a35335fc7a5195a63c03e77e2bf3064c",
     "catalog/atlas-reference-supplements.json": "4cf39043693c70e4134cea6de19b89b5c371c910ea5d85a90dcd3e1b2fbb4fef",
@@ -2358,13 +1941,13 @@
     "numerical-methods-atlas/assets/reference-solutions.json": "c33118198faa7b35b4f66d7aad6353206f6d90c848f12e0a059874b91f897edc",
     "numerical-methods-atlas/code-and-data/examples.json": "3fd85a15483d2a8abcd06fc9523da0f4cc7e45d4a835f06355ac424fd5af8cb7",
     "numerical-methods-atlas/code-and-data/verification/2026-11-22-forces.json": "f8fb4b768093f44190180933ec248b6d44a263671431803fddc76ecc7b83a30b",
-    "numerical-methods-atlas/equations/index.json": "b32e5cec8db943f05daea3f5b6be9aa064b50e756c4bf7d3c56e9f48fa6ec9ca",
+    "numerical-methods-atlas/equations/index.json": "3501789f04a7b3e8f681329ba64aa64960d0c294fd5c158bee5afc61067e4c66",
     "numerical-methods-atlas/gallery/preview-manifest.json": "6909b78d8e82a326d7e415d89c1d424be0112b715e55ac751f651117fd9e9e28",
     "numerical-methods-atlas/locales/messages.json": "5afdb797b5d4cd4464220baa7112e0c0a68fbb1e344c35182c58bd9111b91253",
-    "numerical-methods-atlas/methods/index.json": "3ab5df8a7ed8c8c469916698c6c4e8a1fa82384418e3253b69ccc45ca9f14451",
-    "numerical-methods-atlas/problems/index.json": "2a275f9d553750ec40f78f4997e847bbe528c265f02885a214248a20c6cc49b8",
-    "numerical-methods-atlas/solutions/index.json": "50fefb9ac7dedce481cf9ff7b508da4b1efb314da0d6ab42252886e7802471c9",
-    "numerical-methods-atlas/validation/index.json": "8de3dc258ba4b8a90b1fcfef37279f3977b7200f3dd38f5c4b050f0f021bb53d",
+    "numerical-methods-atlas/methods/index.json": "e4a11a659df4fbc2e438af0588d9c32550d91cc59e44ce232c3801cd0cd7bd27",
+    "numerical-methods-atlas/problems/index.json": "8d48dbcc610ac78185591548bd121d832e6a9d9c45e91e06e233861e7a1b46f8",
+    "numerical-methods-atlas/solutions/index.json": "be45d21e3b3e00e6307c82661605327537058c6a7c98e89f5eb9fccce09da723",
+    "numerical-methods-atlas/validation/index.json": "5a6916ee7731d219c7ffed8eec2052989b6d289fceee60b5f5d2ca0fd4742422",
     "scripts/atlas_terminology.py": "3abe65776c82d3f0c3fd01396ad9efb799ebba3515b50fe7844db0f01778779c"
   }
 }

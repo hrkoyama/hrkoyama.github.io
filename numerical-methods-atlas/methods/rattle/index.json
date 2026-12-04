@@ -16,8 +16,8 @@
   "status": "educational-example",
   "origin": "development-candidate",
   "reading": {
-    "ja": "https://hrkoyama.github.io/numerical-methods-atlas/ja/read/symplectic/",
-    "en": "https://hrkoyama.github.io/numerical-methods-atlas/en/read/symplectic/"
+    "ja": "https://hrkoyama.github.io/numerical-methods-atlas/ja/read/validation-geometric-controls/#shake-rattle-pendulum-algorithm",
+    "en": "https://hrkoyama.github.io/numerical-methods-atlas/en/read/validation-geometric-controls/#shake-rattle-pendulum-algorithm"
   },
   "code_modules": [],
   "test_files": [],

@@ -71,6 +71,7 @@
 
 保存則の再構成、勾配制限、衝撃波の頑健性、低Mach数と定常反復の条件を読みます。
 
+- [同じ保存則から比べるDG・MUSCL・WENO：未知数・界面値・更新式](https://hrkoyama.github.io/numerical-methods-atlas/ja/read/dg-muscl-weno/)
 - [Euler再構成：PPM・特性変数・WENO-Z・AUSM](https://hrkoyama.github.io/numerical-methods-atlas/ja/read/reconstruction/)
 - [勾配制限：minmod、Superbee、MC、van Leer、van Albada](https://hrkoyama.github.io/numerical-methods-atlas/ja/read/limiters/)
 - [発展的な勾配制限：TVBと正値性保存](https://hrkoyama.github.io/numerical-methods-atlas/ja/read/advanced-limiters/)

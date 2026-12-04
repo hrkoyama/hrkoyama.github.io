@@ -9,7 +9,6 @@ Resources explicitly registered to the methods, problems and executions of this 
 ## Methods
 
 - [Spline interpolation](<https://hrkoyama.github.io/numerical-methods-atlas/methods/splines/?lang=en>)
-- [PCHIP monotone cubic Hermite interpolation](<https://hrkoyama.github.io/numerical-methods-atlas/methods/pchip/?lang=en>)
 
 ## Equations
 
@@ -30,10 +29,6 @@ No chapter-specific association is registered. Atlas-wide index: [Exact and refe
 
   Compare C2 continuity and shape preservation on three fixed data sets: a monotone plateau, a cubic and a straight line.
 - [Spline interpolation — code and checks](<https://hrkoyama.github.io/numerical-methods-atlas/methods/splines/?lang=en#method-execution-en>)
-  availability: source
-
-  Method-specific editions and related sources; fixed-input runs are listed separately.
-- [PCHIP monotone cubic Hermite interpolation — code and checks](<https://hrkoyama.github.io/numerical-methods-atlas/methods/pchip/?lang=en#method-execution-en>)
   availability: source
 
   Method-specific editions and related sources; fixed-input runs are listed separately.

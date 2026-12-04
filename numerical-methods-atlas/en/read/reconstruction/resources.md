@@ -10,7 +10,6 @@ Resources explicitly registered to the methods, problems and executions of this 
 
 - [Euler characteristic reconstruction](<https://hrkoyama.github.io/numerical-methods-atlas/methods/characteristic-reconstruction/?lang=en>)
 - [FD WENO5-Z](<https://hrkoyama.github.io/numerical-methods-atlas/methods/weno-z/?lang=en>)
-- [FD WENO5-Z](<https://hrkoyama.github.io/numerical-methods-atlas/methods/weno-z/?lang=en>)
 
   Methods from explicitly bound supplementary examples and, where present, the common execution example. No release for a different problem is borrowed.
 - [MUSCL reconstruction](<https://hrkoyama.github.io/numerical-methods-atlas/methods/muscl/?lang=en>)
@@ -43,6 +42,7 @@ Resources explicitly registered to the methods, problems and executions of this 
 - [Monotonized central / MC](<https://hrkoyama.github.io/numerical-methods-atlas/methods/mc/?lang=en>)
 
   Methods used by this problem’s stored comparison data or corresponding public checks, rather than added solely for general applicability.
+- [FD WENO5-Z](<https://hrkoyama.github.io/numerical-methods-atlas/methods/weno-z/?lang=en>)
 
 ## Equations
 
@@ -97,10 +97,6 @@ Resources explicitly registered to the methods, problems and executions of this 
 
 ## Code and validation
 
-- [WENO-JS/Z: fixed critical-point and epsilon comparison](<https://hrkoyama.github.io/numerical-methods-atlas/validation/weno-critical-epsilon/?lang=en>)
-  availability: run
-
-  Compare WENO5 JS and Z power-two weights from the same cell means, then evolve actual periodic transport. Retain three regularity classes, three epsilon choices, fixed grids and separate halved-time-step diagnostics.
 - [Shu–Osher: characteristic WENO-Z and a numerical reference](<https://hrkoyama.github.io/numerical-methods-atlas/code-and-data/examples/shu-osher/?lang=en>)
   availability: run
 
@@ -110,10 +106,6 @@ Resources explicitly registered to the methods, problems and executions of this 
 
   Compare shock–density-wave interaction against separately executed Athena++ reference data rather than a finer grid of the same Python code.
 - [Euler characteristic reconstruction — code and checks](<https://hrkoyama.github.io/numerical-methods-atlas/methods/characteristic-reconstruction/?lang=en#method-execution-en>)
-  availability: source
-
-  Method-specific editions and related sources; fixed-input runs are listed separately.
-- [FD WENO5-Z — code and checks](<https://hrkoyama.github.io/numerical-methods-atlas/methods/weno-z/?lang=en#method-execution-en>)
   availability: source
 
   Method-specific editions and related sources; fixed-input runs are listed separately.

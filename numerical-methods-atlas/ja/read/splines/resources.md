@@ -9,7 +9,6 @@ https://hrkoyama.github.io/numerical-methods-atlas/ja/read/splines/
 ## 手法
 
 - [スプライン補間](<https://hrkoyama.github.io/numerical-methods-atlas/methods/splines/?lang=ja>)
-- [PCHIP単調3次Hermite補間](<https://hrkoyama.github.io/numerical-methods-atlas/methods/pchip/?lang=ja>)
 
 ## 方程式
 
@@ -30,10 +29,6 @@ https://hrkoyama.github.io/numerical-methods-atlas/ja/read/splines/
 
   平坦部を持つ単調データ・3次式・直線の固定3組で、C2連続性と形状保存を比較します。
 - [スプライン補間：コード・検証](<https://hrkoyama.github.io/numerical-methods-atlas/methods/splines/?lang=ja#method-execution-ja>)
-  availability: source
-
-  手法固有の配布版と関連ソースを案内します。固定入力例は別の項目で区別します。
-- [PCHIP単調3次Hermite補間：コード・検証](<https://hrkoyama.github.io/numerical-methods-atlas/methods/pchip/?lang=ja#method-execution-ja>)
   availability: source
 
   手法固有の配布版と関連ソースを案内します。固定入力例は別の項目で区別します。

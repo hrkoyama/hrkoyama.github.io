@@ -120,8 +120,8 @@ References:
   abstract-and-metadata (2026-11-22); Publisher-indexed abstract and bibliographic record; detailed initial-state tables not reviewed.; https://www.sciencedirect.com/science/article/pii/0021999178900232
 
 
-- Reading (ja): https://hrkoyama.github.io/numerical-methods-atlas/ja/read/reconstruction/
-- Reading (en): https://hrkoyama.github.io/numerical-methods-atlas/en/read/reconstruction/
+- Reading (ja): https://hrkoyama.github.io/numerical-methods-atlas/ja/read/dg-muscl-weno/#weno-weights
+- Reading (en): https://hrkoyama.github.io/numerical-methods-atlas/en/read/dg-muscl-weno/#weno-weights
 
 - Code: https://hrkoyama.github.io/code/numerical-methods-atlas/2026-11-21/numart/reconstruction.py
 
@@ -228,7 +228,7 @@ Edition and terms: https://hrkoyama.github.io/numerical-methods-atlas/code-and-d
 
 資料ごとの役割と適用条件・照合方法を確認してください。
 
-- 解説: [手法の解説・条件](https://hrkoyama.github.io/numerical-methods-atlas/ja/read/reconstruction/)
+- 解説: [手法の解説・条件](https://hrkoyama.github.io/numerical-methods-atlas/ja/read/dg-muscl-weno/#weno-weights)
 
 
 #### コード・検証 (`method-execution-ja`)
@@ -364,7 +364,7 @@ No corresponding reference-library card is registered. The problem’s reference
 
 Check each resource’s role, applicable conditions and comparison procedure.
 
-- Explanation: [Method explanation and conditions](https://hrkoyama.github.io/numerical-methods-atlas/en/read/reconstruction/)
+- Explanation: [Method explanation and conditions](https://hrkoyama.github.io/numerical-methods-atlas/en/read/dg-muscl-weno/#weno-weights)
 
 
 #### Code and validation (`method-execution-en`)

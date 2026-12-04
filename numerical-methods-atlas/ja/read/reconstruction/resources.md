@@ -10,7 +10,6 @@ https://hrkoyama.github.io/numerical-methods-atlas/ja/read/reconstruction/
 
 - [Eulerの特性変数再構成](<https://hrkoyama.github.io/numerical-methods-atlas/methods/characteristic-reconstruction/?lang=ja>)
 - [有限差分WENO5-Z](<https://hrkoyama.github.io/numerical-methods-atlas/methods/weno-z/?lang=ja>)
-- [有限差分WENO5-Z](<https://hrkoyama.github.io/numerical-methods-atlas/methods/weno-z/?lang=ja>)
 
   この問題に明示的に結び付けられた補助実行例と、存在する場合は共通実行例の手法です。別問題の配布物を借用していません。
 - [MUSCL再構成](<https://hrkoyama.github.io/numerical-methods-atlas/methods/muscl/?lang=ja>)
@@ -43,6 +42,7 @@ https://hrkoyama.github.io/numerical-methods-atlas/ja/read/reconstruction/
 - [単調中心勾配制限／MC](<https://hrkoyama.github.io/numerical-methods-atlas/methods/mc/?lang=ja>)
 
   この問題の保存済み比較データまたは対応する公開検査で使われる手法です。一般的な適用可能性だけでは追加していません。
+- [有限差分WENO5-Z](<https://hrkoyama.github.io/numerical-methods-atlas/methods/weno-z/?lang=ja>)
 
 ## 方程式
 
@@ -97,10 +97,6 @@ https://hrkoyama.github.io/numerical-methods-atlas/ja/read/reconstruction/
 
 ## コード・検証
 
-- [WENO-JS／Z：臨界点とεの固定比較](<https://hrkoyama.github.io/numerical-methods-atlas/validation/weno-critical-epsilon/?lang=ja>)
-  availability: run
-
-  同じセル平均からのWENO5再構成と実際の周期輸送で、JS重みとZ二乗重みを比較します。3種類の臨界性、3種類のε、固定格子と時間刻み半減を分けて保存します。
 - [Shu–Osher：特性WENO-Zと高解像度参照](<https://hrkoyama.github.io/numerical-methods-atlas/code-and-data/examples/shu-osher/?lang=ja>)
   availability: run
 
@@ -110,10 +106,6 @@ https://hrkoyama.github.io/numerical-methods-atlas/ja/read/reconstruction/
 
   衝撃波と密度正弦波の相互作用を、同じPython実装の細格子ではなく、別に実行したAthena++の参照と照合します。
 - [Eulerの特性変数再構成：コード・検証](<https://hrkoyama.github.io/numerical-methods-atlas/methods/characteristic-reconstruction/?lang=ja#method-execution-ja>)
-  availability: source
-
-  手法固有の配布版と関連ソースを案内します。固定入力例は別の項目で区別します。
-- [有限差分WENO5-Z：コード・検証](<https://hrkoyama.github.io/numerical-methods-atlas/methods/weno-z/?lang=ja#method-execution-ja>)
   availability: source
 
   手法固有の配布版と関連ソースを案内します。固定入力例は別の項目で区別します。

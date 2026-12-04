@@ -11,8 +11,6 @@ Resources explicitly registered to the methods, problems and executions of this 
 - [Symplectic Euler](<https://hrkoyama.github.io/numerical-methods-atlas/methods/symplectic-euler/?lang=en>)
 - [Velocity Verlet / particle leapfrog](<https://hrkoyama.github.io/numerical-methods-atlas/methods/verlet/?lang=en>)
 - [Yoshida fourth-order composition](<https://hrkoyama.github.io/numerical-methods-atlas/methods/yoshida4/?lang=en>)
-- [SHAKE constrained integration](<https://hrkoyama.github.io/numerical-methods-atlas/methods/shake/?lang=en>)
-- [RATTLE constrained integration](<https://hrkoyama.github.io/numerical-methods-atlas/methods/rattle/?lang=en>)
 - [Symplectic Euler](<https://hrkoyama.github.io/numerical-methods-atlas/methods/symplectic-euler/?lang=en>)
 
   Methods used by this problem’s stored comparison data or corresponding public checks, rather than added solely for general applicability.
@@ -116,10 +114,6 @@ Resources explicitly registered to the methods, problems and executions of this 
   availability: run
 
   Compare a normalized two-state electronic degree of freedom coupled to a nuclear coordinate, short NVE and one nuclear OU bath.
-- [SHAKE and RATTLE: constraints and momentum ownership](<https://hrkoyama.github.io/numerical-methods-atlas/validation/shake-rattle-pendulum/?lang=en>)
-  availability: run
-
-  Ten fixed pendulum evolutions distinguish position constraints, full-time tangent momentum and interior centered momentum.
 - [Symplectic Euler — code and checks](<https://hrkoyama.github.io/numerical-methods-atlas/methods/symplectic-euler/?lang=en#method-execution-en>)
   availability: source
 
@@ -129,14 +123,6 @@ Resources explicitly registered to the methods, problems and executions of this 
 
   Method-specific editions and related sources; fixed-input runs are listed separately.
 - [Yoshida fourth-order composition — code and checks](<https://hrkoyama.github.io/numerical-methods-atlas/methods/yoshida4/?lang=en#method-execution-en>)
-  availability: source
-
-  Method-specific editions and related sources; fixed-input runs are listed separately.
-- [SHAKE constrained integration — code and checks](<https://hrkoyama.github.io/numerical-methods-atlas/methods/shake/?lang=en#method-execution-en>)
-  availability: source
-
-  Method-specific editions and related sources; fixed-input runs are listed separately.
-- [RATTLE constrained integration — code and checks](<https://hrkoyama.github.io/numerical-methods-atlas/methods/rattle/?lang=en#method-execution-en>)
   availability: source
 
   Method-specific editions and related sources; fixed-input runs are listed separately.

@@ -11,8 +11,6 @@ https://hrkoyama.github.io/numerical-methods-atlas/ja/read/symplectic/
 - [シンプレクティックEuler法](<https://hrkoyama.github.io/numerical-methods-atlas/methods/symplectic-euler/?lang=ja>)
 - [速度Verlet／粒子leapfrog法](<https://hrkoyama.github.io/numerical-methods-atlas/methods/verlet/?lang=ja>)
 - [吉田の4次合成法](<https://hrkoyama.github.io/numerical-methods-atlas/methods/yoshida4/?lang=ja>)
-- [SHAKE拘束積分](<https://hrkoyama.github.io/numerical-methods-atlas/methods/shake/?lang=ja>)
-- [RATTLE拘束積分](<https://hrkoyama.github.io/numerical-methods-atlas/methods/rattle/?lang=ja>)
 - [シンプレクティックEuler法](<https://hrkoyama.github.io/numerical-methods-atlas/methods/symplectic-euler/?lang=ja>)
 
   この問題の保存済み比較データまたは対応する公開検査で使われる手法です。一般的な適用可能性だけでは追加していません。
@@ -116,10 +114,6 @@ https://hrkoyama.github.io/numerical-methods-atlas/ja/read/symplectic/
   availability: run
 
   電子角と核座標を実際に結合した2準位模型を、短いNVEと核熱浴で比較します。
-- [SHAKEとRATTLE：拘束と運動量の違い](<https://hrkoyama.github.io/numerical-methods-atlas/validation/shake-rattle-pendulum/?lang=ja>)
-  availability: run
-
-  単振り子の10固定軌道で、位置拘束、全時刻の接線運動量と内部点の中心化運動量を区別します。
 - [シンプレクティックEuler法：コード・検証](<https://hrkoyama.github.io/numerical-methods-atlas/methods/symplectic-euler/?lang=ja#method-execution-ja>)
   availability: source
 
@@ -129,14 +123,6 @@ https://hrkoyama.github.io/numerical-methods-atlas/ja/read/symplectic/
 
   手法固有の配布版と関連ソースを案内します。固定入力例は別の項目で区別します。
 - [吉田の4次合成法：コード・検証](<https://hrkoyama.github.io/numerical-methods-atlas/methods/yoshida4/?lang=ja#method-execution-ja>)
-  availability: source
-
-  手法固有の配布版と関連ソースを案内します。固定入力例は別の項目で区別します。
-- [SHAKE拘束積分：コード・検証](<https://hrkoyama.github.io/numerical-methods-atlas/methods/shake/?lang=ja#method-execution-ja>)
-  availability: source
-
-  手法固有の配布版と関連ソースを案内します。固定入力例は別の項目で区別します。
-- [RATTLE拘束積分：コード・検証](<https://hrkoyama.github.io/numerical-methods-atlas/methods/rattle/?lang=ja#method-execution-ja>)
   availability: source
 
   手法固有の配布版と関連ソースを案内します。固定入力例は別の項目で区別します。

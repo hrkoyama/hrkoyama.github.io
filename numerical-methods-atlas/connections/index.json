@@ -4172,8 +4172,8 @@
   "verification_receipt": "https://hrkoyama.github.io/numerical-methods-atlas/code-and-data/verification/2026-11-22-forces.json",
   "source_sha256": {
     "catalog/atlas-crossovers.json": "e9d521da62c793a9d2b2cc8da1f98571a7a1ad2b0353ccda461aff9ba0da62dd",
-    "catalog/atlas-methods.json": "3095535ca89db064b599679b06ca59d7d4bf093677c99af0ebd5a1896e834ec5",
-    "numerical-methods-atlas/methods/index.json": "3ab5df8a7ed8c8c469916698c6c4e8a1fa82384418e3253b69ccc45ca9f14451",
+    "catalog/atlas-methods.json": "2a0b762a0e7a2b3f4c217d21595c1208c04bdaa8b49085078756252750003c38",
+    "numerical-methods-atlas/methods/index.json": "e4a11a659df4fbc2e438af0588d9c32550d91cc59e44ce232c3801cd0cd7bd27",
     "numerical-methods-atlas/code-and-data/examples.json": "3fd85a15483d2a8abcd06fc9523da0f4cc7e45d4a835f06355ac424fd5af8cb7",
     "numerical-methods-atlas/code-and-data/verification/2026-11-22-forces.json": "f8fb4b768093f44190180933ec248b6d44a263671431803fddc76ecc7b83a30b",
     "numerical-methods-atlas/assets/biological-models.json": "bf5fc19ef07d4c979a55706ff39904b3a7db020b4aa145b4a33bc89e681e40cb"

@@ -697,6 +697,10 @@ export const homeReadingLanguages = {
     "ja",
     "en"
   ],
+  "dg-muscl-weno": [
+    "ja",
+    "en"
+  ],
   "double-mach": [
     "ja",
     "en"

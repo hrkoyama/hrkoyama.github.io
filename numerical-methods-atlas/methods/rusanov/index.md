@@ -10,8 +10,8 @@ See the chapter and implementation for equations, boundaries and checked scope. 
 
 Other names: Rusanov法, Rusanov flux, 局所Lax-Friedrichs法, local Lax Friedrichs flux, LLF, ルサノフ法, ルサノフ流束
 
-- Reading (ja): https://hrkoyama.github.io/numerical-methods-atlas/ja/read/benchmarks/
-- Reading (en): https://hrkoyama.github.io/numerical-methods-atlas/en/read/benchmarks/
+- Reading (ja): https://hrkoyama.github.io/numerical-methods-atlas/ja/read/dg-muscl-weno/#numerical-flux
+- Reading (en): https://hrkoyama.github.io/numerical-methods-atlas/en/read/dg-muscl-weno/#numerical-flux
 
 - Code: https://hrkoyama.github.io/code/numerical-methods-atlas/2026-11-21/numart/solvers.py
 - Code: https://hrkoyama.github.io/code/numerical-methods-atlas/2026-11-21/numart/riemann.py
@@ -191,7 +191,7 @@ Tan–Lv–Zhu (2023) Example 8 の e0=10^-4 を明示した有限圧力版。�
 
 資料ごとの役割と適用条件・照合方法を確認してください。
 
-- 解説: [手法の解説・条件](https://hrkoyama.github.io/numerical-methods-atlas/ja/read/benchmarks/)
+- 解説: [手法の解説・条件](https://hrkoyama.github.io/numerical-methods-atlas/ja/read/dg-muscl-weno/#numerical-flux)
 
 
 #### コード・検証 (`method-execution-ja`)
@@ -442,7 +442,7 @@ Bind the fixed-input formula, reference, figure and executable code. Tan–Lv–
 
 Check each resource’s role, applicable conditions and comparison procedure.
 
-- Explanation: [Method explanation and conditions](https://hrkoyama.github.io/numerical-methods-atlas/en/read/benchmarks/)
+- Explanation: [Method explanation and conditions](https://hrkoyama.github.io/numerical-methods-atlas/en/read/dg-muscl-weno/#numerical-flux)
 
 
 #### Code and validation (`method-execution-en`)

@@ -10,8 +10,8 @@ See the chapter and implementation for equations, boundaries and checked scope. 
 
 Other names: DG法, 不連続ガラーキン法, 不連続Galerkin法, discontinuous Galerkin method, discontinuous Galerkin
 
-- Reading (ja): https://hrkoyama.github.io/numerical-methods-atlas/ja/read/benchmarks/
-- Reading (en): https://hrkoyama.github.io/numerical-methods-atlas/en/read/benchmarks/
+- Reading (ja): https://hrkoyama.github.io/numerical-methods-atlas/ja/read/dg-muscl-weno/#dg
+- Reading (en): https://hrkoyama.github.io/numerical-methods-atlas/en/read/dg-muscl-weno/#dg
 
 - Code: https://hrkoyama.github.io/code/numerical-methods-atlas/2026-11-21/numart/solvers.py
 - Code: https://hrkoyama.github.io/code/numerical-methods-atlas/2026-11-21/numart/riemann.py
@@ -78,7 +78,7 @@ Edition and terms: https://hrkoyama.github.io/numerical-methods-atlas/code-and-d
 
 資料ごとの役割と適用条件・照合方法を確認してください。
 
-- 解説: [手法の解説・条件](https://hrkoyama.github.io/numerical-methods-atlas/ja/read/benchmarks/)
+- 解説: [手法の解説・条件](https://hrkoyama.github.io/numerical-methods-atlas/ja/read/dg-muscl-weno/#dg)
 
 
 #### コード・検証 (`method-execution-ja`)
@@ -171,7 +171,7 @@ Dimensionless u_t+u_x=0 on[0,1), periodic boundary, initial0.4+sin(2pi x), analy
 
 Check each resource’s role, applicable conditions and comparison procedure.
 
-- Explanation: [Method explanation and conditions](https://hrkoyama.github.io/numerical-methods-atlas/en/read/benchmarks/)
+- Explanation: [Method explanation and conditions](https://hrkoyama.github.io/numerical-methods-atlas/en/read/dg-muscl-weno/#dg)
 
 
 #### Code and validation (`method-execution-en`)

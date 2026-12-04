@@ -71,6 +71,7 @@ Distinguish derivatives of residuals and solutions, then connect objectives, obs
 
 Read about reconstruction, limiting and shock robustness, followed by low-Mach conditions and steady iterations.
 
+- [DG, MUSCL and WENO from one conservation law: unknowns, traces and updates](https://hrkoyama.github.io/numerical-methods-atlas/en/read/dg-muscl-weno/)
 - [Euler reconstruction: PPM, characteristics, WENO-Z and AUSM](https://hrkoyama.github.io/numerical-methods-atlas/en/read/reconstruction/)
 - [Slope limiters: minmod, Superbee, MC, van Leer, and van Albada](https://hrkoyama.github.io/numerical-methods-atlas/en/read/limiters/)
 - [Advanced limiters: TVB and positivity preservation](https://hrkoyama.github.io/numerical-methods-atlas/en/read/advanced-limiters/)
