@@ -8,7 +8,7 @@
     },
     "catalog/atlas-detailed-reading.json": {
       "before_sha256": "2c8192eaade43f272e7abba93afbeee1a5c710857e3c7e0121cda41e4f137e63",
-      "after_sha256": "ce2e163b29270940f35afc20bf1bdc7b0dd275fcc0946c2c43f5377f910c31df"
+      "after_sha256": "acf00914e7481177c6f0a7f5d895a1cea8073b24673bb057202f8de192c1996a"
     },
     "catalog/atlas-reading-index.json": {
       "before_sha256": "1673dd896b8617217dc6f478fd8305cfcd62abb45ce3dfbd6d95aca4a8cfce0b",

@@ -5,7 +5,7 @@ import {createHash} from 'node:crypto';
 import assert from 'node:assert/strict';
 const sha = value => createHash('sha256').update(value).digest('hex');
 const raw = readFileSync(new URL('./atlas-flux-fourier-reading-2026-12-04.json',import.meta.url));
-assert.equal(sha(raw),'812cdb6aa8f246b6d02d5877a94c538fd3d4c3579ace8d4439a30409048773e8');
+assert.equal(sha(raw),'71b3e25299bb97801cbfa8284191b16de6cc23dd9fa8323bb0a86259897db601');
 const fixture = JSON.parse(raw);
 const hash = value => sha(JSON.stringify(value));
 const bytesHash = value => sha(JSON.stringify(value,null,2)+'\n');
