@@ -1,9 +1,9 @@
 // Generated from frontend/atlas/app.js by scripts/atlas_runtime_assets.py. Edit the source template.
-import {atlasIntroDescriptions,atlasDocumentVersions} from './atlas-runtime-data.mjs?v=9c22c8ffb090';
-import {homeOverviewPage,wireHomeOverview} from './home-overview.js?v=c52508f23d11';
-import {resolveHomeLegacyURL} from './home-navigation.mjs?v=95e557e76a76';
+import {atlasIntroDescriptions,atlasDocumentVersions} from './atlas-runtime-data.mjs?v=69cbc50ec28b';
+import {homeOverviewPage,wireHomeOverview} from './home-overview.js?v=e5dcc39586b0';
+import {resolveHomeLegacyURL} from './home-navigation.mjs?v=853d8aba576e';
 import {readingURL,rewriteReadingLinks} from './reading-urls.js';
-import {chapterEditions} from './chapter-resources.mjs?v=59b5684394a5';
+import {chapterEditions} from './chapter-resources.mjs?v=acff96e75f73';
 import {expansionPage,wireExpansion} from './shock-expansion.js';
 import {referencePage as exactPage,wireReferences} from './reference-solutions.js';
 import {glossaryPage,wireGlossary} from './glossary.js';
@@ -337,7 +337,7 @@ async function route(options={}) {
 document.querySelector('.skip-link').addEventListener('click',e=>{e.preventDefault();main.focus();main.scrollIntoView();});
 document.querySelector('#figure-dialog').addEventListener('click',e=>{if(e.target===e.currentTarget)e.currentTarget.close();});
 try {
- [localeCatalog,references,sod,experiments,foundations,coverage,translationStatus,glossary,site]=await Promise.all(['locales/messages.json?v=5afdb797b5d4','references.json?v=2a14fce8102c','sod.json','experiments.json','foundations.json','coverage.json?v=b44da7f2f13a','translation-status.json','glossary.json','site.json'].map(async file=>{const response=await fetch(file);if(!response.ok)throw Error(`Cannot load ${file}`);return response.json();}));
+ [localeCatalog,references,sod,experiments,foundations,coverage,translationStatus,glossary,site]=await Promise.all(['locales/messages.json?v=5afdb797b5d4','references.json?v=2a14fce8102c','sod.json','experiments.json','foundations.json','coverage.json?v=fd44a6f8ce19','translation-status.json','glossary.json','site.json'].map(async file=>{const response=await fetch(file);if(!response.ok)throw Error(`Cannot load ${file}`);return response.json();}));
  repo=site.repositoryUrl;
  references.sort((a,b)=>a.year-b.year||a.id.localeCompare(b.id));
  let saved;try{saved=localStorage.getItem('hrkoyama.home.language') || localStorage.getItem('numart-language');}catch{}

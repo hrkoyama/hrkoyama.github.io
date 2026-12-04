@@ -110,8 +110,8 @@ References:
   full-text (2026-11-22); Sections 2–3, especially (3:1) and the discussion of rounding error, pp. 410–411.; https://nvlpubs.nist.gov/nistpubs/jres/049/6/v49.n06.a08.pdf
 
 
-- Reading (ja): https://hrkoyama.github.io/numerical-methods-atlas/ja/read/elliptic/
-- Reading (en): https://hrkoyama.github.io/numerical-methods-atlas/en/read/elliptic/
+- Reading (ja): https://hrkoyama.github.io/numerical-methods-atlas/ja/read/krylov-methods/#cg
+- Reading (en): https://hrkoyama.github.io/numerical-methods-atlas/en/read/krylov-methods/#cg
 
 - Code: https://hrkoyama.github.io/code/numerical-methods-atlas/2026-11-21/numart/linear.py
 - Code: https://hrkoyama.github.io/code/numerical-methods-atlas/2026-11-21/numart/multigrid.py
@@ -295,7 +295,7 @@ Edition and terms: https://hrkoyama.github.io/numerical-methods-atlas/code-and-d
 
 資料ごとの役割と適用条件・照合方法を確認してください。
 
-- 解説: [手法の解説・条件](https://hrkoyama.github.io/numerical-methods-atlas/ja/read/elliptic/)
+- 解説: [手法の解説・条件](https://hrkoyama.github.io/numerical-methods-atlas/ja/read/krylov-methods/#cg)
 
 
 #### コード・検証 (`method-execution-ja`)
@@ -534,7 +534,7 @@ One angle/anisotropy only. Scalar TPFA is not extended to rotated tensors; arbit
 
 Check each resource’s role, applicable conditions and comparison procedure.
 
-- Explanation: [Method explanation and conditions](https://hrkoyama.github.io/numerical-methods-atlas/en/read/elliptic/)
+- Explanation: [Method explanation and conditions](https://hrkoyama.github.io/numerical-methods-atlas/en/read/krylov-methods/#cg)
 
 
 #### Code and validation (`method-execution-en`)

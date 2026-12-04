@@ -10,7 +10,6 @@ https://hrkoyama.github.io/numerical-methods-atlas/ja/read/mhd/
 
 - [制約輸送法／CT](<https://hrkoyama.github.io/numerical-methods-atlas/methods/ct/?lang=ja>)
 - [GLM発散クリーニング](<https://hrkoyama.github.io/numerical-methods-atlas/methods/glm/?lang=ja>)
-- [HLLDのMHDリーマン解法](<https://hrkoyama.github.io/numerical-methods-atlas/methods/hlld/?lang=ja>)
 - [制約輸送法／CT](<https://hrkoyama.github.io/numerical-methods-atlas/methods/ct/?lang=ja>)
 
   この問題に明示的に結び付けられた補助実行例と、存在する場合は共通実行例の手法です。別問題の配布物を借用していません。
@@ -62,6 +61,7 @@ https://hrkoyama.github.io/numerical-methods-atlas/ja/read/mhd/
 - [Heun法／SSPRK(2,2)](<https://hrkoyama.github.io/numerical-methods-atlas/methods/heun/?lang=ja>)
 
   この問題の保存済み比較データまたは対応する公開検査で使われる手法です。一般的な適用可能性だけでは追加していません。
+- [HLLDのMHDリーマン解法](<https://hrkoyama.github.io/numerical-methods-atlas/methods/hlld/?lang=ja>)
 - [MUSCL再構成](<https://hrkoyama.github.io/numerical-methods-atlas/methods/muscl/?lang=ja>)
 
 ## 方程式
@@ -180,10 +180,6 @@ https://hrkoyama.github.io/numerical-methods-atlas/ja/read/mhd/
 
   手法固有の配布版と関連ソースを案内します。固定入力例は別の項目で区別します。
 - [GLM発散クリーニング：コード・検証](<https://hrkoyama.github.io/numerical-methods-atlas/methods/glm/?lang=ja#method-execution-ja>)
-  availability: source
-
-  手法固有の配布版と関連ソースを案内します。固定入力例は別の項目で区別します。
-- [HLLDのMHDリーマン解法：コード・検証](<https://hrkoyama.github.io/numerical-methods-atlas/methods/hlld/?lang=ja#method-execution-ja>)
   availability: source
 
   手法固有の配布版と関連ソースを案内します。固定入力例は別の項目で区別します。

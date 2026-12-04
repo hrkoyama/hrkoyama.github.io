@@ -4,8 +4,8 @@
   "title": "分野別の全章目次",
   "description": "理論・導出・計算例の全章と学習資料を、分野別に引く目次です。おすすめの学ぶ順番は、学習ガイドで案内します。",
   "source": "/catalog/atlas-reading-index.json",
-  "source_sha256": "7f7b2b7733d14ab888fdc669cfdc4d88cfb2bb29ebc77c633fa3440466a0e41e",
-  "chapter_count": 159,
+  "source_sha256": "d1d48d5f83c7dce3787cd9a3a6ce21f14f020e03d61c2ae463476ad1ae03c96d",
+  "chapter_count": 161,
   "groups": [
     {
       "id": "foundations-time",
@@ -175,6 +175,18 @@
       "title": "楕円型問題・線形代数・近似",
       "description": "境界値問題と疎行列の解法から、固有値・基底・補間・数値積分へ進みます。",
       "chapters": [
+        {
+          "id": "krylov-methods",
+          "title": "CG・GMRES・BiCGSTAB：同じAx=bから反復式を比較する",
+          "url": "/numerical-methods-atlas/ja/read/krylov-methods/",
+          "kind": "chapter",
+          "language": "ja",
+          "available_languages": [
+            "ja",
+            "en"
+          ],
+          "search_text": "krylov-methods CG・GMRES・BiCGSTAB：同じAx=bから反復式を比較する CG, GMRES and BiCGSTAB: follow the recurrences for the same Ax=b 楕円型問題・線形代数・近似 Elliptic problems, linear algebra and approximation"
+        },
         {
           "id": "fourier-spectral",
           "title": "Fourier法：DFT・スペクトル微分・線形時間発展",
@@ -560,6 +572,18 @@
             "en"
           ],
           "search_text": "riemann-fluxes Godunov・HLL・HLLE・HLLC・Roe：保存則から数値流束を作る Godunov, HLL, HLLE, HLLC and Roe: numerical fluxes from conservation 流体・衝撃波・定常解法 Fluids, shocks and steady solvers"
+        },
+        {
+          "id": "hlld",
+          "title": "HLLD：MHD保存則から5波・4中間状態の流束を組み立てる",
+          "url": "/numerical-methods-atlas/ja/read/hlld/",
+          "kind": "chapter",
+          "language": "ja",
+          "available_languages": [
+            "ja",
+            "en"
+          ],
+          "search_text": "hlld HLLD：MHD保存則から5波・4中間状態の流束を組み立てる HLLD: construct a five-wave, four-intermediate-state flux from MHD conservation 流体・衝撃波・定常解法 Fluids, shocks and steady solvers"
         },
         {
           "id": "dg-muscl-weno",

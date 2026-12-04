@@ -765,6 +765,10 @@ export const homeReadingLanguages = {
     "ja",
     "en"
   ],
+  "hlld": [
+    "ja",
+    "en"
+  ],
   "hyperbolic-diffusion": [
     "ja",
     "en"
@@ -774,6 +778,10 @@ export const homeReadingLanguages = {
     "en"
   ],
   "keep": [
+    "ja",
+    "en"
+  ],
+  "krylov-methods": [
     "ja",
     "en"
   ],

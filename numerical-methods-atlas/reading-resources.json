@@ -6280,18 +6280,6 @@
               "status": "educational-example"
             },
             {
-              "id": "cg",
-              "name": {
-                "ja": "共役勾配法",
-                "en": "Conjugate gradients"
-              },
-              "url": {
-                "ja": "https://hrkoyama.github.io/numerical-methods-atlas/methods/cg/?lang=ja",
-                "en": "https://hrkoyama.github.io/numerical-methods-atlas/methods/cg/?lang=en"
-              },
-              "status": "educational-example"
-            },
-            {
               "id": "rbgs",
               "name": {
                 "ja": "赤黒Gauss–Seidel法",
@@ -7875,6 +7863,25 @@
               }
             },
             {
+              "id": "method-rbgs",
+              "name": {
+                "ja": "赤黒Gauss–Seidel法：コード・検証",
+                "en": "Red-black Gauss–Seidel — code and checks"
+              },
+              "url": {
+                "ja": "https://hrkoyama.github.io/numerical-methods-atlas/methods/rbgs/?lang=ja#method-execution-ja",
+                "en": "https://hrkoyama.github.io/numerical-methods-atlas/methods/rbgs/?lang=en#method-execution-en"
+              },
+              "availability": "source",
+              "method_ids": [
+                "rbgs"
+              ],
+              "note": {
+                "ja": "手法固有の配布版と関連ソースを案内します。固定入力例は別の項目で区別します。",
+                "en": "Method-specific editions and related sources; fixed-input runs are listed separately."
+              }
+            },
+            {
               "id": "poisson-2d-sine",
               "name": {
                 "ja": "2次元Poisson：CG・多重格子とP1 FEM",
@@ -7893,26 +7900,6 @@
               "note": {
                 "ja": "単位正方形のsin(πx)sin(πy)を参照し、CG/MGは15/31/63内部点、P1 FEMは4/8/16分割で細分化。FDの最大誤差と真の残差、FEMの要素内L2誤差とH1半ノルムを独立に評価する。",
                 "en": "Reference sin(πx)sin(πy) on the unit square; refine CG/MG through 15/31/63 interior nodes and P1 FEM through 4/8/16 subdivisions. Independently evaluate FD maximum errors/true residuals and FEM element-interior L2/H1-seminorm errors."
-              }
-            },
-            {
-              "id": "poisson-neumann",
-              "name": {
-                "ja": "純Neumannの互換条件と平均値ゲージ",
-                "en": "Pure Neumann compatibility and mean gauge"
-              },
-              "url": {
-                "ja": "https://hrkoyama.github.io/numerical-methods-atlas/validation/poisson-neumann/?lang=ja",
-                "en": "https://hrkoyama.github.io/numerical-methods-atlas/validation/poisson-neumann/?lang=en"
-              },
-              "availability": "run",
-              "method_ids": [
-                "centered-difference",
-                "cg"
-              ],
-              "note": {
-                "ja": "特異な2D Poissonを互換条件と指定平均込みで解き、不適合な外力を拒否します。",
-                "en": "Solve singular2D Poisson with compatibility/gauge and reject incompatible source."
               }
             },
             {
@@ -7956,44 +7943,6 @@
               "note": {
                 "ja": "非零Kxyを保つQ1弱形式で、解析解への収束と同じ行列のMG・AMG収束を比較します。",
                 "en": "Retain nonzero Kxy in the Q1 weak form and compare analytic refinement with MG/AMG convergence for the same matrix."
-              }
-            },
-            {
-              "id": "method-cg",
-              "name": {
-                "ja": "共役勾配法：コード・検証",
-                "en": "Conjugate gradients — code and checks"
-              },
-              "url": {
-                "ja": "https://hrkoyama.github.io/numerical-methods-atlas/methods/cg/?lang=ja#method-execution-ja",
-                "en": "https://hrkoyama.github.io/numerical-methods-atlas/methods/cg/?lang=en#method-execution-en"
-              },
-              "availability": "source",
-              "method_ids": [
-                "cg"
-              ],
-              "note": {
-                "ja": "手法固有の配布版と関連ソースを案内します。固定入力例は別の項目で区別します。",
-                "en": "Method-specific editions and related sources; fixed-input runs are listed separately."
-              }
-            },
-            {
-              "id": "method-rbgs",
-              "name": {
-                "ja": "赤黒Gauss–Seidel法：コード・検証",
-                "en": "Red-black Gauss–Seidel — code and checks"
-              },
-              "url": {
-                "ja": "https://hrkoyama.github.io/numerical-methods-atlas/methods/rbgs/?lang=ja#method-execution-ja",
-                "en": "https://hrkoyama.github.io/numerical-methods-atlas/methods/rbgs/?lang=en#method-execution-en"
-              },
-              "availability": "source",
-              "method_ids": [
-                "rbgs"
-              ],
-              "note": {
-                "ja": "手法固有の配布版と関連ソースを案内します。固定入力例は別の項目で区別します。",
-                "en": "Method-specific editions and related sources; fixed-input runs are listed separately."
               }
             },
             {
@@ -11597,6 +11546,274 @@
         }
       }
     },
+    "hlld": {
+      "id": "hlld",
+      "title": {
+        "ja": "HLLD：MHD保存則から5波・4中間状態の流束を組み立てる",
+        "en": "HLLD: construct a five-wave, four-intermediate-state flux from MHD conservation"
+      },
+      "routes": {
+        "ja": "https://hrkoyama.github.io/numerical-methods-atlas/ja/read/hlld/",
+        "en": "https://hrkoyama.github.io/numerical-methods-atlas/en/read/hlld/"
+      },
+      "association_status": "registered",
+      "resource_navigation": {
+        "kind": "chapter",
+        "id": "hlld",
+        "note": {
+          "ja": "この章に登録された手法・問題・実行例の関連資料です。",
+          "en": "Resources explicitly registered to the methods, problems and executions of this chapter."
+        },
+        "groups": {
+          "methods": [
+            {
+              "id": "hlld",
+              "name": {
+                "ja": "HLLDのMHDリーマン解法",
+                "en": "HLLD MHD Riemann solver"
+              },
+              "url": {
+                "ja": "https://hrkoyama.github.io/numerical-methods-atlas/methods/hlld/?lang=ja",
+                "en": "https://hrkoyama.github.io/numerical-methods-atlas/methods/hlld/?lang=en"
+              },
+              "status": "educational-example"
+            },
+            {
+              "id": "hll",
+              "name": {
+                "ja": "HLL",
+                "en": "HLL"
+              },
+              "url": {
+                "ja": "https://hrkoyama.github.io/numerical-methods-atlas/methods/hll/?lang=ja",
+                "en": "https://hrkoyama.github.io/numerical-methods-atlas/methods/hll/?lang=en"
+              },
+              "status": "educational-example",
+              "role": "related"
+            },
+            {
+              "id": "hlle",
+              "name": {
+                "ja": "HLLE／Einfeldt波速",
+                "en": "HLLE / Einfeldt wave speeds"
+              },
+              "url": {
+                "ja": "https://hrkoyama.github.io/numerical-methods-atlas/methods/hlle/?lang=ja",
+                "en": "https://hrkoyama.github.io/numerical-methods-atlas/methods/hlle/?lang=en"
+              },
+              "status": "educational-example",
+              "role": "related"
+            },
+            {
+              "id": "hllc",
+              "name": {
+                "ja": "HLLC",
+                "en": "HLLC"
+              },
+              "url": {
+                "ja": "https://hrkoyama.github.io/numerical-methods-atlas/methods/hllc/?lang=ja",
+                "en": "https://hrkoyama.github.io/numerical-methods-atlas/methods/hllc/?lang=en"
+              },
+              "status": "educational-example",
+              "role": "related"
+            },
+            {
+              "id": "roe",
+              "name": {
+                "ja": "Roe法",
+                "en": "Roe"
+              },
+              "url": {
+                "ja": "https://hrkoyama.github.io/numerical-methods-atlas/methods/roe/?lang=ja",
+                "en": "https://hrkoyama.github.io/numerical-methods-atlas/methods/roe/?lang=en"
+              },
+              "status": "educational-example",
+              "role": "related"
+            }
+          ],
+          "equations": [],
+          "figures": [],
+          "references": [],
+          "code": [
+            {
+              "id": "postshock-orszag-tang",
+              "name": {
+                "ja": "後期Orszag–Tang：独立参照と圧縮構造",
+                "en": "Late Orszag-Tang: independent reference and compression structure"
+              },
+              "url": {
+                "ja": "https://hrkoyama.github.io/numerical-methods-atlas/validation/postshock-orszag-tang/?lang=ja",
+                "en": "https://hrkoyama.github.io/numerical-methods-atlas/validation/postshock-orszag-tang/?lang=en"
+              },
+              "availability": "run",
+              "method_ids": [
+                "hlld",
+                "muscl",
+                "heun",
+                "ct"
+              ],
+              "note": {
+                "ja": "圧縮性理想MHDのOrszag–TangをT=.2まで進め、相互作用する圧縮・衝撃波構造の密度と圧力を独立有限格子参照で検査します。",
+                "en": "Evolve compressible ideal-MHD Orszag-Tang to T.2 and check density/pressure in interacting compression/shock structure against an independent finite-grid reference."
+              }
+            },
+            {
+              "id": "brio-wu",
+              "name": {
+                "ja": "Brio–Wu：HLLDと保存的に粗視化した数値参照",
+                "en": "Brio–Wu: HLLD and a conservatively restricted numerical reference"
+              },
+              "url": {
+                "ja": "https://hrkoyama.github.io/numerical-methods-atlas/code-and-data/examples/brio-wu/?lang=ja",
+                "en": "https://hrkoyama.github.io/numerical-methods-atlas/code-and-data/examples/brio-wu/?lang=en"
+              },
+              "availability": "run",
+              "method_ids": [
+                "hlld",
+                "muscl"
+              ],
+              "note": {
+                "ja": "γ=2、Bx=0.75の1次元理想MHD衝撃波管をt=0.1まで計算。HLLD＋MC＋SSPRK2の64/128セルを512セルの数値参照と比較し、密度・圧力・縦磁場・保存収支・切替回数を記録する。",
+                "en": "Evolve the one-dimensional γ=2 ideal-MHD shock tube with Bx=0.75 to t=0.1. Compare 64/128-cell HLLD/MC/SSPRK2 with a 512-cell numerical reference, recording density, pressure, longitudinal field, balances and fallback counts."
+              }
+            },
+            {
+              "id": "brio-independent",
+              "name": {
+                "ja": "Brio–Wu：別実装HLLDとの照合",
+                "en": "Brio–Wu against an independent HLLD implementation"
+              },
+              "url": {
+                "ja": "https://hrkoyama.github.io/numerical-methods-atlas/validation/brio-independent/?lang=ja",
+                "en": "https://hrkoyama.github.io/numerical-methods-atlas/validation/brio-independent/?lang=en"
+              },
+              "availability": "run",
+              "method_ids": [
+                "hlld"
+              ],
+              "note": {
+                "ja": "公開HLLD-MC有限体積コードを、固定コミットから別に構築したAthena++のBrio–Wu参照と比較します。",
+                "en": "Compare the published HLLD-MC finite-volume code with Brio–Wu reference data independently produced by Athena++ at a pinned commit."
+              }
+            },
+            {
+              "id": "circular-alfven-refinement",
+              "name": {
+                "ja": "円偏波Alfvén波：全成分の格子収束",
+                "en": "Circular Alfven wave: full-state refinement"
+              },
+              "url": {
+                "ja": "https://hrkoyama.github.io/numerical-methods-atlas/validation/circular-alfven-refinement/?lang=ja",
+                "en": "https://hrkoyama.github.io/numerical-methods-atlas/validation/circular-alfven-refinement/?lang=en"
+              },
+              "availability": "run",
+              "method_ids": [
+                "hlld",
+                "muscl",
+                "heun"
+              ],
+              "note": {
+                "ja": "全8保存変数を進め、非零のBz・vzを含む円偏波を解析セル平均と比較します。",
+                "en": "Evolve all eight conserved variables and compare circular polarization, including nonzero Bz/vz, against analytic cell means."
+              }
+            },
+            {
+              "id": "magnetic-loop-independent",
+              "name": {
+                "ja": "磁場ループ：独立2次元参照と細分化",
+                "en": "Magnetic loop: independent 2D reference and refinement"
+              },
+              "url": {
+                "ja": "https://hrkoyama.github.io/numerical-methods-atlas/validation/magnetic-loop-independent/?lang=ja",
+                "en": "https://hrkoyama.github.io/numerical-methods-atlas/validation/magnetic-loop-independent/?lang=en"
+              },
+              "availability": "run",
+              "method_ids": [
+                "hlld",
+                "muscl",
+                "heun",
+                "ct"
+              ],
+              "note": {
+                "ja": "実際の2次元磁場ループ輸送を、別実装Athena++の空間・時間感度を検査した終端保存場と比較します。",
+                "en": "Compare genuine 2D magnetic-loop transport with final conserved fields from independent Athena++, qualified in space and time."
+              }
+            },
+            {
+              "id": "method-hlld",
+              "name": {
+                "ja": "HLLDのMHDリーマン解法：コード・検証",
+                "en": "HLLD MHD Riemann solver — code and checks"
+              },
+              "url": {
+                "ja": "https://hrkoyama.github.io/numerical-methods-atlas/methods/hlld/?lang=ja#method-execution-ja",
+                "en": "https://hrkoyama.github.io/numerical-methods-atlas/methods/hlld/?lang=en#method-execution-en"
+              },
+              "availability": "source",
+              "method_ids": [
+                "hlld"
+              ],
+              "note": {
+                "ja": "手法固有の配布版と関連ソースを案内します。固定入力例は別の項目で区別します。",
+                "en": "Method-specific editions and related sources; fixed-input runs are listed separately."
+              }
+            }
+          ]
+        }
+      },
+      "directories": {
+        "methods": {
+          "name": {
+            "ja": "手法・コードの対応表",
+            "en": "Methods and code reference"
+          },
+          "url": {
+            "ja": "https://hrkoyama.github.io/numerical-methods-atlas/methods/?lang=ja",
+            "en": "https://hrkoyama.github.io/numerical-methods-atlas/methods/?lang=en"
+          }
+        },
+        "equations": {
+          "name": {
+            "ja": "方程式",
+            "en": "Equations"
+          },
+          "url": {
+            "ja": "https://hrkoyama.github.io/numerical-methods-atlas/equations/?lang=ja",
+            "en": "https://hrkoyama.github.io/numerical-methods-atlas/equations/?lang=en"
+          }
+        },
+        "figures": {
+          "name": {
+            "ja": "テスト問題の名前と図",
+            "en": "Test problems by name and figure"
+          },
+          "url": {
+            "ja": "https://hrkoyama.github.io/numerical-methods-atlas/gallery/?lang=ja",
+            "en": "https://hrkoyama.github.io/numerical-methods-atlas/gallery/?lang=en"
+          }
+        },
+        "references": {
+          "name": {
+            "ja": "厳密解・参照解",
+            "en": "Exact and reference solutions"
+          },
+          "url": {
+            "ja": "https://hrkoyama.github.io/numerical-methods-atlas/solutions/?lang=ja",
+            "en": "https://hrkoyama.github.io/numerical-methods-atlas/solutions/?lang=en"
+          }
+        },
+        "code": {
+          "name": {
+            "ja": "コード・入力・検証",
+            "en": "Code, inputs and validation"
+          },
+          "url": {
+            "ja": "https://hrkoyama.github.io/numerical-methods-atlas/code-and-data/?lang=ja",
+            "en": "https://hrkoyama.github.io/numerical-methods-atlas/code-and-data/?lang=en"
+          }
+        }
+      }
+    },
     "hyperbolic-diffusion": {
       "id": "hyperbolic-diffusion",
       "title": {
@@ -12265,6 +12482,364 @@
               "availability": "source",
               "method_ids": [
                 "keep"
+              ],
+              "note": {
+                "ja": "手法固有の配布版と関連ソースを案内します。固定入力例は別の項目で区別します。",
+                "en": "Method-specific editions and related sources; fixed-input runs are listed separately."
+              }
+            }
+          ]
+        }
+      },
+      "directories": {
+        "methods": {
+          "name": {
+            "ja": "手法・コードの対応表",
+            "en": "Methods and code reference"
+          },
+          "url": {
+            "ja": "https://hrkoyama.github.io/numerical-methods-atlas/methods/?lang=ja",
+            "en": "https://hrkoyama.github.io/numerical-methods-atlas/methods/?lang=en"
+          }
+        },
+        "equations": {
+          "name": {
+            "ja": "方程式",
+            "en": "Equations"
+          },
+          "url": {
+            "ja": "https://hrkoyama.github.io/numerical-methods-atlas/equations/?lang=ja",
+            "en": "https://hrkoyama.github.io/numerical-methods-atlas/equations/?lang=en"
+          }
+        },
+        "figures": {
+          "name": {
+            "ja": "テスト問題の名前と図",
+            "en": "Test problems by name and figure"
+          },
+          "url": {
+            "ja": "https://hrkoyama.github.io/numerical-methods-atlas/gallery/?lang=ja",
+            "en": "https://hrkoyama.github.io/numerical-methods-atlas/gallery/?lang=en"
+          }
+        },
+        "references": {
+          "name": {
+            "ja": "厳密解・参照解",
+            "en": "Exact and reference solutions"
+          },
+          "url": {
+            "ja": "https://hrkoyama.github.io/numerical-methods-atlas/solutions/?lang=ja",
+            "en": "https://hrkoyama.github.io/numerical-methods-atlas/solutions/?lang=en"
+          }
+        },
+        "code": {
+          "name": {
+            "ja": "コード・入力・検証",
+            "en": "Code, inputs and validation"
+          },
+          "url": {
+            "ja": "https://hrkoyama.github.io/numerical-methods-atlas/code-and-data/?lang=ja",
+            "en": "https://hrkoyama.github.io/numerical-methods-atlas/code-and-data/?lang=en"
+          }
+        }
+      }
+    },
+    "krylov-methods": {
+      "id": "krylov-methods",
+      "title": {
+        "ja": "CG・GMRES・BiCGSTAB：同じAx=bから反復式を比較する",
+        "en": "CG, GMRES and BiCGSTAB: follow the recurrences for the same Ax=b"
+      },
+      "routes": {
+        "ja": "https://hrkoyama.github.io/numerical-methods-atlas/ja/read/krylov-methods/",
+        "en": "https://hrkoyama.github.io/numerical-methods-atlas/en/read/krylov-methods/"
+      },
+      "association_status": "registered",
+      "resource_navigation": {
+        "kind": "chapter",
+        "id": "krylov-methods",
+        "note": {
+          "ja": "この章に登録された手法・問題・実行例の関連資料です。",
+          "en": "Resources explicitly registered to the methods, problems and executions of this chapter."
+        },
+        "groups": {
+          "methods": [
+            {
+              "id": "cg",
+              "name": {
+                "ja": "共役勾配法",
+                "en": "Conjugate gradients"
+              },
+              "url": {
+                "ja": "https://hrkoyama.github.io/numerical-methods-atlas/methods/cg/?lang=ja",
+                "en": "https://hrkoyama.github.io/numerical-methods-atlas/methods/cg/?lang=en"
+              },
+              "status": "educational-example"
+            },
+            {
+              "id": "gmres",
+              "name": {
+                "ja": "再始動GMRES",
+                "en": "Restarted GMRES"
+              },
+              "url": {
+                "ja": "https://hrkoyama.github.io/numerical-methods-atlas/methods/gmres/?lang=ja",
+                "en": "https://hrkoyama.github.io/numerical-methods-atlas/methods/gmres/?lang=en"
+              },
+              "status": "educational-example"
+            },
+            {
+              "id": "bicgstab",
+              "name": {
+                "ja": "BiCGSTAB",
+                "en": "BiCGSTAB"
+              },
+              "url": {
+                "ja": "https://hrkoyama.github.io/numerical-methods-atlas/methods/bicgstab/?lang=ja",
+                "en": "https://hrkoyama.github.io/numerical-methods-atlas/methods/bicgstab/?lang=en"
+              },
+              "status": "educational-example"
+            },
+            {
+              "id": "amg",
+              "name": {
+                "ja": "代数的マルチグリッド（AMG）",
+                "en": "Algebraic multigrid / AMG"
+              },
+              "url": {
+                "ja": "https://hrkoyama.github.io/numerical-methods-atlas/methods/amg/?lang=ja",
+                "en": "https://hrkoyama.github.io/numerical-methods-atlas/methods/amg/?lang=en"
+              },
+              "status": "educational-example",
+              "role": "related"
+            }
+          ],
+          "equations": [],
+          "figures": [],
+          "references": [],
+          "code": [
+            {
+              "id": "poisson-2d-sine",
+              "name": {
+                "ja": "2次元Poisson：CG・多重格子とP1 FEM",
+                "en": "2D Poisson: CG, multigrid and P1 FEM"
+              },
+              "url": {
+                "ja": "https://hrkoyama.github.io/numerical-methods-atlas/code-and-data/examples/poisson-2d-sine/?lang=ja",
+                "en": "https://hrkoyama.github.io/numerical-methods-atlas/code-and-data/examples/poisson-2d-sine/?lang=en"
+              },
+              "availability": "run",
+              "method_ids": [
+                "cg",
+                "multigrid",
+                "p1-fem"
+              ],
+              "note": {
+                "ja": "単位正方形のsin(πx)sin(πy)を参照し、CG/MGは15/31/63内部点、P1 FEMは4/8/16分割で細分化。FDの最大誤差と真の残差、FEMの要素内L2誤差とH1半ノルムを独立に評価する。",
+                "en": "Reference sin(πx)sin(πy) on the unit square; refine CG/MG through 15/31/63 interior nodes and P1 FEM through 4/8/16 subdivisions. Independently evaluate FD maximum errors/true residuals and FEM element-interior L2/H1-seminorm errors."
+              }
+            },
+            {
+              "id": "poisson-neumann",
+              "name": {
+                "ja": "純Neumannの互換条件と平均値ゲージ",
+                "en": "Pure Neumann compatibility and mean gauge"
+              },
+              "url": {
+                "ja": "https://hrkoyama.github.io/numerical-methods-atlas/validation/poisson-neumann/?lang=ja",
+                "en": "https://hrkoyama.github.io/numerical-methods-atlas/validation/poisson-neumann/?lang=en"
+              },
+              "availability": "run",
+              "method_ids": [
+                "centered-difference",
+                "cg"
+              ],
+              "note": {
+                "ja": "特異な2D Poissonを互換条件と指定平均込みで解き、不適合な外力を拒否します。",
+                "en": "Solve singular2D Poisson with compatibility/gauge and reject incompatible source."
+              }
+            },
+            {
+              "id": "checkerboard-diffusion",
+              "name": {
+                "ja": "係数ジャンプ拡散：共有流束とMG・AMG",
+                "en": "Checkerboard diffusion: shared flux, MG and AMG"
+              },
+              "url": {
+                "ja": "https://hrkoyama.github.io/numerical-methods-atlas/validation/checkerboard-diffusion/?lang=ja",
+                "en": "https://hrkoyama.github.io/numerical-methods-atlas/validation/checkerboard-diffusion/?lang=en"
+              },
+              "availability": "run",
+              "method_ids": [
+                "multigrid",
+                "amg",
+                "cg"
+              ],
+              "note": {
+                "ja": "不連続係数のFV解を独立なP1参照と比較し、線形系の残差・前進誤差と連続問題の誤差を分けます。",
+                "en": "Compare discontinuous-coefficient FV with independent P1 reference fields, separating linear-system residual/forward errors from continuum error."
+              }
+            },
+            {
+              "id": "rotated-anisotropic-diffusion",
+              "name": {
+                "ja": "回転異方性拡散：完全テンソルQ1とMG・AMG",
+                "en": "Rotated diffusion: full-tensor Q1, MG and AMG"
+              },
+              "url": {
+                "ja": "https://hrkoyama.github.io/numerical-methods-atlas/validation/rotated-anisotropic-diffusion/?lang=ja",
+                "en": "https://hrkoyama.github.io/numerical-methods-atlas/validation/rotated-anisotropic-diffusion/?lang=en"
+              },
+              "availability": "run",
+              "method_ids": [
+                "q1-fem",
+                "multigrid",
+                "amg",
+                "cg"
+              ],
+              "note": {
+                "ja": "非零Kxyを保つQ1弱形式で、解析解への収束と同じ行列のMG・AMG収束を比較します。",
+                "en": "Retain nonzero Kxy in the Q1 weak form and compare analytic refinement with MG/AMG convergence for the same matrix."
+              }
+            },
+            {
+              "id": "method-cg",
+              "name": {
+                "ja": "共役勾配法：コード・検証",
+                "en": "Conjugate gradients — code and checks"
+              },
+              "url": {
+                "ja": "https://hrkoyama.github.io/numerical-methods-atlas/methods/cg/?lang=ja#method-execution-ja",
+                "en": "https://hrkoyama.github.io/numerical-methods-atlas/methods/cg/?lang=en#method-execution-en"
+              },
+              "availability": "source",
+              "method_ids": [
+                "cg"
+              ],
+              "note": {
+                "ja": "手法固有の配布版と関連ソースを案内します。固定入力例は別の項目で区別します。",
+                "en": "Method-specific editions and related sources; fixed-input runs are listed separately."
+              }
+            },
+            {
+              "id": "symmetric-saddle-minres",
+              "name": {
+                "ja": "対称不定値鞍点系とSchur前処理",
+                "en": "Symmetric saddle systems and Schur preconditioning"
+              },
+              "url": {
+                "ja": "https://hrkoyama.github.io/numerical-methods-atlas/validation/symmetric-saddle-minres/?lang=ja",
+                "en": "https://hrkoyama.github.io/numerical-methods-atlas/validation/symmetric-saddle-minres/?lang=en"
+              },
+              "availability": "run",
+              "method_ids": [
+                "minres",
+                "gmres"
+              ],
+              "note": {
+                "ja": "同じ元残差の基準でMINRESとGMRESを比較し、理想Schurの三点スペクトルを検査します。",
+                "en": "MINRES and GMRES use the same original-system residual criterion and are checked against the ideal Schur three-point spectrum."
+              }
+            },
+            {
+              "id": "bratu-matrix-free-jfnk",
+              "name": {
+                "ja": "解析・中央差分・方向ADによるJacobian不要Newton–Krylov",
+                "en": "Jacobian-free Newton–Krylov with analytic, central-FD and directional-AD products"
+              },
+              "url": {
+                "ja": "https://hrkoyama.github.io/numerical-methods-atlas/validation/bratu-matrix-free-jfnk/?lang=ja",
+                "en": "https://hrkoyama.github.io/numerical-methods-atlas/validation/bratu-matrix-free-jfnk/?lang=en"
+              },
+              "availability": "run",
+              "method_ids": [
+                "jacobian-free-newton-krylov",
+                "gmres",
+                "thomas",
+                "automatic-differentiation",
+                "centered-difference"
+              ],
+              "note": {
+                "ja": "非線形Jacobianを組み立てずにBratuの上下枝を3種類のJvで解き、forcingと実際の残差・評価回数を保存します。",
+                "en": "Solve both Bratu branches with three Jv choices without assembling the nonlinear Jacobian; retain forcing, actual residuals and evaluation counts."
+              }
+            },
+            {
+              "id": "bratu-fold-sensitivity",
+              "name": {
+                "ja": "離散fold近傍のBratu感度",
+                "en": "Bratu sensitivity near the discrete fold"
+              },
+              "url": {
+                "ja": "https://hrkoyama.github.io/numerical-methods-atlas/validation/bratu-fold-sensitivity/?lang=ja",
+                "en": "https://hrkoyama.github.io/numerical-methods-atlas/validation/bratu-fold-sensitivity/?lang=en"
+              },
+              "availability": "run",
+              "method_ids": [
+                "adjoint",
+                "gmres",
+                "centered-difference",
+                "newton"
+              ],
+              "note": {
+                "ja": "離散Bratuのfoldへ近づく6固定点で、状態誤差と線形許容差の影響を分け、独立shooting勾配と照合します。",
+                "en": "At six fixed points approaching the discrete Bratu fold, separate state error from linear-solve tolerance and compare against independent shooting gradients."
+              }
+            },
+            {
+              "id": "bratu-distributed-vjp",
+              "name": {
+                "ja": "分布係数Bratuの行列非形成VJP",
+                "en": "Matrix-free VJP for distributed Bratu coefficients"
+              },
+              "url": {
+                "ja": "https://hrkoyama.github.io/numerical-methods-atlas/validation/bratu-distributed-vjp/?lang=ja",
+                "en": "https://hrkoyama.github.io/numerical-methods-atlas/validation/bratu-distributed-vjp/?lang=en"
+              },
+              "availability": "run",
+              "method_ids": [
+                "adjoint",
+                "gmres",
+                "centered-difference",
+                "newton"
+              ],
+              "note": {
+                "ja": "2重みだけの局所hat作用で8/16/32個の空間係数を表し、目的関数ごとの随伴VJPを全感度参照と比較します。",
+                "en": "Represent8/16/32 spatial controls with two local hat weights per node; compare objective-wise adjoint VJPs with a separate full-sensitivity reference."
+              }
+            },
+            {
+              "id": "method-gmres",
+              "name": {
+                "ja": "再始動GMRES：コード・検証",
+                "en": "Restarted GMRES — code and checks"
+              },
+              "url": {
+                "ja": "https://hrkoyama.github.io/numerical-methods-atlas/methods/gmres/?lang=ja#method-execution-ja",
+                "en": "https://hrkoyama.github.io/numerical-methods-atlas/methods/gmres/?lang=en#method-execution-en"
+              },
+              "availability": "source",
+              "method_ids": [
+                "gmres"
+              ],
+              "note": {
+                "ja": "手法固有の配布版と関連ソースを案内します。固定入力例は別の項目で区別します。",
+                "en": "Method-specific editions and related sources; fixed-input runs are listed separately."
+              }
+            },
+            {
+              "id": "method-bicgstab",
+              "name": {
+                "ja": "BiCGSTAB：コード・検証",
+                "en": "BiCGSTAB — code and checks"
+              },
+              "url": {
+                "ja": "https://hrkoyama.github.io/numerical-methods-atlas/methods/bicgstab/?lang=ja#method-execution-ja",
+                "en": "https://hrkoyama.github.io/numerical-methods-atlas/methods/bicgstab/?lang=en#method-execution-en"
+              },
+              "availability": "source",
+              "method_ids": [
+                "bicgstab"
               ],
               "note": {
                 "ja": "手法固有の配布版と関連ソースを案内します。固定入力例は別の項目で区別します。",
@@ -14513,18 +15088,6 @@
               "status": "educational-example"
             },
             {
-              "id": "hlld",
-              "name": {
-                "ja": "HLLDのMHDリーマン解法",
-                "en": "HLLD MHD Riemann solver"
-              },
-              "url": {
-                "ja": "https://hrkoyama.github.io/numerical-methods-atlas/methods/hlld/?lang=ja",
-                "en": "https://hrkoyama.github.io/numerical-methods-atlas/methods/hlld/?lang=en"
-              },
-              "status": "educational-example"
-            },
-            {
               "id": "ct",
               "name": {
                 "ja": "制約輸送法／CT",
@@ -14829,6 +15392,19 @@
                 "en": "Methods used by this problem’s stored comparison data or corresponding public checks, rather than added solely for general applicability."
               },
               "context_problem_id": "magnetic-loop"
+            },
+            {
+              "id": "hlld",
+              "name": {
+                "ja": "HLLDのMHDリーマン解法",
+                "en": "HLLD MHD Riemann solver"
+              },
+              "url": {
+                "ja": "https://hrkoyama.github.io/numerical-methods-atlas/methods/hlld/?lang=ja",
+                "en": "https://hrkoyama.github.io/numerical-methods-atlas/methods/hlld/?lang=en"
+              },
+              "status": "educational-example",
+              "role": "execution"
             },
             {
               "id": "muscl",
@@ -15380,25 +15956,6 @@
               "note": {
                 "ja": "全8保存変数を進め、非零のBz・vzを含む円偏波を解析セル平均と比較します。",
                 "en": "Evolve all eight conserved variables and compare circular polarization, including nonzero Bz/vz, against analytic cell means."
-              }
-            },
-            {
-              "id": "method-hlld",
-              "name": {
-                "ja": "HLLDのMHDリーマン解法：コード・検証",
-                "en": "HLLD MHD Riemann solver — code and checks"
-              },
-              "url": {
-                "ja": "https://hrkoyama.github.io/numerical-methods-atlas/methods/hlld/?lang=ja#method-execution-ja",
-                "en": "https://hrkoyama.github.io/numerical-methods-atlas/methods/hlld/?lang=en#method-execution-en"
-              },
-              "availability": "source",
-              "method_ids": [
-                "hlld"
-              ],
-              "note": {
-                "ja": "手法固有の配布版と関連ソースを案内します。固定入力例は別の項目で区別します。",
-                "en": "Method-specific editions and related sources; fixed-input runs are listed separately."
               }
             }
           ]
@@ -24756,30 +25313,6 @@
         "groups": {
           "methods": [
             {
-              "id": "gmres",
-              "name": {
-                "ja": "再始動GMRES",
-                "en": "Restarted GMRES"
-              },
-              "url": {
-                "ja": "https://hrkoyama.github.io/numerical-methods-atlas/methods/gmres/?lang=ja",
-                "en": "https://hrkoyama.github.io/numerical-methods-atlas/methods/gmres/?lang=en"
-              },
-              "status": "educational-example"
-            },
-            {
-              "id": "bicgstab",
-              "name": {
-                "ja": "BiCGSTAB",
-                "en": "BiCGSTAB"
-              },
-              "url": {
-                "ja": "https://hrkoyama.github.io/numerical-methods-atlas/methods/bicgstab/?lang=ja",
-                "en": "https://hrkoyama.github.io/numerical-methods-atlas/methods/bicgstab/?lang=en"
-              },
-              "status": "educational-example"
-            },
-            {
               "id": "jacobi-preconditioner",
               "name": {
                 "ja": "Jacobi／対角前処理",
@@ -25268,131 +25801,6 @@
           ],
           "code": [
             {
-              "id": "symmetric-saddle-minres",
-              "name": {
-                "ja": "対称不定値鞍点系とSchur前処理",
-                "en": "Symmetric saddle systems and Schur preconditioning"
-              },
-              "url": {
-                "ja": "https://hrkoyama.github.io/numerical-methods-atlas/validation/symmetric-saddle-minres/?lang=ja",
-                "en": "https://hrkoyama.github.io/numerical-methods-atlas/validation/symmetric-saddle-minres/?lang=en"
-              },
-              "availability": "run",
-              "method_ids": [
-                "minres",
-                "gmres"
-              ],
-              "note": {
-                "ja": "同じ元残差の基準でMINRESとGMRESを比較し、理想Schurの三点スペクトルを検査します。",
-                "en": "MINRES and GMRES use the same original-system residual criterion and are checked against the ideal Schur three-point spectrum."
-              }
-            },
-            {
-              "id": "bratu-matrix-free-jfnk",
-              "name": {
-                "ja": "解析・中央差分・方向ADによるJacobian不要Newton–Krylov",
-                "en": "Jacobian-free Newton–Krylov with analytic, central-FD and directional-AD products"
-              },
-              "url": {
-                "ja": "https://hrkoyama.github.io/numerical-methods-atlas/validation/bratu-matrix-free-jfnk/?lang=ja",
-                "en": "https://hrkoyama.github.io/numerical-methods-atlas/validation/bratu-matrix-free-jfnk/?lang=en"
-              },
-              "availability": "run",
-              "method_ids": [
-                "jacobian-free-newton-krylov",
-                "gmres",
-                "thomas",
-                "automatic-differentiation",
-                "centered-difference"
-              ],
-              "note": {
-                "ja": "非線形Jacobianを組み立てずにBratuの上下枝を3種類のJvで解き、forcingと実際の残差・評価回数を保存します。",
-                "en": "Solve both Bratu branches with three Jv choices without assembling the nonlinear Jacobian; retain forcing, actual residuals and evaluation counts."
-              }
-            },
-            {
-              "id": "bratu-fold-sensitivity",
-              "name": {
-                "ja": "離散fold近傍のBratu感度",
-                "en": "Bratu sensitivity near the discrete fold"
-              },
-              "url": {
-                "ja": "https://hrkoyama.github.io/numerical-methods-atlas/validation/bratu-fold-sensitivity/?lang=ja",
-                "en": "https://hrkoyama.github.io/numerical-methods-atlas/validation/bratu-fold-sensitivity/?lang=en"
-              },
-              "availability": "run",
-              "method_ids": [
-                "adjoint",
-                "gmres",
-                "centered-difference",
-                "newton"
-              ],
-              "note": {
-                "ja": "離散Bratuのfoldへ近づく6固定点で、状態誤差と線形許容差の影響を分け、独立shooting勾配と照合します。",
-                "en": "At six fixed points approaching the discrete Bratu fold, separate state error from linear-solve tolerance and compare against independent shooting gradients."
-              }
-            },
-            {
-              "id": "bratu-distributed-vjp",
-              "name": {
-                "ja": "分布係数Bratuの行列非形成VJP",
-                "en": "Matrix-free VJP for distributed Bratu coefficients"
-              },
-              "url": {
-                "ja": "https://hrkoyama.github.io/numerical-methods-atlas/validation/bratu-distributed-vjp/?lang=ja",
-                "en": "https://hrkoyama.github.io/numerical-methods-atlas/validation/bratu-distributed-vjp/?lang=en"
-              },
-              "availability": "run",
-              "method_ids": [
-                "adjoint",
-                "gmres",
-                "centered-difference",
-                "newton"
-              ],
-              "note": {
-                "ja": "2重みだけの局所hat作用で8/16/32個の空間係数を表し、目的関数ごとの随伴VJPを全感度参照と比較します。",
-                "en": "Represent8/16/32 spatial controls with two local hat weights per node; compare objective-wise adjoint VJPs with a separate full-sensitivity reference."
-              }
-            },
-            {
-              "id": "method-gmres",
-              "name": {
-                "ja": "再始動GMRES：コード・検証",
-                "en": "Restarted GMRES — code and checks"
-              },
-              "url": {
-                "ja": "https://hrkoyama.github.io/numerical-methods-atlas/methods/gmres/?lang=ja#method-execution-ja",
-                "en": "https://hrkoyama.github.io/numerical-methods-atlas/methods/gmres/?lang=en#method-execution-en"
-              },
-              "availability": "source",
-              "method_ids": [
-                "gmres"
-              ],
-              "note": {
-                "ja": "手法固有の配布版と関連ソースを案内します。固定入力例は別の項目で区別します。",
-                "en": "Method-specific editions and related sources; fixed-input runs are listed separately."
-              }
-            },
-            {
-              "id": "method-bicgstab",
-              "name": {
-                "ja": "BiCGSTAB：コード・検証",
-                "en": "BiCGSTAB — code and checks"
-              },
-              "url": {
-                "ja": "https://hrkoyama.github.io/numerical-methods-atlas/methods/bicgstab/?lang=ja#method-execution-ja",
-                "en": "https://hrkoyama.github.io/numerical-methods-atlas/methods/bicgstab/?lang=en#method-execution-en"
-              },
-              "availability": "source",
-              "method_ids": [
-                "bicgstab"
-              ],
-              "note": {
-                "ja": "手法固有の配布版と関連ソースを案内します。固定入力例は別の項目で区別します。",
-                "en": "Method-specific editions and related sources; fixed-input runs are listed separately."
-              }
-            },
-            {
               "id": "method-jacobi-preconditioner",
               "name": {
                 "ja": "Jacobi／対角前処理：コード・検証",
@@ -25488,6 +25896,50 @@
               "note": {
                 "ja": "同じ固定初期値からNewton・Armijo・doglegを比較し、真の根と非根停留・予算終了を区別します。",
                 "en": "Compare Newton, Armijo and dogleg from identical fixed starts, distinguishing roots from stationary nonroots and budget exhaustion."
+              }
+            },
+            {
+              "id": "bratu-fold-sensitivity",
+              "name": {
+                "ja": "離散fold近傍のBratu感度",
+                "en": "Bratu sensitivity near the discrete fold"
+              },
+              "url": {
+                "ja": "https://hrkoyama.github.io/numerical-methods-atlas/validation/bratu-fold-sensitivity/?lang=ja",
+                "en": "https://hrkoyama.github.io/numerical-methods-atlas/validation/bratu-fold-sensitivity/?lang=en"
+              },
+              "availability": "run",
+              "method_ids": [
+                "adjoint",
+                "gmres",
+                "centered-difference",
+                "newton"
+              ],
+              "note": {
+                "ja": "離散Bratuのfoldへ近づく6固定点で、状態誤差と線形許容差の影響を分け、独立shooting勾配と照合します。",
+                "en": "At six fixed points approaching the discrete Bratu fold, separate state error from linear-solve tolerance and compare against independent shooting gradients."
+              }
+            },
+            {
+              "id": "bratu-distributed-vjp",
+              "name": {
+                "ja": "分布係数Bratuの行列非形成VJP",
+                "en": "Matrix-free VJP for distributed Bratu coefficients"
+              },
+              "url": {
+                "ja": "https://hrkoyama.github.io/numerical-methods-atlas/validation/bratu-distributed-vjp/?lang=ja",
+                "en": "https://hrkoyama.github.io/numerical-methods-atlas/validation/bratu-distributed-vjp/?lang=en"
+              },
+              "availability": "run",
+              "method_ids": [
+                "adjoint",
+                "gmres",
+                "centered-difference",
+                "newton"
+              ],
+              "note": {
+                "ja": "2重みだけの局所hat作用で8/16/32個の空間係数を表し、目的関数ごとの随伴VJPを全感度参照と比較します。",
+                "en": "Represent8/16/32 spatial controls with two local hat weights per node; compare objective-wise adjoint VJPs with a separate full-sensitivity reference."
               }
             },
             {
@@ -75059,12 +75511,12 @@
   "source_sha256": {
     "catalog/atlas-chapter-links.json": "25052f683597a0f4ad507eaed60c1e3d076628bdbd6501968998b1cbb7a194fe",
     "catalog/atlas-depth-expansion.json": "95872774fa0a0cca0340226eca5f953996e634fcc7674197892e1eae7537ca96",
-    "catalog/atlas-detailed-reading.json": "acf00914e7481177c6f0a7f5d895a1cea8073b24673bb057202f8de192c1996a",
+    "catalog/atlas-detailed-reading.json": "d91f743e92f7d97759ee925341bff885e7d73bb36a64fb8d86da82b2ea0241be",
     "catalog/atlas-equations.json": "ecf174410cb43ef1f584f0c3cb50dd790ecc5a41db7bc0040e63b14ba91716a8",
     "catalog/atlas-execution-discovery.json": "59d15442970b7141e411d7d9095476afcb49f7407489f8d1fc727cd965f37f2f",
     "catalog/atlas-execution-examples.json": "b67c3635f42660eaa208073af8addf82777b26337e1b7f2792987f4116fb37c2",
     "catalog/atlas-goals.json": "c91c79682df6d474d166520060d7890cc8b6384a2626ede9c28085fd39b580c5",
-    "catalog/atlas-methods.json": "f3ce4cfd4f2272686bfc68a8108c4ef7a01f3c74997bf961ae47a9d5ce8803f3",
+    "catalog/atlas-methods.json": "5fccfecb7495e9782f234ad42a661d232ae3192d397fa205497593da8a373751",
     "catalog/atlas-problem-links.json": "aa740ae9edb3fa0f5038cfb8be9acc0c7c1b57f8b8f0b5ff11592b993ed02d7c",
     "catalog/atlas-reference-metadata.json": "67e404b2c1aef9aa5f1cccb16a3ce5c7a35335fc7a5195a63c03e77e2bf3064c",
     "catalog/atlas-reference-supplements.json": "4cf39043693c70e4134cea6de19b89b5c371c910ea5d85a90dcd3e1b2fbb4fef",
@@ -75582,13 +76034,13 @@
     "numerical-methods-atlas/assets/reference-solutions.json": "c33118198faa7b35b4f66d7aad6353206f6d90c848f12e0a059874b91f897edc",
     "numerical-methods-atlas/code-and-data/examples.json": "3fd85a15483d2a8abcd06fc9523da0f4cc7e45d4a835f06355ac424fd5af8cb7",
     "numerical-methods-atlas/code-and-data/verification/2026-11-22-forces.json": "f8fb4b768093f44190180933ec248b6d44a263671431803fddc76ecc7b83a30b",
-    "numerical-methods-atlas/equations/index.json": "efd492b1345e0ff5768898cc29117227d7ddbf210150031615bc329bfef84411",
+    "numerical-methods-atlas/equations/index.json": "e30e688da64a09e6a1417ed6666b1dddb92a3ae45f6e09623a9fb39fd3fa8860",
     "numerical-methods-atlas/gallery/preview-manifest.json": "6909b78d8e82a326d7e415d89c1d424be0112b715e55ac751f651117fd9e9e28",
     "numerical-methods-atlas/locales/messages.json": "5afdb797b5d4cd4464220baa7112e0c0a68fbb1e344c35182c58bd9111b91253",
-    "numerical-methods-atlas/methods/index.json": "ecc26f10d1c244e045627e4c66b56159ad256bfa693dc13819a0a1cbbf4eefb4",
-    "numerical-methods-atlas/problems/index.json": "d89101eec837d896587a78556daea6140aaef6fe301c07fcb73164245486b8f3",
-    "numerical-methods-atlas/solutions/index.json": "ce8a7164a10a178a247a3b485269b116c6f4cfc3f5044f43adb58b96fb4dfeff",
-    "numerical-methods-atlas/validation/index.json": "b63b4dc003d13a8276212de107cf2da20e76b6c0755777e6b0020c69b0f766c6",
+    "numerical-methods-atlas/methods/index.json": "67891ba76befabb268299beda395b9d007da3ac1ab4ff5f19d5f9519a00c827e",
+    "numerical-methods-atlas/problems/index.json": "22af39c92473b27a9f7fbe26f3bb39f8f6beecbeb93cf46ea07caa49193dcf24",
+    "numerical-methods-atlas/solutions/index.json": "7233934025848d50e64877fd62643c23ca33a020b47d69315404e09de7d0eea3",
+    "numerical-methods-atlas/validation/index.json": "c46a5d786bd1712a571f2413d8ecc2e19fbc969ac1369e9c8e83ccc4f63784f5",
     "scripts/atlas_terminology.py": "3abe65776c82d3f0c3fd01396ad9efb799ebba3515b50fe7844db0f01778779c"
   }
 }

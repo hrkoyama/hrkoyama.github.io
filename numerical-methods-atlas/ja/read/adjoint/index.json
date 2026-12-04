@@ -60,7 +60,7 @@
   ],
   "locale": "ja",
   "source_url": "/catalog/atlas-detailed-reading.json",
-  "updated_on": "2026-12-04",
+  "updated_on": "2026-12-05",
   "translation_status": "draft",
   "url": "https://hrkoyama.github.io/numerical-methods-atlas/ja/read/adjoint/",
   "methods": [
@@ -145,5 +145,5 @@
       }
     }
   ],
-  "source_sha256": "acf00914e7481177c6f0a7f5d895a1cea8073b24673bb057202f8de192c1996a"
+  "source_sha256": "d91f743e92f7d97759ee925341bff885e7d73bb36a64fb8d86da82b2ea0241be"
 }

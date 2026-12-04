@@ -4,8 +4,8 @@
   "title": "Complete chapter index",
   "description": "Look up every chapter of theory, derivations and worked examples, plus learning resources, by field. The learning guide suggests an order of study.",
   "source": "/catalog/atlas-reading-index.json",
-  "source_sha256": "7f7b2b7733d14ab888fdc669cfdc4d88cfb2bb29ebc77c633fa3440466a0e41e",
-  "chapter_count": 159,
+  "source_sha256": "d1d48d5f83c7dce3787cd9a3a6ce21f14f020e03d61c2ae463476ad1ae03c96d",
+  "chapter_count": 161,
   "groups": [
     {
       "id": "foundations-time",
@@ -175,6 +175,18 @@
       "title": "Elliptic problems, linear algebra and approximation",
       "description": "Go from boundary-value problems and sparse solvers to eigenvalues, basis functions, interpolation and quadrature.",
       "chapters": [
+        {
+          "id": "krylov-methods",
+          "title": "CG, GMRES and BiCGSTAB: follow the recurrences for the same Ax=b",
+          "url": "/numerical-methods-atlas/en/read/krylov-methods/",
+          "kind": "chapter",
+          "language": "en",
+          "available_languages": [
+            "ja",
+            "en"
+          ],
+          "search_text": "krylov-methods CG・GMRES・BiCGSTAB：同じAx=bから反復式を比較する CG, GMRES and BiCGSTAB: follow the recurrences for the same Ax=b 楕円型問題・線形代数・近似 Elliptic problems, linear algebra and approximation"
+        },
         {
           "id": "fourier-spectral",
           "title": "Fourier methods: DFT, spectral differentiation and linear evolution",
@@ -560,6 +572,18 @@
             "en"
           ],
           "search_text": "riemann-fluxes Godunov・HLL・HLLE・HLLC・Roe：保存則から数値流束を作る Godunov, HLL, HLLE, HLLC and Roe: numerical fluxes from conservation 流体・衝撃波・定常解法 Fluids, shocks and steady solvers"
+        },
+        {
+          "id": "hlld",
+          "title": "HLLD: construct a five-wave, four-intermediate-state flux from MHD conservation",
+          "url": "/numerical-methods-atlas/en/read/hlld/",
+          "kind": "chapter",
+          "language": "en",
+          "available_languages": [
+            "ja",
+            "en"
+          ],
+          "search_text": "hlld HLLD：MHD保存則から5波・4中間状態の流束を組み立てる HLLD: construct a five-wave, four-intermediate-state flux from MHD conservation 流体・衝撃波・定常解法 Fluids, shocks and steady solvers"
         },
         {
           "id": "dg-muscl-weno",

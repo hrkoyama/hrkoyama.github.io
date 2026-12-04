@@ -10,8 +10,8 @@ See the chapter and implementation for equations, boundaries and checked scope. 
 
 Other names: HLLD法, HLLD流束, HLLD solver, HLLDリーマンソルバー
 
-- Reading (ja): https://hrkoyama.github.io/numerical-methods-atlas/ja/read/mhd/
-- Reading (en): https://hrkoyama.github.io/numerical-methods-atlas/en/read/mhd/
+- Reading (ja): https://hrkoyama.github.io/numerical-methods-atlas/ja/read/hlld/#hlld
+- Reading (en): https://hrkoyama.github.io/numerical-methods-atlas/en/read/hlld/#hlld
 
 - Code: https://hrkoyama.github.io/code/numerical-methods-atlas/2026-11-21/numart/mhd.py
 - Code: https://hrkoyama.github.io/code/numerical-methods-atlas/2026-11-21/numart/hlld.py
@@ -150,7 +150,7 @@ Edition and terms: https://hrkoyama.github.io/numerical-methods-atlas/code-and-d
 
 資料ごとの役割と適用条件・照合方法を確認してください。
 
-- 解説: [手法の解説・条件](https://hrkoyama.github.io/numerical-methods-atlas/ja/read/mhd/)
+- 解説: [手法の解説・条件](https://hrkoyama.github.io/numerical-methods-atlas/ja/read/hlld/#hlld)
 
 
 #### コード・検証 (`method-execution-ja`)
@@ -351,7 +351,7 @@ Periodic[-1,1]x[-.5,.5],rho=p1,Az=.001max(.3-r,0),T1,(Nx,Ny)=(16,8),(32,16),(64,
 
 Check each resource’s role, applicable conditions and comparison procedure.
 
-- Explanation: [Method explanation and conditions](https://hrkoyama.github.io/numerical-methods-atlas/en/read/mhd/)
+- Explanation: [Method explanation and conditions](https://hrkoyama.github.io/numerical-methods-atlas/en/read/hlld/#hlld)
 
 
 #### Code and validation (`method-execution-en`)

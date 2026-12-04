@@ -10,8 +10,8 @@ See the chapter and implementation for equations, boundaries and checked scope. 
 
 Other names: GMRES法, 一般化最小残差法, generalized minimal residual, restarted GMRES
 
-- Reading (ja): https://hrkoyama.github.io/numerical-methods-atlas/ja/read/sparse-nonlinear/
-- Reading (en): https://hrkoyama.github.io/numerical-methods-atlas/en/read/sparse-nonlinear/
+- Reading (ja): https://hrkoyama.github.io/numerical-methods-atlas/ja/read/krylov-methods/#gmres
+- Reading (en): https://hrkoyama.github.io/numerical-methods-atlas/en/read/krylov-methods/#gmres
 
 - Code: https://hrkoyama.github.io/code/numerical-methods-atlas/2026-11-21/numart/krylov.py
 
@@ -164,7 +164,7 @@ Bvは局所gather、B転置はscatter-add。一次実装はn×m行列を作ら�
 
 資料ごとの役割と適用条件・照合方法を確認してください。
 
-- 解説: [手法の解説・条件](https://hrkoyama.github.io/numerical-methods-atlas/ja/read/sparse-nonlinear/)
+- 解説: [手法の解説・条件](https://hrkoyama.github.io/numerical-methods-atlas/ja/read/krylov-methods/#gmres)
 
 
 #### コード・検証 (`method-execution-ja`)
@@ -384,7 +384,7 @@ Derivative verification at the same discrete state, not independent physical-PDE
 
 Check each resource’s role, applicable conditions and comparison procedure.
 
-- Explanation: [Method explanation and conditions](https://hrkoyama.github.io/numerical-methods-atlas/en/read/sparse-nonlinear/)
+- Explanation: [Method explanation and conditions](https://hrkoyama.github.io/numerical-methods-atlas/en/read/krylov-methods/#gmres)
 
 
 #### Code and validation (`method-execution-en`)

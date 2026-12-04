@@ -10,7 +10,6 @@ Resources explicitly registered to the methods, problems and executions of this 
 
 - [Constrained transport / CT](<https://hrkoyama.github.io/numerical-methods-atlas/methods/ct/?lang=en>)
 - [GLM divergence cleaning](<https://hrkoyama.github.io/numerical-methods-atlas/methods/glm/?lang=en>)
-- [HLLD MHD Riemann solver](<https://hrkoyama.github.io/numerical-methods-atlas/methods/hlld/?lang=en>)
 - [Constrained transport / CT](<https://hrkoyama.github.io/numerical-methods-atlas/methods/ct/?lang=en>)
 
   Methods from explicitly bound supplementary examples and, where present, the common execution example. No release for a different problem is borrowed.
@@ -62,6 +61,7 @@ Resources explicitly registered to the methods, problems and executions of this 
 - [Heun / SSPRK(2,2)](<https://hrkoyama.github.io/numerical-methods-atlas/methods/heun/?lang=en>)
 
   Methods used by this problem’s stored comparison data or corresponding public checks, rather than added solely for general applicability.
+- [HLLD MHD Riemann solver](<https://hrkoyama.github.io/numerical-methods-atlas/methods/hlld/?lang=en>)
 - [MUSCL reconstruction](<https://hrkoyama.github.io/numerical-methods-atlas/methods/muscl/?lang=en>)
 
 ## Equations
@@ -180,10 +180,6 @@ Resources explicitly registered to the methods, problems and executions of this 
 
   Method-specific editions and related sources; fixed-input runs are listed separately.
 - [GLM divergence cleaning — code and checks](<https://hrkoyama.github.io/numerical-methods-atlas/methods/glm/?lang=en#method-execution-en>)
-  availability: source
-
-  Method-specific editions and related sources; fixed-input runs are listed separately.
-- [HLLD MHD Riemann solver — code and checks](<https://hrkoyama.github.io/numerical-methods-atlas/methods/hlld/?lang=en#method-execution-en>)
   availability: source
 
   Method-specific editions and related sources; fixed-input runs are listed separately.

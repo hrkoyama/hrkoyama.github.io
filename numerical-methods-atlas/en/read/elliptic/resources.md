@@ -13,7 +13,6 @@ Resources explicitly registered to the methods, problems and executions of this 
 - [Jacobi iteration](<https://hrkoyama.github.io/numerical-methods-atlas/methods/jacobi-iteration/?lang=en>)
 - [Gauss–Seidel iteration](<https://hrkoyama.github.io/numerical-methods-atlas/methods/gauss-seidel/?lang=en>)
 - [Successive over-relaxation / SOR](<https://hrkoyama.github.io/numerical-methods-atlas/methods/sor/?lang=en>)
-- [Conjugate gradients](<https://hrkoyama.github.io/numerical-methods-atlas/methods/cg/?lang=en>)
 - [Red-black Gauss–Seidel](<https://hrkoyama.github.io/numerical-methods-atlas/methods/rbgs/?lang=en>)
 - [Geometric multigrid V-cycle](<https://hrkoyama.github.io/numerical-methods-atlas/methods/multigrid/?lang=en>)
 - [Centered spatial difference](<https://hrkoyama.github.io/numerical-methods-atlas/methods/centered-difference/?lang=en>)
@@ -316,10 +315,6 @@ Resources explicitly registered to the methods, problems and executions of this 
   availability: run
 
   Reference sin(πx)sin(πy) on the unit square; refine CG/MG through 15/31/63 interior nodes and P1 FEM through 4/8/16 subdivisions. Independently evaluate FD maximum errors/true residuals and FEM element-interior L2/H1-seminorm errors.
-- [Pure Neumann compatibility and mean gauge](<https://hrkoyama.github.io/numerical-methods-atlas/validation/poisson-neumann/?lang=en>)
-  availability: run
-
-  Solve singular2D Poisson with compatibility/gauge and reject incompatible source.
 - [Checkerboard diffusion: shared flux, MG and AMG](<https://hrkoyama.github.io/numerical-methods-atlas/validation/checkerboard-diffusion/?lang=en>)
   availability: run
 
@@ -349,10 +344,6 @@ Resources explicitly registered to the methods, problems and executions of this 
 
   Method-specific editions and related sources; fixed-input runs are listed separately.
 - [Successive over-relaxation / SOR — code and checks](<https://hrkoyama.github.io/numerical-methods-atlas/methods/sor/?lang=en#method-execution-en>)
-  availability: source
-
-  Method-specific editions and related sources; fixed-input runs are listed separately.
-- [Conjugate gradients — code and checks](<https://hrkoyama.github.io/numerical-methods-atlas/methods/cg/?lang=en#method-execution-en>)
   availability: source
 
   Method-specific editions and related sources; fixed-input runs are listed separately.

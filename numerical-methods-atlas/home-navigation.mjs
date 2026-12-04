@@ -1,5 +1,5 @@
-import {homeAreas} from './home-overview-data.js?v=3cfa33a3909b';
-import {homeNavigationData} from './atlas-home-data.js?v=c12634956ddd';
+import {homeAreas} from './home-overview-data.js?v=81f519d92719';
+import {homeNavigationData} from './atlas-home-data.js?v=0404c14d1afb';
 
 /** Preserve existing home bookmarks after moving detailed navigation. */
 export function resolveHomeLegacyURL(href, language='en') {

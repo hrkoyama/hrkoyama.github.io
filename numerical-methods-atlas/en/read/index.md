@@ -32,6 +32,7 @@ Start with error and stability, then follow time integration and equations with 
 
 Go from boundary-value problems and sparse solvers to eigenvalues, basis functions, interpolation and quadrature.
 
+- [CG, GMRES and BiCGSTAB: follow the recurrences for the same Ax=b](https://hrkoyama.github.io/numerical-methods-atlas/en/read/krylov-methods/)
 - [Fourier methods: DFT, spectral differentiation and linear evolution](https://hrkoyama.github.io/numerical-methods-atlas/en/read/fourier-spectral/)
 - [Diffusion, elliptic equations, boundary conditions, and iteration](https://hrkoyama.github.io/numerical-methods-atlas/en/read/elliptic/)
 - [Nishikawa's hyperbolic diffusion: iterate a first-order system](https://hrkoyama.github.io/numerical-methods-atlas/en/read/hyperbolic-diffusion/)
@@ -73,6 +74,7 @@ Distinguish derivatives of residuals and solutions, then connect objectives, obs
 Read about reconstruction, limiting and shock robustness, followed by low-Mach conditions and steady iterations.
 
 - [Godunov, HLL, HLLE, HLLC and Roe: numerical fluxes from conservation](https://hrkoyama.github.io/numerical-methods-atlas/en/read/riemann-fluxes/)
+- [HLLD: construct a five-wave, four-intermediate-state flux from MHD conservation](https://hrkoyama.github.io/numerical-methods-atlas/en/read/hlld/)
 - [DG, MUSCL and WENO from one conservation law: unknowns, traces and updates](https://hrkoyama.github.io/numerical-methods-atlas/en/read/dg-muscl-weno/)
 - [Euler reconstruction: PPM, characteristics, WENO-Z and AUSM](https://hrkoyama.github.io/numerical-methods-atlas/en/read/reconstruction/)
 - [Slope limiters: minmod, Superbee, MC, van Leer, and van Albada](https://hrkoyama.github.io/numerical-methods-atlas/en/read/limiters/)

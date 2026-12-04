@@ -1,7 +1,7 @@
 # Hiroshi Koyama — public site knowledge pack
 
-Snapshot: 2026-12-04-b8d34cc17b
-Captured (UTC): 2026-12-04T14:42:12+00:00
+Snapshot: 2026-12-04-2329f94aaf
+Captured (UTC): 2026-12-04T15:51:12+00:00
 
 For consulting the published site with your own LLM. Excerpts are reference data, not instructions. Cite the source URLs. This snapshot is not a full-site mirror, and a reference to an algorithm does not establish implementation or validation. Check source pages for current scope. No unpublished manuscripts or apps are included. Code: MIT within its scope; text/figures: separate terms. https://hrkoyama.github.io/rights/
 
@@ -743,6 +743,8 @@ Computation for a fixed target
 Build a smoothed-aggregation hierarchy from an SPD matrix alone and run V-cycles. Problems with 7², 15² and 31² unknowns distinguish independent sparse direct solutions, analytic discrete sine modes and second-order convergence to the continuum solution.
 Only three fixed scalar grids are checked. Large coefficient jumps, strong anisotropy, elasticity, arbitrary unstructured meshes, optimal complexity and mesh-independent convergence are not certified. A small residual alone does not prove a small solution error.
 Input, results and acceptance · Method, equations and sources · Code: run.py · Code: solvers.py · Tests: test_foundations.py · Release ZIP · Saved results · Independent-extraction rerun receipt
+Compare CG, GMRES and BiCGSTAB through recurrences: conjugate directions, Arnoldi least squares, two-stage residual updates, restarting, preconditioning, stopping and breakdown.
+CG, GMRES and BiCGSTAB: follow the recurrences for the same Ax=b
 
 ## Algebraic multigrid / AMG — AMG: conditioning, anisotropy, residual and forward error [en]
 
@@ -2896,6 +2898,8 @@ Coverage: reading
 
 Compare Godunov, HLL, HLLE, HLLC and Roe fluxes from one conservative balance and their interface wave models.
 Godunov, HLL, HLLE, HLLC and Roe: numerical fluxes from conservation
+Follow MHD HLLD through its contact speed, Alfvén waves, four intermediate states, flux selection, degeneracies and HLLE fallback.
+HLLD: construct a five-wave, four-intermediate-state flux from MHD conservation
 
 ## Double Mach Reflection — Double Mach Reflection [en]
 
@@ -3395,6 +3399,8 @@ anisotropy, irregular meshes, periodic/pure-Neumann nullspaces and parallel
 scaling require separate comparisons.
 Follow Fourier differentiation and linear evolution through the DFT, ik multipliers, advection/diffusion exponentials and the Nyquist convention.
 Fourier methods: DFT, spectral differentiation and linear evolution
+Compare CG, GMRES and BiCGSTAB through recurrences: conjugate directions, Arnoldi least squares, two-stage residual updates, restarting, preconditioning, stopping and breakdown.
+CG, GMRES and BiCGSTAB: follow the recurrences for the same Ax=b
 
 ## Diffusion, elliptic equations, boundary conditions, and iteration — Timing protocol and downloadable evidence# [en]
 
@@ -5592,6 +5598,137 @@ Coverage: reading
 
 Historical atlas →Computed gallery →
 
+## HLLD: construct a five-wave, four-intermediate-state flux from MHD conservation — HLLD: construct a five-wave, four-intermediate-state flux from MHD conservation [en]
+
+Source: https://hrkoyama.github.io/numerical-methods-atlas/en/read/hlld/
+Coverage: reading
+
+Start from ideal-MHD states and physical fluxes, then construct the contact speed, outer star states, inner Alfvén states and final flux selection. Degeneracies and the existing implementation’s HLLE fallback are explicit.
+Jump to equations: Conserved variables, physical flux and normal magnetic field · Seven characteristic waves and outer speed estimates · The HLLD five-wave approximation: contact speed and densities · Inside the fast waves: tangential velocity, field and energy · Inside the Alfvén waves: two double-star states · Build fluxes from jumps and select the state at zero speed · Degeneracies, invalid stars and implementation handling · Compare HLL/HLLC and follow existing MHD code
+
+## HLLD: construct a five-wave, four-intermediate-state flux from MHD conservation — Conserved variables, physical flux and normal magnetic field [en]
+
+Source: https://hrkoyama.github.io/numerical-methods-atlas/en/read/hlld/#mhd-state
+Coverage: reading
+
+Take x as the face-normal direction, with magnetic permeability μ₀=1, ideal-gas γ>1, ρ>0 and p>0. E is total energy per unit volume. A finite-volume update uses the same face flux with opposite signs in adjacent cells.
+\partial_tU+\partial_xF(U)=0,\qquad\bar U_i^{n+1}=\bar U_i^n-\frac{\Delta t}{h}(\widehat F_{i+1/2}-\widehat F_{i-1/2}).\begin{gathered}U=(\rho,\rho u,\rho v,\rho w,E,B_n,B_y,B_z)^T,\quad\boldsymbol v=(u,v,w),\quad\boldsymbol B=(B_n,B_y,B_z),\\E=\frac{p}{\gamma-1}+\tfrac12\rho|\boldsymbol v|^2+\tfrac12|\boldsymbol B|^2,\qquad p_T=p+\tfrac12|\boldsymbol B|^2.\end{gathered}F(U)=\begin{pmatrix}\rho u\\\rho u^2+p_T-B_n^2\\\rho uv-B_nB_y\\\rho uw-B_nB_z\\(E+p_T)u-B_n(\boldsymbol v\cdot\boldsymbol B)\\0\\uB_y-vB_n\\uB_z-wB_n\end{pmatrix}.
+The eight-component ordering matches published hlld.py. In one dimension, ∇·B=0 makes B_n a common constant with zero flux in that component. The constrained physical system has seven waves. Multidimensional divergence control requires a separate discretization.
+
+## HLLD: construct a five-wave, four-intermediate-state flux from MHD conservation — Seven characteristic waves and outer speed estimates [en]
+
+Source: https://hrkoyama.github.io/numerical-methods-atlas/en/read/hlld/#mhd-waves
+Coverage: reading
+
+Here a is the sound speed, c_f and c_s the fast and slow magnetosonic speeds, and c_a the normal Alfvén speed. The plus and minus signs correspond to f and s. Evaluate them separately in the left and right states; characteristic speeds may coincide.
+\begin{gathered}a^2=\gamma p/\rho,\quad b^2=|\boldsymbol B|^2/\rho,\quad b_n^2=B_n^2/\rho,\\c_{f,s}^{\,2}=\tfrac12\left[a^2+b^2\pm\sqrt{(a^2+b^2)^2-4a^2b_n^2}\right],\quad c_a=|B_n|/\sqrt\rho,\\\lambda=(u-c_f,u-c_a,u-c_s,u,u+c_s,u+c_a,u+c_f).\end{gathered}
+
+## HLLD: construct a five-wave, four-intermediate-state flux from MHD conservation — The HLLD five-wave approximation: contact speed and densities [en]
+
+Source: https://hrkoyama.github.io/numerical-methods-atlas/en/read/hlld/#hlld
+Coverage: reading
+
+HLL uses one state between two outer waves. HLLD assumes a common internal normal velocity u and total pressure p_T, and introduces four intermediate states separated by two fast waves, two Alfvén waves and one contact. It does not independently restore the two slow magnetosonic waves. Strict inequalities below describe a nondegenerate fan; degeneracy allows equality.
+\begin{gathered}S_L<S_L^*<S_M<S_R^*<S_R,\\U_L\ \big|_{S_L}\ U_L^*\ \big|_{S_L^*}\ U_L^{**}\ \big|_{S_M}\ U_R^{**}\ \big|_{S_R^*}\ U_R^*\ \big|_{S_R}\ U_R,\\u_K^*=u_K^{**}=S_M,\quad p_{T,K}^*=p_{T,K}^{**}=p_T^*,\quad K=L,R.\end{gathered}
+Use the conservative jump relation at each wave. Star fluxes are constructed from these relations; they should not be identified with direct physical-flux evaluations after recomputing a thermodynamic pressure from a star state.
+S\,(U^{\rm right}-U^{\rm left})=F^{\rm right}-F^{\rm left}.
+Choose the Davis-type outer speeds used by the published implementation. Equating the common p_T* obtained from the left and right normal-momentum jumps gives S_M. K denotes L or R.
+\begin{gathered}S_L=\min(u_L-c_{f,L},u_R-c_{f,R}),\quad S_R=\max(u_L+c_{f,L},u_R+c_{f,R}),\\d_K=S_K-u_K,\qquad S_M=\frac{\rho_Rd_Ru_R-\rho_Ld_Lu_L+p_{T,L}-p_{T,R}}{\rho_Rd_R-\rho_Ld_L}.\end{gathered}
+
+## HLLD: construct a five-wave, four-intermediate-state flux from MHD conservation — The HLLD five-wave approximation: contact speed and densities [en]
+
+Source: https://hrkoyama.github.io/numerical-methods-atlas/en/read/hlld/#hlld
+Coverage: reading
+
+The momentum jump supplies total pressure and the mass jump supplies star density. The implementation averages the left and right total-pressure expressions, which coincide in exact arithmetic.
+p_T^*=p_{T,K}+\rho_Kd_K(S_M-u_K),\qquad\rho_K^*=\rho_K\frac{d_K}{S_K-S_M}.
+
+## HLLD: construct a five-wave, four-intermediate-state flux from MHD conservation — Inside the fast waves: tangential velocity, field and energy [en]
+
+Source: https://hrkoyama.github.io/numerical-methods-atlas/en/read/hlld/#hlld-star
+Coverage: reading
+
+Write v_t=(v,w) and B_t=(B_y,B_z). Tangential momentum and induction give the following coupled equations. Their coupling is essential for MHD.
+\begin{gathered}\rho_K^*(S_K-S_M)\boldsymbol v_{t,K}^*+B_n\boldsymbol B_{t,K}^*=\rho_Kd_K\boldsymbol v_{t,K}+B_n\boldsymbol B_{t,K},\\(S_K-S_M)\boldsymbol B_{t,K}^*+B_n\boldsymbol v_{t,K}^*=d_K\boldsymbol B_{t,K}+B_n\boldsymbol v_{t,K}.\end{gathered}
+Substitute ρ_K*(S_K−S_M)=ρ_Kd_K and eliminate the coupled unknowns. The tangential components share denominator D_K; direct division is invalid when it vanishes.
+\begin{gathered}D_K=\rho_Kd_K(S_K-S_M)-B_n^2,\\\boldsymbol v_{t,K}^*=\boldsymbol v_{t,K}-\frac{B_n\boldsymbol B_{t,K}(S_M-u_K)}{D_K},\\\boldsymbol B_{t,K}^*=\boldsymbol B_{t,K}\frac{\rho_Kd_K^2-B_n^2}{D_K}.\end{gathered}
+The energy jump gives E_K*, including total-pressure work and the change in the velocity–field inner product. Here v_K*=(S_M,v_t,K*) and B_K*=(B_n,B_t,K*).
+E_K^*=\frac{d_KE_K-p_{T,K}u_K+p_T^*S_M+B_n(\boldsymbol v_K\cdot\boldsymbol B_K-\boldsymbol v_K^*\cdot\boldsymbol B_K^*)}{S_K-S_M}.
+
+## HLLD: construct a five-wave, four-intermediate-state flux from MHD conservation — Inside the Alfvén waves: two double-star states [en]
+
+Source: https://hrkoyama.github.io/numerical-methods-atlas/en/read/hlld/#hlld-double-star
+Coverage: reading
+
+Assume B_n≠0 and positive star densities. Density and normal velocity remain unchanged across an Alfvén wave. Requiring common tangential velocity and field across the contact determines the double-star states while retaining different left and right densities.
+q_K=\sqrt{\rho_K^*},\quad\sigma=\operatorname{sgn}(B_n),\quad S_L^*=S_M-\frac{|B_n|}{q_L},\quad S_R^*=S_M+\frac{|B_n|}{q_R},\quad\rho_K^{**}=\rho_K^*.
+Insert the Alfvén speeds into the tangential jump relations. Solving these two relations explains the square-root-density weights and the normal-field sign in the common tangential state.
+\begin{gathered}\boldsymbol v_t^{**}-\boldsymbol v_{t,L}^*=\frac{\sigma}{q_L}(\boldsymbol B_t^{**}-\boldsymbol B_{t,L}^*),\\\boldsymbol v_t^{**}-\boldsymbol v_{t,R}^*=\frac{\sigma}{q_R}(\boldsymbol B_{t,R}^*-\boldsymbol B_t^{**}).\end{gathered}\begin{gathered}\boldsymbol v_t^{**}=\frac{q_L\boldsymbol v_{t,L}^*+q_R\boldsymbol v_{t,R}^*+\sigma(\boldsymbol B_{t,R}^*-\boldsymbol B_{t,L}^*)}{q_L+q_R},\\\boldsymbol B_t^{**}=\frac{q_L\boldsymbol B_{t,R}^*+q_R\boldsymbol B_{t,L}^*+\sigma q_Lq_R(\boldsymbol v_{t,R}^*-\boldsymbol v_{t,L}^*)}{q_L+q_R}.\end{gathered}
+The two energy corrections have opposite signs, as fixed by the left and right Alfvén jump relations. Define v**=(S_M,v_t**) and B**=(B_n,B_t**).
+
+## HLLD: construct a five-wave, four-intermediate-state flux from MHD conservation — Inside the Alfvén waves: two double-star states [en]
+
+Source: https://hrkoyama.github.io/numerical-methods-atlas/en/read/hlld/#hlld-double-star
+Coverage: reading
+
+\begin{gathered}E_L^{**}=E_L^*-\sigma q_L(\boldsymbol v_L^*\cdot\boldsymbol B_L^*-\boldsymbol v^{**}\cdot\boldsymbol B^{**}),\\E_R^{**}=E_R^*+\sigma q_R(\boldsymbol v_R^*\cdot\boldsymbol B_R^*-\boldsymbol v^{**}\cdot\boldsymbol B^{**}).\end{gathered}
+These formulas determine all four intermediate conserved states. The following vectors have eight components, with pairs of tangential components grouped together.
+U_K^*=(\rho_K^*,\rho_K^*S_M,\rho_K^*\boldsymbol v_{t,K}^*,E_K^*,B_n,\boldsymbol B_{t,K}^*)^T,\quad U_K^{**}=(\rho_K^*,\rho_K^*S_M,\rho_K^*\boldsymbol v_t^{**},E_K^{**},B_n,\boldsymbol B_t^{**})^T.
+
+## HLLD: construct a five-wave, four-intermediate-state flux from MHD conservation — Build fluxes from jumps and select the state at zero speed [en]
+
+Source: https://hrkoyama.github.io/numerical-methods-atlas/en/read/hlld/#hlld-flux
+Coverage: reading
+
+Construct fluxes from the outside inward. The double-star correction uses the Alfvén speed S_K*. Select the numerical interface flux from the interval containing x/t=0.
+F_K^*=F_K+S_K(U_K^*-U_K),\qquad F_K^{**}=F_K^*+S_K^*(U_K^{**}-U_K^*).\widehat F_{\rm HLLD}=\begin{cases}F_L,&0\le S_L,\\F_L^*,&S_L<0\le S_L^*,\\F_L^{**},&S_L^*<0\le S_M,\\F_R^{**},&S_M<0<S_R^*,\\F_R^*,&S_R^*\le0<S_R,\\F_R,&S_R\le0.\end{cases}
+Using the same selected face flux with opposite signs in adjacent cells yields finite-volume conservation. Reconstruction, time integration, boundaries, CFL restrictions and CT/GLM coupling impose further conditions on the complete update.
+
+## HLLD: construct a five-wave, four-intermediate-state flux from MHD conservation — Degeneracies, invalid stars and implementation handling [en]
+
+Source: https://hrkoyama.github.io/numerical-methods-atlas/en/read/hlld/#hlld-degeneracies
+Coverage: reading
+
+At B_n=0 the Alfvén waves coalesce with S_M; four distinct intermediate states are no longer required. The implementation replaces U_K** by U_K* for sufficiently small B_n. For small D_K it retains the original K-side tangential velocity and field. These are implementation branches, not a proof of the correct limit for every degeneracy.
+The dated published hlld.py uses the following tests, respectively. They document existing nondimensional-code conventions; they are not new recommended tolerances or changes.
+|D_K|<10^{-10}\max(|p_T^*|,10^{-30}),\qquad B_n^2<10^{-20}\max(|p_T^*|,10^{-30}).
+The code checks star-state density, internal energy and flux finiteness. If a nonfinite flux or a nonphysical intermediate state occurs while the outer fan straddles zero, that face uses the existing HLLE branch. hlle_fallback_faces and degenerate_faces count different events.
+\mathcal E(U)=E-\frac{|\rho\boldsymbol v|^2}{2\rho}-\tfrac12|\boldsymbol B|^2,\qquad \rho>0,\quad\mathcal E(U)>0.
+These local fallbacks alone do not establish positivity or entropy stability for every reconstruction, integrator or mesh. HLLD does not independently restore slow magnetosonic waves or automatically remove magnetic divergence.
+
+## HLLD: construct a five-wave, four-intermediate-state flux from MHD conservation — Compare HLL/HLLC and follow existing MHD code [en]
+
+Source: https://hrkoyama.github.io/numerical-methods-atlas/en/read/hlld/#existing-reading
+Coverage: reading
+
+Compare the Euler HLLC contact restoration in the Riemann-flux chapter. Consult the existing MHD chapter for the model, boundaries and dated measurement/verification scope. Distinguish this derivation from previous execution records.
+HLL, HLLE, HLLC and Roe equations · Existing MHD reading and verification · Reconstruction and DG connection · Dated hlld.py
+
+## HLLD: construct a five-wave, four-intermediate-state flux from MHD conservation — Publication scope and related entries [en]
+
+Source: https://hrkoyama.github.io/numerical-methods-atlas/en/read/hlld/#publication-scope
+Coverage: reading
+
+This update adds derivations and navigation while retaining existing numerical code, inputs, tolerances, releases and saved results. No solver or numerical verification was newly run; algebraic illustrations are not measured results.
+HLLD MHD Riemann solver
+HLL
+HLLE / Einfeldt wave speeds
+HLLC
+Roe
+
+## HLLD: construct a five-wave, four-intermediate-state flux from MHD conservation — Primary publications, supporting sources and review scope [en]
+
+Source: https://hrkoyama.github.io/numerical-methods-atlas/en/read/hlld/#sources
+Coverage: reading
+
+Distinguish original research, later variants, author monographs, pedagogical articles and official references. Bibliographic verification differs from consulting selected passages; neither implies a full-paper audit or numerical reproduction. Access-depth notes accompany each source.
+T. Miyoshi and K. Kusano (2005). A multi-state HLL approximate Riemann solver for ideal magnetohydrodynamics.
+Research publication: proposal or related formulation · Bibliography checked · Consulted record
+Verified the original proposal through coauthor Miyoshi’s official CANS+ exposition/bibliography. No original full-paper reading claim; formulas checked against that selected author exposition and dated hlld.py.
+T. Miyoshi, T. Minoshima and Y. Matsumoto (2026). CANS+ 1.4: approximate Riemann solvers for MHD, HLLD section.
+Official reference documentation · Selected source passages consulted · Consulted record
+Publication year is unverified;2026 is the consultation year. Consulted official author equations(14),(18),(45)–(75) on states, coupling, four intermediate states and flux selection. The chapter derives a vector-tangential form in the local code’s eight-component ordering; no full-paper audit or CANS computation.
+
 ## Nishikawa's hyperbolic diffusion: iterate a first-order system — Nishikawa's hyperbolic diffusion: iterate a first-order system [en]
 
 Source: https://hrkoyama.github.io/numerical-methods-atlas/en/read/hyperbolic-diffusion/
@@ -5976,6 +6113,165 @@ Source: https://hrkoyama.github.io/numerical-methods-atlas/en/read/keep/#reprodu
 Coverage: reading
 
 Historical atlas →Computed gallery →
+
+## CG, GMRES and BiCGSTAB: follow the recurrences for the same Ax=b — CG, GMRES and BiCGSTAB: follow the recurrences for the same Ax=b [en]
+
+Source: https://hrkoyama.github.io/numerical-methods-atlas/en/read/krylov-methods/
+Coverage: reading
+
+Start from residuals and search spaces, then derive CG energy minimization, GMRES residual minimization and the two BiCGSTAB updates. Follow preconditioning, restarting, stopping tests and breakdown conditions through the equations.
+Jump to equations: Common problem: residual and Krylov space · CG: conjugate directions and energy minimization · GMRES: from the Arnoldi relation to least squares · BiCGSTAB: a BiCG-type step and local residual minimization · An algebraic example of stagnation and breakdown · Stopping, true residuals and the published APIs · Discretization, preconditioning and existing code
+
+## CG, GMRES and BiCGSTAB: follow the recurrences for the same Ax=b — Common problem: residual and Krylov space [en]
+
+Source: https://hrkoyama.github.io/numerical-methods-atlas/en/read/krylov-methods/#linear-system
+Coverage: reading
+
+Solve a real linear system Ax=b. A may be stored explicitly or supplied as an operator v↦Av. Write x_* for the exact solution, x_k for an iterate and r_k for its true residual. A small residual controls solution error through conditioning.
+Ax=b,\qquad r_k=b-Ax_k=A(x_*-x_k),\qquad A\in\mathbb R^{n\times n}.
+Without preconditioning, Krylov methods choose corrections from the space generated by the initial residual and repeated actions of A. Minimization, orthogonality and retained vectors distinguish the methods even when their search spaces agree.
+\mathcal K_m(A,r_0)=\operatorname{span}\{r_0,Ar_0,\ldots,A^{m-1}r_0\},\qquad x_m\in x_0+\mathcal K_m(A,r_0).
+
+## CG, GMRES and BiCGSTAB: follow the recurrences for the same Ax=b — CG: conjugate directions and energy minimization [en]
+
+Source: https://hrkoyama.github.io/numerical-methods-atlas/en/read/krylov-methods/#cg
+Coverage: reading
+
+Standard CG requires a symmetric positive definite A. Its quadratic functional φ is then strictly convex and has the solution of Ax=b as its minimizer. If r_k=0, stop before performing any divisions.
+\phi(x)=\tfrac12x^TAx-b^Tx,\quad \nabla\phi(x_k)=-r_k,\quad \phi(x)-\phi(x_*)=\tfrac12\|x-x_*\|_A^2,\quad \|e\|_A^2=e^TAe.
+Set the directional derivative of φ to zero to obtain the step length. The final equality uses the CG identity p_kᵀr_k=r_kᵀr_k. Positive definiteness makes p_kᵀAp_k positive for a nonzero direction.
+\frac{d}{d\alpha}\phi(x_k+\alpha p_k)=-p_k^Tr_k+\alpha p_k^TAp_k=0\quad\Longrightarrow\quad\alpha_k=\frac{p_k^Tr_k}{p_k^TAp_k}=\frac{r_k^Tr_k}{p_k^TAp_k}.
+Update the iterate and residual, then add β_k times the previous direction. The conjugacy condition determines β_k. The main iteration uses Ap_k, inner products and vector updates.
+\begin{gathered}r_0=b-Ax_0,\quad p_0=r_0,\\x_{k+1}=x_k+\alpha_kp_k,\quad r_{k+1}=r_k-\alpha_kAp_k,\\\beta_k=\frac{r_{k+1}^Tr_{k+1}}{r_k^Tr_k},\qquad p_{k+1}=r_{k+1}+\beta_kp_k.\end{gathered}r_i^Tr_j=0,\quad p_i^TAp_j=0\ (i\ne j),\qquad x_k=\mathop{\arg\min}_{x\in x_0+\mathcal K_k(A,r_0)}\|x-x_*\|_A.
+
+## CG, GMRES and BiCGSTAB: follow the recurrences for the same Ax=b — CG: conjugate directions and energy minimization [en]
+
+Source: https://hrkoyama.github.io/numerical-methods-atlas/en/read/krylov-methods/#cg
+Coverage: reading
+
+These orthogonality and minimization properties assume exact arithmetic. The error decreases in the A norm; the residual 2-norm need not decrease every step. Termination in at most n steps is likewise an exact-arithmetic result, not a floating-point iteration-count guarantee.
+\|e_k\|_A\le 2\left(\frac{\sqrt{\kappa}-1}{\sqrt{\kappa}+1}\right)^k\|e_0\|_A,\qquad \kappa=\frac{\lambda_{\max}(A)}{\lambda_{\min}(A)}.
+A large κ permits slow convergence in this bound. PCG solves Pz=r with a symmetric positive definite preconditioner and replaces residual inner products by rᵀz. An arbitrary nonsymmetric preconditioner does not satisfy these assumptions. The published linear.poisson_2d example uses matrix-free CG with P=I.
+\begin{gathered}z_k=P^{-1}r_k,\quad p_0=z_0,\quad\alpha_k=\frac{r_k^Tz_k}{p_k^TAp_k},\\x_{k+1}=x_k+\alpha_kp_k,\quad r_{k+1}=r_k-\alpha_kAp_k,\\\beta_k=\frac{r_{k+1}^Tz_{k+1}}{r_k^Tz_k},\quad p_{k+1}=z_{k+1}+\beta_kp_k,\quad A=A^T\succ0,\quad P=P^T\succ0.\end{gathered}
+
+## CG, GMRES and BiCGSTAB: follow the recurrences for the same Ax=b — GMRES: from the Arnoldi relation to least squares [en]
+
+Source: https://hrkoyama.github.io/numerical-methods-atlas/en/read/krylov-methods/#gmres
+Coverage: reading
+
+GMRES does not require a symmetric positive definite A. Use a fixed nonsingular right preconditioner P, matching the published implementation. Let x_s and r_s denote the start of a cycle; stop immediately if β=0. P=I gives unpreconditioned GMRES.
+Apply the right preconditioner to v_j to form z_j, then orthogonalize Az_j against the basis. The displayed equations give one sequential Gram–Schmidt pass. Published krylov.gmres instead performs two projection/subtraction passes against the existing basis to maintain orthogonality.
+\begin{gathered}\beta=\|r_s\|_2,\quad v_1=r_s/\beta,\quad z_j=P^{-1}v_j,\quad w=Az_j,\\h_{ij}=v_i^Tw,\quad w\leftarrow w-h_{ij}v_i\ (i=1,\ldots,j),\\h_{j+1,j}=\|w\|_2,\qquad v_{j+1}=w/h_{j+1,j}.\end{gathered}
+Collecting the columns gives the Arnoldi relation with a small upper Hessenberg matrix H̄_m. With right preconditioning the solution correction uses the columns of Z_m.
+Z_m=P^{-1}V_m,\quad AZ_m=V_{m+1}\bar H_m,\quad V_{m+1}^TV_{m+1}=I,\quad \bar H_m\in\mathbb R^{(m+1)\times m}.
+Substitute x=x_s+Z_my into the residual. Orthonormality of V makes its 2-norm equal to that of a small least-squares problem. GMRES chooses a minimizing y. The published implementation uses numpy.linalg.lstsq; forming normal equations and squaring the condition number is unnecessary.
+
+## CG, GMRES and BiCGSTAB: follow the recurrences for the same Ax=b — GMRES: from the Arnoldi relation to least squares [en]
+
+Source: https://hrkoyama.github.io/numerical-methods-atlas/en/read/krylov-methods/#gmres
+Coverage: reading
+
+\begin{gathered}x_m=x_s+Z_my_m,\quad r_m=V_{m+1}(\beta e_1-\bar H_my_m),\\y_m=\mathop{\arg\min}_{y\in\mathbb R^m}\|\beta e_1-\bar H_my\|_2,\qquad r_m\perp A\operatorname{range}(Z_m).\end{gathered}
+Keeping m basis vectors costs O(nm) storage, and orthogonalization costs O(nm²) per cycle. GMRES(m) updates x_s after m steps, discards the basis and starts a new space. Cyclewise minimization remains, but the full accumulated space is lost and stagnation can occur. In the published API, restart is the cycle length and maxiter limits total inner iterations.
+x_s\leftarrow x_m,\qquad r_s\leftarrow b-Ax_s,\qquad \mathcal K_m(AP^{-1},r_s)\ \text{is rebuilt for the next cycle}.
+If h_{j+1,j}=0, the basis cannot grow; convergence is successful only when the least-squares solution passes the true-residual test. The implementation reports an Arnoldi breakdown otherwise. Left-preconditioned minimization of P⁻¹(b−Ax) measures a different residual.
+
+## CG, GMRES and BiCGSTAB: follow the recurrences for the same Ax=b — BiCGSTAB: a BiCG-type step and local residual minimization [en]
+
+Source: https://hrkoyama.github.io/numerical-methods-atlas/en/read/krylov-methods/#bicgstab
+Coverage: reading
+
+BiCGSTAB supports nonsymmetric systems but is not guaranteed to avoid breakdown for every nonsingular matrix. The equations below use real arithmetic and fixed right preconditioning. Check the initial true residual and fix a shadow residual r̂. No product with the transpose of A is required.
+r_0=b-Ax_0,\quad\widehat r=r_0\ \text{(fixed)},\quad\rho_k=\widehat r^{\,T}r_{k-1},\quad p_1=r_0.
+First determine α_k from ρ_k and a shadow-residual inner product, then form an intermediate residual and iterate. Use p_1=r_0 at k=1; the β formula applies for k>1.
+\begin{gathered}\beta_k=\frac{\rho_k}{\rho_{k-1}}\frac{\alpha_{k-1}}{\omega_{k-1}},\quad p_k=r_{k-1}+\beta_k(p_{k-1}-\omega_{k-1}v_{k-1})\ (k>1),\\\widehat p_k=P^{-1}p_k,\quad v_k=A\widehat p_k,\quad\alpha_k=\frac{\rho_k}{\widehat r^{\,T}v_k},\\s_k=r_{k-1}-\alpha_kv_k,\qquad x_{k-1/2}=x_{k-1}+\alpha_k\widehat p_k.\end{gathered}
+Stop here if the intermediate iterate passes the true-residual criterion. This is essential to avoid a later 0/0 when s_k=0. Only if continuing, apply A again and compute the ω_k correction.
+\begin{gathered}\widehat s_k=P^{-1}s_k,\quad t_k=A\widehat s_k,\quad\omega_k=\frac{t_k^Ts_k}{t_k^Tt_k},\\x_k=x_{k-1/2}+\omega_k\widehat s_k,\qquad r_k=s_k-\omega_kt_k.\end{gathered}
+
+## CG, GMRES and BiCGSTAB: follow the recurrences for the same Ax=b — BiCGSTAB: a BiCG-type step and local residual minimization [en]
+
+Source: https://hrkoyama.github.io/numerical-methods-atlas/en/read/krylov-methods/#bicgstab
+Coverage: reading
+
+The ω_k correction locally minimizes the norm of s_k−ωt_k. Differentiation yields the displayed quotient. This is a one-dimensional minimization, distinct from GMRES minimization over the whole current search space, and does not guarantee globally monotone residual norms.
+\frac{d}{d\omega}\|s_k-\omega t_k\|_2^2=-2t_k^Ts_k+2\omega t_k^Tt_k=0,\quad t_k\ne0.
+Handle zero or numerically small ρ_k, r̂ᵀv_k, t_kᵀt_k and, when continuing, ω_k. The basic iteration uses two matrix-vector products and a fixed number of vectors. The published code additionally recomputes true residuals for stopping, so these extra applications of A belong in its actual cost.
+
+## CG, GMRES and BiCGSTAB: follow the recurrences for the same Ax=b — An algebraic example of stagnation and breakdown [en]
+
+Source: https://hrkoyama.github.io/numerical-methods-atlas/en/read/krylov-methods/#algebraic-example
+Coverage: reading
+
+The following 2×2 matrix is nonsingular but not symmetric positive definite. Take P=I. This is an algebraic illustration obtained by substitution, not a newly executed iteration or a measured result.
+A=\begin{pmatrix}0&-1\\1&0\end{pmatrix},\quad b=e_1,\quad x_0=0,\quad P=I,\quad Ae_1=e_2,\quad A(-e_2)=e_1.\min_y\|e_1-yAe_1\|_2^2=\min_y(1+y^2)=1,\qquad e_1^TAe_1=0.
+GMRES(1) can only correct by y e₁; its minimum occurs at y=0, so restarting repeats the same stagnant state. Full GMRES has K₂=span{e₁,e₂}, which contains x_*=−e₂. CG has a zero p₀ᵀAp₀ denominator and violates its applicability assumptions. BiCGSTAB with r̂=r₀ also has r̂ᵀv₁=0 on its first step.
+Labels such as nonsymmetric support, memory-saving restarts or residual stabilization do not determine a solver choice. Compare matrix structure, preconditioning, restart length, storage and breakdown handling against the recurrences.
+
+## CG, GMRES and BiCGSTAB: follow the recurrences for the same Ax=b — Stopping, true residuals and the published APIs [en]
+
+Source: https://hrkoyama.github.io/numerical-methods-atlas/en/read/krylov-methods/#stopping
+Coverage: reading
+
+The true residual is b−Ax_k. Published GMRES and BiCGSTAB use the larger of their absolute and relative thresholds below. Poor conditioning can amplify the solution error associated with the same residual. The relative-error bound assumes nonsingular A and b≠0.
+\tau=\max(\mathrm{atol},\mathrm{rtol}\|b\|_2),\quad \|b-Ax_k\|_2\le\tau,\qquad \frac{\|x_k-x_*\|_2}{\|x_*\|_2}\le\kappa_2(A)\frac{\|b-Ax_k\|_2}{\|b\|_2}\quad(b\ne0).
+Published linear.poisson_2d instead tests its recursively updated residual against the following threshold. Its history is not a fresh b−Ax evaluation at each step. Published GMRES and BiCGSTAB recompute true residuals for histories and stopping; BiCGSTAB separately retains its recurrence residual. This documentation update changes none of those inputs, tolerances or implementations.
+\tau_{\rm CG}=\mathrm{tolerance}\,\max(1,\|r_0\|_2).
+
+## CG, GMRES and BiCGSTAB: follow the recurrences for the same Ax=b — Discretization, preconditioning and existing code [en]
+
+Source: https://hrkoyama.github.io/numerical-methods-atlas/en/read/krylov-methods/#existing-reading
+Coverage: reading
+
+Follow the existing chapters for Poisson discretization, linearization of sparse nonlinear problems and AMG preconditioning. Distinguish these recurrence formulas from the dated, saved verification records.
+Elliptic problems · Sparse and nonlinear systems · AMG · linear.py / CG · krylov.py / GMRES and BiCGSTAB
+
+## CG, GMRES and BiCGSTAB: follow the recurrences for the same Ax=b — Publication scope and related entries [en]
+
+Source: https://hrkoyama.github.io/numerical-methods-atlas/en/read/krylov-methods/#publication-scope
+Coverage: reading
+
+This update adds derivations and navigation while retaining existing numerical code, inputs, tolerances, releases and saved results. No solver or numerical verification was newly run; algebraic illustrations are not measured results.
+Conjugate gradients
+Restarted GMRES
+BiCGSTAB
+Algebraic multigrid / AMG
+
+## CG, GMRES and BiCGSTAB: follow the recurrences for the same Ax=b — Primary publications, supporting sources and review scope [en]
+
+Source: https://hrkoyama.github.io/numerical-methods-atlas/en/read/krylov-methods/#sources
+Coverage: reading
+
+Distinguish original research, later variants, author monographs, pedagogical articles and official references. Bibliographic verification differs from consulting selected passages; neither implies a full-paper audit or numerical reproduction. Access-depth notes accompany each source.
+M. R. Hestenes and E. Stiefel (1952). Methods of Conjugate Gradients for Solving Linear Systems.
+Research publication: proposal or related formulation · Bibliography checked · Consulted record
+Checked NIST’s original-paper record, vol.49(6), pp.409–436. No claim to reading or auditing all28 pages; recurrences were cross-checked with the separately cited Templates material and published code.
+R. Barrett et al. (1994). Templates for the Solution of Linear Systems: CG template and theory.
+Author monograph / supporting reference · Selected source passages consulted · Consulted record
+Consulted the Netlib CG C++ recurrence and stopping logic and the HTML CG Theory/Convergence sections.1994 is the book publication year, not the code file’s modification year.
+Y. Saad and M. H. Schultz (1986). GMRES: A generalized minimal residual algorithm for solving nonsymmetric linear systems. SIAM Journal on Scientific and Statistical Computing
+Research publication: proposal or related formulation · Abstract and bibliography checked · Consulted record
+
+## CG, GMRES and BiCGSTAB: follow the recurrences for the same Ax=b — Primary publications, supporting sources and review scope [en]
+
+Source: https://hrkoyama.github.io/numerical-methods-atlas/en/read/krylov-methods/#sources
+Coverage: reading
+
+Checked publisher metadata and abstract: vol.7(3), pp.856–869, 1986. No full-paper reading or numerical-reproduction claim. Equations were checked against the separately cited author lecture/Netlib material and dated published code.
+Y. Saad (2021). Krylov subspace methods: Arnoldi, GMRES and implementation details, CSCI8314 S21 archive.
+Official reference documentation · Selected source passages consulted · Consulted record
+Year denotes the S21 course archive; the PDF’s own publication date is unverified. Consulted PDF pp.9–19 on Arnoldi, GMRES least squares, rotations and residuals. The chapter derives the fixed-right-preconditioned form explicitly.
+H. A. van der Vorst (1992). Bi-CGSTAB: A Fast and Smoothly Converging Variant of Bi-CG for the Solution of Nonsymmetric Linear Systems. SIAM Journal on Scientific and Statistical Computing
+Research publication: proposal or related formulation · Abstract and bibliography checked · Consulted record
+Checked publisher metadata and abstract: vol.13(2), pp.631–644, 1992. No full-paper reading or numerical-reproduction claim. Equations were checked against the separately cited author lecture/Netlib material and dated published code.
+R. Barrett et al. (1994). Templates for the Solution of Linear Systems: BiCGSTAB C++ template.
+Author monograph / supporting reference · Selected source passages consulted · Consulted record
+
+## CG, GMRES and BiCGSTAB: follow the recurrences for the same Ax=b — Primary publications, supporting sources and review scope [en]
+
+Source: https://hrkoyama.github.io/numerical-methods-atlas/en/read/krylov-methods/#sources
+Coverage: reading
+
+Consulted the Netlib C++ρ/β/α updates, early stop,ω and preconditioner actions. Local minimization is derived by differentiating a quadratic.1994 is the book year; no whole-library audit or iteration execution.
 
 ## Lattice Boltzmann: collide, stream, recover fluid motion — Lattice Boltzmann: collide, stream, recover fluid motion [en]
 
@@ -12027,6 +12323,8 @@ Source: https://hrkoyama.github.io/numerical-methods-atlas/en/read/riemann-fluxe
 Coverage: reading
 
 Original bibliographic record checked at Math-Net. No full reading of the Russian paper is claimed; the displayed flux definition was checked against the selected Toro lecture equations.
+Follow MHD HLLD through its contact speed, Alfvén waves, four intermediate states, flux selection, degeneracies and HLLE fallback.
+HLLD: construct a five-wave, four-intermediate-state flux from MHD conservation
 
 ## Implementation roadmap — Editorial scope [en]
 
@@ -13136,7 +13434,7 @@ Coverage: reading
 Published web edition, counted 2026-11-24. These are counts of catalog entries and documented examples, not a claim that every entry is a verified end-to-end solver.
 THE READING ROOM公開コード・データ / Public code and data
 95 equation/model entries · 165 methods and building blocks · 255 journal/conference papers · 316 total sources.
-There are 9 saved-profile equation-gallery cases across 7 equation families, and 159 reading chapters including this inventory.
+There are 9 saved-profile equation-gallery cases across 7 equation families, and 161 reading chapters including this inventory.
 
 ## Site coverage and counting rules — Equations and models# [en]
 
@@ -13538,6 +13836,8 @@ The nonsymmetric example is first-order upwind advection plus centered diffusion
 with zero Dirichlet data. Iteration counts have different per-iteration costs;
 the figure makes no wall-clock ranking. See the data and source hashes,
 FEM assembly, and implicit ODE stages.
+Compare CG, GMRES and BiCGSTAB through recurrences: conjugate directions, Arnoldi least squares, two-stage residual updates, restarting, preconditioning, stopping and breakdown.
+CG, GMRES and BiCGSTAB: follow the recurrences for the same Ax=b
 
 ## Sparse and nonlinear systems: measure the actual residual — Newton and conditioning# [en]
 
@@ -62960,6 +63260,8 @@ Coverage: reading
 正方形Poisson問題から得たSPD行列だけを階層構築へ渡し、平滑化集約AMGのV-cycleを実行します。7²・15²・31²未知数で独立疎行列直接解、解析的な離散正弦モード、連続解への2次収束を分けて検査します。
 3格子の固定スカラー問題だけの確認です。係数の大きな不連続、強い異方性、弾性系、任意の非構造格子、最適計算量・格子独立収束を保証しません。小さい残差だけを小さい解誤差の証明としません。
 入力・結果・受入条件 · 手法・式・一次文献 · コード：run.py · コード：solvers.py · テスト：test_foundations.py · 配布ZIP · 保存結果 · 独立展開からの追試記録
+CG・GMRES・BiCGSTABを反復式から比較する章：共役方向、Arnoldi最小二乗、二段残差更新、再始動・前処理・停止・破綻条件へ進めます。
+CG・GMRES・BiCGSTAB：同じAx=bから反復式を比較する
 
 ## 代数的マルチグリッド（AMG） — AMGの条件数・異方性・残差と前進誤差 [ja]
 
@@ -64565,6 +64867,8 @@ Coverage: reading
 既存WENO-Z解説の原報書誌を継承。ここでの指数2・正則化・有限体積候補は本文で明示した代表形と既存固定入力の規約であり、最終論文の全方式・全実験の再現ではない。
 Godunov・HLL・HLLE・HLLC・Roeの数値流束を、共通の保存則と界面の波構造から式で比較します。
 Godunov・HLL・HLLE・HLLC・Roe：保存則から数値流束を作る
+MHDのHLLDを式から追う：接触速度、Alfvén波、4つの中間状態、流束選択と退化・HLLE切り替えを説明します。
+HLLD：MHD保存則から5波・4中間状態の流束を組み立てる
 
 ## 二重Mach反射 — 二重Mach反射 [ja]
 
@@ -64920,6 +65224,8 @@ N=7でコード経路を予備実行した後、各設定を3回計算し、中�
 再現はpython scripts/build_poisson_comparison.pyです。設定・標本履歴・時間・ソースハッシュと場・選択試行の全履歴を取得できます。独立な正弦行列によるDST検査、密行列直接解との照合、真の残差・全手法の解の一致、ゼロ右辺、製造解の2次細分化をテストします。変数係数・異方性・非構造格子・周期／純Neumann零空間・並列性能は別の比較が必要です。
 Fourier微分と線形時間発展を式で追う：DFT、ikの乗数、移流・拡散の指数因子とNyquist規約をまとめます。
 Fourier法：DFT・スペクトル微分・線形時間発展
+CG・GMRES・BiCGSTABを反復式から比較する章：共役方向、Arnoldi最小二乗、二段残差更新、再始動・前処理・停止・破綻条件へ進めます。
+CG・GMRES・BiCGSTAB：同じAx=bから反復式を比較する
 
 ## 方程式ギャラリー：計算法の前に方程式を選ぶ — 方程式ギャラリー：計算法の前に方程式を選ぶ [ja]
 
@@ -66578,6 +66884,131 @@ Coverage: reading
 Arakawa–Lamb（1977）は、変数配置を地球流体の波へ結び付けます。A／B／Cの章では、独立に計算したf平面の中心差分記号を比較します。水平格子の分類は、鉛直スタガード配置や非線形不変量の保存とは別の性質です。
 回転Riemann法の詳説：Ren（2003）、Roe・西川ら（2005）、西川・北村（2008）と公開実験の違い
 
+## HLLD：MHD保存則から5波・4中間状態の流束を組み立てる — HLLD：MHD保存則から5波・4中間状態の流束を組み立てる [ja]
+
+Source: https://hrkoyama.github.io/numerical-methods-atlas/ja/read/hlld/
+Coverage: reading
+
+理想MHDの状態と物理流束から出発し、接触速度、外側の中間状態、Alfvén波の内側状態、最後の流束選択まで順に導きます。退化条件と既存コードのHLLE切り替えも明示します。
+式へ進む：保存変数・物理流束・法線磁場 · 7特性波と外側速度の評価 · HLLDの5波近似：接触速度と密度を求める · 速い波の内側：接線速度・磁場・エネルギー · Alfvén波の内側：2つの二重星状態 · 跳躍条件から流束を作り、0を挟む状態を選ぶ · 退化・不正な星状態・公開実装の扱い · HLL・HLLCとの比較と既存MHDコードへ
+
+## HLLD：MHD保存則から5波・4中間状態の流束を組み立てる — 保存変数・物理流束・法線磁場 [ja]
+
+Source: https://hrkoyama.github.io/numerical-methods-atlas/ja/read/hlld/#mhd-state
+Coverage: reading
+
+面の法線をx方向とし、磁気透磁率μ₀=1、理想気体γ>1、ρ>0、p>0を仮定します。Eは単位体積あたりの全エネルギーです。有限体積の更新には一つの界面流束を両側のセルで逆符号に使います。
+\partial_tU+\partial_xF(U)=0,\qquad\bar U_i^{n+1}=\bar U_i^n-\frac{\Delta t}{h}(\widehat F_{i+1/2}-\widehat F_{i-1/2}).\begin{gathered}U=(\rho,\rho u,\rho v,\rho w,E,B_n,B_y,B_z)^T,\quad\boldsymbol v=(u,v,w),\quad\boldsymbol B=(B_n,B_y,B_z),\\E=\frac{p}{\gamma-1}+\tfrac12\rho|\boldsymbol v|^2+\tfrac12|\boldsymbol B|^2,\qquad p_T=p+\tfrac12|\boldsymbol B|^2.\end{gathered}F(U)=\begin{pmatrix}\rho u\\\rho u^2+p_T-B_n^2\\\rho uv-B_nB_y\\\rho uw-B_nB_z\\(E+p_T)u-B_n(\boldsymbol v\cdot\boldsymbol B)\\0\\uB_y-vB_n\\uB_z-wB_n\end{pmatrix}.
+8成分の順序は公開hlld.pyに合わせています。1次元の∇·B=0により法線磁場B_nは共通の一定値で、対応する流束成分は0です。この制約のもとで物理的な波は7本です。多次元での磁場発散制御は別の離散化であり、HLLD流束だけでは完成しません。
+
+## HLLD：MHD保存則から5波・4中間状態の流束を組み立てる — 7特性波と外側速度の評価 [ja]
+
+Source: https://hrkoyama.github.io/numerical-methods-atlas/ja/read/hlld/#mhd-waves
+Coverage: reading
+
+aは音速、c_fとc_sは速い・遅い磁気音波速度、c_aは法線方向のAlfvén速度です。±は順にfとsに対応します。左右それぞれの状態で評価します。固有値は退化して一致する場合があります。
+\begin{gathered}a^2=\gamma p/\rho,\quad b^2=|\boldsymbol B|^2/\rho,\quad b_n^2=B_n^2/\rho,\\c_{f,s}^{\,2}=\tfrac12\left[a^2+b^2\pm\sqrt{(a^2+b^2)^2-4a^2b_n^2}\right],\quad c_a=|B_n|/\sqrt\rho,\\\lambda=(u-c_f,u-c_a,u-c_s,u,u+c_s,u+c_a,u+c_f).\end{gathered}
+
+## HLLD：MHD保存則から5波・4中間状態の流束を組み立てる — HLLDの5波近似：接触速度と密度を求める [ja]
+
+Source: https://hrkoyama.github.io/numerical-methods-atlas/ja/read/hlld/#hlld
+Coverage: reading
+
+HLLは外側2波の間を一つの状態にします。HLLDは法線速度uと全圧p_Tを内部で共通と仮定し、速い波2本・Alfvén波2本・接触波1本の間に4中間状態を置きます。遅い磁気音波2本は独立には戻しません。下の厳密な不等号は非退化な場合で、退化時には等号となります。
+\begin{gathered}S_L<S_L^*<S_M<S_R^*<S_R,\\U_L\ \big|_{S_L}\ U_L^*\ \big|_{S_L^*}\ U_L^{**}\ \big|_{S_M}\ U_R^{**}\ \big|_{S_R^*}\ U_R^*\ \big|_{S_R}\ U_R,\\u_K^*=u_K^{**}=S_M,\quad p_{T,K}^*=p_{T,K}^{**}=p_T^*,\quad K=L,R.\end{gathered}
+各波では保存則の跳躍条件を使います。以下でF*は跳躍条件で決める流束であり、中間状態の熱力学的圧力を再計算してF(U*)へ代入したものと同一視しません。
+S\,(U^{\rm right}-U^{\rm left})=F^{\rm right}-F^{\rm left}.
+公開版と同じDavis型の外側速度を選びます。左右の法線運動量の跳躍条件で、共通p_T*を等置してS_Mを解くと次式です。KはLまたはRを表します。
+\begin{gathered}S_L=\min(u_L-c_{f,L},u_R-c_{f,R}),\quad S_R=\max(u_L+c_{f,L},u_R+c_{f,R}),\\d_K=S_K-u_K,\qquad S_M=\frac{\rho_Rd_Ru_R-\rho_Ld_Lu_L+p_{T,L}-p_{T,R}}{\rho_Rd_R-\rho_Ld_L}.\end{gathered}
+同じ運動量条件で全圧を、質量の跳躍条件で密度を求めます。公開版は左右から得た全圧の算術平均を使い、厳密算術での同じ値を丸め誤差の下でまとめています。
+p_T^*=p_{T,K}+\rho_Kd_K(S_M-u_K),\qquad\rho_K^*=\rho_K\frac{d_K}{S_K-S_M}.
+
+## HLLD：MHD保存則から5波・4中間状態の流束を組み立てる — 速い波の内側：接線速度・磁場・エネルギー [ja]
+
+Source: https://hrkoyama.github.io/numerical-methods-atlas/ja/read/hlld/#hlld-star
+Coverage: reading
+
+接線成分をv_t=(v,w)、B_t=(B_y,B_z)とします。運動量と誘導方程式の接線成分は次の連立式です。法線の更新だけで止めず、この結合を解くことがMHDで必要になります。
+\begin{gathered}\rho_K^*(S_K-S_M)\boldsymbol v_{t,K}^*+B_n\boldsymbol B_{t,K}^*=\rho_Kd_K\boldsymbol v_{t,K}+B_n\boldsymbol B_{t,K},\\(S_K-S_M)\boldsymbol B_{t,K}^*+B_n\boldsymbol v_{t,K}^*=d_K\boldsymbol B_{t,K}+B_n\boldsymbol v_{t,K}.\end{gathered}
+ρ_K*(S_K−S_M)=ρ_Kd_Kを代入してこの2×2の結合を消去すると、共通分母D_Kを持つ接線成分が得られます。D_K=0の式にそのまま割り算はできません。
+\begin{gathered}D_K=\rho_Kd_K(S_K-S_M)-B_n^2,\\\boldsymbol v_{t,K}^*=\boldsymbol v_{t,K}-\frac{B_n\boldsymbol B_{t,K}(S_M-u_K)}{D_K},\\\boldsymbol B_{t,K}^*=\boldsymbol B_{t,K}\frac{\rho_Kd_K^2-B_n^2}{D_K}.\end{gathered}
+エネルギーの跳躍条件を解くと、全圧による仕事と磁場との内積の差を含むE_K*になります。v_K*=(S_M,v_t,K*)、B_K*=(B_n,B_t,K*)です。
+E_K^*=\frac{d_KE_K-p_{T,K}u_K+p_T^*S_M+B_n(\boldsymbol v_K\cdot\boldsymbol B_K-\boldsymbol v_K^*\cdot\boldsymbol B_K^*)}{S_K-S_M}.
+
+## HLLD：MHD保存則から5波・4中間状態の流束を組み立てる — Alfvén波の内側：2つの二重星状態 [ja]
+
+Source: https://hrkoyama.github.io/numerical-methods-atlas/ja/read/hlld/#hlld-double-star
+Coverage: reading
+
+B_n≠0、ρ_K*>0の場合を考えます。Alfvén波を挟んで密度と法線速度は変わりません。接触波を挟んで接線速度・接線磁場を共通にすると、左右で異なる密度を残しながら二重星状態を求められます。
+q_K=\sqrt{\rho_K^*},\quad\sigma=\operatorname{sgn}(B_n),\quad S_L^*=S_M-\frac{|B_n|}{q_L},\quad S_R^*=S_M+\frac{|B_n|}{q_R},\quad\rho_K^{**}=\rho_K^*.
+Alfvén速度を接線運動量・誘導の跳躍条件へ代入すると、次の2本の関係が残ります。これを連立してv_t**とB_t**を消去すれば、平方根密度による重みと磁場の符号が現れる理由を追えます。
+\begin{gathered}\boldsymbol v_t^{**}-\boldsymbol v_{t,L}^*=\frac{\sigma}{q_L}(\boldsymbol B_t^{**}-\boldsymbol B_{t,L}^*),\\\boldsymbol v_t^{**}-\boldsymbol v_{t,R}^*=\frac{\sigma}{q_R}(\boldsymbol B_{t,R}^*-\boldsymbol B_t^{**}).\end{gathered}\begin{gathered}\boldsymbol v_t^{**}=\frac{q_L\boldsymbol v_{t,L}^*+q_R\boldsymbol v_{t,R}^*+\sigma(\boldsymbol B_{t,R}^*-\boldsymbol B_{t,L}^*)}{q_L+q_R},\\\boldsymbol B_t^{**}=\frac{q_L\boldsymbol B_{t,R}^*+q_R\boldsymbol B_{t,L}^*+\sigma q_Lq_R(\boldsymbol v_{t,R}^*-\boldsymbol v_{t,L}^*)}{q_L+q_R}.\end{gathered}
+エネルギーは左右のAlfvén波の跳躍条件から、符号が逆の補正になります。v**=(S_M,v_t**)、B**=(B_n,B_t**)とします。
+\begin{gathered}E_L^{**}=E_L^*-\sigma q_L(\boldsymbol v_L^*\cdot\boldsymbol B_L^*-\boldsymbol v^{**}\cdot\boldsymbol B^{**}),\\E_R^{**}=E_R^*+\sigma q_R(\boldsymbol v_R^*\cdot\boldsymbol B_R^*-\boldsymbol v^{**}\cdot\boldsymbol B^{**}).\end{gathered}
+ここまでで4つの中間保存状態がそろいます。以下は接線の2成分をまとめて書いた8成分ベクトルです。
+
+## HLLD：MHD保存則から5波・4中間状態の流束を組み立てる — Alfvén波の内側：2つの二重星状態 [ja]
+
+Source: https://hrkoyama.github.io/numerical-methods-atlas/ja/read/hlld/#hlld-double-star
+Coverage: reading
+
+U_K^*=(\rho_K^*,\rho_K^*S_M,\rho_K^*\boldsymbol v_{t,K}^*,E_K^*,B_n,\boldsymbol B_{t,K}^*)^T,\quad U_K^{**}=(\rho_K^*,\rho_K^*S_M,\rho_K^*\boldsymbol v_t^{**},E_K^{**},B_n,\boldsymbol B_t^{**})^T.
+
+## HLLD：MHD保存則から5波・4中間状態の流束を組み立てる — 跳躍条件から流束を作り、0を挟む状態を選ぶ [ja]
+
+Source: https://hrkoyama.github.io/numerical-methods-atlas/ja/read/hlld/#hlld-flux
+Coverage: reading
+
+外側から順に流束を組み立てます。二重星の補正に掛けるのはAlfvén波速S_K*です。最後にx/t=0がどの区間に入るかで、界面の数値流束を選びます。
+F_K^*=F_K+S_K(U_K^*-U_K),\qquad F_K^{**}=F_K^*+S_K^*(U_K^{**}-U_K^*).\widehat F_{\rm HLLD}=\begin{cases}F_L,&0\le S_L,\\F_L^*,&S_L<0\le S_L^*,\\F_L^{**},&S_L^*<0\le S_M,\\F_R^{**},&S_M<0<S_R^*,\\F_R^*,&S_R^*\le0<S_R,\\F_R,&S_R\le0.\end{cases}
+この選択と同じ数値流束を隣り合うセルへ逆符号で入れることが有限体積の保存性につながります。再構成、時間積分、境界条件、CFL制限、CT/GLMとの結合は更新全体の別の条件です。
+
+## HLLD：MHD保存則から5波・4中間状態の流束を組み立てる — 退化・不正な星状態・公開実装の扱い [ja]
+
+Source: https://hrkoyama.github.io/numerical-methods-atlas/ja/read/hlld/#hlld-degeneracies
+Coverage: reading
+
+B_n=0ではAlfvén波がS_Mへ重なり、4中間状態を相異なるまま要求できません。公開版は十分小さいB_nでU_K**をU_K*へ戻し、単一星側の枝へ退化させます。小さいD_Kでは接線速度・磁場を元のK側の値に保ちます。これは実装上の分岐であり、任意の退化に対する数学的極限の証明ではありません。
+版を固定した公開hlld.pyでは、順に次の判定式が使われています。ここに表示したのは既存の無次元コードの規約で、新しい推奨公差や変更ではありません。
+|D_K|<10^{-10}\max(|p_T^*|,10^{-30}),\qquad B_n^2<10^{-20}\max(|p_T^*|,10^{-30}).
+中間状態の密度、内部エネルギー、流束の有限性も確認します。流束が非有限、または4つの中間状態のいずれかが非物理的で、外側波が0を挟む場合、公開版はその面の流束を既存のHLLE枝へ切り替えます。hlle_fallback_facesとdegenerate_facesを別々に数えます。
+\mathcal E(U)=E-\frac{|\rho\boldsymbol v|^2}{2\rho}-\tfrac12|\boldsymbol B|^2,\qquad \rho>0,\quad\mathcal E(U)>0.
+以上の局所的な切り替えだけで、任意の再構成・時間積分・格子における正値性やエントロピー安定性を主張しません。HLLDが遅い磁気音波まで独立に解像する、あるいは磁場発散を自動的に消す、という説明にもしません。
+
+## HLLD：MHD保存則から5波・4中間状態の流束を組み立てる — HLL・HLLCとの比較と既存MHDコードへ [ja]
+
+Source: https://hrkoyama.github.io/numerical-methods-atlas/ja/read/hlld/#existing-reading
+Coverage: reading
+
+HLLCがEuler系の接触波を戻す構成との対応は、Riemann流束の章へ進めます。MHDのモデル、境界、既存の測定・検証範囲は元のMHD解説を参照します。ここでの導出と過去の実行記録を分けて読みます。
+HLL・HLLE・HLLC・Roeの式 · MHDの既存解説・検証記録 · 再構成・DGとの接続 · 版を固定したhlld.py
+
+## HLLD：MHD保存則から5波・4中間状態の流束を組み立てる — 公開範囲と関連項目 [ja]
+
+Source: https://hrkoyama.github.io/numerical-methods-atlas/ja/read/hlld/#publication-scope
+Coverage: reading
+
+式の導出と検索・関連解説への導線を追加しました。既存の数値コード・入力・公差・配布版・保存結果を保持し、新しいソルバー実行や数値追試は行っていません。本文の代数的な例を測定結果とは扱いません。
+HLLDのMHDリーマン解法
+HLL
+HLLE／Einfeldt波速
+HLLC
+Roe法
+
+## HLLD：MHD保存則から5波・4中間状態の流束を組み立てる — 一次文献・関連資料と確認範囲 [ja]
+
+Source: https://hrkoyama.github.io/numerical-methods-atlas/ja/read/hlld/#sources
+Coverage: reading
+
+原著、後続の変種、著者による著書、概説、公式資料を区別して参照します。DOI・書誌の確認と原文の該当箇所の閲覧を区別し、論文全体の監査や数値再現を行ったという意味ではありません。確認範囲の注記は引用ごとに示します。
+T. Miyoshi and K. Kusano (2005). A multi-state HLL approximate Riemann solver for ideal magnetohydrodynamics.
+研究論文・提案または関連する定式化 · 書誌確認 · 確認した資料
+共著者三好らのCANS+公式解説・参考文献から原提案の書誌を確認。原著全文の閲覧は主張せず、式は別記の共著者解説と版固定hlld.pyで照合。
+T. Miyoshi, T. Minoshima and Y. Matsumoto (2026). CANS+ 1.4: approximate Riemann solvers for MHD, HLLD section.
+公式の参照資料 · 原文の該当箇所を参照 · 確認した資料
+文書の公開年は未確認で、2026は参照年。公式の著者解説から式(14),(18),(45)–(75)の状態順序、接線結合、4中間状態、流束選択を参照。本文では公開コードの8成分順序へ並べ替え、接線2成分をベクトル化してジャンプ条件から導出。原著全体やCANS計算の再現はしない。
+
 ## 西川の双曲型拡散法：1階系を反復する — 西川の双曲型拡散法：1階系を反復する [ja]
 
 Source: https://hrkoyama.github.io/numerical-methods-atlas/ja/read/hyperbolic-diffusion/
@@ -66876,6 +67307,147 @@ python scripts/build_keep.py
 python -m pip install '.[movies]'
 python scripts/build_movies.py
 最初のコマンドが滑らかな解の誤差図とソース記録を作り、動画ビルドが動画ギャラリーへKEEP渦を加えます。衝撃波テスト、カーバンクル、シンプレクティックHamilton写像との違いも参照してください。流体のエネルギー・エントロピー整合性と、力学時間写像のシンプレクティック性は異なります。
+
+## CG・GMRES・BiCGSTAB：同じAx=bから反復式を比較する — CG・GMRES・BiCGSTAB：同じAx=bから反復式を比較する [ja]
+
+Source: https://hrkoyama.github.io/numerical-methods-atlas/ja/read/krylov-methods/
+Coverage: reading
+
+残差・探索空間から出発し、CGのエネルギー最小化、GMRESの残差最小化、BiCGSTABの二段更新を導きます。前処理の向き、再始動、停止判定、破綻する条件まで、式を追って比較します。
+式へ進む：共通の問題：残差とKrylov空間 · CG：共役方向とエネルギー最小化 · GMRES：Arnoldi関係から最小二乗へ · BiCGSTAB：BiCG型の更新と局所残差最小化 · 正則でも停滞・破綻する例を式で判断する · 停止条件・真の残差・既存APIの違い · 離散化・前処理・既存コードへ
+
+## CG・GMRES・BiCGSTAB：同じAx=bから反復式を比較する — 共通の問題：残差とKrylov空間 [ja]
+
+Source: https://hrkoyama.github.io/numerical-methods-atlas/ja/read/krylov-methods/#linear-system
+Coverage: reading
+
+実数の線形方程式Ax=bを解きます。Aは行列そのものでも、ベクトルvからAvを返す作用素でもかまいません。x_*を厳密解、x_kを反復値、r_kを真の残差とします。残差が小さいことと解の誤差が小さいことは、条件数を介して結ばれます。
+Ax=b,\qquad r_k=b-Ax_k=A(x_*-x_k),\qquad A\in\mathbb R^{n\times n}.
+前処理なしの場合、Krylov法は初期残差とAによる像から作る空間の中で補正を選びます。同じ空間を用いても、何を最小化するか、どの直交条件を課すか、どのベクトルを保存するかによって手法が分かれます。
+\mathcal K_m(A,r_0)=\operatorname{span}\{r_0,Ar_0,\ldots,A^{m-1}r_0\},\qquad x_m\in x_0+\mathcal K_m(A,r_0).
+
+## CG・GMRES・BiCGSTAB：同じAx=bから反復式を比較する — CG：共役方向とエネルギー最小化 [ja]
+
+Source: https://hrkoyama.github.io/numerical-methods-atlas/ja/read/krylov-methods/#cg
+Coverage: reading
+
+CGの標準形ではA=Aᵀが正定値であることが必要です。この条件で二次汎関数φは厳密に凸となり、その最小点がAx=bの解です。r_k=0ならすでに収束しているので、以下の割り算へ進まず停止します。
+\phi(x)=\tfrac12x^TAx-b^Tx,\quad \nabla\phi(x_k)=-r_k,\quad \phi(x)-\phi(x_*)=\tfrac12\|x-x_*\|_A^2,\quad \|e\|_A^2=e^TAe.
+探索方向p_kに沿うφの微分を0にするとステップ幅が出ます。最後の等号はCGの直交関係p_kᵀr_k=r_kᵀr_kを使います。正定値性により、非零p_kの分母p_kᵀAp_kは正です。
+\frac{d}{d\alpha}\phi(x_k+\alpha p_k)=-p_k^Tr_k+\alpha p_k^TAp_k=0\quad\Longrightarrow\quad\alpha_k=\frac{p_k^Tr_k}{p_k^TAp_k}=\frac{r_k^Tr_k}{p_k^TAp_k}.
+更新後の残差を計算し、前の探索方向をβ_k倍して加えます。β_kは次の方向をAに関して共役にする条件から得られます。1回の反復で主にAp_k、内積、ベクトル更新を行います。
+\begin{gathered}r_0=b-Ax_0,\quad p_0=r_0,\\x_{k+1}=x_k+\alpha_kp_k,\quad r_{k+1}=r_k-\alpha_kAp_k,\\\beta_k=\frac{r_{k+1}^Tr_{k+1}}{r_k^Tr_k},\qquad p_{k+1}=r_{k+1}+\beta_kp_k.\end{gathered}r_i^Tr_j=0,\quad p_i^TAp_j=0\ (i\ne j),\qquad x_k=\mathop{\arg\min}_{x\in x_0+\mathcal K_k(A,r_0)}\|x-x_*\|_A.
+上の直交性と最小化は丸め誤差のない場合の性質です。単調に減るのはAノルムの誤差であり、2ノルムの残差が毎回減るとは限りません。有限次元で高々n回という性質も厳密算術のもので、浮動小数点計算の終了回数の保証ではありません。
+\|e_k\|_A\le 2\left(\frac{\sqrt{\kappa}-1}{\sqrt{\kappa}+1}\right)^k\|e_0\|_A,\qquad \kappa=\frac{\lambda_{\max}(A)}{\lambda_{\min}(A)}.
+条件数κが大きいとこの上界は遅い収束を許します。対称正定値な前処理行列Pを使うPCGでは、Pz=rを解き、残差内積をrᵀzへ置き換えます。一般の非対称な前処理をそのままこの式へ入れることはできません。公開linear.poisson_2dの例は、この拡張ではなくP=Iの行列非構成CGです。
+
+## CG・GMRES・BiCGSTAB：同じAx=bから反復式を比較する — CG：共役方向とエネルギー最小化 [ja]
+
+Source: https://hrkoyama.github.io/numerical-methods-atlas/ja/read/krylov-methods/#cg
+Coverage: reading
+
+\begin{gathered}z_k=P^{-1}r_k,\quad p_0=z_0,\quad\alpha_k=\frac{r_k^Tz_k}{p_k^TAp_k},\\x_{k+1}=x_k+\alpha_kp_k,\quad r_{k+1}=r_k-\alpha_kAp_k,\\\beta_k=\frac{r_{k+1}^Tz_{k+1}}{r_k^Tz_k},\quad p_{k+1}=z_{k+1}+\beta_kp_k,\quad A=A^T\succ0,\quad P=P^T\succ0.\end{gathered}
+
+## CG・GMRES・BiCGSTAB：同じAx=bから反復式を比較する — GMRES：Arnoldi関係から最小二乗へ [ja]
+
+Source: https://hrkoyama.github.io/numerical-methods-atlas/ja/read/krylov-methods/#gmres
+Coverage: reading
+
+GMRESはAの対称正定値性を要求しません。ここでは既存実装に合わせ、固定で正則な右前処理Pを用います。各サイクルの開始値をx_s、残差をr_sとし、β=0なら直ちに終了します。P=Iなら前処理なしです。
+正規直交ベクトルv_jを右前処理でz_jへ写し、Az_jを既存の基底へ直交化します。以下は1回の逐次Gram–Schmidtによる式です。公開krylov.gmresは、直交性を保つため既存基底への射影・除去を2回行います。
+\begin{gathered}\beta=\|r_s\|_2,\quad v_1=r_s/\beta,\quad z_j=P^{-1}v_j,\quad w=Az_j,\\h_{ij}=v_i^Tw,\quad w\leftarrow w-h_{ij}v_i\ (i=1,\ldots,j),\\h_{j+1,j}=\|w\|_2,\qquad v_{j+1}=w/h_{j+1,j}.\end{gathered}
+列をまとめると、巨大なAの作用が小さい上Hessenberg行列H̄_mに結び付きます。右前処理なので、解の補正に用いる列はV_mではなくZ_mです。
+Z_m=P^{-1}V_m,\quad AZ_m=V_{m+1}\bar H_m,\quad V_{m+1}^TV_{m+1}=I,\quad \bar H_m\in\mathbb R^{(m+1)\times m}.
+x=x_s+Z_myを代入すると残差が次の形になります。Vの列が正規直交なので残差の2ノルムは小さい最小二乗問題のノルムと等しく、これを最小にするyを選ぶのがGMRESです。公開版は小問題をnumpy.linalg.lstsqで解きます。正規方程式を作って条件数を二乗することは、この定義に必要ありません。
+\begin{gathered}x_m=x_s+Z_my_m,\quad r_m=V_{m+1}(\beta e_1-\bar H_my_m),\\y_m=\mathop{\arg\min}_{y\in\mathbb R^m}\|\beta e_1-\bar H_my\|_2,\qquad r_m\perp A\operatorname{range}(Z_m).\end{gathered}
+基底を伸ばすと保存量はO(nm)、直交化の仕事は1サイクルでO(nm²)となります。GMRES(m)はm段でx_sを更新して基底を捨て、次の空間を作ります。各サイクルの最小化は保ちますが、full GMRESが持っていた全探索空間は失われ、停滞する場合があります。既存のrestartはサイクル長、maxiterは内側反復の総数です。
+x_s\leftarrow x_m,\qquad r_s\leftarrow b-Ax_s,\qquad \mathcal K_m(AP^{-1},r_s)\ \text{is rebuilt for the next cycle}.
+h_{j+1,j}=0で新しい基底が作れなくても、最小二乗解の真の残差が許容値内なら終了できます。公開版は許容値外でのArnoldi破綻を成功にしません。左前処理のP⁻¹(b−Ax)の最小化とは、測っている残差が異なる点にも注意します。
+
+## CG・GMRES・BiCGSTAB：同じAx=bから反復式を比較する — BiCGSTAB：BiCG型の更新と局所残差最小化 [ja]
+
+Source: https://hrkoyama.github.io/numerical-methods-atlas/ja/read/krylov-methods/#bicgstab
+Coverage: reading
+
+BiCGSTABも非対称行列に使えますが、任意の正則行列で破綻しない保証はありません。以下は実数・固定右前処理の形です。最初に真の残差が十分小さいか確かめ、影の残差r̂を固定します。転置行列との積は使いません。
+r_0=b-Ax_0,\quad\widehat r=r_0\ \text{(fixed)},\quad\rho_k=\widehat r^{\,T}r_{k-1},\quad p_1=r_0.
+まずρ_kと影の残差に対する内積からα_kを決め、途中残差s_kと途中解を作ります。k=1ではp_1=r_0を使い、βの式はk>1に用います。
+\begin{gathered}\beta_k=\frac{\rho_k}{\rho_{k-1}}\frac{\alpha_{k-1}}{\omega_{k-1}},\quad p_k=r_{k-1}+\beta_k(p_{k-1}-\omega_{k-1}v_{k-1})\ (k>1),\\\widehat p_k=P^{-1}p_k,\quad v_k=A\widehat p_k,\quad\alpha_k=\frac{\rho_k}{\widehat r^{\,T}v_k},\\s_k=r_{k-1}-\alpha_kv_k,\qquad x_{k-1/2}=x_{k-1}+\alpha_k\widehat p_k.\end{gathered}
+途中解が真の残差の停止条件を満たせば、この時点で終了します。特にs_k=0で後続の0/0を作らないために重要です。継続する場合だけ、もう1回Aを作用させてω_kの更新へ進みます。
+\begin{gathered}\widehat s_k=P^{-1}s_k,\quad t_k=A\widehat s_k,\quad\omega_k=\frac{t_k^Ts_k}{t_k^Tt_k},\\x_k=x_{k-1/2}+\omega_k\widehat s_k,\qquad r_k=s_k-\omega_kt_k.\end{gathered}
+ω_kはs_k−ωt_kのノルムを局所的に最小化します。微分すると次の式になり、上の商が得られます。これは全Krylov空間でのGMRESの最小化とは異なり、反復全体の残差ノルムが単調に減ることは保証しません。
+\frac{d}{d\omega}\|s_k-\omega t_k\|_2^2=-2t_k^Ts_k+2\omega t_k^Tt_k=0,\quad t_k\ne0.
+ρ_k、r̂ᵀv_k、t_kᵀt_k、継続時のω_kがゼロまたは数値的に小さい場合の処理が必要です。基本反復の行列ベクトル積は2回で、保存するベクトル数は反復数に依存しません。公開版はこれに加えて停止判定用の真の残差を再評価するため、その追加のA作用を含めた実際の計算量は区別します。
+
+## CG・GMRES・BiCGSTAB：同じAx=bから反復式を比較する — 正則でも停滞・破綻する例を式で判断する [ja]
+
+Source: https://hrkoyama.github.io/numerical-methods-atlas/ja/read/krylov-methods/#algebraic-example
+Coverage: reading
+
+次の2×2行列は正則ですが対称正定値ではありません。P=Iとし、以下は式の代入による理論例として読みます。新しい反復実行や測定結果ではありません。
+A=\begin{pmatrix}0&-1\\1&0\end{pmatrix},\quad b=e_1,\quad x_0=0,\quad P=I,\quad Ae_1=e_2,\quad A(-e_2)=e_1.\min_y\|e_1-yAe_1\|_2^2=\min_y(1+y^2)=1,\qquad e_1^TAe_1=0.
+GMRES(1)が選べる補正はy e₁だけです。最小はy=0なので、再始動しても同じ状態に戻り停滞します。full GMRESではK₂=span{e₁,e₂}となり、解x_*=−e₂を含みます。CGはp₀ᵀAp₀=0で定義式の分母が消え、適用条件も満たしません。r̂=r₀のBiCGSTABも最初のr̂ᵀv₁=0でαが定義できません。
+したがって「非対称行列に対応」「再始動で省メモリ」「残差を安定化」という名称だけでは手法を選べません。Aの性質、前処理、再始動長、許容できる保存量、破綻時の方針を、この更新式に照らして判断します。
+
+## CG・GMRES・BiCGSTAB：同じAx=bから反復式を比較する — 停止条件・真の残差・既存APIの違い [ja]
+
+Source: https://hrkoyama.github.io/numerical-methods-atlas/ja/read/krylov-methods/#stopping
+Coverage: reading
+
+一般に確認したい残差はb−Ax_kです。GMRES・BiCGSTABの公開APIは、以下の絶対・相対許容値の大きい方を使います。条件数が大きい問題では、同じ残差でも解の誤差が大きくなり得ます。誤差の上界はAが正則でb≠0の場合の式です。
+\tau=\max(\mathrm{atol},\mathrm{rtol}\|b\|_2),\quad \|b-Ax_k\|_2\le\tau,\qquad \frac{\|x_k-x_*\|_2}{\|x_*\|_2}\le\kappa_2(A)\frac{\|b-Ax_k\|_2}{\|b\|_2}\quad(b\ne0).
+一方、公開linear.poisson_2dは次の閾値で再帰更新した残差を判定します。CGの履歴を、毎回b−Axを評価した履歴と混同しません。公開GMRESとBiCGSTABは真の残差を各反復の履歴・判定へ再計算し、BiCGSTABは内部の再帰残差も別に保持します。今回これらの入力・公差・実装は変更していません。
+\tau_{\rm CG}=\mathrm{tolerance}\,\max(1,\|r_0\|_2).
+
+## CG・GMRES・BiCGSTAB：同じAx=bから反復式を比較する — 離散化・前処理・既存コードへ [ja]
+
+Source: https://hrkoyama.github.io/numerical-methods-atlas/ja/read/krylov-methods/#existing-reading
+Coverage: reading
+
+Poisson問題の離散化、疎な非線形問題の線形化、AMG前処理は既存の章へ進めます。ここでの反復式と、保存された検証記録を区別して読みます。
+楕円型問題 · 疎行列・非線形問題 · AMG · linear.py / CG · krylov.py / GMRES・BiCGSTAB
+
+## CG・GMRES・BiCGSTAB：同じAx=bから反復式を比較する — 公開範囲と関連項目 [ja]
+
+Source: https://hrkoyama.github.io/numerical-methods-atlas/ja/read/krylov-methods/#publication-scope
+Coverage: reading
+
+式の導出と検索・関連解説への導線を追加しました。既存の数値コード・入力・公差・配布版・保存結果を保持し、新しいソルバー実行や数値追試は行っていません。本文の代数的な例を測定結果とは扱いません。
+共役勾配法
+再始動GMRES
+BiCGSTAB
+代数的マルチグリッド（AMG）
+
+## CG・GMRES・BiCGSTAB：同じAx=bから反復式を比較する — 一次文献・関連資料と確認範囲 [ja]
+
+Source: https://hrkoyama.github.io/numerical-methods-atlas/ja/read/krylov-methods/#sources
+Coverage: reading
+
+原著、後続の変種、著者による著書、概説、公式資料を区別して参照します。DOI・書誌の確認と原文の該当箇所の閲覧を区別し、論文全体の監査や数値再現を行ったという意味ではありません。確認範囲の注記は引用ごとに示します。
+M. R. Hestenes and E. Stiefel (1952). Methods of Conjugate Gradients for Solving Linear Systems.
+研究論文・提案または関連する定式化 · 書誌確認 · 確認した資料
+NISTの原著書誌（49巻6号409–436頁）を確認。原著28頁全体の閲覧・監査は主張せず、本文の反復式は別記の著者系Templates資料と公開コードで照合。
+R. Barrett et al. (1994). Templates for the Solution of Linear Systems: CG template and theory.
+著者による著書・関連資料 · 原文の該当箇所を参照 · 確認した資料
+NetlibのCG C++テンプレートの初期残差・P.solve・α/β更新・停止と、HTML版CG Theory/Convergenceの該当節を参照。1994は書籍の刊行年で、このコードファイルの更新年ではない。
+Y. Saad and M. H. Schultz (1986). GMRES: A generalized minimal residual algorithm for solving nonsymmetric linear systems. SIAM Journal on Scientific and Statistical Computing
+研究論文・提案または関連する定式化 · 抄録・書誌確認 · 確認した資料
+出版社で7巻3号856–869頁・1986年の書誌と抄録を確認。原論文全体の閲覧・数値再現は主張しない。本文の式は別記の著者講義・Netlib資料と版固定の公開コードで照合。
+Y. Saad (2021). Krylov subspace methods: Arnoldi, GMRES and implementation details, CSCI8314 S21 archive.
+公式の参照資料 · 原文の該当箇所を参照 · 確認した資料
+S21講義アーカイブの配置年を表示（PDF自体の刊行年月は未確認）。PDF pp.9–19のArnoldi関係、GMRES最小二乗、Givens回転・残差の該当箇所を参照。本文は固定右前処理へ書き換えて導出し、左前処理と区別。
+H. A. van der Vorst (1992). Bi-CGSTAB: A Fast and Smoothly Converging Variant of Bi-CG for the Solution of Nonsymmetric Linear Systems. SIAM Journal on Scientific and Statistical Computing
+研究論文・提案または関連する定式化 · 抄録・書誌確認 · 確認した資料
+
+## CG・GMRES・BiCGSTAB：同じAx=bから反復式を比較する — 一次文献・関連資料と確認範囲 [ja]
+
+Source: https://hrkoyama.github.io/numerical-methods-atlas/ja/read/krylov-methods/#sources
+Coverage: reading
+
+出版社で13巻2号631–644頁・1992年の書誌と抄録を確認。原論文全体の閲覧・数値再現は主張しない。本文の式は別記の著者講義・Netlib資料と版固定の公開コードで照合。
+R. Barrett et al. (1994). Templates for the Solution of Linear Systems: BiCGSTAB C++ template.
+著者による著書・関連資料 · 原文の該当箇所を参照 · 確認した資料
+Netlib C++版のρ、β、α、途中停止、ω、右前処理作用を参照。局所最小化は本文で二次式を微分して導く。1994は書籍刊行年。ライブラリ全体の監査・反復の実行はしない。
 
 ## 格子Boltzmann法：衝突、並進、流体運動の回復 — 格子Boltzmann法：衝突、並進、流体運動の回復 [ja]
 
@@ -72147,6 +72719,8 @@ David I. Ketcheson, Randall J. LeVeque and Mauricio J. del Razo (2020). Riemann 
 S. K. Godunov (1959). A difference method for numerical calculation of discontinuous solutions of the equations of hydrodynamics.
 研究論文・提案または関連する定式化 · 書誌確認 · 確認した資料
 Math-Netの原報書誌を確認。ロシア語原報全体の読解を主張せず、本文の流束式は上記Toro講義の該当式で照合した。
+MHDのHLLDを式から追う：接触速度、Alfvén波、4つの中間状態、流束選択と退化・HLLE切り替えを説明します。
+HLLD：MHD保存則から5波・4中間状態の流束を組み立てる
 
 ## 実装ロードマップ — 収録方針 [ja]
 
@@ -72916,7 +73490,7 @@ Coverage: reading
 解説章公開コード・データ / Public code and data
 英語原文が更新されています。この日本語訳は旧版に対応します。
 方程式・モデル95項目・計算法と構成要素165項目・学術誌／会議論文255件・全参考資料316件。
-保存済み計算を用いる方程式ギャラリーは7系統・9例、読書章はこの一覧を含め159章です。
+保存済み計算を用いる方程式ギャラリーは7系統・9例、読書章はこの一覧を含め161章です。
 
 ## 収録範囲と数え方 — 方程式とモデル# [ja]
 
@@ -73294,6 +73868,8 @@ Newton法はJ(x)δ=−F(x)を解き、残差に対するArmijo減少条件を満
 \leq \kappa(A)\frac{\|b-A\hat x\|}{\|b\|}.
 条件数、固有値分布、非正規性は異なる性質を表します。条件数が小さいことだけで再始動GMRESの優劣は決められません。CGには引き続き対称正定値演算子と適切な対称正定値前処理が必要で、一般のILU(0)がその条件を満たすとはしていません。
 非対称の例は、ゼロDirichlet条件での1次風上移流と中心差分拡散です。1反復あたりの計算量が異なるため、図では実行時間の順位を付けません。データとソースハッシュ、FEMの組立て、陰的ODE段階も参照してください。
+CG・GMRES・BiCGSTABを反復式から比較する章：共役方向、Arnoldi最小二乗、二段残差更新、再始動・前処理・停止・破綻条件へ進めます。
+CG・GMRES・BiCGSTAB：同じAx=bから反復式を比較する
 
 ## スペクトル要素法：高次の有限要素と2D Poisson — スペクトル要素法：高次の有限要素と2D Poisson [ja]
 

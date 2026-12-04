@@ -8,8 +8,6 @@ Resources explicitly registered to the methods, problems and executions of this 
 
 ## Methods
 
-- [Restarted GMRES](<https://hrkoyama.github.io/numerical-methods-atlas/methods/gmres/?lang=en>)
-- [BiCGSTAB](<https://hrkoyama.github.io/numerical-methods-atlas/methods/bicgstab/?lang=en>)
 - [Jacobi / diagonal preconditioning](<https://hrkoyama.github.io/numerical-methods-atlas/methods/jacobi-preconditioner/?lang=en>)
 - [Unpivoted ILU(0)](<https://hrkoyama.github.io/numerical-methods-atlas/methods/ilu0/?lang=en>)
 - [Armijo-damped Newton](<https://hrkoyama.github.io/numerical-methods-atlas/methods/newton/?lang=en>)
@@ -109,22 +107,6 @@ Resources explicitly registered to the methods, problems and executions of this 
 
 ## Code and validation
 
-- [Symmetric saddle systems and Schur preconditioning](<https://hrkoyama.github.io/numerical-methods-atlas/validation/symmetric-saddle-minres/?lang=en>)
-  availability: run
-
-  MINRES and GMRES use the same original-system residual criterion and are checked against the ideal Schur three-point spectrum.
-- [Jacobian-free Newton–Krylov with analytic, central-FD and directional-AD products](<https://hrkoyama.github.io/numerical-methods-atlas/validation/bratu-matrix-free-jfnk/?lang=en>)
-  availability: run
-
-  Solve both Bratu branches with three Jv choices without assembling the nonlinear Jacobian; retain forcing, actual residuals and evaluation counts.
-- [Bratu sensitivity near the discrete fold](<https://hrkoyama.github.io/numerical-methods-atlas/validation/bratu-fold-sensitivity/?lang=en>)
-  availability: run
-
-  At six fixed points approaching the discrete Bratu fold, separate state error from linear-solve tolerance and compare against independent shooting gradients.
-- [Matrix-free VJP for distributed Bratu coefficients](<https://hrkoyama.github.io/numerical-methods-atlas/validation/bratu-distributed-vjp/?lang=en>)
-  availability: run
-
-  Represent8/16/32 spatial controls with two local hat weights per node; compare objective-wise adjoint VJPs with a separate full-sensitivity reference.
 - [1D Bratu: Newton–GMRES on the lower branch](<https://hrkoyama.github.io/numerical-methods-atlas/code-and-data/examples/bratu/?lang=en>)
   availability: run
 
@@ -137,6 +119,14 @@ Resources explicitly registered to the methods, problems and executions of this 
   availability: run
 
   Compare Newton, Armijo and dogleg from identical fixed starts, distinguishing roots from stationary nonroots and budget exhaustion.
+- [Bratu sensitivity near the discrete fold](<https://hrkoyama.github.io/numerical-methods-atlas/validation/bratu-fold-sensitivity/?lang=en>)
+  availability: run
+
+  At six fixed points approaching the discrete Bratu fold, separate state error from linear-solve tolerance and compare against independent shooting gradients.
+- [Matrix-free VJP for distributed Bratu coefficients](<https://hrkoyama.github.io/numerical-methods-atlas/validation/bratu-distributed-vjp/?lang=en>)
+  availability: run
+
+  Represent8/16/32 spatial controls with two local hat weights per node; compare objective-wise adjoint VJPs with a separate full-sensitivity reference.
 - [Robertson kinetics: initial stiffness and actual error](<https://hrkoyama.github.io/numerical-methods-atlas/validation/robertson-stiff-kinetics/?lang=en>)
   availability: run
 
@@ -157,14 +147,6 @@ Resources explicitly registered to the methods, problems and executions of this 
   availability: run
 
   Separate the initial layer, integration error and QSSA modeling error in a four-state enzyme mechanism.
-- [Restarted GMRES — code and checks](<https://hrkoyama.github.io/numerical-methods-atlas/methods/gmres/?lang=en#method-execution-en>)
-  availability: source
-
-  Method-specific editions and related sources; fixed-input runs are listed separately.
-- [BiCGSTAB — code and checks](<https://hrkoyama.github.io/numerical-methods-atlas/methods/bicgstab/?lang=en#method-execution-en>)
-  availability: source
-
-  Method-specific editions and related sources; fixed-input runs are listed separately.
 - [Jacobi / diagonal preconditioning — code and checks](<https://hrkoyama.github.io/numerical-methods-atlas/methods/jacobi-preconditioner/?lang=en#method-execution-en>)
   availability: source
 

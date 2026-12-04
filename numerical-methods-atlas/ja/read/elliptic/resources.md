@@ -13,7 +13,6 @@ https://hrkoyama.github.io/numerical-methods-atlas/ja/read/elliptic/
 - [Jacobi反復](<https://hrkoyama.github.io/numerical-methods-atlas/methods/jacobi-iteration/?lang=ja>)
 - [Gauss–Seidel反復](<https://hrkoyama.github.io/numerical-methods-atlas/methods/gauss-seidel/?lang=ja>)
 - [逐次過緩和法／SOR](<https://hrkoyama.github.io/numerical-methods-atlas/methods/sor/?lang=ja>)
-- [共役勾配法](<https://hrkoyama.github.io/numerical-methods-atlas/methods/cg/?lang=ja>)
 - [赤黒Gauss–Seidel法](<https://hrkoyama.github.io/numerical-methods-atlas/methods/rbgs/?lang=ja>)
 - [幾何マルチグリッドVサイクル](<https://hrkoyama.github.io/numerical-methods-atlas/methods/multigrid/?lang=ja>)
 - [空間中心差分](<https://hrkoyama.github.io/numerical-methods-atlas/methods/centered-difference/?lang=ja>)
@@ -316,10 +315,6 @@ https://hrkoyama.github.io/numerical-methods-atlas/ja/read/elliptic/
   availability: run
 
   単位正方形のsin(πx)sin(πy)を参照し、CG/MGは15/31/63内部点、P1 FEMは4/8/16分割で細分化。FDの最大誤差と真の残差、FEMの要素内L2誤差とH1半ノルムを独立に評価する。
-- [純Neumannの互換条件と平均値ゲージ](<https://hrkoyama.github.io/numerical-methods-atlas/validation/poisson-neumann/?lang=ja>)
-  availability: run
-
-  特異な2D Poissonを互換条件と指定平均込みで解き、不適合な外力を拒否します。
 - [係数ジャンプ拡散：共有流束とMG・AMG](<https://hrkoyama.github.io/numerical-methods-atlas/validation/checkerboard-diffusion/?lang=ja>)
   availability: run
 
@@ -349,10 +344,6 @@ https://hrkoyama.github.io/numerical-methods-atlas/ja/read/elliptic/
 
   手法固有の配布版と関連ソースを案内します。固定入力例は別の項目で区別します。
 - [逐次過緩和法／SOR：コード・検証](<https://hrkoyama.github.io/numerical-methods-atlas/methods/sor/?lang=ja#method-execution-ja>)
-  availability: source
-
-  手法固有の配布版と関連ソースを案内します。固定入力例は別の項目で区別します。
-- [共役勾配法：コード・検証](<https://hrkoyama.github.io/numerical-methods-atlas/methods/cg/?lang=ja#method-execution-ja>)
   availability: source
 
   手法固有の配布版と関連ソースを案内します。固定入力例は別の項目で区別します。

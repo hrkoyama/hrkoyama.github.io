@@ -1,7 +1,7 @@
-import {homeLandingCopy,homeCollectionInventory} from './atlas-home-data.js?v=c12634956ddd';
-import {homeSearchPage,wireHomeSearch} from './home-search.js?v=68a0db0003d5';
+import {homeLandingCopy,homeCollectionInventory} from './atlas-home-data.js?v=0404c14d1afb';
+import {homeSearchPage,wireHomeSearch} from './home-search.js?v=b6f36042a872';
 import {t,currentLanguage} from './i18n.js';
-import {homeAreas,homeCopy,homePaths,homeReadingLanguages} from './home-overview-data.js?v=3cfa33a3909b';
+import {homeAreas,homeCopy,homePaths,homeReadingLanguages} from './home-overview-data.js?v=81f519d92719';
 const esc=value=>String(value).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const text=(key,values)=>esc(t(homeCopy[key],values));
 const locale=lang=>['ja','en'].includes(lang)?lang:currentLanguage();

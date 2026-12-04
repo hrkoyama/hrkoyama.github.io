@@ -202,6 +202,9 @@
     <loc>https://hrkoyama.github.io/numerical-methods-atlas/en/read/history/</loc>
   </url>
   <url>
+    <loc>https://hrkoyama.github.io/numerical-methods-atlas/en/read/hlld/</loc>
+  </url>
+  <url>
     <loc>https://hrkoyama.github.io/numerical-methods-atlas/en/read/hyperbolic-diffusion/</loc>
   </url>
   <url>
@@ -209,6 +212,9 @@
   </url>
   <url>
     <loc>https://hrkoyama.github.io/numerical-methods-atlas/en/read/keep/</loc>
+  </url>
+  <url>
+    <loc>https://hrkoyama.github.io/numerical-methods-atlas/en/read/krylov-methods/</loc>
   </url>
   <url>
     <loc>https://hrkoyama.github.io/numerical-methods-atlas/en/read/lattice-boltzmann/</loc>
@@ -691,6 +697,9 @@
     <loc>https://hrkoyama.github.io/numerical-methods-atlas/ja/read/history/</loc>
   </url>
   <url>
+    <loc>https://hrkoyama.github.io/numerical-methods-atlas/ja/read/hlld/</loc>
+  </url>
+  <url>
     <loc>https://hrkoyama.github.io/numerical-methods-atlas/ja/read/hyperbolic-diffusion/</loc>
   </url>
   <url>
@@ -698,6 +707,9 @@
   </url>
   <url>
     <loc>https://hrkoyama.github.io/numerical-methods-atlas/ja/read/keep/</loc>
+  </url>
+  <url>
+    <loc>https://hrkoyama.github.io/numerical-methods-atlas/ja/read/krylov-methods/</loc>
   </url>
   <url>
     <loc>https://hrkoyama.github.io/numerical-methods-atlas/ja/read/lattice-boltzmann/</loc>
