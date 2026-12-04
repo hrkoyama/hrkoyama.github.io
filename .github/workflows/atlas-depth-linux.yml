@@ -42,6 +42,7 @@ jobs:
           sparse-checkout: |
             /scripts/atlas_depth_scope.py
             /scripts/atlas_presentation_scope.py
+            /scripts/atlas_science_scope.py
             /scripts/plan-atlas-depth-ci.py
       - name: Prepare Python for the standard-library scope check
         uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7
@@ -65,7 +66,7 @@ jobs:
   public-supplements:
     needs: classify-changes
     if: >-
-      needs.classify-changes.outputs.run_full != 'false' &&
+      needs.classify-changes.outputs.run_full == 'true' &&
       github.repository == 'hrkoyama/hrkoyama.github.io' &&
       (github.event_name != 'workflow_run' ||
        (github.event.workflow_run.conclusion == 'success' &&

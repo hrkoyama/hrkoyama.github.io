@@ -1,4 +1,7 @@
-"""Decide whether public numerical ZIPs need a fresh full Linux execution.
+"""API trust helpers and the historical full/reuse receipt predicate.
+
+The current public selector is atlas_science_scope.plan. The legacy predicate
+below remains covered for existing receipt consumers; it is not the CI gate.
 
 Only bounded presentation/prose/identity changes may reuse an *actual* full run.
 The baseline is never a successful workflow whose numerical job was skipped.
@@ -112,7 +115,7 @@ class Client:
         self.commit_trees = {}
 
     def get(self, endpoint):
-        require(isinstance(endpoint, str) and endpoint.startswith(("/actions/", "/compare/", "/contents/", "/git/ref/heads/main", "/git/commits/", "/git/trees/")), "unsupported-api-endpoint")
+        require(isinstance(endpoint, str) and endpoint.startswith(("/actions/", "/compare/", "/contents/", "/git/ref/heads/main", "/git/commits/", "/git/trees/", "/git/blobs/")), "unsupported-api-endpoint")
         require("\n" not in endpoint and "\r" not in endpoint and self.token, "api-credential-or-endpoint-unavailable")
         remaining = self.deadline - time.monotonic()
         require(remaining > 0, "api-deadline-exhausted")
@@ -395,7 +398,7 @@ def _event_target(event_name, event, sha, ref, repo, run_id):
         raise InvalidEvent("unsupported-event")
 
 
-def _baseline(client, current_run_id):
+def _baseline(client, current_run_id, failed_attempts=None):
     listing = client.get(RUNS_ENDPOINT)
     runs = listing.get("workflow_runs")
     require(isinstance(runs, list) and len(runs) <= 100, "invalid-history-list")
@@ -437,6 +440,12 @@ def _baseline(client, current_run_id):
         job = scientific[0]
         require(job.get("run_id") == run["id"] and job.get("head_sha") == run["head_sha"], "scientific-job-identity-mismatch")
         if job.get("conclusion") == "skipped" and run.get("conclusion") == "success":
+            continue
+        if failed_attempts is not None and run.get("conclusion") in FAILURE_STATUSES:
+            failed_attempts.append({"run_id": run["id"], "run_attempt": run["run_attempt"],
+                                    "sha": run["head_sha"], "url": run["html_url"],
+                                    "conclusion": run["conclusion"],
+                                    "scientific_job_conclusion": job.get("conclusion")})
             continue
         require(run.get("conclusion") == "success" and job.get("status") == "completed" and job.get("conclusion") == "success", "latest-full-attempt-not-successful")
         steps = [step for step in job.get("steps", []) if step.get("name") == EXECUTION_STEP]

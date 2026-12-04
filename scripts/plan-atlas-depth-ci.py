@@ -7,7 +7,8 @@ import os
 from pathlib import Path
 import sys
 
-from atlas_depth_scope import Client, InvalidEvent, SHA, plan, strict_json
+from atlas_depth_scope import Client, InvalidEvent, SHA, strict_json
+from atlas_science_scope import plan
 
 
 def main():
@@ -26,6 +27,8 @@ def main():
                      os.environ.get("GITHUB_RUN_ID", ""), Client(os.environ.get("GITHUB_TOKEN", "")),
                      run_attempt=(int(os.environ["GITHUB_RUN_ATTEMPT"])
                                   if "GITHUB_RUN_ATTEMPT" in os.environ else None))
+        if value["mode"] == "blocked":
+            code = 1
     except Exception as error:
         # An invalid event cannot bind a trusted successful main commit. A failed
         # planner job prevents its dependent numerical job from starting.
@@ -58,6 +61,10 @@ def main():
                 output.write("- previous full completed: " + baseline["completed_at"] + "\n")
             if value["mode"] == "reuse":
                 output.write("\nNo numerical calculation was rerun at this SHA. Reused the linked full-run evidence after a complete safe-diff check.\n")
+            if value["mode"] == "not-required":
+                output.write("\nNo numerical calculation was required: the complete Git diff contains only documentation, links or site-selection changes. This is not a new scientific verification success.\n")
+            for failed in value.get("previous_science_failures", []):
+                output.write("\n- retained previous unsuccessful run: [" + str(failed["run_id"]) + "](" + failed["url"] + ")\n")
     print(json.dumps(value, ensure_ascii=False))
     return code
 

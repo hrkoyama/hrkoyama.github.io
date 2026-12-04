@@ -1,0 +1,295 @@
+"""Current CI scope: offline counterexamples, real Git trees, no science runs."""
+import base64
+import copy
+from contextlib import redirect_stdout
+import hashlib
+import importlib.util
+import io
+import json
+import os
+from pathlib import Path
+import subprocess
+import sys
+import tempfile
+import unittest
+from unittest import mock
+
+import atlas_science_scope as scope
+from test_atlas_depth_scope import (FakeClient, BASE, TARGET, REPO, RUNS,
+                                    PUBLIC_RUN, PUBLIC_JOBS, FAILURE_RUNS,
+                                    run_record, job_record, public_run_record)
+
+
+def blob_sha(raw):
+    return hashlib.sha1(b'blob '+str(len(raw)).encode()+b'\0'+raw).hexdigest()
+
+
+def change(path, status='M', before=b'old', after=b'new', old_mode='100644', new_mode='100644'):
+    return dict(filename=path, status=status,
+                before_sha=blob_sha(before) if status!='A' else '0'*40,
+                after_sha=blob_sha(after) if status!='D' else '0'*40,
+                before_mode=old_mode if status!='A' else '000000',
+                after_mode=new_mode if status!='D' else '000000')
+
+
+class Snapshot:
+    def __init__(self, rows=None):
+        self.rows = rows if rows is not None else [change('README.md')]
+        self.blobs = {}
+        self.calls = []
+
+    def changes(self, before, after):
+        self.calls.append(('changes',before,after))
+        if isinstance(self.rows, Exception):
+            raise self.rows
+        return copy.deepcopy(self.rows)
+
+    def blob(self, revision, path):
+        self.calls.append(('blob',revision,path))
+        return self.blobs.get((revision,path),b'{}')
+
+
+class ScienceSelectionTests(unittest.TestCase):
+    def setUp(self):
+        self.client = FakeClient()
+        self.snapshot = Snapshot()
+        self.event = {'workflow_run':public_run_record()}
+
+    def choose(self, **kwargs):
+        return scope.plan(kwargs.pop('event_name','workflow_run'), self.event,
+                          TARGET,'refs/heads/main',REPO,'10000',self.client,
+                          snapshot=self.snapshot,**kwargs)
+
+    def test_documentation_uses_exact_full_baseline_and_complete_git_diff(self):
+        r=self.choose()
+        self.assertEqual(r['mode'],'not-required');self.assertFalse(r['run_full'])
+        self.assertEqual(r['baseline']['sha'],BASE)
+        self.assertTrue(r['public_site_check']['all_three_jobs_succeeded'])
+        self.assertEqual(self.snapshot.calls[0],('changes',BASE,TARGET))
+        self.assertFalse(any(isinstance(c,str) and c.startswith('/compare/') for c in self.client.calls))
+        self.assertFalse(r['numerical_execution_performed_by_planner'])
+        self.assertNotEqual(r['science_execution'],'not-rerun-reused-proof')
+
+    def test_links_numbers_formulas_and_new_reading_are_documentation(self):
+        for path in ['README.md','MAINTENANCE.md','docs/new-chapter.md',
+                     'catalog/atlas-methods.json','catalog/atlas-detailed-reading.json',
+                     'catalog/atlas-reading-index.json','catalog/atlas-equations.json']:
+            with self.subTest(path=path):
+                self.snapshot.rows=[change(path)]
+                self.snapshot.blobs[(BASE,path)]=json.dumps({'html':'<p>x=1 <a href="/old/">old</a></p>'}).encode()
+                self.snapshot.blobs[(TARGET,path)]=json.dumps({'new':{'ja':'<p>x=2 <a href="/new/">new</a></p>'},'formula':r'\partial_t u=0'}).encode()
+                self.assertEqual(self.choose()['mode'],'not-required')
+        self.snapshot.rows=[change('catalog/atlas-detailed-reading.json','A')]
+        self.assertEqual(self.choose()['mode'],'not-required')
+
+    def test_over_300_files_and_a_late_scientific_change(self):
+        self.snapshot.rows=[change(f'numerical-methods-atlas/ja/read/chapter-{i}/index.html') for i in range(800)]
+        self.assertEqual(self.choose()['comparison']['files'],800)
+        self.assertEqual(self.choose()['mode'],'not-required')
+        self.snapshot.rows.append(change('code/validated-examples/edition/model/acceptance.json'))
+        r=self.choose();self.assertEqual(r['mode'],'full');self.assertTrue(r['run_full'])
+        self.assertEqual(r['comparison']['files'],801)
+
+    def test_generated_reading_method_resources_and_search_outputs(self):
+        paths=['guide/index.json','guide/packs/all.md','sitemap.xml','search/index.json',
+               'search/details/'+'a'*64+'.json','search/detail-references.json',
+               'numerical-methods-atlas/en/read/new/resources.json',
+               'numerical-methods-atlas/ja/read/index.html',
+               'numerical-methods-atlas/methods/dg/index.md',
+               'numerical-methods-atlas/validation/index.json',
+               'numerical-methods-atlas/code-and-data/examples/advection/index.html']
+        self.snapshot.rows=[change(p,'A')for p in paths]
+        self.assertEqual(self.choose()['mode'],'not-required')
+
+    def test_every_scientific_source_input_tolerance_reference_and_verifier_stays_full(self):
+        paths=['code/case/solver.py','code/case/inputs.json','code/case/acceptance.json',
+               'code/case/tests/test_solver.py','code/case/reference.csv','code/case/README.md',
+               'code/case/source-manifest.json','downloads/case.zip','catalog/atlas-depth-expansion.json',
+               'catalog/atlas-registration.json','numerical-methods-atlas/validation/releases.json',
+               'scripts/verify-depth-public.py','scripts/templates/verify-depth-public.py.tmpl',
+               'scripts/build-atlas-depth-public.py','requirements.txt','environment.yml',
+               'frontend/numerical-solver.js','tests/new-tolerance.json','.github/workflows/another.yml']
+        for path in paths:
+            for status in ['M','A','D']:
+                with self.subTest(path=path,status=status):
+                    self.snapshot.rows=[change('docs/update.md'),change(path,status)]
+                    self.assertEqual(self.choose()['mode'],'full')
+
+    def test_unknown_paths_are_not_documentation_by_extension(self):
+        for path in ['unknown.json','catalog/unknown.json','scripts/new-helper.py','docs/inputs.json','docs/inputs.txt',
+                     'numerical-methods-atlas/validation/model/results/result.json']:
+            self.snapshot.rows=[change(path)]
+            self.assertEqual(self.choose()['mode'],'full',path)
+
+    def test_symlinks_executable_modes_and_renamed_science_are_not_hidden(self):
+        for mode in ['120000','160000','100755']:
+            self.snapshot.rows=[change('docs/example.md',new_mode=mode)]
+            self.assertEqual(self.choose()['mode'],'full')
+        self.snapshot.rows=[change('code/solver.py','D'),change('docs/solver.md','A')]
+        self.assertEqual(self.choose()['mode'],'full')
+        self.snapshot.rows=[change('docs/old.md','D'),change('docs/new.md','A')]
+        self.assertEqual(self.choose()['mode'],'not-required')
+
+    def test_executable_html_is_not_disguised_as_a_reading_change(self):
+        path='catalog/atlas-detailed-reading.json';self.snapshot.rows=[change(path)]
+        for html in ['<script>u+=1</script>','<p onclick="solve()">text</p>',
+                     '<a href="javascript:solve()">link</a>','<iframe src="/solver/"></iframe>']:
+            self.snapshot.blobs[(TARGET,path)]=json.dumps({'html':html}).encode()
+            self.assertEqual(self.choose()['mode'],'full',html)
+        self.snapshot.blobs[(TARGET,path)]=json.dumps({'html':'<pre><code>x=2</code></pre><math>x=3</math>'}).encode()
+        self.assertEqual(self.choose()['mode'],'not-required')
+
+    def test_live_html_input_values_and_data_parameters_are_preserved(self):
+        path='using/index.html';self.snapshot.rows=[change(path)]
+        for html in ['<input value="2">','<div data-tolerance="1e-3"></div>',
+                     '<script>solve(2)</script>','<button onclick="solve(2)">run</button>',
+                     '<textarea>1e-3</textarea>','<option>2</option>',
+                     '<script type="application/json">{"tolerance":0.1}</script>']:
+            self.snapshot.blobs[(TARGET,path)]=html.encode()
+            self.assertEqual(self.choose()['mode'],'full')
+        self.snapshot.blobs[(BASE,path)]=b'<a href="/old/">x=1</a>'
+        self.snapshot.blobs[(TARGET,path)]=b'<a href="/new/">x=2</a>'
+        self.assertEqual(self.choose()['mode'],'not-required')
+
+    def test_only_exact_search_metadata_slots_may_change_with_the_indexes(self):
+        path='search/index.html';self.snapshot.rows=[change(path),change('search/query-index.json')]
+        self.snapshot.blobs[(BASE,path)]=b'<main data-search-index="/search/query-index.json?v=aaaaaaaaaaaa" data-search-count="10"></main>'
+        self.snapshot.blobs[(TARGET,path)]=b'<main data-search-index="/search/query-index.json?v=bbbbbbbbbbbb" data-search-count="11"></main>'
+        self.assertEqual(self.choose()['mode'],'not-required')
+        self.snapshot.blobs[(TARGET,path)]=b'<main data-search-index="/numeric-inputs.json" data-search-count="11"></main>'
+        self.assertEqual(self.choose()['mode'],'full')
+
+    def workflow(self):
+        return b'name: Linux\non: [workflow_dispatch]\npermissions:\n  contents: read\njobs:\n  classify-changes:\n    run: select-v1\n  public-supplements:\n    runs-on: ubuntu-24.04\n    timeout-minutes: 45\n    env:\n      PIN: frozen\n    steps:\n      - run: python verify.py --limit 240\n'
+
+    def test_selector_only_workflow_change_does_not_execute_science(self):
+        path=scope.WORKFLOW_PATH;old=self.workflow();self.snapshot.rows=[change(path),change('scripts/atlas_science_scope.py','A')]
+        self.snapshot.blobs[(BASE,path)]=old
+        self.snapshot.blobs[(TARGET,path)]=old.replace(b'select-v1',b'select-v2')
+        self.assertEqual(self.choose()['mode'],'not-required')
+        old=old.replace(b'    runs-on:',b"    if: >-\n      needs.classify-changes.outputs.run_full != 'false' &&\n      true\n    runs-on:")
+        self.snapshot.blobs[(BASE,path)]=old
+        self.snapshot.blobs[(TARGET,path)]=old.replace(b"run_full != 'false'",b"run_full == 'true'")
+        self.assertEqual(self.choose()['mode'],'not-required')
+        for before,after in [(b'--limit 240',b'--limit 241'),(b'PIN: frozen',b'PIN: changed'),
+                             (b'ubuntu-24.04',b'ubuntu-26.04'),(b'contents: read',b'contents: write')]:
+            self.snapshot.blobs[(TARGET,path)]=old.replace(before,after)
+            self.assertEqual(self.choose()['mode'],'full')
+
+    def failed_history(self):
+        failed=run_record(200,TARGET,'failure','2026-12-04T12:00:00Z')
+        self.client.responses[RUNS]={'total_count':2,'workflow_runs':[failed,run_record()]}
+        self.client.responses[FAILURE_RUNS['failure']]={'total_count':1,'workflow_runs':[failed]}
+        self.client.responses['/actions/runs/200/attempts/1/jobs?per_page=100']={
+            'total_count':1,'jobs':[job_record(2000,'failure',200,TARGET)]}
+
+    def test_previous_failure_is_reported_without_forcing_unchanged_science(self):
+        self.failed_history();r=self.choose()
+        self.assertEqual(r['mode'],'not-required')
+        self.assertEqual(r['previous_science_failures'][0]['run_id'],200)
+        self.assertEqual(r['previous_science_failures'][0]['conclusion'],'failure')
+        self.assertEqual(r['baseline']['sha'],BASE)
+        self.snapshot.rows=[change('code/model/inputs.json')]
+        self.assertEqual(self.choose()['mode'],'full')
+
+    def test_retry_of_documentation_does_not_turn_into_a_numerical_run(self):
+        self.assertEqual(self.choose(run_attempt=2)['mode'],'not-required')
+        self.snapshot.rows=[change('code/model/solver.py')]
+        self.assertEqual(self.choose(run_attempt=2)['mode'],'full')
+
+    def test_manual_and_weekly_full_execution_is_retained(self):
+        for event in ['workflow_dispatch','schedule']:
+            self.assertEqual(self.choose(event_name=event)['mode'],'full')
+        self.assertEqual(self.client.calls,[])
+
+    def test_unavailable_proof_blocks_without_starting_calculation(self):
+        for error in [scope.ScopeError('incomplete-git-diff'),RuntimeError('private-token-do-not-log')]:
+            self.snapshot.rows=error;r=self.choose()
+            self.assertEqual(r['mode'],'blocked');self.assertFalse(r['run_full'])
+            self.assertNotIn('private-token',json.dumps(r))
+        self.snapshot.rows=[];self.client.responses[RUNS]=RuntimeError('private-token')
+        self.assertEqual(self.choose()['mode'],'blocked')
+
+    def test_successful_same_sha_site_checks_are_required(self):
+        self.client.responses[PUBLIC_JOBS]['jobs'][0]['steps'][0]['conclusion']='failure'
+        r=self.choose();self.assertEqual(r['mode'],'blocked');self.assertFalse(r['run_full'])
+        self.client=FakeClient();self.client.responses[PUBLIC_RUN]['head_sha']=BASE
+        self.assertEqual(self.choose()['mode'],'blocked')
+
+    def test_untrusted_or_superseded_target_is_an_error(self):
+        self.client.responses['/git/ref/heads/main']={'object':{'sha':BASE}}
+        with self.assertRaises(scope.InvalidEvent):self.choose()
+        for value in [None,0,-1,True,'2']:
+            with self.assertRaises(scope.InvalidEvent):self.choose(run_attempt=value)
+
+    def test_cli_uses_current_policy_and_blocks_errors_without_science(self):
+        spec=importlib.util.spec_from_file_location('current_scope_cli',Path(__file__).with_name('plan-atlas-depth-ci.py'))
+        cli=importlib.util.module_from_spec(spec);spec.loader.exec_module(cli)
+        self.assertIs(cli.plan,scope.plan)
+        for rows,mode,code in [([change('docs/new.md')],'not-required',0),
+                               ([change('code/inputs.json')],'full',0),
+                               (scope.ScopeError('git-comparison-failed'),'blocked',1)]:
+            self.snapshot.rows=rows
+            with tempfile.TemporaryDirectory() as temporary:
+                root=Path(temporary);(root/'event.json').write_text(json.dumps(self.event))
+                env=dict(GITHUB_EVENT_NAME='workflow_run',GITHUB_EVENT_PATH=str(root/'event.json'),
+                         GITHUB_SHA=TARGET,GITHUB_REF='refs/heads/main',GITHUB_REPOSITORY=REPO,
+                         GITHUB_RUN_ID='10000',GITHUB_RUN_ATTEMPT='1',GITHUB_TOKEN='private')
+                with mock.patch.dict(os.environ,env,clear=True),mock.patch.object(cli,'Client',return_value=self.client),\
+                     mock.patch.object(scope,'GitSnapshot',return_value=self.snapshot),\
+                     mock.patch.object(sys,'argv',['plan-atlas-depth-ci.py','--output',str(root/'report.json'),'--github-output',str(root/'output')]),redirect_stdout(io.StringIO()):
+                    self.assertEqual(cli.main(),code)
+                self.assertEqual(json.loads((root/'report.json').read_text())['mode'],mode)
+                self.assertIn('run_full='+str(mode=='full').lower(),(root/'output').read_text())
+
+
+class RealGitSnapshotTests(unittest.TestCase):
+    def git(self,root,*args):
+        return subprocess.check_output(['git',*args],cwd=root,stderr=subprocess.PIPE).decode().strip()
+
+    def test_real_tree_diff_has_no_300_file_limit_and_reads_no_worktree(self):
+        with tempfile.TemporaryDirectory() as temporary:
+            root=Path(temporary);self.git(root,'init','-q');self.git(root,'config','user.name','Scope test')
+            self.git(root,'config','user.email','scope@example.invalid');self.git(root,'config','core.hooksPath','/dev/null')
+            (root/'docs').mkdir();(root/'docs/base.md').write_text('base')
+            self.git(root,'add','.');self.git(root,'commit','-qm','base');before=self.git(root,'rev-parse','HEAD')
+            for i in range(701):(root/f'docs/{i}.md').write_text(str(i))
+            (root/'code').mkdir();(root/'code/inputs.json').write_text('{"tolerance":1e-8}')
+            self.git(root,'add','.');self.git(root,'commit','-qm','many docs plus science');after=self.git(root,'rev-parse','HEAD')
+            (root/'code/inputs.json').write_text('dirty worktree ignored')
+            snapshot=scope.GitSnapshot(root);rows=snapshot.changes(before,after)
+            self.assertEqual(len(rows),702)
+            self.assertEqual(sum(scope.documentation_kind(r['filename']) is None for r in rows),1)
+            self.assertEqual(snapshot.blob(after,'code/inputs.json'),b'{"tolerance":1e-8}')
+            self.assertEqual(self.git(root,'status','--porcelain'),'M code/inputs.json')
+
+    def test_fetch_is_metadata_only_and_never_checks_out_or_runs_sources(self):
+        snapshot=scope.GitSnapshot('.')
+        responses=[subprocess.CompletedProcess([],1,b'',b''),subprocess.CompletedProcess([],0,b'',b''),
+                   subprocess.CompletedProcess([],0,b'commit\n',b'')]
+        with mock.patch.object(snapshot,'git',side_effect=responses)as git:
+            snapshot.ensure(BASE)
+        args=git.call_args_list[1].args
+        self.assertIn('--filter=blob:none',args);self.assertIn('--depth=1',args)
+        self.assertIn('https://github.com/'+REPO+'.git',args)
+        self.assertFalse(any('checkout' in c.args for c in git.call_args_list))
+
+    def test_incomplete_ambiguous_or_unsafe_git_output_is_rejected(self):
+        snapshot=scope.GitSnapshot('.')
+        prefix=b':100644 100644 '+b'a'*40+b' '+b'b'*40+b' M\0'
+        for raw in [prefix+b'docs/x.md',prefix+b'../escape.md\0',prefix+b'bad\xff\0',
+                    (prefix+b'docs/x.md\0')*2]:
+            with mock.patch.object(snapshot,'ensure'),mock.patch.object(snapshot,'git',return_value=subprocess.CompletedProcess([],0,raw,b'')):
+                with self.assertRaises(scope.ScopeError):snapshot.changes(BASE,TARGET)
+
+    def test_api_blob_is_size_bounded_and_bound_to_its_git_identity(self):
+        raw=b'{"html":"<p>documentation</p>"}';oid=blob_sha(raw);client=mock.Mock()
+        client.get.return_value={'sha':oid,'encoding':'base64','size':len(raw),'content':base64.b64encode(raw).decode()}
+        snapshot=scope.GitSnapshot('.',client)
+        with mock.patch.object(snapshot,'git',return_value=subprocess.CompletedProcess([],0,(oid+'\n').encode(),b'')):
+            self.assertEqual(snapshot.blob(TARGET,'catalog/atlas-methods.json'),raw)
+            client.get.return_value['content']=base64.b64encode(b'wrong').decode()
+            with self.assertRaises(scope.ScopeError):snapshot.blob(TARGET,'catalog/atlas-methods.json')
+
+
+if __name__=='__main__':unittest.main()

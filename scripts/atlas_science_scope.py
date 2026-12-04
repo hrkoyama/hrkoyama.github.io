@@ -1,0 +1,310 @@
+"""Select numerical ZIP execution from complete immutable Git snapshots.
+
+Documentation is checked by Public site checks, not by rerunning unrelated
+physical cases. Unknown executable/data changes still require full execution.
+An unreadable/incomplete comparison blocks the selector instead of starting an
+expensive calculation to compensate for a failed change detector.
+"""
+from __future__ import annotations
+
+from datetime import datetime, timezone
+import base64
+import hashlib
+from html.parser import HTMLParser
+import os
+from pathlib import Path
+import re
+import subprocess
+import time
+
+from atlas_depth_scope import (InvalidEvent, ScopeError, SHA, REPOSITORY,
+                               _event_target, _verified_site_check, _baseline,
+                               canonical_digest, require, safe_path, strict_json)
+from atlas_presentation_scope import GENERATED_PRESENTATION_PATHS, CACHE_IMPORTS
+
+MAX_DIFF_BYTES = 32 * 1024 * 1024
+MAX_CHANGED_FILES = 100000
+WORKFLOW_PATH = ".github/workflows/atlas-depth-linux.yml"
+DOC_CATALOGS = frozenset("catalog/" + name for name in (
+    "atlas-detailed-reading.json", "atlas-reading-index.json", "atlas-methods.json",
+    "atlas-home.json", "atlas-purpose.json", "atlas-sharing.json", "atlas-goals.json",
+    "atlas-test-problems.json", "atlas-equations.json", "atlas-identities.json",
+    "atlas-identity-history.json",
+))
+# These tools/tests transform or check site text and CI selection, and are never
+# imported by the public-only numerical job. Numerical tests inside code/ and
+# the public verifier/template/registry/packagers are deliberately not exempt.
+SITE_TOOLS = frozenset("scripts/" + name for name in (
+    "atlas_science_scope.py", "atlas_depth_scope.py", "atlas_presentation_scope.py",
+    "plan-atlas-depth-ci.py", "test_atlas_science_scope.py",
+    "test_atlas_depth_scope.py", "test_atlas_presentation_scope.py",
+    "atlas-depth-scope.test.mjs", "compact_search.py", "compact-search-locality.test.mjs",
+    "atlas-conservation-reading.test.mjs", "atlas-detailed-reading.test.mjs",
+    "atlas-vef-vet-history.test.mjs",
+    "fixtures/atlas-reading-routes-2026-12-04.json",
+    "fixtures/atlas-reading-routes-projection.mjs",
+    "fixtures/atlas-conservation-chapter-2026-12-04.json",
+    "fixtures/atlas-conservation-contents-2026-12-04.json",
+    "fixtures/atlas-vef-vet-projection.mjs",
+))
+GENERATED_DOCS = frozenset(GENERATED_PRESENTATION_PATHS) | frozenset({
+    "guide/index.json", "sitemap.xml", "numerical-methods-atlas/sitemap.xml",
+    "numerical-methods-atlas/content.json", "numerical-methods-atlas/content.ja.json",
+    "numerical-methods-atlas/content.en.json", "numerical-methods-atlas/coverage.json",
+    "numerical-methods-atlas/assets/site-coverage.json", "numerical-methods-atlas/reading-resources.json",
+    "numerical-methods-atlas/connections/index.json", "numerical-methods-atlas/backlog/index.json",
+    "numerical-methods-atlas/equations/index.json", "numerical-methods-atlas/solutions/index.json",
+    "numerical-methods-atlas/translation-status.json", "numerical-methods-atlas/home-overview-data.js",
+    "numerical-methods-atlas/chapter-resources.mjs",
+    "numerical-methods-atlas/methods/navigation.json", "numerical-methods-atlas/methods/reviewed.json",
+})
+DOC_PAGES = frozenset({"index.html", "using/index.html", "rights/index.html",
+                       "numerical-methods-atlas/index.html", "numerical-methods-atlas/start/index.html",
+                       "search/index.html"})
+SCIENCE_PREFIXES = ("code/", "numart/", "tests/", "validation/", "agent-kits/", "experiments/")
+NONEXECUTABLE_TYPES = {"application/json", "application/ld+json", "application/mathml+xml",
+                       "text/plain", "math/tex", "math/tex; mode=display"}
+
+
+class GitSnapshot:
+    """Fetch only missing commit/tree metadata; never check out or execute files."""
+    def __init__(self, root, client=None):
+        self.root = Path(root).resolve()
+        self.client = client
+        self.deadline = time.monotonic() + 90
+        self.env = {**os.environ, "GIT_TERMINAL_PROMPT": "0", "GIT_NO_LAZY_FETCH": "1",
+                    "GIT_OPTIONAL_LOCKS": "0"}
+
+    def git(self, *args, limit=MAX_DIFF_BYTES, check=True):
+        remaining = self.deadline - time.monotonic()
+        require(remaining > 0, "git-comparison-deadline-exceeded")
+        try:
+            result = subprocess.run(["git", *args], cwd=self.root, env=self.env,
+                                    stdout=subprocess.PIPE, stderr=subprocess.PIPE,
+                                    timeout=min(60, remaining), check=False)
+        except (OSError, subprocess.TimeoutExpired):
+            raise ScopeError("git-comparison-unavailable") from None
+        require(len(result.stdout) <= limit and len(result.stderr) <= 65536,
+                "git-response-budget-exceeded")
+        if check:
+            require(result.returncode == 0, "git-comparison-failed")
+        return result
+
+    def ensure(self, revision):
+        require(isinstance(revision, str) and SHA.fullmatch(revision), "invalid-git-revision")
+        if self.git("cat-file", "-e", revision + "^{commit}", check=False).returncode:
+            self.git("fetch", "--quiet", "--no-tags", "--depth=1", "--filter=blob:none",
+                     "--no-write-fetch-head", "--recurse-submodules=no",
+                     "https://github.com/" + REPOSITORY + ".git", revision, limit=65536)
+        require(self.git("cat-file", "-t", revision, limit=100).stdout == b"commit\n",
+                "git-object-is-not-commit")
+
+    def changes(self, before, after):
+        self.ensure(before)
+        self.ensure(after)
+        raw = self.git("diff-tree", "-r", "--raw", "-z", "--no-commit-id", "--no-abbrev",
+                       "--no-renames", "--no-ext-diff", "--no-textconv", "--ignore-submodules=none",
+                       before, after, "--").stdout
+        fields = raw.split(b"\0")
+        require(fields[-1] == b"" and len(fields) % 2 == 1, "incomplete-git-diff")
+        rows, names = [], set()
+        for header, name in zip(fields[0:-1:2], fields[1:-1:2]):
+            try:
+                old_mode, new_mode, old_sha, new_sha, status = header.decode("ascii").lstrip(":").split(" ")
+                path = name.decode("utf-8", errors="strict")
+            except (ValueError, UnicodeError):
+                raise ScopeError("invalid-git-diff-record") from None
+            require(header.startswith(b":") and safe_path(path) and path not in names
+                    and re.fullmatch(r"[0-7]{6}", old_mode) and re.fullmatch(r"[0-7]{6}", new_mode)
+                    and SHA.fullmatch(old_sha) and SHA.fullmatch(new_sha)
+                    and status in {"A", "M", "D", "T"}, "invalid-git-diff-record")
+            names.add(path)
+            rows.append({"filename": path, "status": status, "before_mode": old_mode,
+                         "after_mode": new_mode, "before_sha": old_sha, "after_sha": new_sha})
+            require(len(rows) <= MAX_CHANGED_FILES, "git-diff-file-budget-exceeded")
+        return rows
+
+    def blob(self, revision, path):
+        require(SHA.fullmatch(revision or "") and safe_path(path), "invalid-git-blob-request")
+        if self.client is not None:
+            oid = self.git("rev-parse", revision + ":" + path, limit=100).stdout.decode().strip()
+            require(SHA.fullmatch(oid), "invalid-git-blob-identity")
+            value = self.client.get("/git/blobs/" + oid)
+            require(value.get("sha") == oid and value.get("encoding") == "base64"
+                    and type(value.get("size")) is int and 0 <= value["size"] <= 4 * 1024 * 1024,
+                    "documentation-blob-budget-or-identity")
+            raw = base64.b64decode("".join(value["content"].split()), validate=True)
+            require(len(raw) == value["size"] and hashlib.sha1(
+                b"blob " + str(len(raw)).encode() + b"\0" + raw).hexdigest() == oid,
+                "documentation-blob-content-mismatch")
+            return raw
+        return self.git("show", revision + ":" + path, limit=4 * 1024 * 1024).stdout
+
+
+class _ActiveHTML(HTMLParser):
+    def __init__(self, search_page=False):
+        super().__init__(convert_charrefs=False)
+        self.events, self.script = [], False
+        self.search_page = search_page
+        self.input_text = 0
+
+    def handle_starttag(self, tag, attrs):
+        values = dict(attrs)
+        handlers = [(k, v) for k, v in attrs if k.startswith("on") or
+                    isinstance(v, str) and re.sub(r"\s+", "", v).lower().startswith("javascript:")]
+        if handlers:
+            self.events.append([tag, handlers])
+        if tag == "script" and (values.get("type", "").lower() not in NONEXECUTABLE_TYPES
+                                or values.get("type", "").lower() == "application/json"):
+            self.script = True
+            self.events.append([tag, [(k, re.sub(r"([?&]v=)[0-9a-f]{12}(?=&|$)", r"\1<cache>", v)
+                                        if isinstance(v, str) else v) for k, v in attrs]])
+        if tag in {"iframe", "object", "embed"}:
+            self.events.append([tag, attrs])
+        if tag in {"input", "select", "textarea", "option", "canvas"}:
+            self.events.append(["input", tag, attrs])
+        if tag in {"textarea", "option"}:
+            self.input_text += 1
+        search_data = {
+            "data-search-index": r"/search/query-index\.json\?v=[0-9a-f]{12}",
+            "data-atlas-search-index": r"/search/atlas-query-index\.json\?v=[0-9a-f]{12}",
+            "data-search-count": r"[0-9]{1,8}", "data-atlas-search-count": r"[0-9]{1,8}",
+        }
+        data = [(k, v) for k, v in attrs if k.startswith("data-") and not (
+            self.search_page and k in search_data and isinstance(v, str)
+            and re.fullmatch(search_data[k], v))]
+        if data:
+            self.events.append(["data", tag, data])
+
+    handle_startendtag = handle_starttag
+
+    def handle_endtag(self, tag):
+        if tag == "script":
+            self.script = False
+        if tag in {"textarea", "option"}:
+            self.input_text = max(0, self.input_text - 1)
+
+    def handle_data(self, data):
+        if self.script:
+            self.events.append(["script-data", data])
+        if self.input_text:
+            self.events.append(["input-data", data])
+
+    handle_entityref = lambda self, name: self.handle_data("&" + name + ";")
+    handle_charref = lambda self, name: self.handle_data("&#" + name + ";")
+
+
+def active_content(raw, json_document=False, path=None):
+    """Math, numbers, links and code examples are prose; executable HTML is not."""
+    def strings(value):
+        if isinstance(value, str):
+            yield value
+        elif isinstance(value, list):
+            for item in value:
+                yield from strings(item)
+        elif isinstance(value, dict):
+            for key in sorted(value):
+                yield from strings(value[key])
+    values = strings(strict_json(raw)) if json_document else [raw.decode("utf-8")]
+    events = []
+    for text in values:
+        parser = _ActiveHTML(search_page=path == "search/index.html")
+        parser.feed(text)
+        parser.close()
+        events.extend(parser.events)
+    return canonical_digest(events)
+
+
+def documentation_kind(path):
+    if path.startswith(SCIENCE_PREFIXES) or path.lower().endswith((".zip", ".npz", ".npy", ".csv", ".h5")):
+        return None
+    if path == WORKFLOW_PATH:
+        return "workflow-selector"
+    if path in SITE_TOOLS:
+        return "site-tool"
+    if path in DOC_CATALOGS:
+        return "catalog"
+    if path in DOC_PAGES:
+        return "html"
+    if path.endswith(('.md', '.rst')) or re.fullmatch(r"docs/(?!.*(?:inputs?|tolerances?|acceptance|golden|requirements)[^/]*\.txt$).+\.txt", path):
+        return "document"
+    if path in GENERATED_DOCS or path in CACHE_IMPORTS or re.fullmatch(
+        r"numerical-methods-atlas/(?:(?:ja|en)/read|methods|problems)(?:/[^/]+)?/(?:index\.(?:html|json|md)|resources\.(?:json|md))", path
+    ) or re.fullmatch(r"numerical-methods-atlas/(?:code-and-data/examples|validation)(?:/[^/]+)?/index\.(?:html|json|md)", path
+    ) or re.fullmatch(r"guide/packs/[^/]+\.md", path) or re.fullmatch(r"search/details/[0-9a-f]{64}\.json", path):
+        return "generated-document"
+    if path.endswith('.html'):
+        return "html"
+    if path == "site.css" or re.fullmatch(r"styles/[^/]+\.css", path) or path in {"search/search.css", "search/navigation.css", "search/methods.css"}:
+        return "stylesheet"
+    if re.fullmatch(r"catalog/identity-snapshots/NMA-P-[0-9]{6,}/[0-9A-F]{2,}\.json", path):
+        return "identity-metadata"
+    return None
+
+
+def scientific_workflow(raw):
+    text = raw.decode("utf-8")
+    marker = "\n  public-supplements:"
+    require(text.count(marker) == 1, "unknown-scientific-workflow-layout")
+    # Job runtime, pins, wheels, permissions, environment and execution steps
+    # must stay exact. Only the independent selector job may change.
+    job = text[text.index(marker):].replace(
+        "      needs.classify-changes.outputs.run_full != 'false' &&",
+        "      needs.classify-changes.outputs.run_full == 'true' &&")
+    return text.split("\njobs:", 1)[0], job
+
+
+def plan(event_name, event, sha, ref, repo, run_id, client, run_attempt=1, snapshot=None):
+    _event_target(event_name, event, sha, ref, repo, run_id)
+    if type(run_attempt) is not int or run_attempt < 1:
+        raise InvalidEvent("invalid-run-attempt")
+    result = {"schema_version": 2, "mode": "blocked", "run_full": False, "target_sha": sha,
+              "repository": REPOSITORY, "event": event_name, "run_attempt": run_attempt,
+              "created_at_utc": datetime.now(timezone.utc).isoformat(),
+              "baseline": None, "previous_science_failures": [], "changed_files": [],
+              "numerical_execution_performed_by_planner": False}
+    def decision(mode, reason):
+        result.update(mode=mode, run_full=mode == "full", reason=reason, reasons=[reason],
+                      science_execution="scheduled-full" if mode == "full" else "not-run-" + mode)
+        return result
+    if event_name in {"workflow_dispatch", "schedule"}:
+        return decision("full", "manual-always-full" if event_name == "workflow_dispatch" else "weekly-always-full")
+    try:
+        if client.get("/git/ref/heads/main").get("object", {}).get("sha") != sha:
+            raise InvalidEvent("target-is-not-current-main")
+        baseline = _baseline(client, run_id, failed_attempts=result["previous_science_failures"])
+        result["baseline"] = baseline
+        snapshot = snapshot or GitSnapshot(Path.cwd(), client)
+        rows = snapshot.changes(baseline["sha"], sha)
+        result["comparison"] = {"source": "complete-git-tree-diff", "base": baseline["sha"],
+                                "head": sha, "files": len(rows), "sha256": canonical_digest(rows)}
+        for row in rows:
+            kind = documentation_kind(row["filename"])
+            modes = (row["before_mode"], row["after_mode"])
+            regular = all(mode in {"000000", "100644"} for mode in modes)
+            result["changed_files"].append({**row, "kind": kind, "regular": regular})
+        if any(not row["kind"] or not row["regular"] for row in result["changed_files"]):
+            return decision("full", "scientific-or-unclassified-change")
+        for row in result["changed_files"]:
+            path, kind = row["filename"], row["kind"]
+            if kind not in {"catalog", "html", "workflow-selector"}:
+                continue
+            before = b"" if row["status"] == "A" else snapshot.blob(baseline["sha"], path)
+            after = b"" if row["status"] == "D" else snapshot.blob(sha, path)
+            if kind == "workflow-selector":
+                if not before or not after or scientific_workflow(before) != scientific_workflow(after):
+                    return decision("full", "scientific-workflow-changed")
+            elif active_content(before or b"{}", kind == "catalog", path) != active_content(after or b"{}", kind == "catalog", path):
+                return decision("full", "executable-document-content-changed")
+        result["public_site_check"] = _verified_site_check(client, event, sha)
+        if client.get("/git/ref/heads/main").get("object", {}).get("sha") != sha:
+            raise InvalidEvent("target-is-not-current-main")
+        # Past failures stay explicit; this is a change-scope decision, never a
+        # new scientific success or a relabelling of a failed full execution.
+        return decision("not-required", "only-documentation-links-or-site-selection-changes")
+    except InvalidEvent:
+        raise
+    except Exception as error:
+        result["error_type"] = type(error).__name__
+        reason = str(error) if isinstance(error, ScopeError) and re.fullmatch(r"[a-z0-9-]+", str(error)) else "scope-proof-unavailable"
+        return decision("blocked", reason)

@@ -1,4 +1,4 @@
-"""Offline regressions for the public-ZIP execution selector, without science."""
+"""Historical reuse receipts/API guards; current selection has separate tests."""
 import copy
 import base64
 from contextlib import redirect_stdout
@@ -1036,6 +1036,7 @@ class ScopeTests(unittest.TestCase):
                 environment.pop('GITHUB_RUN_ATTEMPT')
             with mock.patch.dict(os.environ, environment, clear=True), \
                  mock.patch.object(cli, 'Client', return_value=self.client), \
+                 mock.patch.object(cli, 'plan', side_effect=plan), \
                  mock.patch.object(sys, 'argv', ['plan-atlas-depth-ci.py','--output',str(report_path),'--github-output',str(output_path)]), \
                  redirect_stdout(io.StringIO()):
                 code = cli.main()
