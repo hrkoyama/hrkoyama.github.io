@@ -1,0 +1,141 @@
+{
+  "schema_version": 1,
+  "checked_on": "2026-12-04",
+  "catalogs": {
+    "catalog/atlas-methods.json": {
+      "before_sha256": "2a0b762a0e7a2b3f4c217d21595c1208c04bdaa8b49085078756252750003c38",
+      "after_sha256": "f3ce4cfd4f2272686bfc68a8108c4ef7a01f3c74997bf961ae47a9d5ce8803f3"
+    },
+    "catalog/atlas-detailed-reading.json": {
+      "before_sha256": "2c8192eaade43f272e7abba93afbeee1a5c710857e3c7e0121cda41e4f137e63",
+      "after_sha256": "ce2e163b29270940f35afc20bf1bdc7b0dd275fcc0946c2c43f5377f910c31df"
+    },
+    "catalog/atlas-reading-index.json": {
+      "before_sha256": "1673dd896b8617217dc6f478fd8305cfcd62abb45ce3dfbd6d95aca4a8cfce0b",
+      "after_sha256": "7f7b2b7733d14ab888fdc669cfdc4d88cfb2bb29ebc77c633fa3440466a0e41e"
+    }
+  },
+  "methods": {
+    "godunov": {
+      "before_hash": "b4f5e3891f614730f50c4cf75e792d0773d6532a498dc9e4966cec98c344e37b",
+      "after_hash": "78270ee2d9073471ea3ebfacb49922ff351ed5e1f6da52da71f4e0220f9df446",
+      "before": {
+        "ja": "/numerical-methods-atlas/ja/read/benchmarks/",
+        "en": "/numerical-methods-atlas/en/read/benchmarks/"
+      },
+      "after": {
+        "ja": "/numerical-methods-atlas/ja/read/riemann-fluxes/#godunov",
+        "en": "/numerical-methods-atlas/en/read/riemann-fluxes/#godunov"
+      }
+    },
+    "fourier": {
+      "before_hash": "e37e7cf3a7bc71b705eb629d1b7e674e7e28e3e94e3e86478ecd6d46019ed550",
+      "after_hash": "8ddc47b22a4462e0b6dce2a3a9c72e5f41fcfe13f07a6741b81552876a4f4b89",
+      "before": {
+        "ja": "/numerical-methods-atlas/ja/read/benchmarks/",
+        "en": "/numerical-methods-atlas/en/read/benchmarks/"
+      },
+      "after": {
+        "ja": "/numerical-methods-atlas/ja/read/fourier-spectral/#fourier-differentiation",
+        "en": "/numerical-methods-atlas/en/read/fourier-spectral/#fourier-differentiation"
+      }
+    },
+    "hll": {
+      "before_hash": "edce5d43d162a60648b07a51ea91b9da233e31cbe91023153830042728803129",
+      "after_hash": "111ed18c91d2cb00c9feaee99ce21b5bcc50c33f21a81753f558ce42e4b8e0a3",
+      "before": {
+        "ja": "/numerical-methods-atlas/ja/read/benchmarks/",
+        "en": "/numerical-methods-atlas/en/read/benchmarks/"
+      },
+      "after": {
+        "ja": "/numerical-methods-atlas/ja/read/riemann-fluxes/#hll",
+        "en": "/numerical-methods-atlas/en/read/riemann-fluxes/#hll"
+      }
+    },
+    "hllc": {
+      "before_hash": "1289ebae55ec771f61b73d210fe69360b05479ba7f921803490cfa0f78569f9c",
+      "after_hash": "5248a1e650bbfcc59acf724c4e38d202f8bf4315984f2f5d44ae661ee20798a4",
+      "before": {
+        "ja": "/numerical-methods-atlas/ja/read/benchmarks/",
+        "en": "/numerical-methods-atlas/en/read/benchmarks/"
+      },
+      "after": {
+        "ja": "/numerical-methods-atlas/ja/read/riemann-fluxes/#hllc",
+        "en": "/numerical-methods-atlas/en/read/riemann-fluxes/#hllc"
+      }
+    },
+    "roe": {
+      "before_hash": "f8f0da72e2767e0c1f94561b1ec23b6abb3627a17de462d1b5bdc7b347e386ba",
+      "after_hash": "812a88f4ce2475429fe00fae79e892c8a5984fda9383c1def0ce9b99c3945c4f",
+      "before": {
+        "ja": "/numerical-methods-atlas/ja/read/benchmarks/",
+        "en": "/numerical-methods-atlas/en/read/benchmarks/"
+      },
+      "after": {
+        "ja": "/numerical-methods-atlas/ja/read/riemann-fluxes/#roe",
+        "en": "/numerical-methods-atlas/en/read/riemann-fluxes/#roe"
+      }
+    },
+    "hlle": {
+      "before_hash": "398934681d69f868b7009d95134ef6e7d88c1cc7b1eb36d50d79c6214a0eb3b0",
+      "after_hash": "7cf329e6a430f69ebc335680008aba7136d6ca1544d71da893b524c3c1aefc1f",
+      "before": {
+        "ja": "/numerical-methods-atlas/ja/read/benchmarks/",
+        "en": "/numerical-methods-atlas/en/read/benchmarks/"
+      },
+      "after": {
+        "ja": "/numerical-methods-atlas/ja/read/riemann-fluxes/#hlle",
+        "en": "/numerical-methods-atlas/en/read/riemann-fluxes/#hlle"
+      }
+    }
+  },
+  "added_chapters": [
+    "riemann-fluxes",
+    "fourier-spectral"
+  ],
+  "added_formulas": [
+    "rf-balance",
+    "rf-euler",
+    "rf-godunov",
+    "rf-upwind",
+    "rf-hll-state",
+    "rf-hll-flux",
+    "rf-davis",
+    "rf-averages",
+    "rf-einfeldt",
+    "rf-contact-speed",
+    "rf-star",
+    "rf-hllc-flux",
+    "rf-roe",
+    "rf-eigenvectors",
+    "rf-strengths",
+    "rf-entropy",
+    "rf-contact-example",
+    "fs-dft",
+    "fs-derivatives",
+    "fs-modal-ode",
+    "fs-modal-evolution",
+    "fs-forward-euler",
+    "fs-single-mode",
+    "fs-aliasing"
+  ],
+  "added_references": [
+    "ff-toro2012",
+    "ff-clawpack2020",
+    "ff-godunov1959",
+    "ff-trefethen1996"
+  ],
+  "contents_insertions": [
+    {
+      "group": "conservation-shocks",
+      "chapter": "riemann-fluxes"
+    },
+    {
+      "group": "linear-approximation",
+      "chapter": "fourier-spectral"
+    }
+  ],
+  "before_updated_on": "2026-12-04",
+  "before_chapters": 36,
+  "before_references": 90
+}
