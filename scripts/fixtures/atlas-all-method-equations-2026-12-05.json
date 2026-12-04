@@ -1,0 +1,3188 @@
+{
+  "base_sha": "ed4b997fbfd66b3f43fb18e776e143428c343203",
+  "scope": "Documentation only: exact inverse, immutable scientific fields, all171 bilingual fragment routes. No numerical solves.",
+  "catalogs": {
+    "catalog/atlas-detailed-reading.json": {
+      "before_sha256": "cb2b696ecda8eca6d1a5901edb9b346ae0409a9bb39af40661fc5559fad97194",
+      "after_sha256": "37f91292a8c8bd2348beb3d88be69396a991c7c0b8d908d9ef672250a17dbdbd"
+    },
+    "catalog/atlas-methods.json": {
+      "before_sha256": "5fccfecb7495e9782f234ad42a661d232ae3192d397fa205497593da8a373751",
+      "after_sha256": "0cc0a7140dd7fbf6563ce88d986f2333a931a6bfc44a6f4da5dae8c6e280292a"
+    },
+    "catalog/atlas-reading-index.json": {
+      "before_sha256": "d1d48d5f83c7dce3787cd9a3a6ce21f14f020e03d61c2ae463476ad1ae03c96d",
+      "after_sha256": "dfe856b12bccadde77973d51cc07ebf020022204b3013fe9a9c189bb702d194c"
+    }
+  },
+  "methods": {
+    "forward-difference": {
+      "before": {
+        "ja": "/numerical-methods-atlas/ja/read/stability/",
+        "en": "/numerical-methods-atlas/en/read/stability/"
+      },
+      "after": {
+        "ja": "/numerical-methods-atlas/ja/read/spatial-differences/#forward-difference",
+        "en": "/numerical-methods-atlas/en/read/spatial-differences/#forward-difference"
+      },
+      "before_hash": "e109bd2b1ac960b6966da69e8a4b2a10f7530ffd7dffee3fb955614cb97d9697",
+      "after_hash": "51ac0ccbebdf8645c4676aeb55d6b21b1026465af600ea0bdaca5b6d03d4a292"
+    },
+    "backward-difference": {
+      "before": {
+        "ja": "/numerical-methods-atlas/ja/read/stability/",
+        "en": "/numerical-methods-atlas/en/read/stability/"
+      },
+      "after": {
+        "ja": "/numerical-methods-atlas/ja/read/spatial-differences/#backward-difference",
+        "en": "/numerical-methods-atlas/en/read/spatial-differences/#backward-difference"
+      },
+      "before_hash": "8670cffa74ede9bc413885c369eaa7ac80050de365607aecf954f05b7f8791ab",
+      "after_hash": "502b89d22cd7542b3189f036ed5c7a3141ba5d4bcb020cdc4e4f9ee83b67166a"
+    },
+    "centered-difference": {
+      "before": {
+        "ja": "/numerical-methods-atlas/ja/read/stability/",
+        "en": "/numerical-methods-atlas/en/read/stability/"
+      },
+      "after": {
+        "ja": "/numerical-methods-atlas/ja/read/spatial-differences/#centered-difference",
+        "en": "/numerical-methods-atlas/en/read/spatial-differences/#centered-difference"
+      },
+      "before_hash": "259b2c0650ec3dd4e025d0231e0ecfe8d18ad5688ba57e5db32bb36710659239",
+      "after_hash": "904c8feaeb806aa76d1d775db00c51284c0c23cd794d0e8c1871da84d36f203b"
+    },
+    "upwind": {
+      "before": {
+        "ja": "/numerical-methods-atlas/ja/read/stability/",
+        "en": "/numerical-methods-atlas/en/read/stability/"
+      },
+      "after": {
+        "ja": "/numerical-methods-atlas/ja/read/spatial-differences/#upwind",
+        "en": "/numerical-methods-atlas/en/read/spatial-differences/#upwind"
+      },
+      "before_hash": "d1553bd062fc1bcf9342911ded6d2c351da504a2ff9419001a011494af0523fe",
+      "after_hash": "d1bb26482589c7744b210fc056976a1a97f5b87bcde7446bc15e922f2e27e59d"
+    },
+    "lax-friedrichs": {
+      "before": {
+        "ja": "/numerical-methods-atlas/ja/read/stability/",
+        "en": "/numerical-methods-atlas/en/read/stability/"
+      },
+      "after": {
+        "ja": "/numerical-methods-atlas/ja/read/spatial-differences/#lax-friedrichs",
+        "en": "/numerical-methods-atlas/en/read/spatial-differences/#lax-friedrichs"
+      },
+      "before_hash": "39c2517c160fe4914a84593c24255b4052b445ebf201f317b07db321e97b7054",
+      "after_hash": "e55dc1ce30b72fdd7f3b622107781b6fa5e0bbc269df0aecb35dd67d9fe95227"
+    },
+    "lax-wendroff": {
+      "before": {
+        "ja": "/numerical-methods-atlas/ja/read/stability/",
+        "en": "/numerical-methods-atlas/en/read/stability/"
+      },
+      "after": {
+        "ja": "/numerical-methods-atlas/ja/read/spatial-differences/#lax-wendroff",
+        "en": "/numerical-methods-atlas/en/read/spatial-differences/#lax-wendroff"
+      },
+      "before_hash": "1ed2c3d7bd8b25cf967228935db70ef1b6d07b9d5cb508baf3f4929b3e72651a",
+      "after_hash": "b1368c3868a7054a6e30ffc252813cd13ddede9a93412c328af39366de0d6c62"
+    },
+    "cip": {
+      "before": {
+        "ja": "/numerical-methods-atlas/ja/read/cip/",
+        "en": "/numerical-methods-atlas/en/read/cip/"
+      },
+      "after": {
+        "ja": "/numerical-methods-atlas/ja/read/cip/#four-endpoint-constraints-determine-a-cubic",
+        "en": "/numerical-methods-atlas/en/read/cip/#four-endpoint-constraints-determine-a-cubic"
+      },
+      "before_hash": "196cd47f2e33db247a8cd5dd36908e88438a480bf60a4f4c8fe36930031bd8eb",
+      "after_hash": "af253d5c0e1dd5c3c3d51ae6381df9f5efcabc78f64d302a0dbd93f95de4b74a"
+    },
+    "p1-fem": {
+      "before": {
+        "ja": "/numerical-methods-atlas/ja/read/fem/",
+        "en": "/numerical-methods-atlas/en/read/fem/"
+      },
+      "after": {
+        "ja": "/numerical-methods-atlas/ja/read/spatial-assembly-steps/#p1-fem",
+        "en": "/numerical-methods-atlas/en/read/spatial-assembly-steps/#p1-fem"
+      },
+      "before_hash": "6c2c80a35861f42b85ce6d4a8a13930732c1b687378626b6ceb96b3fd1557e69",
+      "after_hash": "6ed747b2f4aa2b4a821a3dfbaeb247187eb88f29059e6a0c16483e660110d991"
+    },
+    "entropy-fix": {
+      "before": {
+        "ja": "/numerical-methods-atlas/ja/read/low-mach-preconditioning/",
+        "en": "/numerical-methods-atlas/en/read/low-mach-preconditioning/"
+      },
+      "after": {
+        "ja": "/numerical-methods-atlas/ja/read/low-mach-preconditioning/#transonic-entropy-fix",
+        "en": "/numerical-methods-atlas/en/read/low-mach-preconditioning/#transonic-entropy-fix"
+      },
+      "before_hash": "dab42e77dd4f9c1c14aeefc024ad64453b9c0ff26e586e58028161319f02c9d5",
+      "after_hash": "671f4f8ae035e6f2d78aafce6feb3309ca595bc950267a38663448873551f59a"
+    },
+    "rotated-hybrid": {
+      "before": {
+        "ja": "/numerical-methods-atlas/ja/read/rotated-hybrid/",
+        "en": "/numerical-methods-atlas/en/read/rotated-hybrid/"
+      },
+      "after": {
+        "ja": "/numerical-methods-atlas/ja/read/reconstruction-flux-steps/#rotated-hybrid",
+        "en": "/numerical-methods-atlas/en/read/reconstruction-flux-steps/#rotated-hybrid"
+      },
+      "before_hash": "0728b897a4a8b0e0ebd3f59bb230200f78e9742ab63d2a6113196127ff770c02",
+      "after_hash": "75e7c3d5dfd37bc8562edc5c155b44900766699aa88043d496a99a1558dc3c2f"
+    },
+    "minmod": {
+      "before": {
+        "ja": "/numerical-methods-atlas/ja/read/limiters/",
+        "en": "/numerical-methods-atlas/en/read/limiters/"
+      },
+      "after": {
+        "ja": "/numerical-methods-atlas/ja/read/limiters/#five-limiter-functions",
+        "en": "/numerical-methods-atlas/en/read/limiters/#five-limiter-functions"
+      },
+      "before_hash": "f626c7a36c52b430357487eb3b845034d964308eeff3e2a3bb7527874df5fb7f",
+      "after_hash": "4dce027cab470e1f0cdcab640aa932163338033c5bc0299b3ad4dcfb8bd489a7"
+    },
+    "superbee": {
+      "before": {
+        "ja": "/numerical-methods-atlas/ja/read/limiters/",
+        "en": "/numerical-methods-atlas/en/read/limiters/"
+      },
+      "after": {
+        "ja": "/numerical-methods-atlas/ja/read/limiters/#five-limiter-functions",
+        "en": "/numerical-methods-atlas/en/read/limiters/#five-limiter-functions"
+      },
+      "before_hash": "78bd25f92c35c8d59fff087c435ce684a7d4692e5e4faf563e8d0aeffbf8946d",
+      "after_hash": "33da1c66330e565094d6a6bf455e17a1914b4deae7748ef71f56759cdef182b7"
+    },
+    "mc": {
+      "before": {
+        "ja": "/numerical-methods-atlas/ja/read/limiters/",
+        "en": "/numerical-methods-atlas/en/read/limiters/"
+      },
+      "after": {
+        "ja": "/numerical-methods-atlas/ja/read/limiters/#five-limiter-functions",
+        "en": "/numerical-methods-atlas/en/read/limiters/#five-limiter-functions"
+      },
+      "before_hash": "128306104dd1c2cb9df15b932cdad0b36186684bd30bfa0c979a7088c4619040",
+      "after_hash": "8efbeed3f7da4baa4bc8d2c99bf33fde87158c0da192b871dac92e78e8034274"
+    },
+    "van-leer": {
+      "before": {
+        "ja": "/numerical-methods-atlas/ja/read/limiters/",
+        "en": "/numerical-methods-atlas/en/read/limiters/"
+      },
+      "after": {
+        "ja": "/numerical-methods-atlas/ja/read/limiters/#five-limiter-functions",
+        "en": "/numerical-methods-atlas/en/read/limiters/#five-limiter-functions"
+      },
+      "before_hash": "5773bd991ab8b532b1a28f82ab781ec04931324d41e3930734475bdd076985ad",
+      "after_hash": "aef65c1d06c430f19ffa32e62230bc4ad537aba02762b0b7405ebcf1c63f9a4f"
+    },
+    "van-albada": {
+      "before": {
+        "ja": "/numerical-methods-atlas/ja/read/limiters/",
+        "en": "/numerical-methods-atlas/en/read/limiters/"
+      },
+      "after": {
+        "ja": "/numerical-methods-atlas/ja/read/limiters/#five-limiter-functions",
+        "en": "/numerical-methods-atlas/en/read/limiters/#five-limiter-functions"
+      },
+      "before_hash": "43caa97b10a99ae1b5e045656cb75d9f202af40d72c6e07ddb42f760aa7f6057",
+      "after_hash": "3462f33ec13b87a3ff8d2dca860751111b2d9bcc7d226dd55af14dc2f07cba8f"
+    },
+    "tvb": {
+      "before": {
+        "ja": "/numerical-methods-atlas/ja/read/advanced-limiters/",
+        "en": "/numerical-methods-atlas/en/read/advanced-limiters/"
+      },
+      "after": {
+        "ja": "/numerical-methods-atlas/ja/read/advanced-limiters/#tvb-modified-minmod",
+        "en": "/numerical-methods-atlas/en/read/advanced-limiters/#tvb-modified-minmod"
+      },
+      "before_hash": "ce059d94a453f9dc166253546fb7ddfcf08c74360ebd63ee6d7a7a0dfead8218",
+      "after_hash": "672e5a95959002450482f578172abf776cfeff314dfed85bedc6755bc419df6f"
+    },
+    "positive-scaling": {
+      "before": {
+        "ja": "/numerical-methods-atlas/ja/read/advanced-limiters/",
+        "en": "/numerical-methods-atlas/en/read/advanced-limiters/"
+      },
+      "after": {
+        "ja": "/numerical-methods-atlas/ja/read/advanced-limiters/#a-mean-preserving-scaling-building-block",
+        "en": "/numerical-methods-atlas/en/read/advanced-limiters/#a-mean-preserving-scaling-building-block"
+      },
+      "before_hash": "df06adb0fde36919e4a1c11f5abde8cef625347dd5e3abed3847adbe1fd5a593",
+      "after_hash": "6ff8d56ddcadecb1204a78835c62676af149d6f984801b27eb24eaf525ed5717"
+    },
+    "forward-euler": {
+      "before": {
+        "ja": "/numerical-methods-atlas/ja/read/time-integration/",
+        "en": "/numerical-methods-atlas/en/read/time-integration/"
+      },
+      "after": {
+        "ja": "/numerical-methods-atlas/ja/read/time-step-updates/#forward-euler",
+        "en": "/numerical-methods-atlas/en/read/time-step-updates/#forward-euler"
+      },
+      "before_hash": "66100f8e2bb12afab1da9c3e3dbdf986fa00a1d5a7241206a7440cb131f35c84",
+      "after_hash": "c6e17aaa97ffd09b903769f2f2c4a66573f680dcfd1056e59cd2fb681835dfc9"
+    },
+    "backward-euler": {
+      "before": {
+        "ja": "/numerical-methods-atlas/ja/read/time-integration/",
+        "en": "/numerical-methods-atlas/en/read/time-integration/"
+      },
+      "after": {
+        "ja": "/numerical-methods-atlas/ja/read/time-step-updates/#backward-euler",
+        "en": "/numerical-methods-atlas/en/read/time-step-updates/#backward-euler"
+      },
+      "before_hash": "622b8512193ee92b43bd05866f730b468e3f6215b64608409d17da1cba790b7f",
+      "after_hash": "f18a83abbc3ab60bacf5e1a0d207995dca88c39479f09e418c525000fdcb725e"
+    },
+    "heun": {
+      "before": {
+        "ja": "/numerical-methods-atlas/ja/read/time-integration/",
+        "en": "/numerical-methods-atlas/en/read/time-integration/"
+      },
+      "after": {
+        "ja": "/numerical-methods-atlas/ja/read/runge-kutta/#rk2-is-a-family",
+        "en": "/numerical-methods-atlas/en/read/runge-kutta/#rk2-is-a-family"
+      },
+      "before_hash": "3497c605efea37b2f692d73d8efaf4871b0a7683d0ef8f9be7616bb631018864",
+      "after_hash": "b732dbd19849cabb112f59e0e81aa32cf2ca06cb7692a5e322158885a486bb36"
+    },
+    "explicit-midpoint": {
+      "before": {
+        "ja": "/numerical-methods-atlas/ja/read/time-integration/",
+        "en": "/numerical-methods-atlas/en/read/time-integration/"
+      },
+      "after": {
+        "ja": "/numerical-methods-atlas/ja/read/runge-kutta/#rk2-is-a-family",
+        "en": "/numerical-methods-atlas/en/read/runge-kutta/#rk2-is-a-family"
+      },
+      "before_hash": "9398064200b7236beb336a471f92f27cffa514f615c7795dbe78a4664b6a8c94",
+      "after_hash": "1e7086da28b73f14e700682a5c1545988dffd4c02b1cfdc23a749fdc07012009"
+    },
+    "ralston": {
+      "before": {
+        "ja": "/numerical-methods-atlas/ja/read/time-integration/",
+        "en": "/numerical-methods-atlas/en/read/time-integration/"
+      },
+      "after": {
+        "ja": "/numerical-methods-atlas/ja/read/runge-kutta/#rk2-is-a-family",
+        "en": "/numerical-methods-atlas/en/read/runge-kutta/#rk2-is-a-family"
+      },
+      "before_hash": "6c22ec5841a497a20b34c2900bf511029a66a113d8bf699f26bd999bf2250719",
+      "after_hash": "c32011886dadc36b8f2f52ff76325c98d38379547c463860721eee1b185015b2"
+    },
+    "kutta3": {
+      "before": {
+        "ja": "/numerical-methods-atlas/ja/read/time-integration/",
+        "en": "/numerical-methods-atlas/en/read/time-integration/"
+      },
+      "after": {
+        "ja": "/numerical-methods-atlas/ja/read/time-step-updates/#kutta3",
+        "en": "/numerical-methods-atlas/en/read/time-step-updates/#kutta3"
+      },
+      "before_hash": "40c002c19cfd9df676c256ed57612805cfd4d850132328371594ba2242403447",
+      "after_hash": "610e8c3eab63aa5a6e26e0ad42d84c97be333dc640bd59904f507aceb4fde6ba"
+    },
+    "ssprk33": {
+      "before": {
+        "ja": "/numerical-methods-atlas/ja/read/time-integration/",
+        "en": "/numerical-methods-atlas/en/read/time-integration/"
+      },
+      "after": {
+        "ja": "/numerical-methods-atlas/ja/read/time-step-updates/#ssprk33",
+        "en": "/numerical-methods-atlas/en/read/time-step-updates/#ssprk33"
+      },
+      "before_hash": "20ca1340585c5495c647b30c65a89220584da59cd7ecb8d1872d1e10c642c264",
+      "after_hash": "c3f6a7ba5395b8423d45ef14e1d9915da598aba8c1c08973b1425aaee028dce5"
+    },
+    "ssprk43": {
+      "before": {
+        "ja": "/numerical-methods-atlas/ja/read/time-integration/",
+        "en": "/numerical-methods-atlas/en/read/time-integration/"
+      },
+      "after": {
+        "ja": "/numerical-methods-atlas/ja/read/time-step-updates/#ssprk43",
+        "en": "/numerical-methods-atlas/en/read/time-step-updates/#ssprk43"
+      },
+      "before_hash": "d705e8f27bcc1be2a2f7bd36cd0d332c4b2e6cab05d667e0fa1a0e26e1d244ba",
+      "after_hash": "56973bfadbdb23be4678f2f3752ff0982ccec5da4469f65d3ac2677a8d45f8ce"
+    },
+    "rk4": {
+      "before": {
+        "ja": "/numerical-methods-atlas/ja/read/time-integration/",
+        "en": "/numerical-methods-atlas/en/read/time-integration/"
+      },
+      "after": {
+        "ja": "/numerical-methods-atlas/ja/read/time-step-updates/#rk4",
+        "en": "/numerical-methods-atlas/en/read/time-step-updates/#rk4"
+      },
+      "before_hash": "a142c29c173f4530a2a8eec436b9e65e2073083b984348187af9041f388665e6",
+      "after_hash": "80e5fc43b12f330d90f4a04fa2104157ec1e5cf0fd6a73d6ddc91c5343e15861"
+    },
+    "ssprk54": {
+      "before": {
+        "ja": "/numerical-methods-atlas/ja/read/time-integration/",
+        "en": "/numerical-methods-atlas/en/read/time-integration/"
+      },
+      "after": {
+        "ja": "/numerical-methods-atlas/ja/read/time-step-updates/#ssprk54",
+        "en": "/numerical-methods-atlas/en/read/time-step-updates/#ssprk54"
+      },
+      "before_hash": "6a11451d0c23d01b49661999ada4c44b5951100a98e4b34bcf916f872cc94282",
+      "after_hash": "9dcd16495bbe16f76a1c826bccf468bfdcec437719b256893eb8ad96db3b016f"
+    },
+    "implicit-midpoint": {
+      "before": {
+        "ja": "/numerical-methods-atlas/ja/read/time-integration/",
+        "en": "/numerical-methods-atlas/en/read/time-integration/"
+      },
+      "after": {
+        "ja": "/numerical-methods-atlas/ja/read/time-step-updates/#implicit-midpoint",
+        "en": "/numerical-methods-atlas/en/read/time-step-updates/#implicit-midpoint"
+      },
+      "before_hash": "ca6e12ca9ca1796b376f83c47c9b4bd6e2ac06178a59fe43115cd6473dec44b0",
+      "after_hash": "b3766dabb0991634237a8fc20ec9639409cc12e78ac604b4f07726ed48df7d4d"
+    },
+    "leapfrog": {
+      "before": {
+        "ja": "/numerical-methods-atlas/ja/read/time-integration/",
+        "en": "/numerical-methods-atlas/en/read/time-integration/"
+      },
+      "after": {
+        "ja": "/numerical-methods-atlas/ja/read/time-integration/#leapfrog-needs-two-roots",
+        "en": "/numerical-methods-atlas/en/read/time-integration/#leapfrog-needs-two-roots"
+      },
+      "before_hash": "2f52de124c94e351e19c65503b15dba38d2263f71c771a869828efd7b7686610",
+      "after_hash": "836f25b85db0d4e59c289a913c9d5dd68e5100b2b623cf5ae16f7b86812b80fc"
+    },
+    "crank-nicolson": {
+      "before": {
+        "ja": "/numerical-methods-atlas/ja/read/elliptic/",
+        "en": "/numerical-methods-atlas/en/read/elliptic/"
+      },
+      "after": {
+        "ja": "/numerical-methods-atlas/ja/read/elliptic/#parabolic-problems-evolving-diffusion",
+        "en": "/numerical-methods-atlas/en/read/elliptic/#parabolic-problems-evolving-diffusion"
+      },
+      "before_hash": "fea4cb2bae41c78806c215e00d2e05debfe7b5716e19305fc3565948dc2389c3",
+      "after_hash": "71f7fcb97fabb9fe047ac6dbec01a23a1f62cc7fd1e73c48262c7c23a2bcae01"
+    },
+    "bdf2": {
+      "before": {
+        "ja": "/numerical-methods-atlas/ja/read/stiff-integration/",
+        "en": "/numerical-methods-atlas/en/read/stiff-integration/"
+      },
+      "after": {
+        "ja": "/numerical-methods-atlas/ja/read/stiff-adaptive-steps/#bdf2",
+        "en": "/numerical-methods-atlas/en/read/stiff-adaptive-steps/#bdf2"
+      },
+      "before_hash": "686e04670d9abdf1e5c61083d57db862e797c3ea7aba6f20bea7e92c0fd333c8",
+      "after_hash": "10ff94ea1afdfd5a20a56a580d488510b49f85ce27d57999de207d0cff0c826e"
+    },
+    "sdirk2": {
+      "before": {
+        "ja": "/numerical-methods-atlas/ja/read/stiff-integration/",
+        "en": "/numerical-methods-atlas/en/read/stiff-integration/"
+      },
+      "after": {
+        "ja": "/numerical-methods-atlas/ja/read/stiff-adaptive-steps/#sdirk2",
+        "en": "/numerical-methods-atlas/en/read/stiff-adaptive-steps/#sdirk2"
+      },
+      "before_hash": "6ad14ea23c6598abc6596cf4581ddcaf25f7b1e2bd900db9eb3ccbe4e97ea746",
+      "after_hash": "423d467b25d72ab1cf51f6a90b7e72492aa7918e393d7ce0bc0f150fc9e6ddb6"
+    },
+    "imex-euler": {
+      "before": {
+        "ja": "/numerical-methods-atlas/ja/read/stiff-integration/",
+        "en": "/numerical-methods-atlas/en/read/stiff-integration/"
+      },
+      "after": {
+        "ja": "/numerical-methods-atlas/ja/read/stiff-adaptive-steps/#imex-euler",
+        "en": "/numerical-methods-atlas/en/read/stiff-adaptive-steps/#imex-euler"
+      },
+      "before_hash": "61a3872462e8ed25e94e7bc7bddc81380f01490fc358379d27356ac1124e26b9",
+      "after_hash": "37be13ce1e46fdad58a0a17122435b8bbfcca63e75730bc9278ab5198405114e"
+    },
+    "step-doubling": {
+      "before": {
+        "ja": "/numerical-methods-atlas/ja/read/stiff-integration/",
+        "en": "/numerical-methods-atlas/en/read/stiff-integration/"
+      },
+      "after": {
+        "ja": "/numerical-methods-atlas/ja/read/stiff-adaptive-steps/#step-doubling",
+        "en": "/numerical-methods-atlas/en/read/stiff-adaptive-steps/#step-doubling"
+      },
+      "before_hash": "cd2dc291b98d03cef4c6c78ca82188de9c63ad5c0e8b28bd6e2f34d0f581bd73",
+      "after_hash": "5fc228c6117f388ee1eb47ca674a84086fe425689e188050d54729841aafe87a"
+    },
+    "symplectic-euler": {
+      "before": {
+        "ja": "/numerical-methods-atlas/ja/read/symplectic/",
+        "en": "/numerical-methods-atlas/en/read/symplectic/"
+      },
+      "after": {
+        "ja": "/numerical-methods-atlas/ja/read/symplectic/#split-the-hamiltonian-compose-exact-subflows",
+        "en": "/numerical-methods-atlas/en/read/symplectic/#split-the-hamiltonian-compose-exact-subflows"
+      },
+      "before_hash": "4da00bad76e901fce9a4f50f962a3e9879ff8d11eec8b85ed9802a5470582607",
+      "after_hash": "a82a40e58ca07df7fc692289659f89bb7146dd69985911fc487f88ed1a0555b8"
+    },
+    "verlet": {
+      "before": {
+        "ja": "/numerical-methods-atlas/ja/read/symplectic/",
+        "en": "/numerical-methods-atlas/en/read/symplectic/"
+      },
+      "after": {
+        "ja": "/numerical-methods-atlas/ja/read/symplectic/#split-the-hamiltonian-compose-exact-subflows",
+        "en": "/numerical-methods-atlas/en/read/symplectic/#split-the-hamiltonian-compose-exact-subflows"
+      },
+      "before_hash": "67d3d8f480c346de4ba6c7a5ce6ac0b8a714052b181fc2116fac778e86c3000e",
+      "after_hash": "5ba150fea574331487de155d87df3c7eda111ab98189584655ebd95affacbf3a"
+    },
+    "yoshida4": {
+      "before": {
+        "ja": "/numerical-methods-atlas/ja/read/symplectic/",
+        "en": "/numerical-methods-atlas/en/read/symplectic/"
+      },
+      "after": {
+        "ja": "/numerical-methods-atlas/ja/read/symplectic/#fourth-order-by-composition",
+        "en": "/numerical-methods-atlas/en/read/symplectic/#fourth-order-by-composition"
+      },
+      "before_hash": "b774ab87efa4e8f81b99e69ae4bd3b70e90bf3c41f4a83f3a062497ef19f3666",
+      "after_hash": "4eb46316376fdad1b76ffc826fcf51e776b5219bee5d967a0b49e61ec823d13a"
+    },
+    "thomas": {
+      "before": {
+        "ja": "/numerical-methods-atlas/ja/read/elliptic/",
+        "en": "/numerical-methods-atlas/en/read/elliptic/"
+      },
+      "after": {
+        "ja": "/numerical-methods-atlas/ja/read/stationary-linear/#thomas",
+        "en": "/numerical-methods-atlas/en/read/stationary-linear/#thomas"
+      },
+      "before_hash": "8d33440f429ff72cee259b9f1e8586d07cdc4617caa1375e8e576c26f94a6023",
+      "after_hash": "7e6f620a3aeaac44d277b19a9328ce2aa2b7b44d1e7c5911f1383eb458e550b5"
+    },
+    "jacobi-iteration": {
+      "before": {
+        "ja": "/numerical-methods-atlas/ja/read/elliptic/",
+        "en": "/numerical-methods-atlas/en/read/elliptic/"
+      },
+      "after": {
+        "ja": "/numerical-methods-atlas/ja/read/stationary-linear/#jacobi-iteration",
+        "en": "/numerical-methods-atlas/en/read/stationary-linear/#jacobi-iteration"
+      },
+      "before_hash": "4def83b4c98f1f97dc4fac16baffe2ccfcc385e91b82465868b7da00c69a4865",
+      "after_hash": "1f4db1045a18d7b2ee3ea25a497660bc4eff6b0a77afdc91e088008f06c2d01c"
+    },
+    "gauss-seidel": {
+      "before": {
+        "ja": "/numerical-methods-atlas/ja/read/elliptic/",
+        "en": "/numerical-methods-atlas/en/read/elliptic/"
+      },
+      "after": {
+        "ja": "/numerical-methods-atlas/ja/read/stationary-linear/#gauss-seidel",
+        "en": "/numerical-methods-atlas/en/read/stationary-linear/#gauss-seidel"
+      },
+      "before_hash": "39a7a024897d85f047668ec1412dad0f62bde898600878d8afe597ded358a246",
+      "after_hash": "99162856681da66ffb7aa540c1bd23595e486a7600d73c6a404767c3821b1ab5"
+    },
+    "sor": {
+      "before": {
+        "ja": "/numerical-methods-atlas/ja/read/elliptic/",
+        "en": "/numerical-methods-atlas/en/read/elliptic/"
+      },
+      "after": {
+        "ja": "/numerical-methods-atlas/ja/read/stationary-linear/#sor",
+        "en": "/numerical-methods-atlas/en/read/stationary-linear/#sor"
+      },
+      "before_hash": "fe040756d8652e9842aacc35805896625f873db07738bcd65de046d540307a62",
+      "after_hash": "57f7f8c9a31aa6527326dab9f799bdcb0d4a1eba35bff1a2fb6a67134edb9481"
+    },
+    "rbgs": {
+      "before": {
+        "ja": "/numerical-methods-atlas/ja/read/elliptic/",
+        "en": "/numerical-methods-atlas/en/read/elliptic/"
+      },
+      "after": {
+        "ja": "/numerical-methods-atlas/ja/read/stationary-linear/#rbgs",
+        "en": "/numerical-methods-atlas/en/read/stationary-linear/#rbgs"
+      },
+      "before_hash": "87f0c50904312eedd8184a007a2661f9448c3898d5a9eb4c41962eef50a7d5e8",
+      "after_hash": "6e5f92f19989a096c9a75f85b0235d61e906298dc064b0feeeca8c819db8f754"
+    },
+    "multigrid": {
+      "before": {
+        "ja": "/numerical-methods-atlas/ja/read/elliptic/",
+        "en": "/numerical-methods-atlas/en/read/elliptic/"
+      },
+      "after": {
+        "ja": "/numerical-methods-atlas/ja/read/stationary-linear/#multigrid",
+        "en": "/numerical-methods-atlas/en/read/stationary-linear/#multigrid"
+      },
+      "before_hash": "98d0ad0130c201c86571abf77b4f10f223cf8ab506a0ecdee28964c02803d512",
+      "after_hash": "1130174c64fe624e7c2f0e4dfcc2c2281628ae1104627d2df8747544157e7e30"
+    },
+    "jacobi-preconditioner": {
+      "before": {
+        "ja": "/numerical-methods-atlas/ja/read/sparse-nonlinear/",
+        "en": "/numerical-methods-atlas/en/read/sparse-nonlinear/"
+      },
+      "after": {
+        "ja": "/numerical-methods-atlas/ja/read/linear-algebra-steps/#jacobi-preconditioner",
+        "en": "/numerical-methods-atlas/en/read/linear-algebra-steps/#jacobi-preconditioner"
+      },
+      "before_hash": "19093f4c96acbbae2a3e5471c0be44d393ba16076818dc272cec785416c98472",
+      "after_hash": "64ad70b167cfbd1f6fb706a1ecefcc713b7e2bf1f6d49a0819eb4f121af5d9b2"
+    },
+    "ilu0": {
+      "before": {
+        "ja": "/numerical-methods-atlas/ja/read/sparse-nonlinear/",
+        "en": "/numerical-methods-atlas/en/read/sparse-nonlinear/"
+      },
+      "after": {
+        "ja": "/numerical-methods-atlas/ja/read/linear-algebra-steps/#ilu0",
+        "en": "/numerical-methods-atlas/en/read/linear-algebra-steps/#ilu0"
+      },
+      "before_hash": "9f4ec3ece7b51f03eda19b9bfc056b03fa111ab244935f95643e782ff68beb38",
+      "after_hash": "b46b28d29e0d89baa8c02b0b1c8714db48555c485d8ef116d2739d90e04e2bc4"
+    },
+    "newton": {
+      "before": {
+        "ja": "/numerical-methods-atlas/ja/read/sparse-nonlinear/",
+        "en": "/numerical-methods-atlas/en/read/sparse-nonlinear/"
+      },
+      "after": {
+        "ja": "/numerical-methods-atlas/ja/read/nonlinear-equation-steps/#newton",
+        "en": "/numerical-methods-atlas/en/read/nonlinear-equation-steps/#newton"
+      },
+      "before_hash": "aa9db309d2cf1a5f6f3e5fa6bab8cd72bb2f2e244148d23f85202fdeeffe77e0",
+      "after_hash": "7b57c41a5883bedf654351528000a0ab5cb020774d9537573d589d9c5352e65c"
+    },
+    "newton-krylov": {
+      "before": {
+        "ja": "/numerical-methods-atlas/ja/read/sparse-nonlinear/",
+        "en": "/numerical-methods-atlas/en/read/sparse-nonlinear/"
+      },
+      "after": {
+        "ja": "/numerical-methods-atlas/ja/read/nonlinear-equation-steps/#newton-krylov",
+        "en": "/numerical-methods-atlas/en/read/nonlinear-equation-steps/#newton-krylov"
+      },
+      "before_hash": "3aa5e923f1f19ba6dedb26a44c80f652cfd3285eaa6c1d18992dd196fab7f967",
+      "after_hash": "c93b6ffc9468f36a48bed016e05ea4b359ab84ec3c796b6c3967352c9d3f3756"
+    },
+    "dual-time": {
+      "before": {
+        "ja": "/numerical-methods-atlas/ja/read/advanced/",
+        "en": "/numerical-methods-atlas/en/read/advanced/"
+      },
+      "after": {
+        "ja": "/numerical-methods-atlas/ja/read/advanced/#dual-time-stepping",
+        "en": "/numerical-methods-atlas/en/read/advanced/#dual-time-stepping"
+      },
+      "before_hash": "5045ff426de6d1ebd75e04faefcc257a74271b350a9df6994ae03c0e6bae1513",
+      "after_hash": "53ddd6d259cf8ab02d044b32fc94a8eb36905aa67fb101a0ea30b7c332be9cdd"
+    },
+    "residual-distribution": {
+      "before": {
+        "ja": "/numerical-methods-atlas/ja/read/advanced/",
+        "en": "/numerical-methods-atlas/en/read/advanced/"
+      },
+      "after": {
+        "ja": "/numerical-methods-atlas/ja/read/spatial-assembly-steps/#residual-distribution",
+        "en": "/numerical-methods-atlas/en/read/spatial-assembly-steps/#residual-distribution"
+      },
+      "before_hash": "5ea4b1b44e8ffca6681b9240da72f69c57ec25a1ed878e5c5031ba831a536ef4",
+      "after_hash": "ea9bdb474d6939326ab41749f86261ad4f4dff706f8e8754af35aaec8a89d9b5"
+    },
+    "low-mach-preconditioning": {
+      "before": {
+        "ja": "/numerical-methods-atlas/ja/read/low-mach-preconditioning/",
+        "en": "/numerical-methods-atlas/en/read/low-mach-preconditioning/"
+      },
+      "after": {
+        "ja": "/numerical-methods-atlas/ja/read/low-mach-preconditioning/#weiss-smith-example",
+        "en": "/numerical-methods-atlas/en/read/low-mach-preconditioning/#weiss-smith-example"
+      },
+      "before_hash": "bf6883745224fbd42d202e1b9074ea3225c1b17b3de0f2ebbae9639c2edd1114",
+      "after_hash": "9d092a4117220cb673061667a0f1baa0dacbaaa53ddf1b14b137418d7bca9660"
+    },
+    "ct": {
+      "before": {
+        "ja": "/numerical-methods-atlas/ja/read/mhd/",
+        "en": "/numerical-methods-atlas/en/read/mhd/"
+      },
+      "after": {
+        "ja": "/numerical-methods-atlas/ja/read/coupled-field-steps/#ct",
+        "en": "/numerical-methods-atlas/en/read/coupled-field-steps/#ct"
+      },
+      "before_hash": "d1bf8998d0742011b19a41693abebaa1a04c4be37b617e83a39679f5a639eff3",
+      "after_hash": "4473d8411eea491ee156feb631ca0706d79f515f4783d9dff9dbfa409b27c07f"
+    },
+    "glm": {
+      "before": {
+        "ja": "/numerical-methods-atlas/ja/read/mhd/",
+        "en": "/numerical-methods-atlas/en/read/mhd/"
+      },
+      "after": {
+        "ja": "/numerical-methods-atlas/ja/read/coupled-field-steps/#glm",
+        "en": "/numerical-methods-atlas/en/read/coupled-field-steps/#glm"
+      },
+      "before_hash": "38ac83bab5c5994287dfd36c98bcaf4265a79d7fc984ff8868280936005ab8ea",
+      "after_hash": "49c3e61b9b66f90a4c1ba36a998a1b3c5c973b072797539b7b02e457c192509f"
+    },
+    "projection": {
+      "before": {
+        "ja": "/numerical-methods-atlas/ja/read/incompressible/",
+        "en": "/numerical-methods-atlas/en/read/incompressible/"
+      },
+      "after": {
+        "ja": "/numerical-methods-atlas/ja/read/incompressible/#1968-the-projection-branch",
+        "en": "/numerical-methods-atlas/en/read/incompressible/#1968-the-projection-branch"
+      },
+      "before_hash": "2981fcf1a4316fb769bf5dcfd7eef51473acb91fa1b1651566aba9c6d855315a",
+      "after_hash": "78cb9af2361812c21e550296d5245947b31c3cd8506421e3340697686d435521"
+    },
+    "d2q9-bgk": {
+      "before": {
+        "ja": "/numerical-methods-atlas/ja/read/lattice-boltzmann/",
+        "en": "/numerical-methods-atlas/en/read/lattice-boltzmann/"
+      },
+      "after": {
+        "ja": "/numerical-methods-atlas/ja/read/lattice-boltzmann/#1954-1992-2002",
+        "en": "/numerical-methods-atlas/en/read/lattice-boltzmann/#1954-1992-2002"
+      },
+      "before_hash": "237e25a1be9162d65268bd6a8609c85b23861d88430b0187200aa4716944e889",
+      "after_hash": "d31560bfbeeb312c5ca891f2b42589129ee7e9f23bc5c9c695cfc15d835f7404"
+    },
+    "guo": {
+      "before": {
+        "ja": "/numerical-methods-atlas/ja/read/lattice-boltzmann/",
+        "en": "/numerical-methods-atlas/en/read/lattice-boltzmann/"
+      },
+      "after": {
+        "ja": "/numerical-methods-atlas/ja/read/lattice-boltzmann/#1954-1992-2002",
+        "en": "/numerical-methods-atlas/en/read/lattice-boltzmann/#1954-1992-2002"
+      },
+      "before_hash": "cb4b15fdbd1eb8bff0c5c80a76ec641fff9a59bc91cc986b44a517216feb141a",
+      "after_hash": "f79779421fede93d39447c99e16c35eb05bfc1ac66857799c8c2be5e28038956"
+    },
+    "bounce-back": {
+      "before": {
+        "ja": "/numerical-methods-atlas/ja/read/lattice-boltzmann/",
+        "en": "/numerical-methods-atlas/en/read/lattice-boltzmann/"
+      },
+      "after": {
+        "ja": "/numerical-methods-atlas/ja/read/coupled-field-steps/#bounce-back",
+        "en": "/numerical-methods-atlas/en/read/coupled-field-steps/#bounce-back"
+      },
+      "before_hash": "30fa145c8d30596f388b97bdc2fd85b80cf79dbff22e4ee781b12c4061c8f2dc",
+      "after_hash": "07aae1a66a4f8b3a360d5348f7f05ed7cd535a44b465fb03f14f2dd66df8a0d2"
+    },
+    "hyperbolic-diffusion": {
+      "before": {
+        "ja": "/numerical-methods-atlas/ja/read/hyperbolic-diffusion/",
+        "en": "/numerical-methods-atlas/en/read/hyperbolic-diffusion/"
+      },
+      "after": {
+        "ja": "/numerical-methods-atlas/ja/read/hyperbolic-diffusion/#evolve-the-solution-and-its-gradient",
+        "en": "/numerical-methods-atlas/en/read/hyperbolic-diffusion/#evolve-the-solution-and-its-gradient"
+      },
+      "before_hash": "6d5c5ccd87487c797095c11293489bb954c137cd1d76d54ed7f13785ce9630f2",
+      "after_hash": "99a74ff20e5365f3969f227bfb4a3228f971c42f4f1dcdf91243685feeb72451"
+    },
+    "sph": {
+      "before": {
+        "ja": "/numerical-methods-atlas/ja/read/particles-sph/",
+        "en": "/numerical-methods-atlas/en/read/particles-sph/"
+      },
+      "after": {
+        "ja": "/numerical-methods-atlas/ja/read/particles-sph/#from-an-integral-to-particles",
+        "en": "/numerical-methods-atlas/en/read/particles-sph/#from-an-integral-to-particles"
+      },
+      "before_hash": "e798530d27ed6288e74a029679e09c1971a3c50aca5f09d1a9ad2ffc2e344a64",
+      "after_hash": "eab347bf402a7e8709a546d7c48503f14da29a44ba208fd09aeeadeff939c70d"
+    },
+    "ale": {
+      "before": {
+        "ja": "/numerical-methods-atlas/ja/read/ale/",
+        "en": "/numerical-methods-atlas/en/read/ale/"
+      },
+      "after": {
+        "ja": "/numerical-methods-atlas/ja/read/ale/#the-flux-is-relative-to-the-moving-face",
+        "en": "/numerical-methods-atlas/en/read/ale/#the-flux-is-relative-to-the-moving-face"
+      },
+      "before_hash": "4b053ea105e3acfa33775f2294d566cfd08a3b4e89c91b9535709bf40701e76c",
+      "after_hash": "08d758f6eed460dc9d407483ab9d89de3f2b0e097b7d63bb559f53b25023fdde"
+    },
+    "gsph": {
+      "before": {
+        "ja": "/numerical-methods-atlas/ja/read/gsph/",
+        "en": "/numerical-methods-atlas/en/read/gsph/"
+      },
+      "after": {
+        "ja": "/numerical-methods-atlas/ja/read/coupled-field-steps/#gsph",
+        "en": "/numerical-methods-atlas/en/read/coupled-field-steps/#gsph"
+      },
+      "before_hash": "274edb5bf0b9e02f0eb80aff6c998aeb8afcda10c05789aa3ba2a4d22c9bb475",
+      "after_hash": "e2909298dcdfb664ccaf2ffc9329aeecfd8ba14e140245222608b1d0491e764a"
+    },
+    "cic": {
+      "before": {
+        "ja": "/numerical-methods-atlas/ja/read/particle-gravity/",
+        "en": "/numerical-methods-atlas/en/read/particle-gravity/"
+      },
+      "after": {
+        "ja": "/numerical-methods-atlas/ja/read/particle-field-steps/#cic",
+        "en": "/numerical-methods-atlas/en/read/particle-field-steps/#cic"
+      },
+      "before_hash": "7565e0c0cc2d9530dd0493a08a9f564cfafca0914baffbba61be41197116357a",
+      "after_hash": "b594412d32fc3f08822e6800225542c182f3cf90477c9f58b2e042c5448749e9"
+    },
+    "pm": {
+      "before": {
+        "ja": "/numerical-methods-atlas/ja/read/particle-gravity/",
+        "en": "/numerical-methods-atlas/en/read/particle-gravity/"
+      },
+      "after": {
+        "ja": "/numerical-methods-atlas/ja/read/particle-field-steps/#pm",
+        "en": "/numerical-methods-atlas/en/read/particle-field-steps/#pm"
+      },
+      "before_hash": "d3d120aa0f856bf60b95e54185fe5d4f1dc138beea3c0dea44abcbb40aa94456",
+      "after_hash": "0879ece9aaf1a33475d41e88e2bd2308757a4c2d0d007c5e0f6d4688f64c0f4d"
+    },
+    "barnes-hut": {
+      "before": {
+        "ja": "/numerical-methods-atlas/ja/read/particle-gravity/",
+        "en": "/numerical-methods-atlas/en/read/particle-gravity/"
+      },
+      "after": {
+        "ja": "/numerical-methods-atlas/ja/read/particle-field-steps/#barnes-hut",
+        "en": "/numerical-methods-atlas/en/read/particle-field-steps/#barnes-hut"
+      },
+      "before_hash": "eee9cff778bae8adb1813acfe53839e29be32eace2ac6312573c3a6d54b2cfe2",
+      "after_hash": "660c45a3afb2c5fd5380182b2e28a4fac59ee51d58a8f7c72216933135275fc0"
+    },
+    "multipole": {
+      "before": {
+        "ja": "/numerical-methods-atlas/ja/read/particle-gravity/",
+        "en": "/numerical-methods-atlas/en/read/particle-gravity/"
+      },
+      "after": {
+        "ja": "/numerical-methods-atlas/ja/read/particle-field-steps/#multipole",
+        "en": "/numerical-methods-atlas/en/read/particle-field-steps/#multipole"
+      },
+      "before_hash": "ef1a1ce299d4b51199cbdd755955c512283565e108a7267f355ba1a256ed19dd",
+      "after_hash": "f06058c4016bccc777b25e51052d6d68aed8bbd2b79fa7d0197b921d875b6dbb"
+    },
+    "hockney": {
+      "before": {
+        "ja": "/numerical-methods-atlas/ja/read/gravity-boundaries/",
+        "en": "/numerical-methods-atlas/en/read/gravity-boundaries/"
+      },
+      "after": {
+        "ja": "/numerical-methods-atlas/ja/read/gravity-boundaries/#isolated-gravity-linear-convolution-on-a-doubled-grid",
+        "en": "/numerical-methods-atlas/en/read/gravity-boundaries/#isolated-gravity-linear-convolution-on-a-doubled-grid"
+      },
+      "before_hash": "c01a1922d9a54c64aeb4d21adfa03a771febc99c32cdcea13df85b791f242ecd",
+      "after_hash": "ddf804dc0b7e3f30a7c71d8f21e57133c2ce991606a10a02cd5fda8c75b39885"
+    },
+    "slab": {
+      "before": {
+        "ja": "/numerical-methods-atlas/ja/read/gravity-boundaries/",
+        "en": "/numerical-methods-atlas/en/read/gravity-boundaries/"
+      },
+      "after": {
+        "ja": "/numerical-methods-atlas/ja/read/gravity-boundaries/#horizontal-fourier-transform-of-a-slab",
+        "en": "/numerical-methods-atlas/en/read/gravity-boundaries/#horizontal-fourier-transform-of-a-slab"
+      },
+      "before_hash": "1e32548d850bed7b833c16d08b414b394602b51767f264eea2eae0879e8ee945",
+      "after_hash": "b1fc58a8c6c1e5bb64bb1620776a773661b020154a901b0cbdb76bbac349a066"
+    },
+    "p3m": {
+      "before": {
+        "ja": "/numerical-methods-atlas/ja/read/particle-gravity/",
+        "en": "/numerical-methods-atlas/en/read/particle-gravity/"
+      },
+      "after": {
+        "ja": "/numerical-methods-atlas/ja/read/particle-field-steps/#p3m",
+        "en": "/numerical-methods-atlas/en/read/particle-field-steps/#p3m"
+      },
+      "before_hash": "e315c1577590076050cd0aefd6805715c23aa78e5d9e9d53c7cdcc52dcdd6de4",
+      "after_hash": "c35127b6167865a45c0cab1f7472036cfff7085be33b53284fce726a3bba9a88"
+    },
+    "treepm": {
+      "before": {
+        "ja": "/numerical-methods-atlas/ja/read/particle-gravity/",
+        "en": "/numerical-methods-atlas/en/read/particle-gravity/"
+      },
+      "after": {
+        "ja": "/numerical-methods-atlas/ja/read/particle-field-steps/#treepm",
+        "en": "/numerical-methods-atlas/en/read/particle-field-steps/#treepm"
+      },
+      "before_hash": "3b00febd376ca2e292dbbd31537632ab271828313b200f96bc7b69650708dabf",
+      "after_hash": "7630256ae3d50a97551a50cb8bbac7a64e5d2ab5a2f04eb658e010c3e1f7ac7d"
+    },
+    "fmm": {
+      "before": {
+        "ja": "/numerical-methods-atlas/ja/read/particle-gravity/",
+        "en": "/numerical-methods-atlas/en/read/particle-gravity/"
+      },
+      "after": {
+        "ja": "/numerical-methods-atlas/ja/read/particle-field-steps/#fmm",
+        "en": "/numerical-methods-atlas/en/read/particle-field-steps/#fmm"
+      },
+      "before_hash": "d6375cf83413633258cdaf3392e47ae95453c2c567762537f722b5a9954c82c7",
+      "after_hash": "1e8dfab667e09ef9b1b080d56b5e8b45cd5b235b109399796691480f575716c7"
+    },
+    "legendre-basis": {
+      "before": {
+        "ja": "/numerical-methods-atlas/ja/read/basis-functions/",
+        "en": "/numerical-methods-atlas/en/read/basis-functions/"
+      },
+      "after": {
+        "ja": "/numerical-methods-atlas/ja/read/basis-functions/#legendre-modes-and-orthonormal-modes",
+        "en": "/numerical-methods-atlas/en/read/basis-functions/#legendre-modes-and-orthonormal-modes"
+      },
+      "before_hash": "82f2325fc7c6ad8a4c3d695919cdad779865699aa14355939d6dd3e6568654b8",
+      "after_hash": "a540e2d99ba78da09a7e0f0c5faef8e376b94bbdff52a30ec42d31eac404f6d9"
+    },
+    "nodal-basis": {
+      "before": {
+        "ja": "/numerical-methods-atlas/ja/read/basis-functions/",
+        "en": "/numerical-methods-atlas/en/read/basis-functions/"
+      },
+      "after": {
+        "ja": "/numerical-methods-atlas/ja/read/basis-functions/#nodal-lagrange-functions-represent-the-same-space",
+        "en": "/numerical-methods-atlas/en/read/basis-functions/#nodal-lagrange-functions-represent-the-same-space"
+      },
+      "before_hash": "6a3954bc2eed5d44e824dbddb0d7ca6850fa62677f4d841a2d57204fea449720",
+      "after_hash": "317a761e597b4687474e43453db3fa9c6567952fbe8ffd9aa256d53d5c6b9f0c"
+    },
+    "ppm": {
+      "before": {
+        "ja": "/numerical-methods-atlas/ja/read/shock-expansion/",
+        "en": "/numerical-methods-atlas/en/read/shock-expansion/"
+      },
+      "after": {
+        "ja": "/numerical-methods-atlas/ja/read/reconstruction-flux-steps/#ppm",
+        "en": "/numerical-methods-atlas/en/read/reconstruction-flux-steps/#ppm"
+      },
+      "before_hash": "452b6b858922e0fb74460a24e228ba6eec4163c6329c1e9c7abee7c1acaf8263",
+      "after_hash": "30fe8bc56c29e61baa06f908dbc49b2af484f68c18936f53a1d10327408b14c1"
+    },
+    "characteristic-reconstruction": {
+      "before": {
+        "ja": "/numerical-methods-atlas/ja/read/reconstruction/",
+        "en": "/numerical-methods-atlas/en/read/reconstruction/"
+      },
+      "after": {
+        "ja": "/numerical-methods-atlas/ja/read/reconstruction-flux-steps/#characteristic-reconstruction",
+        "en": "/numerical-methods-atlas/en/read/reconstruction-flux-steps/#characteristic-reconstruction"
+      },
+      "before_hash": "c41b91587ef64a16ba00f60fd1d610b31ae801c5bc831690c3fdb4abdd45c4e5",
+      "after_hash": "eeb1ab191f5167d2d967a02c3a6ff34d5af62695a82852a71d9f87f6f41b9fbd"
+    },
+    "ausm": {
+      "before": {
+        "ja": "/numerical-methods-atlas/ja/read/shock-expansion/",
+        "en": "/numerical-methods-atlas/en/read/shock-expansion/"
+      },
+      "after": {
+        "ja": "/numerical-methods-atlas/ja/read/reconstruction-flux-steps/#ausm",
+        "en": "/numerical-methods-atlas/en/read/reconstruction-flux-steps/#ausm"
+      },
+      "before_hash": "02dbf1fae87a27de731bc0358e5f7af93f787badb1245519ae0dfa5fc35b32e4",
+      "after_hash": "b887370440c692b29154fafa5357462e66383e0d54c1f8f1730ba2c2637e75d9"
+    },
+    "ewald": {
+      "before": {
+        "ja": "/numerical-methods-atlas/ja/read/ewald/",
+        "en": "/numerical-methods-atlas/en/read/ewald/"
+      },
+      "after": {
+        "ja": "/numerical-methods-atlas/ja/read/ewald/#model",
+        "en": "/numerical-methods-atlas/en/read/ewald/#model"
+      },
+      "before_hash": "a190b30f024e1b3cccdf00ac9c150fdc1aed11a6b42ce3af0079a0802ffbea97",
+      "after_hash": "ae82139c5dd48659da22981532fbc98a1e157f03319a1aabbfd7227a0a373f76"
+    },
+    "pme": {
+      "before": {
+        "ja": "/numerical-methods-atlas/ja/read/pme/",
+        "en": "/numerical-methods-atlas/en/read/pme/"
+      },
+      "after": {
+        "ja": "/numerical-methods-atlas/ja/read/particle-field-steps/#pme",
+        "en": "/numerical-methods-atlas/en/read/particle-field-steps/#pme"
+      },
+      "before_hash": "c6bf1cbb5dedc3f19040a1ca368c5e7569be05f5c0f7fe496bbe2cbf40df6e0c",
+      "after_hash": "eb7a6dfa2a433116ea8e6ad4d712d521d772376f3711058ef9e7f2f5403d1496"
+    },
+    "spme": {
+      "before": {
+        "ja": "/numerical-methods-atlas/ja/read/spme/",
+        "en": "/numerical-methods-atlas/en/read/spme/"
+      },
+      "after": {
+        "ja": "/numerical-methods-atlas/ja/read/particle-field-steps/#spme",
+        "en": "/numerical-methods-atlas/en/read/particle-field-steps/#spme"
+      },
+      "before_hash": "83ccc3fc8da65b123c674dd739d8b339f1e9e121bab4fa2d4d62c2760b8d091b",
+      "after_hash": "0fa3a774a83f02c3404bca09db1f8f15c9d9ddff0037a71cd22c57bf2e04eebe"
+    },
+    "slab-ewald": {
+      "before": {
+        "ja": "/numerical-methods-atlas/ja/read/slab-ewald/",
+        "en": "/numerical-methods-atlas/en/read/slab-ewald/"
+      },
+      "after": {
+        "ja": "/numerical-methods-atlas/ja/read/slab-ewald/#model",
+        "en": "/numerical-methods-atlas/en/read/slab-ewald/#model"
+      },
+      "before_hash": "90ed71fd0cf314e8a93c774c4ac6a286a0184ef646934246c29afdb9fc49fa35",
+      "after_hash": "59328e75eea8bb2e836b161df4ff24a9564a64f2a3cdfb76308e4595842f2449"
+    },
+    "hartree-fock": {
+      "before": {
+        "ja": "/numerical-methods-atlas/ja/read/quantum-chemistry/#hartree-fock",
+        "en": "/numerical-methods-atlas/en/read/quantum-chemistry/#hartree-fock"
+      },
+      "after": {
+        "ja": "/numerical-methods-atlas/ja/read/electronic-structure-steps/#hartree-fock",
+        "en": "/numerical-methods-atlas/en/read/electronic-structure-steps/#hartree-fock"
+      },
+      "before_hash": "bbb61182dd3e6bfbb0789fad28896fad2cbb232969f30544d57739ad2a18657e",
+      "after_hash": "6bd76c38fc10c100a15c0603f3cedacbaf06a1d297fd9a98307e2509597d897f"
+    },
+    "diis": {
+      "before": {
+        "ja": "/numerical-methods-atlas/ja/read/quantum-chemistry/#diis",
+        "en": "/numerical-methods-atlas/en/read/quantum-chemistry/#diis"
+      },
+      "after": {
+        "ja": "/numerical-methods-atlas/ja/read/electronic-structure-steps/#diis",
+        "en": "/numerical-methods-atlas/en/read/electronic-structure-steps/#diis"
+      },
+      "before_hash": "3821f80f29ae4f7c0437a2599aa1c36a8f9a7ac75cb46309ce265f9ac6522414",
+      "after_hash": "83e73ed4470ceb547f87f1dbb788f0ec52b941ca4a5fa40739ed85f8d8d680b9"
+    },
+    "pseudopotentials": {
+      "before": {
+        "ja": "/numerical-methods-atlas/ja/read/quantum-chemistry/#pseudopotentials",
+        "en": "/numerical-methods-atlas/en/read/quantum-chemistry/#pseudopotentials"
+      },
+      "after": {
+        "ja": "/numerical-methods-atlas/ja/read/electronic-structure-steps/#pseudopotentials",
+        "en": "/numerical-methods-atlas/en/read/electronic-structure-steps/#pseudopotentials"
+      },
+      "before_hash": "f1aeb5b226e36d12af0af82f7faeb09d39e62793b76a3a44abfce3795c730fe1",
+      "after_hash": "167a358e6eec9a4b87b5559ef1267b6653f6812b6461e23681bf7b818f2cd3a2"
+    },
+    "k-point": {
+      "before": {
+        "ja": "/numerical-methods-atlas/ja/read/quantum-chemistry/#k-point",
+        "en": "/numerical-methods-atlas/en/read/quantum-chemistry/#k-point"
+      },
+      "after": {
+        "ja": "/numerical-methods-atlas/ja/read/periodic-dft/#kpoint-quadrature",
+        "en": "/numerical-methods-atlas/en/read/periodic-dft/#kpoint-quadrature"
+      },
+      "before_hash": "2341a805a1ae115d1099f6aefde2f5262a337d8a3ccd12986e333c145422dd41",
+      "after_hash": "3c381ebc74e239d9372a81d08823942ad74661837be1367f844a32ee6592dda7"
+    },
+    "coupled-cluster": {
+      "before": {
+        "ja": "/numerical-methods-atlas/ja/read/quantum-chemistry/#coupled-cluster",
+        "en": "/numerical-methods-atlas/en/read/quantum-chemistry/#coupled-cluster"
+      },
+      "after": {
+        "ja": "/numerical-methods-atlas/ja/read/electronic-structure-steps/#coupled-cluster",
+        "en": "/numerical-methods-atlas/en/read/electronic-structure-steps/#coupled-cluster"
+      },
+      "before_hash": "bf3408baf3bbaec847c3d015d608550f640d941de726c6d27e5e7fe3ff9da097",
+      "after_hash": "7746a136b68af3b3253c8ae85d9cbe4d09f5dc52a8729b40496d6e47043c80c4"
+    },
+    "multireference": {
+      "before": {
+        "ja": "/numerical-methods-atlas/ja/read/quantum-chemistry/#multireference",
+        "en": "/numerical-methods-atlas/en/read/quantum-chemistry/#multireference"
+      },
+      "after": {
+        "ja": "/numerical-methods-atlas/ja/read/electronic-structure-steps/#multireference",
+        "en": "/numerical-methods-atlas/en/read/electronic-structure-steps/#multireference"
+      },
+      "before_hash": "7d4930b9f1d4ba764ba7e77b4a53cdb4addef8be5760c80603d9a8828205e4c9",
+      "after_hash": "8ab33299fc3047a98191a71b5e8bdb4d2043f5846ff91d8dcf3202cee34d8ceb"
+    },
+    "tddft": {
+      "before": {
+        "ja": "/numerical-methods-atlas/ja/read/quantum-chemistry/#tddft",
+        "en": "/numerical-methods-atlas/en/read/quantum-chemistry/#tddft"
+      },
+      "after": {
+        "ja": "/numerical-methods-atlas/ja/read/electronic-structure-steps/#tddft",
+        "en": "/numerical-methods-atlas/en/read/electronic-structure-steps/#tddft"
+      },
+      "before_hash": "0d32a08ee2c78ff5ca631b753cc74c8141a2e7fca48d4f66d0f6fe58b7256bb3",
+      "after_hash": "b670ff397ff9c2fcb940657dc922ca99d26ff9de1ffe724833295d5ef77a804b"
+    },
+    "quantum-monte-carlo": {
+      "before": {
+        "ja": "/numerical-methods-atlas/ja/read/quantum-chemistry/#quantum-monte-carlo",
+        "en": "/numerical-methods-atlas/en/read/quantum-chemistry/#quantum-monte-carlo"
+      },
+      "after": {
+        "ja": "/numerical-methods-atlas/ja/read/electronic-structure-steps/#quantum-monte-carlo",
+        "en": "/numerical-methods-atlas/en/read/electronic-structure-steps/#quantum-monte-carlo"
+      },
+      "before_hash": "0fad212d50c23b3d30ce694cd575b54fca94b706690916f8dbc331e3e4307f7e",
+      "after_hash": "6c675fc29fd27087a0301693045e306b3632b2d0b7cd24f0d7b40758c53d9297"
+    },
+    "dmrg": {
+      "before": {
+        "ja": "/numerical-methods-atlas/ja/read/quantum-chemistry/#dmrg",
+        "en": "/numerical-methods-atlas/en/read/quantum-chemistry/#dmrg"
+      },
+      "after": {
+        "ja": "/numerical-methods-atlas/ja/read/electronic-structure-steps/#dmrg",
+        "en": "/numerical-methods-atlas/en/read/electronic-structure-steps/#dmrg"
+      },
+      "before_hash": "21594c8904b46806fd2d187e071fc2f6e2137a39491a0681acf4e9b36ec4d4a1",
+      "after_hash": "f854eff936493549522b5dd11eeebe3448eb8879c054427112d02865de50911a"
+    },
+    "fdtd": {
+      "before": {
+        "ja": "/numerical-methods-atlas/ja/read/fdtd/",
+        "en": "/numerical-methods-atlas/en/read/fdtd/"
+      },
+      "after": {
+        "ja": "/numerical-methods-atlas/ja/read/fdtd/#algorithm",
+        "en": "/numerical-methods-atlas/en/read/fdtd/#algorithm"
+      },
+      "before_hash": "60ebaf37aab586cbda6a61c0d42c520565673739a233de104c7f3120f5329d78",
+      "after_hash": "7e5f59da23a8e15ee20f1b300f7df972a477f5409ffac4b35031a9a2cbcf8086"
+    },
+    "pic": {
+      "before": {
+        "ja": "/numerical-methods-atlas/ja/read/pic/",
+        "en": "/numerical-methods-atlas/en/read/pic/"
+      },
+      "after": {
+        "ja": "/numerical-methods-atlas/ja/read/coupled-field-steps/#pic",
+        "en": "/numerical-methods-atlas/en/read/coupled-field-steps/#pic"
+      },
+      "before_hash": "9571b7a2edaa152907e0dcf432951baf6f5acd5710016dadac9f461d08785800",
+      "after_hash": "8aed13b97783acb6be1f18e73554574a05f8f03acaa6e47ce65c45a4db6b618d"
+    },
+    "amg": {
+      "before": {
+        "ja": "/numerical-methods-atlas/ja/read/amg/",
+        "en": "/numerical-methods-atlas/en/read/amg/"
+      },
+      "after": {
+        "ja": "/numerical-methods-atlas/ja/read/linear-algebra-steps/#amg",
+        "en": "/numerical-methods-atlas/en/read/linear-algebra-steps/#amg"
+      },
+      "before_hash": "d72e121b111692d00494ee3ce93351e19523e197b988060e6b2aca403274cf8e",
+      "after_hash": "8dcc9dd05672bb0ad7aca9c395dd42d8375ea87ea51bf14807bed61ecb9cad19"
+    },
+    "qr-svd": {
+      "before": {
+        "ja": "/numerical-methods-atlas/ja/read/qr-svd/",
+        "en": "/numerical-methods-atlas/en/read/qr-svd/"
+      },
+      "after": {
+        "ja": "/numerical-methods-atlas/ja/read/linear-algebra-steps/#qr-svd",
+        "en": "/numerical-methods-atlas/en/read/linear-algebra-steps/#qr-svd"
+      },
+      "before_hash": "6bc95ed74fcc24ffc289f3645180188608c9a67f9a65f1185e692eb1136130bb",
+      "after_hash": "707f256f113a840dbec4cbd342e796cf77b396c0da972d6777c4001d328216eb"
+    },
+    "eigensolvers": {
+      "before": {
+        "ja": "/numerical-methods-atlas/ja/read/eigensolvers/",
+        "en": "/numerical-methods-atlas/en/read/eigensolvers/"
+      },
+      "after": {
+        "ja": "/numerical-methods-atlas/ja/read/linear-algebra-steps/#eigensolvers",
+        "en": "/numerical-methods-atlas/en/read/linear-algebra-steps/#eigensolvers"
+      },
+      "before_hash": "e818f116cc7d2b951de82036fa462b39f7d5de6238360bb9a9ddf46ddb4a4de5",
+      "after_hash": "b23d3b7ee0792806a78bc4f4bb861c4b9dabcb6cc95a70d80c97204861b3f70d"
+    },
+    "splines": {
+      "before": {
+        "ja": "/numerical-methods-atlas/ja/read/splines/",
+        "en": "/numerical-methods-atlas/en/read/splines/"
+      },
+      "after": {
+        "ja": "/numerical-methods-atlas/ja/read/approximation-quadrature-steps/#splines",
+        "en": "/numerical-methods-atlas/en/read/approximation-quadrature-steps/#splines"
+      },
+      "before_hash": "c9af3ed99160f90804e358ca29b2dfb98ce19f3cb8d8f3ca12b0a9a2e7ecbd43",
+      "after_hash": "50d5dc6735707fdd05fccd44510a075d6a9349f3bce7a7e4fdf88413854d04d3"
+    },
+    "quadrature": {
+      "before": {
+        "ja": "/numerical-methods-atlas/ja/read/quadrature/",
+        "en": "/numerical-methods-atlas/en/read/quadrature/"
+      },
+      "after": {
+        "ja": "/numerical-methods-atlas/ja/read/approximation-quadrature-steps/#quadrature",
+        "en": "/numerical-methods-atlas/en/read/approximation-quadrature-steps/#quadrature"
+      },
+      "before_hash": "f1246a692f94c9b08b2049a53c3fb14e19861b8f79645a00d8ea3aa01548282d",
+      "after_hash": "060faf398397ff607127db80cbe6811ccfe4c4dd89cf756ac1767cd986b96ddd"
+    },
+    "chebyshev": {
+      "before": {
+        "ja": "/numerical-methods-atlas/ja/read/chebyshev/",
+        "en": "/numerical-methods-atlas/en/read/chebyshev/"
+      },
+      "after": {
+        "ja": "/numerical-methods-atlas/ja/read/approximation-quadrature-steps/#chebyshev",
+        "en": "/numerical-methods-atlas/en/read/approximation-quadrature-steps/#chebyshev"
+      },
+      "before_hash": "7b8aa9458574dbf8593e820d4bb7ffe28c7086984b7a3f9315b5cfcf213f1ac7",
+      "after_hash": "cee37ebfb47263adbda2deb6b31477bbc634ba960d480250109ed9d70834b49d"
+    },
+    "wavelets": {
+      "before": {
+        "ja": "/numerical-methods-atlas/ja/read/wavelets/",
+        "en": "/numerical-methods-atlas/en/read/wavelets/"
+      },
+      "after": {
+        "ja": "/numerical-methods-atlas/ja/read/approximation-quadrature-steps/#wavelets",
+        "en": "/numerical-methods-atlas/en/read/approximation-quadrature-steps/#wavelets"
+      },
+      "before_hash": "9f4d8027c564cba1c870c508b717f5a3840384998a76570d6d45d2226b9441a3",
+      "after_hash": "e1d5718ca8a5282058607c73f4ae6d693e3ee0d4189b0b2006aa88a56be2d9d9"
+    },
+    "optimization": {
+      "before": {
+        "ja": "/numerical-methods-atlas/ja/read/bratu-multi-inverse/",
+        "en": "/numerical-methods-atlas/en/read/bratu-multi-inverse/"
+      },
+      "after": {
+        "ja": "/numerical-methods-atlas/ja/read/nonlinear-equation-steps/#optimization",
+        "en": "/numerical-methods-atlas/en/read/nonlinear-equation-steps/#optimization"
+      },
+      "before_hash": "3b81be2920f21be558f4af7119f9ead528a85dc13d7458fb1187ec462624b369",
+      "after_hash": "98027898b3f299c5f46ee5ac45cfb5491780b2906acffe45b63c0c04a79d998f"
+    },
+    "monte-carlo": {
+      "before": {
+        "ja": "/numerical-methods-atlas/ja/read/monte-carlo/",
+        "en": "/numerical-methods-atlas/en/read/monte-carlo/"
+      },
+      "after": {
+        "ja": "/numerical-methods-atlas/ja/read/monte-carlo/#model",
+        "en": "/numerical-methods-atlas/en/read/monte-carlo/#model"
+      },
+      "before_hash": "a9fec30484d5d4dfca6d0951145f41fdeea7e96644fcecdd1b55b4b2a14d0e74",
+      "after_hash": "d21b43e3386ef9a8098aee1e849a49f8cfd04c62a8544eebebd6d3f45b99017e"
+    },
+    "mcmc": {
+      "before": {
+        "ja": "/numerical-methods-atlas/ja/read/mcmc/",
+        "en": "/numerical-methods-atlas/en/read/mcmc/"
+      },
+      "after": {
+        "ja": "/numerical-methods-atlas/ja/read/mcmc/#model",
+        "en": "/numerical-methods-atlas/en/read/mcmc/#model"
+      },
+      "before_hash": "f05119fffa8e54007d1af9dd3297ea1e34c48adfcf4a54aef07db5ff16444dba",
+      "after_hash": "91bb5c4992fba892fa758fbb110d6e195684910d178b6eb2651d65f4e15a0f1e"
+    },
+    "sde": {
+      "before": {
+        "ja": "/numerical-methods-atlas/ja/read/sde/",
+        "en": "/numerical-methods-atlas/en/read/sde/"
+      },
+      "after": {
+        "ja": "/numerical-methods-atlas/ja/read/sde/#model",
+        "en": "/numerical-methods-atlas/en/read/sde/#model"
+      },
+      "before_hash": "94a52f7f4f15b19063a1437c17b375209977153b1e477b92b30a3a25fb79c5c2",
+      "after_hash": "7e67a5032290293f81614fc73d03b831653a3de1ea6c7259cd2f2da66a51fdef"
+    },
+    "adjoint": {
+      "before": {
+        "ja": "/numerical-methods-atlas/ja/read/adjoint/",
+        "en": "/numerical-methods-atlas/en/read/adjoint/"
+      },
+      "after": {
+        "ja": "/numerical-methods-atlas/ja/read/adjoint/#discrete-adjoint",
+        "en": "/numerical-methods-atlas/en/read/adjoint/#discrete-adjoint"
+      },
+      "before_hash": "ed0d00a33cbd825678b913de95918d5ea27b4790e6a856efad1c5e7dae718026",
+      "after_hash": "d4085a5f5a60530dca3c1d1f1840413f9392bd20f0d60f0cb361d51490081367"
+    },
+    "radiation-transport": {
+      "before": {
+        "ja": "/numerical-methods-atlas/ja/read/radiation-transport/",
+        "en": "/numerical-methods-atlas/en/read/radiation-transport/"
+      },
+      "after": {
+        "ja": "/numerical-methods-atlas/ja/read/coupled-field-steps/#radiation-transport",
+        "en": "/numerical-methods-atlas/en/read/coupled-field-steps/#radiation-transport"
+      },
+      "before_hash": "2c9d4e7981f45a24b4061e361cf43ffcd8f9abc16577c881c24a9202dab30afb",
+      "after_hash": "dd31248ceaa0ff4ae2bc5814db51f88a03cf0898cb7603beb3936e5153dbadc8"
+    },
+    "dsmc": {
+      "before": {
+        "ja": "/numerical-methods-atlas/ja/read/dsmc/",
+        "en": "/numerical-methods-atlas/en/read/dsmc/"
+      },
+      "after": {
+        "ja": "/numerical-methods-atlas/ja/read/coupled-field-steps/#dsmc",
+        "en": "/numerical-methods-atlas/en/read/coupled-field-steps/#dsmc"
+      },
+      "before_hash": "9988c8314110bfaf45fa0862b96be236dbb95e631d1281e5b9a2dded5dabb6a8",
+      "after_hash": "eb3423aadb1123260befe38f143ca2c771838bc0f8b79b2ef87eac1323437367"
+    },
+    "dae": {
+      "before": {
+        "ja": "/numerical-methods-atlas/ja/read/dae/",
+        "en": "/numerical-methods-atlas/en/read/dae/"
+      },
+      "after": {
+        "ja": "/numerical-methods-atlas/ja/read/constrained-time-steps/#dae",
+        "en": "/numerical-methods-atlas/en/read/constrained-time-steps/#dae"
+      },
+      "before_hash": "f90e516aa29bf1fc76ac66bb03590b73a7f11a2f5fcfd123c1120ab9fc4e4aa7",
+      "after_hash": "455b3013ba2ca669bd07fcc9a5206896f039f0a37bccc351e5a6fe469bb4f8d0"
+    },
+    "automatic-differentiation": {
+      "before": {
+        "ja": "/numerical-methods-atlas/ja/read/automatic-differentiation/",
+        "en": "/numerical-methods-atlas/en/read/automatic-differentiation/"
+      },
+      "after": {
+        "ja": "/numerical-methods-atlas/ja/read/automatic-differentiation/#forward-mode",
+        "en": "/numerical-methods-atlas/en/read/automatic-differentiation/#forward-mode"
+      },
+      "before_hash": "d85a7b6e84e3d958288ab28873cba0045f5fb086207b7386be3546d7ddeaf4f2",
+      "after_hash": "87b5841c836ce6688c490e89d62faefe17eea85504e6fa64f0563d7c165fa447"
+    },
+    "pinn-operators": {
+      "before": {
+        "ja": "/numerical-methods-atlas/ja/read/pinn-operators/",
+        "en": "/numerical-methods-atlas/en/read/pinn-operators/"
+      },
+      "after": {
+        "ja": "/numerical-methods-atlas/ja/read/probability-learning-steps/#pinn-operators",
+        "en": "/numerical-methods-atlas/en/read/probability-learning-steps/#pinn-operators"
+      },
+      "before_hash": "4d88d6bd09a2bfe5e15ed3fc0ca412d9901765c0896391a447da384e75a54f07",
+      "after_hash": "1d1ddfb3b71310eab423cafac9c11defee8c2c5654526d21f24be6aa2f96137d"
+    },
+    "velocity-rescaling": {
+      "before": {
+        "ja": "/numerical-methods-atlas/ja/read/thermostats/",
+        "en": "/numerical-methods-atlas/en/read/thermostats/"
+      },
+      "after": {
+        "ja": "/numerical-methods-atlas/ja/read/thermostat-equations/#velocity-rescaling",
+        "en": "/numerical-methods-atlas/en/read/thermostat-equations/#velocity-rescaling"
+      },
+      "before_hash": "a52a3bcec5f0634d09956a56a1c62630d5dc474f57ef357bdda1180db4f48804",
+      "after_hash": "91c1f990e8733184d0f36a0447a9ec3525dcb2ba6757ffc49281872c7dce8324"
+    },
+    "berendsen-thermostat": {
+      "before": {
+        "ja": "/numerical-methods-atlas/ja/read/thermostats/",
+        "en": "/numerical-methods-atlas/en/read/thermostats/"
+      },
+      "after": {
+        "ja": "/numerical-methods-atlas/ja/read/thermostat-equations/#berendsen-thermostat",
+        "en": "/numerical-methods-atlas/en/read/thermostat-equations/#berendsen-thermostat"
+      },
+      "before_hash": "c7b2e6400a326747f73cab155727fbb97d0d034002820f6802bbf147520505a1",
+      "after_hash": "b68cafc90e3fe985515891cab1ef7d9b7b982e61a9671d0f6a42fb49a538577f"
+    },
+    "andersen-thermostat": {
+      "before": {
+        "ja": "/numerical-methods-atlas/ja/read/thermostats/",
+        "en": "/numerical-methods-atlas/en/read/thermostats/"
+      },
+      "after": {
+        "ja": "/numerical-methods-atlas/ja/read/thermostat-equations/#andersen-thermostat",
+        "en": "/numerical-methods-atlas/en/read/thermostat-equations/#andersen-thermostat"
+      },
+      "before_hash": "8121620521363fa7b9221595271ba18a0e1bd9da7a8b317a534d4e62f6329183",
+      "after_hash": "c01468e1408baa738a8ae83ebad4664958406a44aaf3c15c3e10e626fa58faa9"
+    },
+    "langevin-thermostat": {
+      "before": {
+        "ja": "/numerical-methods-atlas/ja/read/thermostats/",
+        "en": "/numerical-methods-atlas/en/read/thermostats/"
+      },
+      "after": {
+        "ja": "/numerical-methods-atlas/ja/read/thermostat-equations/#langevin-thermostat",
+        "en": "/numerical-methods-atlas/en/read/thermostat-equations/#langevin-thermostat"
+      },
+      "before_hash": "aa13b8557e193f24ccae743ad338b9e0b0bfd19de52dd7c8980ac6359bec865f",
+      "after_hash": "9a4312da6eae7bf25014ecb883fc065f6ddee569c390b679ca45f722cef5af40"
+    },
+    "nose-thermostat": {
+      "before": {
+        "ja": "/numerical-methods-atlas/ja/read/thermostats/",
+        "en": "/numerical-methods-atlas/en/read/thermostats/"
+      },
+      "after": {
+        "ja": "/numerical-methods-atlas/ja/read/thermostat-equations/#nose-thermostat",
+        "en": "/numerical-methods-atlas/en/read/thermostat-equations/#nose-thermostat"
+      },
+      "before_hash": "480ed498951fb4dd0c27a88751cf41c9399e56867b4282409ebbcf3505621a56",
+      "after_hash": "aeb4c8c4dc6772148d473985f5125634127eec3746c52712d8500349202e1526"
+    },
+    "nose-hoover": {
+      "before": {
+        "ja": "/numerical-methods-atlas/ja/read/thermostats/",
+        "en": "/numerical-methods-atlas/en/read/thermostats/"
+      },
+      "after": {
+        "ja": "/numerical-methods-atlas/ja/read/thermostat-equations/#nose-hoover",
+        "en": "/numerical-methods-atlas/en/read/thermostat-equations/#nose-hoover"
+      },
+      "before_hash": "533968b372969a0712ed31377aeff7b7ae2a2a2526dbc346a07379d0e28e60d1",
+      "after_hash": "72a56b92bf9cc43113f521fd893259fee88362c43419984de1be6d46a2f34046"
+    },
+    "nose-hoover-chains": {
+      "before": {
+        "ja": "/numerical-methods-atlas/ja/read/thermostats/",
+        "en": "/numerical-methods-atlas/en/read/thermostats/"
+      },
+      "after": {
+        "ja": "/numerical-methods-atlas/ja/read/thermostat-equations/#nose-hoover-chains",
+        "en": "/numerical-methods-atlas/en/read/thermostat-equations/#nose-hoover-chains"
+      },
+      "before_hash": "ba7910439fe83585bd057329d2f9eaba10af7cd1675eb8cb3c5cb4129eebfb49",
+      "after_hash": "9c9d250259a727a258e1510d8c792dc511dcdcc0269b50a16cfdf6abf725bfbc"
+    },
+    "stochastic-velocity-rescaling": {
+      "before": {
+        "ja": "/numerical-methods-atlas/ja/read/thermostats/",
+        "en": "/numerical-methods-atlas/en/read/thermostats/"
+      },
+      "after": {
+        "ja": "/numerical-methods-atlas/ja/read/thermostats/#csvr-exact",
+        "en": "/numerical-methods-atlas/en/read/thermostats/#csvr-exact"
+      },
+      "before_hash": "fbb1a07c7dd8d03177f8329ad0c71e77276f8d4492b0ad8fc7c63744f174a1a2",
+      "after_hash": "fe4e50349f11e4f06d5b59d74d6c58a52bd612844bd23c4d201c7ec210f55176"
+    },
+    "gaussian-isokinetic": {
+      "before": {
+        "ja": "/numerical-methods-atlas/ja/read/thermostats/",
+        "en": "/numerical-methods-atlas/en/read/thermostats/"
+      },
+      "after": {
+        "ja": "/numerical-methods-atlas/ja/read/thermostat-equations/#gaussian-isokinetic",
+        "en": "/numerical-methods-atlas/en/read/thermostat-equations/#gaussian-isokinetic"
+      },
+      "before_hash": "032d6b0b13f0b9abf1a46cdf92cb4383f0d42eaeaec2388fce208449e5b9b5a4",
+      "after_hash": "c3adeba74dbfecf9217f649fbccc04622e27b37ea66f9f78fc2ff2053ce12d4c"
+    },
+    "generalized-langevin": {
+      "before": {
+        "ja": "/numerical-methods-atlas/ja/read/thermostats/",
+        "en": "/numerical-methods-atlas/en/read/thermostats/"
+      },
+      "after": {
+        "ja": "/numerical-methods-atlas/ja/read/thermostat-equations/#generalized-langevin",
+        "en": "/numerical-methods-atlas/en/read/thermostat-equations/#generalized-langevin"
+      },
+      "before_hash": "3bfc7c515de4112828471498979c291ce797ea94cf0c4cd7c82aab553f3a4aaa",
+      "after_hash": "8df4f4ebcad9c004317d423695c6a667799067eebfef040dd9f1826c32def965"
+    },
+    "dpd-thermostat": {
+      "before": {
+        "ja": "/numerical-methods-atlas/ja/read/thermostats/",
+        "en": "/numerical-methods-atlas/en/read/thermostats/"
+      },
+      "after": {
+        "ja": "/numerical-methods-atlas/ja/read/thermostat-equations/#dpd-thermostat",
+        "en": "/numerical-methods-atlas/en/read/thermostat-equations/#dpd-thermostat"
+      },
+      "before_hash": "3ffeca00a9eee1c2c0600ae629a41561d512470be14c8ae7d4426cd2f89a3fe6",
+      "after_hash": "c450947a65f7b0967a4e43fb0bc267f7e5af2e4671d7ef71ed718628dd2bf1ff"
+    },
+    "lowe-andersen": {
+      "before": {
+        "ja": "/numerical-methods-atlas/ja/read/thermostats/",
+        "en": "/numerical-methods-atlas/en/read/thermostats/"
+      },
+      "after": {
+        "ja": "/numerical-methods-atlas/ja/read/thermostat-equations/#lowe-andersen",
+        "en": "/numerical-methods-atlas/en/read/thermostat-equations/#lowe-andersen"
+      },
+      "before_hash": "f2d9766dd273601d9b14c0678ba68d437e2f5214646124256cb9842b39c11d3c",
+      "after_hash": "2c29dfe92335303e7fc8353c8ad798bc8c029e79e0080d3409ac067be857d3f3"
+    },
+    "born-oppenheimer-md": {
+      "before": {
+        "ja": "/numerical-methods-atlas/ja/read/periodic-dft/#first-principles-md",
+        "en": "/numerical-methods-atlas/en/read/periodic-dft/#first-principles-md"
+      },
+      "after": {
+        "ja": "/numerical-methods-atlas/ja/read/quantum-chemistry/#born-oppenheimer-md",
+        "en": "/numerical-methods-atlas/en/read/quantum-chemistry/#born-oppenheimer-md"
+      },
+      "before_hash": "0ef8688bab185a4b34acf8d4bec31f1ba69fd1d6bd2729bb4656627720ed053e",
+      "after_hash": "3f81a71f087abcd8c299e16a8ca57b835ac46aeecf7f3d5e48991b39d5d9d300"
+    },
+    "car-parrinello-md": {
+      "before": {
+        "ja": "/numerical-methods-atlas/ja/read/periodic-dft/#first-principles-md",
+        "en": "/numerical-methods-atlas/en/read/periodic-dft/#first-principles-md"
+      },
+      "after": {
+        "ja": "/numerical-methods-atlas/ja/read/electronic-structure-steps/#car-parrinello-md",
+        "en": "/numerical-methods-atlas/en/read/electronic-structure-steps/#car-parrinello-md"
+      },
+      "before_hash": "b73b00b03267f2b3a621e7e6ccedf93b54e9d6cc37724a523fc86e965f21a3cb",
+      "after_hash": "a20cfc77fc4fd31ab802da01b44de783f5da467ea84a8aa96dca8fc3e8ebcd4e"
+    },
+    "lie-trotter": {
+      "before": {
+        "ja": "/numerical-methods-atlas/ja/read/operator-splitting/",
+        "en": "/numerical-methods-atlas/en/read/operator-splitting/"
+      },
+      "after": {
+        "ja": "/numerical-methods-atlas/ja/read/operator-splitting/#lie-trotter",
+        "en": "/numerical-methods-atlas/en/read/operator-splitting/#lie-trotter"
+      },
+      "before_hash": "682da6756911bdba236901d1bb475841a94fe39c3b0fea63d7f97b15591882de",
+      "after_hash": "cd2a8a4d39e79dc97b9068ba244230df98ae1fdb5d869f4a9f31503b7d7eba67"
+    },
+    "strang-splitting": {
+      "before": {
+        "ja": "/numerical-methods-atlas/ja/read/operator-splitting/",
+        "en": "/numerical-methods-atlas/en/read/operator-splitting/"
+      },
+      "after": {
+        "ja": "/numerical-methods-atlas/ja/read/operator-splitting/#strang",
+        "en": "/numerical-methods-atlas/en/read/operator-splitting/#strang"
+      },
+      "before_hash": "b0f503286f85ddcb9d1a0798759afabafbc477ca8d638e5f4c06a39aaaa2ec21",
+      "after_hash": "bfc6e6ed88641bca117eeb279b80efe7dbc923f928526d302413d25bae186a87"
+    },
+    "level-set": {
+      "before": {
+        "ja": "/numerical-methods-atlas/ja/read/level-set/",
+        "en": "/numerical-methods-atlas/en/read/level-set/"
+      },
+      "after": {
+        "ja": "/numerical-methods-atlas/ja/read/level-set/#advection",
+        "en": "/numerical-methods-atlas/en/read/level-set/#advection"
+      },
+      "before_hash": "007e602328faf473adf0adb40b89a8583a3f6c0b4995292f703b57bf4d8b28f3",
+      "after_hash": "baf86ab0b0e2f23b1667c3b8bdaa263bfb2f3132562a003cdb9f155240af314c"
+    },
+    "vof": {
+      "before": {
+        "ja": "/numerical-methods-atlas/ja/read/level-set/",
+        "en": "/numerical-methods-atlas/en/read/level-set/"
+      },
+      "after": {
+        "ja": "/numerical-methods-atlas/ja/read/spatial-assembly-steps/#vof",
+        "en": "/numerical-methods-atlas/en/read/spatial-assembly-steps/#vof"
+      },
+      "before_hash": "e700dd1182d252b2b1fb68c8012a99595ca23756813019781470d57bc98bc7e4",
+      "after_hash": "c17a7dee6cf462153c9b4fd698b107dee95b2a90de5c2047715179c4c7864de2"
+    },
+    "spectral-element": {
+      "before": {
+        "ja": "/numerical-methods-atlas/ja/read/spectral-element/",
+        "en": "/numerical-methods-atlas/en/read/spectral-element/"
+      },
+      "after": {
+        "ja": "/numerical-methods-atlas/ja/read/spectral-element/#gll",
+        "en": "/numerical-methods-atlas/en/read/spectral-element/#gll"
+      },
+      "before_hash": "17e13d638394b4fb823fd1868224d4de87a3eae7c3b86b7e44004a3b600ec5b3",
+      "after_hash": "efeab8d851930607b21e4e025ed9e34657b4f70967ec11b58eb4869b85903902"
+    },
+    "flux-reconstruction": {
+      "before": {
+        "ja": "/numerical-methods-atlas/ja/read/flux-reconstruction/",
+        "en": "/numerical-methods-atlas/en/read/flux-reconstruction/"
+      },
+      "after": {
+        "ja": "/numerical-methods-atlas/ja/read/flux-reconstruction/#corrected-flux",
+        "en": "/numerical-methods-atlas/en/read/flux-reconstruction/#corrected-flux"
+      },
+      "before_hash": "984cc47ef569d025138734ba94277befd9870c1fa7dfc36128d5741692d58122",
+      "after_hash": "7defe1fe6b6603753aee01aa9f721fa01f2a2ca95973953e31d206fbcbe056f1"
+    },
+    "q1-fem": {
+      "before": {
+        "ja": "/numerical-methods-atlas/ja/read/validation-mesh-boundary/",
+        "en": "/numerical-methods-atlas/en/read/validation-mesh-boundary/"
+      },
+      "after": {
+        "ja": "/numerical-methods-atlas/ja/read/spatial-assembly-steps/#q1-fem",
+        "en": "/numerical-methods-atlas/en/read/spatial-assembly-steps/#q1-fem"
+      },
+      "before_hash": "bd290c7b5ef5fcef4904b0c8fa5c1108dc78cd1ca3c69abd8bdb1798b598ffa5",
+      "after_hash": "43c0a647bb2842eb0cff37a18a9751e8fc5d35312f95dec28c05d8a54bafa21f"
+    },
+    "lu-partial-pivoting": {
+      "before": {
+        "ja": "/numerical-methods-atlas/ja/read/validation-linear-algebra-spectral/",
+        "en": "/numerical-methods-atlas/en/read/validation-linear-algebra-spectral/"
+      },
+      "after": {
+        "ja": "/numerical-methods-atlas/ja/read/linear-algebra-steps/#lu-partial-pivoting",
+        "en": "/numerical-methods-atlas/en/read/linear-algebra-steps/#lu-partial-pivoting"
+      },
+      "before_hash": "0e00a150af32000d6f4e40f201be63fbbbc120b71e93b8e9eaeb7dc4a995bcfc",
+      "after_hash": "602587f58d500b8894adb0ee3f5da239f51f442b5ea7782ce9eee92f48fed213"
+    },
+    "cholesky": {
+      "before": {
+        "ja": "/numerical-methods-atlas/ja/read/validation-linear-algebra-spectral/",
+        "en": "/numerical-methods-atlas/en/read/validation-linear-algebra-spectral/"
+      },
+      "after": {
+        "ja": "/numerical-methods-atlas/ja/read/linear-algebra-steps/#cholesky",
+        "en": "/numerical-methods-atlas/en/read/linear-algebra-steps/#cholesky"
+      },
+      "before_hash": "3d749a9ee703777ae676b443407de81ff58d659ea85a3eb2aea036792d6e6b86",
+      "after_hash": "f99bbc72a1de1b5631a14fa3ca545f635416dbfcbbde1f86d8017c6744189302"
+    },
+    "minres": {
+      "before": {
+        "ja": "/numerical-methods-atlas/ja/read/validation-linear-algebra-spectral/",
+        "en": "/numerical-methods-atlas/en/read/validation-linear-algebra-spectral/"
+      },
+      "after": {
+        "ja": "/numerical-methods-atlas/ja/read/linear-algebra-steps/#minres",
+        "en": "/numerical-methods-atlas/en/read/linear-algebra-steps/#minres"
+      },
+      "before_hash": "28124e3cc14eccbdef5d917ef278ec961c611324e354a942eacf08f5e057f14a",
+      "after_hash": "bbec3a2a579da37df89d39416579d1afd3022289d6629f080c9fce889dc8f15b"
+    },
+    "lobpcg": {
+      "before": {
+        "ja": "/numerical-methods-atlas/ja/read/validation-linear-algebra-spectral/",
+        "en": "/numerical-methods-atlas/en/read/validation-linear-algebra-spectral/"
+      },
+      "after": {
+        "ja": "/numerical-methods-atlas/ja/read/linear-algebra-steps/#lobpcg",
+        "en": "/numerical-methods-atlas/en/read/linear-algebra-steps/#lobpcg"
+      },
+      "before_hash": "4e259ef761f69b9253968710a12f701c9cfda154cc084b25bc66581471e9f9ac",
+      "after_hash": "fcda93d838ac2d1aab3e9154f27c8c055487172d9835107a3959a3085dd736f5"
+    },
+    "pseudo-arclength-continuation": {
+      "before": {
+        "ja": "/numerical-methods-atlas/ja/read/validation-bratu-continuation-jfnk/#bratu-fold-continuation",
+        "en": "/numerical-methods-atlas/en/read/validation-bratu-continuation-jfnk/#bratu-fold-continuation"
+      },
+      "after": {
+        "ja": "/numerical-methods-atlas/ja/read/nonlinear-equation-steps/#pseudo-arclength-continuation",
+        "en": "/numerical-methods-atlas/en/read/nonlinear-equation-steps/#pseudo-arclength-continuation"
+      },
+      "before_hash": "da4d59d2d58116a6c6d04a93819a80c5b98ae5fafd906a6f02f736d63da618e1",
+      "after_hash": "8576e2e0436a5cb52f49d7d266a0df8c6764da70bf59cb28d34a4f2e409971b9"
+    },
+    "jacobian-free-newton-krylov": {
+      "before": {
+        "ja": "/numerical-methods-atlas/ja/read/validation-bratu-continuation-jfnk/#bratu-matrix-free-jfnk",
+        "en": "/numerical-methods-atlas/en/read/validation-bratu-continuation-jfnk/#bratu-matrix-free-jfnk"
+      },
+      "after": {
+        "ja": "/numerical-methods-atlas/ja/read/nonlinear-equation-steps/#jacobian-free-newton-krylov",
+        "en": "/numerical-methods-atlas/en/read/nonlinear-equation-steps/#jacobian-free-newton-krylov"
+      },
+      "before_hash": "47354d8affeb7d270bbe149bb4ed504548d8a4102f2a76b6bcced1451db681ab",
+      "after_hash": "3909ae93992ec6f6218dcec84291c458b9d86388d68d1b181f346f4baad5325b"
+    },
+    "dogleg-trust-region": {
+      "before": {
+        "ja": "/numerical-methods-atlas/ja/read/validation-globalization-controls/#globalization-difficult-starts",
+        "en": "/numerical-methods-atlas/en/read/validation-globalization-controls/#globalization-difficult-starts"
+      },
+      "after": {
+        "ja": "/numerical-methods-atlas/ja/read/nonlinear-equation-steps/#dogleg-trust-region",
+        "en": "/numerical-methods-atlas/en/read/nonlinear-equation-steps/#dogleg-trust-region"
+      },
+      "before_hash": "5b80210700b62d7866c339ba06b32709b1f302e5168ae8425b4e97199a8551dc",
+      "after_hash": "cae7a67a239a876eec2ca9ae80351d1a0debacd70871098faef3911ea99ea58a"
+    },
+    "rk45": {
+      "before": {
+        "ja": "/numerical-methods-atlas/ja/read/runge-kutta/",
+        "en": "/numerical-methods-atlas/en/read/runge-kutta/"
+      },
+      "after": {
+        "ja": "/numerical-methods-atlas/ja/read/stiff-adaptive-steps/#rk45",
+        "en": "/numerical-methods-atlas/en/read/stiff-adaptive-steps/#rk45"
+      },
+      "before_hash": "456f96ab3a36fa957483514ed2588365451fb7f84aa42746057e4fee89cba860",
+      "after_hash": "b69484e139d75718e098637788081ec1947d5e77476353a2890cb6577747f2b7"
+    },
+    "jameson-steady-rk": {
+      "before": {
+        "ja": "/numerical-methods-atlas/ja/read/steady-runge-kutta/",
+        "en": "/numerical-methods-atlas/en/read/steady-runge-kutta/"
+      },
+      "after": {
+        "ja": "/numerical-methods-atlas/ja/read/steady-runge-kutta/#jameson-four-stage",
+        "en": "/numerical-methods-atlas/en/read/steady-runge-kutta/#jameson-four-stage"
+      },
+      "before_hash": "26c536da7f2d9ddcb2829a3b6fda9a098bbfe2abee369e7e55dd7b9d4a29e224",
+      "after_hash": "8309de6bfc2fb325cf4a791c909dc12a39c51d74e69de6bc36c017fe8381b3af"
+    },
+    "shake": {
+      "before": {
+        "ja": "/numerical-methods-atlas/ja/read/validation-geometric-controls/#shake-rattle-pendulum-algorithm",
+        "en": "/numerical-methods-atlas/en/read/validation-geometric-controls/#shake-rattle-pendulum-algorithm"
+      },
+      "after": {
+        "ja": "/numerical-methods-atlas/ja/read/constrained-time-steps/#shake",
+        "en": "/numerical-methods-atlas/en/read/constrained-time-steps/#shake"
+      },
+      "before_hash": "ca3b58f057c13412c83ffe98e25f79d6aae5be0100f8cd1d44ecb7c41a5daaa1",
+      "after_hash": "7dc455b7c28d0751e44a310793294b01e30113f052431f1faad274780ab88c1f"
+    },
+    "rattle": {
+      "before": {
+        "ja": "/numerical-methods-atlas/ja/read/validation-geometric-controls/#shake-rattle-pendulum-algorithm",
+        "en": "/numerical-methods-atlas/en/read/validation-geometric-controls/#shake-rattle-pendulum-algorithm"
+      },
+      "after": {
+        "ja": "/numerical-methods-atlas/ja/read/constrained-time-steps/#rattle",
+        "en": "/numerical-methods-atlas/en/read/constrained-time-steps/#rattle"
+      },
+      "before_hash": "39f0099a63bdb45ac7453ca5715d0434d6fa7262560819c43a605bce31cb6766",
+      "after_hash": "e4bb3bb6f51b7746cc97662dab9a908d187cbdeee0ea2862195de41d64fc5b55"
+    },
+    "gauss-kronrod": {
+      "before": {
+        "ja": "/numerical-methods-atlas/ja/read/quadrature/",
+        "en": "/numerical-methods-atlas/en/read/quadrature/"
+      },
+      "after": {
+        "ja": "/numerical-methods-atlas/ja/read/approximation-quadrature-steps/#gauss-kronrod",
+        "en": "/numerical-methods-atlas/en/read/approximation-quadrature-steps/#gauss-kronrod"
+      },
+      "before_hash": "90f993c7e01261753d1b42476eb17f3033fd856d2fd6dac4b5b11f1a4e1a784f",
+      "after_hash": "18a6335e8d970719844b8cbc4be58eb3fca3520328e0c75521ff40292aa94d7c"
+    },
+    "tanh-sinh": {
+      "before": {
+        "ja": "/numerical-methods-atlas/ja/read/validation-quadrature-controls/#gk15-double-exponential-algorithm",
+        "en": "/numerical-methods-atlas/en/read/validation-quadrature-controls/#gk15-double-exponential-algorithm"
+      },
+      "after": {
+        "ja": "/numerical-methods-atlas/ja/read/approximation-quadrature-steps/#tanh-sinh",
+        "en": "/numerical-methods-atlas/en/read/approximation-quadrature-steps/#tanh-sinh"
+      },
+      "before_hash": "cc8bc7f26af40371d363b1353199f1b4033b1421f7603b12769b550cbf2b333c",
+      "after_hash": "94f6ae08ce950e4cedc15ccd75f5d31225f5d92cce3b8b37613e41d077d8467a"
+    },
+    "smolyak-sparse-grid": {
+      "before": {
+        "ja": "/numerical-methods-atlas/ja/read/validation-quadrature-controls/#tensor-smolyak-dimensions-algorithm",
+        "en": "/numerical-methods-atlas/en/read/validation-quadrature-controls/#tensor-smolyak-dimensions-algorithm"
+      },
+      "after": {
+        "ja": "/numerical-methods-atlas/ja/read/approximation-quadrature-steps/#smolyak-sparse-grid",
+        "en": "/numerical-methods-atlas/en/read/approximation-quadrature-steps/#smolyak-sparse-grid"
+      },
+      "before_hash": "51f72f9b279f0c10289a65ce5a64456b750c73fe19c69e9e72723490d693d909",
+      "after_hash": "5edc144828619851666d97ece2fda2fea81d253599d2edcaee8cbeca96ba904e"
+    },
+    "pchip": {
+      "before": {
+        "ja": "/numerical-methods-atlas/ja/read/validation-approximation-controls/#spline-shape-controls-algorithm",
+        "en": "/numerical-methods-atlas/en/read/validation-approximation-controls/#spline-shape-controls-algorithm"
+      },
+      "after": {
+        "ja": "/numerical-methods-atlas/ja/read/approximation-quadrature-steps/#pchip",
+        "en": "/numerical-methods-atlas/en/read/approximation-quadrature-steps/#pchip"
+      },
+      "before_hash": "7974c53ecacdd37fa59fd947495e86c618a897cea4d3812a35a27c1886371818",
+      "after_hash": "c1c22973e366901d3320ab8e3915071e0bd3c949a2f5c7f4f5d06b573564c235"
+    },
+    "gillespie-ssa": {
+      "before": {
+        "ja": "/numerical-methods-atlas/ja/read/validation-biology-ode-controls/#immigration-death-ssa",
+        "en": "/numerical-methods-atlas/en/read/validation-biology-ode-controls/#immigration-death-ssa"
+      },
+      "after": {
+        "ja": "/numerical-methods-atlas/ja/read/probability-learning-steps/#gillespie-ssa",
+        "en": "/numerical-methods-atlas/en/read/probability-learning-steps/#gillespie-ssa"
+      },
+      "before_hash": "dcc2e14f251a143616ab411f50e07c88cd45cad5849e05cc8d43b5e92559d662",
+      "after_hash": "b2e1b556b6a2fa8d15344d90b54d7fade0826f5a073a15d885b747217b879e94"
+    },
+    "semi-lagrangian": {
+      "before": {
+        "ja": "/numerical-methods-atlas/ja/read/validation-continuum-particle-controls/",
+        "en": "/numerical-methods-atlas/en/read/validation-continuum-particle-controls/"
+      },
+      "after": {
+        "ja": "/numerical-methods-atlas/ja/read/spatial-assembly-steps/#semi-lagrangian",
+        "en": "/numerical-methods-atlas/en/read/spatial-assembly-steps/#semi-lagrangian"
+      },
+      "before_hash": "e53e1cf0be7d16802a8a7f2bd55ae3c681a155415177b1ffb2ab61f1441e5084",
+      "after_hash": "d29e2b2cf1e8a7fb29ef09a682dd82548ba9fbad2b79d518ee6faa81b817b178"
+    },
+    "variable-eddington-factor": {
+      "before": {
+        "ja": "/numerical-methods-atlas/ja/read/variable-eddington/",
+        "en": "/numerical-methods-atlas/en/read/variable-eddington/"
+      },
+      "after": {
+        "ja": "/numerical-methods-atlas/ja/read/variable-eddington/#model",
+        "en": "/numerical-methods-atlas/en/read/variable-eddington/#model"
+      },
+      "before_hash": "768506af70e514a6e8d845dda43a7edbe7a120857f7c59c252b71598127aa8d6",
+      "after_hash": "e6e9451a1b0f790a1c12ebc9437f232b30f4661281750f9d9cdbe222fecf567a"
+    },
+    "variable-eddington-tensor": {
+      "before": {
+        "ja": "/numerical-methods-atlas/ja/read/variable-eddington/",
+        "en": "/numerical-methods-atlas/en/read/variable-eddington/"
+      },
+      "after": {
+        "ja": "/numerical-methods-atlas/ja/read/variable-eddington/#model",
+        "en": "/numerical-methods-atlas/en/read/variable-eddington/#model"
+      },
+      "before_hash": "49c22c448adbfee6c8b2f4e11f66bfd1366fe39338c1fd9baaa02cba310e9103",
+      "after_hash": "6b9dedd3430339f5a360ef584b0e438d0fae82569ed406e7f67a7a640b8098a0"
+    }
+  },
+  "unchanged_method_ids": [
+    "godunov",
+    "muscl",
+    "weno-js",
+    "dg",
+    "fourier",
+    "rusanov",
+    "hll",
+    "hllc",
+    "roe",
+    "hlle",
+    "cg",
+    "gmres",
+    "bicgstab",
+    "keep",
+    "hlld",
+    "weno-z",
+    "schrodinger",
+    "electronic-bases",
+    "kohn-sham-dft",
+    "scf",
+    "hartree-poisson",
+    "xc-functionals",
+    "band-symmetry",
+    "mp2",
+    "configuration-interaction"
+  ],
+  "all_routes": {
+    "forward-difference": {
+      "ja": "/numerical-methods-atlas/ja/read/spatial-differences/#forward-difference",
+      "en": "/numerical-methods-atlas/en/read/spatial-differences/#forward-difference"
+    },
+    "backward-difference": {
+      "ja": "/numerical-methods-atlas/ja/read/spatial-differences/#backward-difference",
+      "en": "/numerical-methods-atlas/en/read/spatial-differences/#backward-difference"
+    },
+    "centered-difference": {
+      "ja": "/numerical-methods-atlas/ja/read/spatial-differences/#centered-difference",
+      "en": "/numerical-methods-atlas/en/read/spatial-differences/#centered-difference"
+    },
+    "upwind": {
+      "ja": "/numerical-methods-atlas/ja/read/spatial-differences/#upwind",
+      "en": "/numerical-methods-atlas/en/read/spatial-differences/#upwind"
+    },
+    "lax-friedrichs": {
+      "ja": "/numerical-methods-atlas/ja/read/spatial-differences/#lax-friedrichs",
+      "en": "/numerical-methods-atlas/en/read/spatial-differences/#lax-friedrichs"
+    },
+    "lax-wendroff": {
+      "ja": "/numerical-methods-atlas/ja/read/spatial-differences/#lax-wendroff",
+      "en": "/numerical-methods-atlas/en/read/spatial-differences/#lax-wendroff"
+    },
+    "godunov": {
+      "ja": "/numerical-methods-atlas/ja/read/riemann-fluxes/#godunov",
+      "en": "/numerical-methods-atlas/en/read/riemann-fluxes/#godunov"
+    },
+    "muscl": {
+      "ja": "/numerical-methods-atlas/ja/read/dg-muscl-weno/#muscl",
+      "en": "/numerical-methods-atlas/en/read/dg-muscl-weno/#muscl"
+    },
+    "weno-js": {
+      "ja": "/numerical-methods-atlas/ja/read/dg-muscl-weno/#weno",
+      "en": "/numerical-methods-atlas/en/read/dg-muscl-weno/#weno"
+    },
+    "dg": {
+      "ja": "/numerical-methods-atlas/ja/read/dg-muscl-weno/#dg",
+      "en": "/numerical-methods-atlas/en/read/dg-muscl-weno/#dg"
+    },
+    "fourier": {
+      "ja": "/numerical-methods-atlas/ja/read/fourier-spectral/#fourier-differentiation",
+      "en": "/numerical-methods-atlas/en/read/fourier-spectral/#fourier-differentiation"
+    },
+    "cip": {
+      "ja": "/numerical-methods-atlas/ja/read/cip/#four-endpoint-constraints-determine-a-cubic",
+      "en": "/numerical-methods-atlas/en/read/cip/#four-endpoint-constraints-determine-a-cubic"
+    },
+    "p1-fem": {
+      "ja": "/numerical-methods-atlas/ja/read/spatial-assembly-steps/#p1-fem",
+      "en": "/numerical-methods-atlas/en/read/spatial-assembly-steps/#p1-fem"
+    },
+    "rusanov": {
+      "ja": "/numerical-methods-atlas/ja/read/dg-muscl-weno/#numerical-flux",
+      "en": "/numerical-methods-atlas/en/read/dg-muscl-weno/#numerical-flux"
+    },
+    "hll": {
+      "ja": "/numerical-methods-atlas/ja/read/riemann-fluxes/#hll",
+      "en": "/numerical-methods-atlas/en/read/riemann-fluxes/#hll"
+    },
+    "hllc": {
+      "ja": "/numerical-methods-atlas/ja/read/riemann-fluxes/#hllc",
+      "en": "/numerical-methods-atlas/en/read/riemann-fluxes/#hllc"
+    },
+    "roe": {
+      "ja": "/numerical-methods-atlas/ja/read/riemann-fluxes/#roe",
+      "en": "/numerical-methods-atlas/en/read/riemann-fluxes/#roe"
+    },
+    "hlle": {
+      "ja": "/numerical-methods-atlas/ja/read/riemann-fluxes/#hlle",
+      "en": "/numerical-methods-atlas/en/read/riemann-fluxes/#hlle"
+    },
+    "entropy-fix": {
+      "ja": "/numerical-methods-atlas/ja/read/low-mach-preconditioning/#transonic-entropy-fix",
+      "en": "/numerical-methods-atlas/en/read/low-mach-preconditioning/#transonic-entropy-fix"
+    },
+    "rotated-hybrid": {
+      "ja": "/numerical-methods-atlas/ja/read/reconstruction-flux-steps/#rotated-hybrid",
+      "en": "/numerical-methods-atlas/en/read/reconstruction-flux-steps/#rotated-hybrid"
+    },
+    "minmod": {
+      "ja": "/numerical-methods-atlas/ja/read/limiters/#five-limiter-functions",
+      "en": "/numerical-methods-atlas/en/read/limiters/#five-limiter-functions"
+    },
+    "superbee": {
+      "ja": "/numerical-methods-atlas/ja/read/limiters/#five-limiter-functions",
+      "en": "/numerical-methods-atlas/en/read/limiters/#five-limiter-functions"
+    },
+    "mc": {
+      "ja": "/numerical-methods-atlas/ja/read/limiters/#five-limiter-functions",
+      "en": "/numerical-methods-atlas/en/read/limiters/#five-limiter-functions"
+    },
+    "van-leer": {
+      "ja": "/numerical-methods-atlas/ja/read/limiters/#five-limiter-functions",
+      "en": "/numerical-methods-atlas/en/read/limiters/#five-limiter-functions"
+    },
+    "van-albada": {
+      "ja": "/numerical-methods-atlas/ja/read/limiters/#five-limiter-functions",
+      "en": "/numerical-methods-atlas/en/read/limiters/#five-limiter-functions"
+    },
+    "tvb": {
+      "ja": "/numerical-methods-atlas/ja/read/advanced-limiters/#tvb-modified-minmod",
+      "en": "/numerical-methods-atlas/en/read/advanced-limiters/#tvb-modified-minmod"
+    },
+    "positive-scaling": {
+      "ja": "/numerical-methods-atlas/ja/read/advanced-limiters/#a-mean-preserving-scaling-building-block",
+      "en": "/numerical-methods-atlas/en/read/advanced-limiters/#a-mean-preserving-scaling-building-block"
+    },
+    "forward-euler": {
+      "ja": "/numerical-methods-atlas/ja/read/time-step-updates/#forward-euler",
+      "en": "/numerical-methods-atlas/en/read/time-step-updates/#forward-euler"
+    },
+    "backward-euler": {
+      "ja": "/numerical-methods-atlas/ja/read/time-step-updates/#backward-euler",
+      "en": "/numerical-methods-atlas/en/read/time-step-updates/#backward-euler"
+    },
+    "heun": {
+      "ja": "/numerical-methods-atlas/ja/read/runge-kutta/#rk2-is-a-family",
+      "en": "/numerical-methods-atlas/en/read/runge-kutta/#rk2-is-a-family"
+    },
+    "explicit-midpoint": {
+      "ja": "/numerical-methods-atlas/ja/read/runge-kutta/#rk2-is-a-family",
+      "en": "/numerical-methods-atlas/en/read/runge-kutta/#rk2-is-a-family"
+    },
+    "ralston": {
+      "ja": "/numerical-methods-atlas/ja/read/runge-kutta/#rk2-is-a-family",
+      "en": "/numerical-methods-atlas/en/read/runge-kutta/#rk2-is-a-family"
+    },
+    "kutta3": {
+      "ja": "/numerical-methods-atlas/ja/read/time-step-updates/#kutta3",
+      "en": "/numerical-methods-atlas/en/read/time-step-updates/#kutta3"
+    },
+    "ssprk33": {
+      "ja": "/numerical-methods-atlas/ja/read/time-step-updates/#ssprk33",
+      "en": "/numerical-methods-atlas/en/read/time-step-updates/#ssprk33"
+    },
+    "ssprk43": {
+      "ja": "/numerical-methods-atlas/ja/read/time-step-updates/#ssprk43",
+      "en": "/numerical-methods-atlas/en/read/time-step-updates/#ssprk43"
+    },
+    "rk4": {
+      "ja": "/numerical-methods-atlas/ja/read/time-step-updates/#rk4",
+      "en": "/numerical-methods-atlas/en/read/time-step-updates/#rk4"
+    },
+    "ssprk54": {
+      "ja": "/numerical-methods-atlas/ja/read/time-step-updates/#ssprk54",
+      "en": "/numerical-methods-atlas/en/read/time-step-updates/#ssprk54"
+    },
+    "implicit-midpoint": {
+      "ja": "/numerical-methods-atlas/ja/read/time-step-updates/#implicit-midpoint",
+      "en": "/numerical-methods-atlas/en/read/time-step-updates/#implicit-midpoint"
+    },
+    "leapfrog": {
+      "ja": "/numerical-methods-atlas/ja/read/time-integration/#leapfrog-needs-two-roots",
+      "en": "/numerical-methods-atlas/en/read/time-integration/#leapfrog-needs-two-roots"
+    },
+    "crank-nicolson": {
+      "ja": "/numerical-methods-atlas/ja/read/elliptic/#parabolic-problems-evolving-diffusion",
+      "en": "/numerical-methods-atlas/en/read/elliptic/#parabolic-problems-evolving-diffusion"
+    },
+    "bdf2": {
+      "ja": "/numerical-methods-atlas/ja/read/stiff-adaptive-steps/#bdf2",
+      "en": "/numerical-methods-atlas/en/read/stiff-adaptive-steps/#bdf2"
+    },
+    "sdirk2": {
+      "ja": "/numerical-methods-atlas/ja/read/stiff-adaptive-steps/#sdirk2",
+      "en": "/numerical-methods-atlas/en/read/stiff-adaptive-steps/#sdirk2"
+    },
+    "imex-euler": {
+      "ja": "/numerical-methods-atlas/ja/read/stiff-adaptive-steps/#imex-euler",
+      "en": "/numerical-methods-atlas/en/read/stiff-adaptive-steps/#imex-euler"
+    },
+    "step-doubling": {
+      "ja": "/numerical-methods-atlas/ja/read/stiff-adaptive-steps/#step-doubling",
+      "en": "/numerical-methods-atlas/en/read/stiff-adaptive-steps/#step-doubling"
+    },
+    "symplectic-euler": {
+      "ja": "/numerical-methods-atlas/ja/read/symplectic/#split-the-hamiltonian-compose-exact-subflows",
+      "en": "/numerical-methods-atlas/en/read/symplectic/#split-the-hamiltonian-compose-exact-subflows"
+    },
+    "verlet": {
+      "ja": "/numerical-methods-atlas/ja/read/symplectic/#split-the-hamiltonian-compose-exact-subflows",
+      "en": "/numerical-methods-atlas/en/read/symplectic/#split-the-hamiltonian-compose-exact-subflows"
+    },
+    "yoshida4": {
+      "ja": "/numerical-methods-atlas/ja/read/symplectic/#fourth-order-by-composition",
+      "en": "/numerical-methods-atlas/en/read/symplectic/#fourth-order-by-composition"
+    },
+    "thomas": {
+      "ja": "/numerical-methods-atlas/ja/read/stationary-linear/#thomas",
+      "en": "/numerical-methods-atlas/en/read/stationary-linear/#thomas"
+    },
+    "jacobi-iteration": {
+      "ja": "/numerical-methods-atlas/ja/read/stationary-linear/#jacobi-iteration",
+      "en": "/numerical-methods-atlas/en/read/stationary-linear/#jacobi-iteration"
+    },
+    "gauss-seidel": {
+      "ja": "/numerical-methods-atlas/ja/read/stationary-linear/#gauss-seidel",
+      "en": "/numerical-methods-atlas/en/read/stationary-linear/#gauss-seidel"
+    },
+    "sor": {
+      "ja": "/numerical-methods-atlas/ja/read/stationary-linear/#sor",
+      "en": "/numerical-methods-atlas/en/read/stationary-linear/#sor"
+    },
+    "cg": {
+      "ja": "/numerical-methods-atlas/ja/read/krylov-methods/#cg",
+      "en": "/numerical-methods-atlas/en/read/krylov-methods/#cg"
+    },
+    "rbgs": {
+      "ja": "/numerical-methods-atlas/ja/read/stationary-linear/#rbgs",
+      "en": "/numerical-methods-atlas/en/read/stationary-linear/#rbgs"
+    },
+    "multigrid": {
+      "ja": "/numerical-methods-atlas/ja/read/stationary-linear/#multigrid",
+      "en": "/numerical-methods-atlas/en/read/stationary-linear/#multigrid"
+    },
+    "gmres": {
+      "ja": "/numerical-methods-atlas/ja/read/krylov-methods/#gmres",
+      "en": "/numerical-methods-atlas/en/read/krylov-methods/#gmres"
+    },
+    "bicgstab": {
+      "ja": "/numerical-methods-atlas/ja/read/krylov-methods/#bicgstab",
+      "en": "/numerical-methods-atlas/en/read/krylov-methods/#bicgstab"
+    },
+    "jacobi-preconditioner": {
+      "ja": "/numerical-methods-atlas/ja/read/linear-algebra-steps/#jacobi-preconditioner",
+      "en": "/numerical-methods-atlas/en/read/linear-algebra-steps/#jacobi-preconditioner"
+    },
+    "ilu0": {
+      "ja": "/numerical-methods-atlas/ja/read/linear-algebra-steps/#ilu0",
+      "en": "/numerical-methods-atlas/en/read/linear-algebra-steps/#ilu0"
+    },
+    "newton": {
+      "ja": "/numerical-methods-atlas/ja/read/nonlinear-equation-steps/#newton",
+      "en": "/numerical-methods-atlas/en/read/nonlinear-equation-steps/#newton"
+    },
+    "newton-krylov": {
+      "ja": "/numerical-methods-atlas/ja/read/nonlinear-equation-steps/#newton-krylov",
+      "en": "/numerical-methods-atlas/en/read/nonlinear-equation-steps/#newton-krylov"
+    },
+    "dual-time": {
+      "ja": "/numerical-methods-atlas/ja/read/advanced/#dual-time-stepping",
+      "en": "/numerical-methods-atlas/en/read/advanced/#dual-time-stepping"
+    },
+    "residual-distribution": {
+      "ja": "/numerical-methods-atlas/ja/read/spatial-assembly-steps/#residual-distribution",
+      "en": "/numerical-methods-atlas/en/read/spatial-assembly-steps/#residual-distribution"
+    },
+    "low-mach-preconditioning": {
+      "ja": "/numerical-methods-atlas/ja/read/low-mach-preconditioning/#weiss-smith-example",
+      "en": "/numerical-methods-atlas/en/read/low-mach-preconditioning/#weiss-smith-example"
+    },
+    "ct": {
+      "ja": "/numerical-methods-atlas/ja/read/coupled-field-steps/#ct",
+      "en": "/numerical-methods-atlas/en/read/coupled-field-steps/#ct"
+    },
+    "glm": {
+      "ja": "/numerical-methods-atlas/ja/read/coupled-field-steps/#glm",
+      "en": "/numerical-methods-atlas/en/read/coupled-field-steps/#glm"
+    },
+    "projection": {
+      "ja": "/numerical-methods-atlas/ja/read/incompressible/#1968-the-projection-branch",
+      "en": "/numerical-methods-atlas/en/read/incompressible/#1968-the-projection-branch"
+    },
+    "d2q9-bgk": {
+      "ja": "/numerical-methods-atlas/ja/read/lattice-boltzmann/#1954-1992-2002",
+      "en": "/numerical-methods-atlas/en/read/lattice-boltzmann/#1954-1992-2002"
+    },
+    "guo": {
+      "ja": "/numerical-methods-atlas/ja/read/lattice-boltzmann/#1954-1992-2002",
+      "en": "/numerical-methods-atlas/en/read/lattice-boltzmann/#1954-1992-2002"
+    },
+    "bounce-back": {
+      "ja": "/numerical-methods-atlas/ja/read/coupled-field-steps/#bounce-back",
+      "en": "/numerical-methods-atlas/en/read/coupled-field-steps/#bounce-back"
+    },
+    "hyperbolic-diffusion": {
+      "ja": "/numerical-methods-atlas/ja/read/hyperbolic-diffusion/#evolve-the-solution-and-its-gradient",
+      "en": "/numerical-methods-atlas/en/read/hyperbolic-diffusion/#evolve-the-solution-and-its-gradient"
+    },
+    "sph": {
+      "ja": "/numerical-methods-atlas/ja/read/particles-sph/#from-an-integral-to-particles",
+      "en": "/numerical-methods-atlas/en/read/particles-sph/#from-an-integral-to-particles"
+    },
+    "ale": {
+      "ja": "/numerical-methods-atlas/ja/read/ale/#the-flux-is-relative-to-the-moving-face",
+      "en": "/numerical-methods-atlas/en/read/ale/#the-flux-is-relative-to-the-moving-face"
+    },
+    "gsph": {
+      "ja": "/numerical-methods-atlas/ja/read/coupled-field-steps/#gsph",
+      "en": "/numerical-methods-atlas/en/read/coupled-field-steps/#gsph"
+    },
+    "cic": {
+      "ja": "/numerical-methods-atlas/ja/read/particle-field-steps/#cic",
+      "en": "/numerical-methods-atlas/en/read/particle-field-steps/#cic"
+    },
+    "pm": {
+      "ja": "/numerical-methods-atlas/ja/read/particle-field-steps/#pm",
+      "en": "/numerical-methods-atlas/en/read/particle-field-steps/#pm"
+    },
+    "barnes-hut": {
+      "ja": "/numerical-methods-atlas/ja/read/particle-field-steps/#barnes-hut",
+      "en": "/numerical-methods-atlas/en/read/particle-field-steps/#barnes-hut"
+    },
+    "multipole": {
+      "ja": "/numerical-methods-atlas/ja/read/particle-field-steps/#multipole",
+      "en": "/numerical-methods-atlas/en/read/particle-field-steps/#multipole"
+    },
+    "hockney": {
+      "ja": "/numerical-methods-atlas/ja/read/gravity-boundaries/#isolated-gravity-linear-convolution-on-a-doubled-grid",
+      "en": "/numerical-methods-atlas/en/read/gravity-boundaries/#isolated-gravity-linear-convolution-on-a-doubled-grid"
+    },
+    "slab": {
+      "ja": "/numerical-methods-atlas/ja/read/gravity-boundaries/#horizontal-fourier-transform-of-a-slab",
+      "en": "/numerical-methods-atlas/en/read/gravity-boundaries/#horizontal-fourier-transform-of-a-slab"
+    },
+    "p3m": {
+      "ja": "/numerical-methods-atlas/ja/read/particle-field-steps/#p3m",
+      "en": "/numerical-methods-atlas/en/read/particle-field-steps/#p3m"
+    },
+    "treepm": {
+      "ja": "/numerical-methods-atlas/ja/read/particle-field-steps/#treepm",
+      "en": "/numerical-methods-atlas/en/read/particle-field-steps/#treepm"
+    },
+    "fmm": {
+      "ja": "/numerical-methods-atlas/ja/read/particle-field-steps/#fmm",
+      "en": "/numerical-methods-atlas/en/read/particle-field-steps/#fmm"
+    },
+    "keep": {
+      "ja": "/numerical-methods-atlas/ja/read/keep/#the-implemented-two-point-flux",
+      "en": "/numerical-methods-atlas/en/read/keep/#the-implemented-two-point-flux"
+    },
+    "legendre-basis": {
+      "ja": "/numerical-methods-atlas/ja/read/basis-functions/#legendre-modes-and-orthonormal-modes",
+      "en": "/numerical-methods-atlas/en/read/basis-functions/#legendre-modes-and-orthonormal-modes"
+    },
+    "nodal-basis": {
+      "ja": "/numerical-methods-atlas/ja/read/basis-functions/#nodal-lagrange-functions-represent-the-same-space",
+      "en": "/numerical-methods-atlas/en/read/basis-functions/#nodal-lagrange-functions-represent-the-same-space"
+    },
+    "hlld": {
+      "ja": "/numerical-methods-atlas/ja/read/hlld/#hlld",
+      "en": "/numerical-methods-atlas/en/read/hlld/#hlld"
+    },
+    "ppm": {
+      "ja": "/numerical-methods-atlas/ja/read/reconstruction-flux-steps/#ppm",
+      "en": "/numerical-methods-atlas/en/read/reconstruction-flux-steps/#ppm"
+    },
+    "characteristic-reconstruction": {
+      "ja": "/numerical-methods-atlas/ja/read/reconstruction-flux-steps/#characteristic-reconstruction",
+      "en": "/numerical-methods-atlas/en/read/reconstruction-flux-steps/#characteristic-reconstruction"
+    },
+    "weno-z": {
+      "ja": "/numerical-methods-atlas/ja/read/dg-muscl-weno/#weno-weights",
+      "en": "/numerical-methods-atlas/en/read/dg-muscl-weno/#weno-weights"
+    },
+    "ausm": {
+      "ja": "/numerical-methods-atlas/ja/read/reconstruction-flux-steps/#ausm",
+      "en": "/numerical-methods-atlas/en/read/reconstruction-flux-steps/#ausm"
+    },
+    "ewald": {
+      "ja": "/numerical-methods-atlas/ja/read/ewald/#model",
+      "en": "/numerical-methods-atlas/en/read/ewald/#model"
+    },
+    "pme": {
+      "ja": "/numerical-methods-atlas/ja/read/particle-field-steps/#pme",
+      "en": "/numerical-methods-atlas/en/read/particle-field-steps/#pme"
+    },
+    "spme": {
+      "ja": "/numerical-methods-atlas/ja/read/particle-field-steps/#spme",
+      "en": "/numerical-methods-atlas/en/read/particle-field-steps/#spme"
+    },
+    "slab-ewald": {
+      "ja": "/numerical-methods-atlas/ja/read/slab-ewald/#model",
+      "en": "/numerical-methods-atlas/en/read/slab-ewald/#model"
+    },
+    "schrodinger": {
+      "ja": "/numerical-methods-atlas/ja/read/quantum-chemistry/#schrodinger",
+      "en": "/numerical-methods-atlas/en/read/quantum-chemistry/#schrodinger"
+    },
+    "electronic-bases": {
+      "ja": "/numerical-methods-atlas/ja/read/quantum-chemistry/#electronic-bases",
+      "en": "/numerical-methods-atlas/en/read/quantum-chemistry/#electronic-bases"
+    },
+    "hartree-fock": {
+      "ja": "/numerical-methods-atlas/ja/read/electronic-structure-steps/#hartree-fock",
+      "en": "/numerical-methods-atlas/en/read/electronic-structure-steps/#hartree-fock"
+    },
+    "kohn-sham-dft": {
+      "ja": "/numerical-methods-atlas/ja/read/quantum-chemistry/#kohn-sham-dft",
+      "en": "/numerical-methods-atlas/en/read/quantum-chemistry/#kohn-sham-dft"
+    },
+    "scf": {
+      "ja": "/numerical-methods-atlas/ja/read/quantum-chemistry/#scf",
+      "en": "/numerical-methods-atlas/en/read/quantum-chemistry/#scf"
+    },
+    "diis": {
+      "ja": "/numerical-methods-atlas/ja/read/electronic-structure-steps/#diis",
+      "en": "/numerical-methods-atlas/en/read/electronic-structure-steps/#diis"
+    },
+    "hartree-poisson": {
+      "ja": "/numerical-methods-atlas/ja/read/quantum-chemistry/#hartree-poisson",
+      "en": "/numerical-methods-atlas/en/read/quantum-chemistry/#hartree-poisson"
+    },
+    "xc-functionals": {
+      "ja": "/numerical-methods-atlas/ja/read/quantum-chemistry/#xc-functionals",
+      "en": "/numerical-methods-atlas/en/read/quantum-chemistry/#xc-functionals"
+    },
+    "pseudopotentials": {
+      "ja": "/numerical-methods-atlas/ja/read/electronic-structure-steps/#pseudopotentials",
+      "en": "/numerical-methods-atlas/en/read/electronic-structure-steps/#pseudopotentials"
+    },
+    "k-point": {
+      "ja": "/numerical-methods-atlas/ja/read/periodic-dft/#kpoint-quadrature",
+      "en": "/numerical-methods-atlas/en/read/periodic-dft/#kpoint-quadrature"
+    },
+    "band-symmetry": {
+      "ja": "/numerical-methods-atlas/ja/read/quantum-chemistry/#band-symmetry",
+      "en": "/numerical-methods-atlas/en/read/quantum-chemistry/#band-symmetry"
+    },
+    "mp2": {
+      "ja": "/numerical-methods-atlas/ja/read/quantum-chemistry/#mp2",
+      "en": "/numerical-methods-atlas/en/read/quantum-chemistry/#mp2"
+    },
+    "configuration-interaction": {
+      "ja": "/numerical-methods-atlas/ja/read/quantum-chemistry/#configuration-interaction",
+      "en": "/numerical-methods-atlas/en/read/quantum-chemistry/#configuration-interaction"
+    },
+    "coupled-cluster": {
+      "ja": "/numerical-methods-atlas/ja/read/electronic-structure-steps/#coupled-cluster",
+      "en": "/numerical-methods-atlas/en/read/electronic-structure-steps/#coupled-cluster"
+    },
+    "multireference": {
+      "ja": "/numerical-methods-atlas/ja/read/electronic-structure-steps/#multireference",
+      "en": "/numerical-methods-atlas/en/read/electronic-structure-steps/#multireference"
+    },
+    "tddft": {
+      "ja": "/numerical-methods-atlas/ja/read/electronic-structure-steps/#tddft",
+      "en": "/numerical-methods-atlas/en/read/electronic-structure-steps/#tddft"
+    },
+    "quantum-monte-carlo": {
+      "ja": "/numerical-methods-atlas/ja/read/electronic-structure-steps/#quantum-monte-carlo",
+      "en": "/numerical-methods-atlas/en/read/electronic-structure-steps/#quantum-monte-carlo"
+    },
+    "dmrg": {
+      "ja": "/numerical-methods-atlas/ja/read/electronic-structure-steps/#dmrg",
+      "en": "/numerical-methods-atlas/en/read/electronic-structure-steps/#dmrg"
+    },
+    "fdtd": {
+      "ja": "/numerical-methods-atlas/ja/read/fdtd/#algorithm",
+      "en": "/numerical-methods-atlas/en/read/fdtd/#algorithm"
+    },
+    "pic": {
+      "ja": "/numerical-methods-atlas/ja/read/coupled-field-steps/#pic",
+      "en": "/numerical-methods-atlas/en/read/coupled-field-steps/#pic"
+    },
+    "amg": {
+      "ja": "/numerical-methods-atlas/ja/read/linear-algebra-steps/#amg",
+      "en": "/numerical-methods-atlas/en/read/linear-algebra-steps/#amg"
+    },
+    "qr-svd": {
+      "ja": "/numerical-methods-atlas/ja/read/linear-algebra-steps/#qr-svd",
+      "en": "/numerical-methods-atlas/en/read/linear-algebra-steps/#qr-svd"
+    },
+    "eigensolvers": {
+      "ja": "/numerical-methods-atlas/ja/read/linear-algebra-steps/#eigensolvers",
+      "en": "/numerical-methods-atlas/en/read/linear-algebra-steps/#eigensolvers"
+    },
+    "splines": {
+      "ja": "/numerical-methods-atlas/ja/read/approximation-quadrature-steps/#splines",
+      "en": "/numerical-methods-atlas/en/read/approximation-quadrature-steps/#splines"
+    },
+    "quadrature": {
+      "ja": "/numerical-methods-atlas/ja/read/approximation-quadrature-steps/#quadrature",
+      "en": "/numerical-methods-atlas/en/read/approximation-quadrature-steps/#quadrature"
+    },
+    "chebyshev": {
+      "ja": "/numerical-methods-atlas/ja/read/approximation-quadrature-steps/#chebyshev",
+      "en": "/numerical-methods-atlas/en/read/approximation-quadrature-steps/#chebyshev"
+    },
+    "wavelets": {
+      "ja": "/numerical-methods-atlas/ja/read/approximation-quadrature-steps/#wavelets",
+      "en": "/numerical-methods-atlas/en/read/approximation-quadrature-steps/#wavelets"
+    },
+    "optimization": {
+      "ja": "/numerical-methods-atlas/ja/read/nonlinear-equation-steps/#optimization",
+      "en": "/numerical-methods-atlas/en/read/nonlinear-equation-steps/#optimization"
+    },
+    "monte-carlo": {
+      "ja": "/numerical-methods-atlas/ja/read/monte-carlo/#model",
+      "en": "/numerical-methods-atlas/en/read/monte-carlo/#model"
+    },
+    "mcmc": {
+      "ja": "/numerical-methods-atlas/ja/read/mcmc/#model",
+      "en": "/numerical-methods-atlas/en/read/mcmc/#model"
+    },
+    "sde": {
+      "ja": "/numerical-methods-atlas/ja/read/sde/#model",
+      "en": "/numerical-methods-atlas/en/read/sde/#model"
+    },
+    "adjoint": {
+      "ja": "/numerical-methods-atlas/ja/read/adjoint/#discrete-adjoint",
+      "en": "/numerical-methods-atlas/en/read/adjoint/#discrete-adjoint"
+    },
+    "radiation-transport": {
+      "ja": "/numerical-methods-atlas/ja/read/coupled-field-steps/#radiation-transport",
+      "en": "/numerical-methods-atlas/en/read/coupled-field-steps/#radiation-transport"
+    },
+    "dsmc": {
+      "ja": "/numerical-methods-atlas/ja/read/coupled-field-steps/#dsmc",
+      "en": "/numerical-methods-atlas/en/read/coupled-field-steps/#dsmc"
+    },
+    "dae": {
+      "ja": "/numerical-methods-atlas/ja/read/constrained-time-steps/#dae",
+      "en": "/numerical-methods-atlas/en/read/constrained-time-steps/#dae"
+    },
+    "automatic-differentiation": {
+      "ja": "/numerical-methods-atlas/ja/read/automatic-differentiation/#forward-mode",
+      "en": "/numerical-methods-atlas/en/read/automatic-differentiation/#forward-mode"
+    },
+    "pinn-operators": {
+      "ja": "/numerical-methods-atlas/ja/read/probability-learning-steps/#pinn-operators",
+      "en": "/numerical-methods-atlas/en/read/probability-learning-steps/#pinn-operators"
+    },
+    "velocity-rescaling": {
+      "ja": "/numerical-methods-atlas/ja/read/thermostat-equations/#velocity-rescaling",
+      "en": "/numerical-methods-atlas/en/read/thermostat-equations/#velocity-rescaling"
+    },
+    "berendsen-thermostat": {
+      "ja": "/numerical-methods-atlas/ja/read/thermostat-equations/#berendsen-thermostat",
+      "en": "/numerical-methods-atlas/en/read/thermostat-equations/#berendsen-thermostat"
+    },
+    "andersen-thermostat": {
+      "ja": "/numerical-methods-atlas/ja/read/thermostat-equations/#andersen-thermostat",
+      "en": "/numerical-methods-atlas/en/read/thermostat-equations/#andersen-thermostat"
+    },
+    "langevin-thermostat": {
+      "ja": "/numerical-methods-atlas/ja/read/thermostat-equations/#langevin-thermostat",
+      "en": "/numerical-methods-atlas/en/read/thermostat-equations/#langevin-thermostat"
+    },
+    "nose-thermostat": {
+      "ja": "/numerical-methods-atlas/ja/read/thermostat-equations/#nose-thermostat",
+      "en": "/numerical-methods-atlas/en/read/thermostat-equations/#nose-thermostat"
+    },
+    "nose-hoover": {
+      "ja": "/numerical-methods-atlas/ja/read/thermostat-equations/#nose-hoover",
+      "en": "/numerical-methods-atlas/en/read/thermostat-equations/#nose-hoover"
+    },
+    "nose-hoover-chains": {
+      "ja": "/numerical-methods-atlas/ja/read/thermostat-equations/#nose-hoover-chains",
+      "en": "/numerical-methods-atlas/en/read/thermostat-equations/#nose-hoover-chains"
+    },
+    "stochastic-velocity-rescaling": {
+      "ja": "/numerical-methods-atlas/ja/read/thermostats/#csvr-exact",
+      "en": "/numerical-methods-atlas/en/read/thermostats/#csvr-exact"
+    },
+    "gaussian-isokinetic": {
+      "ja": "/numerical-methods-atlas/ja/read/thermostat-equations/#gaussian-isokinetic",
+      "en": "/numerical-methods-atlas/en/read/thermostat-equations/#gaussian-isokinetic"
+    },
+    "generalized-langevin": {
+      "ja": "/numerical-methods-atlas/ja/read/thermostat-equations/#generalized-langevin",
+      "en": "/numerical-methods-atlas/en/read/thermostat-equations/#generalized-langevin"
+    },
+    "dpd-thermostat": {
+      "ja": "/numerical-methods-atlas/ja/read/thermostat-equations/#dpd-thermostat",
+      "en": "/numerical-methods-atlas/en/read/thermostat-equations/#dpd-thermostat"
+    },
+    "lowe-andersen": {
+      "ja": "/numerical-methods-atlas/ja/read/thermostat-equations/#lowe-andersen",
+      "en": "/numerical-methods-atlas/en/read/thermostat-equations/#lowe-andersen"
+    },
+    "born-oppenheimer-md": {
+      "ja": "/numerical-methods-atlas/ja/read/quantum-chemistry/#born-oppenheimer-md",
+      "en": "/numerical-methods-atlas/en/read/quantum-chemistry/#born-oppenheimer-md"
+    },
+    "car-parrinello-md": {
+      "ja": "/numerical-methods-atlas/ja/read/electronic-structure-steps/#car-parrinello-md",
+      "en": "/numerical-methods-atlas/en/read/electronic-structure-steps/#car-parrinello-md"
+    },
+    "lie-trotter": {
+      "ja": "/numerical-methods-atlas/ja/read/operator-splitting/#lie-trotter",
+      "en": "/numerical-methods-atlas/en/read/operator-splitting/#lie-trotter"
+    },
+    "strang-splitting": {
+      "ja": "/numerical-methods-atlas/ja/read/operator-splitting/#strang",
+      "en": "/numerical-methods-atlas/en/read/operator-splitting/#strang"
+    },
+    "level-set": {
+      "ja": "/numerical-methods-atlas/ja/read/level-set/#advection",
+      "en": "/numerical-methods-atlas/en/read/level-set/#advection"
+    },
+    "vof": {
+      "ja": "/numerical-methods-atlas/ja/read/spatial-assembly-steps/#vof",
+      "en": "/numerical-methods-atlas/en/read/spatial-assembly-steps/#vof"
+    },
+    "spectral-element": {
+      "ja": "/numerical-methods-atlas/ja/read/spectral-element/#gll",
+      "en": "/numerical-methods-atlas/en/read/spectral-element/#gll"
+    },
+    "flux-reconstruction": {
+      "ja": "/numerical-methods-atlas/ja/read/flux-reconstruction/#corrected-flux",
+      "en": "/numerical-methods-atlas/en/read/flux-reconstruction/#corrected-flux"
+    },
+    "q1-fem": {
+      "ja": "/numerical-methods-atlas/ja/read/spatial-assembly-steps/#q1-fem",
+      "en": "/numerical-methods-atlas/en/read/spatial-assembly-steps/#q1-fem"
+    },
+    "lu-partial-pivoting": {
+      "ja": "/numerical-methods-atlas/ja/read/linear-algebra-steps/#lu-partial-pivoting",
+      "en": "/numerical-methods-atlas/en/read/linear-algebra-steps/#lu-partial-pivoting"
+    },
+    "cholesky": {
+      "ja": "/numerical-methods-atlas/ja/read/linear-algebra-steps/#cholesky",
+      "en": "/numerical-methods-atlas/en/read/linear-algebra-steps/#cholesky"
+    },
+    "minres": {
+      "ja": "/numerical-methods-atlas/ja/read/linear-algebra-steps/#minres",
+      "en": "/numerical-methods-atlas/en/read/linear-algebra-steps/#minres"
+    },
+    "lobpcg": {
+      "ja": "/numerical-methods-atlas/ja/read/linear-algebra-steps/#lobpcg",
+      "en": "/numerical-methods-atlas/en/read/linear-algebra-steps/#lobpcg"
+    },
+    "pseudo-arclength-continuation": {
+      "ja": "/numerical-methods-atlas/ja/read/nonlinear-equation-steps/#pseudo-arclength-continuation",
+      "en": "/numerical-methods-atlas/en/read/nonlinear-equation-steps/#pseudo-arclength-continuation"
+    },
+    "jacobian-free-newton-krylov": {
+      "ja": "/numerical-methods-atlas/ja/read/nonlinear-equation-steps/#jacobian-free-newton-krylov",
+      "en": "/numerical-methods-atlas/en/read/nonlinear-equation-steps/#jacobian-free-newton-krylov"
+    },
+    "dogleg-trust-region": {
+      "ja": "/numerical-methods-atlas/ja/read/nonlinear-equation-steps/#dogleg-trust-region",
+      "en": "/numerical-methods-atlas/en/read/nonlinear-equation-steps/#dogleg-trust-region"
+    },
+    "rk45": {
+      "ja": "/numerical-methods-atlas/ja/read/stiff-adaptive-steps/#rk45",
+      "en": "/numerical-methods-atlas/en/read/stiff-adaptive-steps/#rk45"
+    },
+    "jameson-steady-rk": {
+      "ja": "/numerical-methods-atlas/ja/read/steady-runge-kutta/#jameson-four-stage",
+      "en": "/numerical-methods-atlas/en/read/steady-runge-kutta/#jameson-four-stage"
+    },
+    "shake": {
+      "ja": "/numerical-methods-atlas/ja/read/constrained-time-steps/#shake",
+      "en": "/numerical-methods-atlas/en/read/constrained-time-steps/#shake"
+    },
+    "rattle": {
+      "ja": "/numerical-methods-atlas/ja/read/constrained-time-steps/#rattle",
+      "en": "/numerical-methods-atlas/en/read/constrained-time-steps/#rattle"
+    },
+    "gauss-kronrod": {
+      "ja": "/numerical-methods-atlas/ja/read/approximation-quadrature-steps/#gauss-kronrod",
+      "en": "/numerical-methods-atlas/en/read/approximation-quadrature-steps/#gauss-kronrod"
+    },
+    "tanh-sinh": {
+      "ja": "/numerical-methods-atlas/ja/read/approximation-quadrature-steps/#tanh-sinh",
+      "en": "/numerical-methods-atlas/en/read/approximation-quadrature-steps/#tanh-sinh"
+    },
+    "smolyak-sparse-grid": {
+      "ja": "/numerical-methods-atlas/ja/read/approximation-quadrature-steps/#smolyak-sparse-grid",
+      "en": "/numerical-methods-atlas/en/read/approximation-quadrature-steps/#smolyak-sparse-grid"
+    },
+    "pchip": {
+      "ja": "/numerical-methods-atlas/ja/read/approximation-quadrature-steps/#pchip",
+      "en": "/numerical-methods-atlas/en/read/approximation-quadrature-steps/#pchip"
+    },
+    "gillespie-ssa": {
+      "ja": "/numerical-methods-atlas/ja/read/probability-learning-steps/#gillespie-ssa",
+      "en": "/numerical-methods-atlas/en/read/probability-learning-steps/#gillespie-ssa"
+    },
+    "semi-lagrangian": {
+      "ja": "/numerical-methods-atlas/ja/read/spatial-assembly-steps/#semi-lagrangian",
+      "en": "/numerical-methods-atlas/en/read/spatial-assembly-steps/#semi-lagrangian"
+    },
+    "variable-eddington-factor": {
+      "ja": "/numerical-methods-atlas/ja/read/variable-eddington/#model",
+      "en": "/numerical-methods-atlas/en/read/variable-eddington/#model"
+    },
+    "variable-eddington-tensor": {
+      "ja": "/numerical-methods-atlas/ja/read/variable-eddington/#model",
+      "en": "/numerical-methods-atlas/en/read/variable-eddington/#model"
+    }
+  },
+  "all_method_hashes": {
+    "forward-difference": "51ac0ccbebdf8645c4676aeb55d6b21b1026465af600ea0bdaca5b6d03d4a292",
+    "backward-difference": "502b89d22cd7542b3189f036ed5c7a3141ba5d4bcb020cdc4e4f9ee83b67166a",
+    "centered-difference": "904c8feaeb806aa76d1d775db00c51284c0c23cd794d0e8c1871da84d36f203b",
+    "upwind": "d1bb26482589c7744b210fc056976a1a97f5b87bcde7446bc15e922f2e27e59d",
+    "lax-friedrichs": "e55dc1ce30b72fdd7f3b622107781b6fa5e0bbc269df0aecb35dd67d9fe95227",
+    "lax-wendroff": "b1368c3868a7054a6e30ffc252813cd13ddede9a93412c328af39366de0d6c62",
+    "godunov": "78270ee2d9073471ea3ebfacb49922ff351ed5e1f6da52da71f4e0220f9df446",
+    "muscl": "31855c3a799b7f1e081d7c82708aba40bb6cc6a8d9e31b104b4da73d20bce188",
+    "weno-js": "b6e2335e76617fe11873aeb24283c2f26a5f2d755ef1360797c7f6b56d2ec23c",
+    "dg": "2adcf07323ef7abbd35299c64acc324fbeaa60263de608a3cb120e6170f883f7",
+    "fourier": "8ddc47b22a4462e0b6dce2a3a9c72e5f41fcfe13f07a6741b81552876a4f4b89",
+    "cip": "af253d5c0e1dd5c3c3d51ae6381df9f5efcabc78f64d302a0dbd93f95de4b74a",
+    "p1-fem": "6ed747b2f4aa2b4a821a3dfbaeb247187eb88f29059e6a0c16483e660110d991",
+    "rusanov": "bee777eb1347720e660718b57b780e6db5bcd488929728422231bec55ae58116",
+    "hll": "111ed18c91d2cb00c9feaee99ce21b5bcc50c33f21a81753f558ce42e4b8e0a3",
+    "hllc": "5248a1e650bbfcc59acf724c4e38d202f8bf4315984f2f5d44ae661ee20798a4",
+    "roe": "812a88f4ce2475429fe00fae79e892c8a5984fda9383c1def0ce9b99c3945c4f",
+    "hlle": "7cf329e6a430f69ebc335680008aba7136d6ca1544d71da893b524c3c1aefc1f",
+    "entropy-fix": "671f4f8ae035e6f2d78aafce6feb3309ca595bc950267a38663448873551f59a",
+    "rotated-hybrid": "75e7c3d5dfd37bc8562edc5c155b44900766699aa88043d496a99a1558dc3c2f",
+    "minmod": "4dce027cab470e1f0cdcab640aa932163338033c5bc0299b3ad4dcfb8bd489a7",
+    "superbee": "33da1c66330e565094d6a6bf455e17a1914b4deae7748ef71f56759cdef182b7",
+    "mc": "8efbeed3f7da4baa4bc8d2c99bf33fde87158c0da192b871dac92e78e8034274",
+    "van-leer": "aef65c1d06c430f19ffa32e62230bc4ad537aba02762b0b7405ebcf1c63f9a4f",
+    "van-albada": "3462f33ec13b87a3ff8d2dca860751111b2d9bcc7d226dd55af14dc2f07cba8f",
+    "tvb": "672e5a95959002450482f578172abf776cfeff314dfed85bedc6755bc419df6f",
+    "positive-scaling": "6ff8d56ddcadecb1204a78835c62676af149d6f984801b27eb24eaf525ed5717",
+    "forward-euler": "c6e17aaa97ffd09b903769f2f2c4a66573f680dcfd1056e59cd2fb681835dfc9",
+    "backward-euler": "f18a83abbc3ab60bacf5e1a0d207995dca88c39479f09e418c525000fdcb725e",
+    "heun": "b732dbd19849cabb112f59e0e81aa32cf2ca06cb7692a5e322158885a486bb36",
+    "explicit-midpoint": "1e7086da28b73f14e700682a5c1545988dffd4c02b1cfdc23a749fdc07012009",
+    "ralston": "c32011886dadc36b8f2f52ff76325c98d38379547c463860721eee1b185015b2",
+    "kutta3": "610e8c3eab63aa5a6e26e0ad42d84c97be333dc640bd59904f507aceb4fde6ba",
+    "ssprk33": "c3f6a7ba5395b8423d45ef14e1d9915da598aba8c1c08973b1425aaee028dce5",
+    "ssprk43": "56973bfadbdb23be4678f2f3752ff0982ccec5da4469f65d3ac2677a8d45f8ce",
+    "rk4": "80e5fc43b12f330d90f4a04fa2104157ec1e5cf0fd6a73d6ddc91c5343e15861",
+    "ssprk54": "9dcd16495bbe16f76a1c826bccf468bfdcec437719b256893eb8ad96db3b016f",
+    "implicit-midpoint": "b3766dabb0991634237a8fc20ec9639409cc12e78ac604b4f07726ed48df7d4d",
+    "leapfrog": "836f25b85db0d4e59c289a913c9d5dd68e5100b2b623cf5ae16f7b86812b80fc",
+    "crank-nicolson": "71f7fcb97fabb9fe047ac6dbec01a23a1f62cc7fd1e73c48262c7c23a2bcae01",
+    "bdf2": "10ff94ea1afdfd5a20a56a580d488510b49f85ce27d57999de207d0cff0c826e",
+    "sdirk2": "423d467b25d72ab1cf51f6a90b7e72492aa7918e393d7ce0bc0f150fc9e6ddb6",
+    "imex-euler": "37be13ce1e46fdad58a0a17122435b8bbfcca63e75730bc9278ab5198405114e",
+    "step-doubling": "5fc228c6117f388ee1eb47ca674a84086fe425689e188050d54729841aafe87a",
+    "symplectic-euler": "a82a40e58ca07df7fc692289659f89bb7146dd69985911fc487f88ed1a0555b8",
+    "verlet": "5ba150fea574331487de155d87df3c7eda111ab98189584655ebd95affacbf3a",
+    "yoshida4": "4eb46316376fdad1b76ffc826fcf51e776b5219bee5d967a0b49e61ec823d13a",
+    "thomas": "7e6f620a3aeaac44d277b19a9328ce2aa2b7b44d1e7c5911f1383eb458e550b5",
+    "jacobi-iteration": "1f4db1045a18d7b2ee3ea25a497660bc4eff6b0a77afdc91e088008f06c2d01c",
+    "gauss-seidel": "99162856681da66ffb7aa540c1bd23595e486a7600d73c6a404767c3821b1ab5",
+    "sor": "57f7f8c9a31aa6527326dab9f799bdcb0d4a1eba35bff1a2fb6a67134edb9481",
+    "cg": "8033bfce4e66bdf57acc3d43ac221a05fb12e088b3faa8e2bdfaea068b3b4c7e",
+    "rbgs": "6e5f92f19989a096c9a75f85b0235d61e906298dc064b0feeeca8c819db8f754",
+    "multigrid": "1130174c64fe624e7c2f0e4dfcc2c2281628ae1104627d2df8747544157e7e30",
+    "gmres": "f7b140e98290a3e77f50b39138e839b3bd91b96de82d9aa8e0f7ad62cc133410",
+    "bicgstab": "d5096f8ddda9c50665367f903e4a99ce3285dc64fa2c8c5919c9f7a4d244e352",
+    "jacobi-preconditioner": "64ad70b167cfbd1f6fb706a1ecefcc713b7e2bf1f6d49a0819eb4f121af5d9b2",
+    "ilu0": "b46b28d29e0d89baa8c02b0b1c8714db48555c485d8ef116d2739d90e04e2bc4",
+    "newton": "7b57c41a5883bedf654351528000a0ab5cb020774d9537573d589d9c5352e65c",
+    "newton-krylov": "c93b6ffc9468f36a48bed016e05ea4b359ab84ec3c796b6c3967352c9d3f3756",
+    "dual-time": "53ddd6d259cf8ab02d044b32fc94a8eb36905aa67fb101a0ea30b7c332be9cdd",
+    "residual-distribution": "ea9bdb474d6939326ab41749f86261ad4f4dff706f8e8754af35aaec8a89d9b5",
+    "low-mach-preconditioning": "9d092a4117220cb673061667a0f1baa0dacbaaa53ddf1b14b137418d7bca9660",
+    "ct": "4473d8411eea491ee156feb631ca0706d79f515f4783d9dff9dbfa409b27c07f",
+    "glm": "49c3e61b9b66f90a4c1ba36a998a1b3c5c973b072797539b7b02e457c192509f",
+    "projection": "78cb9af2361812c21e550296d5245947b31c3cd8506421e3340697686d435521",
+    "d2q9-bgk": "d31560bfbeeb312c5ca891f2b42589129ee7e9f23bc5c9c695cfc15d835f7404",
+    "guo": "f79779421fede93d39447c99e16c35eb05bfc1ac66857799c8c2be5e28038956",
+    "bounce-back": "07aae1a66a4f8b3a360d5348f7f05ed7cd535a44b465fb03f14f2dd66df8a0d2",
+    "hyperbolic-diffusion": "99a74ff20e5365f3969f227bfb4a3228f971c42f4f1dcdf91243685feeb72451",
+    "sph": "eab347bf402a7e8709a546d7c48503f14da29a44ba208fd09aeeadeff939c70d",
+    "ale": "08d758f6eed460dc9d407483ab9d89de3f2b0e097b7d63bb559f53b25023fdde",
+    "gsph": "e2909298dcdfb664ccaf2ffc9329aeecfd8ba14e140245222608b1d0491e764a",
+    "cic": "b594412d32fc3f08822e6800225542c182f3cf90477c9f58b2e042c5448749e9",
+    "pm": "0879ece9aaf1a33475d41e88e2bd2308757a4c2d0d007c5e0f6d4688f64c0f4d",
+    "barnes-hut": "660c45a3afb2c5fd5380182b2e28a4fac59ee51d58a8f7c72216933135275fc0",
+    "multipole": "f06058c4016bccc777b25e51052d6d68aed8bbd2b79fa7d0197b921d875b6dbb",
+    "hockney": "ddf804dc0b7e3f30a7c71d8f21e57133c2ce991606a10a02cd5fda8c75b39885",
+    "slab": "b1fc58a8c6c1e5bb64bb1620776a773661b020154a901b0cbdb76bbac349a066",
+    "p3m": "c35127b6167865a45c0cab1f7472036cfff7085be33b53284fce726a3bba9a88",
+    "treepm": "7630256ae3d50a97551a50cb8bbac7a64e5d2ab5a2f04eb658e010c3e1f7ac7d",
+    "fmm": "1e8dfab667e09ef9b1b080d56b5e8b45cd5b235b109399796691480f575716c7",
+    "keep": "8eaabd1e5fd94879b7be2c2fcf0cb44939fbb2024ead22e031bb5db50f3970d5",
+    "legendre-basis": "a540e2d99ba78da09a7e0f0c5faef8e376b94bbdff52a30ec42d31eac404f6d9",
+    "nodal-basis": "317a761e597b4687474e43453db3fa9c6567952fbe8ffd9aa256d53d5c6b9f0c",
+    "hlld": "a4163aa462f0ca791a73a3fdf3c52760990328679d202db2f5db62235bc979ef",
+    "ppm": "30fe8bc56c29e61baa06f908dbc49b2af484f68c18936f53a1d10327408b14c1",
+    "characteristic-reconstruction": "eeb1ab191f5167d2d967a02c3a6ff34d5af62695a82852a71d9f87f6f41b9fbd",
+    "weno-z": "6d88b95017a0c8baad45a72d496944763028faf431ef92b7b246f9ac43144288",
+    "ausm": "b887370440c692b29154fafa5357462e66383e0d54c1f8f1730ba2c2637e75d9",
+    "ewald": "ae82139c5dd48659da22981532fbc98a1e157f03319a1aabbfd7227a0a373f76",
+    "pme": "eb7a6dfa2a433116ea8e6ad4d712d521d772376f3711058ef9e7f2f5403d1496",
+    "spme": "0fa3a774a83f02c3404bca09db1f8f15c9d9ddff0037a71cd22c57bf2e04eebe",
+    "slab-ewald": "59328e75eea8bb2e836b161df4ff24a9564a64f2a3cdfb76308e4595842f2449",
+    "schrodinger": "5c909a2c8ee7e609fbb469eba5d7e4c18c1a1ac2986d56bbc93080123b815556",
+    "electronic-bases": "3a648ec957e6b15353d04097ff6e62cd5945e7c018bac152a184a2b2ed93b749",
+    "hartree-fock": "6bd76c38fc10c100a15c0603f3cedacbaf06a1d297fd9a98307e2509597d897f",
+    "kohn-sham-dft": "70b1eb60817297f9981cb3c225e03787be4cf466af3ec371e657836699186589",
+    "scf": "b58fddd4a611b201bf99166242fa12ae5a019afe53a1621cf96266193920d22f",
+    "diis": "83e73ed4470ceb547f87f1dbb788f0ec52b941ca4a5fa40739ed85f8d8d680b9",
+    "hartree-poisson": "16e1207bf378ba443107ebb97e9d21d013d8e62dd1634b9938222fed39764599",
+    "xc-functionals": "e59ff63acf0a2d4057b4ba75731425b1eecd82f2431d485f394e6b169b67b52a",
+    "pseudopotentials": "167a358e6eec9a4b87b5559ef1267b6653f6812b6461e23681bf7b818f2cd3a2",
+    "k-point": "3c381ebc74e239d9372a81d08823942ad74661837be1367f844a32ee6592dda7",
+    "band-symmetry": "2b4ad2f50056e787eb4e1b4909cf5c621869e50f1316ddd2b91c8b54dc13d89e",
+    "mp2": "046649e26b80452d6f4cd6d6cbaed73e6b9abb3c562dc7fda6ff45599076681a",
+    "configuration-interaction": "a42da5eb6e2b86ccdf7b530d6fd1968932afa6428268abbc8c9152de3bc68364",
+    "coupled-cluster": "7746a136b68af3b3253c8ae85d9cbe4d09f5dc52a8729b40496d6e47043c80c4",
+    "multireference": "8ab33299fc3047a98191a71b5e8bdb4d2043f5846ff91d8dcf3202cee34d8ceb",
+    "tddft": "b670ff397ff9c2fcb940657dc922ca99d26ff9de1ffe724833295d5ef77a804b",
+    "quantum-monte-carlo": "6c675fc29fd27087a0301693045e306b3632b2d0b7cd24f0d7b40758c53d9297",
+    "dmrg": "f854eff936493549522b5dd11eeebe3448eb8879c054427112d02865de50911a",
+    "fdtd": "7e5f59da23a8e15ee20f1b300f7df972a477f5409ffac4b35031a9a2cbcf8086",
+    "pic": "8aed13b97783acb6be1f18e73554574a05f8f03acaa6e47ce65c45a4db6b618d",
+    "amg": "8dcc9dd05672bb0ad7aca9c395dd42d8375ea87ea51bf14807bed61ecb9cad19",
+    "qr-svd": "707f256f113a840dbec4cbd342e796cf77b396c0da972d6777c4001d328216eb",
+    "eigensolvers": "b23d3b7ee0792806a78bc4f4bb861c4b9dabcb6cc95a70d80c97204861b3f70d",
+    "splines": "50d5dc6735707fdd05fccd44510a075d6a9349f3bce7a7e4fdf88413854d04d3",
+    "quadrature": "060faf398397ff607127db80cbe6811ccfe4c4dd89cf756ac1767cd986b96ddd",
+    "chebyshev": "cee37ebfb47263adbda2deb6b31477bbc634ba960d480250109ed9d70834b49d",
+    "wavelets": "e1d5718ca8a5282058607c73f4ae6d693e3ee0d4189b0b2006aa88a56be2d9d9",
+    "optimization": "98027898b3f299c5f46ee5ac45cfb5491780b2906acffe45b63c0c04a79d998f",
+    "monte-carlo": "d21b43e3386ef9a8098aee1e849a49f8cfd04c62a8544eebebd6d3f45b99017e",
+    "mcmc": "91bb5c4992fba892fa758fbb110d6e195684910d178b6eb2651d65f4e15a0f1e",
+    "sde": "7e67a5032290293f81614fc73d03b831653a3de1ea6c7259cd2f2da66a51fdef",
+    "adjoint": "d4085a5f5a60530dca3c1d1f1840413f9392bd20f0d60f0cb361d51490081367",
+    "radiation-transport": "dd31248ceaa0ff4ae2bc5814db51f88a03cf0898cb7603beb3936e5153dbadc8",
+    "dsmc": "eb3423aadb1123260befe38f143ca2c771838bc0f8b79b2ef87eac1323437367",
+    "dae": "455b3013ba2ca669bd07fcc9a5206896f039f0a37bccc351e5a6fe469bb4f8d0",
+    "automatic-differentiation": "87b5841c836ce6688c490e89d62faefe17eea85504e6fa64f0563d7c165fa447",
+    "pinn-operators": "1d1ddfb3b71310eab423cafac9c11defee8c2c5654526d21f24be6aa2f96137d",
+    "velocity-rescaling": "91c1f990e8733184d0f36a0447a9ec3525dcb2ba6757ffc49281872c7dce8324",
+    "berendsen-thermostat": "b68cafc90e3fe985515891cab1ef7d9b7b982e61a9671d0f6a42fb49a538577f",
+    "andersen-thermostat": "c01468e1408baa738a8ae83ebad4664958406a44aaf3c15c3e10e626fa58faa9",
+    "langevin-thermostat": "9a4312da6eae7bf25014ecb883fc065f6ddee569c390b679ca45f722cef5af40",
+    "nose-thermostat": "aeb4c8c4dc6772148d473985f5125634127eec3746c52712d8500349202e1526",
+    "nose-hoover": "72a56b92bf9cc43113f521fd893259fee88362c43419984de1be6d46a2f34046",
+    "nose-hoover-chains": "9c9d250259a727a258e1510d8c792dc511dcdcc0269b50a16cfdf6abf725bfbc",
+    "stochastic-velocity-rescaling": "fe4e50349f11e4f06d5b59d74d6c58a52bd612844bd23c4d201c7ec210f55176",
+    "gaussian-isokinetic": "c3adeba74dbfecf9217f649fbccc04622e27b37ea66f9f78fc2ff2053ce12d4c",
+    "generalized-langevin": "8df4f4ebcad9c004317d423695c6a667799067eebfef040dd9f1826c32def965",
+    "dpd-thermostat": "c450947a65f7b0967a4e43fb0bc267f7e5af2e4671d7ef71ed718628dd2bf1ff",
+    "lowe-andersen": "2c29dfe92335303e7fc8353c8ad798bc8c029e79e0080d3409ac067be857d3f3",
+    "born-oppenheimer-md": "3f81a71f087abcd8c299e16a8ca57b835ac46aeecf7f3d5e48991b39d5d9d300",
+    "car-parrinello-md": "a20cfc77fc4fd31ab802da01b44de783f5da467ea84a8aa96dca8fc3e8ebcd4e",
+    "lie-trotter": "cd2a8a4d39e79dc97b9068ba244230df98ae1fdb5d869f4a9f31503b7d7eba67",
+    "strang-splitting": "bfc6e6ed88641bca117eeb279b80efe7dbc923f928526d302413d25bae186a87",
+    "level-set": "baf86ab0b0e2f23b1667c3b8bdaa263bfb2f3132562a003cdb9f155240af314c",
+    "vof": "c17a7dee6cf462153c9b4fd698b107dee95b2a90de5c2047715179c4c7864de2",
+    "spectral-element": "efeab8d851930607b21e4e025ed9e34657b4f70967ec11b58eb4869b85903902",
+    "flux-reconstruction": "7defe1fe6b6603753aee01aa9f721fa01f2a2ca95973953e31d206fbcbe056f1",
+    "q1-fem": "43c0a647bb2842eb0cff37a18a9751e8fc5d35312f95dec28c05d8a54bafa21f",
+    "lu-partial-pivoting": "602587f58d500b8894adb0ee3f5da239f51f442b5ea7782ce9eee92f48fed213",
+    "cholesky": "f99bbc72a1de1b5631a14fa3ca545f635416dbfcbbde1f86d8017c6744189302",
+    "minres": "bbec3a2a579da37df89d39416579d1afd3022289d6629f080c9fce889dc8f15b",
+    "lobpcg": "fcda93d838ac2d1aab3e9154f27c8c055487172d9835107a3959a3085dd736f5",
+    "pseudo-arclength-continuation": "8576e2e0436a5cb52f49d7d266a0df8c6764da70bf59cb28d34a4f2e409971b9",
+    "jacobian-free-newton-krylov": "3909ae93992ec6f6218dcec84291c458b9d86388d68d1b181f346f4baad5325b",
+    "dogleg-trust-region": "cae7a67a239a876eec2ca9ae80351d1a0debacd70871098faef3911ea99ea58a",
+    "rk45": "b69484e139d75718e098637788081ec1947d5e77476353a2890cb6577747f2b7",
+    "jameson-steady-rk": "8309de6bfc2fb325cf4a791c909dc12a39c51d74e69de6bc36c017fe8381b3af",
+    "shake": "7dc455b7c28d0751e44a310793294b01e30113f052431f1faad274780ab88c1f",
+    "rattle": "e4bb3bb6f51b7746cc97662dab9a908d187cbdeee0ea2862195de41d64fc5b55",
+    "gauss-kronrod": "18a6335e8d970719844b8cbc4be58eb3fca3520328e0c75521ff40292aa94d7c",
+    "tanh-sinh": "94f6ae08ce950e4cedc15ccd75f5d31225f5d92cce3b8b37613e41d077d8467a",
+    "smolyak-sparse-grid": "5edc144828619851666d97ece2fda2fea81d253599d2edcaee8cbeca96ba904e",
+    "pchip": "c1c22973e366901d3320ab8e3915071e0bd3c949a2f5c7f4f5d06b573564c235",
+    "gillespie-ssa": "b2e1b556b6a2fa8d15344d90b54d7fade0826f5a073a15d885b747217b879e94",
+    "semi-lagrangian": "d29e2b2cf1e8a7fb29ef09a682dd82548ba9fbad2b79d518ee6faa81b817b178",
+    "variable-eddington-factor": "e6e9451a1b0f790a1c12ebc9437f232b30f4661281750f9d9cdbe222fecf567a",
+    "variable-eddington-tensor": "6b9dedd3430339f5a360ef584b0e438d0fae82569ed406e7f67a7a640b8098a0"
+  },
+  "before_chapters": 40,
+  "before_references": 102,
+  "before_updated_on": "2026-12-05",
+  "added_chapters": [
+    "spatial-differences",
+    "stationary-linear",
+    "time-step-updates",
+    "nonlinear-equation-steps",
+    "linear-algebra-steps",
+    "stiff-adaptive-steps",
+    "constrained-time-steps",
+    "electronic-structure-steps",
+    "thermostat-equations",
+    "approximation-quadrature-steps",
+    "particle-field-steps",
+    "reconstruction-flux-steps",
+    "spatial-assembly-steps",
+    "coupled-field-steps",
+    "probability-learning-steps"
+  ],
+  "added_formulas": [
+    "am-fd-model",
+    "am-fd-taylor",
+    "am-fd-forward",
+    "am-fd-forward-step",
+    "am-fd-backward",
+    "am-fd-backward-step",
+    "am-fd-centered",
+    "am-fd-centered-step",
+    "am-fd-upwind-flux",
+    "am-fd-upwind-convex",
+    "am-fd-upwind-modified",
+    "am-fd-lf-step",
+    "am-fd-lf-flux",
+    "am-fd-lf-response",
+    "am-fd-lw-taylor",
+    "am-fd-lw-step",
+    "am-fd-lw-response",
+    "am-sl-system",
+    "am-sl-split",
+    "am-sl-thomas-system",
+    "am-sl-thomas-eliminate",
+    "am-sl-thomas-back",
+    "am-sl-jacobi",
+    "am-sl-spd-counterexample",
+    "am-sl-gs",
+    "am-sl-sor",
+    "am-sl-rb",
+    "am-sl-poisson",
+    "am-sl-coarse-correction",
+    "am-sl-restriction",
+    "am-sl-transfer",
+    "am-sl-two-grid",
+    "am-sl-convergence",
+    "am-sl-residual",
+    "am-ti-ode",
+    "am-ti-taylor",
+    "am-ti-stages",
+    "am-ti-order",
+    "am-ti-fe",
+    "am-ti-fe-limit",
+    "am-ti-be",
+    "am-ti-be-newton",
+    "am-ti-kutta3",
+    "am-ti-ssp33",
+    "am-ti-ssp43",
+    "am-ti-rk4",
+    "am-ti-order4",
+    "am-ti-ssp54-first",
+    "am-ti-ssp54-last",
+    "am-ti-augment-time",
+    "am-ti-implicit-mid",
+    "am-ti-implicit-mid-linear",
+    "am-ti-stability",
+    "am-ti-ssp",
+    "am-nonlinear-equation-steps-newton-1",
+    "am-nonlinear-equation-steps-newton-2",
+    "am-nonlinear-equation-steps-newton-krylov-1",
+    "am-nonlinear-equation-steps-newton-krylov-2",
+    "am-nonlinear-equation-steps-jacobian-free-newton-krylov-1",
+    "am-nonlinear-equation-steps-jacobian-free-newton-krylov-2",
+    "am-nonlinear-equation-steps-pseudo-arclength-continuation-1",
+    "am-nonlinear-equation-steps-pseudo-arclength-continuation-2",
+    "am-nonlinear-equation-steps-dogleg-trust-region-1",
+    "am-nonlinear-equation-steps-dogleg-trust-region-2",
+    "am-nonlinear-equation-steps-dogleg-trust-region-3",
+    "am-nonlinear-equation-steps-optimization-1",
+    "am-nonlinear-equation-steps-optimization-2",
+    "am-nonlinear-equation-steps-optimization-3",
+    "am-linear-algebra-steps-lu-partial-pivoting-1",
+    "am-linear-algebra-steps-lu-partial-pivoting-2",
+    "am-linear-algebra-steps-cholesky-1",
+    "am-linear-algebra-steps-cholesky-2",
+    "am-linear-algebra-steps-jacobi-preconditioner-1",
+    "am-linear-algebra-steps-jacobi-preconditioner-2",
+    "am-linear-algebra-steps-ilu0-1",
+    "am-linear-algebra-steps-ilu0-2",
+    "am-linear-algebra-steps-amg-1",
+    "am-linear-algebra-steps-amg-2",
+    "am-linear-algebra-steps-qr-svd-1",
+    "am-linear-algebra-steps-qr-svd-2",
+    "am-linear-algebra-steps-qr-svd-3",
+    "am-linear-algebra-steps-eigensolvers-1",
+    "am-linear-algebra-steps-eigensolvers-2",
+    "am-linear-algebra-steps-eigensolvers-3",
+    "am-linear-algebra-steps-minres-1",
+    "am-linear-algebra-steps-minres-2",
+    "am-linear-algebra-steps-lobpcg-1",
+    "am-linear-algebra-steps-lobpcg-2",
+    "am-stiff-adaptive-steps-bdf2-1",
+    "am-stiff-adaptive-steps-bdf2-2",
+    "am-stiff-adaptive-steps-bdf2-3",
+    "am-stiff-adaptive-steps-sdirk2-1",
+    "am-stiff-adaptive-steps-sdirk2-2",
+    "am-stiff-adaptive-steps-sdirk2-3",
+    "am-stiff-adaptive-steps-imex-euler-1",
+    "am-stiff-adaptive-steps-imex-euler-2",
+    "am-stiff-adaptive-steps-step-doubling-1",
+    "am-stiff-adaptive-steps-step-doubling-2",
+    "am-stiff-adaptive-steps-rk45-1",
+    "am-stiff-adaptive-steps-rk45-2",
+    "am-stiff-adaptive-steps-rk45-3",
+    "am-stiff-adaptive-steps-rk45-4",
+    "am-constrained-time-steps-dae-1",
+    "am-constrained-time-steps-dae-2",
+    "am-constrained-time-steps-shake-1",
+    "am-constrained-time-steps-shake-2",
+    "am-constrained-time-steps-rattle-1",
+    "am-electronic-structure-steps-hartree-fock-1",
+    "am-electronic-structure-steps-hartree-fock-2",
+    "am-electronic-structure-steps-diis-1",
+    "am-electronic-structure-steps-diis-2",
+    "am-electronic-structure-steps-pseudopotentials-1",
+    "am-electronic-structure-steps-pseudopotentials-2",
+    "am-electronic-structure-steps-pseudopotentials-3",
+    "am-electronic-structure-steps-coupled-cluster-1",
+    "am-electronic-structure-steps-coupled-cluster-2",
+    "am-electronic-structure-steps-multireference-1",
+    "am-electronic-structure-steps-multireference-2",
+    "am-electronic-structure-steps-tddft-1",
+    "am-electronic-structure-steps-tddft-2",
+    "am-electronic-structure-steps-quantum-monte-carlo-1",
+    "am-electronic-structure-steps-quantum-monte-carlo-2",
+    "am-electronic-structure-steps-dmrg-1",
+    "am-electronic-structure-steps-dmrg-2",
+    "am-electronic-structure-steps-car-parrinello-md-1",
+    "am-electronic-structure-steps-car-parrinello-md-2",
+    "am-thermostat-equations-velocity-rescaling-1",
+    "am-thermostat-equations-velocity-rescaling-2",
+    "am-thermostat-equations-berendsen-thermostat-1",
+    "am-thermostat-equations-andersen-thermostat-1",
+    "am-thermostat-equations-langevin-thermostat-1",
+    "am-thermostat-equations-langevin-thermostat-2",
+    "am-thermostat-equations-nose-thermostat-1",
+    "am-thermostat-equations-nose-thermostat-2",
+    "am-thermostat-equations-nose-hoover-1",
+    "am-thermostat-equations-nose-hoover-2",
+    "am-thermostat-equations-nose-hoover-chains-1",
+    "am-thermostat-equations-nose-hoover-chains-2",
+    "am-thermostat-equations-gaussian-isokinetic-1",
+    "am-thermostat-equations-generalized-langevin-1",
+    "am-thermostat-equations-generalized-langevin-2",
+    "am-thermostat-equations-dpd-thermostat-1",
+    "am-thermostat-equations-dpd-thermostat-2",
+    "am-thermostat-equations-lowe-andersen-1",
+    "am-thermostat-equations-lowe-andersen-2",
+    "am-approximation-quadrature-steps-splines-1",
+    "am-approximation-quadrature-steps-splines-2",
+    "am-approximation-quadrature-steps-pchip-1",
+    "am-approximation-quadrature-steps-pchip-2",
+    "am-approximation-quadrature-steps-pchip-3",
+    "am-approximation-quadrature-steps-chebyshev-1",
+    "am-approximation-quadrature-steps-chebyshev-2",
+    "am-approximation-quadrature-steps-wavelets-1",
+    "am-approximation-quadrature-steps-wavelets-2",
+    "am-approximation-quadrature-steps-wavelets-3",
+    "am-approximation-quadrature-steps-quadrature-1",
+    "am-approximation-quadrature-steps-quadrature-2",
+    "am-approximation-quadrature-steps-gauss-kronrod-1",
+    "am-approximation-quadrature-steps-gauss-kronrod-2",
+    "am-approximation-quadrature-steps-gauss-kronrod-3",
+    "am-approximation-quadrature-steps-tanh-sinh-1",
+    "am-approximation-quadrature-steps-tanh-sinh-2",
+    "am-approximation-quadrature-steps-smolyak-sparse-grid-1",
+    "am-approximation-quadrature-steps-smolyak-sparse-grid-2",
+    "am-approximation-quadrature-steps-smolyak-sparse-grid-3",
+    "am-particle-field-steps-cic-1",
+    "am-particle-field-steps-cic-2",
+    "am-particle-field-steps-pm-1",
+    "am-particle-field-steps-pm-2",
+    "am-particle-field-steps-barnes-hut-1",
+    "am-particle-field-steps-barnes-hut-2",
+    "am-particle-field-steps-multipole-1",
+    "am-particle-field-steps-multipole-2",
+    "am-particle-field-steps-p3m-1",
+    "am-particle-field-steps-p3m-2",
+    "am-particle-field-steps-treepm-1",
+    "am-particle-field-steps-treepm-2",
+    "am-particle-field-steps-fmm-1",
+    "am-particle-field-steps-fmm-2",
+    "am-particle-field-steps-fmm-3",
+    "am-particle-field-steps-fmm-4",
+    "am-particle-field-steps-pme-1",
+    "am-particle-field-steps-pme-2",
+    "am-particle-field-steps-spme-1",
+    "am-particle-field-steps-spme-2",
+    "am-particle-field-steps-spme-3",
+    "am-reconstruction-flux-steps-ppm-1",
+    "am-reconstruction-flux-steps-ppm-2",
+    "am-reconstruction-flux-steps-ppm-3",
+    "am-reconstruction-flux-steps-ppm-4",
+    "am-reconstruction-flux-steps-ppm-5",
+    "am-reconstruction-flux-steps-characteristic-reconstruction-1",
+    "am-reconstruction-flux-steps-characteristic-reconstruction-2",
+    "am-reconstruction-flux-steps-ausm-1",
+    "am-reconstruction-flux-steps-ausm-2",
+    "am-reconstruction-flux-steps-ausm-3",
+    "am-reconstruction-flux-steps-rotated-hybrid-1",
+    "am-reconstruction-flux-steps-rotated-hybrid-2",
+    "am-spatial-assembly-steps-p1-fem-1",
+    "am-spatial-assembly-steps-p1-fem-2",
+    "am-spatial-assembly-steps-p1-fem-3",
+    "am-spatial-assembly-steps-q1-fem-1",
+    "am-spatial-assembly-steps-q1-fem-2",
+    "am-spatial-assembly-steps-q1-fem-3",
+    "am-spatial-assembly-steps-residual-distribution-1",
+    "am-spatial-assembly-steps-residual-distribution-2",
+    "am-spatial-assembly-steps-semi-lagrangian-1",
+    "am-spatial-assembly-steps-semi-lagrangian-2",
+    "am-spatial-assembly-steps-semi-lagrangian-3",
+    "am-spatial-assembly-steps-vof-1",
+    "am-spatial-assembly-steps-vof-2",
+    "am-coupled-field-steps-ct-1",
+    "am-coupled-field-steps-ct-2",
+    "am-coupled-field-steps-glm-1",
+    "am-coupled-field-steps-glm-2",
+    "am-coupled-field-steps-bounce-back-1",
+    "am-coupled-field-steps-pic-1",
+    "am-coupled-field-steps-pic-2",
+    "am-coupled-field-steps-gsph-1",
+    "am-coupled-field-steps-gsph-2",
+    "am-coupled-field-steps-gsph-3",
+    "am-coupled-field-steps-gsph-4",
+    "am-coupled-field-steps-radiation-transport-1",
+    "am-coupled-field-steps-radiation-transport-2",
+    "am-coupled-field-steps-radiation-transport-3",
+    "am-coupled-field-steps-dsmc-1",
+    "am-coupled-field-steps-dsmc-2",
+    "am-coupled-field-steps-dsmc-3",
+    "am-probability-learning-steps-gillespie-ssa-1",
+    "am-probability-learning-steps-gillespie-ssa-2",
+    "am-probability-learning-steps-pinn-operators-1",
+    "am-probability-learning-steps-pinn-operators-2",
+    "am-probability-learning-steps-pinn-operators-3",
+    "am-probability-learning-steps-pinn-operators-4"
+  ],
+  "added_references": [
+    "am-rosales-vn2022",
+    "am-netlib-stationary",
+    "am-gks2008",
+    "am-numipedia-rk4",
+    "am-gkeyll-ssp",
+    "am-scipy-rk45",
+    "am-petsc-snes",
+    "am-scipy-pchip",
+    "am-dakota-smolyak",
+    "am-gromacs-baths",
+    "am-lammps-gle",
+    "am-lammps-dpd",
+    "am-spme-selected",
+    "am-fmm-selected",
+    "am-pyscf-mcscf",
+    "am-itensor-dmrg",
+    "am-inutsuka-selected",
+    "am-gillespie-direct"
+  ],
+  "contents_insertions": [
+    {
+      "group": "foundations-time",
+      "position": 1,
+      "chapter": "spatial-differences"
+    },
+    {
+      "group": "linear-approximation",
+      "position": 3,
+      "chapter": "stationary-linear"
+    },
+    {
+      "group": "foundations-time",
+      "position": 4,
+      "chapter": "time-step-updates"
+    },
+    {
+      "group": "differentiation-inverse",
+      "position": 5,
+      "chapter": "nonlinear-equation-steps"
+    },
+    {
+      "group": "linear-approximation",
+      "position": 4,
+      "chapter": "linear-algebra-steps"
+    },
+    {
+      "group": "foundations-time",
+      "position": 5,
+      "chapter": "stiff-adaptive-steps"
+    },
+    {
+      "group": "foundations-time",
+      "position": 6,
+      "chapter": "constrained-time-steps"
+    },
+    {
+      "group": "fields-electronic",
+      "position": 7,
+      "chapter": "electronic-structure-steps"
+    },
+    {
+      "group": "stochastic-models",
+      "position": 7,
+      "chapter": "thermostat-equations"
+    },
+    {
+      "group": "linear-approximation",
+      "position": 5,
+      "chapter": "approximation-quadrature-steps"
+    },
+    {
+      "group": "particles-transport",
+      "position": 6,
+      "chapter": "particle-field-steps"
+    },
+    {
+      "group": "conservation-shocks",
+      "position": 4,
+      "chapter": "reconstruction-flux-steps"
+    },
+    {
+      "group": "meshes-coupled",
+      "position": 2,
+      "chapter": "spatial-assembly-steps"
+    },
+    {
+      "group": "particles-transport",
+      "position": 3,
+      "chapter": "coupled-field-steps"
+    },
+    {
+      "group": "stochastic-models",
+      "position": 4,
+      "chapter": "probability-learning-steps"
+    }
+  ],
+  "supplemented_methods": [
+    "forward-difference",
+    "backward-difference",
+    "centered-difference",
+    "upwind",
+    "lax-friedrichs",
+    "lax-wendroff",
+    "p1-fem",
+    "rotated-hybrid",
+    "forward-euler",
+    "backward-euler",
+    "kutta3",
+    "ssprk33",
+    "ssprk43",
+    "rk4",
+    "ssprk54",
+    "implicit-midpoint",
+    "bdf2",
+    "sdirk2",
+    "imex-euler",
+    "step-doubling",
+    "thomas",
+    "jacobi-iteration",
+    "gauss-seidel",
+    "sor",
+    "rbgs",
+    "multigrid",
+    "jacobi-preconditioner",
+    "ilu0",
+    "newton",
+    "newton-krylov",
+    "residual-distribution",
+    "ct",
+    "glm",
+    "bounce-back",
+    "gsph",
+    "cic",
+    "pm",
+    "barnes-hut",
+    "multipole",
+    "p3m",
+    "treepm",
+    "fmm",
+    "ppm",
+    "characteristic-reconstruction",
+    "ausm",
+    "pme",
+    "spme",
+    "hartree-fock",
+    "diis",
+    "pseudopotentials",
+    "coupled-cluster",
+    "multireference",
+    "tddft",
+    "quantum-monte-carlo",
+    "dmrg",
+    "pic",
+    "amg",
+    "qr-svd",
+    "eigensolvers",
+    "splines",
+    "quadrature",
+    "chebyshev",
+    "wavelets",
+    "optimization",
+    "radiation-transport",
+    "dsmc",
+    "dae",
+    "pinn-operators",
+    "velocity-rescaling",
+    "berendsen-thermostat",
+    "andersen-thermostat",
+    "langevin-thermostat",
+    "nose-thermostat",
+    "nose-hoover",
+    "nose-hoover-chains",
+    "gaussian-isokinetic",
+    "generalized-langevin",
+    "dpd-thermostat",
+    "lowe-andersen",
+    "car-parrinello-md",
+    "vof",
+    "q1-fem",
+    "lu-partial-pivoting",
+    "cholesky",
+    "minres",
+    "lobpcg",
+    "pseudo-arclength-continuation",
+    "jacobian-free-newton-krylov",
+    "dogleg-trust-region",
+    "rk45",
+    "shake",
+    "rattle",
+    "gauss-kronrod",
+    "tanh-sinh",
+    "smolyak-sparse-grid",
+    "pchip",
+    "gillespie-ssa",
+    "semi-lagrangian"
+  ],
+  "reviewed_existing_methods": [
+    "cip",
+    "rusanov",
+    "entropy-fix",
+    "minmod",
+    "superbee",
+    "mc",
+    "van-leer",
+    "van-albada",
+    "tvb",
+    "positive-scaling",
+    "heun",
+    "explicit-midpoint",
+    "ralston",
+    "leapfrog",
+    "crank-nicolson",
+    "symplectic-euler",
+    "verlet",
+    "yoshida4",
+    "dual-time",
+    "low-mach-preconditioning",
+    "projection",
+    "d2q9-bgk",
+    "guo",
+    "hyperbolic-diffusion",
+    "sph",
+    "ale",
+    "hockney",
+    "slab",
+    "keep",
+    "legendre-basis",
+    "nodal-basis",
+    "ewald",
+    "slab-ewald",
+    "schrodinger",
+    "electronic-bases",
+    "kohn-sham-dft",
+    "scf",
+    "hartree-poisson",
+    "xc-functionals",
+    "k-point",
+    "band-symmetry",
+    "mp2",
+    "configuration-interaction",
+    "fdtd",
+    "monte-carlo",
+    "mcmc",
+    "sde",
+    "adjoint",
+    "automatic-differentiation",
+    "stochastic-velocity-rescaling",
+    "born-oppenheimer-md",
+    "lie-trotter",
+    "strang-splitting",
+    "level-set",
+    "spectral-element",
+    "flux-reconstruction",
+    "jameson-steady-rk",
+    "variable-eddington-factor",
+    "variable-eddington-tensor"
+  ],
+  "previously_reviewed_methods": [
+    "godunov",
+    "muscl",
+    "weno-js",
+    "dg",
+    "fourier",
+    "hll",
+    "hllc",
+    "roe",
+    "hlle",
+    "cg",
+    "gmres",
+    "bicgstab",
+    "hlld",
+    "weno-z"
+  ]
+}

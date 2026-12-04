@@ -90,8 +90,8 @@
       "status": "educational-example",
       "origin": "existing-coverage-catalog",
       "reading": {
-        "ja": "/numerical-methods-atlas/ja/read/stability/",
-        "en": "/numerical-methods-atlas/en/read/stability/"
+        "ja": "/numerical-methods-atlas/ja/read/spatial-differences/#forward-difference",
+        "en": "/numerical-methods-atlas/en/read/spatial-differences/#forward-difference"
       },
       "code_modules": [
         "advection"
@@ -154,8 +154,8 @@
       "status": "educational-example",
       "origin": "existing-coverage-catalog",
       "reading": {
-        "ja": "/numerical-methods-atlas/ja/read/stability/",
-        "en": "/numerical-methods-atlas/en/read/stability/"
+        "ja": "/numerical-methods-atlas/ja/read/spatial-differences/#backward-difference",
+        "en": "/numerical-methods-atlas/en/read/spatial-differences/#backward-difference"
       },
       "code_modules": [
         "advection"
@@ -218,8 +218,8 @@
       "status": "educational-example",
       "origin": "existing-coverage-catalog",
       "reading": {
-        "ja": "/numerical-methods-atlas/ja/read/stability/",
-        "en": "/numerical-methods-atlas/en/read/stability/"
+        "ja": "/numerical-methods-atlas/ja/read/spatial-differences/#centered-difference",
+        "en": "/numerical-methods-atlas/en/read/spatial-differences/#centered-difference"
       },
       "code_modules": [
         "advection"
@@ -459,8 +459,8 @@
       "status": "educational-example",
       "origin": "existing-coverage-catalog",
       "reading": {
-        "ja": "/numerical-methods-atlas/ja/read/stability/",
-        "en": "/numerical-methods-atlas/en/read/stability/"
+        "ja": "/numerical-methods-atlas/ja/read/spatial-differences/#upwind",
+        "en": "/numerical-methods-atlas/en/read/spatial-differences/#upwind"
       },
       "code_modules": [
         "advection"
@@ -739,8 +739,8 @@
       "status": "educational-example",
       "origin": "existing-coverage-catalog",
       "reading": {
-        "ja": "/numerical-methods-atlas/ja/read/stability/",
-        "en": "/numerical-methods-atlas/en/read/stability/"
+        "ja": "/numerical-methods-atlas/ja/read/spatial-differences/#lax-friedrichs",
+        "en": "/numerical-methods-atlas/en/read/spatial-differences/#lax-friedrichs"
       },
       "code_modules": [
         "advection"
@@ -814,8 +814,8 @@
       "status": "educational-example",
       "origin": "existing-coverage-catalog",
       "reading": {
-        "ja": "/numerical-methods-atlas/ja/read/stability/",
-        "en": "/numerical-methods-atlas/en/read/stability/"
+        "ja": "/numerical-methods-atlas/ja/read/spatial-differences/#lax-wendroff",
+        "en": "/numerical-methods-atlas/en/read/spatial-differences/#lax-wendroff"
       },
       "code_modules": [
         "advection"
@@ -1491,8 +1491,8 @@
       "status": "educational-example",
       "origin": "existing-coverage-catalog",
       "reading": {
-        "ja": "/numerical-methods-atlas/ja/read/cip/",
-        "en": "/numerical-methods-atlas/en/read/cip/"
+        "ja": "/numerical-methods-atlas/ja/read/cip/#four-endpoint-constraints-determine-a-cubic",
+        "en": "/numerical-methods-atlas/en/read/cip/#four-endpoint-constraints-determine-a-cubic"
       },
       "code_modules": [
         "cip"
@@ -1560,8 +1560,8 @@
       "status": "educational-example",
       "origin": "existing-coverage-catalog",
       "reading": {
-        "ja": "/numerical-methods-atlas/ja/read/fem/",
-        "en": "/numerical-methods-atlas/en/read/fem/"
+        "ja": "/numerical-methods-atlas/ja/read/spatial-assembly-steps/#p1-fem",
+        "en": "/numerical-methods-atlas/en/read/spatial-assembly-steps/#p1-fem"
       },
       "code_modules": [
         "fem"
@@ -2411,8 +2411,8 @@
       "status": "educational-example",
       "origin": "existing-coverage-catalog",
       "reading": {
-        "ja": "/numerical-methods-atlas/ja/read/low-mach-preconditioning/",
-        "en": "/numerical-methods-atlas/en/read/low-mach-preconditioning/"
+        "ja": "/numerical-methods-atlas/ja/read/low-mach-preconditioning/#transonic-entropy-fix",
+        "en": "/numerical-methods-atlas/en/read/low-mach-preconditioning/#transonic-entropy-fix"
       },
       "code_modules": [
         "advection",
@@ -2493,8 +2493,8 @@
       "status": "educational-example",
       "origin": "existing-coverage-catalog",
       "reading": {
-        "ja": "/numerical-methods-atlas/ja/read/rotated-hybrid/",
-        "en": "/numerical-methods-atlas/en/read/rotated-hybrid/"
+        "ja": "/numerical-methods-atlas/ja/read/reconstruction-flux-steps/#rotated-hybrid",
+        "en": "/numerical-methods-atlas/en/read/reconstruction-flux-steps/#rotated-hybrid"
       },
       "code_modules": [
         "rotated_flux"
@@ -2561,8 +2561,8 @@
       "status": "educational-example",
       "origin": "existing-coverage-catalog",
       "reading": {
-        "ja": "/numerical-methods-atlas/ja/read/limiters/",
-        "en": "/numerical-methods-atlas/en/read/limiters/"
+        "ja": "/numerical-methods-atlas/ja/read/limiters/#five-limiter-functions",
+        "en": "/numerical-methods-atlas/en/read/limiters/#five-limiter-functions"
       },
       "code_modules": [
         "limiters",
@@ -2645,8 +2645,8 @@
       "status": "educational-example",
       "origin": "existing-coverage-catalog",
       "reading": {
-        "ja": "/numerical-methods-atlas/ja/read/limiters/",
-        "en": "/numerical-methods-atlas/en/read/limiters/"
+        "ja": "/numerical-methods-atlas/ja/read/limiters/#five-limiter-functions",
+        "en": "/numerical-methods-atlas/en/read/limiters/#five-limiter-functions"
       },
       "code_modules": [
         "limiters",
@@ -2700,8 +2700,8 @@
       "status": "educational-example",
       "origin": "existing-coverage-catalog",
       "reading": {
-        "ja": "/numerical-methods-atlas/ja/read/limiters/",
-        "en": "/numerical-methods-atlas/en/read/limiters/"
+        "ja": "/numerical-methods-atlas/ja/read/limiters/#five-limiter-functions",
+        "en": "/numerical-methods-atlas/en/read/limiters/#five-limiter-functions"
       },
       "code_modules": [
         "limiters",
@@ -2755,8 +2755,8 @@
       "status": "educational-example",
       "origin": "existing-coverage-catalog",
       "reading": {
-        "ja": "/numerical-methods-atlas/ja/read/limiters/",
-        "en": "/numerical-methods-atlas/en/read/limiters/"
+        "ja": "/numerical-methods-atlas/ja/read/limiters/#five-limiter-functions",
+        "en": "/numerical-methods-atlas/en/read/limiters/#five-limiter-functions"
       },
       "code_modules": [
         "limiters",
@@ -2809,8 +2809,8 @@
       "status": "educational-example",
       "origin": "existing-coverage-catalog",
       "reading": {
-        "ja": "/numerical-methods-atlas/ja/read/limiters/",
-        "en": "/numerical-methods-atlas/en/read/limiters/"
+        "ja": "/numerical-methods-atlas/ja/read/limiters/#five-limiter-functions",
+        "en": "/numerical-methods-atlas/en/read/limiters/#five-limiter-functions"
       },
       "code_modules": [
         "limiters",
@@ -2863,8 +2863,8 @@
       "status": "educational-example",
       "origin": "existing-coverage-catalog",
       "reading": {
-        "ja": "/numerical-methods-atlas/ja/read/advanced-limiters/",
-        "en": "/numerical-methods-atlas/en/read/advanced-limiters/"
+        "ja": "/numerical-methods-atlas/ja/read/advanced-limiters/#tvb-modified-minmod",
+        "en": "/numerical-methods-atlas/en/read/advanced-limiters/#tvb-modified-minmod"
       },
       "code_modules": [
         "limiters"
@@ -2921,8 +2921,8 @@
       "status": "educational-example",
       "origin": "existing-coverage-catalog",
       "reading": {
-        "ja": "/numerical-methods-atlas/ja/read/advanced-limiters/",
-        "en": "/numerical-methods-atlas/en/read/advanced-limiters/"
+        "ja": "/numerical-methods-atlas/ja/read/advanced-limiters/#a-mean-preserving-scaling-building-block",
+        "en": "/numerical-methods-atlas/en/read/advanced-limiters/#a-mean-preserving-scaling-building-block"
       },
       "code_modules": [
         "limiters"
@@ -2991,8 +2991,8 @@
       "status": "educational-example",
       "origin": "existing-coverage-catalog",
       "reading": {
-        "ja": "/numerical-methods-atlas/ja/read/time-integration/",
-        "en": "/numerical-methods-atlas/en/read/time-integration/"
+        "ja": "/numerical-methods-atlas/ja/read/time-step-updates/#forward-euler",
+        "en": "/numerical-methods-atlas/en/read/time-step-updates/#forward-euler"
       },
       "code_modules": [
         "time_integration",
@@ -3061,8 +3061,8 @@
       "status": "educational-example",
       "origin": "existing-coverage-catalog",
       "reading": {
-        "ja": "/numerical-methods-atlas/ja/read/time-integration/",
-        "en": "/numerical-methods-atlas/en/read/time-integration/"
+        "ja": "/numerical-methods-atlas/ja/read/time-step-updates/#backward-euler",
+        "en": "/numerical-methods-atlas/en/read/time-step-updates/#backward-euler"
       },
       "code_modules": [
         "time_integration",
@@ -3215,8 +3215,8 @@
       "status": "educational-example",
       "origin": "existing-coverage-catalog",
       "reading": {
-        "ja": "/numerical-methods-atlas/ja/read/time-integration/",
-        "en": "/numerical-methods-atlas/en/read/time-integration/"
+        "ja": "/numerical-methods-atlas/ja/read/runge-kutta/#rk2-is-a-family",
+        "en": "/numerical-methods-atlas/en/read/runge-kutta/#rk2-is-a-family"
       },
       "code_modules": [
         "time_integration",
@@ -3419,8 +3419,8 @@
       "status": "educational-example",
       "origin": "existing-coverage-catalog",
       "reading": {
-        "ja": "/numerical-methods-atlas/ja/read/time-integration/",
-        "en": "/numerical-methods-atlas/en/read/time-integration/"
+        "ja": "/numerical-methods-atlas/ja/read/runge-kutta/#rk2-is-a-family",
+        "en": "/numerical-methods-atlas/en/read/runge-kutta/#rk2-is-a-family"
       },
       "code_modules": [
         "time_integration",
@@ -3475,8 +3475,8 @@
       "status": "educational-example",
       "origin": "existing-coverage-catalog",
       "reading": {
-        "ja": "/numerical-methods-atlas/ja/read/time-integration/",
-        "en": "/numerical-methods-atlas/en/read/time-integration/"
+        "ja": "/numerical-methods-atlas/ja/read/runge-kutta/#rk2-is-a-family",
+        "en": "/numerical-methods-atlas/en/read/runge-kutta/#rk2-is-a-family"
       },
       "code_modules": [
         "time_integration",
@@ -3531,8 +3531,8 @@
       "status": "educational-example",
       "origin": "existing-coverage-catalog",
       "reading": {
-        "ja": "/numerical-methods-atlas/ja/read/time-integration/",
-        "en": "/numerical-methods-atlas/en/read/time-integration/"
+        "ja": "/numerical-methods-atlas/ja/read/time-step-updates/#kutta3",
+        "en": "/numerical-methods-atlas/en/read/time-step-updates/#kutta3"
       },
       "code_modules": [
         "time_integration",
@@ -3587,8 +3587,8 @@
       "status": "educational-example",
       "origin": "existing-coverage-catalog",
       "reading": {
-        "ja": "/numerical-methods-atlas/ja/read/time-integration/",
-        "en": "/numerical-methods-atlas/en/read/time-integration/"
+        "ja": "/numerical-methods-atlas/ja/read/time-step-updates/#ssprk33",
+        "en": "/numerical-methods-atlas/en/read/time-step-updates/#ssprk33"
       },
       "code_modules": [
         "time_integration",
@@ -3720,8 +3720,8 @@
       "status": "educational-example",
       "origin": "existing-coverage-catalog",
       "reading": {
-        "ja": "/numerical-methods-atlas/ja/read/time-integration/",
-        "en": "/numerical-methods-atlas/en/read/time-integration/"
+        "ja": "/numerical-methods-atlas/ja/read/time-step-updates/#ssprk43",
+        "en": "/numerical-methods-atlas/en/read/time-step-updates/#ssprk43"
       },
       "code_modules": [
         "time_integration",
@@ -3776,8 +3776,8 @@
       "status": "educational-example",
       "origin": "existing-coverage-catalog",
       "reading": {
-        "ja": "/numerical-methods-atlas/ja/read/time-integration/",
-        "en": "/numerical-methods-atlas/en/read/time-integration/"
+        "ja": "/numerical-methods-atlas/ja/read/time-step-updates/#rk4",
+        "en": "/numerical-methods-atlas/en/read/time-step-updates/#rk4"
       },
       "code_modules": [
         "time_integration",
@@ -4111,8 +4111,8 @@
       "status": "educational-example",
       "origin": "existing-coverage-catalog",
       "reading": {
-        "ja": "/numerical-methods-atlas/ja/read/time-integration/",
-        "en": "/numerical-methods-atlas/en/read/time-integration/"
+        "ja": "/numerical-methods-atlas/ja/read/time-step-updates/#ssprk54",
+        "en": "/numerical-methods-atlas/en/read/time-step-updates/#ssprk54"
       },
       "code_modules": [
         "time_integration",
@@ -4167,8 +4167,8 @@
       "status": "educational-example",
       "origin": "existing-coverage-catalog",
       "reading": {
-        "ja": "/numerical-methods-atlas/ja/read/time-integration/",
-        "en": "/numerical-methods-atlas/en/read/time-integration/"
+        "ja": "/numerical-methods-atlas/ja/read/time-step-updates/#implicit-midpoint",
+        "en": "/numerical-methods-atlas/en/read/time-step-updates/#implicit-midpoint"
       },
       "code_modules": [
         "time_integration",
@@ -4295,8 +4295,8 @@
       "status": "educational-example",
       "origin": "existing-coverage-catalog",
       "reading": {
-        "ja": "/numerical-methods-atlas/ja/read/time-integration/",
-        "en": "/numerical-methods-atlas/en/read/time-integration/"
+        "ja": "/numerical-methods-atlas/ja/read/time-integration/#leapfrog-needs-two-roots",
+        "en": "/numerical-methods-atlas/en/read/time-integration/#leapfrog-needs-two-roots"
       },
       "code_modules": [
         "time_integration",
@@ -4437,8 +4437,8 @@
       "status": "educational-example",
       "origin": "existing-coverage-catalog",
       "reading": {
-        "ja": "/numerical-methods-atlas/ja/read/elliptic/",
-        "en": "/numerical-methods-atlas/en/read/elliptic/"
+        "ja": "/numerical-methods-atlas/ja/read/elliptic/#parabolic-problems-evolving-diffusion",
+        "en": "/numerical-methods-atlas/en/read/elliptic/#parabolic-problems-evolving-diffusion"
       },
       "code_modules": [
         "linear",
@@ -4534,8 +4534,8 @@
       "status": "educational-example",
       "origin": "existing-coverage-catalog",
       "reading": {
-        "ja": "/numerical-methods-atlas/ja/read/stiff-integration/",
-        "en": "/numerical-methods-atlas/en/read/stiff-integration/"
+        "ja": "/numerical-methods-atlas/ja/read/stiff-adaptive-steps/#bdf2",
+        "en": "/numerical-methods-atlas/en/read/stiff-adaptive-steps/#bdf2"
       },
       "code_modules": [
         "stiff"
@@ -4629,8 +4629,8 @@
       "status": "educational-example",
       "origin": "existing-coverage-catalog",
       "reading": {
-        "ja": "/numerical-methods-atlas/ja/read/stiff-integration/",
-        "en": "/numerical-methods-atlas/en/read/stiff-integration/"
+        "ja": "/numerical-methods-atlas/ja/read/stiff-adaptive-steps/#sdirk2",
+        "en": "/numerical-methods-atlas/en/read/stiff-adaptive-steps/#sdirk2"
       },
       "code_modules": [
         "stiff"
@@ -4881,8 +4881,8 @@
       "status": "educational-example",
       "origin": "existing-coverage-catalog",
       "reading": {
-        "ja": "/numerical-methods-atlas/ja/read/stiff-integration/",
-        "en": "/numerical-methods-atlas/en/read/stiff-integration/"
+        "ja": "/numerical-methods-atlas/ja/read/stiff-adaptive-steps/#imex-euler",
+        "en": "/numerical-methods-atlas/en/read/stiff-adaptive-steps/#imex-euler"
       },
       "code_modules": [
         "stiff"
@@ -4938,8 +4938,8 @@
       "status": "educational-example",
       "origin": "existing-coverage-catalog",
       "reading": {
-        "ja": "/numerical-methods-atlas/ja/read/stiff-integration/",
-        "en": "/numerical-methods-atlas/en/read/stiff-integration/"
+        "ja": "/numerical-methods-atlas/ja/read/stiff-adaptive-steps/#step-doubling",
+        "en": "/numerical-methods-atlas/en/read/stiff-adaptive-steps/#step-doubling"
       },
       "code_modules": [
         "stiff"
@@ -5062,8 +5062,8 @@
       "status": "educational-example",
       "origin": "existing-coverage-catalog",
       "reading": {
-        "ja": "/numerical-methods-atlas/ja/read/symplectic/",
-        "en": "/numerical-methods-atlas/en/read/symplectic/"
+        "ja": "/numerical-methods-atlas/ja/read/symplectic/#split-the-hamiltonian-compose-exact-subflows",
+        "en": "/numerical-methods-atlas/en/read/symplectic/#split-the-hamiltonian-compose-exact-subflows"
       },
       "code_modules": [
         "hamiltonian"
@@ -5119,8 +5119,8 @@
       "status": "educational-example",
       "origin": "existing-coverage-catalog",
       "reading": {
-        "ja": "/numerical-methods-atlas/ja/read/symplectic/",
-        "en": "/numerical-methods-atlas/en/read/symplectic/"
+        "ja": "/numerical-methods-atlas/ja/read/symplectic/#split-the-hamiltonian-compose-exact-subflows",
+        "en": "/numerical-methods-atlas/en/read/symplectic/#split-the-hamiltonian-compose-exact-subflows"
       },
       "code_modules": [
         "hamiltonian"
@@ -5467,8 +5467,8 @@
       "status": "educational-example",
       "origin": "existing-coverage-catalog",
       "reading": {
-        "ja": "/numerical-methods-atlas/ja/read/symplectic/",
-        "en": "/numerical-methods-atlas/en/read/symplectic/"
+        "ja": "/numerical-methods-atlas/ja/read/symplectic/#fourth-order-by-composition",
+        "en": "/numerical-methods-atlas/en/read/symplectic/#fourth-order-by-composition"
       },
       "code_modules": [
         "hamiltonian"
@@ -5525,8 +5525,8 @@
       "status": "educational-example",
       "origin": "existing-coverage-catalog",
       "reading": {
-        "ja": "/numerical-methods-atlas/ja/read/elliptic/",
-        "en": "/numerical-methods-atlas/en/read/elliptic/"
+        "ja": "/numerical-methods-atlas/ja/read/stationary-linear/#thomas",
+        "en": "/numerical-methods-atlas/en/read/stationary-linear/#thomas"
       },
       "code_modules": [
         "linear",
@@ -5720,8 +5720,8 @@
       "status": "educational-example",
       "origin": "existing-coverage-catalog",
       "reading": {
-        "ja": "/numerical-methods-atlas/ja/read/elliptic/",
-        "en": "/numerical-methods-atlas/en/read/elliptic/"
+        "ja": "/numerical-methods-atlas/ja/read/stationary-linear/#jacobi-iteration",
+        "en": "/numerical-methods-atlas/en/read/stationary-linear/#jacobi-iteration"
       },
       "code_modules": [
         "linear",
@@ -5788,8 +5788,8 @@
       "status": "educational-example",
       "origin": "existing-coverage-catalog",
       "reading": {
-        "ja": "/numerical-methods-atlas/ja/read/elliptic/",
-        "en": "/numerical-methods-atlas/en/read/elliptic/"
+        "ja": "/numerical-methods-atlas/ja/read/stationary-linear/#gauss-seidel",
+        "en": "/numerical-methods-atlas/en/read/stationary-linear/#gauss-seidel"
       },
       "code_modules": [
         "linear",
@@ -5856,8 +5856,8 @@
       "status": "educational-example",
       "origin": "existing-coverage-catalog",
       "reading": {
-        "ja": "/numerical-methods-atlas/ja/read/elliptic/",
-        "en": "/numerical-methods-atlas/en/read/elliptic/"
+        "ja": "/numerical-methods-atlas/ja/read/stationary-linear/#sor",
+        "en": "/numerical-methods-atlas/en/read/stationary-linear/#sor"
       },
       "code_modules": [
         "linear",
@@ -6158,8 +6158,8 @@
       "status": "educational-example",
       "origin": "existing-coverage-catalog",
       "reading": {
-        "ja": "/numerical-methods-atlas/ja/read/elliptic/",
-        "en": "/numerical-methods-atlas/en/read/elliptic/"
+        "ja": "/numerical-methods-atlas/ja/read/stationary-linear/#rbgs",
+        "en": "/numerical-methods-atlas/en/read/stationary-linear/#rbgs"
       },
       "code_modules": [
         "linear",
@@ -6226,8 +6226,8 @@
       "status": "educational-example",
       "origin": "existing-coverage-catalog",
       "reading": {
-        "ja": "/numerical-methods-atlas/ja/read/elliptic/",
-        "en": "/numerical-methods-atlas/en/read/elliptic/"
+        "ja": "/numerical-methods-atlas/ja/read/stationary-linear/#multigrid",
+        "en": "/numerical-methods-atlas/en/read/stationary-linear/#multigrid"
       },
       "code_modules": [
         "linear",
@@ -6656,8 +6656,8 @@
       "status": "educational-example",
       "origin": "existing-coverage-catalog",
       "reading": {
-        "ja": "/numerical-methods-atlas/ja/read/sparse-nonlinear/",
-        "en": "/numerical-methods-atlas/en/read/sparse-nonlinear/"
+        "ja": "/numerical-methods-atlas/ja/read/linear-algebra-steps/#jacobi-preconditioner",
+        "en": "/numerical-methods-atlas/en/read/linear-algebra-steps/#jacobi-preconditioner"
       },
       "code_modules": [
         "krylov"
@@ -6715,8 +6715,8 @@
       "status": "educational-example",
       "origin": "existing-coverage-catalog",
       "reading": {
-        "ja": "/numerical-methods-atlas/ja/read/sparse-nonlinear/",
-        "en": "/numerical-methods-atlas/en/read/sparse-nonlinear/"
+        "ja": "/numerical-methods-atlas/ja/read/linear-algebra-steps/#ilu0",
+        "en": "/numerical-methods-atlas/en/read/linear-algebra-steps/#ilu0"
       },
       "code_modules": [
         "krylov"
@@ -6774,8 +6774,8 @@
       "status": "educational-example",
       "origin": "existing-coverage-catalog",
       "reading": {
-        "ja": "/numerical-methods-atlas/ja/read/sparse-nonlinear/",
-        "en": "/numerical-methods-atlas/en/read/sparse-nonlinear/"
+        "ja": "/numerical-methods-atlas/ja/read/nonlinear-equation-steps/#newton",
+        "en": "/numerical-methods-atlas/en/read/nonlinear-equation-steps/#newton"
       },
       "code_modules": [
         "krylov"
@@ -7144,8 +7144,8 @@
       "status": "educational-example",
       "origin": "existing-coverage-catalog",
       "reading": {
-        "ja": "/numerical-methods-atlas/ja/read/sparse-nonlinear/",
-        "en": "/numerical-methods-atlas/en/read/sparse-nonlinear/"
+        "ja": "/numerical-methods-atlas/ja/read/nonlinear-equation-steps/#newton-krylov",
+        "en": "/numerical-methods-atlas/en/read/nonlinear-equation-steps/#newton-krylov"
       },
       "code_modules": [
         "krylov"
@@ -7202,8 +7202,8 @@
       "status": "educational-example",
       "origin": "existing-coverage-catalog",
       "reading": {
-        "ja": "/numerical-methods-atlas/ja/read/advanced/",
-        "en": "/numerical-methods-atlas/en/read/advanced/"
+        "ja": "/numerical-methods-atlas/ja/read/advanced/#dual-time-stepping",
+        "en": "/numerical-methods-atlas/en/read/advanced/#dual-time-stepping"
       },
       "code_modules": [
         "advection",
@@ -7283,8 +7283,8 @@
       "status": "educational-example",
       "origin": "existing-coverage-catalog",
       "reading": {
-        "ja": "/numerical-methods-atlas/ja/read/advanced/",
-        "en": "/numerical-methods-atlas/en/read/advanced/"
+        "ja": "/numerical-methods-atlas/ja/read/spatial-assembly-steps/#residual-distribution",
+        "en": "/numerical-methods-atlas/en/read/spatial-assembly-steps/#residual-distribution"
       },
       "code_modules": [
         "advection",
@@ -7364,8 +7364,8 @@
       "status": "educational-example",
       "origin": "existing-coverage-catalog",
       "reading": {
-        "ja": "/numerical-methods-atlas/ja/read/low-mach-preconditioning/",
-        "en": "/numerical-methods-atlas/en/read/low-mach-preconditioning/"
+        "ja": "/numerical-methods-atlas/ja/read/low-mach-preconditioning/#weiss-smith-example",
+        "en": "/numerical-methods-atlas/en/read/low-mach-preconditioning/#weiss-smith-example"
       },
       "code_modules": [],
       "test_files": [],
@@ -7464,8 +7464,8 @@
       "status": "educational-example",
       "origin": "existing-coverage-catalog",
       "reading": {
-        "ja": "/numerical-methods-atlas/ja/read/mhd/",
-        "en": "/numerical-methods-atlas/en/read/mhd/"
+        "ja": "/numerical-methods-atlas/ja/read/coupled-field-steps/#ct",
+        "en": "/numerical-methods-atlas/en/read/coupled-field-steps/#ct"
       },
       "code_modules": [
         "mhd",
@@ -7585,8 +7585,8 @@
       "status": "educational-example",
       "origin": "existing-coverage-catalog",
       "reading": {
-        "ja": "/numerical-methods-atlas/ja/read/mhd/",
-        "en": "/numerical-methods-atlas/en/read/mhd/"
+        "ja": "/numerical-methods-atlas/ja/read/coupled-field-steps/#glm",
+        "en": "/numerical-methods-atlas/en/read/coupled-field-steps/#glm"
       },
       "code_modules": [
         "mhd",
@@ -7700,8 +7700,8 @@
       "status": "educational-example",
       "origin": "existing-coverage-catalog",
       "reading": {
-        "ja": "/numerical-methods-atlas/ja/read/incompressible/",
-        "en": "/numerical-methods-atlas/en/read/incompressible/"
+        "ja": "/numerical-methods-atlas/ja/read/incompressible/#1968-the-projection-branch",
+        "en": "/numerical-methods-atlas/en/read/incompressible/#1968-the-projection-branch"
       },
       "code_modules": [
         "incompressible"
@@ -7754,8 +7754,8 @@
       "status": "educational-example",
       "origin": "existing-coverage-catalog",
       "reading": {
-        "ja": "/numerical-methods-atlas/ja/read/lattice-boltzmann/",
-        "en": "/numerical-methods-atlas/en/read/lattice-boltzmann/"
+        "ja": "/numerical-methods-atlas/ja/read/lattice-boltzmann/#1954-1992-2002",
+        "en": "/numerical-methods-atlas/en/read/lattice-boltzmann/#1954-1992-2002"
       },
       "code_modules": [
         "lattice_boltzmann"
@@ -7939,8 +7939,8 @@
       "status": "educational-example",
       "origin": "existing-coverage-catalog",
       "reading": {
-        "ja": "/numerical-methods-atlas/ja/read/lattice-boltzmann/",
-        "en": "/numerical-methods-atlas/en/read/lattice-boltzmann/"
+        "ja": "/numerical-methods-atlas/ja/read/lattice-boltzmann/#1954-1992-2002",
+        "en": "/numerical-methods-atlas/en/read/lattice-boltzmann/#1954-1992-2002"
       },
       "code_modules": [
         "lattice_boltzmann"
@@ -8001,8 +8001,8 @@
       "status": "educational-example",
       "origin": "existing-coverage-catalog",
       "reading": {
-        "ja": "/numerical-methods-atlas/ja/read/lattice-boltzmann/",
-        "en": "/numerical-methods-atlas/en/read/lattice-boltzmann/"
+        "ja": "/numerical-methods-atlas/ja/read/coupled-field-steps/#bounce-back",
+        "en": "/numerical-methods-atlas/en/read/coupled-field-steps/#bounce-back"
       },
       "code_modules": [
         "lattice_boltzmann"
@@ -8066,8 +8066,8 @@
       "status": "educational-example",
       "origin": "existing-coverage-catalog",
       "reading": {
-        "ja": "/numerical-methods-atlas/ja/read/hyperbolic-diffusion/",
-        "en": "/numerical-methods-atlas/en/read/hyperbolic-diffusion/"
+        "ja": "/numerical-methods-atlas/ja/read/hyperbolic-diffusion/#evolve-the-solution-and-its-gradient",
+        "en": "/numerical-methods-atlas/en/read/hyperbolic-diffusion/#evolve-the-solution-and-its-gradient"
       },
       "code_modules": [
         "hyperbolic_diffusion"
@@ -8125,8 +8125,8 @@
       "status": "educational-example",
       "origin": "existing-coverage-catalog",
       "reading": {
-        "ja": "/numerical-methods-atlas/ja/read/particles-sph/",
-        "en": "/numerical-methods-atlas/en/read/particles-sph/"
+        "ja": "/numerical-methods-atlas/ja/read/particles-sph/#from-an-integral-to-particles",
+        "en": "/numerical-methods-atlas/en/read/particles-sph/#from-an-integral-to-particles"
       },
       "code_modules": [
         "geometry"
@@ -8221,8 +8221,8 @@
       "status": "educational-example",
       "origin": "existing-coverage-catalog",
       "reading": {
-        "ja": "/numerical-methods-atlas/ja/read/ale/",
-        "en": "/numerical-methods-atlas/en/read/ale/"
+        "ja": "/numerical-methods-atlas/ja/read/ale/#the-flux-is-relative-to-the-moving-face",
+        "en": "/numerical-methods-atlas/en/read/ale/#the-flux-is-relative-to-the-moving-face"
       },
       "code_modules": [
         "geometry"
@@ -8316,8 +8316,8 @@
       "status": "educational-example",
       "origin": "existing-coverage-catalog",
       "reading": {
-        "ja": "/numerical-methods-atlas/ja/read/gsph/",
-        "en": "/numerical-methods-atlas/en/read/gsph/"
+        "ja": "/numerical-methods-atlas/ja/read/coupled-field-steps/#gsph",
+        "en": "/numerical-methods-atlas/en/read/coupled-field-steps/#gsph"
       },
       "code_modules": [],
       "test_files": [],
@@ -8425,8 +8425,8 @@
       "status": "educational-example",
       "origin": "existing-coverage-catalog",
       "reading": {
-        "ja": "/numerical-methods-atlas/ja/read/particle-gravity/",
-        "en": "/numerical-methods-atlas/en/read/particle-gravity/"
+        "ja": "/numerical-methods-atlas/ja/read/particle-field-steps/#cic",
+        "en": "/numerical-methods-atlas/en/read/particle-field-steps/#cic"
       },
       "code_modules": [
         "particle_gravity"
@@ -8557,8 +8557,8 @@
       "status": "educational-example",
       "origin": "existing-coverage-catalog",
       "reading": {
-        "ja": "/numerical-methods-atlas/ja/read/particle-gravity/",
-        "en": "/numerical-methods-atlas/en/read/particle-gravity/"
+        "ja": "/numerical-methods-atlas/ja/read/particle-field-steps/#pm",
+        "en": "/numerical-methods-atlas/en/read/particle-field-steps/#pm"
       },
       "code_modules": [
         "particle_gravity"
@@ -8725,8 +8725,8 @@
       "status": "educational-example",
       "origin": "existing-coverage-catalog",
       "reading": {
-        "ja": "/numerical-methods-atlas/ja/read/particle-gravity/",
-        "en": "/numerical-methods-atlas/en/read/particle-gravity/"
+        "ja": "/numerical-methods-atlas/ja/read/particle-field-steps/#barnes-hut",
+        "en": "/numerical-methods-atlas/en/read/particle-field-steps/#barnes-hut"
       },
       "code_modules": [
         "particle_gravity"
@@ -8954,8 +8954,8 @@
       "status": "educational-example",
       "origin": "existing-coverage-catalog",
       "reading": {
-        "ja": "/numerical-methods-atlas/ja/read/particle-gravity/",
-        "en": "/numerical-methods-atlas/en/read/particle-gravity/"
+        "ja": "/numerical-methods-atlas/ja/read/particle-field-steps/#multipole",
+        "en": "/numerical-methods-atlas/en/read/particle-field-steps/#multipole"
       },
       "code_modules": [
         "particle_gravity"
@@ -9007,8 +9007,8 @@
       "status": "educational-example",
       "origin": "existing-coverage-catalog",
       "reading": {
-        "ja": "/numerical-methods-atlas/ja/read/gravity-boundaries/",
-        "en": "/numerical-methods-atlas/en/read/gravity-boundaries/"
+        "ja": "/numerical-methods-atlas/ja/read/gravity-boundaries/#isolated-gravity-linear-convolution-on-a-doubled-grid",
+        "en": "/numerical-methods-atlas/en/read/gravity-boundaries/#isolated-gravity-linear-convolution-on-a-doubled-grid"
       },
       "code_modules": [
         "gravity_boundaries"
@@ -9071,8 +9071,8 @@
       "status": "educational-example",
       "origin": "existing-coverage-catalog",
       "reading": {
-        "ja": "/numerical-methods-atlas/ja/read/gravity-boundaries/",
-        "en": "/numerical-methods-atlas/en/read/gravity-boundaries/"
+        "ja": "/numerical-methods-atlas/ja/read/gravity-boundaries/#horizontal-fourier-transform-of-a-slab",
+        "en": "/numerical-methods-atlas/en/read/gravity-boundaries/#horizontal-fourier-transform-of-a-slab"
       },
       "code_modules": [
         "gravity_boundaries"
@@ -9135,8 +9135,8 @@
       "status": "reading-only",
       "origin": "existing-coverage-catalog",
       "reading": {
-        "ja": "/numerical-methods-atlas/ja/read/particle-gravity/",
-        "en": "/numerical-methods-atlas/en/read/particle-gravity/"
+        "ja": "/numerical-methods-atlas/ja/read/particle-field-steps/#p3m",
+        "en": "/numerical-methods-atlas/en/read/particle-field-steps/#p3m"
       },
       "code_modules": [],
       "test_files": [],
@@ -9194,8 +9194,8 @@
       "status": "reading-only",
       "origin": "existing-coverage-catalog",
       "reading": {
-        "ja": "/numerical-methods-atlas/ja/read/particle-gravity/",
-        "en": "/numerical-methods-atlas/en/read/particle-gravity/"
+        "ja": "/numerical-methods-atlas/ja/read/particle-field-steps/#treepm",
+        "en": "/numerical-methods-atlas/en/read/particle-field-steps/#treepm"
       },
       "code_modules": [],
       "test_files": [],
@@ -9243,8 +9243,8 @@
       "status": "educational-example",
       "origin": "existing-coverage-catalog",
       "reading": {
-        "ja": "/numerical-methods-atlas/ja/read/particle-gravity/",
-        "en": "/numerical-methods-atlas/en/read/particle-gravity/"
+        "ja": "/numerical-methods-atlas/ja/read/particle-field-steps/#fmm",
+        "en": "/numerical-methods-atlas/en/read/particle-field-steps/#fmm"
       },
       "code_modules": [],
       "test_files": [],
@@ -9423,8 +9423,8 @@
       "status": "educational-example",
       "origin": "existing-coverage-catalog",
       "reading": {
-        "ja": "/numerical-methods-atlas/ja/read/basis-functions/",
-        "en": "/numerical-methods-atlas/en/read/basis-functions/"
+        "ja": "/numerical-methods-atlas/ja/read/basis-functions/#legendre-modes-and-orthonormal-modes",
+        "en": "/numerical-methods-atlas/en/read/basis-functions/#legendre-modes-and-orthonormal-modes"
       },
       "code_modules": [
         "basis"
@@ -9591,8 +9591,8 @@
       "status": "educational-example",
       "origin": "existing-coverage-catalog",
       "reading": {
-        "ja": "/numerical-methods-atlas/ja/read/basis-functions/",
-        "en": "/numerical-methods-atlas/en/read/basis-functions/"
+        "ja": "/numerical-methods-atlas/ja/read/basis-functions/#nodal-lagrange-functions-represent-the-same-space",
+        "en": "/numerical-methods-atlas/en/read/basis-functions/#nodal-lagrange-functions-represent-the-same-space"
       },
       "code_modules": [
         "basis"
@@ -9874,8 +9874,8 @@
       "status": "educational-example",
       "origin": "existing-coverage-catalog",
       "reading": {
-        "ja": "/numerical-methods-atlas/ja/read/shock-expansion/",
-        "en": "/numerical-methods-atlas/en/read/shock-expansion/"
+        "ja": "/numerical-methods-atlas/ja/read/reconstruction-flux-steps/#ppm",
+        "en": "/numerical-methods-atlas/en/read/reconstruction-flux-steps/#ppm"
       },
       "code_modules": [
         "ppm_traced",
@@ -9950,8 +9950,8 @@
       "status": "educational-example",
       "origin": "existing-coverage-catalog",
       "reading": {
-        "ja": "/numerical-methods-atlas/ja/read/reconstruction/",
-        "en": "/numerical-methods-atlas/en/read/reconstruction/"
+        "ja": "/numerical-methods-atlas/ja/read/reconstruction-flux-steps/#characteristic-reconstruction",
+        "en": "/numerical-methods-atlas/en/read/reconstruction-flux-steps/#characteristic-reconstruction"
       },
       "code_modules": [
         "reconstruction"
@@ -10242,8 +10242,8 @@
       "status": "educational-example",
       "origin": "existing-coverage-catalog",
       "reading": {
-        "ja": "/numerical-methods-atlas/ja/read/shock-expansion/",
-        "en": "/numerical-methods-atlas/en/read/shock-expansion/"
+        "ja": "/numerical-methods-atlas/ja/read/reconstruction-flux-steps/#ausm",
+        "en": "/numerical-methods-atlas/en/read/reconstruction-flux-steps/#ausm"
       },
       "code_modules": [
         "ppm_traced",
@@ -10318,8 +10318,8 @@
       "status": "educational-example",
       "origin": "development-candidate",
       "reading": {
-        "ja": "/numerical-methods-atlas/ja/read/ewald/",
-        "en": "/numerical-methods-atlas/en/read/ewald/"
+        "ja": "/numerical-methods-atlas/ja/read/ewald/#model",
+        "en": "/numerical-methods-atlas/en/read/ewald/#model"
       },
       "code_modules": [],
       "test_files": [],
@@ -10557,8 +10557,8 @@
       "status": "educational-example",
       "origin": "development-candidate",
       "reading": {
-        "ja": "/numerical-methods-atlas/ja/read/pme/",
-        "en": "/numerical-methods-atlas/en/read/pme/"
+        "ja": "/numerical-methods-atlas/ja/read/particle-field-steps/#pme",
+        "en": "/numerical-methods-atlas/en/read/particle-field-steps/#pme"
       },
       "code_modules": [],
       "test_files": [],
@@ -10766,8 +10766,8 @@
       "status": "educational-example",
       "origin": "development-candidate",
       "reading": {
-        "ja": "/numerical-methods-atlas/ja/read/spme/",
-        "en": "/numerical-methods-atlas/en/read/spme/"
+        "ja": "/numerical-methods-atlas/ja/read/particle-field-steps/#spme",
+        "en": "/numerical-methods-atlas/en/read/particle-field-steps/#spme"
       },
       "code_modules": [],
       "test_files": [],
@@ -10975,8 +10975,8 @@
       "status": "educational-example",
       "origin": "development-candidate",
       "reading": {
-        "ja": "/numerical-methods-atlas/ja/read/slab-ewald/",
-        "en": "/numerical-methods-atlas/en/read/slab-ewald/"
+        "ja": "/numerical-methods-atlas/ja/read/slab-ewald/#model",
+        "en": "/numerical-methods-atlas/en/read/slab-ewald/#model"
       },
       "code_modules": [],
       "test_files": [],
@@ -11437,8 +11437,8 @@
       "status": "educational-example",
       "origin": "curated-quantum-reading",
       "reading": {
-        "ja": "/numerical-methods-atlas/ja/read/quantum-chemistry/#hartree-fock",
-        "en": "/numerical-methods-atlas/en/read/quantum-chemistry/#hartree-fock"
+        "ja": "/numerical-methods-atlas/ja/read/electronic-structure-steps/#hartree-fock",
+        "en": "/numerical-methods-atlas/en/read/electronic-structure-steps/#hartree-fock"
       },
       "code_modules": [],
       "test_files": [],
@@ -12321,8 +12321,8 @@
       "status": "reading-only",
       "origin": "curated-quantum-reading",
       "reading": {
-        "ja": "/numerical-methods-atlas/ja/read/quantum-chemistry/#diis",
-        "en": "/numerical-methods-atlas/en/read/quantum-chemistry/#diis"
+        "ja": "/numerical-methods-atlas/ja/read/electronic-structure-steps/#diis",
+        "en": "/numerical-methods-atlas/en/read/electronic-structure-steps/#diis"
       },
       "code_modules": [],
       "test_files": [],
@@ -12865,8 +12865,8 @@
       "status": "educational-example",
       "origin": "curated-quantum-reading",
       "reading": {
-        "ja": "/numerical-methods-atlas/ja/read/quantum-chemistry/#pseudopotentials",
-        "en": "/numerical-methods-atlas/en/read/quantum-chemistry/#pseudopotentials"
+        "ja": "/numerical-methods-atlas/ja/read/electronic-structure-steps/#pseudopotentials",
+        "en": "/numerical-methods-atlas/en/read/electronic-structure-steps/#pseudopotentials"
       },
       "code_modules": [],
       "test_files": [],
@@ -13000,8 +13000,8 @@
       "status": "educational-example",
       "origin": "curated-quantum-reading",
       "reading": {
-        "ja": "/numerical-methods-atlas/ja/read/quantum-chemistry/#k-point",
-        "en": "/numerical-methods-atlas/en/read/quantum-chemistry/#k-point"
+        "ja": "/numerical-methods-atlas/ja/read/periodic-dft/#kpoint-quadrature",
+        "en": "/numerical-methods-atlas/en/read/periodic-dft/#kpoint-quadrature"
       },
       "code_modules": [],
       "test_files": [],
@@ -13409,8 +13409,8 @@
       "status": "reading-only",
       "origin": "curated-quantum-reading",
       "reading": {
-        "ja": "/numerical-methods-atlas/ja/read/quantum-chemistry/#coupled-cluster",
-        "en": "/numerical-methods-atlas/en/read/quantum-chemistry/#coupled-cluster"
+        "ja": "/numerical-methods-atlas/ja/read/electronic-structure-steps/#coupled-cluster",
+        "en": "/numerical-methods-atlas/en/read/electronic-structure-steps/#coupled-cluster"
       },
       "code_modules": [],
       "test_files": [],
@@ -13477,8 +13477,8 @@
       "status": "reading-only",
       "origin": "curated-quantum-reading",
       "reading": {
-        "ja": "/numerical-methods-atlas/ja/read/quantum-chemistry/#multireference",
-        "en": "/numerical-methods-atlas/en/read/quantum-chemistry/#multireference"
+        "ja": "/numerical-methods-atlas/ja/read/electronic-structure-steps/#multireference",
+        "en": "/numerical-methods-atlas/en/read/electronic-structure-steps/#multireference"
       },
       "code_modules": [],
       "test_files": [],
@@ -13546,8 +13546,8 @@
       "status": "reading-only",
       "origin": "curated-quantum-reading",
       "reading": {
-        "ja": "/numerical-methods-atlas/ja/read/quantum-chemistry/#tddft",
-        "en": "/numerical-methods-atlas/en/read/quantum-chemistry/#tddft"
+        "ja": "/numerical-methods-atlas/ja/read/electronic-structure-steps/#tddft",
+        "en": "/numerical-methods-atlas/en/read/electronic-structure-steps/#tddft"
       },
       "code_modules": [],
       "test_files": [],
@@ -13613,8 +13613,8 @@
       "status": "reading-only",
       "origin": "curated-quantum-reading",
       "reading": {
-        "ja": "/numerical-methods-atlas/ja/read/quantum-chemistry/#quantum-monte-carlo",
-        "en": "/numerical-methods-atlas/en/read/quantum-chemistry/#quantum-monte-carlo"
+        "ja": "/numerical-methods-atlas/ja/read/electronic-structure-steps/#quantum-monte-carlo",
+        "en": "/numerical-methods-atlas/en/read/electronic-structure-steps/#quantum-monte-carlo"
       },
       "code_modules": [],
       "test_files": [],
@@ -13680,8 +13680,8 @@
       "status": "reading-only",
       "origin": "curated-quantum-reading",
       "reading": {
-        "ja": "/numerical-methods-atlas/ja/read/quantum-chemistry/#dmrg",
-        "en": "/numerical-methods-atlas/en/read/quantum-chemistry/#dmrg"
+        "ja": "/numerical-methods-atlas/ja/read/electronic-structure-steps/#dmrg",
+        "en": "/numerical-methods-atlas/en/read/electronic-structure-steps/#dmrg"
       },
       "code_modules": [],
       "test_files": [],
@@ -13754,8 +13754,8 @@
       "status": "educational-example",
       "origin": "development-candidate",
       "reading": {
-        "ja": "/numerical-methods-atlas/ja/read/fdtd/",
-        "en": "/numerical-methods-atlas/en/read/fdtd/"
+        "ja": "/numerical-methods-atlas/ja/read/fdtd/#algorithm",
+        "en": "/numerical-methods-atlas/en/read/fdtd/#algorithm"
       },
       "code_modules": [],
       "test_files": [],
@@ -13941,8 +13941,8 @@
       "status": "educational-example",
       "origin": "development-candidate",
       "reading": {
-        "ja": "/numerical-methods-atlas/ja/read/pic/",
-        "en": "/numerical-methods-atlas/en/read/pic/"
+        "ja": "/numerical-methods-atlas/ja/read/coupled-field-steps/#pic",
+        "en": "/numerical-methods-atlas/en/read/coupled-field-steps/#pic"
       },
       "code_modules": [],
       "test_files": [],
@@ -14084,8 +14084,8 @@
       "status": "educational-example",
       "origin": "development-candidate",
       "reading": {
-        "ja": "/numerical-methods-atlas/ja/read/amg/",
-        "en": "/numerical-methods-atlas/en/read/amg/"
+        "ja": "/numerical-methods-atlas/ja/read/linear-algebra-steps/#amg",
+        "en": "/numerical-methods-atlas/en/read/linear-algebra-steps/#amg"
       },
       "code_modules": [],
       "test_files": [],
@@ -14196,8 +14196,8 @@
       "status": "educational-example",
       "origin": "development-candidate",
       "reading": {
-        "ja": "/numerical-methods-atlas/ja/read/qr-svd/",
-        "en": "/numerical-methods-atlas/en/read/qr-svd/"
+        "ja": "/numerical-methods-atlas/ja/read/linear-algebra-steps/#qr-svd",
+        "en": "/numerical-methods-atlas/en/read/linear-algebra-steps/#qr-svd"
       },
       "code_modules": [],
       "test_files": [],
@@ -14276,8 +14276,8 @@
       "status": "educational-example",
       "origin": "development-candidate",
       "reading": {
-        "ja": "/numerical-methods-atlas/ja/read/eigensolvers/",
-        "en": "/numerical-methods-atlas/en/read/eigensolvers/"
+        "ja": "/numerical-methods-atlas/ja/read/linear-algebra-steps/#eigensolvers",
+        "en": "/numerical-methods-atlas/en/read/linear-algebra-steps/#eigensolvers"
       },
       "code_modules": [],
       "test_files": [],
@@ -14392,8 +14392,8 @@
       "status": "educational-example",
       "origin": "development-candidate",
       "reading": {
-        "ja": "/numerical-methods-atlas/ja/read/splines/",
-        "en": "/numerical-methods-atlas/en/read/splines/"
+        "ja": "/numerical-methods-atlas/ja/read/approximation-quadrature-steps/#splines",
+        "en": "/numerical-methods-atlas/en/read/approximation-quadrature-steps/#splines"
       },
       "code_modules": [],
       "test_files": [],
@@ -14520,8 +14520,8 @@
       "status": "educational-example",
       "origin": "development-candidate",
       "reading": {
-        "ja": "/numerical-methods-atlas/ja/read/quadrature/",
-        "en": "/numerical-methods-atlas/en/read/quadrature/"
+        "ja": "/numerical-methods-atlas/ja/read/approximation-quadrature-steps/#quadrature",
+        "en": "/numerical-methods-atlas/en/read/approximation-quadrature-steps/#quadrature"
       },
       "code_modules": [],
       "test_files": [],
@@ -14664,8 +14664,8 @@
       "status": "educational-example",
       "origin": "development-candidate",
       "reading": {
-        "ja": "/numerical-methods-atlas/ja/read/chebyshev/",
-        "en": "/numerical-methods-atlas/en/read/chebyshev/"
+        "ja": "/numerical-methods-atlas/ja/read/approximation-quadrature-steps/#chebyshev",
+        "en": "/numerical-methods-atlas/en/read/approximation-quadrature-steps/#chebyshev"
       },
       "code_modules": [],
       "test_files": [],
@@ -14803,8 +14803,8 @@
       "status": "educational-example",
       "origin": "development-candidate",
       "reading": {
-        "ja": "/numerical-methods-atlas/ja/read/wavelets/",
-        "en": "/numerical-methods-atlas/en/read/wavelets/"
+        "ja": "/numerical-methods-atlas/ja/read/approximation-quadrature-steps/#wavelets",
+        "en": "/numerical-methods-atlas/en/read/approximation-quadrature-steps/#wavelets"
       },
       "code_modules": [],
       "test_files": [],
@@ -14931,8 +14931,8 @@
       "status": "educational-example",
       "origin": "development-candidate",
       "reading": {
-        "ja": "/numerical-methods-atlas/ja/read/bratu-multi-inverse/",
-        "en": "/numerical-methods-atlas/en/read/bratu-multi-inverse/"
+        "ja": "/numerical-methods-atlas/ja/read/nonlinear-equation-steps/#optimization",
+        "en": "/numerical-methods-atlas/en/read/nonlinear-equation-steps/#optimization"
       },
       "code_modules": [],
       "test_files": [],
@@ -15082,8 +15082,8 @@
       "status": "educational-example",
       "origin": "scoped-fixed-input-implementation",
       "reading": {
-        "ja": "/numerical-methods-atlas/ja/read/monte-carlo/",
-        "en": "/numerical-methods-atlas/en/read/monte-carlo/"
+        "ja": "/numerical-methods-atlas/ja/read/monte-carlo/#model",
+        "en": "/numerical-methods-atlas/en/read/monte-carlo/#model"
       },
       "code_modules": [],
       "test_files": [],
@@ -15177,8 +15177,8 @@
       "status": "educational-example",
       "origin": "development-candidate",
       "reading": {
-        "ja": "/numerical-methods-atlas/ja/read/mcmc/",
-        "en": "/numerical-methods-atlas/en/read/mcmc/"
+        "ja": "/numerical-methods-atlas/ja/read/mcmc/#model",
+        "en": "/numerical-methods-atlas/en/read/mcmc/#model"
       },
       "code_modules": [],
       "test_files": [],
@@ -15288,8 +15288,8 @@
       "status": "educational-example",
       "origin": "scoped-fixed-input-implementation",
       "reading": {
-        "ja": "/numerical-methods-atlas/ja/read/sde/",
-        "en": "/numerical-methods-atlas/en/read/sde/"
+        "ja": "/numerical-methods-atlas/ja/read/sde/#model",
+        "en": "/numerical-methods-atlas/en/read/sde/#model"
       },
       "code_modules": [],
       "test_files": [],
@@ -15400,8 +15400,8 @@
       "status": "educational-example",
       "origin": "development-candidate",
       "reading": {
-        "ja": "/numerical-methods-atlas/ja/read/adjoint/",
-        "en": "/numerical-methods-atlas/en/read/adjoint/"
+        "ja": "/numerical-methods-atlas/ja/read/adjoint/#discrete-adjoint",
+        "en": "/numerical-methods-atlas/en/read/adjoint/#discrete-adjoint"
       },
       "code_modules": [],
       "test_files": [],
@@ -15538,8 +15538,8 @@
       "status": "educational-example",
       "origin": "development-candidate",
       "reading": {
-        "ja": "/numerical-methods-atlas/ja/read/radiation-transport/",
-        "en": "/numerical-methods-atlas/en/read/radiation-transport/"
+        "ja": "/numerical-methods-atlas/ja/read/coupled-field-steps/#radiation-transport",
+        "en": "/numerical-methods-atlas/en/read/coupled-field-steps/#radiation-transport"
       },
       "code_modules": [],
       "test_files": [],
@@ -15717,8 +15717,8 @@
       "status": "educational-example",
       "origin": "development-candidate",
       "reading": {
-        "ja": "/numerical-methods-atlas/ja/read/dsmc/",
-        "en": "/numerical-methods-atlas/en/read/dsmc/"
+        "ja": "/numerical-methods-atlas/ja/read/coupled-field-steps/#dsmc",
+        "en": "/numerical-methods-atlas/en/read/coupled-field-steps/#dsmc"
       },
       "code_modules": [],
       "test_files": [],
@@ -15859,8 +15859,8 @@
       "status": "educational-example",
       "origin": "development-candidate",
       "reading": {
-        "ja": "/numerical-methods-atlas/ja/read/dae/",
-        "en": "/numerical-methods-atlas/en/read/dae/"
+        "ja": "/numerical-methods-atlas/ja/read/constrained-time-steps/#dae",
+        "en": "/numerical-methods-atlas/en/read/constrained-time-steps/#dae"
       },
       "code_modules": [],
       "test_files": [],
@@ -16015,8 +16015,8 @@
       "status": "educational-example",
       "origin": "development-candidate",
       "reading": {
-        "ja": "/numerical-methods-atlas/ja/read/automatic-differentiation/",
-        "en": "/numerical-methods-atlas/en/read/automatic-differentiation/"
+        "ja": "/numerical-methods-atlas/ja/read/automatic-differentiation/#forward-mode",
+        "en": "/numerical-methods-atlas/en/read/automatic-differentiation/#forward-mode"
       },
       "code_modules": [],
       "test_files": [],
@@ -16158,8 +16158,8 @@
       "status": "educational-example",
       "origin": "development-candidate",
       "reading": {
-        "ja": "/numerical-methods-atlas/ja/read/pinn-operators/",
-        "en": "/numerical-methods-atlas/en/read/pinn-operators/"
+        "ja": "/numerical-methods-atlas/ja/read/probability-learning-steps/#pinn-operators",
+        "en": "/numerical-methods-atlas/en/read/probability-learning-steps/#pinn-operators"
       },
       "code_modules": [],
       "test_files": [],
@@ -16318,8 +16318,8 @@
       "status": "educational-example",
       "origin": "development-candidate",
       "reading": {
-        "ja": "/numerical-methods-atlas/ja/read/thermostats/",
-        "en": "/numerical-methods-atlas/en/read/thermostats/"
+        "ja": "/numerical-methods-atlas/ja/read/thermostat-equations/#velocity-rescaling",
+        "en": "/numerical-methods-atlas/en/read/thermostat-equations/#velocity-rescaling"
       },
       "code_modules": [],
       "test_files": [],
@@ -16416,8 +16416,8 @@
       "status": "educational-example",
       "origin": "development-candidate",
       "reading": {
-        "ja": "/numerical-methods-atlas/ja/read/thermostats/",
-        "en": "/numerical-methods-atlas/en/read/thermostats/"
+        "ja": "/numerical-methods-atlas/ja/read/thermostat-equations/#berendsen-thermostat",
+        "en": "/numerical-methods-atlas/en/read/thermostat-equations/#berendsen-thermostat"
       },
       "code_modules": [],
       "test_files": [],
@@ -16519,8 +16519,8 @@
       "status": "planned",
       "origin": "development-candidate",
       "reading": {
-        "ja": "/numerical-methods-atlas/ja/read/thermostats/",
-        "en": "/numerical-methods-atlas/en/read/thermostats/"
+        "ja": "/numerical-methods-atlas/ja/read/thermostat-equations/#andersen-thermostat",
+        "en": "/numerical-methods-atlas/en/read/thermostat-equations/#andersen-thermostat"
       },
       "code_modules": [],
       "test_files": [],
@@ -16582,8 +16582,8 @@
       "status": "educational-example",
       "origin": "development-candidate",
       "reading": {
-        "ja": "/numerical-methods-atlas/ja/read/thermostats/",
-        "en": "/numerical-methods-atlas/en/read/thermostats/"
+        "ja": "/numerical-methods-atlas/ja/read/thermostat-equations/#langevin-thermostat",
+        "en": "/numerical-methods-atlas/en/read/thermostat-equations/#langevin-thermostat"
       },
       "code_modules": [],
       "test_files": [],
@@ -16722,8 +16722,8 @@
       "status": "planned",
       "origin": "development-candidate",
       "reading": {
-        "ja": "/numerical-methods-atlas/ja/read/thermostats/",
-        "en": "/numerical-methods-atlas/en/read/thermostats/"
+        "ja": "/numerical-methods-atlas/ja/read/thermostat-equations/#nose-thermostat",
+        "en": "/numerical-methods-atlas/en/read/thermostat-equations/#nose-thermostat"
       },
       "code_modules": [],
       "test_files": [],
@@ -16781,8 +16781,8 @@
       "status": "educational-example",
       "origin": "development-candidate",
       "reading": {
-        "ja": "/numerical-methods-atlas/ja/read/thermostats/",
-        "en": "/numerical-methods-atlas/en/read/thermostats/"
+        "ja": "/numerical-methods-atlas/ja/read/thermostat-equations/#nose-hoover",
+        "en": "/numerical-methods-atlas/en/read/thermostat-equations/#nose-hoover"
       },
       "code_modules": [],
       "test_files": [],
@@ -16885,8 +16885,8 @@
       "status": "educational-example",
       "origin": "development-candidate",
       "reading": {
-        "ja": "/numerical-methods-atlas/ja/read/thermostats/",
-        "en": "/numerical-methods-atlas/en/read/thermostats/"
+        "ja": "/numerical-methods-atlas/ja/read/thermostat-equations/#nose-hoover-chains",
+        "en": "/numerical-methods-atlas/en/read/thermostat-equations/#nose-hoover-chains"
       },
       "code_modules": [],
       "test_files": [],
@@ -16992,8 +16992,8 @@
       "status": "educational-example",
       "origin": "development-candidate",
       "reading": {
-        "ja": "/numerical-methods-atlas/ja/read/thermostats/",
-        "en": "/numerical-methods-atlas/en/read/thermostats/"
+        "ja": "/numerical-methods-atlas/ja/read/thermostats/#csvr-exact",
+        "en": "/numerical-methods-atlas/en/read/thermostats/#csvr-exact"
       },
       "code_modules": [],
       "test_files": [],
@@ -17098,8 +17098,8 @@
       "status": "planned",
       "origin": "development-candidate",
       "reading": {
-        "ja": "/numerical-methods-atlas/ja/read/thermostats/",
-        "en": "/numerical-methods-atlas/en/read/thermostats/"
+        "ja": "/numerical-methods-atlas/ja/read/thermostat-equations/#gaussian-isokinetic",
+        "en": "/numerical-methods-atlas/en/read/thermostat-equations/#gaussian-isokinetic"
       },
       "code_modules": [],
       "test_files": [],
@@ -17155,8 +17155,8 @@
       "status": "planned",
       "origin": "development-candidate",
       "reading": {
-        "ja": "/numerical-methods-atlas/ja/read/thermostats/",
-        "en": "/numerical-methods-atlas/en/read/thermostats/"
+        "ja": "/numerical-methods-atlas/ja/read/thermostat-equations/#generalized-langevin",
+        "en": "/numerical-methods-atlas/en/read/thermostat-equations/#generalized-langevin"
       },
       "code_modules": [],
       "test_files": [],
@@ -17218,8 +17218,8 @@
       "status": "planned",
       "origin": "development-candidate",
       "reading": {
-        "ja": "/numerical-methods-atlas/ja/read/thermostats/",
-        "en": "/numerical-methods-atlas/en/read/thermostats/"
+        "ja": "/numerical-methods-atlas/ja/read/thermostat-equations/#dpd-thermostat",
+        "en": "/numerical-methods-atlas/en/read/thermostat-equations/#dpd-thermostat"
       },
       "code_modules": [],
       "test_files": [],
@@ -17280,8 +17280,8 @@
       "status": "planned",
       "origin": "development-candidate",
       "reading": {
-        "ja": "/numerical-methods-atlas/ja/read/thermostats/",
-        "en": "/numerical-methods-atlas/en/read/thermostats/"
+        "ja": "/numerical-methods-atlas/ja/read/thermostat-equations/#lowe-andersen",
+        "en": "/numerical-methods-atlas/en/read/thermostat-equations/#lowe-andersen"
       },
       "code_modules": [],
       "test_files": [],
@@ -17327,8 +17327,8 @@
       "status": "educational-example",
       "origin": "curated-quantum-reading",
       "reading": {
-        "ja": "/numerical-methods-atlas/ja/read/periodic-dft/#first-principles-md",
-        "en": "/numerical-methods-atlas/en/read/periodic-dft/#first-principles-md"
+        "ja": "/numerical-methods-atlas/ja/read/quantum-chemistry/#born-oppenheimer-md",
+        "en": "/numerical-methods-atlas/en/read/quantum-chemistry/#born-oppenheimer-md"
       },
       "code_modules": [],
       "test_files": [],
@@ -17442,8 +17442,8 @@
       "status": "educational-example",
       "origin": "curated-quantum-reading",
       "reading": {
-        "ja": "/numerical-methods-atlas/ja/read/periodic-dft/#first-principles-md",
-        "en": "/numerical-methods-atlas/en/read/periodic-dft/#first-principles-md"
+        "ja": "/numerical-methods-atlas/ja/read/electronic-structure-steps/#car-parrinello-md",
+        "en": "/numerical-methods-atlas/en/read/electronic-structure-steps/#car-parrinello-md"
       },
       "code_modules": [],
       "test_files": [],
@@ -17551,8 +17551,8 @@
       "status": "educational-example",
       "origin": "curated-operator-splitting-reading",
       "reading": {
-        "ja": "/numerical-methods-atlas/ja/read/operator-splitting/",
-        "en": "/numerical-methods-atlas/en/read/operator-splitting/"
+        "ja": "/numerical-methods-atlas/ja/read/operator-splitting/#lie-trotter",
+        "en": "/numerical-methods-atlas/en/read/operator-splitting/#lie-trotter"
       },
       "code_modules": [],
       "test_files": [],
@@ -17669,8 +17669,8 @@
       "status": "educational-example",
       "origin": "curated-operator-splitting-reading",
       "reading": {
-        "ja": "/numerical-methods-atlas/ja/read/operator-splitting/",
-        "en": "/numerical-methods-atlas/en/read/operator-splitting/"
+        "ja": "/numerical-methods-atlas/ja/read/operator-splitting/#strang",
+        "en": "/numerical-methods-atlas/en/read/operator-splitting/#strang"
       },
       "code_modules": [],
       "test_files": [],
@@ -17838,8 +17838,8 @@
       "status": "educational-example",
       "origin": "curated-interface-reading",
       "reading": {
-        "ja": "/numerical-methods-atlas/ja/read/level-set/",
-        "en": "/numerical-methods-atlas/en/read/level-set/"
+        "ja": "/numerical-methods-atlas/ja/read/level-set/#advection",
+        "en": "/numerical-methods-atlas/en/read/level-set/#advection"
       },
       "code_modules": [],
       "test_files": [],
@@ -17927,8 +17927,8 @@
       "status": "reading-only",
       "origin": "curated-interface-reading",
       "reading": {
-        "ja": "/numerical-methods-atlas/ja/read/level-set/",
-        "en": "/numerical-methods-atlas/en/read/level-set/"
+        "ja": "/numerical-methods-atlas/ja/read/spatial-assembly-steps/#vof",
+        "en": "/numerical-methods-atlas/en/read/spatial-assembly-steps/#vof"
       },
       "code_modules": [],
       "test_files": [],
@@ -18003,8 +18003,8 @@
       "status": "educational-example",
       "origin": "dedicated-sem-fr-addition",
       "reading": {
-        "ja": "/numerical-methods-atlas/ja/read/spectral-element/",
-        "en": "/numerical-methods-atlas/en/read/spectral-element/"
+        "ja": "/numerical-methods-atlas/ja/read/spectral-element/#gll",
+        "en": "/numerical-methods-atlas/en/read/spectral-element/#gll"
       },
       "code_modules": [],
       "test_files": [],
@@ -18117,8 +18117,8 @@
       "status": "educational-example",
       "origin": "dedicated-sem-fr-addition",
       "reading": {
-        "ja": "/numerical-methods-atlas/ja/read/flux-reconstruction/",
-        "en": "/numerical-methods-atlas/en/read/flux-reconstruction/"
+        "ja": "/numerical-methods-atlas/ja/read/flux-reconstruction/#corrected-flux",
+        "en": "/numerical-methods-atlas/en/read/flux-reconstruction/#corrected-flux"
       },
       "code_modules": [],
       "test_files": [],
@@ -18232,8 +18232,8 @@
       "status": "educational-example",
       "origin": "curated-mapped-q1-vector-bvp",
       "reading": {
-        "ja": "/numerical-methods-atlas/ja/read/validation-mesh-boundary/",
-        "en": "/numerical-methods-atlas/en/read/validation-mesh-boundary/"
+        "ja": "/numerical-methods-atlas/ja/read/spatial-assembly-steps/#q1-fem",
+        "en": "/numerical-methods-atlas/en/read/spatial-assembly-steps/#q1-fem"
       },
       "code_modules": [],
       "test_files": [],
@@ -18351,8 +18351,8 @@
       "status": "educational-example",
       "origin": "development-candidate",
       "reading": {
-        "ja": "/numerical-methods-atlas/ja/read/validation-linear-algebra-spectral/",
-        "en": "/numerical-methods-atlas/en/read/validation-linear-algebra-spectral/"
+        "ja": "/numerical-methods-atlas/ja/read/linear-algebra-steps/#lu-partial-pivoting",
+        "en": "/numerical-methods-atlas/en/read/linear-algebra-steps/#lu-partial-pivoting"
       },
       "code_modules": [],
       "test_files": [],
@@ -18442,8 +18442,8 @@
       "status": "educational-example",
       "origin": "development-candidate",
       "reading": {
-        "ja": "/numerical-methods-atlas/ja/read/validation-linear-algebra-spectral/",
-        "en": "/numerical-methods-atlas/en/read/validation-linear-algebra-spectral/"
+        "ja": "/numerical-methods-atlas/ja/read/linear-algebra-steps/#cholesky",
+        "en": "/numerical-methods-atlas/en/read/linear-algebra-steps/#cholesky"
       },
       "code_modules": [],
       "test_files": [],
@@ -18532,8 +18532,8 @@
       "status": "educational-example",
       "origin": "development-candidate",
       "reading": {
-        "ja": "/numerical-methods-atlas/ja/read/validation-linear-algebra-spectral/",
-        "en": "/numerical-methods-atlas/en/read/validation-linear-algebra-spectral/"
+        "ja": "/numerical-methods-atlas/ja/read/linear-algebra-steps/#minres",
+        "en": "/numerical-methods-atlas/en/read/linear-algebra-steps/#minres"
       },
       "code_modules": [],
       "test_files": [],
@@ -18622,8 +18622,8 @@
       "status": "educational-example",
       "origin": "development-candidate",
       "reading": {
-        "ja": "/numerical-methods-atlas/ja/read/validation-linear-algebra-spectral/",
-        "en": "/numerical-methods-atlas/en/read/validation-linear-algebra-spectral/"
+        "ja": "/numerical-methods-atlas/ja/read/linear-algebra-steps/#lobpcg",
+        "en": "/numerical-methods-atlas/en/read/linear-algebra-steps/#lobpcg"
       },
       "code_modules": [],
       "test_files": [],
@@ -18717,8 +18717,8 @@
       "status": "educational-example",
       "origin": "development-candidate",
       "reading": {
-        "ja": "/numerical-methods-atlas/ja/read/validation-bratu-continuation-jfnk/#bratu-fold-continuation",
-        "en": "/numerical-methods-atlas/en/read/validation-bratu-continuation-jfnk/#bratu-fold-continuation"
+        "ja": "/numerical-methods-atlas/ja/read/nonlinear-equation-steps/#pseudo-arclength-continuation",
+        "en": "/numerical-methods-atlas/en/read/nonlinear-equation-steps/#pseudo-arclength-continuation"
       },
       "code_modules": [],
       "test_files": [],
@@ -18812,8 +18812,8 @@
       "status": "educational-example",
       "origin": "development-candidate",
       "reading": {
-        "ja": "/numerical-methods-atlas/ja/read/validation-bratu-continuation-jfnk/#bratu-matrix-free-jfnk",
-        "en": "/numerical-methods-atlas/en/read/validation-bratu-continuation-jfnk/#bratu-matrix-free-jfnk"
+        "ja": "/numerical-methods-atlas/ja/read/nonlinear-equation-steps/#jacobian-free-newton-krylov",
+        "en": "/numerical-methods-atlas/en/read/nonlinear-equation-steps/#jacobian-free-newton-krylov"
       },
       "code_modules": [],
       "test_files": [],
@@ -18917,8 +18917,8 @@
       "status": "educational-example",
       "origin": "development-candidate",
       "reading": {
-        "ja": "/numerical-methods-atlas/ja/read/validation-globalization-controls/#globalization-difficult-starts",
-        "en": "/numerical-methods-atlas/en/read/validation-globalization-controls/#globalization-difficult-starts"
+        "ja": "/numerical-methods-atlas/ja/read/nonlinear-equation-steps/#dogleg-trust-region",
+        "en": "/numerical-methods-atlas/en/read/nonlinear-equation-steps/#dogleg-trust-region"
       },
       "code_modules": [],
       "test_files": [],
@@ -19028,8 +19028,8 @@
       "status": "educational-example",
       "origin": "development-candidate",
       "reading": {
-        "ja": "/numerical-methods-atlas/ja/read/runge-kutta/",
-        "en": "/numerical-methods-atlas/en/read/runge-kutta/"
+        "ja": "/numerical-methods-atlas/ja/read/stiff-adaptive-steps/#rk45",
+        "en": "/numerical-methods-atlas/en/read/stiff-adaptive-steps/#rk45"
       },
       "code_modules": [],
       "test_files": [],
@@ -19191,8 +19191,8 @@
       "status": "educational-example",
       "origin": "development-candidate",
       "reading": {
-        "ja": "/numerical-methods-atlas/ja/read/steady-runge-kutta/",
-        "en": "/numerical-methods-atlas/en/read/steady-runge-kutta/"
+        "ja": "/numerical-methods-atlas/ja/read/steady-runge-kutta/#jameson-four-stage",
+        "en": "/numerical-methods-atlas/en/read/steady-runge-kutta/#jameson-four-stage"
       },
       "code_modules": [],
       "test_files": [],
@@ -19285,8 +19285,8 @@
       "status": "educational-example",
       "origin": "development-candidate",
       "reading": {
-        "ja": "/numerical-methods-atlas/ja/read/validation-geometric-controls/#shake-rattle-pendulum-algorithm",
-        "en": "/numerical-methods-atlas/en/read/validation-geometric-controls/#shake-rattle-pendulum-algorithm"
+        "ja": "/numerical-methods-atlas/ja/read/constrained-time-steps/#shake",
+        "en": "/numerical-methods-atlas/en/read/constrained-time-steps/#shake"
       },
       "code_modules": [],
       "test_files": [],
@@ -19396,8 +19396,8 @@
       "status": "educational-example",
       "origin": "development-candidate",
       "reading": {
-        "ja": "/numerical-methods-atlas/ja/read/validation-geometric-controls/#shake-rattle-pendulum-algorithm",
-        "en": "/numerical-methods-atlas/en/read/validation-geometric-controls/#shake-rattle-pendulum-algorithm"
+        "ja": "/numerical-methods-atlas/ja/read/constrained-time-steps/#rattle",
+        "en": "/numerical-methods-atlas/en/read/constrained-time-steps/#rattle"
       },
       "code_modules": [],
       "test_files": [],
@@ -19507,8 +19507,8 @@
       "status": "educational-example",
       "origin": "development-candidate",
       "reading": {
-        "ja": "/numerical-methods-atlas/ja/read/quadrature/",
-        "en": "/numerical-methods-atlas/en/read/quadrature/"
+        "ja": "/numerical-methods-atlas/ja/read/approximation-quadrature-steps/#gauss-kronrod",
+        "en": "/numerical-methods-atlas/en/read/approximation-quadrature-steps/#gauss-kronrod"
       },
       "code_modules": [],
       "test_files": [],
@@ -19605,8 +19605,8 @@
       "status": "educational-example",
       "origin": "development-candidate",
       "reading": {
-        "ja": "/numerical-methods-atlas/ja/read/validation-quadrature-controls/#gk15-double-exponential-algorithm",
-        "en": "/numerical-methods-atlas/en/read/validation-quadrature-controls/#gk15-double-exponential-algorithm"
+        "ja": "/numerical-methods-atlas/ja/read/approximation-quadrature-steps/#tanh-sinh",
+        "en": "/numerical-methods-atlas/en/read/approximation-quadrature-steps/#tanh-sinh"
       },
       "code_modules": [],
       "test_files": [],
@@ -19704,8 +19704,8 @@
       "status": "educational-example",
       "origin": "development-candidate",
       "reading": {
-        "ja": "/numerical-methods-atlas/ja/read/validation-quadrature-controls/#tensor-smolyak-dimensions-algorithm",
-        "en": "/numerical-methods-atlas/en/read/validation-quadrature-controls/#tensor-smolyak-dimensions-algorithm"
+        "ja": "/numerical-methods-atlas/ja/read/approximation-quadrature-steps/#smolyak-sparse-grid",
+        "en": "/numerical-methods-atlas/en/read/approximation-quadrature-steps/#smolyak-sparse-grid"
       },
       "code_modules": [],
       "test_files": [],
@@ -19803,8 +19803,8 @@
       "status": "educational-example",
       "origin": "development-candidate",
       "reading": {
-        "ja": "/numerical-methods-atlas/ja/read/validation-approximation-controls/#spline-shape-controls-algorithm",
-        "en": "/numerical-methods-atlas/en/read/validation-approximation-controls/#spline-shape-controls-algorithm"
+        "ja": "/numerical-methods-atlas/ja/read/approximation-quadrature-steps/#pchip",
+        "en": "/numerical-methods-atlas/en/read/approximation-quadrature-steps/#pchip"
       },
       "code_modules": [],
       "test_files": [],
@@ -19914,8 +19914,8 @@
       "status": "educational-example",
       "origin": "development-candidate",
       "reading": {
-        "ja": "/numerical-methods-atlas/ja/read/validation-biology-ode-controls/#immigration-death-ssa",
-        "en": "/numerical-methods-atlas/en/read/validation-biology-ode-controls/#immigration-death-ssa"
+        "ja": "/numerical-methods-atlas/ja/read/probability-learning-steps/#gillespie-ssa",
+        "en": "/numerical-methods-atlas/en/read/probability-learning-steps/#gillespie-ssa"
       },
       "code_modules": [],
       "test_files": [],
@@ -20002,8 +20002,8 @@
       "status": "educational-example",
       "origin": "reviewed-scoped-extension",
       "reading": {
-        "ja": "/numerical-methods-atlas/ja/read/validation-continuum-particle-controls/",
-        "en": "/numerical-methods-atlas/en/read/validation-continuum-particle-controls/"
+        "ja": "/numerical-methods-atlas/ja/read/spatial-assembly-steps/#semi-lagrangian",
+        "en": "/numerical-methods-atlas/en/read/spatial-assembly-steps/#semi-lagrangian"
       },
       "code_modules": [],
       "test_files": [],
@@ -20065,8 +20065,8 @@
       "status": "educational-example",
       "origin": "reviewed-scoped-extension",
       "reading": {
-        "ja": "/numerical-methods-atlas/ja/read/variable-eddington/",
-        "en": "/numerical-methods-atlas/en/read/variable-eddington/"
+        "ja": "/numerical-methods-atlas/ja/read/variable-eddington/#model",
+        "en": "/numerical-methods-atlas/en/read/variable-eddington/#model"
       },
       "code_modules": [],
       "test_files": [],
@@ -20141,8 +20141,8 @@
       "status": "educational-example",
       "origin": "reviewed-scoped-extension",
       "reading": {
-        "ja": "/numerical-methods-atlas/ja/read/variable-eddington/",
-        "en": "/numerical-methods-atlas/en/read/variable-eddington/"
+        "ja": "/numerical-methods-atlas/ja/read/variable-eddington/#model",
+        "en": "/numerical-methods-atlas/en/read/variable-eddington/#model"
       },
       "code_modules": [],
       "test_files": [],
