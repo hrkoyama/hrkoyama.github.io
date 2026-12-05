@@ -1,5 +1,6 @@
 // Generated from frontend/search/home-search.js by scripts/search_assets.py. Edit the source template.
-import {atlasSearch} from '../search/engine.mjs?v=92d6becd8046';
+import {atlasSearch} from '../search/engine.mjs?v=2b5c56b0f8e4';
+import {loadPartitionedSearch} from '../search/partitioned-index.mjs?v=89cd045c859d';
 import {currentLanguage} from './i18n.js';
 import {readingURL} from './reading-urls.js';
 import {appendMethodCard,tokenIncludes} from '../search/method-search.mjs?v=4e232938761d';
@@ -36,6 +37,9 @@ function localSearchURL(entry,locale){
 }
 export function searchChapters(index,query,language='en'){
  const found=atlasSearch(index)(query,language,'atlas');
+ return chapterResults(found,query,language);
+}
+function chapterResults(found,query,language){
  const methods=found.some(result=>result.kind==='method');
  return found.map(result=>{
   const entry=result.atlasEntry,locale=result.locale||(language==='ja'&&entry?.title?.ja?'ja':entry?.title?.en?'en':'ja');
@@ -68,7 +72,7 @@ export function homeSearchPage({compact=false,staticMode=false}={}){
 }
 let indexPromise;
 function loadIndex(){
- if(!indexPromise)indexPromise=fetch(new URL('../search/atlas-query-index.json?v=e7318f8d7ede',import.meta.url)).then(r=>{if(!r.ok)throw Error('Search index unavailable');return r.json();}).catch(error=>{indexPromise=null;throw error;});
+ if(!indexPromise)indexPromise=loadPartitionedSearch('/search/atlas-query-index.json?v=e7318f8d7ede').catch(error=>{indexPromise=null;throw error;});
  return indexPromise;
 }
 export function wireHomeSearch(){
@@ -95,8 +99,8 @@ export function wireHomeSearch(){
   if(!query){status.textContent='';return;}
   status.textContent=c.loading;
   try{
-   const index=await loadIndex();if(ticket!==version||!form.isConnected)return;
-   const found=searchChapters(index,query,language),direct=found.filter(result=>!result.related),mentions=found.filter(result=>result.related),shown=direct.slice(0,8);
+   const engine=await loadIndex(),matches=await engine(query,language,'atlas');if(ticket!==version||!form.isConnected)return;
+   const found=chapterResults(matches,query,language),direct=found.filter(result=>!result.related),mentions=found.filter(result=>result.related),shown=direct.slice(0,8);
    status.textContent=found.length?c.count(direct.length,shown.length):c.none;
    for(const result of shown)renderResult(result,list);
    if(related&&relatedList&&mentions.length){

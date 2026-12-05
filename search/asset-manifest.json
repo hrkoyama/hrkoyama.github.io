@@ -5,13 +5,14 @@
     {
       "source": "frontend/search/home-search.js",
       "output": "numerical-methods-atlas/home-search.js",
-      "source_sha256": "bdaf2dfdb9ea693d04280c81d69f7e4ede482ba1f91d42a46e952e2f84ed04ed",
-      "sha256": "2bdce142cff7625758dd8c601a566e16768dec4ebf5df5ad0f3c028ee622b00d",
+      "source_sha256": "2b5eb34c8605eaef657309db49bf92f7ec17341d340c92b3f36be3beda037450",
+      "sha256": "c84e772a2870e827cfbe24deae9eac651474442436224a6d1baf9e146343769c",
       "dependencies": {
         "search/atlas-query-index.json": "e7318f8d7ede1d89fea87716d1e9c85f5e4489c704afdac99b57fce23d7f5cff",
-        "search/engine.mjs": "92d6becd8046ef668f4c7552ed85c0190b44e2258857a0c342025dd40ef79332",
+        "search/engine.mjs": "2b5c56b0f8e4e9e07ce8885d0c88f0d8c91b62418447828de29213fe216104cc",
         "search/method-search.mjs": "4e232938761de6d7845a176aa773846480bb3dd51f9552e77d963d339fbc1374",
-        "search/navigation.mjs": "cbd24e09fe0584a5e25143938746ebc2e3ffd5e276fdceb6fb9d324b64dad74b"
+        "search/navigation.mjs": "cbd24e09fe0584a5e25143938746ebc2e3ffd5e276fdceb6fb9d324b64dad74b",
+        "search/partitioned-index.mjs": "89cd045c859d0a6f19f04ff6160da642a73df4fa5934f5231f85f7094e13e080"
       }
     },
     {
@@ -24,8 +25,8 @@
     {
       "source": "frontend/search/engine.mjs",
       "output": "search/engine.mjs",
-      "source_sha256": "c8a4dbcec0b6397dac65a886384e5b1047a7fab6455a59a2b3d08f29ff5281ff",
-      "sha256": "92d6becd8046ef668f4c7552ed85c0190b44e2258857a0c342025dd40ef79332",
+      "source_sha256": "0907220153ef93940f47d244929695a9d0b4f8b6375013e0f0490eac752726ba",
+      "sha256": "2b5c56b0f8e4e9e07ce8885d0c88f0d8c91b62418447828de29213fe216104cc",
       "dependencies": {
         "search/compact-index.mjs": "5ac38c56172d0431611e0bd9fd4c3cc40fb8680a2568f716561713b5d6f22931",
         "search/method-search.mjs": "4e232938761de6d7845a176aa773846480bb3dd51f9552e77d963d339fbc1374",
@@ -54,15 +55,36 @@
       }
     },
     {
+      "source": "frontend/search/partition-routing.mjs",
+      "output": "search/partition-routing.mjs",
+      "source_sha256": "9ee0ea2a71428a05cb7e760e22b0a4d783eb9bb42904bc75dc42c4edc898cd7e",
+      "sha256": "cf01b8871e7a10e6b7ec446eec79167b74bfcfa330fbce3ae25bd54d14ce6c46",
+      "dependencies": {}
+    },
+    {
+      "source": "frontend/search/partitioned-index.mjs",
+      "output": "search/partitioned-index.mjs",
+      "source_sha256": "4d32bc424332546b983bf6b94b0c80eb91d996856450c761315eded2a80b32ce",
+      "sha256": "89cd045c859d0a6f19f04ff6160da642a73df4fa5934f5231f85f7094e13e080",
+      "dependencies": {
+        "scripts/build-query-shards.mjs": "ba942a1467f42609c85e4935e45a3247ad016c727e96f3fe3f9e4541ddcb3d5e",
+        "scripts/partitioned_search.py": "db023fa22b8d56b6bd21ee15bebfd29f6266147d3e4221307293e0acbe305e3a",
+        "search/compact-index.mjs": "5ac38c56172d0431611e0bd9fd4c3cc40fb8680a2568f716561713b5d6f22931",
+        "search/engine.mjs": "2b5c56b0f8e4e9e07ce8885d0c88f0d8c91b62418447828de29213fe216104cc",
+        "search/partition-routing.mjs": "cf01b8871e7a10e6b7ec446eec79167b74bfcfa330fbce3ae25bd54d14ce6c46"
+      }
+    },
+    {
       "source": "frontend/search/search.js",
       "output": "search/search.js",
-      "source_sha256": "13057927ce6307f88a74b79ca9512b38c561271892ee52e50f634c5a8267e299",
-      "sha256": "7dd57da51c3e2ce18ce7a10a25028aee56ce5e627cf7f56afcfe80d1eba4a78f",
+      "source_sha256": "43c6a9d40aa5dee8b9aba0aa39d6360ff7be0cc44adc90530b26136928376c62",
+      "sha256": "4ac7165bf115fd16e4b5fbdc6ce28802fd85e895e39e58569080992b4ef275a9",
       "dependencies": {
         "search/compact-index.mjs": "5ac38c56172d0431611e0bd9fd4c3cc40fb8680a2568f716561713b5d6f22931",
-        "search/engine.mjs": "92d6becd8046ef668f4c7552ed85c0190b44e2258857a0c342025dd40ef79332",
+        "search/engine.mjs": "2b5c56b0f8e4e9e07ce8885d0c88f0d8c91b62418447828de29213fe216104cc",
         "search/method-search.mjs": "4e232938761de6d7845a176aa773846480bb3dd51f9552e77d963d339fbc1374",
-        "search/navigation.mjs": "cbd24e09fe0584a5e25143938746ebc2e3ffd5e276fdceb6fb9d324b64dad74b"
+        "search/navigation.mjs": "cbd24e09fe0584a5e25143938746ebc2e3ffd5e276fdceb6fb9d324b64dad74b",
+        "search/partitioned-index.mjs": "89cd045c859d0a6f19f04ff6160da642a73df4fa5934f5231f85f7094e13e080"
       }
     }
   ],

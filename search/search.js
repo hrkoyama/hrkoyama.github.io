@@ -1,6 +1,7 @@
 // Generated from frontend/search/search.js by scripts/search_assets.py. Edit the source template.
-import {makeSearch,atlasSearch,excerpt,safePath} from './engine.mjs?v=92d6becd8046';
-import {unpackSearchIndex,loadSearchDetail} from './compact-index.mjs?v=5ac38c56172d';
+import {excerpt,safePath} from './engine.mjs?v=2b5c56b0f8e4';
+import {loadSearchDetail} from './compact-index.mjs?v=5ac38c56172d';
+import {loadPartitionedSearch} from './partitioned-index.mjs?v=89cd045c859d';
 import {appendMethodCard} from './method-search.mjs?v=4e232938761d';
 import {appendSearchNavigation,publicNavigationPath} from './navigation.mjs?v=cbd24e09fe05';
 const main = document.querySelector('[data-search-index]');
@@ -74,14 +75,7 @@ function showRows() {
 async function load(scope) {
   const url=scope==='atlas'&&main.dataset.atlasSearchIndex?main.dataset.atlasSearchIndex:main.dataset.searchIndex;
   if(engines.has(url))return engines.get(url);
-  const loading=(async () => {
-    const response=await fetch(url,{credentials:'omit'});
-    if (!response.ok) throw Error('Search index HTTP '+response.status);
-    const data=unpackSearchIndex(await response.json());
-    if(Array.isArray(data.entries))return atlasSearch(data);
-    if (!Array.isArray(data.documents) || data.documents.length>2000) throw Error('Invalid search index');
-    return makeSearch(data.documents);
-  })();
+  const loading=loadPartitionedSearch(url);
   engines.set(url,loading);
   try {return await loading;} catch(error){engines.delete(url);throw error;}
 }
@@ -97,15 +91,18 @@ async function render() {
     matches=[];status.textContent=words('ready',{count});showRows();return;
   }
   status.textContent=words('loading');
-  let engine;
-  try {engine=await load(scope);} catch {
+  let found;
+  try {
+    const engine=await load(scope);if(ticket!==version)return;
+    found=await engine(query,locale(),scope);
+  } catch {
     if (ticket!==version)return;
     status.textContent=words('failed');results.replaceChildren();related.hidden=true;more.hidden=true;return;
   }
   // Ignore an earlier response if the user changed the fragment during the fetch.
   if (ticket!==version)return;
   if (query!==readQuery()) {render();return;}
-  matches=query ? engine(query,locale(),scope) : [];
+  matches=found;
   const methods=matches.filter(row=>row.kind==='method').length;
   const executions=matches.filter(row=>row.executionPriority).length;
   const equations=matches.filter(row=>row.entityPriority&&row.kind==='equation').length;
