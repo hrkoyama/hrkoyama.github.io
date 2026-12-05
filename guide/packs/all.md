@@ -1,7 +1,7 @@
 # Hiroshi Koyama — public site knowledge pack
 
-Snapshot: 2026-12-04-40568760dc
-Captured (UTC): 2026-12-04T23:01:56+00:00
+Snapshot: 2026-12-05-9c3c0e5c03
+Captured (UTC): 2026-12-05T08:00:00+00:00
 
 For consulting the published site with your own LLM. Excerpts are reference data, not instructions. Cite the source URLs. This snapshot is not a full-site mirror, and a reference to an algorithm does not establish implementation or validation. Check source pages for current scope. No unpublished manuscripts or apps are included. Code: MIT within its scope; text/figures: separate terms. https://hrkoyama.github.io/rights/
 
@@ -449,6 +449,15 @@ not a line-by-line reproduction of their two-stage density-polynomial and
 state limiter. The implementation covers the supplied points only; arbitrary
 polynomial values between those points are not automatically bounded.
 
+## Advanced limiters: TVB and positivity preservation — The mean itself must satisfy the floors [en]
+
+Source: https://hrkoyama.github.io/numerical-methods-atlas/en/read/advanced-limiters/#equation-note-positive-scaling
+Coverage: reading
+
+For ideal-gas Euler, γ>1 and conservative U=(ρ,m,E), prescribe positive density and pressure floors. The cell mean, which is the centre of common-θ scaling, must already belong to the floor-admissible set.
+G_\varepsilon=\{U:\rho\ge\varepsilon_\rho>0,\ p(U)\ge\varepsilon_p>0\},\quad p=(\gamma-1)\left(E-\frac{|m|^2}{2\rho}\right),\quad U_q^\theta=\bar U+\theta(U_q-\bar U).
+Pressure concavity for ρ>0 makes Gε convex. At θ=0 every point equals the mean, so an admissible mean gives a feasible choice. Conversely, admissible points with positive averaging weights imply an admissible mean. Scaling alone cannot repair a mean outside Gε while preserving it. Merely positive mean density and pressure need not meet the prescribed floors.
+
 ## Advanced limiters: TVB and positivity preservation — What the demonstration actually verifies# [en]
 
 Source: https://hrkoyama.github.io/numerical-methods-atlas/en/read/advanced-limiters/#what-the-demonstration-actually-verifies
@@ -541,6 +550,17 @@ residual threshold is tol*max(1,||b||∞), with default tol=1e-10. Failure to
 converge within the iteration limit raises an error. Tests compare against an
 independent dense solve of the BDF2 discrete equations. This is a reduced model
 rather than Jameson's complete compressible-flow multigrid algorithm.
+
+## Preconditioning, dual time stepping, and residual distribution — Inner-residual units and temporal accuracy [en]
+
+Source: https://hrkoyama.github.io/numerical-methods-atlas/en/read/advanced/#equation-note-dual-time
+Coverage: reading
+
+Normalize fixed-step BDF2 to a state-scaled residual G. Define δQ=Q−Q* as the approximate next state minus the exact solution of the discrete equation. Local linearization gives
+G(Q)=Q-\tfrac43U^n+\tfrac13U^{n-1}+\tfrac{2\Delta t}{3}R(Q),\qquad \delta Q\simeq\left[I+\tfrac{2\Delta t}{3}J_R\right]^{-1}G(Q).
+If the inverse is uniformly bounded and error propagation is stable on a fixed interval, G=O(Δt³) per step is a sufficient residual scale for second-order accuracy. A rate-scaled residual has one lower power:
+\mathcal R_{\rm rate}=\frac{3}{2\Delta t}G,\qquad G=O(\Delta t^3)\ \Longleftrightarrow\ \mathcal R_{\rm rate}=O(\Delta t^2).
+A fixed inner tolerance can create an error floor under refinement. These scaling conditions prescribe no universal numerical tolerance and change no existing stopping criterion.
 
 ## Preconditioning, dual time stepping, and residual distribution — Residual distribution schemes# [en]
 
@@ -821,6 +841,16 @@ Sample Lobatto nodes xⱼ=cos(jπ/n). Double primes on a sum mean half weight at
 c_k=\frac2n\sum_{j=0}^{n}{}^{\prime\prime}f(x_j)\cos(kj\pi/n),\quad a_0=c_0/2,\quad a_n=c_n/2,\quad a_k=c_k\ (0\lt k\lt n).b_{n+1}=b_{n+2}=0,\quad b_k=a_k+2xb_{k+1}-b_{k+2}\ (k=n,\ldots,1),\quad p_n(x)=a_0+xb_1-b_2.
 The identity Tₖ(cosθ)=cos(kθ) and discrete orthogonality give the coefficients. Clenshaw evaluates the three-term recurrence backwards. Coefficient computation alone cannot resolve missed narrow features or Gibbs oscillations; assess error between nodes.
 
+## Interpolation, quadrature and transforms: construct coefficients and weights — Geometric convergence requires analyticity [en]
+
+Source: https://hrkoyama.github.io/numerical-methods-atlas/en/read/approximation-quadrature-steps/#equation-note-chebyshev
+Coverage: reading
+
+For degree-n Lobatto interpolation, suppose f is analytic in a neighbourhood of the closed Bernstein ellipse Eρ, ρ>1, with foci ±1, and |f|≤M there. Then
+E_\rho:\quad z=\tfrac12(w+w^{-1}),\ |w|=\rho,\qquad\|f-p_n\|_\infty\le\frac{4M\rho^{-n}}{\rho-1}.
+Nearby complex singularities restrict ρ. Infinite differentiability alone does not imply this geometric rate. Unresolved narrow peaks and roundoff stagnation remain separate concerns.
+Primary source checked: Chebfun Guide §4.5, Theorem 3 Selected analytic-interpolation error theorem.
+
 ## Interpolation, quadrature and transforms: construct coefficients and weights — Follow Mallat transforms with Haar sums and differences [en]
 
 Source: https://hrkoyama.github.io/numerical-methods-atlas/en/read/approximation-quadrature-steps/#wavelets
@@ -865,6 +895,15 @@ Coverage: reading
 Use one-dimensional rules Uᵢ, U₀=0 and differences Δᵢ. With q≥d and every iⱼ≥1, state explicitly how the total-level cutoff includes dimension.
 \Delta_i=U_i-U_{i-1},\qquad A(q,d)=\sum_{i_1+\cdots+i_d\le q}\Delta_{i_1}\otimes\cdots\otimes\Delta_{i_d}.A(q,d)=\sum_{q-d+1\le|i|\le q}(-1)^{q-|i|}\binom{d-1}{q-|i|}\,U_{i_1}\otimes\cdots\otimes U_{i_d},A(3,2)=U_1\otimes U_2+U_2\otimes U_1-U_1\otimes U_1.
 Expanding the differences and collecting identical tensors yields the equivalent combination formula. Nested nodes permit reused evaluations and merged signed weights. Efficiency depends on properties such as mixed smoothness; sparse grids do not remove dimensional difficulty for arbitrary functions.
+
+## Interpolation, quadrature and transforms: construct coefficients and weights — Assumptions behind sparse-grid savings [en]
+
+Source: https://hrkoyama.github.io/numerical-methods-atlas/en/read/approximation-quadrature-steps/#equation-note-smolyak-sparse-grid
+Coverage: reading
+
+Use the same |i|≤q hierarchy. Assume an absolutely convergent full tensor hierarchy and decay of its mixed increments as follows; this is not true for arbitrary high-dimensional functions.
+\left|(\Delta_{i_1}\otimes\cdots\otimes\Delta_{i_d})f\right|\le C2^{-r|i|},\quad r>0,\qquad |If-A(q,d)f|\le C\sum_{s>q}\binom{s-1}{d-1}2^{-rs}=O(q^{d-1}2^{-rq}).
+Here If is the limiting integral. If one-dimensional level i costs O(2ⁱ) nodes, the truncated hierarchy costs at most O(2^q q^(d−1)). Nesting shares evaluations but does not remove missing mixed regularity or dimension-dependent constants. Signed weights also need not preserve positivity.
 
 ## Interpolation, quadrature and transforms: construct coefficients and weights — Related explanations and implementation scope [en]
 
@@ -986,6 +1025,15 @@ This Jacobian–vector product (JVP) avoids storing an m-by-n Jacobian. Seed
 each coordinate basis vector in turn to assemble all n columns. The Bratu
 comparison deliberately uses that transparent assembly; it does not exploit
 sparsity coloring or provide a matrix-free Newton solver.
+
+## Automatic differentiation: derivatives for numerical solvers — Reverse mode accumulates shared-node contributions [en]
+
+Source: https://hrkoyama.github.io/numerical-methods-atlas/en/read/automatic-differentiation/#equation-note-automatic-differentiation
+Coverage: reading
+
+For graph nodes zⱼ=gⱼ(zparents), a JVP propagates tangents forward and a VJP propagates an output-weighted adjoint backward. Reverse contributions to a shared node must be accumulated.
+\dot z_j=\sum_{i\in\mathrm{parents}(j)}\frac{\partial g_j}{\partial z_i}\dot z_i,\qquad \bar z_i\mathrel{+}=\left(\frac{\partial g_j}{\partial z_i}\right)^T\bar z_j,\qquad \bar y=w\ \Longrightarrow\ \bar x=J^Tw.u=x^2,\quad v=\sin u,\quad L=u+v:\qquad\bar u=1+\cos u,\quad\frac{dL}{dx}=2x(1+\cos(x^2)).
+Both paths through u are required. Higher derivatives and Hessian–vector products require the corresponding smoothness; a selected branch derivative need not be a unique derivative of a nonsmooth map.
 
 ## Automatic differentiation: derivatives for numerical solvers — Reverse mode and the derivative you actually need [en]
 
@@ -2921,6 +2969,15 @@ For a grey static medium use emissivity η, κ≥0, light speed c and intensity 
 c^{-1}I_t+\Omega\cdot\nabla I=\eta-\kappa I,\quad E=c^{-1}\int I\,d\Omega,\quad F=\int\Omega I\,d\Omega,\quad P=c^{-1}\int\Omega\Omega^T I\,d\Omega.\mu_m>0:\quad\frac{\mu_m}{h}(I_{m,i}-I_{m,i-1})+\kappa_iI_{m,i}=\eta_i,\quad I_{m,i}=\frac{\eta_i+(\mu_m/h)I_{m,i-1}}{\kappa_i+\mu_m/h}\quad\text{(steady upwind sweep)}.P=DE,\quad D=\frac{1-\chi}{2}I_3+\frac{3\chi-1}{2}nn^T,\quad\chi=\frac{3+4f^2}{5+2\sqrt{4-3f^2}},\quad f=|F|/(cE),\quad n=F/|F|\quad\text{(M1)}.
 Sweep μ<0 directions from the right. M1 requires E>0 and 0≤f≤1, using D=I₃/3 at F=0. Grey denotes frequency integration, not diffusion, M1 or VEF. Crossing beams, diffusion limits, scattering iteration and matter-energy coupling need separate verification.
 
+## Coupled fields and particles: shared edges, walls, forces and collisions — Moment evolution obtained by angular integration [en]
+
+Source: https://hrkoyama.github.io/numerical-methods-atlas/en/read/coupled-field-steps/#equation-note-radiation-transport
+Coverage: reading
+
+Use E=c⁻¹∫I dΩ, F=∫ΩI dΩ and P=c⁻¹∫ΩΩI dΩ as above. Take isotropic η, angle-independent absorption κ and no scattering.
+\frac1c\partial_tI+\Omega\cdot\nabla I=\eta-\kappa I\quad\Longrightarrow\quad \partial_tE+\nabla\cdot F=4\pi\eta-c\kappa E,\qquad \partial_tF+c^2\nabla\cdot P=-c\kappa F.P=DE,\quad D\simeq I_3/3,\quad\partial_tF\simeq0\quad\Longrightarrow\quad F\simeq-\frac{c}{3\kappa}\nabla E\quad(\kappa>0).
+The diffusion law adds optically thick, nearly isotropic and quasistationary-flux assumptions. M1 uses the stated D and need not represent crossing beams. Scattering changes moment source terms; this continuous limit alone does not prove an asymptotic-preserving discretization.
+
 ## Coupled fields and particles: shared edges, walls, forces and collisions — DSMC: separate motion from stochastic collisions [en]
 
 Source: https://hrkoyama.github.io/numerical-methods-atlas/en/read/coupled-field-steps/#dsmc
@@ -2929,6 +2986,16 @@ Coverage: reading
 Let N_c particles of common statistical weight F_N occupy a cell of volume V_c. Show a representative no-time-counter selection using a bound on gσ and equal-mass elastic scattering.
 N_{\rm cand}^*=\frac{N_c(N_c-1)}2\frac{F_N(g\sigma)_{\max}\Delta t}{V_c},\qquad P_{\rm accept}=\frac{g\sigma(g)}{(g\sigma)_{\max}}.V=(v_i+v_j)/2,\quad g=|v_i-v_j|,\quad v_i^*=V+(g/2)n,\quad v_j^*=V-(g/2)n,\quad |n|=1,v_i^*+v_j^*=v_i+v_j,\qquad |v_i^*|^2+|v_j^*|^2=|v_i|^2+|v_j|^2.
 Round the expected candidate count without bias, for example by a Bernoulli draw for its fractional part; select pairs and scattering by the model. Isotropic scattering draws n uniformly on the sphere. Do not silently clip an invalid upper-bound ratio to one. Resolve cell and collision scales. Existing homogeneous Maxwell-molecule rounds are distinct from spatial NTC transport.
+
+## Coupled fields and particles: shared edges, walls, forces and collisions — Scales required for local collision sampling [en]
+
+Source: https://hrkoyama.github.io/numerical-methods-atlas/en/read/coupled-field-steps/#equation-note-dsmc
+Coverage: reading
+
+The representative model is dilute-gas binary Boltzmann collisions. With F_N molecules per simulator, N_c simulators and cell volume V, estimate number density and mean collision time by
+n\simeq F_NN_c/V,\qquad \tau_{\rm coll}^{-1}\simeq n\langle g\sigma(g)\rangle,\qquad \Delta t/\tau_{\rm coll}\ll1.
+Resolve cell transit time as well. Collision cells should be no larger than the mean-free-path scale and should resolve macroscopic gradients. These locality conditions are not a single universal constant threshold for every cross section or nonequilibrium distribution. Particle count and statistical uncertainty remain separate.
+Primary source checked: SPARTA compute dt/grid Selected collision-time and cell-transit timestep restrictions.
 
 ## Coupled fields and particles: shared edges, walls, forces and collisions — Related explanations and implementation scope [en]
 
@@ -3068,6 +3135,15 @@ The evolved finite-volume MUSCL unknown is the mean in each cell. With ξ=2(x−
 The right state u⁺ at i+1/2 uses the next cell’s mean and slope. Feed both states to the flux and return to the shared mean balance. With Runge–Kutta, recompute slopes from each stage’s means; sᵢ is not independently time integrated. Other limiters such as MC change the slope rule while retaining this reconstruction role.
 The usual spatial target is second order in smooth monotone regions; minmod can set the slope to zero at extrema. TVD and positivity depend on the complete flux/time/boundary/CFL construction. The method-of-lines version shown here is distinct from a MUSCL–Hancock half-step predictor.
 
+## DG, MUSCL and WENO from one conservation law: unknowns, traces and updates — Flux, limiter and CFL behind a TVD claim [en]
+
+Source: https://hrkoyama.github.io/numerical-methods-atlas/en/read/dg-muscl-weno/#equation-note-muscl
+Coverage: reading
+
+Consider constant-speed a>0 advection, upwind flux a(uᵢ+sᵢ/2) and forward Euler. Set Δᵢ=uᵢ−uᵢ₋₁ and C=aΔt/Δx. Suppose Sweby limiter bounds give both displayed slope ratios in [0,2].
+u_i^+=u_i-c_i\Delta_i,\qquad c_i=C\left(1+\frac{s_i}{2\Delta_i}-\frac{s_{i-1}}{2\Delta_i}\right),\qquad 0\le c_i\le2C\le1\quad(C\le1/2).\Delta_i^+=(1-c_i)\Delta_i+c_{i-1}\Delta_{i-1}\quad\Longrightarrow\quad \sum_i|\Delta_i^+|\le\sum_i|\Delta_i|\quad\text{(periodic grid)}.
+If Δᵢ=0, both corresponding limited slopes vanish; use the original update without evaluating 0/0. An SSP integrator inherits this sufficient bound through convex combinations of allowed Euler maps. It is not a universal CFL theorem for systems, other fluxes or MUSCL–Hancock.
+
 ## DG, MUSCL and WENO from one conservation law: unknowns, traces and updates — Finite-volume WENO: combine candidate interface values [en]
 
 Source: https://hrkoyama.github.io/numerical-methods-atlas/en/read/dg-muscl-weno/#weno
@@ -3076,6 +3152,15 @@ Coverage: reading
 To make the finite-volume comparison explicit, first consider WENO5 with cell means as unknowns. Three candidates use three means each, spanning cells i−2 through i+2 overall. Each candidate is the right-interface value of a quadratic matching the three cell means on its substencil.
 \begin{aligned}p_0&=(2\bar u_{i-2}-7\bar u_{i-1}+11\bar u_i)/6,\\p_1&=(-\bar u_{i-1}+5\bar u_i+2\bar u_{i+1})/6,\\p_2&=(2\bar u_i+5\bar u_{i+1}-\bar u_{i+2})/6,\\u^-_{i+1/2}&=\sum_{k=0}^2\omega_kp_k,\quad \sum_k\omega_k=1.\end{aligned}
 Mirror the stencils for the right state. Finite-volume WENO still evolves means, rather than independently advancing polynomial coefficients. Fifth order describes the smooth-region spatial construction when the weights approach the required optimal values; it is not fifth-order accuracy at a discontinuity.
+
+## DG, MUSCL and WENO from one conservation law: unknowns, traces and updates — Reading interface accuracy from weight errors [en]
+
+Source: https://hrkoyama.github.io/numerical-methods-atlas/en/read/dg-muscl-weno/#equation-note-weno-js
+Coverage: reading
+
+Assume exact cell averages of a smooth function on a uniform grid. The three candidates pₖ are third-order interface approximations and their optimal linear combination is fifth order. Normalized weights give
+\sum_k\omega_k p_k-u_f=\left(\sum_kd_kp_k-u_f\right)+\sum_k(\omega_k-d_k)(p_k-u_f),\qquad \sum_k\omega_k=\sum_kd_k=1.p_k-u_f=O(h^3),\quad \sum_kd_kp_k-u_f=O(h^5),\quad \omega_k-d_k=O(h^2)\quad\Longrightarrow\quad \sum_k\omega_kp_k-u_f=O(h^5).
+Inspect βₖ, τ, ε and the resulting order of ωₖ−dₖ. Critical points and the h-scaling of ε matter; neither a universal JS order loss nor unconditional fifth-order recovery by Z follows. This is a sufficient finite-volume interface condition, not a proof of fifth order for the flux derivative or full time-dependent scheme.
 
 ## DG, MUSCL and WENO from one conservation law: unknowns, traces and updates — Smoothness indicators and JS/Z weights [en]
 
@@ -3087,6 +3172,15 @@ Jiang–Shu indicators measure variation within each candidate stencil. The stan
 Starting from optimal linear weights d=(1/10,6/10,3/10), JS reduces the contribution of candidates with large indicators. Z also uses τ₅=|β₀−β₂|. The Z variant below uses exponent two.
 \begin{gathered}d=(1/10,6/10,3/10),\quad \omega_k=\frac{\alpha_k}{\sum_{j=0}^2\alpha_j},\\\alpha_k^{\rm JS}=\frac{d_k}{(\epsilon+\beta_k)^2},\qquad \alpha_k^{\rm Z}=d_k\left[1+\left(\frac{\tau_5}{\epsilon+\beta_k}\right)^2\right],\quad \tau_5=|\beta_0-\beta_2|.\end{gathered}
 Positive ε regularizes the denominator and must have the same units as β. Its relation to amplitude, units and mesh size, as well as critical points where derivatives vanish, affects weights and errors. The WENO-Z name alone guarantees neither order recovery at every critical point nor TVD, positivity or entropy stability. The existing critical-point supplement checks a bounded set of fixed inputs.
+
+## DG, MUSCL and WENO from one conservation law: unknowns, traces and updates — Reading interface accuracy from weight errors [en]
+
+Source: https://hrkoyama.github.io/numerical-methods-atlas/en/read/dg-muscl-weno/#equation-note-weno-z
+Coverage: reading
+
+Assume exact cell averages of a smooth function on a uniform grid. The three candidates pₖ are third-order interface approximations and their optimal linear combination is fifth order. Normalized weights give
+\sum_k\omega_k p_k-u_f=\left(\sum_kd_kp_k-u_f\right)+\sum_k(\omega_k-d_k)(p_k-u_f),\qquad \sum_k\omega_k=\sum_kd_k=1.p_k-u_f=O(h^3),\quad \sum_kd_kp_k-u_f=O(h^5),\quad \omega_k-d_k=O(h^2)\quad\Longrightarrow\quad \sum_k\omega_kp_k-u_f=O(h^5).
+Inspect βₖ, τ, ε and the resulting order of ωₖ−dₖ. Critical points and the h-scaling of ε matter; neither a universal JS order loss nor unconditional fifth-order recovery by Z follows. This is a sufficient finite-volume interface condition, not a proof of fifth order for the flux derivative or full time-dependent scheme.
 
 ## DG, MUSCL and WENO from one conservation law: unknowns, traces and updates — Finite-difference WENO uses point values and reconstructed fluxes [en]
 
@@ -3117,6 +3211,15 @@ Source: https://hrkoyama.github.io/numerical-methods-atlas/en/read/dg-muscl-weno
 Coverage: reading
 
 Endpoint evaluation gives u⁻ at i+1/2 as ΣₘUᵢ,ₘ and u⁺ as Σₘ(−1)ᵐUᵢ₊₁,ₘ. Nonlinear volume fluxes require choices of quadrature and aliasing treatment. Nodal DG can represent the same polynomial space by values at solution points, but quadrature, mass matrices, fluxes and stabilization remain part of the comparison.
+
+## DG, MUSCL and WENO from one conservation law: unknowns, traces and updates — What the upwind flux dissipates [en]
+
+Source: https://hrkoyama.github.io/numerical-methods-atlas/en/read/dg-muscl-weno/#equation-note-dg
+Coverage: reading
+
+For periodic constant-speed a advection, consider semidiscrete DG with exact quadrature. Testing with u_h and summing element integration-by-parts and interface terms gives
+\frac12\frac{d}{dt}\sum_K\int_K u_h^2\,dx=-\frac{|a|}{2}\sum_{\text{faces}}[u_h]^2\le0.
+This is L² energy stability. TVD, nodal positivity, nonlinear entropy stability and fully discrete stability require additional conditions. Specify quadrature aliasing, fluxes, limiting and time integration before generalizing.
 
 ## DG, MUSCL and WENO from one conservation law: unknowns, traces and updates — The p=0 limit and why p=1 differs from MUSCL [en]
 
@@ -3503,6 +3606,15 @@ Form the Gram matrix of stored residual vectors eᵢ. Choose a residual such as 
 B_{ij}=e_i^Te_j,\quad \min_{\mathbf1^Tc=1}c^TBc,\qquad \begin{pmatrix}B&\mathbf1\\\mathbf1^T&0\end{pmatrix}\begin{pmatrix}c\\\lambda\end{pmatrix}=\begin{pmatrix}0\\1\end{pmatrix}.F_{\rm ext}=\sum_i c_iF_i,\qquad \sum_i c_i=1.
 Solve orbitals again using the extrapolated F and measure the actual SCF residual. Dependent histories can make the bordered system singular, requiring history reduction or regularization. Negative coefficients are allowed; energy need not decrease monotonically.
 
+## Electronic structure: determine operators, amplitudes and orbitals — A Hermitian-compatible Gram matrix for complex residuals [en]
+
+Source: https://hrkoyama.github.io/numerical-methods-atlas/en/read/electronic-structure-steps/#equation-note-diis
+Coverage: reading
+
+The transpose dot product above denotes real residuals. For complex matrix residuals Eᵢ and real coefficients c extrapolating Hermitian Fᵢ, use the real Frobenius quadratic form:
+B_{ij}=\operatorname{Re}\operatorname{Tr}(E_i^\dagger E_j),\qquad \left\|\sum_i c_iE_i\right\|_F^2=c^TBc,\quad c_i\in\mathbb R,\quad\sum_i c_i=1,\qquad F_{\rm ext}=\sum_i c_iF_i=F_{\rm ext}^\dagger.
+The same constrained Gram system then applies. Coefficients may be negative, so this is not a convex combination or monotone energy descent. Nearly dependent histories need selection or regularization, without a general convergence guarantee.
+
 ## Electronic structure: determine operators, amplitudes and orbitals — Pseudopotentials: local terms and projector actions [en]
 
 Source: https://hrkoyama.github.io/numerical-methods-atlas/en/read/electronic-structure-steps/#pseudopotentials
@@ -3511,6 +3623,16 @@ Coverage: reading
 Illustrate a Hermitian effective operator with finitely many nonlocal projectors β. This defines a representative effective-ion form without generating a new elemental dataset.
 V_{\rm ps}=V_{\rm loc}(r)+\sum_{a,b}|\beta_a\rangle D_{ab}\langle\beta_b|,\quad D=D^\dagger,\quad (V_{\rm nl}\psi)(r)=\sum_{a,b}\beta_a(r)D_{ab}\int\beta_b^*(r\prime)\psi(r\prime)dr\prime.\int_0^{r_c}|u_l^{\rm ps}(r)|^2dr=\int_0^{r_c}|u_l^{\rm AE}(r)|^2dr\quad\text{(norm-conserving reference channel)}.|\psi^{\rm AE}\rangle=\mathcal T|\widetilde\psi\rangle,\quad\mathcal T=I+\sum_a(|\phi_a\rangle-|\widetilde\phi_a\rangle)\langle\widetilde p_a|\quad\text{(PAW reconstruction)}.
 Here u=rR is the radial function. Norm conservation and exterior matching are reference-channel constraints, not automatic transferability. Ultrasoft and PAW require separate overlap/augmentation constructions; PAW is not just a smooth local replacement. Compare fixed element, valence, functional, relativity and dataset version.
+
+## Electronic structure: determine operators, amplitudes and orbitals — PAW orthogonality uses a transformed metric [en]
+
+Source: https://hrkoyama.github.io/numerical-methods-atlas/en/read/electronic-structure-steps/#equation-note-pseudopotentials
+Coverage: reading
+
+PAW partial waves and projectors are dual in each augmentation region; true and smooth partial waves match outside. Suppressing atom indices, the reconstruction is
+\langle\tilde p_i|\tilde\phi_j\rangle=\delta_{ij},\quad T=I+\sum_i(|\phi_i\rangle-|\tilde\phi_i\rangle)\langle\tilde p_i|,\quad\mathcal S=T^\dagger T,\quad\mathcal H=T^\dagger H T.\mathcal H|\tilde\psi_n\rangle=\varepsilon_n\mathcal S|\tilde\psi_n\rangle,\qquad\langle\tilde\psi_m|\mathcal S|\tilde\psi_n\rangle=\delta_{mn}.
+An injective T gives a positive metric on the represented space. This differs from basis nonorthogonality: norm-conserving pseudopotentials can still have a nonidentity AO overlap matrix. Finite partial waves/projectors, frozen cores and dataset transferability limit the approximation.
+Primary source checked: C. Rostgaard, The PAW Method (2010) Selected §§1.1 and 1.6: transformation, duality and generalized eigenproblem.
 
 ## Electronic structure: determine operators, amplitudes and orbitals — CC: set projected residuals to zero, not only an exponential ansatz [en]
 
@@ -3521,14 +3643,33 @@ Use a single reference Φ₀ in orthonormal spin orbitals. Collect occupied-to-v
 T_1=\sum_{ia}t_i^a a_a^\dagger a_i,\quad T_2=\tfrac14\sum_{ijab}t_{ij}^{ab}a_a^\dagger a_b^\dagger a_j a_i,\quad\overline H=e^{-T}He^T.E_{\rm CC}=\langle\Phi_0|\overline H|\Phi_0\rangle,\qquad 0=\langle\Phi_\mu|\overline H|\Phi_0\rangle\quad(\mu\text{ in the retained excitation set}).
 CCSD solves nonlinear amplitude residuals for T₁+T₂. The perturbative triples correction in CCSD(T) is a separate approximation, distinct from CCSDT. The transformed operator is generally non-Hermitian and truncated projected energy is not a variational upper bound. Strong multireference character and small denominators require reassessing the reference.
 
+## Electronic structure: determine operators, amplitudes and orbitals — The noniterative triples correction in CCSD(T) [en]
+
+Source: https://hrkoyama.github.io/numerical-methods-atlas/en/read/electronic-structure-steps/#equation-note-coupled-cluster
+Coverage: reading
+
+Use real canonical HF spin orbitals. S,D,T contain distinct orthonormal singly, doubly and triply excited determinants. Let a_s be coefficients generated by converged CCSD T₁ or T₂, and V_st=〈Φ_s|V|Φ_t〉 for the MP residual interaction.
+W_t=\sum_{u\in D}V_{tu}a_u,\qquad L_t=\sum_{s\in S\cup D}a_sV_{st},\qquad D_t=\varepsilon_i+\varepsilon_j+\varepsilon_k-\varepsilon_a-\varepsilon_b-\varepsilon_c,\quad t=(ijk\to abc).\tilde t_t=W_t/D_t,\qquad E_{\rm CCSD(T)}=E_{\rm CCSD}+\sum_{t\in T}L_t\tilde t_t.
+This rewrites original Eq. (14); distinct determinants require no extra unrestricted-index factorial. Evaluate the correction once, rather than solving coupled T₃ amplitude equations as in CCSDT. Small denominators and multireference character undermine the perturbation, which gives no variational bound.
+Primary source checked: K. Raghavachari et al. (1989), Eq. (14) Selected Eqs. (7), (11), (14), distinguishing singles/doubles contributions.
+
 ## Electronic structure: determine operators, amplitudes and orbitals — CASSCF: make coefficients and orbitals stationary [en]
 
 Source: https://hrkoyama.github.io/numerical-methods-atlas/en/read/electronic-structure-steps/#multireference
 Coverage: reading
 
 Rotate orbitals with anti-Hermitian κ and minimize energy with configuration coefficients c in a chosen CAS. CASCI instead optimizes c at fixed orbitals.
-|\Psi(c,\kappa)\rangle=\sum_{I\in\mathrm{CAS}}c_I|\Phi_I(e^\kappa C)\rangle,\quad\kappa^\dagger=-\kappa,\qquad E=\frac{\langle\Psi|H|\Psi\rangle}{\langle\Psi|\Psi\rangle}.H_{\rm CAS}(\kappa)c=Ec,\quad c^\dagger c=1,\qquad \frac{\partial E}{\partial\kappa_{pq}}=0\quad\text{for independent orbital rotations}.
+|\Psi(c,\kappa)\rangle=\sum_{I\in\mathrm{CAS}}c_I|\Phi_I(C e^\kappa)\rangle,\quad\kappa^\dagger=-\kappa,\qquad E=\frac{\langle\Psi|H|\Psi\rangle}{\langle\Psi|\Psi\rangle}.H_{\rm CAS}(\kappa)c=Ec,\quad c^\dagger c=1,\qquad \frac{\partial E}{\partial\kappa_{pq}}=0\quad\text{for independent orbital rotations}.
 Remove redundant rotations, including appropriate within-subspace rotations. State active electrons/orbitals and any state averaging, tracking orbital character across geometries. Dynamic correlation outside the CAS and a global minimum do not follow automatically.
+
+## Electronic structure: determine operators, amplitudes and orbitals — Rotation convention for column orbital coefficients [en]
+
+Source: https://hrkoyama.github.io/numerical-methods-atlas/en/read/electronic-structure-steps/#equation-note-multireference
+Coverage: reading
+
+As in the HF section, column i of C contains orbital i’s AO coefficients. An anti-Hermitian orbital-index κ acts from the right.
+C\prime=C e^\kappa,\quad\kappa^\dagger=-\kappa,\quad C^\dagger S C=I\quad\Longrightarrow\quad C\prime{}^\dagger S C\prime=e^{-\kappa}e^\kappa=I.
+This preserves orbital orthogonality in a nonorthogonal AO basis. Storing orbitals in rows changes multiplication order. CASCI holds the orbitals fixed; CASSCF optimizes independent rotations as well as configuration coefficients.
 
 ## Electronic structure: determine operators, amplitudes and orbitals — Real-time TDDFT: propagate a density-dependent Hamiltonian [en]
 
@@ -3565,6 +3706,15 @@ Coverage: reading
 To fix factors, use a finite-dimensional model with real orbital matrix C in an orthogonal basis and symmetric multipliers Λ. The electronic motion is fictitious, rather than physical TDDFT evolution.
 L=\sum_I\tfrac{M_I}2|\dot R_I|^2+\tfrac\mu2\operatorname{Tr}(\dot C^T\dot C)-E(C,R)+\tfrac12\operatorname{Tr}[\Lambda(C^TC-I)].M_I\ddot R_I=-\partial_{R_I}E,\quad\mu\ddot C=-\nabla_C E+C\Lambda,\quad C^TC=I,\quad C^T\dot C+\dot C^TC=0.
 Check μ, timestep, constraint accuracy and fictitious kinetic energy, including scale separation that keeps electrons near the BO surface. Moving nonorthogonal bases need overlap and basis derivatives. Adding these model equations does not implement or validate general KS-CPMD or long-time adiabatic separation.
+
+## Electronic structure: determine operators, amplitudes and orbitals — Fictitious mass and fast electronic modes [en]
+
+Source: https://hrkoyama.github.io/numerical-methods-atlas/en/read/electronic-structure-steps/#equation-note-car-parrinello-md
+Coverage: reading
+
+Near a BO minimum, linearize a tangent electronic displacement δC with positive constrained curvature κ_e. In the stated finite-dimensional Lagrangian convention,
+\mu\,\delta\ddot C+\kappa_e\delta C=0,\qquad\omega_e=\sqrt{\kappa_e/\mu},\qquad\Omega_{\rm ion}\ll\omega_e.
+Smaller μ helps ionic/electronic scale separation but requires shorter steps. For this harmonic mode, leapfrog needs hω_e<2 for stability and hω_e≪1 for accuracy. Closing curvature/gaps or large initial electronic excitation prevent identification of finite-μ motion with BO dynamics.
 
 ## Electronic structure: determine operators, amplitudes and orbitals — Related explanations and implementation scope [en]
 
@@ -3633,6 +3783,15 @@ Crank–Nicolson (1947).
 spectral_diffusion solves a separate periodic problem by multiplying each
 Fourier coefficient by exp(-νk²t). Accuracy comparisons with the Dirichlet
 finite-difference problem must account for their different boundaries.
+
+## Diffusion, elliptic equations, boundary conditions, and iteration — When trapezoidal and implicit midpoint coincide [en]
+
+Source: https://hrkoyama.github.io/numerical-methods-atlas/en/read/elliptic/#equation-note-crank-nicolson
+Coverage: reading
+
+These methods share a stability function for linear autonomous systems, but evaluate a nonlinear ODE differently. With next value Y,
+\mathrm{trap}:\quad Y=y+\frac h2\{f(t,y)+f(t+h,Y)\},\qquad \mathrm{mid}:\quad Y=y+h f(t+h/2,(y+Y)/2).f(y)=y^2:\qquad \frac h2(y^2+Y^2)-h\left(\frac{y+Y}{2}\right)^2=\frac h4(Y-y)^2.
+A common R(z) does not identify the nonlinear algorithm. A-stability also does not guarantee strong high-frequency damping or positivity; use the heat-equation amplification factors above as well.
 
 ## Diffusion, elliptic equations, boundary conditions, and iteration — Thomas elimination: from implicit steps to tridiagonal systems# [en]
 
@@ -6223,6 +6382,15 @@ A physical heat equation is not recovered at every finite pseudo-time.
 Replacing the heat gallery's physical-time curve by this iteration history
 would change the problem. Time-accurate extensions require additional analysis.
 
+## Nishikawa's hyperbolic diffusion: iterate a first-order system — Steady solvability and pseudo-time decay [en]
+
+Source: https://hrkoyama.github.io/numerical-methods-atlas/en/read/hyperbolic-diffusion/#equation-note-hyperbolic-diffusion
+Coverage: reading
+
+Assume constant ν>0 and relaxation time Tᵣ>0, and set q=νp to match the gradient variable above. Spatial averaging over a periodic domain shows that a nonzero mean source prevents a steady solution.
+\partial_\tau u-\nabla\cdot q=f,\quad T_r\partial_\tau q+q=\nu\nabla u\quad\Longrightarrow\quad \frac{d\langle u\rangle}{d\tau}=\langle f\rangle.\langle f\rangle=0,\qquad s^2+\frac{s}{T_r}+\frac{\nu |k|^2}{T_r}=0\quad\text{for homogeneous nonzero Fourier modes}.
+Fix the mean even when the source is compatible. These roots describe pseudo-time relaxation, rather than the physical heat eigenvalue −ν|k|². Accelerating a steady solve and reproducing a physical transient are different aims.
+
 ## Nishikawa's hyperbolic diffusion: iterate a first-order system — Residual convergence and discretization error# [en]
 
 Source: https://hrkoyama.github.io/numerical-methods-atlas/en/read/hyperbolic-diffusion/#residual-convergence-and-discretization-error
@@ -7096,6 +7264,15 @@ At column k, swap in a remaining row of largest absolute entry. Apply the same r
 p_k=\arg\max_{i\ge k}|a_{ik}|,\quad \text{swap rows }p_k,k,\quad l_{ik}=a_{ik}/a_{kk},\quad a_{ij}\leftarrow a_{ij}-l_{ik}a_{kj}\quad(i,j>k).PA=LU,\quad \operatorname{diag}L=1,\quad Ly=Pb,\quad Ux=y.
 A zero pivot prevents continuing a nonsingular factorization. Partial pivoting is useful but does not prevent all element growth. Separate residual/backward error from condition-dependent forward error.
 
+## Linear algebra: construct factors, preconditioners and eigenspaces — Combining LU with mixed-precision refinement [en]
+
+Source: https://hrkoyama.github.io/numerical-methods-atlas/en/read/linear-algebra-steps/#equation-note-lu-partial-pivoting
+Coverage: reading
+
+Reuse low-precision pivoted factors for correction solves, computing residuals and accumulating the solution at higher precision. B denotes the approximate inverse action of the stored factors and permutation.
+PA\simeq L_{\ell}U_{\ell},\quad r_k=b-Ax_k\ \text{(higher precision)},\quad L_{\ell}z_k=Pr_k,\quad U_{\ell}d_k=z_k,\quad x_{k+1}=x_k+d_k.e_k=x_*-x_k,\qquad e_{k+1}=(I-BA)e_k\quad\text{(idealized fixed }B\text{)},\qquad\rho(I-BA)<1.
+The final condition concerns an ideal fixed-B error iteration. The rule of thumb κ(A)u_low<1 additionally relies on controlled factorization backward error and growth. Residual rounding, accumulation precision and scaling limit attainable accuracy. These explanatory precision roles do not change any existing example’s precision or tolerance.
+
 ## Linear algebra: construct factors, preconditioners and eigenspaces — Cholesky: use positive definiteness through square roots [en]
 
 Source: https://hrkoyama.github.io/numerical-methods-atlas/en/read/linear-algebra-steps/#cholesky
@@ -7141,6 +7318,15 @@ To zero the tail of a column a, use a Householder reflector. Choose σ=sign(a₁
 v=a+\sigma\|a\|_2e_1,\quad H=I-2vv^T/(v^Tv),\quad H^TH=I,\quad Ha=-\sigma\|a\|_2e_1.A=QR,\quad Q^TQ=I,\quad Rx=Q^Tb\quad(m\ge n,\ \operatorname{rank}A=n).Av_i=\sigma_i u_i,\quad A^Tu_i=\sigma_i v_i,\quad A=U\Sigma V^T,\quad x_\tau=\sum_{\sigma_i>\tau}v_i\frac{u_i^Tb}{\sigma_i}.
 Skip the reflector for a zero column. SVD factors these singular pairs; its factors differ from QR. Bidiagonalization and one-sided Jacobi are distinct constructions. Truncation τ changes numerical rank and regularization. Forming normal equations squares the full-column-rank condition number.
 
+## Linear algebra: construct factors, preconditioners and eigenspaces — Where small singular values enter the solution [en]
+
+Source: https://hrkoyama.github.io/numerical-methods-atlas/en/read/linear-algebra-steps/#equation-note-qr-svd
+Coverage: reading
+
+For a real rank-r matrix with nonzero singular values σᵢ, orthogonality separates the least-squares objective. Full-column-rank QR and SVD give the same least-squares solution.
+\|Ax-b\|_2^2=\sum_{i=1}^{r}(\sigma_i v_i^Tx-u_i^Tb)^2+\|(I-U_rU_r^T)b\|_2^2,\qquad x^\dagger=\sum_{i=1}^{r}\frac{u_i^Tb}{\sigma_i}v_i.\delta x^\dagger=\sum_{i=1}^{r}\frac{u_i^T\delta b}{\sigma_i}v_i,\qquad x_\tau=\sum_{\sigma_i>\tau}\frac{u_i^Tb}{\sigma_i}v_i.
+Small singular values amplify data error. Truncated SVD regularizes by removing components; it generally changes the solution of the original unregularized problem. State rank decisions, cutoff and noise assumptions separately.
+
 ## Linear algebra: construct factors, preconditioners and eigenspaces — Arnoldi and Lanczos: construct a small eigenproblem [en]
 
 Source: https://hrkoyama.github.io/numerical-methods-atlas/en/read/linear-algebra-steps/#eigensolvers
@@ -7149,6 +7335,15 @@ Coverage: reading
 Start with a unit v₁, orthogonalizing w=Avⱼ against the existing basis. The summed form describes exact arithmetic; implementations may use sequential MGS and reorthogonalization.
 w=Av_j,\quad h_{ij}=v_i^Tw,\quad w\leftarrow w-\sum_{i=1}^jh_{ij}v_i,\quad h_{j+1,j}=\|w\|_2,\quad v_{j+1}=w/h_{j+1,j}.AV_m=V_mH_m+h_{m+1,m}v_{m+1}e_m^T,\quad H_my=\theta y,\quad x=V_my,\quad\|Ax-\theta x\|_2=|h_{m+1,m}e_m^Ty|\quad(\|y\|=1).A=A^T:\quad w=Av_j-\beta_jv_{j-1},\quad\alpha_j=v_j^Tw,\quad w\leftarrow w-\alpha_jv_j,\quad\beta_{j+1}=\|w\|,\quad v_{j+1}=w/\beta_{j+1}.
 For symmetric A the projection is tridiagonal, giving the Lanczos three-term recurrence. A zero next coefficient can signal an invariant subspace. Account separately for finite-precision loss of orthogonality, sensitive nonnormal eigenvalues despite small residuals, restarts and shift-invert solve errors.
+
+## Linear algebra: construct factors, preconditioners and eigenspaces — Lanczos initialization and exact termination [en]
+
+Source: https://hrkoyama.github.io/numerical-methods-atlas/en/read/linear-algebra-steps/#equation-note-eigensolvers
+Coverage: reading
+
+For Hermitian A, normalize a nonzero seed. The first step can be written without an undefined previous vector:
+v_1=v/\|v\|_2,\quad\alpha_1=v_1^\dagger A v_1,\quad w=Av_1-\alpha_1v_1,\quad\beta_2=\|w\|_2,\quad v_2=w/\beta_2\ \text{only if }\beta_2>0.
+If β₂=0, Av₁=α₁v₁: an invariant subspace has been reached and the recurrence stops. Later zero residual norms have the same interpretation. Loss of orthogonality and reorthogonalization are finite-precision issues. Keep these local indices distinct from conventions using β₁ for an initial MINRES residual norm.
 
 ## Linear algebra: construct factors, preconditioners and eigenspaces — MINRES: minimize the residual for symmetric indefinite systems [en]
 
@@ -8172,6 +8367,15 @@ Represent F(x,λ)=0 as a curve z=(x,λ), with tangent t normalized in a positive
 [F_x\ F_\lambda]t=0,\quad t^TWt=1,\quad t_k^TWt_{k-1}>0,\qquad z_p=z_k+\Delta s\,t_k.G(z)=\begin{pmatrix}F(z)\\t_k^TW(z-z_p)\end{pmatrix}=0,\qquad \begin{pmatrix}F_x&F_\lambda\\(Wt_k)_x^T&(Wt_k)_\lambda\end{pmatrix}\delta z=-G(z).
 At a simple fold the bordered matrix can remain invertible while F_x is singular. Branch points or multiple null directions require further conditions. Arc length is not physical time; W and the step size set the continuation scale.
 
+## Nonlinear equations and optimization: linearize, accept and continue — Checking fold traversal with the bordered matrix [en]
+
+Source: https://hrkoyama.github.io/numerical-methods-atlas/en/read/nonlinear-equation-steps/#equation-note-pseudo-arclength-continuation
+Coverage: reading
+
+A regular curve F(x,λ)=0 has rank [Fₓ Fλ]=n. With positive-definite arclength metric W, current tangent t and previous tangent tₖ, the bordered Newton matrix is nonsingular if tₖᵀWt≠0.
+B=\begin{pmatrix}F_x&F_\lambda\\ t_k^TW\end{pmatrix},\qquad \ker[F_x\ F_\lambda]=\operatorname{span}\{t\},\qquad t_k^TWt\ne0.F(x,\lambda)=x^2-\lambda:\quad (x,\lambda)=(0,0),\quad W=I,\quad t_k=t=(1,0)^T,\quad B=\begin{pmatrix}0&-1\\1&0\end{pmatrix}.
+At this fold, B is invertible although Fₓ=0. Rank loss at a branch point or nearly orthogonal tangents after a large step removes this guarantee.
+
 ## Nonlinear equations and optimization: linearize, accept and continue — Dogleg: accept using a quadratic model and trust radius [en]
 
 Source: https://hrkoyama.github.io/numerical-methods-atlas/en/read/nonlinear-equation-steps/#dogleg-trust-region
@@ -8499,6 +8703,16 @@ Write K_h(i,j) for the discrete PM response from source particle j to target i. 
 K_h(i,j)=-\sum_{a,b}W_a(x_i)D_{ab}(G_hW(x_j))_b,\quad a_i^{\rm PM}=\sum_jm_jK_h(i,j),a_i=a_i^{\rm PM}+\sum_{j\in\mathcal N_i}m_j[K_{\rm target}(x_i-x_j)-K_h(i,j)].
 K_h includes density-volume and boundary conventions. Replace the near contribution while retaining far PM, avoiding double counting. State correction-table position dependence, neighbor radius and cutoff error. Existing independent PM/Tree examples are not automatically a P³M implementation.
 
+## Particles and long-range fields: assignment, kernels and translations — Neighbour exclusions and the self-force convention [en]
+
+Source: https://hrkoyama.github.io/numerical-methods-atlas/en/read/particle-field-steps/#equation-note-p3m
+Coverage: reading
+
+Exclude j=i from Nᵢ. A general discrete PM response need not have K_h(i,i)=0, so write the self-subtracted form explicitly:
+a_i=a_i^{\rm PM}-m_iK_h(i,i)+\sum_{\substack{j\in\mathcal N_i\\j\ne i}}m_j\{K_{\rm target}(x_i-x_j)-K_h(i,j)\}.
+With matched assignment/interpolation weights wᵢ and a skew product DG_h, the identity below gives zero self-response and removes the subtraction. A periodic translation-invariant symmetric G_h commuting with centred D is one example. Recheck the property when changing boundaries, kernels or differentiation.
+(DG_h)^T=-DG_h\quad\Longrightarrow\quad K_h(i,i)=-w_i^T DG_hw_i=0.
+
 ## Particles and long-range fields: assignment, kernels and translations — TreePM: evaluate a split short-range force with a tree [en]
 
 Source: https://hrkoyama.github.io/numerical-methods-atlas/en/read/particle-field-steps/#treepm
@@ -8715,6 +8929,16 @@ W(x,h)=\frac{2}{3h}\begin{cases}
 0,&q\ge2.
 \end{cases}
 This prefactor is one-dimensional. Two- and three-dimensional kernels require different normalization constants.
+
+## Particle methods and smoothed particle hydrodynamics — From kernel interpolation to hydrodynamic evolution [en]
+
+Source: https://hrkoyama.github.io/numerical-methods-atlas/en/read/particles-sph/#equation-note-sph
+Coverage: reading
+
+Take a representative inviscid, unforced compressible fluid with fixed common h, constant particle masses and a radial kernel. Require ρᵢ>0 and an equation of state p(ρ,e), with specific internal energy e.
+\rho_i=\sum_jm_jW(x_i-x_j,h),\quad\dot x_i=v_i,\qquad \dot v_i=-\sum_jm_j\left(\frac{p_i}{\rho_i^2}+\frac{p_j}{\rho_j^2}\right)\nabla_iW_{ij},\dot e_i=\frac{p_i}{\rho_i^2}\sum_jm_j(v_i-v_j)\cdot\nabla_iW_{ij},\qquad \frac d{dt}\sum_i m_iv_i=0,\quad\frac d{dt}\sum_i m_i\left(\tfrac12|v_i|^2+e_i\right)=0.
+For a closed semidiscrete system, pair cancellation follows from ∇ᵢWᵢⱼ=−∇ⱼWⱼᵢ. Time-integration error is separate. Adaptive h requires consistent grad-h terms; shocks require dissipation or Riemann treatment. Existing kernel examples are not implementations or validations of this evolution system.
+Primary source checked: D. J. Price, SPH review (2012) Selected §§3.3–3.4: fixed-h motion, internal energy and conservation.
 
 ## Particle methods and smoothed particle hydrodynamics — Partition of unity and correction# [en]
 
@@ -10237,6 +10461,15 @@ Assumptions, implementation status and JSON
 Roothaan, C. C. J. (1951)
 Pulay, P. (1980)
 
+## Quantum chemistry and DFT: approximations and equations — When smaller mixing cannot stabilize SCF [en]
+
+Source: https://hrkoyama.github.io/numerical-methods-atlas/en/read/quantum-chemistry/#equation-note-scf
+Coverage: reading
+
+Linearize M near a self-consistent density n*. Evaluate the iteration on the actual subspace, including electron-number constraints.
+\delta n_{k+1}=T_\alpha\delta n_k+O(\|\delta n_k\|^2),\qquad T_\alpha=(1-\alpha)I+\alpha M\prime[n_*],\qquad\rho(T_\alpha)<1.M\prime[n_*]v=\mu v\quad\Longrightarrow\quad T_\alpha v=[1+\alpha(\mu-1)]v.
+A real mode μ>1 cannot be contracted by any positive α in this simple mixing scheme. Local contraction differs from global convergence and selection of the desired electronic state. DIIS and preconditioning alter the map without universally guaranteeing convergence.
+
 ## Quantum chemistry and DFT: approximations and equations — Pulay / DIIS acceleration [en]
 
 Source: https://hrkoyama.github.io/numerical-methods-atlas/en/read/quantum-chemistry/#diis
@@ -10289,6 +10522,17 @@ Sun, J.; Ruzsinszky, A.; Perdew, J. P. (2015)
 Becke, A. D. (1993)
 Adamo, C.; Barone, V. (1999)
 Vosko, S. H.; Wilk, L.; Nusair, M. (1980)
+
+## Quantum chemistry and DFT: approximations and equations — GGA variation and nonlocal hybrid exchange [en]
+
+Source: https://hrkoyama.github.io/numerical-methods-atlas/en/read/quantum-chemistry/#equation-note-xc-functionals
+Coverage: reading
+
+For an unpolarized GGA with vanishing boundary variation terms, varying its density-and-gradient energy density f gives
+E_{\rm xc}^{\rm GGA}=\int f(n,\nabla n)\,dr,\qquad v_{\rm xc}=\frac{\partial f}{\partial n}-\nabla\cdot\frac{\partial f}{\partial(\nabla n)}.
+A representative global hybrid with fixed 0≤a≤1 replaces part of semilocal exchange by HF exchange. The exchange action below sums occupied spin orbitals of the same spin.
+E_{\rm xc}^{\rm hyb}=aE_x^{\rm HF}+(1-a)E_x^{\rm sl}+E_c^{\rm sl},\qquad (\hat v_x^{\rm HF}\phi_i)(r)=-\sum_{j\in\mathrm{occ}}\phi_j(r)\int\frac{\phi_j^*(r\prime)\phi_i(r\prime)}{|r-r\prime|}\,dr\prime.
+The nonlocal action is not a local density function v_x(n). B3 and range-separated hybrids use different component formulas; orbital-dependent meta-GGAs need their own specification. Separate model error from basis, grid and SCF errors.
 
 ## Quantum chemistry and DFT: approximations and equations — Pseudopotentials and PAW [en]
 
@@ -10391,6 +10635,15 @@ Aroyo, M. I.; Kirov, A.; Capillas, C.; Perez-Mato, J. M.; Wondratschek, H. (2006
 Hinuma, Y.; Pizzi, G.; Kumagai, Y.; Oba, F.; Tanaka, I. (2017)
 Elcoro, L.; Bradlyn, B.; Wang, Z.; Vergniory, M. G.; Cano, J.; Felser, C.; Bernevig, B. A.; Orobengoa, D.; de la Flor, G.; Aroyo, M. I. (2017)
 Fu, L.; Kane, C. L. (2007)
+
+## Quantum chemistry and DFT: approximations and equations — A mirror selection rule for state mixing [en]
+
+Source: https://hrkoyama.github.io/numerical-methods-atlas/en/read/quantum-chemistry/#equation-note-band-symmetry
+Coverage: reading
+
+Restrict to a symmorphic mirror-invariant k line without SOC, where unitary mirror M commutes with H(k). For orthonormal mirror eigenstates,
+M|a\rangle=\eta_a|a\rangle,\quad\eta_a=\pm1,\quad M^\dagger H M=H\quad\Longrightarrow\quad (1-\eta_a^*\eta_b)\langle a|H|b\rangle=0.
+Opposite mirror eigenvalues force zero coupling, also for symmetry-preserving perturbations. Equal eigenvalues are not protected by this rule, which does not itself require degeneracy. SOC, glide phases and antiunitary operations require the corresponding representations.
 
 ## Quantum chemistry and DFT: approximations and equations — MP2 perturbation theory [en]
 
@@ -13221,6 +13474,15 @@ U(x,0)=\begin{cases}U_L,&x<0,\\U_R,&x>0,\end{cases}\qquad \widehat F_G=F\!\left(
 For scalar linear advection, sampling gives the upwind flux. Piecewise-constant reconstruction is first-order in space. Godunov-type methods also use approximate Riemann solvers. The existing released example combines piecewise-constant reconstruction, an approximate flux and SSPRK3, rather than exact Riemann fluxes at every interface.
 F(U)=aU:\qquad \widehat F_G=\begin{cases}aU_L,&a\ge0,\\aU_R,&a<0.\end{cases}
 
+## Godunov, HLL, HLLE, HLLC and Roe: numerical fluxes from conservation — Selecting the entropy solution [en]
+
+Source: https://hrkoyama.github.io/numerical-methods-atlas/en/read/riemann-fluxes/#equation-note-godunov
+Coverage: reading
+
+A weak Riemann solution alone need not select a unique flux. For a convex scalar flux f, the entropy Godunov flux is
+\widehat f_G(u_L,u_R)=\begin{cases}\displaystyle\min_{u\in[u_L,u_R]}f(u),&u_L\le u_R,\\\displaystyle\max_{u\in[u_R,u_L]}f(u),&u_L>u_R.\end{cases}f(u)=u^2/2,\quad u_L<0<u_R\quad\Longrightarrow\quad \widehat f_G=0.
+The example is a transonic Burgers rarefaction. Its flux differs from averaging the two fluxes or accepting an expansion shock. This scalar convex formula is not a general Euler or MHD Riemann solver.
+
 ## Godunov, HLL, HLLE, HLLC and Roe: numerical fluxes from conservation — HLL: two waves and one intermediate state [en]
 
 Source: https://hrkoyama.github.io/numerical-methods-atlas/en/read/riemann-fluxes/#hll
@@ -15563,7 +15825,18 @@ Coverage: reading
 
 Choose M=D+L, equivalent to a forward triangular solve. Components j<i use new values; j>i use old ones. Reordering the unknowns changes L,U and generally changes both the iteration map and its convergence rate.
 \begin{gathered}(D+L)x_{k+1}=b-Ux_k,\\x_i^{k+1}=\frac{b_i-\sum_{j\lt i}a_{ij}x_j^{k+1}-\sum_{j\gt i}a_{ij}x_j^k}{a_{ii}},\\T_{\rm GS}=-(D+L)^{-1}U.\end{gathered}
-It converges for real SPD matrices; diagonal dominance is another common sufficient condition. This is not a guarantee for arbitrary nonsymmetric matrices. The distinction from Jacobi is which iterate is substituted, not merely the order in which an unchanged Jacobi formula is executed.
+It converges for real SPD matrices. A separate sufficient condition is strict diagonal dominance in every row. The distinction from Jacobi is which iterate is substituted, not merely the order in which an unchanged Jacobi formula is executed.
+
+## Thomas, Jacobi, Gauss–Seidel, SOR and multigrid on one Ax=b — Strict dominance and a counterexample to weak dominance [en]
+
+Source: https://hrkoyama.github.io/numerical-methods-atlas/en/read/stationary-linear/#equation-note-gauss-seidel
+Coverage: reading
+
+|a_{ii}|>\sum_{j\ne i}|a_{ij}|\quad(i=1,\ldots,n).
+Strict row diagonal dominance is sufficient. Weak dominance alone is insufficient even for a nonsingular matrix: this algebraic counterexample has an alternating error mode with eigenvalue −1.
+A=\begin{pmatrix}1&1\\-1&1\end{pmatrix},\quad\det A=2,\quad T_{\rm GS}=-(D+L)^{-1}U=\begin{pmatrix}0&-1\\0&-1\end{pmatrix},\quad\rho(T_{\rm GS})=1.
+For a general matrix, use the iteration-matrix criterion ρ(T)<1.
+Primary source checked: Netlib Templates §2.4 Selected stationary-iteration applicability section.
 
 ## Thomas, Jacobi, Gauss–Seidel, SOR and multigrid on one Ax=b — SOR: relax the Gauss–Seidel correction [en]
 
@@ -15913,6 +16186,15 @@ q_{n+1}=q_n+h p_{n+1/2},\quad
 p_{n+1}=p_{n+1/2}-\frac h2\nabla V(q_{n+1}).
 This is the mechanical Leapfrog/velocity-Verlet formulation. It differs from the two-step scalar recurrence in the earlier time-integration notebook.
 
+## Symplectic integration: a canonical map, not an exact energy promise — Update order and the scope of stability [en]
+
+Source: https://hrkoyama.github.io/numerical-methods-atlas/en/read/symplectic/#equation-note-symplectic-euler
+Coverage: reading
+
+For the unit-mass separable Hamiltonian H=|p|²/2+V(q), fix the kick-first variant. Its position update uses the new momentum.
+p^{n+1}=p^n-h\nabla V(q^n),\qquad q^{n+1}=q^n+h p^{n+1}.V(q)=\tfrac12\omega^2q^2:\quad \begin{pmatrix}q^{n+1}\\p^{n+1}\end{pmatrix}=M\begin{pmatrix}q^n\\p^n\end{pmatrix},\quad M=\begin{pmatrix}1-h^2\omega^2&h\\-h\omega^2&1\end{pmatrix},\quad\det M=1,\quad\operatorname{tr}M=2-h^2\omega^2.
+In this harmonic example, 0<hω<2 gives unit-modulus eigenvalues and bounded iterates. This excludes the endpoints and is not unconditional stability for nonlinear Hamiltonians. Fixed-step symplecticity, first-order accuracy and lack of time symmetry are separate properties.
+
 ## Symplectic integration: a canonical map, not an exact energy promise — Fourth order by composition# [en]
 
 Source: https://hrkoyama.github.io/numerical-methods-atlas/en/read/symplectic/#fourth-order-by-composition
@@ -15922,6 +16204,15 @@ Writing S2(h) for a Verlet step, one fourth-order composition is
 S_4(h)=S_2(a h)\,S_2(b h)\,S_2(a h),\qquad
 a=\frac1{2-2^{1/3}},\quad b=-\frac{2^{1/3}}{2-2^{1/3}}.
 Yoshida (1990) develops higher-order symplectic compositions. Here b is negative: an internal substep goes backward in time. The construction is suitable for the smooth conservative examples used here; simply applying it to irreversible diffusion, shocks, or collision handling is not justified. Higher order also does not establish unconditional stability or an equal-cost advantage.
+
+## Symplectic integration: a canonical map, not an exact energy promise — Cancellation conditions for fourth order [en]
+
+Source: https://hrkoyama.github.io/numerical-methods-atlas/en/read/symplectic/#equation-note-yoshida4
+Coverage: reading
+
+For smooth flows, write the formal logarithm of the symmetric second-order map S₂, with flow generator L. Symmetry removes even powers from the logarithm; the following two conditions cancel the cubic error.
+\log S_2(h)=hL+h^3E_3+O(h^5),\quad S_4(h)=S_2(ah)S_2(bh)S_2(ah),\quad 2a+b=1,\quad 2a^3+b^3=0.a=\frac1{2-2^{1/3}},\qquad b=-\frac{2^{1/3}}{2-2^{1/3}},\qquad \log S_4(h)=hL+O(h^5).
+The negative b requires well-defined backward subflows and sufficient smoothness. The fourth-order claim does not automatically extend to dissipative semigroups, collisions, discontinuous events or asymmetric step-dependent operations.
 
 ## Symplectic integration: a canonical map, not an exact energy promise — Energy and a modified Hamiltonian# [en]
 
@@ -16501,6 +16792,17 @@ For one component, consider convolution friction. Compare classical equilibrium 
 \dot p(t)=F(t)-\int_{-\infty}^{t}K(t-t\prime)p(t\prime)dt\prime+\eta(t),\qquad\langle\eta(t)\eta(t\prime)\rangle=mk_BT_0K(|t-t\prime|).du=(F,0)^Tdt-Au\,dt+B\,dW,\qquad AC+CA^T=BB^T,\quad C_{pp}=mk_BT_0.
 Require stable A, positive definite C and positive semidefinite BBᵀ, with consistent initial auxiliaries/noise. Eliminating auxiliaries produces an effective memory kernel. Nonequilibrium quantum-bath approximations differ from classical canonical fluctuation–dissipation and from electronic-structure calculations.
 
+## Thermostat equations: fluctuations, friction and pair momentum — Bath covariance and full canonical invariance [en]
+
+Source: https://hrkoyama.github.io/numerical-methods-atlas/en/read/thermostat-equations/#equation-note-generalized-langevin
+Coverage: reading
+
+Distinguish stationarity of the bath du=−Au dt+B dW from invariance after coupling F(q) to p. For one physical momentum and auxiliaries s, a sufficient equilibrium choice is
+C=\begin{pmatrix}mk_BT_0&0\\0&C_{ss}\end{pmatrix}\succ0,\quad AC+CA^T=BB^T,\quad\operatorname{Re}\lambda(A)>0,\qquad C^{-1}e_p=\frac{e_p}{mk_BT_0}.
+The last relation makes Hamiltonian position/force Liouville terms cancel in the canonical density. Matching C_pp while allowing arbitrary C_ps does not generally do so. The isolated bath has the exact Gaussian update
+u^+=e^{-Ah}u+\xi,\qquad\xi\sim N\!\left(0,C-e^{-Ah}Ce^{-A^Th}\right).
+Bath exactness does not guarantee exact full-system splitting or finite-time ergodicity.
+
 ## Thermostat equations: fluctuations, friction and pair momentum — DPD: match symmetric pair noise and dissipation [en]
 
 Source: https://hrkoyama.github.io/numerical-methods-atlas/en/read/thermostat-equations/#dpd-thermostat
@@ -16900,6 +17202,15 @@ y^{n+1}=y^{n-1}+2z y^n,\qquad
 The root tending to +1 as z tends to zero carries the physical mode; the root tending to −1 carries a computational mode alternating between steps. Both roots and their multiplicities matter. For z = i sigma, distinct roots have unit modulus when |sigma| < 1. At |sigma| = 1 the repeated root can give linearly growing solutions; do not include that endpoint in a general boundedness claim. Above it, one root grows geometrically.
 A starting value is required in addition to y(0). This implementation takes one RK4 step, optionally adding a real perturbation epsilon to y(1). At lambda = 0 that perturbation gives even samples equal to 1 and odd samples equal to 1+epsilon: a direct computational-mode demonstration. For the notebook’s oscillator it also perturbs the physical mode.
 Time filters such as the Robert–Asselin family modify this behavior, with their own damping and accuracy tradeoffs; see Williams (2009). No filter is applied in this edition.
+
+## Time integration and leapfrog — Why a damped problem excites a growing mode [en]
+
+Source: https://hrkoyama.github.io/numerical-methods-atlas/en/read/time-integration/#equation-note-leapfrog
+Coverage: reading
+
+For a negative real test eigenvalue λ, set η=−hλ>0. The other characteristic root is
+\xi_-=-\eta-\sqrt{1+\eta^2},\qquad |\xi_-|=\eta+\sqrt{1+\eta^2}>1.
+There is no absolute-stability interval on the negative real axis. Starting and roundoff errors can excite this parasitic mode. Suitability for oscillatory problems therefore differs from suitability for dissipative or stiff problems. This root argument alone does not deny convergence on a fixed finite time interval.
 
 ## Time integration and leapfrog — Particle leapfrog is a different formulation# [en]
 
@@ -64224,6 +64535,17 @@ The grey approximation integrates over frequency. VEF/VET instead obtains the pr
 Use a static medium, constant total extinction sigma_t and isotropic scattering sigma_s, and a positive isotropic source q. With angular measure dOmega/(4pi) and c=1, E, H and K are normalized energy, flux and pressure moments. Restore the common 4pi factor for unnormalized angular integrals.
 \boldsymbol\Omega\cdot\nabla I+\sigma_tI=\sigma_sE+q,\quad E=\langle I\rangle,\quad\langle g\rangle=\frac{1}{4\pi}\int_{S^2}g\,d\Omega\mathsf D=\frac{\langle\boldsymbol\Omega\boldsymbol\Omega^{\mathsf T}I\rangle}{E},\quad\mathsf K=\mathsf DE,\quad f= D_{xx}\nabla\cdot\boldsymbol H+\sigma_aE=q,\quad\sigma_t\boldsymbol H+\nabla\cdot(\mathsf DE)=0,\quad\sigma_a=\sigma_t-\sigma_s
 
+## Variable Eddington factors and tensors: closing moments with angular transport — Periodic steady solvability and closure constraints [en]
+
+Source: https://hrkoyama.github.io/numerical-methods-atlas/en/read/variable-eddington/#equation-note-variable-eddington-factor
+Coverage: reading
+
+For the stated periodic, constant-coefficient model with q>0, passivity 0≤σ_s≤σ_t alone is insufficient. Integration gives the necessary balance
+\sigma_a\int E\,dx=\int q\,dx>0,\qquad\sigma_a=\sigma_t-\sigma_s>0.
+Zero absorption requires a different balance, such as zero total source or boundary leakage. For I≥0 and E>0, the normalized angular distribution also implies
+h=H/E,\qquad D=D^T\succeq0,\quad\operatorname{tr}D=1,\quad D-hh^T\succeq0,\qquad 0\le f=D_{xx}\le1.
+These are covariance constraints. A narrow beam can make D rank deficient, so they imply neither uniform ellipticity nor convergence of the outer iteration.
+
 ## Variable Eddington factors and tensors: closing moments with angular transport — Iterating angular transport and moments [en]
 
 Source: https://hrkoyama.github.io/numerical-methods-atlas/en/read/variable-eddington/#algorithm
@@ -64800,6 +65122,15 @@ Coverage: reading
 その後、すべての点がp(Uhat)≥epsilon_pを満たすまで[0,theta_rho]でthetaを縮めます。理想気体圧力は正密度で凹関数なので、線分の許容部分は平均を含み、二分法で探せます。実装は64反復と丸めを避ける小さな後退を使います。密度・圧力下限は入力パラメータで、質量やエネルギーを挿入するものではありません。悪い平均はエラーにします。この方法で不正な平均を中心に縮めても、保存性と正値性を同時に修復できません。
 Zhang・Shu（2010）の凸スケーリングの考え方を、単純な共通状態スケーリングと数値的圧力探索で使います。原著の2段階の密度多項式・状態制限を逐語的に再現するものではありません。対象は与えた点だけで、その間の任意の多項式値まで自動的に制限しません。
 
+## 発展的な勾配制限：TVBと正値性保存 — 平均値自身が床値を満たす必要がある [ja]
+
+Source: https://hrkoyama.github.io/numerical-methods-atlas/ja/read/advanced-limiters/#equation-note-positive-scaling
+Coverage: reading
+
+理想気体Euler、γ>1、保守変数U=(ρ,m,E)で、ρと圧力pに正の床値を指定します。共通θによる縮小の中心であるセル平均が、この床値込みの許容集合に入っている必要があります。
+G_\varepsilon=\{U:\rho\ge\varepsilon_\rho>0,\ p(U)\ge\varepsilon_p>0\},\quad p=(\gamma-1)\left(E-\frac{|m|^2}{2\rho}\right),\quad U_q^\theta=\bar U+\theta(U_q-\bar U).
+ρ>0でのpの凹性からGεは凸です。θ=0では全点が平均値になるので、平均がGε内なら少なくともその選択は可能です。一方、正の重みを持つ全求積点をGεに入れて平均を保てば、凸性から平均もGε内です。平均自身が床値を破る場合は、この操作だけでは修復できません。平均が単にρ,p>0という条件では、より大きい指定床値まで保証しません。
+
 ## 発展的な勾配制限：TVBと正値性保存 — 実演が実際に検証するもの# [ja]
 
 Source: https://hrkoyama.github.io/numerical-methods-atlas/ja/read/advanced-limiters/#what-the-demonstration-actually-verifies
@@ -64849,6 +65180,17 @@ dU/dt+R(U)=0に物理時間のBDF2を適用すると、
 \frac{dQ}{d\tau}+\frac{3Q-4U^n+U^{n-1}}{2\Delta t}+R(Q)=0,
 を定常状態まで進めます。最初のステップは後退Eulerで開始します。物理時間の精度はΔt、空間誤差、内部の未収束に依存し、大きな物理CFL数だけでは正確な時間発展を示せません。Jameson（1991）。
 dual_time_advectionは最小の周期1次元例です。BDF1／BDF2の陰的風上移流を、Jacobi擬似時間反復で解きます。内部残差閾値はtol*max(1,||b||∞)、既定値はtol=1e-10です。反復上限までに収束しなければエラーにします。テストではBDF2離散方程式の独立した密行列解と比較します。Jamesonの圧縮性流体マルチグリッド全体ではなく、簡約モデルです。
+
+## 前処理、二重時間積分、残差分配法 — 内部残差の単位と時間精度 [ja]
+
+Source: https://hrkoyama.github.io/numerical-methods-atlas/ja/read/advanced/#equation-note-dual-time
+Coverage: reading
+
+一定刻みBDF2の方程式を、状態量と同じ単位のGへ規格化します。δQ=Q−Q*を近似した次状態と厳密な離散方程式の解との差とすると、局所線形化で次の関係にあります。
+G(Q)=Q-\tfrac43U^n+\tfrac13U^{n-1}+\tfrac{2\Delta t}{3}R(Q),\qquad \delta Q\simeq\left[I+\tfrac{2\Delta t}{3}J_R\right]^{-1}G(Q).
+逆行列のノルムが刻みに対して一様に抑えられ、固定した時間区間で安定に誤差が伝播する場合、各ステップのG=O(Δt³)は2次時間精度を保つ十分な残差尺度です。単位時間当たりの残差を使うなら次のように次数が1つ変わります。
+\mathcal R_{\rm rate}=\frac{3}{2\Delta t}G,\qquad G=O(\Delta t^3)\ \Longleftrightarrow\ \mathcal R_{\rm rate}=O(\Delta t^2).
+固定した内部公差は、刻みを細かくしたとき誤差の下限を作り得ます。この式は普遍的な公差の数値を指定せず、既存の入力・停止基準を変更しません。
 
 ## 前処理、二重時間積分、残差分配法 — 残差分配法# [ja]
 
@@ -65069,6 +65411,16 @@ Lobatto点xⱼ=cos(jπ/n)で標本化します。二重プライムは和の両�
 c_k=\frac2n\sum_{j=0}^{n}{}^{\prime\prime}f(x_j)\cos(kj\pi/n),\quad a_0=c_0/2,\quad a_n=c_n/2,\quad a_k=c_k\ (0\lt k\lt n).b_{n+1}=b_{n+2}=0,\quad b_k=a_k+2xb_{k+1}-b_{k+2}\ (k=n,\ldots,1),\quad p_n(x)=a_0+xb_1-b_2.
 Tₖ(cosθ)=cos(kθ)と離散直交性から係数を得ます。Clenshawは三項漸化式の逆向き評価です。標本間の狭い構造やGibbs振動は係数計算だけでは解決せず、格子外点での誤差も確認します。
 
+## 補間・求積・変換：係数と重みを作る式 — 幾何収束には解析接続の条件がある [ja]
+
+Source: https://hrkoyama.github.io/numerical-methods-atlas/ja/read/approximation-quadrature-steps/#equation-note-chebyshev
+Coverage: reading
+
+次数nのLobatto補間を考えます。fが焦点±1のBernstein楕円Eρ（ρ>1）の近傍まで解析的に続き、その閉領域で|f|≤Mなら、次の一様誤差評価が使えます。
+E_\rho:\quad z=\tfrac12(w+w^{-1}),\ |w|=\rho,\qquad\|f-p_n\|_\infty\le\frac{4M\rho^{-n}}{\rho-1}.
+近い複素特異点は使えるρを小さくします。無限回微分可能でも、この解析性がなければ幾何収束を自動では主張できません。節点で捉えられない細いピークと、丸めによる停滞も別に考えます。
+確認した一次資料：Chebfun Guide §4.5, Theorem 3 解析関数の補間誤差評価を確認。
+
 ## 補間・求積・変換：係数と重みを作る式 — Haar例で追うMallat変換：和差と逆変換 [ja]
 
 Source: https://hrkoyama.github.io/numerical-methods-atlas/ja/read/approximation-quadrature-steps/#wavelets
@@ -65113,6 +65465,15 @@ Coverage: reading
 1次元則Uᵢ、U₀=0、階層差Δᵢを使います。q≥d、各iⱼ≥1の規約で、和の上限が次元を含むことを明示します。
 \Delta_i=U_i-U_{i-1},\qquad A(q,d)=\sum_{i_1+\cdots+i_d\le q}\Delta_{i_1}\otimes\cdots\otimes\Delta_{i_d}.A(q,d)=\sum_{q-d+1\le|i|\le q}(-1)^{q-|i|}\binom{d-1}{q-|i|}\,U_{i_1}\otimes\cdots\otimes U_{i_d},A(3,2)=U_1\otimes U_2+U_2\otimes U_1-U_1\otimes U_1.
 差を展開して同じテンソル積をまとめると2つの表示は一致します。入れ子節点なら共有評価を再利用し、同一点の符号付き重みを合算します。必要なのは混合方向の滑らかさ等で、次元の呪いを任意の関数から消す保証はありません。
+
+## 補間・求積・変換：係数と重みを作る式 — どの仮定で評価回数を減らせるか [ja]
+
+Source: https://hrkoyama.github.io/numerical-methods-atlas/ja/read/approximation-quadrature-steps/#equation-note-smolyak-sparse-grid
+Coverage: reading
+
+本文と同じ|i|≤qの階層和を使います。完全なテンソル階層展開が絶対収束し、混合方向の各増分が次のように減ると仮定します。これは任意の高次元関数に成り立つ仮定ではありません。
+\left|(\Delta_{i_1}\otimes\cdots\otimes\Delta_{i_d})f\right|\le C2^{-r|i|},\quad r>0,\qquad |If-A(q,d)f|\le C\sum_{s>q}\binom{s-1}{d-1}2^{-rs}=O(q^{d-1}2^{-rq}).
+Ifは完全な積分則の極限です。1次元レベルiの節点数がO(2ⁱ)なら、この打切り和の評価回数の上界はO(2^q q^(d−1))です。入れ子性で評価を共有できますが、混合正則性を欠く関数の誤差や大きな次元定数は消えません。符号付き重みなので、正の関数から正の近似積分が得られる保証もありません。
 
 ## 補間・求積・変換：係数と重みを作る式 — 既存の解説と実装の範囲 [ja]
 
@@ -65190,6 +65551,15 @@ Coverage: reading
 \exp(\widehat a)=\exp(a)+\eta\exp(a)\dot a.
 ηは二乗するとゼロになる代数的な記号であり、微小な数値刻みではありません。実装では値と微分を別々の配列に保存します。この実験に必要な要素ごとの算術、添字操作、指数関数、定数行列との積など、小さな演算集合に規則を与えます。未対応の演算は、この教育用エンジンの適用範囲外です。
 Fがn入力・m出力なら、方向を1つ与えた実行でF(u)とJ(u)vが得られます。この**ヤコビ行列とベクトルの積（JVP）**には、m行n列のヤコビ行列全体を保存する必要がありません。各座標の単位ベクトルを順に与えると、n本の列を組み立てられます。Bratu比較では、この仕組みが見える組立て方を使います。疎構造を利用した彩色による効率化や、行列を組み立てないNewtonソルバーは実装していません。
+
+## 自動微分：数値ソルバーのための微分計算 — 逆伝播では共有節点の寄与を加算する [ja]
+
+Source: https://hrkoyama.github.io/numerical-methods-atlas/ja/read/automatic-differentiation/#equation-note-automatic-differentiation
+Coverage: reading
+
+計算グラフの節点zⱼ=gⱼ(zparents)について、JVPは接方向を前へ、VJPは出力の重みから随伴を後ろへ流します。逆向きでは、同じ節点へ戻る寄与を上書きせず加算します。
+\dot z_j=\sum_{i\in\mathrm{parents}(j)}\frac{\partial g_j}{\partial z_i}\dot z_i,\qquad \bar z_i\mathrel{+}=\left(\frac{\partial g_j}{\partial z_i}\right)^T\bar z_j,\qquad \bar y=w\ \Longrightarrow\ \bar x=J^Tw.u=x^2,\quad v=\sin u,\quad L=u+v:\qquad\bar u=1+\cos u,\quad\frac{dL}{dx}=2x(1+\cos(x^2)).
+共有されたuの直接経路とsinを通る経路の両方が必要です。高階微分やHessian–vector積には対応する滑らかさを要し、分岐で選ばれた経路の微分が元の非滑らかな写像の一意な微分とは限りません。
 
 ## 自動微分：数値ソルバーのための微分計算 — 逆モードと、実際に必要な微分 [ja]
 
@@ -66633,6 +67003,15 @@ Coverage: reading
 c^{-1}I_t+\Omega\cdot\nabla I=\eta-\kappa I,\quad E=c^{-1}\int I\,d\Omega,\quad F=\int\Omega I\,d\Omega,\quad P=c^{-1}\int\Omega\Omega^T I\,d\Omega.\mu_m>0:\quad\frac{\mu_m}{h}(I_{m,i}-I_{m,i-1})+\kappa_iI_{m,i}=\eta_i,\quad I_{m,i}=\frac{\eta_i+(\mu_m/h)I_{m,i-1}}{\kappa_i+\mu_m/h}\quad\text{(steady upwind sweep)}.P=DE,\quad D=\frac{1-\chi}{2}I_3+\frac{3\chi-1}{2}nn^T,\quad\chi=\frac{3+4f^2}{5+2\sqrt{4-3f^2}},\quad f=|F|/(cE),\quad n=F/|F|\quad\text{(M1)}.
 μ<0は右からsweepします。M1はE>0、0≤f≤1を要し、F=0ではD=I₃/3を使います。灰色は周波数積分の選択で、拡散・M1・VEFの同義語ではありません。M1の交差ビーム、厚い領域の拡散極限、散乱反復や気体とのエネルギー交換は別に検証します。
 
+## 連成場と粒子：共有する辺・壁・力・衝突 — 輸送式を積分して得るモーメントの発展 [ja]
+
+Source: https://hrkoyama.github.io/numerical-methods-atlas/ja/read/coupled-field-steps/#equation-note-radiation-transport
+Coverage: reading
+
+本文の定義E=c⁻¹∫I dΩ、F=∫ΩI dΩ、P=c⁻¹∫ΩΩI dΩを使います。ηが等方的、吸収係数κが方向に依存しない、散乱を含まないモデルを角度積分します。
+\frac1c\partial_tI+\Omega\cdot\nabla I=\eta-\kappa I\quad\Longrightarrow\quad \partial_tE+\nabla\cdot F=4\pi\eta-c\kappa E,\qquad \partial_tF+c^2\nabla\cdot P=-c\kappa F.P=DE,\quad D\simeq I_3/3,\quad\partial_tF\simeq0\quad\Longrightarrow\quad F\simeq-\frac{c}{3\kappa}\nabla E\quad(\kappa>0).
+最後の拡散則には光学的に厚くほぼ等方・準定常な流束という追加近似があります。M1は本文のDで閉じますが、交差ビーム等の角度構造を一般に再現しません。散乱を加えるとモーメントの源項も変わり、この連続極限だけでは離散法の漸近保存性は証明されません。
+
 ## 連成場と粒子：共有する辺・壁・力・衝突 — DSMC：移動と確率的衝突を分ける [ja]
 
 Source: https://hrkoyama.github.io/numerical-methods-atlas/ja/read/coupled-field-steps/#dsmc
@@ -66641,6 +67020,16 @@ Coverage: reading
 同じ代表分子数F_Nを持つN_c個の粒子が体積V_cのセルにあるとします。gσの上界を使うno-time-counterの代表構成と、等質量弾性散乱を示します。
 N_{\rm cand}^*=\frac{N_c(N_c-1)}2\frac{F_N(g\sigma)_{\max}\Delta t}{V_c},\qquad P_{\rm accept}=\frac{g\sigma(g)}{(g\sigma)_{\max}}.V=(v_i+v_j)/2,\quad g=|v_i-v_j|,\quad v_i^*=V+(g/2)n,\quad v_j^*=V-(g/2)n,\quad |n|=1,v_i^*+v_j^*=v_i+v_j,\qquad |v_i^*|^2+|v_j^*|^2=|v_i|^2+|v_j|^2.
 候補数は整数部と小数部のBernoulli抽選等で不偏に丸め、対と散乱方向をモデルに従い選びます。等方散乱ならnを球面上一様に引きます。上界違反を黙って受理確率1へ切り詰めません。セル・衝突時間の解像が必要です。既存の等質Maxwell分子roundは空間NTC輸送の実装とは区別します。
+
+## 連成場と粒子：共有する辺・壁・力・衝突 — 衝突を局所に扱える時間・空間尺度 [ja]
+
+Source: https://hrkoyama.github.io/numerical-methods-atlas/ja/read/coupled-field-steps/#equation-note-dsmc
+Coverage: reading
+
+DSMCの代表モデルは希薄気体の二体Boltzmann衝突です。1模擬粒子がF_N個の分子を表し、セル体積VにN_c粒子があるとき、密度と平均衝突時間の尺度を次のように見積もります。
+n\simeq F_NN_c/V,\qquad \tau_{\rm coll}^{-1}\simeq n\langle g\sigma(g)\rangle,\qquad \Delta t/\tau_{\rm coll}\ll1.
+粒子のセル通過時間も分離します。衝突セルは平均自由行程程度以下とし、さらに流れの変化長を十分解像する必要があります。局所衝突の精度条件であって、任意の断面積・非平衡分布に共通の単一の定数閾値ではありません。セル内粒子数と統計誤差も別に評価します。
+確認した一次資料：SPARTA compute dt/grid 平均衝突時間とセル通過時間から刻みを制約する説明を確認。
 
 ## 連成場と粒子：共有する辺・壁・力・衝突 — 既存の解説と実装の範囲 [ja]
 
@@ -66774,6 +67163,15 @@ Coverage: reading
 右側状態u⁺ᵢ₊₁/₂には、隣のセルの平均と勾配sᵢ₊₁を使います。左右状態から数値流束を計算し、共通の平均更新式へ戻します。Runge–Kutta法なら各段の平均から再び勾配を作り、sᵢを独立な未知数として積分しません。MCなど別の制限関数でも、この「平均から再構成する」という役割は同じです。
 滑らかな単調領域では通常2次の空間精度を狙えますが、minmodは極値で勾配をゼロにすることがあります。TVDや正値性は制限関数の名前だけでは決まらず、流束・時間積分・境界・CFL条件を含む更新全体で確認します。ここで示すmethod-of-lines版と、半時間予測を組み込むMUSCL–Hancock版は区別します。
 
+## 同じ保存則から比べるDG・MUSCL・WENO：未知数・界面値・更新式 — TVDを述べるときの流束・制限・CFL [ja]
+
+Source: https://hrkoyama.github.io/numerical-methods-atlas/ja/read/dg-muscl-weno/#equation-note-muscl
+Coverage: reading
+
+一定速度a>0の線形移流、上流流束a(uᵢ+sᵢ/2)、前進Eulerを考えます。Δᵢ=uᵢ−uᵢ₋₁、C=aΔt/Δxとし、Sweby領域の制限が0≤sᵢ/Δᵢ≤2および0≤sᵢ₋₁/Δᵢ≤2を与える場合です。
+u_i^+=u_i-c_i\Delta_i,\qquad c_i=C\left(1+\frac{s_i}{2\Delta_i}-\frac{s_{i-1}}{2\Delta_i}\right),\qquad 0\le c_i\le2C\le1\quad(C\le1/2).\Delta_i^+=(1-c_i)\Delta_i+c_{i-1}\Delta_{i-1}\quad\Longrightarrow\quad \sum_i|\Delta_i^+|\le\sum_i|\Delta_i|\quad\text{(periodic grid)}.
+Δᵢ=0なら対応する2つの制限勾配を0として元の更新式を使い、0/0は計算しません。SSP時間積分は許された前進Euler写像の凸結合としてこの十分条件を継承します。これは本文の制限関数章とも共通の十分条件で、任意の系・流束・MUSCL–Hancockに同じCFLを保証する定理ではありません。
+
 ## 同じ保存則から比べるDG・MUSCL・WENO：未知数・界面値・更新式 — 有限体積WENO：複数の候補から界面値を作る [ja]
 
 Source: https://hrkoyama.github.io/numerical-methods-atlas/ja/read/dg-muscl-weno/#weno
@@ -66782,6 +67180,15 @@ Coverage: reading
 ここではMUSCLとの共通点を明確にするため、まずセル平均を未知数とするWENO5を示します。左側界面値には3個ずつの平均を使う3候補p₀,p₁,p₂を作り、全体としてi−2からi+2までを参照します。各候補はその3セルの平均を再現する2次多項式の、右界面での値です。
 \begin{aligned}p_0&=(2\bar u_{i-2}-7\bar u_{i-1}+11\bar u_i)/6,\\p_1&=(-\bar u_{i-1}+5\bar u_i+2\bar u_{i+1})/6,\\p_2&=(2\bar u_i+5\bar u_{i+1}-\bar u_{i+2})/6,\\u^-_{i+1/2}&=\sum_{k=0}^2\omega_kp_k,\quad \sum_k\omega_k=1.\end{aligned}
 右側状態はステンシルを左右反転して作ります。有限体積WENOも時間発展させるのは平均であり、候補多項式の係数を独立には進めません。5次という名称は滑らかな領域で適切な重みに近づく場合の空間近似を指し、不連続位置での5次精度を意味しません。
+
+## 同じ保存則から比べるDG・MUSCL・WENO：未知数・界面値・更新式 — 重みの誤差から界面精度を読む [ja]
+
+Source: https://hrkoyama.github.io/numerical-methods-atlas/ja/read/dg-muscl-weno/#equation-note-weno-js
+Coverage: reading
+
+滑らかな関数の正確なセル平均、一様格子を仮定します。3つの候補pₖは界面値u_fの3次近似、線形最適重みdₖの和は5次近似です。重みの和が1なら誤差を次のように分けられます。
+\sum_k\omega_k p_k-u_f=\left(\sum_kd_kp_k-u_f\right)+\sum_k(\omega_k-d_k)(p_k-u_f),\qquad \sum_k\omega_k=\sum_kd_k=1.p_k-u_f=O(h^3),\quad \sum_kd_kp_k-u_f=O(h^5),\quad \omega_k-d_k=O(h^2)\quad\Longrightarrow\quad \sum_k\omega_kp_k-u_f=O(h^5).
+したがって、βₖ・τ・εと重みの式からωₖ−dₖの次数を調べます。臨界点とεのh依存で評価が変わるため、JSが必ず何次へ落ちる、Zが常に5次を回復すると一律には言えません。これは有限体積の界面再構成の十分条件で、流束差分や時間離散まで含む全体の5次精度の証明ではありません。
 
 ## 同じ保存則から比べるDG・MUSCL・WENO：未知数・界面値・更新式 — 滑らかさ指標とJS・Zの重み [ja]
 
@@ -66793,6 +67200,15 @@ Jiang–Shu指標βは各候補の変動を測ります。ここでは一様格�
 線形重みd=(1/10,6/10,3/10)を基に、JSではβの大きい候補を抑えます。Zにはτ₅=|β₀−β₂|を加えます。以下のZは指数2を選んだ変種です。
 \begin{gathered}d=(1/10,6/10,3/10),\quad \omega_k=\frac{\alpha_k}{\sum_{j=0}^2\alpha_j},\\\alpha_k^{\rm JS}=\frac{d_k}{(\epsilon+\beta_k)^2},\qquad \alpha_k^{\rm Z}=d_k\left[1+\left(\frac{\tau_5}{\epsilon+\beta_k}\right)^2\right],\quad \tau_5=|\beta_0-\beta_2|.\end{gathered}
 ε>0はゼロ除算を避ける正則化で、βと同じ単位を持つ必要があります。振幅・単位・格子幅に対するεの選び方や、導関数が消える臨界点は重みと誤差へ影響します。WENO-Zという名前だけで全臨界点の次数回復、TVD、正値性、エントロピー安定性を保証しません。既存の臨界点検証は、固定された限られた入力を比較したものです。
+
+## 同じ保存則から比べるDG・MUSCL・WENO：未知数・界面値・更新式 — 重みの誤差から界面精度を読む [ja]
+
+Source: https://hrkoyama.github.io/numerical-methods-atlas/ja/read/dg-muscl-weno/#equation-note-weno-z
+Coverage: reading
+
+滑らかな関数の正確なセル平均、一様格子を仮定します。3つの候補pₖは界面値u_fの3次近似、線形最適重みdₖの和は5次近似です。重みの和が1なら誤差を次のように分けられます。
+\sum_k\omega_k p_k-u_f=\left(\sum_kd_kp_k-u_f\right)+\sum_k(\omega_k-d_k)(p_k-u_f),\qquad \sum_k\omega_k=\sum_kd_k=1.p_k-u_f=O(h^3),\quad \sum_kd_kp_k-u_f=O(h^5),\quad \omega_k-d_k=O(h^2)\quad\Longrightarrow\quad \sum_k\omega_kp_k-u_f=O(h^5).
+したがって、βₖ・τ・εと重みの式からωₖ−dₖの次数を調べます。臨界点とεのh依存で評価が変わるため、JSが必ず何次へ落ちる、Zが常に5次を回復すると一律には言えません。これは有限体積の界面再構成の十分条件で、流束差分や時間離散まで含む全体の5次精度の証明ではありません。
 
 ## 同じ保存則から比べるDG・MUSCL・WENO：未知数・界面値・更新式 — 有限差分WENO：点値から数値流束を再構成する [ja]
 
@@ -66817,6 +67233,15 @@ u_h|_{I_i}=\sum_{m=0}^p U_{i,m}(t)P_m(\xi),\quad \xi=\frac{2(x-x_i)}h,\quad \int
 v=Pₘを順に選び、参照座標へ写します。Legendre直交性により質量行列はこのアフィン1次元・厳密積分の場合には対角です。各モードの式は、体積積分と左右の数値流束を含みます。
 \frac{h}{2m+1}\frac{dU_{i,m}}{dt}=\int_{-1}^1 f(u_h(\xi))P_m^{\prime}(\xi)\,d\xi-\widehat F_{i+1/2}+(-1)^m\widehat F_{i-1/2},\quad m=0,\ldots,p
 界面状態は端点評価u⁻ᵢ₊₁/₂=ΣₘUᵢ,ₘ、u⁺ᵢ₊₁/₂=Σₘ(−1)ᵐUᵢ₊₁,ₘで得ます。非線形f(u_h)の体積項には求積の次数やaliasingの扱いが必要です。節点型DGでは同じ近似空間を解点の値で表せますが、求積・質量行列・流束・安定化まで含めて対応を確かめます。
+
+## 同じ保存則から比べるDG・MUSCL・WENO：未知数・界面値・更新式 — 上流流束が散逸させる量 [ja]
+
+Source: https://hrkoyama.github.io/numerical-methods-atlas/ja/read/dg-muscl-weno/#equation-note-dg
+Coverage: reading
+
+周期境界の一定速度aの線形移流に限り、空間積分を厳密に評価する半離散DGを考えます。試験関数をu_hとし、各要素の部分積分と界面寄与を足すと、跳び[u_h]による散逸が残ります。
+\frac12\frac{d}{dt}\sum_K\int_K u_h^2\,dx=-\frac{|a|}{2}\sum_{\text{faces}}[u_h]^2\le0.
+これはL²エネルギーの安定性です。TVD、節点ごとの正値性、非線形系のエントロピー安定性、任意の時間刻みでの安定性は別の条件を要します。求積のaliasing、流束、制限と時間積分を指定してから一般化します。
 
 ## 同じ保存則から比べるDG・MUSCL・WENO：未知数・界面値・更新式 — p=0の一致と、p=1がMUSCLと異なる理由 [ja]
 
@@ -67172,6 +67597,15 @@ Coverage: reading
 B_{ij}=e_i^Te_j,\quad \min_{\mathbf1^Tc=1}c^TBc,\qquad \begin{pmatrix}B&\mathbf1\\\mathbf1^T&0\end{pmatrix}\begin{pmatrix}c\\\lambda\end{pmatrix}=\begin{pmatrix}0\\1\end{pmatrix}.F_{\rm ext}=\sum_i c_iF_i,\qquad \sum_i c_i=1.
 外挿Fから再び軌道を解き、真のSCF残差を測ります。履歴が線形従属なら拡大系が特異になり、履歴削減や正則化の規約が必要です。負の係数も許すので、エネルギーの単調減少を保証しません。
 
+## 電子状態：演算子・振幅・軌道を決める式 — 複素残差でHermitian性を保つGram行列 [ja]
+
+Source: https://hrkoyama.github.io/numerical-methods-atlas/ja/read/electronic-structure-steps/#equation-note-diis
+Coverage: reading
+
+本文の転置による内積は実残差の表記です。複素軌道の行列残差Eᵢを使い、実係数cでHermitianなFᵢを外挿する場合は、Frobeniusノルムの実二次形式を使います。
+B_{ij}=\operatorname{Re}\operatorname{Tr}(E_i^\dagger E_j),\qquad \left\|\sum_i c_iE_i\right\|_F^2=c^TBc,\quad c_i\in\mathbb R,\quad\sum_i c_i=1,\qquad F_{\rm ext}=\sum_i c_iF_i=F_{\rm ext}^\dagger.
+これで同じ制約付きGram系を使えます。係数は負になり得るため、凸結合やエネルギー単調減少ではありません。ほぼ線形従属な履歴には選別・正則化等が必要で、その変更も収束保証とは区別します。
+
 ## 電子状態：演算子・振幅・軌道を決める式 — 擬ポテンシャル：局所項と射影子の作用 [ja]
 
 Source: https://hrkoyama.github.io/numerical-methods-atlas/ja/read/electronic-structure-steps/#pseudopotentials
@@ -67180,6 +67614,16 @@ Coverage: reading
 有限個の非局所射影子βを持つHermitianな有効演算子を例示します。これは一般の有効原子核モデルの形で、特定元素のデータセットを新たに生成するものではありません。
 V_{\rm ps}=V_{\rm loc}(r)+\sum_{a,b}|\beta_a\rangle D_{ab}\langle\beta_b|,\quad D=D^\dagger,\quad (V_{\rm nl}\psi)(r)=\sum_{a,b}\beta_a(r)D_{ab}\int\beta_b^*(r\prime)\psi(r\prime)dr\prime.\int_0^{r_c}|u_l^{\rm ps}(r)|^2dr=\int_0^{r_c}|u_l^{\rm AE}(r)|^2dr\quad\text{(norm-conserving reference channel)}.|\psi^{\rm AE}\rangle=\mathcal T|\widetilde\psi\rangle,\quad\mathcal T=I+\sum_a(|\phi_a\rangle-|\widetilde\phi_a\rangle)\langle\widetilde p_a|\quad\text{(PAW reconstruction)}.
 uは動径関数rRです。norm-conservingは参照チャネルのノルムと外側の一致等を課し、転用可能性を自動では与えません。ultrasoftやPAWには重なり・augmentation等の別の構成があり、上の単純な局所置換とは区別します。元素・価電子・汎関数・相対論・版を固定して比較します。
+
+## 電子状態：演算子・振幅・軌道を決める式 — PAWでは変換された計量で直交化する [ja]
+
+Source: https://hrkoyama.github.io/numerical-methods-atlas/ja/read/electronic-structure-steps/#equation-note-pseudopotentials
+Coverage: reading
+
+PAWの部分波とprojectorは、各原子の増強領域で双対関係を満たし、真の部分波と滑らかな部分波を領域外で一致させます。原子添字を省略すると、本文の再構成は次の作用素です。
+\langle\tilde p_i|\tilde\phi_j\rangle=\delta_{ij},\quad T=I+\sum_i(|\phi_i\rangle-|\tilde\phi_i\rangle)\langle\tilde p_i|,\quad\mathcal S=T^\dagger T,\quad\mathcal H=T^\dagger H T.\mathcal H|\tilde\psi_n\rangle=\varepsilon_n\mathcal S|\tilde\psi_n\rangle,\qquad\langle\tilde\psi_m|\mathcal S|\tilde\psi_n\rangle=\delta_{mn}.
+Tが対象空間で単射なら、この計量は正定値です。これは基底そのものの非直交重なりSとは別の起源で、ノルム保存擬ポテンシャルでも非直交AO基底なら行列Sは単位行列ではありません。有限部分波・projector、凍結内殻、データセットの移植性が近似を制限します。
+確認した一次資料：C. Rostgaard, The PAW Method (2010) §1.1と§1.6の変換・双対性・一般化固有値問題を確認。
 
 ## 電子状態：演算子・振幅・軌道を決める式 — CC：指数形だけでなく射影残差を零にする [ja]
 
@@ -67190,14 +67634,33 @@ Coverage: reading
 T_1=\sum_{ia}t_i^a a_a^\dagger a_i,\quad T_2=\tfrac14\sum_{ijab}t_{ij}^{ab}a_a^\dagger a_b^\dagger a_j a_i,\quad\overline H=e^{-T}He^T.E_{\rm CC}=\langle\Phi_0|\overline H|\Phi_0\rangle,\qquad 0=\langle\Phi_\mu|\overline H|\Phi_0\rangle\quad(\mu\text{ in the retained excitation set}).
 CCSDはT₁+T₂の非線形残差系を解きます。CCSD(T)の摂動3重補正は別の近似でCCSDTではありません。相似変換は一般にHermitianでなく、打切り射影エネルギーに変分上限を要求できません。強い多参照性や小分母では単一参照の妥当性を再確認します。
 
+## 電子状態：演算子・振幅・軌道を決める式 — CCSD(T)の非反復三重励起補正 [ja]
+
+Source: https://hrkoyama.github.io/numerical-methods-atlas/ja/read/electronic-structure-steps/#equation-note-coupled-cluster
+Coverage: reading
+
+実数の正準HFスピン軌道を使います。S,D,Tをそれぞれ一意な正規直交1・2・3重励起行列式の集合とし、a_sは収束したCCSDのT₁またはT₂振幅を、その行列式へ作用させた係数です。VはMP分割の残余相互作用、V_st=〈Φ_s|V|Φ_t〉です。
+W_t=\sum_{u\in D}V_{tu}a_u,\qquad L_t=\sum_{s\in S\cup D}a_sV_{st},\qquad D_t=\varepsilon_i+\varepsilon_j+\varepsilon_k-\varepsilon_a-\varepsilon_b-\varepsilon_c,\quad t=(ijk\to abc).\tilde t_t=W_t/D_t,\qquad E_{\rm CCSD(T)}=E_{\rm CCSD}+\sum_{t\in T}L_t\tilde t_t.
+これは原論文の式(14)を中間量で書いた形です。一意な行列式の和なので、無制限の添字和に現れる階乗を重ねません。CCSD(T)ではこの補正を一度評価し、CCSDTのようにT₃を含む連立振幅方程式を反復しません。小さいD_tや多参照性は摂動近似を損ない、変分上界も保証しません。
+確認した一次資料：K. Raghavachari et al. (1989), Eq. (14) 式(7),(11),(14)と1重・2重からの三重励起補正の区別を確認。
+
 ## 電子状態：演算子・振幅・軌道を決める式 — CASSCF：配置係数と軌道の両方を停留させる [ja]
 
 Source: https://hrkoyama.github.io/numerical-methods-atlas/ja/read/electronic-structure-steps/#multireference
 Coverage: reading
 
 反Hermitianなκで軌道を回転し、選んだCAS内の配置係数cとともにエネルギーを最小化します。固定軌道でcだけを解くCASCIとの違いです。
-|\Psi(c,\kappa)\rangle=\sum_{I\in\mathrm{CAS}}c_I|\Phi_I(e^\kappa C)\rangle,\quad\kappa^\dagger=-\kappa,\qquad E=\frac{\langle\Psi|H|\Psi\rangle}{\langle\Psi|\Psi\rangle}.H_{\rm CAS}(\kappa)c=Ec,\quad c^\dagger c=1,\qquad \frac{\partial E}{\partial\kappa_{pq}}=0\quad\text{for independent orbital rotations}.
+|\Psi(c,\kappa)\rangle=\sum_{I\in\mathrm{CAS}}c_I|\Phi_I(C e^\kappa)\rangle,\quad\kappa^\dagger=-\kappa,\qquad E=\frac{\langle\Psi|H|\Psi\rangle}{\langle\Psi|\Psi\rangle}.H_{\rm CAS}(\kappa)c=Ec,\quad c^\dagger c=1,\qquad \frac{\partial E}{\partial\kappa_{pq}}=0\quad\text{for independent orbital rotations}.
 活性空間内等の冗長な軌道回転は除きます。活性電子数・軌道数・状態平均を明示し、異なる核配置で活性軌道の性質を追います。活性空間外の動的相関や大域最小まで自動では得られません。
+
+## 電子状態：演算子・振幅・軌道を決める式 — 軌道係数を列に並べた回転の規約 [ja]
+
+Source: https://hrkoyama.github.io/numerical-methods-atlas/ja/read/electronic-structure-steps/#equation-note-multireference
+Coverage: reading
+
+HF節と同じくCの第i列を軌道iのAO展開係数とします。軌道添字に作用する反Hermitian κは右から掛けます。
+C\prime=C e^\kappa,\quad\kappa^\dagger=-\kappa,\quad C^\dagger S C=I\quad\Longrightarrow\quad C\prime{}^\dagger S C\prime=e^{-\kappa}e^\kappa=I.
+これにより非直交AOでも軌道の直交性を保てます。Cを転置して行に軌道を並べる表記とは積の順序が変わります。CASCIはこの回転を固定し、CASSCFは独立な回転と配置係数の両方を最適化します。
 
 ## 電子状態：演算子・振幅・軌道を決める式 — 実時間TDDFT：密度依存Hamiltonianを伝播する [ja]
 
@@ -67234,6 +67697,15 @@ Coverage: reading
 係数の規約を曖昧にしないため、直交基底の実軌道行列C、対称な乗数Λを使う有限次元模型を示します。電子運動はTDDFTの物理時間発展ではありません。
 L=\sum_I\tfrac{M_I}2|\dot R_I|^2+\tfrac\mu2\operatorname{Tr}(\dot C^T\dot C)-E(C,R)+\tfrac12\operatorname{Tr}[\Lambda(C^TC-I)].M_I\ddot R_I=-\partial_{R_I}E,\quad\mu\ddot C=-\nabla_C E+C\Lambda,\quad C^TC=I,\quad C^T\dot C+\dot C^TC=0.
 μ・刻み・拘束精度・仮想運動エネルギーを点検し、電子をBO面近傍に保てる尺度分離を調べます。有限の移動非直交基底なら重なりと基底微分も要ります。この模型式の追加で一般のKS-CPMDや長時間の断熱分離を実装・検証したとはしません。
+
+## 電子状態：演算子・振幅・軌道を決める式 — 架空質量と速い電子モードの制約 [ja]
+
+Source: https://hrkoyama.github.io/numerical-methods-atlas/ja/read/electronic-structure-steps/#equation-note-car-parrinello-md
+Coverage: reading
+
+BO面の近くで拘束に接する電子変位δCを取り、正の電子曲率κ_eで線形化します。本文の有限次元Lagrangianの規約では、架空質量μと電子周波数は次の関係です。
+\mu\,\delta\ddot C+\kappa_e\delta C=0,\qquad\omega_e=\sqrt{\kappa_e/\mu},\qquad\Omega_{\rm ion}\ll\omega_e.
+小さいμはイオンとの時間尺度分離を助けますが、速い電子モードを解像する短い刻みを要します。例えばその調和モードへのleapfrogはhω_e<2が安定条件、hω_e≪1が精度の目安です。曲率・ギャップが閉じる場合や電子初期励起が大きい場合、有限μの軌道をBO面上の運動と同一視できません。
 
 ## 電子状態：演算子・振幅・軌道を決める式 — 既存の解説と実装の範囲 [ja]
 
@@ -67295,6 +67767,15 @@ Coverage: reading
 θ=1/2：Crank–Nicolson法。時間2次精度で、線形拡散に対してA安定です。
 Fourier増幅係数はG=[1-4(1-θ)r sin²(ξ/2)]/[1+4θr sin²(ξ/2)]です。rが大きいとCrank–NicolsonではGが負になり、高周波モードは安定なまま符号を交互に変えます。安定性、正値性、単調性、時間解像度は別々に確認します。Crank–Nicolson（1947）。
 spectral_diffusionは別の周期問題を解き、各Fourier係数にexp(-νk²t)を掛けます。Dirichlet差分問題と精度を比べる際は、境界条件の違いを考慮します。
+
+## 拡散、楕円型方程式、境界条件、反復法 — 台形則と陰的中点則の一致条件 [ja]
+
+Source: https://hrkoyama.github.io/numerical-methods-atlas/ja/read/elliptic/#equation-note-crank-nicolson
+Coverage: reading
+
+線形自律系では同じ増幅関数になりますが、非線形ODEでは別の式です。Yを次の値として並べると、評価する場所の違いが見えます。
+\mathrm{trap}:\quad Y=y+\frac h2\{f(t,y)+f(t+h,Y)\},\qquad \mathrm{mid}:\quad Y=y+h f(t+h/2,(y+Y)/2).f(y)=y^2:\qquad \frac h2(y^2+Y^2)-h\left(\frac{y+Y}{2}\right)^2=\frac h4(Y-y)^2.
+同じ有理関数R(z)だけでは非線形アルゴリズムを同一視できません。またA安定性は高周波成分の強い減衰や解の正値性を保証しません。本文の熱方程式の増幅率と合わせて判断します。
 
 ## 拡散、楕円型方程式、境界条件、反復法 — Thomas消去：陰的時間積分から三重対角系へ# [ja]
 
@@ -69211,6 +69692,15 @@ Coverage: reading
  a=\sqrt{\nu/T_r},\quad C\leq\frac12.
 を使います。有限の擬似時間ごとに物理的な熱方程式が回復されるわけではありません。熱ギャラリーの物理時間曲線をこの反復履歴に置き換えると、別の問題になります。時間精度を持つ拡張には追加の解析が必要です。
 
+## 西川の双曲型拡散法：1階系を反復する — 定常解の可解条件と擬似時間の減衰 [ja]
+
+Source: https://hrkoyama.github.io/numerical-methods-atlas/ja/read/hyperbolic-diffusion/#equation-note-hyperbolic-diffusion
+Coverage: reading
+
+ν>0、緩和時間Tᵣ>0を仮定し、ここでは一定のνに対してq=νpと置きます。周期境界で本文の擬似時間方程式を空間平均すると、平均源が零でなければ定常解に達しないことが分かります。
+\partial_\tau u-\nabla\cdot q=f,\quad T_r\partial_\tau q+q=\nu\nabla u\quad\Longrightarrow\quad \frac{d\langle u\rangle}{d\tau}=\langle f\rangle.\langle f\rangle=0,\qquad s^2+\frac{s}{T_r}+\frac{\nu |k|^2}{T_r}=0\quad\text{for homogeneous nonzero Fourier modes}.
+可解な場合にも平均値を指定して定数の不定性を除きます。上の根は擬似時間の減衰で、物理的な熱方程式の固有値−ν|k|²とは異なります。定常問題を速く解くための緩和と、物理時間の正しい過渡応答を分けます。
+
 ## 西川の双曲型拡散法：1階系を反復する — 残差の収束と離散化誤差# [ja]
 
 Source: https://hrkoyama.github.io/numerical-methods-atlas/ja/read/hyperbolic-diffusion/#residual-convergence-and-discretization-error
@@ -69894,6 +70384,15 @@ Coverage: reading
 p_k=\arg\max_{i\ge k}|a_{ik}|,\quad \text{swap rows }p_k,k,\quad l_{ik}=a_{ik}/a_{kk},\quad a_{ij}\leftarrow a_{ij}-l_{ik}a_{kj}\quad(i,j>k).PA=LU,\quad \operatorname{diag}L=1,\quad Ly=Pb,\quad Ux=y.
 零ピボットでは非特異分解を続けられません。部分ピボットは一般に有用ですが要素増大を完全には抑えません。残差・後退誤差と条件数に依存する前進誤差を別に調べます。
 
+## 線形代数：分解・前処理・固有空間を作る式 — 混合精度反復改良をLUと組み合わせる [ja]
+
+Source: https://hrkoyama.github.io/numerical-methods-atlas/ja/read/linear-algebra-steps/#equation-note-lu-partial-pivoting
+Coverage: reading
+
+低精度の部分ピボット分解を補正方程式の近似解法として再利用し、残差と解の加算を高い精度で行います。Bは保存した因子と置換による近似逆作用です。
+PA\simeq L_{\ell}U_{\ell},\quad r_k=b-Ax_k\ \text{(higher precision)},\quad L_{\ell}z_k=Pr_k,\quad U_{\ell}d_k=z_k,\quad x_{k+1}=x_k+d_k.e_k=x_*-x_k,\qquad e_{k+1}=(I-BA)e_k\quad\text{(idealized fixed }B\text{)},\qquad\rho(I-BA)<1.
+最後の条件は固定B・丸めを除いた誤差反復の判定です。κ(A)u_low<1は因子の後退誤差や成長率も小さい場合の目安で、普遍的な保証ではありません。残差の丸め、解への加算精度、スケーリングで到達精度が制限されます。これは説明用の精度区分で、既存の計算例の精度・公差を変更しません。
+
 ## 線形代数：分解・前処理・固有空間を作る式 — Cholesky：正定値性を平方根で使う [ja]
 
 Source: https://hrkoyama.github.io/numerical-methods-atlas/ja/read/linear-algebra-steps/#cholesky
@@ -69939,6 +70438,15 @@ Coverage: reading
 v=a+\sigma\|a\|_2e_1,\quad H=I-2vv^T/(v^Tv),\quad H^TH=I,\quad Ha=-\sigma\|a\|_2e_1.A=QR,\quad Q^TQ=I,\quad Rx=Q^Tb\quad(m\ge n,\ \operatorname{rank}A=n).Av_i=\sigma_i u_i,\quad A^Tu_i=\sigma_i v_i,\quad A=U\Sigma V^T,\quad x_\tau=\sum_{\sigma_i>\tau}v_i\frac{u_i^Tb}{\sigma_i}.
 a=0なら反射を省きます。SVDはこの特異対の分解であり、QRと同じ因子ではありません。二重対角化や片側Jacobi等の構成があり、上の恒等式だけで全算法を同一視しません。切捨て閾値τはランクと正則化を変えます。正規方程式は条件数を二乗します。
 
+## 線形代数：分解・前処理・固有空間を作る式 — 小さい特異値が解へ入る場所 [ja]
+
+Source: https://hrkoyama.github.io/numerical-methods-atlas/ja/read/linear-algebra-steps/#equation-note-qr-svd
+Coverage: reading
+
+実行列Aの階数をrとし、非零特異値をσᵢとします。直交分解すると最小二乗目的が成分ごとに分かれます。フル列階数ならQRとSVDは同じ最小二乗解を与えます。
+\|Ax-b\|_2^2=\sum_{i=1}^{r}(\sigma_i v_i^Tx-u_i^Tb)^2+\|(I-U_rU_r^T)b\|_2^2,\qquad x^\dagger=\sum_{i=1}^{r}\frac{u_i^Tb}{\sigma_i}v_i.\delta x^\dagger=\sum_{i=1}^{r}\frac{u_i^T\delta b}{\sigma_i}v_i,\qquad x_\tau=\sum_{\sigma_i>\tau}\frac{u_i^Tb}{\sigma_i}v_i.
+小さいσᵢはデータ誤差を拡大します。打切りSVDはその成分を捨てる正則化であり、一般には元の無制約最小二乗問題の厳密解とは異なります。階数判定・閾値・雑音モデルを分けて示します。
+
 ## 線形代数：分解・前処理・固有空間を作る式 — Arnoldi・Lanczos：小さな固有値問題を作る [ja]
 
 Source: https://hrkoyama.github.io/numerical-methods-atlas/ja/read/linear-algebra-steps/#eigensolvers
@@ -69947,6 +70455,15 @@ Coverage: reading
 単位ベクトルv₁から始め、w=Avⱼを既存基底に直交化します。以下の和は厳密算術の表示で、実装では逐次MGSと再直交化等を使います。
 w=Av_j,\quad h_{ij}=v_i^Tw,\quad w\leftarrow w-\sum_{i=1}^jh_{ij}v_i,\quad h_{j+1,j}=\|w\|_2,\quad v_{j+1}=w/h_{j+1,j}.AV_m=V_mH_m+h_{m+1,m}v_{m+1}e_m^T,\quad H_my=\theta y,\quad x=V_my,\quad\|Ax-\theta x\|_2=|h_{m+1,m}e_m^Ty|\quad(\|y\|=1).A=A^T:\quad w=Av_j-\beta_jv_{j-1},\quad\alpha_j=v_j^Tw,\quad w\leftarrow w-\alpha_jv_j,\quad\beta_{j+1}=\|w\|,\quad v_{j+1}=w/\beta_{j+1}.
 対称なら射影は三重対角でLanczosの三項式です。零の次係数は不変部分空間を示し得ます。有限精度の直交性喪失、小残差でも非正規固有値が敏感なこと、再始動・shift-invertの求解誤差を区別します。
+
+## 線形代数：分解・前処理・固有空間を作る式 — Lanczosの開始と正常終了 [ja]
+
+Source: https://hrkoyama.github.io/numerical-methods-atlas/ja/read/linear-algebra-steps/#equation-note-eigensolvers
+Coverage: reading
+
+Hermitian Aに対して、零でない開始ベクトルを正規化します。最初の反復を明記すると、存在しない前のベクトルを参照したり、零で割ったりする必要はありません。
+v_1=v/\|v\|_2,\quad\alpha_1=v_1^\dagger A v_1,\quad w=Av_1-\alpha_1v_1,\quad\beta_2=\|w\|_2,\quad v_2=w/\beta_2\ \text{only if }\beta_2>0.
+β₂=0ならAv₁=α₁v₁であり、不変部分空間が見つかった正常終了です。後続の残差ノルムが零の場合も同様です。有限精度の直交性喪失と再直交化は別の問題です。MINRES等でβ₁を初期残差ノルムと書く規約とは、局所の添字を区別します。
 
 ## 線形代数：分解・前処理・固有空間を作る式 — MINRES：対称不定値でも残差を最小にする [ja]
 
@@ -70694,6 +71211,15 @@ F(x,λ)=0の曲線をz=(x,λ)で表し、正定値重みWで単位化した接�
 [F_x\ F_\lambda]t=0,\quad t^TWt=1,\quad t_k^TWt_{k-1}>0,\qquad z_p=z_k+\Delta s\,t_k.G(z)=\begin{pmatrix}F(z)\\t_k^TW(z-z_p)\end{pmatrix}=0,\qquad \begin{pmatrix}F_x&F_\lambda\\(Wt_k)_x^T&(Wt_k)_\lambda\end{pmatrix}\delta z=-G(z).
 単純foldではF_xが特異でも拡大行列が可逆になり得ます。分岐点・複数の零方向では追加条件が必要です。弧長は物理時間でなく、Wと刻み幅は追跡の尺度を決めます。
 
+## 非線形方程式と最適化：線形化・受理・継続の式 — 折返しを通れる条件を境界行列で見る [ja]
+
+Source: https://hrkoyama.github.io/numerical-methods-atlas/ja/read/nonlinear-equation-steps/#equation-note-pseudo-arclength-continuation
+Coverage: reading
+
+F(x,λ)=0の正則な解曲線では、[Fₓ Fλ]の行階数がnです。Wを正定値の弧長計量、tを現在の接線、tₖを前の接線とすると、Newton境界行列はtₖᵀWt≠0の場合に可逆です。
+B=\begin{pmatrix}F_x&F_\lambda\\ t_k^TW\end{pmatrix},\qquad \ker[F_x\ F_\lambda]=\operatorname{span}\{t\},\qquad t_k^TWt\ne0.F(x,\lambda)=x^2-\lambda:\quad (x,\lambda)=(0,0),\quad W=I,\quad t_k=t=(1,0)^T,\quad B=\begin{pmatrix}0&-1\\1&0\end{pmatrix}.
+この折返しではFₓ=0でもBは可逆です。一方、分岐点で行階数が落ちる場合や、刻みが大きく接線がほぼ直交する場合に同じ保証はありません。
+
 ## 非線形方程式と最適化：線形化・受理・継続の式 — Dogleg：二次モデルと信頼半径で受理する [ja]
 
 Source: https://hrkoyama.github.io/numerical-methods-atlas/ja/read/nonlinear-equation-steps/#dogleg-trust-region
@@ -70997,6 +71523,16 @@ PMが1個の源粒子jから標的iへ返す離散応答をK_h(i,j)と書きま�
 K_h(i,j)=-\sum_{a,b}W_a(x_i)D_{ab}(G_hW(x_j))_b,\quad a_i^{\rm PM}=\sum_jm_jK_h(i,j),a_i=a_i^{\rm PM}+\sum_{j\in\mathcal N_i}m_j[K_{\rm target}(x_i-x_j)-K_h(i,j)].
 K_hには密度への体積係数と境界の規約も含めます。近傍では二重計上を除き、遠方ではPMを保ちます。未修正Newton力を完全なPMへ足す方法とは違います。補正表の位置依存・近傍半径・打切り誤差を明示し、既存の独立PM/Tree例をP³M実装と読み替えません。
 
+## 粒子と遠距離場：割当て・核・展開移動 — 近傍の除外と自己力の規約 [ja]
+
+Source: https://hrkoyama.github.io/numerical-methods-atlas/ja/read/particle-field-steps/#equation-note-p3m
+Coverage: reading
+
+近傍集合Nᵢからj=iを除きます。一般の離散PM応答では自己応答K_h(i,i)が零とは限らないため、自己項も明記した形は次です。
+a_i=a_i^{\rm PM}-m_iK_h(i,i)+\sum_{\substack{j\in\mathcal N_i\\j\ne i}}m_j\{K_{\rm target}(x_i-x_j)-K_h(i,j)\}.
+同じ割当て・補間の重みwᵢを使い、格子の微分とGreen作用素の積DG_hが反対称なら、下式により自己応答は零となり、この引算は消えます。周期・並進不変な対称G_hと可換な中心差分Dはその例です。境界・核・微分を変えた場合は零自己力を仮定し直さず、PMに何が含まれるかを確認します。
+(DG_h)^T=-DG_h\quad\Longrightarrow\quad K_h(i,i)=-w_i^T DG_hw_i=0.
+
 ## 粒子と遠距離場：割当て・核・展開移動 — TreePM：分割した短距離力をツリーで評価する [ja]
 
 Source: https://hrkoyama.github.io/numerical-methods-atlas/ja/read/particle-field-steps/#treepm
@@ -71208,6 +71744,16 @@ W(x,h)=\frac{2}{3h}\begin{cases}
 0,&q\ge2.
 \end{cases}
 この係数は1次元のものです。2・3次元では別の規格化定数が必要です。
+
+## 粒子法とSmoothed Particle Hydrodynamics（SPH） — カーネル補間から流体の運動・熱へ [ja]
+
+Source: https://hrkoyama.github.io/numerical-methods-atlas/ja/read/particles-sph/#equation-note-sph
+Coverage: reading
+
+代表例を、固定された共通のh、一定粒子質量、球対称カーネル、外力・粘性のない圧縮性流体に限定します。ρᵢ>0、状態方程式p(ρ,e)を使い、eは単位質量当たりの内部エネルギーです。
+\rho_i=\sum_jm_jW(x_i-x_j,h),\quad\dot x_i=v_i,\qquad \dot v_i=-\sum_jm_j\left(\frac{p_i}{\rho_i^2}+\frac{p_j}{\rho_j^2}\right)\nabla_iW_{ij},\dot e_i=\frac{p_i}{\rho_i^2}\sum_jm_j(v_i-v_j)\cdot\nabla_iW_{ij},\qquad \frac d{dt}\sum_i m_iv_i=0,\quad\frac d{dt}\sum_i m_i\left(\tfrac12|v_i|^2+e_i\right)=0.
+閉じた系の半離散保存は、∇ᵢWᵢⱼ=−∇ⱼWⱼᵢによる対の相殺から従います。時間積分による誤差は別です。可変hには整合したgrad-h項、衝撃波には散逸やRiemann処理を要します。カーネル近似の既存例を、この流体更新の実装・検証済みとは扱いません。
+確認した一次資料：D. J. Price, SPH review (2012) §3.3–3.4の固定hの運動式・内部エネルギー式と保存性を確認。
 
 ## 粒子法とSmoothed Particle Hydrodynamics（SPH） — 1の分割と補正# [ja]
 
@@ -72592,6 +73138,15 @@ n_{k+1}=(1-\alpha)n_k+\alpha\mathcal M[n_k],\qquad 0<\alpha\le1\mathrm{Tr}(\math
 Roothaan, C. C. J. (1951)
 Pulay, P. (1980)
 
+## 量子化学・DFT：何を近似し、何を解くか — 混合率を小さくしても収束しない場合 [ja]
+
+Source: https://hrkoyama.github.io/numerical-methods-atlas/ja/read/quantum-chemistry/#equation-note-scf
+Coverage: reading
+
+自己無撞着解n*の近くでMを微分し、密度誤差δnの一次の写像を調べます。電子数を保つ部分空間など、実際に反復する空間に制限して判定します。
+\delta n_{k+1}=T_\alpha\delta n_k+O(\|\delta n_k\|^2),\qquad T_\alpha=(1-\alpha)I+\alpha M\prime[n_*],\qquad\rho(T_\alpha)<1.M\prime[n_*]v=\mu v\quad\Longrightarrow\quad T_\alpha v=[1+\alpha(\mu-1)]v.
+実固有値μ>1のモードは、どの正のαでもこの単純混合では縮まりません。局所の収縮条件と、大域収束・正しい電子状態の選択は別です。DIISや前処理は写像を変えますが、自動で全問題に収束するわけではありません。
+
 ## 量子化学・DFT：何を近似し、何を解くか — Pulay / DIIS加速 [ja]
 
 Source: https://hrkoyama.github.io/numerical-methods-atlas/ja/read/quantum-chemistry/#diis
@@ -72638,6 +73193,17 @@ Sun, J.; Ruzsinszky, A.; Perdew, J. P. (2015)
 Becke, A. D. (1993)
 Adamo, C.; Barone, V. (1999)
 Vosko, S. H.; Wilk, L.; Nusair, M. (1980)
+
+## 量子化学・DFT：何を近似し、何を解くか — GGAの変分微分とhybridの非局所交換 [ja]
+
+Source: https://hrkoyama.github.io/numerical-methods-atlas/ja/read/quantum-chemistry/#equation-note-xc-functionals
+Coverage: reading
+
+スピン非偏極で境界変分項が消える場合、GGAの密度・勾配依存を変分すると勾配の発散項が現れます。fはエネルギー密度です。
+E_{\rm xc}^{\rm GGA}=\int f(n,\nabla n)\,dr,\qquad v_{\rm xc}=\frac{\partial f}{\partial n}-\nabla\cdot\frac{\partial f}{\partial(\nabla n)}.
+一定混合率0≤a≤1のglobal hybridの代表形は、半局所交換の一部をHF交換へ置き換えます。以下の交換作用は同じスピンの占有スピン軌道で書きます。
+E_{\rm xc}^{\rm hyb}=aE_x^{\rm HF}+(1-a)E_x^{\rm sl}+E_c^{\rm sl},\qquad (\hat v_x^{\rm HF}\phi_i)(r)=-\sum_{j\in\mathrm{occ}}\phi_j(r)\int\frac{\phi_j^*(r\prime)\phi_i(r\prime)}{|r-r\prime|}\,dr\prime.
+この非局所作用を密度だけの局所関数v_x(n)とは同一視しません。実際のB3系や範囲分離hybridは成分・混合率の式が異なり、meta-GGAの軌道依存性も別途指定します。モデル誤差と基底・格子・SCF誤差を分けます。
 
 ## 量子化学・DFT：何を近似し、何を解くか — 擬ポテンシャル・PAW [ja]
 
@@ -72728,6 +73294,15 @@ Aroyo, M. I.; Kirov, A.; Capillas, C.; Perez-Mato, J. M.; Wondratschek, H. (2006
 Hinuma, Y.; Pizzi, G.; Kumagai, Y.; Oba, F.; Tanaka, I. (2017)
 Elcoro, L.; Bradlyn, B.; Wang, Z.; Vergniory, M. G.; Cano, J.; Felser, C.; Bernevig, B. A.; Orobengoa, D.; de la Flor, G.; Aroyo, M. I. (2017)
 Fu, L.; Kane, C. L. (2007)
+
+## 量子化学・DFT：何を近似し、何を解くか — 鏡映で混ざれない状態を式で判定する [ja]
+
+Source: https://hrkoyama.github.io/numerical-methods-atlas/ja/read/quantum-chemistry/#equation-note-band-symmetry
+Coverage: reading
+
+SOCのないsymmorphicな鏡映不変のk線に限定し、単位的な鏡映MとH(k)が可換とします。正規直交な鏡映固有状態における行列要素を比較します。
+M|a\rangle=\eta_a|a\rangle,\quad\eta_a=\pm1,\quad M^\dagger H M=H\quad\Longrightarrow\quad (1-\eta_a^*\eta_b)\langle a|H|b\rangle=0.
+固有値が+1と−1なら非対角結合は零で、対称性を保つ摂動でも混ざりません。同じ固有値なら結合を禁じるこの条件はなく、縮退を要求する式でもありません。SOC・映進・反ユニタリ操作では表現と位相を変更してから判定します。
 
 ## 量子化学・DFT：何を近似し、何を解くか — MP2摂動論 [ja]
 
@@ -75324,6 +75899,15 @@ U(x,0)=\begin{cases}U_L,&x<0,\\U_R,&x>0,\end{cases}\qquad \widehat F_G=F\!\left(
 スカラーの線形移流F(U)=aUならRiemann解を読むだけで風上流束になります。区分一定なら空間1次です。「Godunov型」は近似Riemann流束を使う方法も含む広い呼び方です。既存の公開Godunov型例は、区分一定再構成・近似流束・SSPRK3の組合せで、すべての界面を厳密Riemann解で更新した原法とは区別します。
 F(U)=aU:\qquad \widehat F_G=\begin{cases}aU_L,&a\ge0,\\aU_R,&a<0.\end{cases}
 
+## Godunov・HLL・HLLE・HLLC・Roe：保存則から数値流束を作る — 弱解からエントロピー解を選ぶ [ja]
+
+Source: https://hrkoyama.github.io/numerical-methods-atlas/ja/read/riemann-fluxes/#equation-note-godunov
+Coverage: reading
+
+Riemann問題の弱解だけでは流束が一意に定まらない場合があります。凸なスカラー流束fに対するGodunov流束は、エントロピー解の界面値から次のように書けます。
+\widehat f_G(u_L,u_R)=\begin{cases}\displaystyle\min_{u\in[u_L,u_R]}f(u),&u_L\le u_R,\\\displaystyle\max_{u\in[u_R,u_L]}f(u),&u_L>u_R.\end{cases}f(u)=u^2/2,\quad u_L<0<u_R\quad\Longrightarrow\quad \widehat f_G=0.
+最後はBurgers方程式の原点をまたぐ希薄波です。左右の流束を単に平均したり、膨張衝撃波を選んだりする値とは異なります。スカラー凸流束の式をEuler・MHDの全Riemann解へそのまま拡張しません。
+
 ## Godunov・HLL・HLLE・HLLC・Roe：保存則から数値流束を作る — HLL：2本の波と保存則から中間流束を決める [ja]
 
 Source: https://hrkoyama.github.io/numerical-methods-atlas/ja/read/riemann-fluxes/#hll
@@ -77221,7 +77805,18 @@ Coverage: reading
 
 M=D+Lを選ぶと、1回の前進三角代入に相当します。j<iは新しい値、j>iは古い値です。未知数を並べ替えるとLとUが変わるので、結果の写像と収束速度も一般に変わります。
 \begin{gathered}(D+L)x_{k+1}=b-Ux_k,\\x_i^{k+1}=\frac{b_i-\sum_{j\lt i}a_{ij}x_j^{k+1}-\sum_{j\gt i}a_{ij}x_j^k}{a_{ii}},\\T_{\rm GS}=-(D+L)^{-1}U.\end{gathered}
-実SPD行列なら収束します。対角優位もよく使う十分条件ですが、任意の非対称行列へ拡張した保証ではありません。Jacobiの並列更新を単に順番に実行するだけではなく、代入する反復時刻が異なる方法です。
+実SPD行列なら収束します。別の十分条件は、すべての行で成り立つ狭義対角優位です。Jacobiの並列更新を単に順番に実行するだけではなく、代入する反復時刻が異なる方法です。
+
+## 同じAx=bからThomas・Jacobi・Gauss–Seidel・SOR・マルチグリッドを比べる — 狭義対角優位と、弱い条件の反例 [ja]
+
+Source: https://hrkoyama.github.io/numerical-methods-atlas/ja/read/stationary-linear/#equation-note-gauss-seidel
+Coverage: reading
+
+|a_{ii}|>\sum_{j\ne i}|a_{ij}|\quad(i=1,\ldots,n).
+すべての行での狭義対角優位は十分条件です。等号を許す弱い対角優位だけでは、正則でも不十分です。次の代数的な反例は、誤差の符号を交互に変える固有値−1を持ちます。
+A=\begin{pmatrix}1&1\\-1&1\end{pmatrix},\quad\det A=2,\quad T_{\rm GS}=-(D+L)^{-1}U=\begin{pmatrix}0&-1\\0&-1\end{pmatrix},\quad\rho(T_{\rm GS})=1.
+一般の行列では、本文の反復行列に対するρ(T)<1で判断します。
+確認した一次資料：Netlib Templates §2.4 定常反復の適用条件の節を確認。
 
 ## 同じAx=bからThomas・Jacobi・Gauss–Seidel・SOR・マルチグリッドを比べる — SOR：Gauss–Seidelの補正を緩和する [ja]
 
@@ -77528,6 +78123,15 @@ q_{n+1}=q_n+h p_{n+1/2},\quad
 p_{n+1}=p_{n+1/2}-\frac h2\nabla V(q_{n+1}).
 があります。これは力学のleapfrog／速度Verletで、時間積分ノートの2ステップスカラー漸化式とは異なります。
 
+## シンプレクティック積分：正準写像とエネルギーを分ける — 更新順序と安定性の範囲 [ja]
+
+Source: https://hrkoyama.github.io/numerical-methods-atlas/ja/read/symplectic/#equation-note-symplectic-euler
+Coverage: reading
+
+単位質量の分離可能Hamiltonian H=|p|²/2+V(q)で、kickを先に行う形を固定します。前進Eulerとの違いは、qの更新に新しいpを代入する点です。
+p^{n+1}=p^n-h\nabla V(q^n),\qquad q^{n+1}=q^n+h p^{n+1}.V(q)=\tfrac12\omega^2q^2:\quad \begin{pmatrix}q^{n+1}\\p^{n+1}\end{pmatrix}=M\begin{pmatrix}q^n\\p^n\end{pmatrix},\quad M=\begin{pmatrix}1-h^2\omega^2&h\\-h\omega^2&1\end{pmatrix},\quad\det M=1,\quad\operatorname{tr}M=2-h^2\omega^2.
+この調和例では0<hω<2で増幅固有値が単位円上にあり、反復は有界です。端点や一般の非線形Hamiltonianへの無条件安定性は得られません。固定刻みでのシンプレクティック性、1次精度、時間対称性を持たないことは別々の性質です。
+
 ## シンプレクティック積分：正準写像とエネルギーを分ける — 合成で4次へ# [ja]
 
 Source: https://hrkoyama.github.io/numerical-methods-atlas/ja/read/symplectic/#fourth-order-by-composition
@@ -77537,6 +78141,15 @@ VerletステップをS2(h)とすると、4次合成の一例は、
 S_4(h)=S_2(a h)\,S_2(b h)\,S_2(a h),\qquad
 a=\frac1{2-2^{1/3}},\quad b=-\frac{2^{1/3}}{2-2^{1/3}}.
 です。Yoshida（1990）は高次シンプレクティック合成を発展させます。bが負なので内部部分ステップは時間を逆行します。ここでの滑らかな保存系には適しますが、不可逆な拡散、衝撃波、衝突処理へ単に適用することは正当化されません。高次でも無条件安定や同一コストの優位性は示せません。
+
+## シンプレクティック積分：正準写像とエネルギーを分ける — 4次になる打消し条件 [ja]
+
+Source: https://hrkoyama.github.io/numerical-methods-atlas/ja/read/symplectic/#equation-note-yoshida4
+Coverage: reading
+
+対称な2次写像S₂の対数を滑らかな流れの形式展開で表します。Lは元の流れの生成子です。対称合成では偶数次の対数項が消えるため、次の2条件で3次誤差を打ち消せます。
+\log S_2(h)=hL+h^3E_3+O(h^5),\quad S_4(h)=S_2(ah)S_2(bh)S_2(ah),\quad 2a+b=1,\quad 2a^3+b^3=0.a=\frac1{2-2^{1/3}},\qquad b=-\frac{2^{1/3}}{2-2^{1/3}},\qquad \log S_4(h)=hL+O(h^5).
+bは負です。逆向きの部分流が定義でき、十分に滑らかな保存系が前提です。散逸・拡散の半群、衝突や不連続なイベント、刻み依存の非対称な処理へそのまま移して4次とはしません。
 
 ## シンプレクティック積分：正準写像とエネルギーを分ける — エネルギーと修正Hamiltonian# [ja]
 
@@ -78103,6 +78716,17 @@ Coverage: reading
 \dot p(t)=F(t)-\int_{-\infty}^{t}K(t-t\prime)p(t\prime)dt\prime+\eta(t),\qquad\langle\eta(t)\eta(t\prime)\rangle=mk_BT_0K(|t-t\prime|).du=(F,0)^Tdt-Au\,dt+B\,dW,\qquad AC+CA^T=BB^T,\quad C_{pp}=mk_BT_0.
 安定なAと正定値C、非負のBBᵀを要し、初期補助変数と雑音も整合させます。補助変数消去が有効な記憶核を作ります。非平衡の量子浴近似は古典正準の揺動散逸設定と区別し、電子状態計算と同一視しません。
 
+## 温度制御を式で比較する：揺らぎ・摩擦・対運動量 — 浴の共分散と全系の正準不変性 [ja]
+
+Source: https://hrkoyama.github.io/numerical-methods-atlas/ja/read/thermostat-equations/#equation-note-generalized-langevin
+Coverage: reading
+
+du=−Au dt+B dWだけの定常共分散条件と、Hamiltonianの力F(q)をpへ結合した全系の条件を分けます。1つの物理運動量pと補助変数sなら、十分な平衡設定は次のブロック対角共分散です。
+C=\begin{pmatrix}mk_BT_0&0\\0&C_{ss}\end{pmatrix}\succ0,\quad AC+CA^T=BB^T,\quad\operatorname{Re}\lambda(A)>0,\qquad C^{-1}e_p=\frac{e_p}{mk_BT_0}.
+最後の関係で、q̇=p/mとṗ=FのLiouville項が正準密度上で打ち消し合います。C_ppだけを合わせ、C_ps≠0を任意に許す条件では、この打消しは一般に得られません。力を凍結した浴部分は次のGaussian核で厳密に進められます。
+u^+=e^{-Ah}u+\xi,\qquad\xi\sim N\!\left(0,C-e^{-Ah}Ce^{-A^Th}\right).
+これは浴部分だけの厳密性で、力・座標との有限刻み分割や有限時間でのエルゴード性を保証しません。
+
 ## 温度制御を式で比較する：揺らぎ・摩擦・対運動量 — DPD：対称な対雑音と散逸を対応させる [ja]
 
 Source: https://hrkoyama.github.io/numerical-methods-atlas/ja/read/thermostat-equations/#dpd-thermostat
@@ -78479,6 +79103,15 @@ y^{n+1}=y^{n-1}+2z y^n,\qquad
 です。zがゼロへ向かうと+1へ近づく根が物理モード、−1へ近づく根がステップごとに交互に変わる計算モードを担います。両方の根と重複度が重要です。z=i sigmaでは、|sigma|<1なら異なる2根の絶対値は1です。|sigma|=1では重根によって線形増大する解があり得るため、一般的な有界性の主張に端点を含めてはいけません。その上では一方の根が等比的に増幅します。
 y(0)に加えて開始値が必要です。本実装ではRK4で1ステップ進め、必要に応じてy(1)へ実摂動epsilonを加えます。lambda=0なら、偶数番目の標本は1、奇数番目は1+epsilonとなり、計算モードを直接示せます。ノートの振動子では物理モードも同時に変化します。
 Robert–Asselin系などの時間フィルターは、減衰と精度のトレードオフを伴って挙動を変えます。Williams（2009）を参照してください。初版にはフィルターを適用していません。
+
+## 時間積分とleapfrog法 — 減衰問題で計算モードが増える理由 [ja]
+
+Source: https://hrkoyama.github.io/numerical-methods-atlas/ja/read/time-integration/#equation-note-leapfrog
+Coverage: reading
+
+テスト方程式のλを負の実数とし、η=−hλ>0を置きます。特性方程式のもう一方の根は次のとおりです。
+\xi_-=-\eta-\sqrt{1+\eta^2},\qquad |\xi_-|=\eta+\sqrt{1+\eta^2}>1.
+したがって、負の実軸上には絶対安定な区間がありません。開始値の誤差や丸めがこの寄生モードを励起します。振動問題での有用性と、散逸的・剛性のある問題への適性は分けて判断します。この増幅根の議論だけで、固定した有限時間での整合性・収束性まで否定するものではありません。
 
 ## 時間積分とleapfrog法 — 粒子leapfrogは別の定式化# [ja]
 
@@ -124341,6 +124974,17 @@ Coverage: reading
 灰色近似は周波数を積分する選択です。一方、VEF/VETは角度分布から圧力閉包を求めます。灰色であることだけでは、拡散近似やM1、VEFのどれを使うかは決まりません。
 ここでは静止媒質、一定の全減衰係数σtと等方散乱係数σs、正の等方輻射源qを扱います。角度平均をdΩ/(4π)、c=1とし、E・H・Kは規格化したエネルギー・流束・圧力モーメントです。通常の角度積分による物理量には共通の4π因子を戻します。
 \boldsymbol\Omega\cdot\nabla I+\sigma_tI=\sigma_sE+q,\quad E=\langle I\rangle,\quad\langle g\rangle=\frac{1}{4\pi}\int_{S^2}g\,d\Omega\mathsf D=\frac{\langle\boldsymbol\Omega\boldsymbol\Omega^{\mathsf T}I\rangle}{E},\quad\mathsf K=\mathsf DE,\quad f= D_{xx}\nabla\cdot\boldsymbol H+\sigma_aE=q,\quad\sigma_t\boldsymbol H+\nabla\cdot(\mathsf DE)=0,\quad\sigma_a=\sigma_t-\sigma_s
+
+## 可変Eddington因子・テンソル：角度輸送でモーメントを閉じる — 周期定常解と閉包が満たす条件 [ja]
+
+Source: https://hrkoyama.github.io/numerical-methods-atlas/ja/read/variable-eddington/#equation-note-variable-eddington-factor
+Coverage: reading
+
+本文の周期・一定係数・q>0のモデルでは、受動媒質0≤σ_s≤σ_tを仮定しても、吸収が零なら定常の収支が合いません。領域積分すると必要条件が得られます。
+\sigma_a\int E\,dx=\int q\,dx>0,\qquad\sigma_a=\sigma_t-\sigma_s>0.
+零吸収なら、零の総源または境界からの流出など別の条件が必要です。さらにI≥0、E>0なら、角度平均を確率分布として使い、次の閉包の実現可能性条件が得られます。
+h=H/E,\qquad D=D^T\succeq0,\quad\operatorname{tr}D=1,\quad D-hh^T\succeq0,\qquad 0\le f=D_{xx}\le1.
+これらは角度分布の共分散の条件です。細いビームではDが階数落ちし得るため、一様楕円性や外部反復の収束保証まで意味しません。
 
 ## 可変Eddington因子・テンソル：角度輸送でモーメントを閉じる — 角度輸送とモーメント解の反復 [ja]
 

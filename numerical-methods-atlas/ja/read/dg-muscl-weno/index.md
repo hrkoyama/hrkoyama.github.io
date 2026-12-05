@@ -179,3 +179,68 @@ MUSCLは勾配の制限、WENOは候補の非線形重み、DGは多項式モー
 - H. T. Huynh (2014). On Formulations of Discontinuous Galerkin and Related Methods for Conservation Laws. https://ntrs.nasa.gov/api/citations/20140009969/downloads/20140009969.pdf
 - Bram van Leer (1979). Towards the ultimate conservative difference scheme. V. A second-order sequel to Godunov’s method. https://doi.org/10.1016/0021-9991(79)90145-1
 - Rafael Borges, Monique Carmona, Bruno Costa and Wai Sun Don (2008). An improved weighted essentially non-oscillatory scheme for hyperbolic conservation laws. https://doi.org/10.1016/j.jcp.2007.11.038
+
+<!-- method-explanations-markdown -->
+## 式の補足と適用条件
+
+### TVDを述べるときの流束・制限・CFL
+
+[該当する式の節](https://hrkoyama.github.io/numerical-methods-atlas/ja/read/dg-muscl-weno/#muscl)
+
+一定速度a>0の線形移流、上流流束a(uᵢ+sᵢ/2)、前進Eulerを考えます。Δᵢ=uᵢ−uᵢ₋₁、C=aΔt/Δxとし、Sweby領域の制限が0≤sᵢ/Δᵢ≤2および0≤sᵢ₋₁/Δᵢ≤2を与える場合です。
+
+$$
+u_i^+=u_i-c_i\Delta_i,\qquad c_i=C\left(1+\frac{s_i}{2\Delta_i}-\frac{s_{i-1}}{2\Delta_i}\right),\qquad 0\le c_i\le2C\le1\quad(C\le1/2).
+$$
+
+$$
+\Delta_i^+=(1-c_i)\Delta_i+c_{i-1}\Delta_{i-1}\quad\Longrightarrow\quad \sum_i|\Delta_i^+|\le\sum_i|\Delta_i|\quad\text{(periodic grid)}.
+$$
+
+Δᵢ=0なら対応する2つの制限勾配を0として元の更新式を使い、0/0は計算しません。SSP時間積分は許された前進Euler写像の凸結合としてこの十分条件を継承します。これは本文の制限関数章とも共通の十分条件で、任意の系・流束・MUSCL–Hancockに同じCFLを保証する定理ではありません。
+
+### 重みの誤差から界面精度を読む
+
+[該当する式の節](https://hrkoyama.github.io/numerical-methods-atlas/ja/read/dg-muscl-weno/#weno)
+
+滑らかな関数の正確なセル平均、一様格子を仮定します。3つの候補pₖは界面値u_fの3次近似、線形最適重みdₖの和は5次近似です。重みの和が1なら誤差を次のように分けられます。
+
+$$
+\sum_k\omega_k p_k-u_f=\left(\sum_kd_kp_k-u_f\right)+\sum_k(\omega_k-d_k)(p_k-u_f),\qquad \sum_k\omega_k=\sum_kd_k=1.
+$$
+
+$$
+p_k-u_f=O(h^3),\quad \sum_kd_kp_k-u_f=O(h^5),\quad \omega_k-d_k=O(h^2)\quad\Longrightarrow\quad \sum_k\omega_kp_k-u_f=O(h^5).
+$$
+
+したがって、βₖ・τ・εと重みの式からωₖ−dₖの次数を調べます。臨界点とεのh依存で評価が変わるため、JSが必ず何次へ落ちる、Zが常に5次を回復すると一律には言えません。これは有限体積の界面再構成の十分条件で、流束差分や時間離散まで含む全体の5次精度の証明ではありません。
+
+### 重みの誤差から界面精度を読む
+
+[該当する式の節](https://hrkoyama.github.io/numerical-methods-atlas/ja/read/dg-muscl-weno/#weno-weights)
+
+滑らかな関数の正確なセル平均、一様格子を仮定します。3つの候補pₖは界面値u_fの3次近似、線形最適重みdₖの和は5次近似です。重みの和が1なら誤差を次のように分けられます。
+
+$$
+\sum_k\omega_k p_k-u_f=\left(\sum_kd_kp_k-u_f\right)+\sum_k(\omega_k-d_k)(p_k-u_f),\qquad \sum_k\omega_k=\sum_kd_k=1.
+$$
+
+$$
+p_k-u_f=O(h^3),\quad \sum_kd_kp_k-u_f=O(h^5),\quad \omega_k-d_k=O(h^2)\quad\Longrightarrow\quad \sum_k\omega_kp_k-u_f=O(h^5).
+$$
+
+したがって、βₖ・τ・εと重みの式からωₖ−dₖの次数を調べます。臨界点とεのh依存で評価が変わるため、JSが必ず何次へ落ちる、Zが常に5次を回復すると一律には言えません。これは有限体積の界面再構成の十分条件で、流束差分や時間離散まで含む全体の5次精度の証明ではありません。
+
+### 上流流束が散逸させる量
+
+[該当する式の節](https://hrkoyama.github.io/numerical-methods-atlas/ja/read/dg-muscl-weno/#dg)
+
+周期境界の一定速度aの線形移流に限り、空間積分を厳密に評価する半離散DGを考えます。試験関数をu_hとし、各要素の部分積分と界面寄与を足すと、跳び[u_h]による散逸が残ります。
+
+$$
+\frac12\frac{d}{dt}\sum_K\int_K u_h^2\,dx=-\frac{|a|}{2}\sum_{\text{faces}}[u_h]^2\le0.
+$$
+
+これはL²エネルギーの安定性です。TVD、節点ごとの正値性、非線形系のエントロピー安定性、任意の時間刻みでの安定性は別の条件を要します。求積のaliasing、流束、制限と時間積分を指定してから一般化します。
+
+<!-- /method-explanations-markdown -->

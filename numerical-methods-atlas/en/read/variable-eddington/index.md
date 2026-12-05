@@ -106,3 +106,26 @@ One group contains two lightweight fixed verification cases. VEF and VET are rel
 - Yan-Fei Jiang and James M. Stone and Shane W. Davis (2012). A Godunov Method for Multidimensional Radiation Magnetohydrodynamics based on a variable Eddington tensor. https://doi.org/10.1088/0067-0049/199/1/14
 - Shane W. Davis and James M. Stone and Yan-Fei Jiang (2012). A Radiation Transfer Solver for Athena using Short Characteristics. https://arxiv.org/pdf/1201.2222
 - M. Aaron Skinner and Eve C. Ostriker (2013). A Two-moment Radiation Hydrodynamics Module in Athena Using a Time-explicit Godunov Method. https://doi.org/10.1088/0067-0049/206/2/21
+
+<!-- method-explanations-markdown -->
+## Equation notes and applicability
+
+### Periodic steady solvability and closure constraints
+
+[Defining-equation section](https://hrkoyama.github.io/numerical-methods-atlas/en/read/variable-eddington/#model)
+
+For the stated periodic, constant-coefficient model with q>0, passivity 0≤σ_s≤σ_t alone is insufficient. Integration gives the necessary balance
+
+$$
+\sigma_a\int E\,dx=\int q\,dx>0,\qquad\sigma_a=\sigma_t-\sigma_s>0.
+$$
+
+Zero absorption requires a different balance, such as zero total source or boundary leakage. For I≥0 and E>0, the normalized angular distribution also implies
+
+$$
+h=H/E,\qquad D=D^T\succeq0,\quad\operatorname{tr}D=1,\quad D-hh^T\succeq0,\qquad 0\le f=D_{xx}\le1.
+$$
+
+These are covariance constraints. A narrow beam can make D rank deficient, so they imply neither uniform ellipticity nor convergence of the outer iteration.
+
+<!-- /method-explanations-markdown -->

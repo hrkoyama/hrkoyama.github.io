@@ -58,7 +58,7 @@ M=D+Lを選ぶと、1回の前進三角代入に相当します。j<iは新し�
 $$
 \begin{gathered}(D+L)x_{k+1}=b-Ux_k,\\x_i^{k+1}=\frac{b_i-\sum_{j\lt i}a_{ij}x_j^{k+1}-\sum_{j\gt i}a_{ij}x_j^k}{a_{ii}},\\T_{\rm GS}=-(D+L)^{-1}U.\end{gathered}
 $$
-実SPD行列なら収束します。対角優位もよく使う十分条件ですが、任意の非対称行列へ拡張した保証ではありません。Jacobiの並列更新を単に順番に実行するだけではなく、代入する反復時刻が異なる方法です。
+実SPD行列なら収束します。別の十分条件は、すべての行で成り立つ狭義対角優位です。Jacobiの並列更新を単に順番に実行するだけではなく、代入する反復時刻が異なる方法です。
 
 SOR：Gauss–Seidelの補正を緩和する
 
@@ -137,3 +137,26 @@ $$
 ## 文献
 
 - R. Barrett et al. (1994). Templates for the Solution of Linear Systems: stationary iterations and multigrid. https://netlib.org/templates/templates.html
+
+<!-- method-explanations-markdown -->
+## 式の補足と適用条件
+
+### 狭義対角優位と、弱い条件の反例
+
+[該当する式の節](https://hrkoyama.github.io/numerical-methods-atlas/ja/read/stationary-linear/#gauss-seidel)
+
+$$
+|a_{ii}|>\sum_{j\ne i}|a_{ij}|\quad(i=1,\ldots,n).
+$$
+
+すべての行での狭義対角優位は十分条件です。等号を許す弱い対角優位だけでは、正則でも不十分です。次の代数的な反例は、誤差の符号を交互に変える固有値−1を持ちます。
+
+$$
+A=\begin{pmatrix}1&1\\-1&1\end{pmatrix},\quad\det A=2,\quad T_{\rm GS}=-(D+L)^{-1}U=\begin{pmatrix}0&-1\\0&-1\end{pmatrix},\quad\rho(T_{\rm GS})=1.
+$$
+
+一般の行列では、本文の反復行列に対するρ(T)<1で判断します。
+
+[Netlib Templates §2.4](https://netlib.org/templates/templates.html) 定常反復の適用条件の節を確認。
+
+<!-- /method-explanations-markdown -->

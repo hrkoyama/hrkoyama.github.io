@@ -129,3 +129,38 @@ Links lead to existing educational code and dated verification records. This rea
 - L. H. Auer and Dimitri Mihalas (1970). On the Use of Variable Eddington Factors in Non-LTE Stellar Atmospheres Computations. https://doi.org/10.1093/mnras/149.1.65
 - M. Aaron Skinner and Eve C. Ostriker (2013). A Two-moment Radiation Hydrodynamics Module in Athena Using a Time-explicit Godunov Method. https://doi.org/10.1088/0067-0049/206/2/21
 - Shu-ichiro Inutsuka (2002). Reformulation of Smoothed Particle Hydrodynamics with Riemann Solver: author preprint. https://arxiv.org/pdf/astro-ph/0206401
+
+<!-- method-explanations-markdown -->
+## Equation notes and applicability
+
+### Moment evolution obtained by angular integration
+
+[Defining-equation section](https://hrkoyama.github.io/numerical-methods-atlas/en/read/coupled-field-steps/#radiation-transport)
+
+Use E=c⁻¹∫I dΩ, F=∫ΩI dΩ and P=c⁻¹∫ΩΩI dΩ as above. Take isotropic η, angle-independent absorption κ and no scattering.
+
+$$
+\frac1c\partial_tI+\Omega\cdot\nabla I=\eta-\kappa I\quad\Longrightarrow\quad \partial_tE+\nabla\cdot F=4\pi\eta-c\kappa E,\qquad \partial_tF+c^2\nabla\cdot P=-c\kappa F.
+$$
+
+$$
+P=DE,\quad D\simeq I_3/3,\quad\partial_tF\simeq0\quad\Longrightarrow\quad F\simeq-\frac{c}{3\kappa}\nabla E\quad(\kappa>0).
+$$
+
+The diffusion law adds optically thick, nearly isotropic and quasistationary-flux assumptions. M1 uses the stated D and need not represent crossing beams. Scattering changes moment source terms; this continuous limit alone does not prove an asymptotic-preserving discretization.
+
+### Scales required for local collision sampling
+
+[Defining-equation section](https://hrkoyama.github.io/numerical-methods-atlas/en/read/coupled-field-steps/#dsmc)
+
+The representative model is dilute-gas binary Boltzmann collisions. With F_N molecules per simulator, N_c simulators and cell volume V, estimate number density and mean collision time by
+
+$$
+n\simeq F_NN_c/V,\qquad \tau_{\rm coll}^{-1}\simeq n\langle g\sigma(g)\rangle,\qquad \Delta t/\tau_{\rm coll}\ll1.
+$$
+
+Resolve cell transit time as well. Collision cells should be no larger than the mean-free-path scale and should resolve macroscopic gradients. These locality conditions are not a single universal constant threshold for every cross section or nonequilibrium distribution. Particle count and statistical uncertainty remain separate.
+
+[SPARTA compute dt/grid](https://sparta.github.io/doc/compute_dt_grid.html) Selected collision-time and cell-transit timestep restrictions.
+
+<!-- /method-explanations-markdown -->

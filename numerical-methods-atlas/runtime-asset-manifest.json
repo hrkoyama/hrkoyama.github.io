@@ -6,14 +6,14 @@
       "source": "frontend/atlas/app.js",
       "output": "numerical-methods-atlas/app.js",
       "source_sha256": "6e4b92097f65b269dd3722c34e6440a30674ea88d1eb1c90f3148f450f519ecd",
-      "sha256": "d8825e862fc4314f23af6a2e95cfe0e8efe64ae0f3fd2c31481ef468d2ba7536",
+      "sha256": "36321e9abcf2040abe460cdf1e670c053ac5e41247505e87f91e912ee9effcc6",
       "dependencies": {
-        "numerical-methods-atlas/atlas-runtime-data.mjs": "b843289a37dedb24e99a72cd82201d64ed9e5c17dc0a4e3bab410a67ca544c2c",
+        "numerical-methods-atlas/atlas-runtime-data.mjs": "aec2b408e65f543359536fbe8dea0db2b0c9b4c7427f9ef2a904dac6f5397572",
         "numerical-methods-atlas/chapter-resources.mjs": "531b38572a0634df2bbc0e1b51cef7926d8ecad3a02e234beb62fb338e50825f",
         "numerical-methods-atlas/coverage.js": "6ff11947c360a1292179c333c5226356494ba5a1ebedc1dae7b5cf0f3ae92d0b",
         "numerical-methods-atlas/coverage.json": "c342ef4f8a09dc11dd685b47ce940a1118078868c5b5165badda42164669c072",
         "numerical-methods-atlas/home-navigation.mjs": "050dff43d614b50da2df81975184872befec25b0191b169b03e44a84e2752646",
-        "numerical-methods-atlas/home-overview.js": "f6c89be74c5861b961353e248073ab1b36cf411f5f00e582a5e43ae350c98560",
+        "numerical-methods-atlas/home-overview.js": "fb314965121cf24b6aa7ebc389c0a07bdd393e7c019b737b10d08bf57df95940",
         "numerical-methods-atlas/locales/messages.json": "5afdb797b5d4cd4464220baa7112e0c0a68fbb1e344c35182c58bd9111b91253",
         "numerical-methods-atlas/references.json": "2a14fce8102c3485e86c8cafa1629e4ed9ba1948b499be92851692451549e864",
         "numerical-methods-atlas/wave-evolution.js": "f53bf3879d2a8531da1bc22422b074c3850324afde54898ecc9e036b5bfdb7e8"
@@ -22,11 +22,11 @@
   ],
   "data_sources": {
     "catalog/atlas-purpose.json": "15c6faa14bfcf9e09afa477c274fec7793272b2867d48c9c51cc51924745e1da",
-    "numerical-methods-atlas/content.ja.json": "dc6fc077492bfe5708e7d7fd0ff0eb245ef4b5edb5a99534b42be17865164a6b",
-    "numerical-methods-atlas/content.en.json": "f330951711e8d6786b49dffeeabd8a1d29c7115a56105f464f096cfee9069775"
+    "numerical-methods-atlas/content.ja.json": "825aefe3727573d94537d7258c8c69f7f6e5124a923617d92050db05ec9a9084",
+    "numerical-methods-atlas/content.en.json": "580922235ed11b40f1f41a8e17c4b9e79e47627c54726ed2b501f62d185d19c3"
   },
   "generated_data": {
     "url": "/numerical-methods-atlas/atlas-runtime-data.mjs",
-    "sha256": "b843289a37dedb24e99a72cd82201d64ed9e5c17dc0a4e3bab410a67ca544c2c"
+    "sha256": "aec2b408e65f543359536fbe8dea0db2b0c9b4c7427f9ef2a904dac6f5397572"
   }
 }

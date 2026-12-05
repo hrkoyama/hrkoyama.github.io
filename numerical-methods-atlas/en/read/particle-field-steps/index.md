@@ -156,3 +156,24 @@ Links lead to existing educational code and dated verification records. This rea
 
 - U. Essmann, L. Perera, M. L. Berkowitz, T. Darden, H. Lee and L. G. Pedersen (1995). A smooth particle mesh Ewald method: selected interpolation equations. https://biomolmd.org/mw/images/e/e0/Spme.pdf
 - L. Greengard and V. Rokhlin (1987). A Fast Algorithm for Particle Simulations: expansions and translations. https://web.stanford.edu/class/cme324/classics/greengard-rokhlin.pdf
+
+<!-- method-explanations-markdown -->
+## Equation notes and applicability
+
+### Neighbour exclusions and the self-force convention
+
+[Defining-equation section](https://hrkoyama.github.io/numerical-methods-atlas/en/read/particle-field-steps/#p3m)
+
+Exclude j=i from Nᵢ. A general discrete PM response need not have K_h(i,i)=0, so write the self-subtracted form explicitly:
+
+$$
+a_i=a_i^{\rm PM}-m_iK_h(i,i)+\sum_{\substack{j\in\mathcal N_i\\j\ne i}}m_j\{K_{\rm target}(x_i-x_j)-K_h(i,j)\}.
+$$
+
+With matched assignment/interpolation weights wᵢ and a skew product DG_h, the identity below gives zero self-response and removes the subtraction. A periodic translation-invariant symmetric G_h commuting with centred D is one example. Recheck the property when changing boundaries, kernels or differentiation.
+
+$$
+(DG_h)^T=-DG_h\quad\Longrightarrow\quad K_h(i,i)=-w_i^T DG_hw_i=0.
+$$
+
+<!-- /method-explanations-markdown -->

@@ -344,7 +344,7 @@
   "source_sha256": {
     "catalog/atlas-chapter-links.json": "25052f683597a0f4ad507eaed60c1e3d076628bdbd6501968998b1cbb7a194fe",
     "catalog/atlas-depth-expansion.json": "95872774fa0a0cca0340226eca5f953996e634fcc7674197892e1eae7537ca96",
-    "catalog/atlas-detailed-reading.json": "37f91292a8c8bd2348beb3d88be69396a991c7c0b8d908d9ef672250a17dbdbd",
+    "catalog/atlas-detailed-reading.json": "ee7e6ed0208d5519ec40d42f1b78d023e945770fa9357472b8e8d3668e58d477",
     "catalog/atlas-equations.json": "ecf174410cb43ef1f584f0c3cb50dd790ecc5a41db7bc0040e63b14ba91716a8",
     "catalog/atlas-execution-discovery.json": "59d15442970b7141e411d7d9095476afcb49f7407489f8d1fc727cd965f37f2f",
     "catalog/atlas-execution-examples.json": "b67c3635f42660eaa208073af8addf82777b26337e1b7f2792987f4116fb37c2",

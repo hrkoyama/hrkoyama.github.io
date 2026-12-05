@@ -148,3 +148,34 @@ $$
 - Carl de Boor (1972). On calculating with B-splines. https://doi.org/10.1016/0021-9045(72)90080-9
 - SciPy developers (2026). PchipInterpolator: weighted harmonic slopes and shape conditions. https://docs.scipy.org/doc/scipy/reference/generated/scipy.interpolate.PchipInterpolator.html
 - Sandia National Laboratories / Dakota developers (2026). Stochastic Expansion Methods: Smolyak hierarchical and combination rules. https://snl-dakota.github.io/docs/6.17.0/users/usingdakota/theory/stochastic.html
+
+<!-- method-explanations-markdown -->
+## 式の補足と適用条件
+
+### 幾何収束には解析接続の条件がある
+
+[該当する式の節](https://hrkoyama.github.io/numerical-methods-atlas/ja/read/approximation-quadrature-steps/#chebyshev)
+
+次数nのLobatto補間を考えます。fが焦点±1のBernstein楕円Eρ（ρ>1）の近傍まで解析的に続き、その閉領域で|f|≤Mなら、次の一様誤差評価が使えます。
+
+$$
+E_\rho:\quad z=\tfrac12(w+w^{-1}),\ |w|=\rho,\qquad\|f-p_n\|_\infty\le\frac{4M\rho^{-n}}{\rho-1}.
+$$
+
+近い複素特異点は使えるρを小さくします。無限回微分可能でも、この解析性がなければ幾何収束を自動では主張できません。節点で捉えられない細いピークと、丸めによる停滞も別に考えます。
+
+[Chebfun Guide §4.5, Theorem 3](https://www.chebfun.org/docs/guide/guide04.html) 解析関数の補間誤差評価を確認。
+
+### どの仮定で評価回数を減らせるか
+
+[該当する式の節](https://hrkoyama.github.io/numerical-methods-atlas/ja/read/approximation-quadrature-steps/#smolyak-sparse-grid)
+
+本文と同じ|i|≤qの階層和を使います。完全なテンソル階層展開が絶対収束し、混合方向の各増分が次のように減ると仮定します。これは任意の高次元関数に成り立つ仮定ではありません。
+
+$$
+\left|(\Delta_{i_1}\otimes\cdots\otimes\Delta_{i_d})f\right|\le C2^{-r|i|},\quad r>0,\qquad |If-A(q,d)f|\le C\sum_{s>q}\binom{s-1}{d-1}2^{-rs}=O(q^{d-1}2^{-rq}).
+$$
+
+Ifは完全な積分則の極限です。1次元レベルiの節点数がO(2ⁱ)なら、この打切り和の評価回数の上界はO(2^q q^(d−1))です。入れ子性で評価を共有できますが、混合正則性を欠く関数の誤差や大きな次元定数は消えません。符号付き重みなので、正の関数から正の近似積分が得られる保証もありません。
+
+<!-- /method-explanations-markdown -->

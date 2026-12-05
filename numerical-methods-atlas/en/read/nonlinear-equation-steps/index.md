@@ -111,3 +111,24 @@ Links lead to existing educational code and dated verification records. This rea
 - Atilim Gunes Baydin, Barak A. Pearlmutter, Alexey Andreyevich Radul and Jeffrey Mark Siskind (2018). Automatic Differentiation in Machine Learning: a Survey. https://www.jmlr.org/papers/v18/17-468.html
 - Larry Armijo (1966). Minimization of functions having Lipschitz continuous first partial derivatives. https://doi.org/10.2140/pjm.1966.16.1
 - PETSc developers (2026). SNES nonlinear solvers: Newton, trust regions and termination. https://petsc.org/release/manual/snes/
+
+<!-- method-explanations-markdown -->
+## Equation notes and applicability
+
+### Checking fold traversal with the bordered matrix
+
+[Defining-equation section](https://hrkoyama.github.io/numerical-methods-atlas/en/read/nonlinear-equation-steps/#pseudo-arclength-continuation)
+
+A regular curve F(x,λ)=0 has rank [Fₓ Fλ]=n. With positive-definite arclength metric W, current tangent t and previous tangent tₖ, the bordered Newton matrix is nonsingular if tₖᵀWt≠0.
+
+$$
+B=\begin{pmatrix}F_x&F_\lambda\\ t_k^TW\end{pmatrix},\qquad \ker[F_x\ F_\lambda]=\operatorname{span}\{t\},\qquad t_k^TWt\ne0.
+$$
+
+$$
+F(x,\lambda)=x^2-\lambda:\quad (x,\lambda)=(0,0),\quad W=I,\quad t_k=t=(1,0)^T,\quad B=\begin{pmatrix}0&-1\\1&0\end{pmatrix}.
+$$
+
+At this fold, B is invertible although Fₓ=0. Rank loss at a branch point or nearly orthogonal tangents after a large step removes this guarantee.
+
+<!-- /method-explanations-markdown -->

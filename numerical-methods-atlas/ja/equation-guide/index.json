@@ -334,7 +334,7 @@
         },
         {
           "id": "lu-partial-pivoting",
-          "name": "部分ピボットLU",
+          "name": "部分ピボットLUと混合精度反復改良",
           "url": "/numerical-methods-atlas/ja/read/linear-algebra-steps/#lu-partial-pivoting"
         },
         {
@@ -1067,12 +1067,12 @@
         },
         {
           "id": "pseudopotentials",
-          "name": "擬ポテンシャル",
+          "name": "擬ポテンシャル・PAW",
           "url": "/numerical-methods-atlas/ja/read/electronic-structure-steps/#pseudopotentials"
         },
         {
           "id": "coupled-cluster",
-          "name": "結合クラスター（CC）",
+          "name": "結合クラスター・CCSD(T)",
           "url": "/numerical-methods-atlas/ja/read/electronic-structure-steps/#coupled-cluster"
         },
         {
@@ -1347,9 +1347,9 @@
     }
   ],
   "source_sha256": {
-    "catalog/atlas-equation-guide.json": "1522ead7dfccc6e4515d6d3cca52f2452b83593f86e32af6babf3401cfbf20f5",
+    "catalog/atlas-equation-guide.json": "ed2a7c4d6d0f7aec68d5890bf416d59d20dc965e5c7efd0af0062867bc8b315e",
     "catalog/atlas-methods.json": "0cc0a7140dd7fbf6563ce88d986f2333a931a6bfc44a6f4da5dae8c6e280292a",
-    "catalog/atlas-detailed-reading.json": "37f91292a8c8bd2348beb3d88be69396a991c7c0b8d908d9ef672250a17dbdbd",
+    "catalog/atlas-detailed-reading.json": "ee7e6ed0208d5519ec40d42f1b78d023e945770fa9357472b8e8d3668e58d477",
     "catalog/atlas-reading-index.json": "dfe856b12bccadde77973d51cc07ebf020022204b3013fe9a9c189bb702d194c"
   }
 }

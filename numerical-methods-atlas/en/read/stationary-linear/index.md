@@ -58,7 +58,7 @@ Choose M=D+L, equivalent to a forward triangular solve. Components j<i use new v
 $$
 \begin{gathered}(D+L)x_{k+1}=b-Ux_k,\\x_i^{k+1}=\frac{b_i-\sum_{j\lt i}a_{ij}x_j^{k+1}-\sum_{j\gt i}a_{ij}x_j^k}{a_{ii}},\\T_{\rm GS}=-(D+L)^{-1}U.\end{gathered}
 $$
-It converges for real SPD matrices; diagonal dominance is another common sufficient condition. This is not a guarantee for arbitrary nonsymmetric matrices. The distinction from Jacobi is which iterate is substituted, not merely the order in which an unchanged Jacobi formula is executed.
+It converges for real SPD matrices. A separate sufficient condition is strict diagonal dominance in every row. The distinction from Jacobi is which iterate is substituted, not merely the order in which an unchanged Jacobi formula is executed.
 
 SOR: relax the Gauss–Seidel correction
 
@@ -137,3 +137,26 @@ Links lead to existing educational code and dated verification records. This rea
 ## Sources
 
 - R. Barrett et al. (1994). Templates for the Solution of Linear Systems: stationary iterations and multigrid. https://netlib.org/templates/templates.html
+
+<!-- method-explanations-markdown -->
+## Equation notes and applicability
+
+### Strict dominance and a counterexample to weak dominance
+
+[Defining-equation section](https://hrkoyama.github.io/numerical-methods-atlas/en/read/stationary-linear/#gauss-seidel)
+
+$$
+|a_{ii}|>\sum_{j\ne i}|a_{ij}|\quad(i=1,\ldots,n).
+$$
+
+Strict row diagonal dominance is sufficient. Weak dominance alone is insufficient even for a nonsingular matrix: this algebraic counterexample has an alternating error mode with eigenvalue −1.
+
+$$
+A=\begin{pmatrix}1&1\\-1&1\end{pmatrix},\quad\det A=2,\quad T_{\rm GS}=-(D+L)^{-1}U=\begin{pmatrix}0&-1\\0&-1\end{pmatrix},\quad\rho(T_{\rm GS})=1.
+$$
+
+For a general matrix, use the iteration-matrix criterion ρ(T)<1.
+
+[Netlib Templates §2.4](https://netlib.org/templates/templates.html) Selected stationary-iteration applicability section.
+
+<!-- /method-explanations-markdown -->

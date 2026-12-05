@@ -181,3 +181,24 @@ python -m pytest tests/test_autodiff.py
 - Seppo Linnainmaa (1976). Taylor expansion of the accumulated rounding error. https://doi.org/10.1007/bf01931367
 - Atilim Gunes Baydin, Barak A. Pearlmutter, Alexey Andreyevich Radul and Jeffrey Mark Siskind (2018). Automatic Differentiation in Machine Learning: a Survey. https://www.jmlr.org/papers/v18/17-468.html
 - The JAX authors (2026). The Autodiff Cookbook. https://docs.jax.dev/en/latest/notebooks/autodiff_cookbook.html
+
+<!-- method-explanations-markdown -->
+## 式の補足と適用条件
+
+### 逆伝播では共有節点の寄与を加算する
+
+[該当する式の節](https://hrkoyama.github.io/numerical-methods-atlas/ja/read/automatic-differentiation/#forward-mode)
+
+計算グラフの節点zⱼ=gⱼ(zparents)について、JVPは接方向を前へ、VJPは出力の重みから随伴を後ろへ流します。逆向きでは、同じ節点へ戻る寄与を上書きせず加算します。
+
+$$
+\dot z_j=\sum_{i\in\mathrm{parents}(j)}\frac{\partial g_j}{\partial z_i}\dot z_i,\qquad \bar z_i\mathrel{+}=\left(\frac{\partial g_j}{\partial z_i}\right)^T\bar z_j,\qquad \bar y=w\ \Longrightarrow\ \bar x=J^Tw.
+$$
+
+$$
+u=x^2,\quad v=\sin u,\quad L=u+v:\qquad\bar u=1+\cos u,\quad\frac{dL}{dx}=2x(1+\cos(x^2)).
+$$
+
+共有されたuの直接経路とsinを通る経路の両方が必要です。高階微分やHessian–vector積には対応する滑らかさを要し、分岐で選ばれた経路の微分が元の非滑らかな写像の一意な微分とは限りません。
+
+<!-- /method-explanations-markdown -->

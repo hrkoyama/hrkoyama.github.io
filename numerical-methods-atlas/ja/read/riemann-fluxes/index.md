@@ -129,3 +129,24 @@ MUSCL・WENO・DGは界面状態の作り方と保持する未知数の違いを
 - Eleuterio F. Toro (2012). The HLLC Riemann Solver. https://www.prague-sum.com/download/2012/Toro_2-HLLC-RiemannSolver.pdf
 - David I. Ketcheson, Randall J. LeVeque and Mauricio J. del Razo (2020). Riemann Problems and Jupyter Solutions: Approximate solvers for the Euler equations of gas dynamics. https://www.clawpack.org/riemann_book/html/Euler_approximate.html
 - S. K. Godunov (1959). A difference method for numerical calculation of discontinuous solutions of the equations of hydrodynamics. https://www.mathnet.ru/eng/sm4873
+
+<!-- method-explanations-markdown -->
+## 式の補足と適用条件
+
+### 弱解からエントロピー解を選ぶ
+
+[該当する式の節](https://hrkoyama.github.io/numerical-methods-atlas/ja/read/riemann-fluxes/#godunov)
+
+Riemann問題の弱解だけでは流束が一意に定まらない場合があります。凸なスカラー流束fに対するGodunov流束は、エントロピー解の界面値から次のように書けます。
+
+$$
+\widehat f_G(u_L,u_R)=\begin{cases}\displaystyle\min_{u\in[u_L,u_R]}f(u),&u_L\le u_R,\\\displaystyle\max_{u\in[u_R,u_L]}f(u),&u_L>u_R.\end{cases}
+$$
+
+$$
+f(u)=u^2/2,\quad u_L<0<u_R\quad\Longrightarrow\quad \widehat f_G=0.
+$$
+
+最後はBurgers方程式の原点をまたぐ希薄波です。左右の流束を単に平均したり、膨張衝撃波を選んだりする値とは異なります。スカラー凸流束の式をEuler・MHDの全Riemann解へそのまま拡張しません。
+
+<!-- /method-explanations-markdown -->

@@ -129,3 +129,24 @@ This update adds mathematical exposition and navigation. Existing numerical code
 - Eleuterio F. Toro (2012). The HLLC Riemann Solver. https://www.prague-sum.com/download/2012/Toro_2-HLLC-RiemannSolver.pdf
 - David I. Ketcheson, Randall J. LeVeque and Mauricio J. del Razo (2020). Riemann Problems and Jupyter Solutions: Approximate solvers for the Euler equations of gas dynamics. https://www.clawpack.org/riemann_book/html/Euler_approximate.html
 - S. K. Godunov (1959). A difference method for numerical calculation of discontinuous solutions of the equations of hydrodynamics. https://www.mathnet.ru/eng/sm4873
+
+<!-- method-explanations-markdown -->
+## Equation notes and applicability
+
+### Selecting the entropy solution
+
+[Defining-equation section](https://hrkoyama.github.io/numerical-methods-atlas/en/read/riemann-fluxes/#godunov)
+
+A weak Riemann solution alone need not select a unique flux. For a convex scalar flux f, the entropy Godunov flux is
+
+$$
+\widehat f_G(u_L,u_R)=\begin{cases}\displaystyle\min_{u\in[u_L,u_R]}f(u),&u_L\le u_R,\\\displaystyle\max_{u\in[u_R,u_L]}f(u),&u_L>u_R.\end{cases}
+$$
+
+$$
+f(u)=u^2/2,\quad u_L<0<u_R\quad\Longrightarrow\quad \widehat f_G=0.
+$$
+
+The example is a transonic Burgers rarefaction. Its flux differs from averaging the two fluxes or accepting an expansion shock. This scalar convex formula is not a general Euler or MHD Riemann solver.
+
+<!-- /method-explanations-markdown -->

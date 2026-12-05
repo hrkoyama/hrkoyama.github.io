@@ -179,3 +179,68 @@ This update adds a mathematical comparison. Existing scientific code, fixed inpu
 - H. T. Huynh (2014). On Formulations of Discontinuous Galerkin and Related Methods for Conservation Laws. https://ntrs.nasa.gov/api/citations/20140009969/downloads/20140009969.pdf
 - Bram van Leer (1979). Towards the ultimate conservative difference scheme. V. A second-order sequel to Godunov’s method. https://doi.org/10.1016/0021-9991(79)90145-1
 - Rafael Borges, Monique Carmona, Bruno Costa and Wai Sun Don (2008). An improved weighted essentially non-oscillatory scheme for hyperbolic conservation laws. https://doi.org/10.1016/j.jcp.2007.11.038
+
+<!-- method-explanations-markdown -->
+## Equation notes and applicability
+
+### Flux, limiter and CFL behind a TVD claim
+
+[Defining-equation section](https://hrkoyama.github.io/numerical-methods-atlas/en/read/dg-muscl-weno/#muscl)
+
+Consider constant-speed a>0 advection, upwind flux a(uᵢ+sᵢ/2) and forward Euler. Set Δᵢ=uᵢ−uᵢ₋₁ and C=aΔt/Δx. Suppose Sweby limiter bounds give both displayed slope ratios in [0,2].
+
+$$
+u_i^+=u_i-c_i\Delta_i,\qquad c_i=C\left(1+\frac{s_i}{2\Delta_i}-\frac{s_{i-1}}{2\Delta_i}\right),\qquad 0\le c_i\le2C\le1\quad(C\le1/2).
+$$
+
+$$
+\Delta_i^+=(1-c_i)\Delta_i+c_{i-1}\Delta_{i-1}\quad\Longrightarrow\quad \sum_i|\Delta_i^+|\le\sum_i|\Delta_i|\quad\text{(periodic grid)}.
+$$
+
+If Δᵢ=0, both corresponding limited slopes vanish; use the original update without evaluating 0/0. An SSP integrator inherits this sufficient bound through convex combinations of allowed Euler maps. It is not a universal CFL theorem for systems, other fluxes or MUSCL–Hancock.
+
+### Reading interface accuracy from weight errors
+
+[Defining-equation section](https://hrkoyama.github.io/numerical-methods-atlas/en/read/dg-muscl-weno/#weno)
+
+Assume exact cell averages of a smooth function on a uniform grid. The three candidates pₖ are third-order interface approximations and their optimal linear combination is fifth order. Normalized weights give
+
+$$
+\sum_k\omega_k p_k-u_f=\left(\sum_kd_kp_k-u_f\right)+\sum_k(\omega_k-d_k)(p_k-u_f),\qquad \sum_k\omega_k=\sum_kd_k=1.
+$$
+
+$$
+p_k-u_f=O(h^3),\quad \sum_kd_kp_k-u_f=O(h^5),\quad \omega_k-d_k=O(h^2)\quad\Longrightarrow\quad \sum_k\omega_kp_k-u_f=O(h^5).
+$$
+
+Inspect βₖ, τ, ε and the resulting order of ωₖ−dₖ. Critical points and the h-scaling of ε matter; neither a universal JS order loss nor unconditional fifth-order recovery by Z follows. This is a sufficient finite-volume interface condition, not a proof of fifth order for the flux derivative or full time-dependent scheme.
+
+### Reading interface accuracy from weight errors
+
+[Defining-equation section](https://hrkoyama.github.io/numerical-methods-atlas/en/read/dg-muscl-weno/#weno-weights)
+
+Assume exact cell averages of a smooth function on a uniform grid. The three candidates pₖ are third-order interface approximations and their optimal linear combination is fifth order. Normalized weights give
+
+$$
+\sum_k\omega_k p_k-u_f=\left(\sum_kd_kp_k-u_f\right)+\sum_k(\omega_k-d_k)(p_k-u_f),\qquad \sum_k\omega_k=\sum_kd_k=1.
+$$
+
+$$
+p_k-u_f=O(h^3),\quad \sum_kd_kp_k-u_f=O(h^5),\quad \omega_k-d_k=O(h^2)\quad\Longrightarrow\quad \sum_k\omega_kp_k-u_f=O(h^5).
+$$
+
+Inspect βₖ, τ, ε and the resulting order of ωₖ−dₖ. Critical points and the h-scaling of ε matter; neither a universal JS order loss nor unconditional fifth-order recovery by Z follows. This is a sufficient finite-volume interface condition, not a proof of fifth order for the flux derivative or full time-dependent scheme.
+
+### What the upwind flux dissipates
+
+[Defining-equation section](https://hrkoyama.github.io/numerical-methods-atlas/en/read/dg-muscl-weno/#dg)
+
+For periodic constant-speed a advection, consider semidiscrete DG with exact quadrature. Testing with u_h and summing element integration-by-parts and interface terms gives
+
+$$
+\frac12\frac{d}{dt}\sum_K\int_K u_h^2\,dx=-\frac{|a|}{2}\sum_{\text{faces}}[u_h]^2\le0.
+$$
+
+This is L² energy stability. TVD, nodal positivity, nonlinear entropy stability and fully discrete stability require additional conditions. Specify quadrature aliasing, fluxes, limiting and time integration before generalizing.
+
+<!-- /method-explanations-markdown -->

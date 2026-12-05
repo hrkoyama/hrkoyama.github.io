@@ -148,3 +148,34 @@ Links lead to existing educational code and dated verification records. This rea
 - Carl de Boor (1972). On calculating with B-splines. https://doi.org/10.1016/0021-9045(72)90080-9
 - SciPy developers (2026). PchipInterpolator: weighted harmonic slopes and shape conditions. https://docs.scipy.org/doc/scipy/reference/generated/scipy.interpolate.PchipInterpolator.html
 - Sandia National Laboratories / Dakota developers (2026). Stochastic Expansion Methods: Smolyak hierarchical and combination rules. https://snl-dakota.github.io/docs/6.17.0/users/usingdakota/theory/stochastic.html
+
+<!-- method-explanations-markdown -->
+## Equation notes and applicability
+
+### Geometric convergence requires analyticity
+
+[Defining-equation section](https://hrkoyama.github.io/numerical-methods-atlas/en/read/approximation-quadrature-steps/#chebyshev)
+
+For degree-n Lobatto interpolation, suppose f is analytic in a neighbourhood of the closed Bernstein ellipse Eρ, ρ>1, with foci ±1, and |f|≤M there. Then
+
+$$
+E_\rho:\quad z=\tfrac12(w+w^{-1}),\ |w|=\rho,\qquad\|f-p_n\|_\infty\le\frac{4M\rho^{-n}}{\rho-1}.
+$$
+
+Nearby complex singularities restrict ρ. Infinite differentiability alone does not imply this geometric rate. Unresolved narrow peaks and roundoff stagnation remain separate concerns.
+
+[Chebfun Guide §4.5, Theorem 3](https://www.chebfun.org/docs/guide/guide04.html) Selected analytic-interpolation error theorem.
+
+### Assumptions behind sparse-grid savings
+
+[Defining-equation section](https://hrkoyama.github.io/numerical-methods-atlas/en/read/approximation-quadrature-steps/#smolyak-sparse-grid)
+
+Use the same |i|≤q hierarchy. Assume an absolutely convergent full tensor hierarchy and decay of its mixed increments as follows; this is not true for arbitrary high-dimensional functions.
+
+$$
+\left|(\Delta_{i_1}\otimes\cdots\otimes\Delta_{i_d})f\right|\le C2^{-r|i|},\quad r>0,\qquad |If-A(q,d)f|\le C\sum_{s>q}\binom{s-1}{d-1}2^{-rs}=O(q^{d-1}2^{-rq}).
+$$
+
+Here If is the limiting integral. If one-dimensional level i costs O(2ⁱ) nodes, the truncated hierarchy costs at most O(2^q q^(d−1)). Nesting shares evaluations but does not remove missing mixed regularity or dimension-dependent constants. Signed weights also need not preserve positivity.
+
+<!-- /method-explanations-markdown -->

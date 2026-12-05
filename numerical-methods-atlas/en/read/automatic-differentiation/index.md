@@ -299,3 +299,24 @@ An educational forward-mode dual-number, JVP and assembled-Jacobian implementati
 - Seppo Linnainmaa (1976). Taylor expansion of the accumulated rounding error. https://doi.org/10.1007/bf01931367
 - Atilim Gunes Baydin, Barak A. Pearlmutter, Alexey Andreyevich Radul and Jeffrey Mark Siskind (2018). Automatic Differentiation in Machine Learning: a Survey. https://www.jmlr.org/papers/v18/17-468.html
 - The JAX authors (2026). The Autodiff Cookbook. https://docs.jax.dev/en/latest/notebooks/autodiff_cookbook.html
+
+<!-- method-explanations-markdown -->
+## Equation notes and applicability
+
+### Reverse mode accumulates shared-node contributions
+
+[Defining-equation section](https://hrkoyama.github.io/numerical-methods-atlas/en/read/automatic-differentiation/#forward-mode)
+
+For graph nodes zⱼ=gⱼ(zparents), a JVP propagates tangents forward and a VJP propagates an output-weighted adjoint backward. Reverse contributions to a shared node must be accumulated.
+
+$$
+\dot z_j=\sum_{i\in\mathrm{parents}(j)}\frac{\partial g_j}{\partial z_i}\dot z_i,\qquad \bar z_i\mathrel{+}=\left(\frac{\partial g_j}{\partial z_i}\right)^T\bar z_j,\qquad \bar y=w\ \Longrightarrow\ \bar x=J^Tw.
+$$
+
+$$
+u=x^2,\quad v=\sin u,\quad L=u+v:\qquad\bar u=1+\cos u,\quad\frac{dL}{dx}=2x(1+\cos(x^2)).
+$$
+
+Both paths through u are required. Higher derivatives and Hessian–vector products require the corresponding smoothness; a selected branch derivative need not be a unique derivative of a nonsmooth map.
+
+<!-- /method-explanations-markdown -->

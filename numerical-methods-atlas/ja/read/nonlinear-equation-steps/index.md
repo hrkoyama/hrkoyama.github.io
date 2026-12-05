@@ -111,3 +111,24 @@ $$
 - Atilim Gunes Baydin, Barak A. Pearlmutter, Alexey Andreyevich Radul and Jeffrey Mark Siskind (2018). Automatic Differentiation in Machine Learning: a Survey. https://www.jmlr.org/papers/v18/17-468.html
 - Larry Armijo (1966). Minimization of functions having Lipschitz continuous first partial derivatives. https://doi.org/10.2140/pjm.1966.16.1
 - PETSc developers (2026). SNES nonlinear solvers: Newton, trust regions and termination. https://petsc.org/release/manual/snes/
+
+<!-- method-explanations-markdown -->
+## 式の補足と適用条件
+
+### 折返しを通れる条件を境界行列で見る
+
+[該当する式の節](https://hrkoyama.github.io/numerical-methods-atlas/ja/read/nonlinear-equation-steps/#pseudo-arclength-continuation)
+
+F(x,λ)=0の正則な解曲線では、[Fₓ Fλ]の行階数がnです。Wを正定値の弧長計量、tを現在の接線、tₖを前の接線とすると、Newton境界行列はtₖᵀWt≠0の場合に可逆です。
+
+$$
+B=\begin{pmatrix}F_x&F_\lambda\\ t_k^TW\end{pmatrix},\qquad \ker[F_x\ F_\lambda]=\operatorname{span}\{t\},\qquad t_k^TWt\ne0.
+$$
+
+$$
+F(x,\lambda)=x^2-\lambda:\quad (x,\lambda)=(0,0),\quad W=I,\quad t_k=t=(1,0)^T,\quad B=\begin{pmatrix}0&-1\\1&0\end{pmatrix}.
+$$
+
+この折返しではFₓ=0でもBは可逆です。一方、分岐点で行階数が落ちる場合や、刻みが大きく接線がほぼ直交する場合に同じ保証はありません。
+
+<!-- /method-explanations-markdown -->

@@ -161,3 +161,26 @@ $$
 - GROMACS developers (2026). Molecular Dynamics: temperature coupling and Nosé–Hoover chains. https://manual.gromacs.org/2026.4/reference-manual/algorithms/molecular-dynamics.html
 - LAMMPS developers (2026). fix gle: extended stochastic dynamics and covariance. https://docs.lammps.org/fix_gle.html
 - LAMMPS developers (2026). pair_style dpd: pair friction, random forces and fluctuation–dissipation. https://docs.lammps.org/pair_dpd.html
+
+<!-- method-explanations-markdown -->
+## 式の補足と適用条件
+
+### 浴の共分散と全系の正準不変性
+
+[該当する式の節](https://hrkoyama.github.io/numerical-methods-atlas/ja/read/thermostat-equations/#generalized-langevin)
+
+du=−Au dt+B dWだけの定常共分散条件と、Hamiltonianの力F(q)をpへ結合した全系の条件を分けます。1つの物理運動量pと補助変数sなら、十分な平衡設定は次のブロック対角共分散です。
+
+$$
+C=\begin{pmatrix}mk_BT_0&0\\0&C_{ss}\end{pmatrix}\succ0,\quad AC+CA^T=BB^T,\quad\operatorname{Re}\lambda(A)>0,\qquad C^{-1}e_p=\frac{e_p}{mk_BT_0}.
+$$
+
+最後の関係で、q̇=p/mとṗ=FのLiouville項が正準密度上で打ち消し合います。C_ppだけを合わせ、C_ps≠0を任意に許す条件では、この打消しは一般に得られません。力を凍結した浴部分は次のGaussian核で厳密に進められます。
+
+$$
+u^+=e^{-Ah}u+\xi,\qquad\xi\sim N\!\left(0,C-e^{-Ah}Ce^{-A^Th}\right).
+$$
+
+これは浴部分だけの厳密性で、力・座標との有限刻み分割や有限時間でのエルゴード性を保証しません。
+
+<!-- /method-explanations-markdown -->

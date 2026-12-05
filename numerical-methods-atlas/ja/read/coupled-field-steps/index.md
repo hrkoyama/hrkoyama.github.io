@@ -129,3 +129,38 @@ $$
 - L. H. Auer and Dimitri Mihalas (1970). On the Use of Variable Eddington Factors in Non-LTE Stellar Atmospheres Computations. https://doi.org/10.1093/mnras/149.1.65
 - M. Aaron Skinner and Eve C. Ostriker (2013). A Two-moment Radiation Hydrodynamics Module in Athena Using a Time-explicit Godunov Method. https://doi.org/10.1088/0067-0049/206/2/21
 - Shu-ichiro Inutsuka (2002). Reformulation of Smoothed Particle Hydrodynamics with Riemann Solver: author preprint. https://arxiv.org/pdf/astro-ph/0206401
+
+<!-- method-explanations-markdown -->
+## 式の補足と適用条件
+
+### 輸送式を積分して得るモーメントの発展
+
+[該当する式の節](https://hrkoyama.github.io/numerical-methods-atlas/ja/read/coupled-field-steps/#radiation-transport)
+
+本文の定義E=c⁻¹∫I dΩ、F=∫ΩI dΩ、P=c⁻¹∫ΩΩI dΩを使います。ηが等方的、吸収係数κが方向に依存しない、散乱を含まないモデルを角度積分します。
+
+$$
+\frac1c\partial_tI+\Omega\cdot\nabla I=\eta-\kappa I\quad\Longrightarrow\quad \partial_tE+\nabla\cdot F=4\pi\eta-c\kappa E,\qquad \partial_tF+c^2\nabla\cdot P=-c\kappa F.
+$$
+
+$$
+P=DE,\quad D\simeq I_3/3,\quad\partial_tF\simeq0\quad\Longrightarrow\quad F\simeq-\frac{c}{3\kappa}\nabla E\quad(\kappa>0).
+$$
+
+最後の拡散則には光学的に厚くほぼ等方・準定常な流束という追加近似があります。M1は本文のDで閉じますが、交差ビーム等の角度構造を一般に再現しません。散乱を加えるとモーメントの源項も変わり、この連続極限だけでは離散法の漸近保存性は証明されません。
+
+### 衝突を局所に扱える時間・空間尺度
+
+[該当する式の節](https://hrkoyama.github.io/numerical-methods-atlas/ja/read/coupled-field-steps/#dsmc)
+
+DSMCの代表モデルは希薄気体の二体Boltzmann衝突です。1模擬粒子がF_N個の分子を表し、セル体積VにN_c粒子があるとき、密度と平均衝突時間の尺度を次のように見積もります。
+
+$$
+n\simeq F_NN_c/V,\qquad \tau_{\rm coll}^{-1}\simeq n\langle g\sigma(g)\rangle,\qquad \Delta t/\tau_{\rm coll}\ll1.
+$$
+
+粒子のセル通過時間も分離します。衝突セルは平均自由行程程度以下とし、さらに流れの変化長を十分解像する必要があります。局所衝突の精度条件であって、任意の断面積・非平衡分布に共通の単一の定数閾値ではありません。セル内粒子数と統計誤差も別に評価します。
+
+[SPARTA compute dt/grid](https://sparta.github.io/doc/compute_dt_grid.html) 平均衝突時間とセル通過時間から刻みを制約する説明を確認。
+
+<!-- /method-explanations-markdown -->

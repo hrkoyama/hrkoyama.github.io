@@ -155,3 +155,52 @@ $$
 - LAPACK authors (1999). Error Bounds for the Nonsymmetric Eigenproblem; Overview. https://www.netlib.org/lapack/lug/node91.html
 - R. Barrett et al. (1994). Templates for the Solution of Linear Systems: stationary iterations and multigrid. https://netlib.org/templates/templates.html
 - R. Barrett et al. (1994). Templates for the Solution of Linear Systems: CG template and theory. https://netlib.org/templates/cpp/cg.h
+
+<!-- method-explanations-markdown -->
+## 式の補足と適用条件
+
+### 混合精度反復改良をLUと組み合わせる
+
+[該当する式の節](https://hrkoyama.github.io/numerical-methods-atlas/ja/read/linear-algebra-steps/#lu-partial-pivoting)
+
+低精度の部分ピボット分解を補正方程式の近似解法として再利用し、残差と解の加算を高い精度で行います。Bは保存した因子と置換による近似逆作用です。
+
+$$
+PA\simeq L_{\ell}U_{\ell},\quad r_k=b-Ax_k\ \text{(higher precision)},\quad L_{\ell}z_k=Pr_k,\quad U_{\ell}d_k=z_k,\quad x_{k+1}=x_k+d_k.
+$$
+
+$$
+e_k=x_*-x_k,\qquad e_{k+1}=(I-BA)e_k\quad\text{(idealized fixed }B\text{)},\qquad\rho(I-BA)<1.
+$$
+
+最後の条件は固定B・丸めを除いた誤差反復の判定です。κ(A)u_low<1は因子の後退誤差や成長率も小さい場合の目安で、普遍的な保証ではありません。残差の丸め、解への加算精度、スケーリングで到達精度が制限されます。これは説明用の精度区分で、既存の計算例の精度・公差を変更しません。
+
+### 小さい特異値が解へ入る場所
+
+[該当する式の節](https://hrkoyama.github.io/numerical-methods-atlas/ja/read/linear-algebra-steps/#qr-svd)
+
+実行列Aの階数をrとし、非零特異値をσᵢとします。直交分解すると最小二乗目的が成分ごとに分かれます。フル列階数ならQRとSVDは同じ最小二乗解を与えます。
+
+$$
+\|Ax-b\|_2^2=\sum_{i=1}^{r}(\sigma_i v_i^Tx-u_i^Tb)^2+\|(I-U_rU_r^T)b\|_2^2,\qquad x^\dagger=\sum_{i=1}^{r}\frac{u_i^Tb}{\sigma_i}v_i.
+$$
+
+$$
+\delta x^\dagger=\sum_{i=1}^{r}\frac{u_i^T\delta b}{\sigma_i}v_i,\qquad x_\tau=\sum_{\sigma_i>\tau}\frac{u_i^Tb}{\sigma_i}v_i.
+$$
+
+小さいσᵢはデータ誤差を拡大します。打切りSVDはその成分を捨てる正則化であり、一般には元の無制約最小二乗問題の厳密解とは異なります。階数判定・閾値・雑音モデルを分けて示します。
+
+### Lanczosの開始と正常終了
+
+[該当する式の節](https://hrkoyama.github.io/numerical-methods-atlas/ja/read/linear-algebra-steps/#eigensolvers)
+
+Hermitian Aに対して、零でない開始ベクトルを正規化します。最初の反復を明記すると、存在しない前のベクトルを参照したり、零で割ったりする必要はありません。
+
+$$
+v_1=v/\|v\|_2,\quad\alpha_1=v_1^\dagger A v_1,\quad w=Av_1-\alpha_1v_1,\quad\beta_2=\|w\|_2,\quad v_2=w/\beta_2\ \text{only if }\beta_2>0.
+$$
+
+β₂=0ならAv₁=α₁v₁であり、不変部分空間が見つかった正常終了です。後続の残差ノルムが零の場合も同様です。有限精度の直交性喪失と再直交化は別の問題です。MINRES等でβ₁を初期残差ノルムと書く規約とは、局所の添字を区別します。
+
+<!-- /method-explanations-markdown -->

@@ -156,3 +156,24 @@ $$
 
 - U. Essmann, L. Perera, M. L. Berkowitz, T. Darden, H. Lee and L. G. Pedersen (1995). A smooth particle mesh Ewald method: selected interpolation equations. https://biomolmd.org/mw/images/e/e0/Spme.pdf
 - L. Greengard and V. Rokhlin (1987). A Fast Algorithm for Particle Simulations: expansions and translations. https://web.stanford.edu/class/cme324/classics/greengard-rokhlin.pdf
+
+<!-- method-explanations-markdown -->
+## 式の補足と適用条件
+
+### 近傍の除外と自己力の規約
+
+[該当する式の節](https://hrkoyama.github.io/numerical-methods-atlas/ja/read/particle-field-steps/#p3m)
+
+近傍集合Nᵢからj=iを除きます。一般の離散PM応答では自己応答K_h(i,i)が零とは限らないため、自己項も明記した形は次です。
+
+$$
+a_i=a_i^{\rm PM}-m_iK_h(i,i)+\sum_{\substack{j\in\mathcal N_i\\j\ne i}}m_j\{K_{\rm target}(x_i-x_j)-K_h(i,j)\}.
+$$
+
+同じ割当て・補間の重みwᵢを使い、格子の微分とGreen作用素の積DG_hが反対称なら、下式により自己応答は零となり、この引算は消えます。周期・並進不変な対称G_hと可換な中心差分Dはその例です。境界・核・微分を変えた場合は零自己力を仮定し直さず、PMに何が含まれるかを確認します。
+
+$$
+(DG_h)^T=-DG_h\quad\Longrightarrow\quad K_h(i,i)=-w_i^T DG_hw_i=0.
+$$
+
+<!-- /method-explanations-markdown -->

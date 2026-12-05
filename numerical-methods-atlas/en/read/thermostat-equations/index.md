@@ -161,3 +161,26 @@ Links lead to existing educational code and dated verification records. This rea
 - GROMACS developers (2026). Molecular Dynamics: temperature coupling and Nosé–Hoover chains. https://manual.gromacs.org/2026.4/reference-manual/algorithms/molecular-dynamics.html
 - LAMMPS developers (2026). fix gle: extended stochastic dynamics and covariance. https://docs.lammps.org/fix_gle.html
 - LAMMPS developers (2026). pair_style dpd: pair friction, random forces and fluctuation–dissipation. https://docs.lammps.org/pair_dpd.html
+
+<!-- method-explanations-markdown -->
+## Equation notes and applicability
+
+### Bath covariance and full canonical invariance
+
+[Defining-equation section](https://hrkoyama.github.io/numerical-methods-atlas/en/read/thermostat-equations/#generalized-langevin)
+
+Distinguish stationarity of the bath du=−Au dt+B dW from invariance after coupling F(q) to p. For one physical momentum and auxiliaries s, a sufficient equilibrium choice is
+
+$$
+C=\begin{pmatrix}mk_BT_0&0\\0&C_{ss}\end{pmatrix}\succ0,\quad AC+CA^T=BB^T,\quad\operatorname{Re}\lambda(A)>0,\qquad C^{-1}e_p=\frac{e_p}{mk_BT_0}.
+$$
+
+The last relation makes Hamiltonian position/force Liouville terms cancel in the canonical density. Matching C_pp while allowing arbitrary C_ps does not generally do so. The isolated bath has the exact Gaussian update
+
+$$
+u^+=e^{-Ah}u+\xi,\qquad\xi\sim N\!\left(0,C-e^{-Ah}Ce^{-A^Th}\right).
+$$
+
+Bath exactness does not guarantee exact full-system splitting or finite-time ergodicity.
+
+<!-- /method-explanations-markdown -->

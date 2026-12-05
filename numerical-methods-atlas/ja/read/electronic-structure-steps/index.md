@@ -70,7 +70,7 @@ CASSCF：配置係数と軌道の両方を停留させる
 
 
 $$
-|\Psi(c,\kappa)\rangle=\sum_{I\in\mathrm{CAS}}c_I|\Phi_I(e^\kappa C)\rangle,\quad\kappa^\dagger=-\kappa,\qquad E=\frac{\langle\Psi|H|\Psi\rangle}{\langle\Psi|\Psi\rangle}.
+|\Psi(c,\kappa)\rangle=\sum_{I\in\mathrm{CAS}}c_I|\Phi_I(C e^\kappa)\rangle,\quad\kappa^\dagger=-\kappa,\qquad E=\frac{\langle\Psi|H|\Psi\rangle}{\langle\Psi|\Psi\rangle}.
 $$
 
 $$
@@ -148,3 +148,80 @@ $$
 
 - PySCF developers (2026). MCSCF: fixed-orbital CASCI versus orbital-optimized CASSCF. https://pyscf.org/user/mcscf.html
 - ITensor developers (2026). DMRG tutorial: local optimization, sweeps and SVD truncation. https://itensor.org/docs.cgi?page=tutorials/DMRG
+
+<!-- method-explanations-markdown -->
+## 式の補足と適用条件
+
+### 複素残差でHermitian性を保つGram行列
+
+[該当する式の節](https://hrkoyama.github.io/numerical-methods-atlas/ja/read/electronic-structure-steps/#diis)
+
+本文の転置による内積は実残差の表記です。複素軌道の行列残差Eᵢを使い、実係数cでHermitianなFᵢを外挿する場合は、Frobeniusノルムの実二次形式を使います。
+
+$$
+B_{ij}=\operatorname{Re}\operatorname{Tr}(E_i^\dagger E_j),\qquad \left\|\sum_i c_iE_i\right\|_F^2=c^TBc,\quad c_i\in\mathbb R,\quad\sum_i c_i=1,\qquad F_{\rm ext}=\sum_i c_iF_i=F_{\rm ext}^\dagger.
+$$
+
+これで同じ制約付きGram系を使えます。係数は負になり得るため、凸結合やエネルギー単調減少ではありません。ほぼ線形従属な履歴には選別・正則化等が必要で、その変更も収束保証とは区別します。
+
+### PAWでは変換された計量で直交化する
+
+[該当する式の節](https://hrkoyama.github.io/numerical-methods-atlas/ja/read/electronic-structure-steps/#pseudopotentials)
+
+PAWの部分波とprojectorは、各原子の増強領域で双対関係を満たし、真の部分波と滑らかな部分波を領域外で一致させます。原子添字を省略すると、本文の再構成は次の作用素です。
+
+$$
+\langle\tilde p_i|\tilde\phi_j\rangle=\delta_{ij},\quad T=I+\sum_i(|\phi_i\rangle-|\tilde\phi_i\rangle)\langle\tilde p_i|,\quad\mathcal S=T^\dagger T,\quad\mathcal H=T^\dagger H T.
+$$
+
+$$
+\mathcal H|\tilde\psi_n\rangle=\varepsilon_n\mathcal S|\tilde\psi_n\rangle,\qquad\langle\tilde\psi_m|\mathcal S|\tilde\psi_n\rangle=\delta_{mn}.
+$$
+
+Tが対象空間で単射なら、この計量は正定値です。これは基底そのものの非直交重なりSとは別の起源で、ノルム保存擬ポテンシャルでも非直交AO基底なら行列Sは単位行列ではありません。有限部分波・projector、凍結内殻、データセットの移植性が近似を制限します。
+
+[C. Rostgaard, The PAW Method (2010)](https://gpaw.readthedocs.io/_downloads/9bddceb4e7b454cb847ab3f4edd12d38/paw_note.pdf) §1.1と§1.6の変換・双対性・一般化固有値問題を確認。
+
+### CCSD(T)の非反復三重励起補正
+
+[該当する式の節](https://hrkoyama.github.io/numerical-methods-atlas/ja/read/electronic-structure-steps/#coupled-cluster)
+
+実数の正準HFスピン軌道を使います。S,D,Tをそれぞれ一意な正規直交1・2・3重励起行列式の集合とし、a_sは収束したCCSDのT₁またはT₂振幅を、その行列式へ作用させた係数です。VはMP分割の残余相互作用、V_st=〈Φ_s|V|Φ_t〉です。
+
+$$
+W_t=\sum_{u\in D}V_{tu}a_u,\qquad L_t=\sum_{s\in S\cup D}a_sV_{st},\qquad D_t=\varepsilon_i+\varepsilon_j+\varepsilon_k-\varepsilon_a-\varepsilon_b-\varepsilon_c,\quad t=(ijk\to abc).
+$$
+
+$$
+\tilde t_t=W_t/D_t,\qquad E_{\rm CCSD(T)}=E_{\rm CCSD}+\sum_{t\in T}L_t\tilde t_t.
+$$
+
+これは原論文の式(14)を中間量で書いた形です。一意な行列式の和なので、無制限の添字和に現れる階乗を重ねません。CCSD(T)ではこの補正を一度評価し、CCSDTのようにT₃を含む連立振幅方程式を反復しません。小さいD_tや多参照性は摂動近似を損ない、変分上界も保証しません。
+
+[K. Raghavachari et al. (1989), Eq. (14)](https://jupiter.chem.uoa.gr/thanost/papers/papers4/CPL_157%281989%29479.pdf) 式(7),(11),(14)と1重・2重からの三重励起補正の区別を確認。
+
+### 軌道係数を列に並べた回転の規約
+
+[該当する式の節](https://hrkoyama.github.io/numerical-methods-atlas/ja/read/electronic-structure-steps/#multireference)
+
+HF節と同じくCの第i列を軌道iのAO展開係数とします。軌道添字に作用する反Hermitian κは右から掛けます。
+
+$$
+C\prime=C e^\kappa,\quad\kappa^\dagger=-\kappa,\quad C^\dagger S C=I\quad\Longrightarrow\quad C\prime{}^\dagger S C\prime=e^{-\kappa}e^\kappa=I.
+$$
+
+これにより非直交AOでも軌道の直交性を保てます。Cを転置して行に軌道を並べる表記とは積の順序が変わります。CASCIはこの回転を固定し、CASSCFは独立な回転と配置係数の両方を最適化します。
+
+### 架空質量と速い電子モードの制約
+
+[該当する式の節](https://hrkoyama.github.io/numerical-methods-atlas/ja/read/electronic-structure-steps/#car-parrinello-md)
+
+BO面の近くで拘束に接する電子変位δCを取り、正の電子曲率κ_eで線形化します。本文の有限次元Lagrangianの規約では、架空質量μと電子周波数は次の関係です。
+
+$$
+\mu\,\delta\ddot C+\kappa_e\delta C=0,\qquad\omega_e=\sqrt{\kappa_e/\mu},\qquad\Omega_{\rm ion}\ll\omega_e.
+$$
+
+小さいμはイオンとの時間尺度分離を助けますが、速い電子モードを解像する短い刻みを要します。例えばその調和モードへのleapfrogはhω_e<2が安定条件、hω_e≪1が精度の目安です。曲率・ギャップが閉じる場合や電子初期励起が大きい場合、有限μの軌道をBO面上の運動と同一視できません。
+
+<!-- /method-explanations-markdown -->

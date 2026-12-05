@@ -155,3 +155,52 @@ Links lead to existing educational code and dated verification records. This rea
 - LAPACK authors (1999). Error Bounds for the Nonsymmetric Eigenproblem; Overview. https://www.netlib.org/lapack/lug/node91.html
 - R. Barrett et al. (1994). Templates for the Solution of Linear Systems: stationary iterations and multigrid. https://netlib.org/templates/templates.html
 - R. Barrett et al. (1994). Templates for the Solution of Linear Systems: CG template and theory. https://netlib.org/templates/cpp/cg.h
+
+<!-- method-explanations-markdown -->
+## Equation notes and applicability
+
+### Combining LU with mixed-precision refinement
+
+[Defining-equation section](https://hrkoyama.github.io/numerical-methods-atlas/en/read/linear-algebra-steps/#lu-partial-pivoting)
+
+Reuse low-precision pivoted factors for correction solves, computing residuals and accumulating the solution at higher precision. B denotes the approximate inverse action of the stored factors and permutation.
+
+$$
+PA\simeq L_{\ell}U_{\ell},\quad r_k=b-Ax_k\ \text{(higher precision)},\quad L_{\ell}z_k=Pr_k,\quad U_{\ell}d_k=z_k,\quad x_{k+1}=x_k+d_k.
+$$
+
+$$
+e_k=x_*-x_k,\qquad e_{k+1}=(I-BA)e_k\quad\text{(idealized fixed }B\text{)},\qquad\rho(I-BA)<1.
+$$
+
+The final condition concerns an ideal fixed-B error iteration. The rule of thumb κ(A)u_low<1 additionally relies on controlled factorization backward error and growth. Residual rounding, accumulation precision and scaling limit attainable accuracy. These explanatory precision roles do not change any existing example’s precision or tolerance.
+
+### Where small singular values enter the solution
+
+[Defining-equation section](https://hrkoyama.github.io/numerical-methods-atlas/en/read/linear-algebra-steps/#qr-svd)
+
+For a real rank-r matrix with nonzero singular values σᵢ, orthogonality separates the least-squares objective. Full-column-rank QR and SVD give the same least-squares solution.
+
+$$
+\|Ax-b\|_2^2=\sum_{i=1}^{r}(\sigma_i v_i^Tx-u_i^Tb)^2+\|(I-U_rU_r^T)b\|_2^2,\qquad x^\dagger=\sum_{i=1}^{r}\frac{u_i^Tb}{\sigma_i}v_i.
+$$
+
+$$
+\delta x^\dagger=\sum_{i=1}^{r}\frac{u_i^T\delta b}{\sigma_i}v_i,\qquad x_\tau=\sum_{\sigma_i>\tau}\frac{u_i^Tb}{\sigma_i}v_i.
+$$
+
+Small singular values amplify data error. Truncated SVD regularizes by removing components; it generally changes the solution of the original unregularized problem. State rank decisions, cutoff and noise assumptions separately.
+
+### Lanczos initialization and exact termination
+
+[Defining-equation section](https://hrkoyama.github.io/numerical-methods-atlas/en/read/linear-algebra-steps/#eigensolvers)
+
+For Hermitian A, normalize a nonzero seed. The first step can be written without an undefined previous vector:
+
+$$
+v_1=v/\|v\|_2,\quad\alpha_1=v_1^\dagger A v_1,\quad w=Av_1-\alpha_1v_1,\quad\beta_2=\|w\|_2,\quad v_2=w/\beta_2\ \text{only if }\beta_2>0.
+$$
+
+If β₂=0, Av₁=α₁v₁: an invariant subspace has been reached and the recurrence stops. Later zero residual norms have the same interpretation. Loss of orthogonality and reorthogonalization are finite-precision issues. Keep these local indices distinct from conventions using β₁ for an initial MINRES residual norm.
+
+<!-- /method-explanations-markdown -->

@@ -106,3 +106,26 @@ $$
 - Yan-Fei Jiang and James M. Stone and Shane W. Davis (2012). A Godunov Method for Multidimensional Radiation Magnetohydrodynamics based on a variable Eddington tensor. https://doi.org/10.1088/0067-0049/199/1/14
 - Shane W. Davis and James M. Stone and Yan-Fei Jiang (2012). A Radiation Transfer Solver for Athena using Short Characteristics. https://arxiv.org/pdf/1201.2222
 - M. Aaron Skinner and Eve C. Ostriker (2013). A Two-moment Radiation Hydrodynamics Module in Athena Using a Time-explicit Godunov Method. https://doi.org/10.1088/0067-0049/206/2/21
+
+<!-- method-explanations-markdown -->
+## 式の補足と適用条件
+
+### 周期定常解と閉包が満たす条件
+
+[該当する式の節](https://hrkoyama.github.io/numerical-methods-atlas/ja/read/variable-eddington/#model)
+
+本文の周期・一定係数・q>0のモデルでは、受動媒質0≤σ_s≤σ_tを仮定しても、吸収が零なら定常の収支が合いません。領域積分すると必要条件が得られます。
+
+$$
+\sigma_a\int E\,dx=\int q\,dx>0,\qquad\sigma_a=\sigma_t-\sigma_s>0.
+$$
+
+零吸収なら、零の総源または境界からの流出など別の条件が必要です。さらにI≥0、E>0なら、角度平均を確率分布として使い、次の閉包の実現可能性条件が得られます。
+
+$$
+h=H/E,\qquad D=D^T\succeq0,\quad\operatorname{tr}D=1,\quad D-hh^T\succeq0,\qquad 0\le f=D_{xx}\le1.
+$$
+
+これらは角度分布の共分散の条件です。細いビームではDが階数落ちし得るため、一様楕円性や外部反復の収束保証まで意味しません。
+
+<!-- /method-explanations-markdown -->
