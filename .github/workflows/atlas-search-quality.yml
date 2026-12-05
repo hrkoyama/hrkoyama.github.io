@@ -37,6 +37,14 @@ on:
         type: choice
         options: [candidate, candidate-build, published]
         default: candidate
+      general_audit:
+        description: 'Explicit general-word and multiword audit in eight bounded batches; no generation'
+        type: boolean
+        default: false
+      audit_source_sha:
+        description: 'Optional exact published baseline SHA; read-only measurement from candidate harness'
+        type: string
+        default: ''
       method_audit:
         description: 'Explicitly measure all registered identities in 16 small batches; never regenerate'
         type: boolean
@@ -56,7 +64,7 @@ jobs:
   cold-search:
     if: >-
       github.repository == 'hrkoyama/hrkoyama.github.io' &&
-      !inputs.method_audit &&
+      !inputs.method_audit && !inputs.general_audit &&
       ((github.ref == 'refs/heads/main' && (github.event_name == 'push' || inputs.target == 'published')) ||
        (github.ref != 'refs/heads/main' &&
         ((github.event_name == 'workflow_dispatch' && inputs.target != 'published') ||
@@ -290,4 +298,58 @@ jobs:
         with:
           name: method-search-audit-${{ github.sha }}-${{ github.run_id }}-${{ matrix.batch }}
           path: test-results/method-search-audit/${{ matrix.batch }}/
+          if-no-files-found: error
+
+  general-audit:
+    if: github.repository == 'hrkoyama/hrkoyama.github.io' && github.event_name == 'workflow_dispatch' && inputs.general_audit && !inputs.method_audit && inputs.target != 'candidate-build'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    strategy:
+      fail-fast: false
+      max-parallel: 8
+      matrix:
+        batch: [0, 1, 2, 3, 4, 5, 6, 7]
+    env:
+      CI: 'true'
+      PYTHONDONTWRITEBYTECODE: '1'
+      ATLAS_PERF_TARGET: ${{ inputs.target }}
+      ATLAS_GENERAL_BATCH: ${{ matrix.batch }}
+      ATLAS_GENERAL_REPETITIONS: '3'
+      ATLAS_GENERAL_SOURCE_SHA: ${{ inputs.audit_source_sha }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 2
+      - name: Verify an explicitly pinned read-only published baseline
+        if: inputs.target == 'published' && github.ref != 'refs/heads/main'
+        env:
+          PUBLIC_SHA: ${{ inputs.audit_source_sha }}
+        run: |
+          [[ "$PUBLIC_SHA" =~ ^[0-9a-f]{40}$ ]] || exit 1
+          git fetch --no-tags --depth=1 origin "$PUBLIC_SHA"
+          test "$(git ls-remote origin refs/heads/main | cut -f1)" = "$PUBLIC_SHA"
+          git diff --exit-code "$PUBLIC_SHA" -- frontend/search search
+          echo "ATLAS_GENERAL_TREE=$(git rev-parse "$PUBLIC_SHA^{tree}")" >> "$GITHUB_ENV"
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+          cache: npm
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Install locked browser tooling
+        run: npm ci --ignore-scripts
+      - name: Install the pinned Chromium browser
+        run: npx --no-install playwright install --with-deps chromium
+      - name: Measure complete general-query results without numerical execution
+        run: npx --no-install playwright test --config playwright.general-search-performance.config.mjs
+      - name: Retain every cold and warm sample without discarding failures
+        if: always()
+        run: node scripts/summarize-general-search.mjs
+      - name: Retain this small general-query batch
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: general-search-audit-${{ github.sha }}-${{ github.run_id }}-${{ matrix.batch }}
+          path: test-results/general-search-audit/${{ matrix.batch }}/
           if-no-files-found: error

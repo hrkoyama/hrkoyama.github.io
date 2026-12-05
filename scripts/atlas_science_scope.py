@@ -65,6 +65,8 @@ SITE_TOOLS = frozenset("scripts/" + name for name in (
     "test_atlas_depth_scope.py", "test_atlas_presentation_scope.py",
     "atlas-depth-scope.test.mjs", "compact_search.py", "compact-search-locality.test.mjs",
     "summarize-search-performance.mjs", "search-performance.test.mjs",
+    "general-search-audit.test.mjs", "general-search-queries.mjs", "summarize-general-search.mjs",
+    "fixtures/general-search-preservation.mjs", "fixtures/general-search-extension-2026-12-06.json",
     "build-method-search.mjs", "method-search-queries.mjs", "method-query-search.test.mjs",
     "method-query-assertions.mjs", "method-query-atlas.test.mjs", "method-query-site.test.mjs",
     "atlas-search-methods.test.mjs", "fixtures/search-dom.mjs",
@@ -93,6 +95,7 @@ SITE_TOOLS = frozenset("scripts/" + name for name in (
 # Unknown performance/data files still require review by the scientific selector.
 SITE_PERFORMANCE = frozenset({
     "search/budgets.json", "performance/atlas-search.spec.mjs",
+    "performance/general-search.spec.mjs", "playwright.general-search-performance.config.mjs",
     "performance/method-identities.spec.mjs", "playwright.method-search-performance.config.mjs",
     "search/method-query-names.mjs", "search/atlas-method-routes.json", "search/method-routes.json",
     "search/atlas-method-checks.json", "search/method-checks.json",
