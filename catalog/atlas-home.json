@@ -115,6 +115,11 @@
         "note": "手法には収録予定も含みます。解の一覧では解析解・製造解・半解析参照・数値参照を区別します。分野別目次の数は学習・資料の分類数です。",
         "overview_label": "収録内容と集計ルール",
         "overview_href": "/numerical-methods-atlas/?lang=ja#/coverage"
+      },
+      "equation_guide": {
+        "label": "全手法の式一覧",
+        "href": "/numerical-methods-atlas/ja/equation-guide/",
+        "description": "手法名から、定義式・更新式の節へ直接進めます。"
       }
     },
     "en": {
@@ -231,6 +236,11 @@
         "note": "Method entries include planned work. The solution list distinguishes analytic, manufactured, semi-analytic and numerical references. Field-guide counts refer to reading and resource groups.",
         "overview_label": "Contents and counting rules",
         "overview_href": "/numerical-methods-atlas/?lang=en#/coverage"
+      },
+      "equation_guide": {
+        "label": "Equations for every method",
+        "href": "/numerical-methods-atlas/en/equation-guide/",
+        "description": "Go directly from each method name to its defining equations and update formulas."
       }
     }
   }

@@ -83,16 +83,41 @@ def learning_package_entry(package, language):
     return '<section class="reading-group"><h2'+title_style+'><a href="'+package['url']+'">'+escape(title)+'</a></h2><p>'+escape(package['description'][language])+'</p>'+actions+'</section>'
 
 
-def equation_guide_records(guide, methods, detailed):
-    """Resolve an editorial selection to the existing defining-equation routes."""
-    selected = guide['chapters']
-    if guide.get('schema_version') != 1 or not selected or len(selected) != len(set(selected)):
-        raise ValueError('The equation guide must select distinct existing chapters')
+def equation_guide_records(guide, methods, detailed, reading_catalog=None, titles=None):
+    """Resolve the method registry to its existing defining-equation routes."""
     chapters = {chapter['id']: chapter for chapter in detailed['chapters']}
     method_rows = {method['id']: method for method in methods['methods']}
-    identifiers = [ident for chapter in selected for ident in chapters[chapter]['methods']]
+    fields = []
+    if guide.get('schema_version') == 2 and guide.get('selection') == 'all-methods':
+        if reading_catalog is None or titles is None:
+            raise ValueError('The complete equation guide needs the reading directory and titles')
+        members = {}
+        for method in methods['methods']:
+            match = re.fullmatch(re.escape(BASE)+r'ja/read/([a-z0-9-]+)/#[a-z0-9-]+', method['reading']['ja'])
+            if not match:
+                raise ValueError('A method must reach its own defining-equation section: '+method['id'])
+            members.setdefault(match[1], []).append(method['id'])
+        for field in reading_catalog['groups']:
+            selected_ids = [ident for ident in field['chapters'] if ident in members]
+            if selected_ids:
+                fields.append(dict(id=field['id'], title=field['title'], chapters=selected_ids))
+        selected = [ident for field in fields for ident in field['chapters']]
+        if set(selected) != set(members):
+            raise ValueError('Every canonical method chapter must belong to the reading directory')
+        if not set(guide.get('retained_chapter_anchors', [])).issubset(selected):
+            raise ValueError('Previously published guide chapter anchors must remain reachable')
+    elif guide.get('schema_version') == 1:
+        selected = guide['chapters']
+        members = {ident: chapters[ident]['methods'] for ident in selected}
+    else:
+        raise ValueError('Unknown equation-guide selection')
+    if not selected or len(selected) != len(set(selected)):
+        raise ValueError('The equation guide must select distinct existing chapters')
+    identifiers = [ident for chapter in selected for ident in members[chapter]]
     if len(identifiers) != len(set(identifiers)):
         raise ValueError('An equation-guide method must belong to exactly one selected chapter')
+    if fields and set(identifiers) != set(method_rows):
+        raise ValueError('The complete equation guide must include every registered method exactly once')
     overrides = guide.get('label_overrides', {})
     if not set(overrides).issubset(identifiers):
         raise ValueError('Equation-guide labels must identify selected methods')
@@ -100,23 +125,26 @@ def equation_guide_records(guide, methods, detailed):
     for language in ['ja', 'en']:
         groups = []
         for ident in selected:
-            chapter = chapters[ident]
             url = BASE+language+'/read/'+ident+'/'
             entries = []
-            for method_id in chapter['methods']:
+            for method_id in members[ident]:
                 method = method_rows[method_id]
                 target = method['reading'][language]
-                if target != url+'#'+method_id:
+                valid = re.fullmatch(re.escape(url)+r'#[a-z0-9-]+', target) if fields else target == url+'#'+method_id
+                if not valid:
                     raise ValueError('The equation-guide route must reach its own method section: '+method_id)
                 name = overrides.get(method_id, {}).get(language, method['name'][language])
                 if not isinstance(name, str) or not name.strip():
                     raise ValueError('An equation-guide method needs a readable name')
                 entries.append(dict(id=method_id, name=name, url=target))
-            groups.append(dict(id=ident, title=chapter['title'][language], url=url, methods=entries))
-        records[language] = dict(schema_version=1, language=language, title=guide['title'][language],
+            title = titles[ident][language] if fields else chapters[ident]['title'][language]
+            groups.append(dict(id=ident, title=title, url=url, methods=entries))
+        records[language] = dict(schema_version=guide['schema_version'], language=language, title=guide['title'][language],
                                  description=guide['description'][language], url=BASE+language+'/equation-guide/',
                                  source='/catalog/atlas-equation-guide.json', chapter_count=len(groups),
                                  method_count=len(identifiers), chapters=groups)
+        if fields:
+            records[language]['fields'] = [dict(id=f['id'], title=f['title'][language], chapters=f['chapters']) for f in fields]
     return records
 
 
@@ -129,13 +157,23 @@ def equation_guide_page(record, stylesheet_version):
     head += ''.join('<link rel="alternate" hreflang="'+lang+'" href="'+ORIGIN+BASE+lang+'/equation-guide/">' for lang in ['ja', 'en'])
     head += '<link rel="stylesheet" href="/styles/atlas-reading-index.css?v='+stylesheet_version+'">'
     breadcrumb = '<nav class="reading-breadcrumb" aria-label="'+('アトラスの案内' if ja else 'Atlas navigation')+'"><a href="'+BASE+'?lang='+language+'">'+('アトラス' if ja else 'Atlas home')+'</a><span aria-hidden="true">/</span><a href="'+BASE+language+'/read/">'+('分野別の全章目次' if ja else 'Complete chapter index')+'</a></nav>'
-    count = (str(record['chapter_count'])+'章・'+str(record['method_count'])+'手法') if ja else (str(record['chapter_count'])+' chapters · '+str(record['method_count'])+' methods')
+    count = (str(record['method_count'])+'手法・'+str(record['chapter_count'])+'解説章') if ja else (str(record['method_count'])+' methods · '+str(record['chapter_count'])+' chapters')
     opening = '<header class="reading-heading"><h1>'+escape(title)+'</h1><p>'+escape(record['description'])+'</p><p class="reading-related" data-equation-guide-count>'+count+'</p></header>'
-    toc = '<details class="equation-guide-toc"><summary>'+('章から探す' if ja else 'Choose a chapter')+'</summary><ol>'+''.join('<li><a href="#chapter-'+c['id']+'">'+escape(c['title'])+'</a></li>' for c in record['chapters'])+'</ol></details>'
+    by_id = {c['id']: c for c in record['chapters']}
+    toc_items = lambda identifiers: ''.join('<li><a href="#chapter-'+ident+'">'+escape(by_id[ident]['title'])+'</a></li>' for ident in identifiers)
+    if record.get('fields'):
+        contents = ''.join('<li><a href="#field-'+f['id']+'">'+escape(f['title'])+'</a><ul>'+toc_items(f['chapters'])+'</ul></li>' for f in record['fields'])
+    else:
+        contents = toc_items(list(by_id))
+    toc = '<details class="equation-guide-toc"><summary>'+('分野・章から探す' if ja else 'Choose a field or chapter')+'</summary><ol>'+contents+'</ol></details>'
     groups = []
     for chapter in record['chapters']:
         methods = ''.join('<li><a data-equation-guide-method="'+method['id']+'" href="'+escape(method['url'], quote=True)+'">'+escape(method['name'])+'</a></li>' for method in chapter['methods'])
-        groups.append('<section class="reading-group equation-guide-chapter" id="chapter-'+chapter['id']+'" data-equation-guide-chapter="'+chapter['id']+'"><h2><a href="'+chapter['url']+'">'+escape(chapter['title'])+'</a></h2><ul class="equation-guide-methods">'+methods+'</ul></section>')
+        heading = 'h3' if record.get('fields') else 'h2'
+        groups.append('<section class="reading-group equation-guide-chapter" id="chapter-'+chapter['id']+'" data-equation-guide-chapter="'+chapter['id']+'"><'+heading+'><a href="'+chapter['url']+'">'+escape(chapter['title'])+'</a></'+heading+'><ul class="equation-guide-methods">'+methods+'</ul></section>')
+    if record.get('fields'):
+        rendered = dict(zip(by_id, groups))
+        groups = ['<section class="equation-guide-field" id="field-'+f['id']+'"><h2>'+escape(f['title'])+'</h2>'+''.join(rendered[ident] for ident in f['chapters'])+'</section>' for f in record['fields']]
     footer = '<footer class="reading-footer"><a href="'+BASE+language+'/read/">'+('分野別の全章目次' if ja else 'Complete chapter index')+'</a><a href="'+BASE+'methods/?lang='+language+'">'+('全手法一覧' if ja else 'All methods')+'</a><a href="index.json">JSON</a><a href="index.md">Markdown</a></footer>'
     return '<!doctype html><html lang="'+language+'"><head>'+head+'</head><body class="atlas-reading-index" data-content-language="'+language+'"><main class="reading-index equation-guide" id="equation-guide">'+breadcrumb+opening+toc+''.join(groups)+footer+'</main></body></html>\n'
 
@@ -171,10 +209,10 @@ def build(root=ROOT):
     guide_path = root / 'catalog/atlas-equation-guide.json'
     guides = None
     if guide_path.is_file():
-        guide_sources = ['catalog/atlas-equation-guide.json', 'catalog/atlas-methods.json', 'catalog/atlas-detailed-reading.json']
+        guide_sources = ['catalog/atlas-equation-guide.json', 'catalog/atlas-methods.json', 'catalog/atlas-detailed-reading.json', 'catalog/atlas-reading-index.json']
         guides = equation_guide_records(json.loads(guide_path.read_text()),
                                         json.loads((root/guide_sources[1]).read_text()),
-                                        json.loads((root/guide_sources[2]).read_text()))
+                                        json.loads((root/guide_sources[2]).read_text()), catalog, titles)
         guide_hashes = {name: hashlib.sha256((root/name).read_bytes()).hexdigest() for name in guide_sources}
         for language, record in guides.items():
             record['source_sha256'] = guide_hashes

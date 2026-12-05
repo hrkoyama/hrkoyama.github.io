@@ -1,31 +1,14 @@
 {
-  "schema_version": 1,
+  "schema_version": 2,
   "id": "method-equation-guide",
   "title": {
-    "ja": "数式で追う15章",
-    "en": "Follow the equations: 15 chapters"
+    "ja": "全手法の式一覧",
+    "en": "Equations for every method"
   },
   "description": {
-    "ja": "手法名を選ぶと、定義式・更新式がある節へ直接移動します。章名からは章全体を読めます。",
-    "en": "Choose a method to jump directly to its defining equations or update formulas. Choose a chapter title to read the whole chapter."
+    "ja": "既存の解説と追加章を横断し、手法名から定義式・更新式がある節へ直接移動できます。章名からは章全体を読めます。",
+    "en": "Browse existing explanations and added chapters together. Choose a method to jump to its defining equations or update formulas, or a chapter title to read the whole chapter."
   },
-  "chapters": [
-    "spatial-differences",
-    "stationary-linear",
-    "time-step-updates",
-    "nonlinear-equation-steps",
-    "linear-algebra-steps",
-    "stiff-adaptive-steps",
-    "constrained-time-steps",
-    "electronic-structure-steps",
-    "thermostat-equations",
-    "approximation-quadrature-steps",
-    "particle-field-steps",
-    "reconstruction-flux-steps",
-    "spatial-assembly-steps",
-    "coupled-field-steps",
-    "probability-learning-steps"
-  ],
   "label_overrides": {
     "lu-partial-pivoting": {
       "ja": "部分ピボットLU",
@@ -83,5 +66,23 @@
       "ja": "Dogleg信頼領域法",
       "en": "Dogleg trust regions"
     }
-  }
+  },
+  "selection": "all-methods",
+  "retained_chapter_anchors": [
+    "spatial-differences",
+    "stationary-linear",
+    "time-step-updates",
+    "nonlinear-equation-steps",
+    "linear-algebra-steps",
+    "stiff-adaptive-steps",
+    "constrained-time-steps",
+    "electronic-structure-steps",
+    "thermostat-equations",
+    "approximation-quadrature-steps",
+    "particle-field-steps",
+    "reconstruction-flux-steps",
+    "spatial-assembly-steps",
+    "coupled-field-steps",
+    "probability-learning-steps"
+  ]
 }

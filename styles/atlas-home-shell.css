@@ -10,6 +10,9 @@ body.atlas-home .home-search [hidden] {display:none!important}
 body.atlas-home .site-top .site-inner {min-height:60px;gap:16px}
 body.atlas-home .site-languages {margin-left:auto}
 body.atlas-home main {min-height:62vh}
+.landing-equation-guide {margin-block:18px 26px}
+.landing-equation-guide a {display:inline-flex;align-items:center;min-height:44px;font-size:1.2rem;text-decoration:underline;text-underline-offset:4px}
+.landing-equation-guide p {margin:0;font-size:.95rem;line-height:1.8;color:var(--muted,#606860)}
 .atlas-explore .study-shortcuts {margin:24px 0}
 .atlas-explore .study-shortcuts ul {display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px;list-style:none;padding:0;margin:0}
 .atlas-explore .study-shortcuts li {border-top:1px solid var(--line,#d2d3c8);padding-top:10px;min-width:0}
