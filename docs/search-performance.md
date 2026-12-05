@@ -125,7 +125,7 @@ gh workflow run atlas-search-quality.yml \
 
 全表記の実測は既存 `atlas-search-quality.yml` の明示dispatchでのみ起動する。
 `method_audit=true`、mainでは `target=published`、候補では `target=candidate` を指定する。
-生成モードとは併用しない。16の独立した小バッチを最大4並列で実行し、各条件に新しい
+生成モードとは併用しない。16の独立した小バッチを最大8並列で実行し、各条件に新しい
 ブラウザーcontextを使う。条件は既存の1.6Mbps下り・750kbps上り・150ms遅延・CPU4倍、
 390×844px、HTTPキャッシュ無効・Service Worker無効。遷移前から全リクエストに適用する。
 同じ検索を続けて入力し、解析済み索引の再利用と追加索引通信ゼロも確認する。

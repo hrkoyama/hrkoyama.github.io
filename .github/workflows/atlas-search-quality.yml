@@ -233,7 +233,7 @@ jobs:
     needs: plan-method-audit
     strategy:
       fail-fast: false
-      max-parallel: 4
+      max-parallel: 8
       matrix: ${{ fromJSON(needs.plan-method-audit.outputs.matrix) }}
     runs-on: ubuntu-24.04
     timeout-minutes: 25
