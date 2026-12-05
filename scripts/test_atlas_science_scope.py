@@ -106,6 +106,18 @@ class ScienceSelectionTests(unittest.TestCase):
                 self.snapshot.rows=[change(p,'A') for p in editorial]+[change(path)]
                 self.assertEqual(self.choose()['mode'],'full')
 
+    def test_search_budget_and_browser_measurements_never_hide_scientific_changes(self):
+        paths=['search/budgets.json','performance/atlas-search.spec.mjs',
+               'playwright.search-performance.config.mjs','.github/workflows/atlas-search-quality.yml',
+               'scripts/summarize-search-performance.mjs','scripts/search-performance.test.mjs']
+        self.snapshot.rows=[change(p) for p in paths]
+        self.assertEqual(self.choose()['mode'],'not-required')
+        for path in ['code/case/solver.py','code/case/inputs.json','code/case/acceptance.json',
+                     'performance/unknown-input.json','.github/workflows/unknown.yml']:
+            with self.subTest(path=path):
+                self.snapshot.rows=[change(p) for p in paths]+[change(path)]
+                self.assertEqual(self.choose()['mode'],'full')
+
     def test_generated_reading_method_resources_and_search_outputs(self):
         paths=['guide/index.json','guide/packs/all.md','sitemap.xml','search/index.json',
                'search/details/'+'a'*64+'.json','search/detail-references.json',

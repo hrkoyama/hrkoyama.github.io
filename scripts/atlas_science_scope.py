@@ -64,6 +64,7 @@ SITE_TOOLS = frozenset("scripts/" + name for name in (
     "plan-atlas-depth-ci.py", "test_atlas_science_scope.py",
     "test_atlas_depth_scope.py", "test_atlas_presentation_scope.py",
     "atlas-depth-scope.test.mjs", "compact_search.py", "compact-search-locality.test.mjs",
+    "summarize-search-performance.mjs", "search-performance.test.mjs",
     "atlas-conservation-reading.test.mjs", "atlas-detailed-reading.test.mjs",
     "atlas-vef-vet-history.test.mjs",
     "fixtures/atlas-reading-routes-2026-12-04.json",
@@ -72,6 +73,12 @@ SITE_TOOLS = frozenset("scripts/" + name for name in (
     "fixtures/atlas-conservation-contents-2026-12-04.json",
     "fixtures/atlas-vef-vet-projection.mjs",
 ))
+# These exact files configure browser-search measurements, not physical models.
+# Unknown performance/data files still require review by the scientific selector.
+SITE_PERFORMANCE = frozenset({
+    "search/budgets.json", "performance/atlas-search.spec.mjs",
+    "playwright.search-performance.config.mjs", ".github/workflows/atlas-search-quality.yml",
+})
 GENERATED_DOCS = frozenset(GENERATED_PRESENTATION_PATHS) | frozenset({
     *(f"numerical-methods-atlas/{language}/equation-guide/index.{extension}"
       for language in ["ja", "en"] for extension in ["html", "json", "md"]),
@@ -247,7 +254,7 @@ def documentation_kind(path):
         return None
     if path in WORKFLOW_JOBS:
         return "workflow-selector"
-    if path in SITE_TOOLS:
+    if path in SITE_TOOLS or path in SITE_PERFORMANCE:
         return "site-tool"
     if path in DOC_CATALOGS:
         return "catalog"

@@ -1,18 +1,43 @@
 import {readdir,readFile,writeFile,mkdir} from 'node:fs/promises';
 import path from 'node:path';
-const root='test-results/search-performance';
-async function samples(dir){let entries=[];try{entries=await readdir(dir,{withFileTypes:true});}catch{return [];}const rows=[];for(const x of entries){const p=path.join(dir,x.name);if(x.isDirectory())rows.push(...await samples(p));else if(x.name==='sample.json')rows.push(JSON.parse(await readFile(p,'utf8')));}return rows;}
-const rows=await samples(path.join(root,'samples')),groups=[];
-for(const language of ['ja','en'])for(const entry of ['home','global']){
- const values=rows.filter(r=>r.language===language&&r.entry===entry).sort((a,b)=>a.repetition-b.repetition),metrics={};
- for(const key of ['navigation_to_search_ready_ms','input_to_actionable_result_ms','submit_to_actionable_result_ms','navigation_to_actionable_result_ms','index_transfer_ms','json_ready_to_actionable_result_ms']){
-  const a=values.map(v=>v.measurements[key]).sort((a,b)=>a-b);if(a.length)metrics[key]={min:a[0],median:a[Math.floor(a.length/2)],max:a.at(-1)};
- }
- groups.push({language,entry,samples:values.length,repetitions:values.map(v=>v.repetition),measurements:metrics});
+import {pathToFileURL} from 'node:url';
+
+export function performancePlan(scope='atlas'){
+ if(!['atlas','all'].includes(scope))throw Error('Unknown search scope');
+ const entries=scope==='atlas'?['home','global']:['global'];
+ const groups=['ja','en'].flatMap(language=>entries.map(entry=>({language,entry})));
+ return {scope,groups,expectedSamples:groups.length*3,outputRoot:'test-results/'+(scope==='atlas'?'search-performance':'site-search-performance')};
 }
-let runner;try{runner=JSON.parse(await readFile(path.join(root,'playwright-report.json'),'utf8'));}catch{}
-const passed=rows.length===12&&groups.every(g=>JSON.stringify(g.repetitions)==='[0,1,2]')&&rows.every(r=>r.passed)&&new Set(rows.map(r=>r.source_commit)).size===1&&new Set(rows.map(r=>r.tested_tree)).size===1&&runner?.stats.expected===12&&runner?.stats.unexpected===0&&runner?.stats.flaky===0&&runner?.stats.skipped===0;
-const report={passed,measured_at_utc:new Date().toISOString(),source_commit:rows[0]?.source_commit,tested_tree:rows[0]?.tested_tree,target:rows[0]?.target,conditions:rows[0]?.conditions,expected_samples:12,sample_count:rows.length,groups,samples:rows,scope:'Synthetic fixed-condition first-search timing; no numerical solvers or references rerun. Three samples do not establish a reliable p95. No arbitrary latency pass threshold.'};
-await mkdir(root,{recursive:true});await writeFile(path.join(root,'summary.json'),JSON.stringify(report,null,2)+'\n');
-console.log(JSON.stringify({passed,sample_count:rows.length,source_commit:report.source_commit,target:report.target,groups},null,2));
-if(!passed)process.exitCode=1;
+const metricNames=['navigation_to_search_ready_ms','input_to_actionable_result_ms','submit_to_actionable_result_ms','navigation_to_actionable_result_ms','index_transfer_ms','index_encoded_bytes','index_decoded_bytes','index_response_to_json_ready_ms','json_ready_to_actionable_result_ms','search_long_task_ms','warm_input_to_actionable_result_ms','warm_submit_to_actionable_result_ms'];
+
+export function summarizePerformance(rows,runner,scope='atlas',measuredAt=new Date().toISOString()){
+ const plan=performancePlan(scope),groups=[];
+ for(const {language,entry}of plan.groups){
+  const values=rows.filter(r=>r.language===language&&r.entry===entry&&r.search_scope===scope).sort((a,b)=>a.repetition-b.repetition),measurements={};
+  for(const key of metricNames){
+   const a=values.map(v=>v.measurements?.[key]).filter(Number.isFinite).sort((a,b)=>a-b);
+   if(a.length)measurements[key]={min:a[0],median:a[Math.floor(a.length/2)],max:a.at(-1)};
+  }
+  groups.push({language,entry,samples:values.length,repetitions:values.map(v=>v.repetition),measurements});
+ }
+ const one=key=>new Set(rows.map(r=>r[key])).size===1;
+ const passed=rows.length===plan.expectedSamples&&groups.every(g=>JSON.stringify(g.repetitions)==='[0,1,2]')&&
+  rows.every(r=>r.passed===true&&r.search_scope===scope&&/^[a-f0-9]{40}$/.test(r.source_commit)&&/^[a-f0-9]{40}$/.test(r.tested_tree)&&/^[a-f0-9]{64}$/.test(r.index_sha256)&&['candidate','published'].includes(r.target)&&metricNames.every(key=>Number.isFinite(r.measurements?.[key])&&r.measurements[key]>=0)&&r.measurements.warm_index_requests===0)&&
+  ['source_commit','tested_tree','target','index_sha256'].every(one)&&runner?.stats.expected===plan.expectedSamples&&runner?.stats.unexpected===0&&runner?.stats.flaky===0&&runner?.stats.skipped===0;
+ return {format_version:2,passed,measured_at_utc:measuredAt,source_commit:rows[0]?.source_commit,tested_tree:rows[0]?.tested_tree,target:rows[0]?.target,search_scope:scope,conditions:rows[0]?.conditions,expected_samples:plan.expectedSamples,sample_count:rows.length,groups,samples:rows,scope:'Synthetic fixed-condition first and parsed-index repeat searches; no numerical solvers or references rerun. Three samples do not establish a reliable p95. No arbitrary latency pass threshold.'};
+}
+
+async function samples(dir){
+ let entries=[];try{entries=await readdir(dir,{withFileTypes:true});}catch{return [];}
+ const rows=[];for(const x of entries){const p=path.join(dir,x.name);if(x.isDirectory())rows.push(...await samples(p));else if(x.name==='sample.json')rows.push(JSON.parse(await readFile(p,'utf8')));}return rows;
+}
+async function main(){
+ const scope=process.env.ATLAS_PERF_SCOPE||'atlas',plan=performancePlan(scope),root=plan.outputRoot;
+ const rows=await samples(path.join(root,'samples'));let runner;
+ try{runner=JSON.parse(await readFile(path.join(root,'playwright-report.json'),'utf8'));}catch{}
+ const report=summarizePerformance(rows,runner,scope);
+ await mkdir(root,{recursive:true});await writeFile(path.join(root,'summary.json'),JSON.stringify(report,null,2)+'\n');
+ console.log(JSON.stringify({passed:report.passed,sample_count:rows.length,source_commit:report.source_commit,target:report.target,search_scope:scope,groups:report.groups},null,2));
+ if(!report.passed)process.exitCode=1;
+}
+if(process.argv[1]&&pathToFileURL(path.resolve(process.argv[1])).href===import.meta.url)await main();

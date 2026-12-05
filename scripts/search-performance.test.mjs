@@ -1,0 +1,33 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import {performancePlan,summarizePerformance} from './summarize-search-performance.mjs';
+const metrics={navigation_to_search_ready_ms:100,input_to_actionable_result_ms:15000,submit_to_actionable_result_ms:14900,navigation_to_actionable_result_ms:15100,index_transfer_ms:10000,index_encoded_bytes:2000000,index_decoded_bytes:6000000,index_response_to_json_ready_ms:200,json_ready_to_actionable_result_ms:4500,search_long_task_ms:4000,warm_input_to_actionable_result_ms:200,warm_submit_to_actionable_result_ms:150,warm_index_requests:0};
+function fixture(scope){
+ const plan=performancePlan(scope),rows=plan.groups.flatMap(({language,entry})=>[0,1,2].map(repetition=>({passed:true,source_commit:'a'.repeat(40),tested_tree:'b'.repeat(40),index_sha256:'c'.repeat(64),target:'candidate',search_scope:scope,language,entry,repetition,conditions:{download_bits_per_second:1600000},measurements:{...metrics,input_to_actionable_result_ms:15000+repetition}})));
+ return {rows,runner:{stats:{expected:plan.expectedSamples,unexpected:0,flaky:0,skipped:0}}};
+}
+test('the original twelve Atlas cases remain, and whole-site search has six separate cases',()=>{
+ const atlas=performancePlan(),site=performancePlan('all');assert.equal(atlas.expectedSamples,12);assert.equal(site.expectedSamples,6);
+ assert.deepEqual(atlas.groups,[{language:'ja',entry:'home'},{language:'ja',entry:'global'},{language:'en',entry:'home'},{language:'en',entry:'global'}]);
+ assert.deepEqual(site.groups,[{language:'ja',entry:'global'},{language:'en',entry:'global'}]);assert.notEqual(atlas.outputRoot,site.outputRoot);
+ assert.throws(()=>performancePlan('unreviewed'));
+});
+test('both scope reports retain every sample, medians, warm timings and slow outliers',()=>{
+ for(const scope of ['atlas','all']){
+  const {rows,runner}=fixture(scope);rows[2].measurements.input_to_actionable_result_ms=900000;
+  const report=summarizePerformance(rows,runner,scope,'2026-12-05T00:00:00Z');assert.equal(report.passed,true);assert.equal(report.samples.length,rows.length);
+  assert.deepEqual(report.groups[0].measurements.input_to_actionable_result_ms,{min:15000,median:15001,max:900000});
+  assert.equal(report.groups[0].measurements.warm_input_to_actionable_result_ms.median,200);
+ }
+});
+test('missing, duplicate, mixed, failed or invalid measurements fail without discarding evidence',()=>{
+ for(const scope of ['atlas','all'])for(const damage of ['missing','duplicate','mixed-sha','mixed-index','wrong-scope','failed','flaky','skipped','missing-runner','nonfinite','warm-refetch']){
+  const {rows,runner}=fixture(scope);let actualRunner=runner;
+  if(damage==='missing')rows.pop();else if(damage==='duplicate')rows[0].repetition=1;
+  else if(damage==='mixed-sha')rows[0].source_commit='d'.repeat(40);else if(damage==='mixed-index')rows[0].index_sha256='d'.repeat(64);
+  else if(damage==='wrong-scope')rows[0].search_scope=scope==='all'?'atlas':'all';else if(damage==='failed')rows[0].passed=false;
+  else if(damage==='flaky')runner.stats.flaky=1;else if(damage==='skipped')runner.stats.skipped=1;else if(damage==='missing-runner')actualRunner=undefined;
+  else if(damage==='nonfinite')rows[0].measurements.warm_input_to_actionable_result_ms=NaN;else rows[0].measurements.warm_index_requests=1;
+  const report=summarizePerformance(rows,actualRunner,scope);assert.equal(report.passed,false,scope+'/'+damage);assert.equal(report.samples.length,rows.length);
+ }
+});

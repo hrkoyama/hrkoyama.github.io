@@ -5,6 +5,8 @@ on:
     paths:
       - 'frontend/search/**'
       - 'search/atlas-query-index.json'
+      - 'search/query-index.json'
+      - 'search/budgets.json'
       - 'scripts/build-atlas-execution-entries.py'
       - 'performance/**'
       - 'playwright.search-performance.config.mjs'
@@ -95,8 +97,17 @@ jobs:
         run: python3 scripts/wait-search-publication.py
       - name: Measure twelve cold searches with full network and CPU shaping
         run: npm run test:search-performance
+      - name: Measure six full-site cold searches and parsed-index repeat searches
+        env:
+          ATLAS_PERF_SCOPE: all
+        run: npm run test:search-performance
       - name: Summarize all samples without discarding failures
         if: always()
+        run: node scripts/summarize-search-performance.mjs
+      - name: Summarize full-site samples without discarding failures
+        if: always()
+        env:
+          ATLAS_PERF_SCOPE: all
         run: node scripts/summarize-search-performance.mjs
       - name: Retain measurements and explicit-generation evidence
         if: always()
@@ -105,5 +116,6 @@ jobs:
           name: atlas-cold-search-${{ github.sha }}-${{ github.run_id }}-${{ github.run_attempt }}
           path: |
             test-results/search-performance/
+            test-results/site-search-performance/
             test-results/search-quality-build/
           if-no-files-found: error
