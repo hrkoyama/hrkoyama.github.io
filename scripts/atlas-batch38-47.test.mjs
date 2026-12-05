@@ -1,4 +1,5 @@
 import {projectCatalogBeforeFinal23} from './fixtures/atlas-final23-projection.mjs';
+import {projectReviewedSearchPerformance,searchPerformanceExtension} from './fixtures/search-performance-projection.mjs';
 import {projectEquationBeforeBatch78} from './fixtures/atlas-batch78-projection.mjs';
 import {projectMethodBeforeBatch68,groupsAddedAfterBatch47,problemsAddedAfterBatch47,equationsAddedAfterBatch47,projectPointerBeforeBatch48,projectReleaseBeforeBatch48} from './fixtures/atlas-inventory.mjs';
 import test from 'node:test';
@@ -27,6 +28,7 @@ const ids=Object.values(expected).flat();
 // dependencies and moves the identical Chromium step after generation. Undo
 // only these exact blocks before checking the unchanged incoming workflow SHA.
 function projectSearchWorkflowBeforeReviewedBatch48Extension(current){
+ current=projectReviewedSearchPerformance('.github/workflows/atlas-search-quality.yml',current);
  const renderer=`      - name: Prepare Japanese sharing-image rendering dependencies
         if: github.ref != 'refs/heads/main' && (inputs.target == 'candidate-build' || contains(github.event.head_commit.message, '[atlas-search-build]'))
         run: |
@@ -86,6 +88,9 @@ test('batch38–47 preserves existing scientific files, search details, equation
   }else if(path==='scripts/build-atlas-execution-entries.py'){
    const projected=projectExecutionEntrySourceBeforeReviewedA3(bytes(path).toString('utf8'));
    assert.equal(createHash('sha256').update(projected).digest('hex'),hash,path+'/preserved-incoming-release-before-reviewed-2026-11-27-UI');
+  }else if(Object.hasOwn(searchPerformanceExtension.files,path)){
+   const projected=projectReviewedSearchPerformance(path,bytes(path).toString('utf8'));
+   assert.equal(createHash('sha256').update(projected).digest('hex'),hash,path+'/preserved-incoming-release-before-reviewed-2026-12-05-measurements');
   }else assert.equal(sha(path),hash,path+'/preserved-incoming-release');
  }
  const methods=json('catalog/atlas-methods.json').methods.map(projectMethodBeforeBatch68);

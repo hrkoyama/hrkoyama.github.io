@@ -1,6 +1,9 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
+import {readFileSync} from 'node:fs';
+import {createHash} from 'node:crypto';
 import {performancePlan,summarizePerformance} from './summarize-search-performance.mjs';
+import {projectReviewedSearchPerformance,searchPerformanceExtension} from './fixtures/search-performance-projection.mjs';
 const metrics={navigation_to_search_ready_ms:100,input_to_actionable_result_ms:15000,submit_to_actionable_result_ms:14900,navigation_to_actionable_result_ms:15100,index_transfer_ms:10000,index_encoded_bytes:2000000,index_decoded_bytes:6000000,index_response_to_json_ready_ms:200,json_ready_to_actionable_result_ms:4500,search_long_task_ms:4000,warm_input_to_actionable_result_ms:200,warm_submit_to_actionable_result_ms:150,warm_index_requests:0};
 function fixture(scope){
  const plan=performancePlan(scope),rows=plan.groups.flatMap(({language,entry})=>[0,1,2].map(repetition=>({passed:true,source_commit:'a'.repeat(40),tested_tree:'b'.repeat(40),index_sha256:'c'.repeat(64),target:'candidate',search_scope:scope,language,entry,repetition,conditions:{download_bits_per_second:1600000},measurements:{...metrics,input_to_actionable_result_ms:15000+repetition}})));
@@ -30,4 +33,17 @@ test('missing, duplicate, mixed, failed or invalid measurements fail without dis
   else if(damage==='nonfinite')rows[0].measurements.warm_input_to_actionable_result_ms=NaN;else rows[0].measurements.warm_index_requests=1;
   const report=summarizePerformance(rows,actualRunner,scope);assert.equal(report.passed,false,scope+'/'+damage);assert.equal(report.samples.length,rows.length);
  }
+});
+test('reviewed measurement changes retain complete historical sources and reject extra edits',()=>{
+ const sha=value=>createHash('sha256').update(value).digest('hex');
+ for(const [path,record]of Object.entries(searchPerformanceExtension.files)){
+  const current=readFileSync(new URL('../'+path,import.meta.url),'utf8');
+  assert.equal(sha(projectReviewedSearchPerformance(path,current)),record.before_sha256);
+  assert.equal(projectReviewedSearchPerformance(path,record.before),record.before);
+  assert.throws(()=>projectReviewedSearchPerformance(path,current+'\nrun: python solver.py\n'));
+  assert.throws(()=>projectReviewedSearchPerformance(path,current.replace('import','changed import').replace('name:','changed name:')));
+ }
+ const prefix=searchPerformanceExtension.historical_document_prefix;
+ assert.equal(sha(readFileSync(new URL('../docs/search-performance.md',import.meta.url)).subarray(0,prefix.bytes)),prefix.sha256);
+ assert.throws(()=>projectReviewedSearchPerformance('code/solver.py','unknown'));
 });
