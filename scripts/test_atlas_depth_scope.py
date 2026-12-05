@@ -729,6 +729,53 @@ class ScopeTests(unittest.TestCase):
                 self.full()
                 self.assertNotIn('/actions/runs/100/attempts/1/jobs?per_page=100', self.client.calls)
 
+    def add_fully_skipped_workflow(self):
+        skipped = run_record(300, MID, 'skipped', '2026-11-26T12:20:00Z')
+        job = job_record(3000, 'skipped', 300, MID)
+        job['steps'] = []
+        self.client.responses[RUNS]['workflow_runs'].insert(0, skipped)
+        self.client.responses['/actions/runs/300/attempts/1/jobs?per_page=100'] = {
+            'total_count': 1, 'jobs': [job]}
+        return job
+
+    def test_whole_workflow_skip_keeps_the_actual_full_success_baseline(self):
+        self.add_fully_skipped_workflow()
+        value = self.reuse()
+        self.assertEqual(value['baseline']['run_id'], 100)
+        self.assertEqual(value['baseline']['sha'], BASE)
+        self.assertNotIn(f'/compare/{MID}...{TARGET}?per_page=1&page=1', self.client.calls)
+
+    def test_whole_workflow_skip_cannot_hide_a_changed_scientific_input(self):
+        self.add_fully_skipped_workflow()
+        self.compare()['files'].append(changed('code/new-input.json'))
+        self.full()
+        self.assertIn(f'/compare/{BASE}...{TARGET}?per_page=1&page=1', self.client.calls)
+        self.assertNotIn(f'/compare/{MID}...{TARGET}?per_page=1&page=1', self.client.calls)
+
+    def test_whole_workflow_skip_requires_explicit_zero_completed_scientific_steps(self):
+        for evidence in ['steps', 'missing-steps', 'unfinished']:
+            with self.subTest(evidence=evidence):
+                self.client = FakeClient()
+                job = self.add_fully_skipped_workflow()
+                if evidence == 'steps':
+                    job['steps'] = [{'name': STEP, 'status': 'completed', 'conclusion': 'success'}]
+                elif evidence == 'missing-steps':
+                    job.pop('steps')
+                else:
+                    job['status'] = 'in_progress'
+                value = self.full()
+                self.assertEqual(value['reason'], 'invalid-skipped-scientific-history')
+
+    def test_whole_workflow_skip_preserves_a_failed_full_attempt_barrier(self):
+        failed = run_record(200, BASE, 'failure', '2026-11-26T12:10:00Z')
+        self.client.responses[RUNS]['workflow_runs'].insert(0, failed)
+        self.client.responses['/actions/runs/200/attempts/1/jobs?per_page=100'] = {
+            'total_count': 1, 'jobs': [job_record(2000, 'failure', 200)]}
+        self.add_fully_skipped_workflow()
+        value = self.full()
+        self.assertEqual(value['reason'], 'latest-full-attempt-not-successful')
+        self.assertNotIn('/actions/runs/100/attempts/1/jobs?per_page=100', self.client.calls)
+
     def test_successful_job_inside_failed_workflow_is_not_reusable(self):
         self.client.responses[RUNS]['workflow_runs'][0]['conclusion'] = 'failure'
         self.full()

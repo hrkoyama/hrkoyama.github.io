@@ -439,6 +439,12 @@ def _baseline(client, current_run_id, failed_attempts=None):
         require(len(scientific) == 1, "missing-or-ambiguous-scientific-job")
         job = scientific[0]
         require(job.get("run_id") == run["id"] and job.get("head_sha") == run["head_sha"], "scientific-job-identity-mismatch")
+        # An upstream Web failure may skip the entire workflow. Prove that
+        # no scientific step ran before passing over that history entry.
+        if run.get("conclusion") == "skipped" and job.get("conclusion") == "skipped":
+            require(job.get("status") == "completed" and job.get("steps") == [],
+                    "invalid-skipped-scientific-history")
+            continue
         if job.get("conclusion") == "skipped" and run.get("conclusion") == "success":
             continue
         if failed_attempts is not None and run.get("conclusion") in FAILURE_STATUSES:
