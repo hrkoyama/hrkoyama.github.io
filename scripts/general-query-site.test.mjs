@@ -1,0 +1,1 @@
+import test from'node:test';import{verifyGeneralQueries}from'./general-query-assertions.mjs';test('general-query whole-site search retains every result, score, order and metadata field',()=>verifyGeneralQueries('site'));

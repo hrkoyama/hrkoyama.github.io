@@ -10,6 +10,8 @@ OUTPUTS = {
     'search/method-search.mjs': 'method-search.mjs',
     'search/engine.mjs': 'engine.mjs',
     'search/partitioned-index.mjs': 'partitioned-index.mjs',
+    'search/paged-index.mjs': 'paged-index.mjs',
+    'search/paged-routing.mjs': 'paged-routing.mjs',
     'search/partition-routing.mjs': 'partition-routing.mjs',
     'numerical-methods-atlas/home-search.js': 'home-search.js',
     'search/search.js': 'search.js',

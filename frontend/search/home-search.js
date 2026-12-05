@@ -1,5 +1,5 @@
 import {atlasSearch} from '../search/engine.mjs?v={{asset:search/engine.mjs}}';
-import {loadPartitionedSearch} from '../search/partitioned-index.mjs?v={{asset:search/partitioned-index.mjs}}';
+import {loadPagedSearch,hydrateSearchResults} from '../search/paged-index.mjs?v={{asset:search/paged-index.mjs}}';
 import {currentLanguage} from './i18n.js';
 import {readingURL} from './reading-urls.js';
 import {appendMethodCard,tokenIncludes} from '../search/method-search.mjs?v={{asset:search/method-search.mjs}}';
@@ -38,8 +38,7 @@ export function searchChapters(index,query,language='en'){
  const found=atlasSearch(index)(query,language,'atlas');
  return chapterResults(found,query,language);
 }
-function chapterResults(found,query,language){
- const methods=found.some(result=>result.kind==='method');
+function chapterResults(found,query,language,methods=found.some(result=>result.kind==='method')){
  return found.map(result=>{
   const entry=result.atlasEntry,locale=result.locale||(language==='ja'&&entry?.title?.ja?'ja':entry?.title?.en?'en':'ja');
   if(result.kind==='method'){
@@ -71,7 +70,7 @@ export function homeSearchPage({compact=false,staticMode=false}={}){
 }
 let indexPromise;
 function loadIndex(){
- if(!indexPromise)indexPromise=loadPartitionedSearch('/search/atlas-query-index.json?v={{asset:search/atlas-query-index.json}}').catch(error=>{indexPromise=null;throw error;});
+ if(!indexPromise)indexPromise=loadPagedSearch('/search/atlas-query-index.json?v={{asset:search/atlas-query-index.json}}').catch(error=>{indexPromise=null;throw error;});
  return indexPromise;
 }
 export function wireHomeSearch(){
@@ -99,11 +98,14 @@ export function wireHomeSearch(){
   status.textContent=c.loading;
   try{
    const engine=await loadIndex(),matches=await engine(query,language,'atlas');if(ticket!==version||!form.isConnected)return;
-   const found=chapterResults(matches,query,language),direct=found.filter(result=>!result.related),mentions=found.filter(result=>result.related),shown=direct.slice(0,8);
-   status.textContent=found.length?c.count(direct.length,shown.length):c.none;
+   const hasMethods=matches.some(row=>row.kind==='method'),isDirect=row=>!hasMethods||row.kind==='method'||row.executionPriority||row.entityPriority;
+   const direct=matches.filter(isDirect),mentions=matches.filter(row=>!isDirect(row)),selected=[...direct.slice(0,8),...mentions.slice(0,8)];
+   const hydrated=await hydrateSearchResults(selected);if(ticket!==version||!form.isConnected)return;
+   const found=chapterResults(hydrated,query,language,hasMethods),shown=found.filter(result=>!result.related);
+   status.textContent=matches.length?c.count(direct.length,shown.length):c.none;
    for(const result of shown)renderResult(result,list);
    if(related&&relatedList&&mentions.length){
-    for(const result of mentions.slice(0,8))renderResult(result,relatedList);
+    for(const result of found.filter(result=>result.related))renderResult(result,relatedList);
     if(relatedLabel)relatedLabel.textContent=`${c.related} (${mentions.length})`;
     related.hidden=false;
    }

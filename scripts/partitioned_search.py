@@ -47,6 +47,8 @@ def build_partitioned_search(root):
     subprocess.run(['node', str(root/'scripts/build-query-shards.mjs')], cwd=root, check=True)
     encode_partitioned_search(root)
     build_method_search(root)
+    from paged_search import build_paged_search
+    build_paged_search(root)
 
 
 def build_method_search(root):

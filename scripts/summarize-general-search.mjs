@@ -24,7 +24,7 @@ export function summarizeGeneralSearch(rows,runner,plan,measuredAt=new Date().to
    if(!isSearchIndexPath(asset.path)||paths.has(asset.path)||!hash.test(asset.sha256)||!Number.isSafeInteger(asset.encoded_bytes)||asset.encoded_bytes<=0||!Number.isSafeInteger(asset.decoded_bytes)||asset.decoded_bytes<=0||asset.network_rule_applied!==true||(asset.path.includes('/terms/')&&!asset.path.includes(asset.sha256)))fail('invalid-index-asset:'+sample);
    paths.add(asset.path);encoded+=asset.encoded_bytes;decoded+=asset.decoded_bytes;
   }
-  if(!paths.has(QUERY_NAMES_PATH)||!paths.has('/search/'+(row.search_scope==='atlas'?'atlas-':'')+(process.env.ATLAS_GENERAL_METADATA||'route-index')+'.json')||![...paths].some(p=>p.includes('/terms/'))||encoded!==row.measurements?.index_encoded_bytes||decoded!==row.measurements?.index_decoded_bytes)fail('incomplete-index-accounting:'+sample);
+  if(!paths.has(QUERY_NAMES_PATH)||!paths.has('/search/'+(row.search_scope==='atlas'?'atlas-':'')+(process.env.ATLAS_GENERAL_SOURCE_SHA?'route-index':'paged-index')+'.json')||![...paths].some(p=>p.includes('/terms/'))||encoded!==row.measurements?.index_encoded_bytes||decoded!==row.measurements?.index_decoded_bytes)fail('incomplete-index-accounting:'+sample);
  }
  for(const field of ['source_commit','tested_tree','target','browser'])if(new Set(rows.map(row=>row[field])).size!==1)fail('mixed-'+field);
  for(const row of plan.cases)for(let rep=0;rep<plan.repetitions;rep++)if(!seen.has(row.id+'/'+row.scope+'/'+row.language+'/'+rep))fail('missing-identity:'+row.id+'/'+row.scope+'/'+row.language+'/'+rep);

@@ -17,7 +17,7 @@ test('selective search retains all links, Unicode queries and retry behavior',as
   const first=page.locator('#search-results > li h2 a').first();
   await expect(first).toHaveAttribute('href','/numerical-methods-atlas/code-and-data/examples/sod/?lang='+language);
   const disclosure=page.locator('#search-related');if(await disclosure.isVisible())await disclosure.locator('summary').first().click();
-  const more=page.locator('#search-more');while(await more.isVisible())await more.click();
+  const more=page.locator('#search-more');while(await more.isVisible()){await more.click();await expect(page.locator('#search-results')).toHaveAttribute('aria-busy','false');}
   const links=await page.locator('#search-results > li h2 a, #search-related-results > li h2 a').evaluateAll(links=>links.map(link=>link.getAttribute('href')));
   const rows=baseline('Sod test',language,scope),direct=row=>row.kind==='method'||row.executionPriority||row.entityPriority;
   // Keep the existing presentation: method cards precede related page mentions.

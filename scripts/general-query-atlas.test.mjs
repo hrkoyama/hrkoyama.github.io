@@ -1,0 +1,1 @@
+import test from'node:test';import{verifyGeneralQueries}from'./general-query-assertions.mjs';test('general-query Atlas search retains every result, score, order and metadata field',()=>verifyGeneralQueries('atlas'));

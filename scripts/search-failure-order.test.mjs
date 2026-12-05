@@ -48,7 +48,7 @@ for(const language of ['ja','en']){
    dom.location.search='?scope=all&lang='+language;await boot(dom);
    dom.location.search='?scope=atlas&lang='+language;dom.fireWindow('popstate');await flushSearch();const expected=first(dom);
    resolve(response({documents:[{url:'/using/',title:'Sod test',text:'Sod test',lang:language}]}));await flushSearch();assert.equal(first(dom),expected);
-   dom.nodes('search-more').fire('click');
+   dom.nodes('search-more').fire('click');await flushSearch();
    assert.equal(first(dom),expected,'an obsolete response must not replace the internal result list used by Show more');
   }finally{dom.restore();}
  });

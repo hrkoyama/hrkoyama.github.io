@@ -6,6 +6,7 @@ FILES=['numerical-methods-atlas/index.html','search/index.html','search/atlas-qu
 FILES+=['search/query-index.json','search/atlas-route-index.json','search/route-index.json',
         'search/engine.mjs','search/partitioned-index.mjs','search/partition-routing.mjs',
         'search/method-query-names.mjs','search/atlas-method-routes.json','search/method-routes.json']
+FILES+=['search/paged-index.mjs','search/paged-routing.mjs','search/atlas-paged-index.json','search/paged-index.json']
 def main():
     expected={p:hashlib.sha256((ROOT/p).read_bytes()).hexdigest() for p in FILES}
     deadline=time.monotonic()+360;attempts=0;last=[]

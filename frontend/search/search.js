@@ -1,6 +1,6 @@
 import {excerpt,safePath} from './engine.mjs?v={{asset:search/engine.mjs}}';
 import {loadSearchDetail} from './compact-index.mjs?v={{asset:search/compact-index.mjs}}';
-import {loadPartitionedSearch} from './partitioned-index.mjs?v={{asset:search/partitioned-index.mjs}}';
+import {loadPagedSearch,hydrateSearchResults} from './paged-index.mjs?v={{asset:search/paged-index.mjs}}';
 import {appendMethodCard} from './method-search.mjs?v={{asset:search/method-search.mjs}}';
 import {appendSearchNavigation,publicNavigationPath} from './navigation.mjs?v={{asset:search/navigation.mjs}}';
 const main = document.querySelector('[data-search-index]');
@@ -25,12 +25,18 @@ function readQuery() {
   return (new URLSearchParams(location.hash.slice(1)).get('q') || '').trim().slice(0,200);
 }
 function label(doc) { return locale()==='en' && doc.titleEn ? doc.titleEn : doc.title; }
-function showRows() {
+let rowVersion=0;
+async function showRows() {
+  const ticket=version,view=++rowVersion;
   relatedExcerpts=[];
   const direct=matches.filter(doc=>doc.kind==='method' || doc.executionPriority || doc.entityPriority);
   const pages=matches.filter(doc=>doc.kind!=='method' && !doc.executionPriority && !doc.entityPriority);
+  results.setAttribute('aria-busy','true');more.disabled=true;
+  let visible;
+  try{visible=await hydrateSearchResults([...direct,...pages.slice(0,shown)]);}finally{if(ticket===version&&view===rowVersion){results.setAttribute('aria-busy','false');more.disabled=false;}}
+  if(ticket!==version||view!==rowVersion)return;
   const fragment = document.createDocumentFragment(),secondary=document.createDocumentFragment();
-  for (const doc of [...direct,...pages.slice(0,shown)]) {
+  for (const doc of visible) {
     if(doc.kind==='method'){
       const item=document.createElement('li');appendMethodCard(item,doc,locale());fragment.append(item);continue;
     }
@@ -74,7 +80,7 @@ function showRows() {
 async function load(scope) {
   const url=scope==='atlas'&&main.dataset.atlasSearchIndex?main.dataset.atlasSearchIndex:main.dataset.searchIndex;
   if(engines.has(url))return engines.get(url);
-  const loading=loadPartitionedSearch(url);
+  const loading=loadPagedSearch(url);
   engines.set(url,loading);
   try {return await loading;} catch(error){engines.delete(url);throw error;}
 }
@@ -87,7 +93,7 @@ async function render() {
   examples.hidden=!!query;
   if(!query){
     const count=Number(scope==='atlas'?main.dataset.atlasSearchCount:main.dataset.searchCount)||0;
-    matches=[];status.textContent=words('ready',{count});showRows();return;
+    matches=[];status.textContent=words('ready',{count});await showRows();return;
   }
   status.textContent=words('loading');
   let found;
@@ -110,14 +116,14 @@ async function render() {
   const counts=locale()==='ja'?[methods?`${purpose?'候補':'手法'} ${methods}件`:'',executions?`実行例 ${executions}件`:'',equations?`方程式 ${equations}件`:'',references?`厳密解・参照解 ${references}件`:'']:[methods?`${methods} ${purpose?'candidate'+(methods===1?'':'s'):'method'+(methods===1?'':'s')}`:'',executions?`${executions} runnable example${executions===1?'':'s'}`:'',equations?`${equations} equation${equations===1?'':'s'}`:'',references?`${references} exact / reference solution${references===1?'':'s'}`:''];
   status.textContent=methods||executions||equations||references ? (locale()==='ja'?`「${query}」：${counts.filter(Boolean).join('・')}。公開済みの資料へ直接進めます。`:`${counts.filter(Boolean).join(', ')} for “${query}”. Open the available resources directly.`) : words(matches.length?'found':'none',{query,count:matches.length});
   if(query && !matches.length && scope==='atlas')status.textContent+=(locale()==='ja'?' 検索範囲を「サイト全体」に変えることもできます。':' You can also change the scope to the whole site.');
-  showRows();
+  try{await showRows();}catch{if(ticket===version){status.textContent=words('failed');results.replaceChildren();related.hidden=true;more.hidden=true;}}
 }
 related.addEventListener('toggle',()=>{if(related.open)relatedExcerpts.forEach(update=>update());});
 scopeControl.addEventListener('change',()=>{
   const url=new URL(location.href);url.searchParams.set('scope',scopeControl.value);
   history.pushState(null,'',url);document.dispatchEvent(new CustomEvent('site-search-query'));
 });
-more.addEventListener('click',() => {shown+=20;showRows();});
+more.addEventListener('click',async() => {const ticket=version;shown+=20;try{await showRows();}catch{if(ticket===version)status.textContent=words('failed');}});
 document.addEventListener('site-search-query',render);
 addEventListener('hashchange',render);
 addEventListener('popstate',render);

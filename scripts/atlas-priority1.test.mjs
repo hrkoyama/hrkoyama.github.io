@@ -95,7 +95,7 @@ test('global atlas search waits for a query and loads the same compact corpus as
  const dom=searchDOM({kind:'site',query:'',fetch:async value=>{
   const url=new URL(value,'https://hrkoyama.github.io');
   if(url.pathname.startsWith('/search/details/'))return Response.json({});
-  assert.match(url.pathname,/^\/search\/(?:atlas-route-index|terms\/[a-f0-9]{64})[.]json$/);
+  assert.match(url.pathname,/^\/search\/(?:atlas-paged-index|terms\/[a-f0-9]{64})[.]json$/);
   return new Response(readFileSync(new URL(url.pathname.slice(1),root)));
  }});
  try{
@@ -103,9 +103,9 @@ test('global atlas search waits for a query and loads the same compact corpus as
   await import('../search/search.js?priority-one-empty-query');await flushSearch();assert.equal(dom.fetches.length,0);
   dom.location.hash='q=Sod%20test';dom.fireWindow('hashchange');await flushSearch();
   const requested=new URL(dom.fetches[0].url,'https://hrkoyama.github.io');
-  assert.equal(requested.pathname,'/search/atlas-route-index.json');
+  assert.equal(requested.pathname,'/search/atlas-paged-index.json');
   assert.equal(requested.searchParams.get('v'),version);
-  assert.match(requested.searchParams.get('parts'),/^[a-f0-9]{12}(?:-[a-f0-9]{12}){3}$/);
+  assert.match(requested.searchParams.get('parts'),/^[a-f0-9]{12}(?:-[a-f0-9]{12}){1}$/);
   assert.deepEqual([...requested.searchParams.keys()],['v','parts']);
   const deadline=Date.now()+5000;
   while(!descendants(dom.nodes('search-results')).some(x=>x.tag==='a')&&Date.now()<deadline)await new Promise(resolve=>setTimeout(resolve,10));
@@ -113,5 +113,5 @@ test('global atlas search waits for a query and loads the same compact corpus as
   assert.ok(dom.fetches.every(x=>!x.url.includes('Sod')&&!x.url.includes('test')));
  }finally{dom.restore();}
  const html=read('search/index.html');assert.match(html,/data-atlas-search-index="\/search\/atlas-query-index[.]json[?]v=/);assert.match(html,/data-search-index="\/search\/query-index[.]json[?]v=/);
- const homeScript=read('numerical-methods-atlas/home-search.js');assert.match(homeScript,/loadPartitionedSearch\('\/search\/atlas-query-index[.]json[?]v=[a-f0-9]{12}'\)/);
+ const homeScript=read('numerical-methods-atlas/home-search.js');assert.match(homeScript,/loadPagedSearch\('\/search\/atlas-query-index[.]json[?]v=[a-f0-9]{12}'\)/);
 });

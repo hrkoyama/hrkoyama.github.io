@@ -130,7 +130,14 @@ class ScienceSelectionTests(unittest.TestCase):
         self.assertEqual(self.choose()['mode'],'not-required')
 
     def test_selective_search_assets_remain_separate_from_numerical_execution(self):
-        paths=['scripts/build-query-shards.mjs','scripts/partitioned_search.py',
+        paths=['scripts/build-paged-search.mjs','scripts/paged_search.py','scripts/paged-search.test.mjs',
+               'scripts/general-search-queries.mjs','scripts/general-search-audit.test.mjs','scripts/summarize-general-search.mjs',
+               'scripts/general-query-assertions.mjs','scripts/general-query-atlas.test.mjs','scripts/general-query-site.test.mjs',
+               'frontend/search/paged-index.mjs','frontend/search/paged-routing.mjs',
+               'search/paged-index.mjs','search/paged-routing.mjs','search/atlas-paged-index.json','search/paged-index.json',
+               'performance/general-search.spec.mjs','playwright.general-search-performance.config.mjs',
+               'scripts/fixtures/general-search-extension-2026-12-06.json','scripts/fixtures/general-search-preservation.mjs',
+               'scripts/build-query-shards.mjs','scripts/partitioned_search.py',
                'scripts/build-method-search.mjs','scripts/method-search-queries.mjs',
                'scripts/method-query-search.test.mjs','scripts/method-search-audit.mjs',
                'scripts/method-query-assertions.mjs','scripts/method-query-atlas.test.mjs',
