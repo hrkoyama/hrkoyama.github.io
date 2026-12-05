@@ -82,7 +82,7 @@ export function homeOverviewPage(coverage,selected,{staticMode=false}={}){
  const lang=currentLanguage(),copy=homeLandingCopy[lang],suffix=staticMode?'-'+lang:'';
  return `<div class="home-overview home-landing" id="home-overview${suffix}" data-localize="false">
  <header class="page-width landing-heading"><h1 id="home-landing-title${suffix}">${esc(copy.title)}</h1><p class="landing-description">${esc(copy.description)}</p><p class="landing-connections" data-home-purpose="connections">${esc(copy.introduction.connections)}</p></header>
- ${copy.equation_guide?`<div class="page-width landing-equation-guide"><a data-equation-guide-entry="atlas-home" href="${esc(copy.equation_guide.href)}">${esc(copy.equation_guide.label)} →</a><p>${esc(copy.equation_guide.description)}</p></div>`:''}
+ ${copy.equation_guide?`<div class="page-width landing-equation-guide"><a class="equation-guide-entry" href="${esc(copy.equation_guide.href)}">${esc(copy.equation_guide.label)} →</a><p>${esc(copy.equation_guide.description)}</p></div>`:''}
  <div class="page-width landing-beginner"><p id="home-beginner-title${suffix}">${esc(copy.beginner.title)}</p><nav class="home-primary-actions" aria-labelledby="home-beginner-title${suffix}"><a data-home-beginner="web" href="${esc(copy.beginner.web.href)}">${esc(copy.beginner.web.label)}</a><a data-home-beginner="pdf" href="${esc(copy.beginner.pdf.href)}" type="application/pdf">${esc(copy.beginner.pdf.label)}</a></nav></div>
  ${homeSearchPage({compact:true,staticMode})}
  <p class="page-width landing-ways">${esc(copy.introduction.ways)}</p>

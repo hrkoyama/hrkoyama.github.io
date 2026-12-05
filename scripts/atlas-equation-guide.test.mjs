@@ -93,12 +93,12 @@ test('site home, static and dynamic atlas home, and search retain direct bilingu
  for(const lang of ['ja','en']){
   const route='/numerical-methods-atlas/'+lang+'/equation-guide/';
   assert.equal(copy[lang].equation_guide.href,route);assert.equal(copy[lang].equation_guide.label,guide.title[lang]);
-  assert.ok(text('index.html').includes('data-equation-guide-entry="site-home" href="'+route+'"'));
-  assert.ok(renderedHome[lang].includes('data-equation-guide-entry="atlas-home" href="'+route+'"'));
-  assert.ok(text('numerical-methods-atlas/index.html').includes('data-equation-guide-entry="atlas-home" href="'+route+'"'));
+  assert.ok(text('index.html').includes('class="home-action equation-guide-entry" href="'+route+'"'));
+  assert.ok(renderedHome[lang].includes('class="equation-guide-entry" href="'+route+'"'));
+  assert.ok(text('numerical-methods-atlas/index.html').includes('class="equation-guide-entry" href="'+route+'"'));
   const search=text('search/index.html');
-  assert.ok(search.includes('data-equation-guide-entry="search" data-site-language="'+lang+'" lang="'+lang+'" href="'+route+'"'));
-  assert.ok(search.indexOf('data-equation-guide-entry="search"')<search.indexOf('id="search-status"'),'the guide stays outside query-dependent results and examples');
+  assert.ok(search.includes('class="equation-guide-entry search-equation-guide-'+lang+'" lang="'+lang+'" href="'+route+'"'));
+  assert.ok(search.indexOf('class="equation-guide-entry search-equation-guide-')<search.indexOf('id="search-status"'),'the guide stays outside query-dependent results and examples');
  }
 });
 test('every method remains searchable with a direct bilingual equation route in the regenerated atlas index',async()=>{
