@@ -2219,5 +2219,12 @@
     "label": "学習ガイド（おすすめの順番）",
     "url": "/numerical-methods-atlas/explore/?lang=ja"
   },
-  "classification_note": "この目次は全章・資料を10分類で網羅します。学習ガイドの分野地図は、おすすめの経路を示す別の見方です。"
+  "classification_note": "この目次は全章・資料を10分類で網羅します。学習ガイドの分野地図は、おすすめの経路を示す別の見方です。",
+  "equation_guide": {
+    "title": "数式で追う15章",
+    "description": "手法名を選ぶと、定義式・更新式がある節へ直接移動します。章名からは章全体を読めます。",
+    "url": "/numerical-methods-atlas/ja/equation-guide/",
+    "chapter_count": 15,
+    "method_count": 98
+  }
 }

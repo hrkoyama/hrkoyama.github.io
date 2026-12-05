@@ -2219,5 +2219,12 @@
     "label": "Learning guide (suggested order)",
     "url": "/numerical-methods-atlas/explore/?lang=en"
   },
-  "classification_note": "This index covers every chapter and resource in 10 categories. The learning guide’s field map is a separate view of suggested paths."
+  "classification_note": "This index covers every chapter and resource in 10 categories. The learning guide’s field map is a separate view of suggested paths.",
+  "equation_guide": {
+    "title": "Follow the equations: 15 chapters",
+    "description": "Choose a method to jump directly to its defining equations or update formulas. Choose a chapter title to read the whole chapter.",
+    "url": "/numerical-methods-atlas/en/equation-guide/",
+    "chapter_count": 15,
+    "method_count": 98
+  }
 }

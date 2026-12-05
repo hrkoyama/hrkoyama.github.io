@@ -6,6 +6,8 @@
 
 [学習ガイド（おすすめの順番）](https://hrkoyama.github.io/numerical-methods-atlas/explore/?lang=ja)
 
+[数式で追う15章](https://hrkoyama.github.io/numerical-methods-atlas/ja/equation-guide/) — 手法名を選ぶと、定義式・更新式がある節へ直接移動します。章名からは章全体を読めます。
+
 ## [初学者のための数値計算の基礎：全19章](https://hrkoyama.github.io/numerical-methods-atlas/learn/numerical-foundations/)
 
 誤差・安定性・散逸と分散・境界条件・分割法・シンプレクティック積分を、小さな計算例と確認問題で学びます。同じ内容のWeb版・PDF版とコードZIP。

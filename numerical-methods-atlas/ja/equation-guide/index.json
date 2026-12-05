@@ -1,0 +1,612 @@
+{
+  "schema_version": 1,
+  "language": "ja",
+  "title": "数式で追う15章",
+  "description": "手法名を選ぶと、定義式・更新式がある節へ直接移動します。章名からは章全体を読めます。",
+  "url": "/numerical-methods-atlas/ja/equation-guide/",
+  "source": "/catalog/atlas-equation-guide.json",
+  "chapter_count": 15,
+  "method_count": 98,
+  "chapters": [
+    {
+      "id": "spatial-differences",
+      "title": "同じ移流方程式から差分法を比べる：Taylor展開・風上性・LF・LW",
+      "url": "/numerical-methods-atlas/ja/read/spatial-differences/",
+      "methods": [
+        {
+          "id": "forward-difference",
+          "name": "空間前進差分",
+          "url": "/numerical-methods-atlas/ja/read/spatial-differences/#forward-difference"
+        },
+        {
+          "id": "backward-difference",
+          "name": "空間後退差分",
+          "url": "/numerical-methods-atlas/ja/read/spatial-differences/#backward-difference"
+        },
+        {
+          "id": "centered-difference",
+          "name": "空間中心差分",
+          "url": "/numerical-methods-atlas/ja/read/spatial-differences/#centered-difference"
+        },
+        {
+          "id": "upwind",
+          "name": "風上差分（upwind）",
+          "url": "/numerical-methods-atlas/ja/read/spatial-differences/#upwind"
+        },
+        {
+          "id": "lax-friedrichs",
+          "name": "Lax–Friedrichs法",
+          "url": "/numerical-methods-atlas/ja/read/spatial-differences/#lax-friedrichs"
+        },
+        {
+          "id": "lax-wendroff",
+          "name": "Lax–Wendroff法",
+          "url": "/numerical-methods-atlas/ja/read/spatial-differences/#lax-wendroff"
+        }
+      ]
+    },
+    {
+      "id": "stationary-linear",
+      "title": "同じAx=bからThomas・Jacobi・Gauss–Seidel・SOR・マルチグリッドを比べる",
+      "url": "/numerical-methods-atlas/ja/read/stationary-linear/",
+      "methods": [
+        {
+          "id": "thomas",
+          "name": "Thomas法／三重対角消去",
+          "url": "/numerical-methods-atlas/ja/read/stationary-linear/#thomas"
+        },
+        {
+          "id": "jacobi-iteration",
+          "name": "Jacobi反復",
+          "url": "/numerical-methods-atlas/ja/read/stationary-linear/#jacobi-iteration"
+        },
+        {
+          "id": "gauss-seidel",
+          "name": "Gauss–Seidel反復",
+          "url": "/numerical-methods-atlas/ja/read/stationary-linear/#gauss-seidel"
+        },
+        {
+          "id": "sor",
+          "name": "逐次過緩和法／SOR",
+          "url": "/numerical-methods-atlas/ja/read/stationary-linear/#sor"
+        },
+        {
+          "id": "rbgs",
+          "name": "赤黒Gauss–Seidel法",
+          "url": "/numerical-methods-atlas/ja/read/stationary-linear/#rbgs"
+        },
+        {
+          "id": "multigrid",
+          "name": "幾何マルチグリッドVサイクル",
+          "url": "/numerical-methods-atlas/ja/read/stationary-linear/#multigrid"
+        }
+      ]
+    },
+    {
+      "id": "time-step-updates",
+      "title": "同じODEからEuler・Runge–Kutta・陰的中点の式を追う",
+      "url": "/numerical-methods-atlas/ja/read/time-step-updates/",
+      "methods": [
+        {
+          "id": "forward-euler",
+          "name": "前進Euler法",
+          "url": "/numerical-methods-atlas/ja/read/time-step-updates/#forward-euler"
+        },
+        {
+          "id": "backward-euler",
+          "name": "後退Euler法",
+          "url": "/numerical-methods-atlas/ja/read/time-step-updates/#backward-euler"
+        },
+        {
+          "id": "kutta3",
+          "name": "Kutta RK3",
+          "url": "/numerical-methods-atlas/ja/read/time-step-updates/#kutta3"
+        },
+        {
+          "id": "ssprk33",
+          "name": "SSPRK(3,3)",
+          "url": "/numerical-methods-atlas/ja/read/time-step-updates/#ssprk33"
+        },
+        {
+          "id": "ssprk43",
+          "name": "SSPRK(4,3)",
+          "url": "/numerical-methods-atlas/ja/read/time-step-updates/#ssprk43"
+        },
+        {
+          "id": "rk4",
+          "name": "古典的RK4",
+          "url": "/numerical-methods-atlas/ja/read/time-step-updates/#rk4"
+        },
+        {
+          "id": "ssprk54",
+          "name": "SSPRK(5,4)",
+          "url": "/numerical-methods-atlas/ja/read/time-step-updates/#ssprk54"
+        },
+        {
+          "id": "implicit-midpoint",
+          "name": "陰的中点則",
+          "url": "/numerical-methods-atlas/ja/read/time-step-updates/#implicit-midpoint"
+        }
+      ]
+    },
+    {
+      "id": "nonlinear-equation-steps",
+      "title": "非線形方程式と最適化：線形化・受理・継続の式",
+      "url": "/numerical-methods-atlas/ja/read/nonlinear-equation-steps/",
+      "methods": [
+        {
+          "id": "newton",
+          "name": "Armijo減衰Newton法",
+          "url": "/numerical-methods-atlas/ja/read/nonlinear-equation-steps/#newton"
+        },
+        {
+          "id": "newton-krylov",
+          "name": "組み立てたJacobianによるNewton–Krylov法",
+          "url": "/numerical-methods-atlas/ja/read/nonlinear-equation-steps/#newton-krylov"
+        },
+        {
+          "id": "jacobian-free-newton-krylov",
+          "name": "Jacobian不要Newton–Krylov",
+          "url": "/numerical-methods-atlas/ja/read/nonlinear-equation-steps/#jacobian-free-newton-krylov"
+        },
+        {
+          "id": "pseudo-arclength-continuation",
+          "name": "重み付き擬似弧長継続",
+          "url": "/numerical-methods-atlas/ja/read/nonlinear-equation-steps/#pseudo-arclength-continuation"
+        },
+        {
+          "id": "dogleg-trust-region",
+          "name": "Dogleg信頼領域法",
+          "url": "/numerical-methods-atlas/ja/read/nonlinear-equation-steps/#dogleg-trust-region"
+        },
+        {
+          "id": "optimization",
+          "name": "勾配法・準Newton法",
+          "url": "/numerical-methods-atlas/ja/read/nonlinear-equation-steps/#optimization"
+        }
+      ]
+    },
+    {
+      "id": "linear-algebra-steps",
+      "title": "線形代数：分解・前処理・固有空間を作る式",
+      "url": "/numerical-methods-atlas/ja/read/linear-algebra-steps/",
+      "methods": [
+        {
+          "id": "lu-partial-pivoting",
+          "name": "部分ピボットLU",
+          "url": "/numerical-methods-atlas/ja/read/linear-algebra-steps/#lu-partial-pivoting"
+        },
+        {
+          "id": "cholesky",
+          "name": "Cholesky分解と三角代入",
+          "url": "/numerical-methods-atlas/ja/read/linear-algebra-steps/#cholesky"
+        },
+        {
+          "id": "jacobi-preconditioner",
+          "name": "Jacobi／対角前処理",
+          "url": "/numerical-methods-atlas/ja/read/linear-algebra-steps/#jacobi-preconditioner"
+        },
+        {
+          "id": "ilu0",
+          "name": "ピボット選択なしILU(0)",
+          "url": "/numerical-methods-atlas/ja/read/linear-algebra-steps/#ilu0"
+        },
+        {
+          "id": "amg",
+          "name": "代数的マルチグリッド（AMG）",
+          "url": "/numerical-methods-atlas/ja/read/linear-algebra-steps/#amg"
+        },
+        {
+          "id": "qr-svd",
+          "name": "QR・SVD・最小二乗",
+          "url": "/numerical-methods-atlas/ja/read/linear-algebra-steps/#qr-svd"
+        },
+        {
+          "id": "eigensolvers",
+          "name": "Arnoldi・Lanczos",
+          "url": "/numerical-methods-atlas/ja/read/linear-algebra-steps/#eigensolvers"
+        },
+        {
+          "id": "minres",
+          "name": "MINRES",
+          "url": "/numerical-methods-atlas/ja/read/linear-algebra-steps/#minres"
+        },
+        {
+          "id": "lobpcg",
+          "name": "LOBPCG",
+          "url": "/numerical-methods-atlas/ja/read/linear-algebra-steps/#lobpcg"
+        }
+      ]
+    },
+    {
+      "id": "stiff-adaptive-steps",
+      "title": "硬いODEと適応刻み：段階式・誤差・棄却",
+      "url": "/numerical-methods-atlas/ja/read/stiff-adaptive-steps/",
+      "methods": [
+        {
+          "id": "bdf2",
+          "name": "BDF2",
+          "url": "/numerical-methods-atlas/ja/read/stiff-adaptive-steps/#bdf2"
+        },
+        {
+          "id": "sdirk2",
+          "name": "L安定なSDIRK2",
+          "url": "/numerical-methods-atlas/ja/read/stiff-adaptive-steps/#sdirk2"
+        },
+        {
+          "id": "imex-euler",
+          "name": "IMEX Euler",
+          "url": "/numerical-methods-atlas/ja/read/stiff-adaptive-steps/#imex-euler"
+        },
+        {
+          "id": "step-doubling",
+          "name": "適応SDIRK2／ステップ倍分割",
+          "url": "/numerical-methods-atlas/ja/read/stiff-adaptive-steps/#step-doubling"
+        },
+        {
+          "id": "rk45",
+          "name": "Dormand–Prince RK45",
+          "url": "/numerical-methods-atlas/ja/read/stiff-adaptive-steps/#rk45"
+        }
+      ]
+    },
+    {
+      "id": "constrained-time-steps",
+      "title": "拘束時間積分：DAE・SHAKE・RATTLE",
+      "url": "/numerical-methods-atlas/ja/read/constrained-time-steps/",
+      "methods": [
+        {
+          "id": "dae",
+          "name": "微分代数方程式（DAE）",
+          "url": "/numerical-methods-atlas/ja/read/constrained-time-steps/#dae"
+        },
+        {
+          "id": "shake",
+          "name": "SHAKE拘束積分",
+          "url": "/numerical-methods-atlas/ja/read/constrained-time-steps/#shake"
+        },
+        {
+          "id": "rattle",
+          "name": "RATTLE拘束積分",
+          "url": "/numerical-methods-atlas/ja/read/constrained-time-steps/#rattle"
+        }
+      ]
+    },
+    {
+      "id": "electronic-structure-steps",
+      "title": "電子状態：演算子・振幅・軌道を決める式",
+      "url": "/numerical-methods-atlas/ja/read/electronic-structure-steps/",
+      "methods": [
+        {
+          "id": "hartree-fock",
+          "name": "Hartree–Fock法",
+          "url": "/numerical-methods-atlas/ja/read/electronic-structure-steps/#hartree-fock"
+        },
+        {
+          "id": "diis",
+          "name": "Pulay / DIIS加速",
+          "url": "/numerical-methods-atlas/ja/read/electronic-structure-steps/#diis"
+        },
+        {
+          "id": "pseudopotentials",
+          "name": "擬ポテンシャル",
+          "url": "/numerical-methods-atlas/ja/read/electronic-structure-steps/#pseudopotentials"
+        },
+        {
+          "id": "coupled-cluster",
+          "name": "結合クラスター（CC）",
+          "url": "/numerical-methods-atlas/ja/read/electronic-structure-steps/#coupled-cluster"
+        },
+        {
+          "id": "multireference",
+          "name": "CASSCF・多参照法",
+          "url": "/numerical-methods-atlas/ja/read/electronic-structure-steps/#multireference"
+        },
+        {
+          "id": "tddft",
+          "name": "時間依存DFT",
+          "url": "/numerical-methods-atlas/ja/read/electronic-structure-steps/#tddft"
+        },
+        {
+          "id": "quantum-monte-carlo",
+          "name": "量子Monte Carlo",
+          "url": "/numerical-methods-atlas/ja/read/electronic-structure-steps/#quantum-monte-carlo"
+        },
+        {
+          "id": "dmrg",
+          "name": "DMRG・テンソルネットワーク",
+          "url": "/numerical-methods-atlas/ja/read/electronic-structure-steps/#dmrg"
+        },
+        {
+          "id": "car-parrinello-md",
+          "name": "Car–Parrinello法（CPMD）",
+          "url": "/numerical-methods-atlas/ja/read/electronic-structure-steps/#car-parrinello-md"
+        }
+      ]
+    },
+    {
+      "id": "thermostat-equations",
+      "title": "温度制御を式で比較する：揺らぎ・摩擦・対運動量",
+      "url": "/numerical-methods-atlas/ja/read/thermostat-equations/",
+      "methods": [
+        {
+          "id": "velocity-rescaling",
+          "name": "単純な速度スケーリング",
+          "url": "/numerical-methods-atlas/ja/read/thermostat-equations/#velocity-rescaling"
+        },
+        {
+          "id": "berendsen-thermostat",
+          "name": "Berendsen弱結合サーモスタット",
+          "url": "/numerical-methods-atlas/ja/read/thermostat-equations/#berendsen-thermostat"
+        },
+        {
+          "id": "andersen-thermostat",
+          "name": "Andersenサーモスタット",
+          "url": "/numerical-methods-atlas/ja/read/thermostat-equations/#andersen-thermostat"
+        },
+        {
+          "id": "langevin-thermostat",
+          "name": "Langevinサーモスタット",
+          "url": "/numerical-methods-atlas/ja/read/thermostat-equations/#langevin-thermostat"
+        },
+        {
+          "id": "nose-thermostat",
+          "name": "Noséの拡張系",
+          "url": "/numerical-methods-atlas/ja/read/thermostat-equations/#nose-thermostat"
+        },
+        {
+          "id": "nose-hoover",
+          "name": "Nosé–Hooverサーモスタット",
+          "url": "/numerical-methods-atlas/ja/read/thermostat-equations/#nose-hoover"
+        },
+        {
+          "id": "nose-hoover-chains",
+          "name": "Nosé–Hoover chain",
+          "url": "/numerical-methods-atlas/ja/read/thermostat-equations/#nose-hoover-chains"
+        },
+        {
+          "id": "gaussian-isokinetic",
+          "name": "Gaussian isokineticサーモスタット",
+          "url": "/numerical-methods-atlas/ja/read/thermostat-equations/#gaussian-isokinetic"
+        },
+        {
+          "id": "generalized-langevin",
+          "name": "一般化Langevin・GLE",
+          "url": "/numerical-methods-atlas/ja/read/thermostat-equations/#generalized-langevin"
+        },
+        {
+          "id": "dpd-thermostat",
+          "name": "DPDサーモスタット",
+          "url": "/numerical-methods-atlas/ja/read/thermostat-equations/#dpd-thermostat"
+        },
+        {
+          "id": "lowe-andersen",
+          "name": "Lowe–Andersenサーモスタット",
+          "url": "/numerical-methods-atlas/ja/read/thermostat-equations/#lowe-andersen"
+        }
+      ]
+    },
+    {
+      "id": "approximation-quadrature-steps",
+      "title": "補間・求積・変換：係数と重みを作る式",
+      "url": "/numerical-methods-atlas/ja/read/approximation-quadrature-steps/",
+      "methods": [
+        {
+          "id": "splines",
+          "name": "スプライン補間",
+          "url": "/numerical-methods-atlas/ja/read/approximation-quadrature-steps/#splines"
+        },
+        {
+          "id": "pchip",
+          "name": "PCHIP単調3次Hermite補間",
+          "url": "/numerical-methods-atlas/ja/read/approximation-quadrature-steps/#pchip"
+        },
+        {
+          "id": "chebyshev",
+          "name": "Chebyshev近似",
+          "url": "/numerical-methods-atlas/ja/read/approximation-quadrature-steps/#chebyshev"
+        },
+        {
+          "id": "wavelets",
+          "name": "Haarウェーブレット・Mallat変換",
+          "url": "/numerical-methods-atlas/ja/read/approximation-quadrature-steps/#wavelets"
+        },
+        {
+          "id": "quadrature",
+          "name": "Gauss–Legendre求積",
+          "url": "/numerical-methods-atlas/ja/read/approximation-quadrature-steps/#quadrature"
+        },
+        {
+          "id": "gauss-kronrod",
+          "name": "Gauss–Kronrod G7/K15",
+          "url": "/numerical-methods-atlas/ja/read/approximation-quadrature-steps/#gauss-kronrod"
+        },
+        {
+          "id": "tanh-sinh",
+          "name": "tanh–sinh二重指数求積",
+          "url": "/numerical-methods-atlas/ja/read/approximation-quadrature-steps/#tanh-sinh"
+        },
+        {
+          "id": "smolyak-sparse-grid",
+          "name": "Smolyak疎格子求積",
+          "url": "/numerical-methods-atlas/ja/read/approximation-quadrature-steps/#smolyak-sparse-grid"
+        }
+      ]
+    },
+    {
+      "id": "particle-field-steps",
+      "title": "粒子と遠距離場：割当て・核・展開移動",
+      "url": "/numerical-methods-atlas/ja/read/particle-field-steps/",
+      "methods": [
+        {
+          "id": "cic",
+          "name": "Cloud-in-cellの割当てと補間",
+          "url": "/numerical-methods-atlas/ja/read/particle-field-steps/#cic"
+        },
+        {
+          "id": "pm",
+          "name": "FFT粒子格子力",
+          "url": "/numerical-methods-atlas/ja/read/particle-field-steps/#pm"
+        },
+        {
+          "id": "barnes-hut",
+          "name": "Barnes–Hut八分木",
+          "url": "/numerical-methods-atlas/ja/read/particle-field-steps/#barnes-hut"
+        },
+        {
+          "id": "multipole",
+          "name": "単極と2次モーメント展開",
+          "url": "/numerical-methods-atlas/ja/read/particle-field-steps/#multipole"
+        },
+        {
+          "id": "p3m",
+          "name": "P³M短距離補正",
+          "url": "/numerical-methods-atlas/ja/read/particle-field-steps/#p3m"
+        },
+        {
+          "id": "treepm",
+          "name": "TreePM力分割",
+          "url": "/numerical-methods-atlas/ja/read/particle-field-steps/#treepm"
+        },
+        {
+          "id": "fmm",
+          "name": "FMM（2次元対数核）",
+          "url": "/numerical-methods-atlas/ja/read/particle-field-steps/#fmm"
+        },
+        {
+          "id": "pme",
+          "name": "Particle Mesh Ewald（PME）",
+          "url": "/numerical-methods-atlas/ja/read/particle-field-steps/#pme"
+        },
+        {
+          "id": "spme",
+          "name": "Smooth PME（SPME）",
+          "url": "/numerical-methods-atlas/ja/read/particle-field-steps/#spme"
+        }
+      ]
+    },
+    {
+      "id": "reconstruction-flux-steps",
+      "title": "再構成と流束を式で分ける：PPM・特性基底・AUSM・回転",
+      "url": "/numerical-methods-atlas/ja/read/reconstruction-flux-steps/",
+      "methods": [
+        {
+          "id": "ppm",
+          "name": "制限付きPPM再構成",
+          "url": "/numerical-methods-atlas/ja/read/reconstruction-flux-steps/#ppm"
+        },
+        {
+          "id": "characteristic-reconstruction",
+          "name": "Eulerの特性変数再構成",
+          "url": "/numerical-methods-atlas/ja/read/reconstruction-flux-steps/#characteristic-reconstruction"
+        },
+        {
+          "id": "ausm",
+          "name": "AUSM系列の流束分割",
+          "url": "/numerical-methods-atlas/ja/read/reconstruction-flux-steps/#ausm"
+        },
+        {
+          "id": "rotated-hybrid",
+          "name": "回転ハイブリッド・リーマンソルバー",
+          "url": "/numerical-methods-atlas/ja/read/reconstruction-flux-steps/#rotated-hybrid"
+        }
+      ]
+    },
+    {
+      "id": "spatial-assembly-steps",
+      "title": "空間の構成：有限要素・残差分配・特性線・体積率",
+      "url": "/numerical-methods-atlas/ja/read/spatial-assembly-steps/",
+      "methods": [
+        {
+          "id": "p1-fem",
+          "name": "連続P1 Galerkin有限要素法",
+          "url": "/numerical-methods-atlas/ja/read/spatial-assembly-steps/#p1-fem"
+        },
+        {
+          "id": "q1-fem",
+          "name": "Q1有限要素法（スカラー拡散・曲線座標ベクトルBVP）",
+          "url": "/numerical-methods-atlas/ja/read/spatial-assembly-steps/#q1-fem"
+        },
+        {
+          "id": "residual-distribution",
+          "name": "スカラー残差分配法",
+          "url": "/numerical-methods-atlas/ja/read/spatial-assembly-steps/#residual-distribution"
+        },
+        {
+          "id": "semi-lagrangian",
+          "name": "セミラグランジュ法：所与球面回転の限定例",
+          "url": "/numerical-methods-atlas/ja/read/spatial-assembly-steps/#semi-lagrangian"
+        },
+        {
+          "id": "vof",
+          "name": "VOF（1次元の幾何輸送）",
+          "url": "/numerical-methods-atlas/ja/read/spatial-assembly-steps/#vof"
+        }
+      ]
+    },
+    {
+      "id": "coupled-field-steps",
+      "title": "連成場と粒子：共有する辺・壁・力・衝突",
+      "url": "/numerical-methods-atlas/ja/read/coupled-field-steps/",
+      "methods": [
+        {
+          "id": "ct",
+          "name": "制約輸送法／CT",
+          "url": "/numerical-methods-atlas/ja/read/coupled-field-steps/#ct"
+        },
+        {
+          "id": "glm",
+          "name": "GLM発散クリーニング",
+          "url": "/numerical-methods-atlas/ja/read/coupled-field-steps/#glm"
+        },
+        {
+          "id": "bounce-back",
+          "name": "中間壁バウンスバック",
+          "url": "/numerical-methods-atlas/ja/read/coupled-field-steps/#bounce-back"
+        },
+        {
+          "id": "pic",
+          "name": "静電PIC",
+          "url": "/numerical-methods-atlas/ja/read/coupled-field-steps/#pic"
+        },
+        {
+          "id": "gsph",
+          "name": "Godunov SPH／GSPH",
+          "url": "/numerical-methods-atlas/ja/read/coupled-field-steps/#gsph"
+        },
+        {
+          "id": "radiation-transport",
+          "name": "輻射輸送・モーメント法",
+          "url": "/numerical-methods-atlas/ja/read/coupled-field-steps/#radiation-transport"
+        },
+        {
+          "id": "dsmc",
+          "name": "DSMC・運動論輸送",
+          "url": "/numerical-methods-atlas/ja/read/coupled-field-steps/#dsmc"
+        }
+      ]
+    },
+    {
+      "id": "probability-learning-steps",
+      "title": "確率過程と学習：遷移則・損失・更新を明示する",
+      "url": "/numerical-methods-atlas/ja/read/probability-learning-steps/",
+      "methods": [
+        {
+          "id": "gillespie-ssa",
+          "name": "Gillespie直接確率シミュレーション（SSA）",
+          "url": "/numerical-methods-atlas/ja/read/probability-learning-steps/#gillespie-ssa"
+        },
+        {
+          "id": "pinn-operators",
+          "name": "PINN・FNO",
+          "url": "/numerical-methods-atlas/ja/read/probability-learning-steps/#pinn-operators"
+        }
+      ]
+    }
+  ],
+  "source_sha256": {
+    "catalog/atlas-equation-guide.json": "38315c6b3937fefee7ffbd1429446e3876c12cf3caea193b9eacea230cfcac3c",
+    "catalog/atlas-methods.json": "0cc0a7140dd7fbf6563ce88d986f2333a931a6bfc44a6f4da5dae8c6e280292a",
+    "catalog/atlas-detailed-reading.json": "37f91292a8c8bd2348beb3d88be69396a991c7c0b8d908d9ef672250a17dbdbd"
+  }
+}

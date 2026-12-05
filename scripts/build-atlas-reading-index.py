@@ -145,7 +145,7 @@ def equation_guide_markdown(record):
     for chapter in record['chapters']:
         value += '## ['+chapter['title']+']('+ORIGIN+chapter['url']+')\n\n'
         value += '\n'.join('- ['+method['name']+']('+ORIGIN+method['url']+')' for method in chapter['methods'])+'\n\n'
-    return value
+    return value.rstrip()+'\n'
 
 
 def build(root=ROOT):
