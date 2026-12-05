@@ -24,10 +24,13 @@ test('selective search retains all links, Unicode queries and retry behavior',as
   // The separate engine tests compare the complete original ranking and scores.
   const expected=[...rows.filter(direct),...rows.filter(row=>!direct(row))].map(row=>{const url=new URL(row.routes?.[language]||row.url,'https://hrkoyama.github.io');if(!row.routes?.[language])url.searchParams.set('lang',language);return url.pathname+url.search+url.hash;});
   expect(links).toEqual(expected);
-  for(const query of ['GMRES','HLLD','共役勾配法']){
+  const fallback=JSON.parse(readFileSync(new URL('../search/'+name.replace('query-index','route-index'),import.meta.url))).partitioned_search.fallback;
+  for(const query of ['GMRES','HLLD','DG','MUSCL','WENO','共役勾配法']){
+   const before=requests.length;
    await input.fill(query);await input.press('Enter');
    const expected=baseline(query,language,scope)[0],url=new URL(expected.routes?.[language]||expected.url,'https://hrkoyama.github.io');if(!expected.routes?.[language])url.searchParams.set('lang',language);
    await expect(first).toHaveAttribute('href',url.pathname+url.search+url.hash);
+   expect(requests.slice(before).some(url=>url.pathname==='/search/terms/'+fallback+'.json')).toBe(false);
   }
  }
  expect(requests.some(url=>/^\/search\/(?:atlas-)?query-index\.json$/.test(url.pathname))).toBe(false);

@@ -6,7 +6,7 @@ import {gzipSync} from 'node:zlib';
 import {unpackSearchIndex} from '../search/compact-index.mjs';
 import {atlasDocuments,atlasSearch,makeSearch,searchVocabulary,queryTerms} from '../search/engine.mjs';
 import {loadPartitionedSearch} from '../search/partitioned-index.mjs';
-import {gramBucket,DIRECTORY_BUCKETS} from '../search/partition-routing.mjs';
+import {gramBucket,DIRECTORY_BUCKETS,unicodeQueryTerms} from '../search/partition-routing.mjs';
 import {partitionWords,counter} from './build-query-shards.mjs';
 
 const root=new URL('../',import.meta.url),bytes=path=>readFileSync(new URL(path,root));
@@ -19,18 +19,20 @@ const termsPath=hash=>'search/terms/'+hash+'.json';
 const signature=rows=>rows.map(({search_text,atlasEntry,...row})=>({...row,...(atlasEntry?{atlasEntry:Object.fromEntries(Object.entries(atlasEntry).filter(([key])=>key!=='search_text'))}:{})}));
 
 test('statistics preserve boundaries, overlaps, saturation and full Unicode words',()=>{
- const docs=[{text:'DG roe Roe xroe 日本語の長い解説 a.b ∂u/∂t 😀 日本語の長い解説'},
+ const docs=[{text:'DG roe Roe xroe 日本語の長い解説 a.b ∂u/∂t 😀 日本語の長い解説',title:'日本語の長い解説 😀'},
   {text:'MUSCL WENO 日本語の長い解説 Roe test'},{text:'',search_text:'NFKC ＧＭＲＥＳ — 保 存'}];
  const result=partitionWords(docs),restored=docs.map(()=>[]);
  for(const [word,ids]of result.words)for(const id of ids)restored[id].push(word);
  assert.deepEqual(restored.map(words=>words.sort().join(' ')),docs.map(doc=>searchVocabulary(doc.search_text||doc.text)));
  assert.equal(result.directories.length,DIRECTORY_BUCKETS);
- const patterns=['a','aa','aaa','roe','oe','test','tests','日本'];
- for(const text of ['aaaaa roe xroe test tests 日本語','a'.repeat(1000)]){
+ const patterns=['a','aa','aaa','roe','oe','test','tests','日本','😀','😀😀','\ud800','∂u/∂t'];
+ for(const text of ['aaaaa roe xroe test tests 日本語 😀😀😀 \ud800 ∂u/∂t','a'.repeat(1000)]){
   const counts=counter(patterns)(text);
   patterns.forEach((pattern,id)=>assert.equal(counts.get(id)||0,Math.min(255,text.split(pattern).length-1)));
  }
  assert.deepEqual(new Map(result.directories[gramBucket('roe')].terms).get('roe'),[[0,2,1],[1,1,1]]);
+ assert.deepEqual(new Map(result.unicodeDirectories[gramBucket('😀')].terms).get('😀'),[[0,1,1]]);
+ assert.deepEqual(new Map(result.unicodeDirectories[gramBucket('日本語の長い解説')].terms).get('日本語の長い解説'),[[0,1,1],[1,1,1]]);
  assert.deepEqual(queryTerms('The ＤＧ and WENO-Z'),['dg','weno','z']);
 });
 
@@ -42,6 +44,23 @@ for(const kind of ['atlas','site'])test(`${kind}: every word remains searchable;
  assert.deepEqual(fastData[field].map(({search_text,...row})=>row),data[field].map(({search_text,...row})=>row));
  assert.deepEqual(fastData.details,data.details);
  const documents=kind==='atlas'?atlasDocuments(data):data.documents;
+ const knownUnicode=unicodeQueryTerms(documents,queryTerms);
+ assert.ok(knownUnicode.has('共役勾配法'));
+ assert.equal(header.unicode_directories.length,DIRECTORY_BUCKETS);
+ const bodies=documents.map(doc=>searchVocabulary(doc.search_text||doc.text));
+ const unicodeStatistics=new Map();
+ for(const [bucket,hash]of header.unicode_directories.entries()){
+  const raw=bytes(termsPath(hash));assert.equal(sha(raw),hash);const value=JSON.parse(raw);
+  assert.equal(value.format,'search-unicode-statistics-v1');assert.equal(value.bucket,bucket);
+  for(const [term,postings]of value.terms){
+   assert.ok(knownUnicode.has(term));assert.equal(gramBucket(term),bucket);
+   assert.ok(!unicodeStatistics.has(term));unicodeStatistics.set(term,postings);
+  }
+ }
+ for(const term of knownUnicode){
+  const expected=bodies.flatMap((body,id)=>{const count=Math.min(255,body.split(term).length-1);return count?[[id,count,1]]:[];});
+  assert.deepEqual(unicodeStatistics.get(term)||[],expected,'exact full-body Unicode counts: '+term);
+ }
  const restored=documents.map(()=>[]),directories=header.directories.map((hash,bucket)=>{
   const raw=bytes(termsPath(hash));assert.equal(sha(raw),hash);const value=JSON.parse(raw);assert.equal(value.bucket,bucket);return new Map(value.terms);
  });
@@ -62,8 +81,21 @@ for(const kind of ['atlas','site'])test(`${kind}: every word remains searchable;
   const coldRequests=requests.length,coldBytes=requests.reduce((n,url)=>n+gzipSync(bytes(url.pathname.slice(1)),{level:9}).length,0);
   assert.ok(coldBytes<gzipSync(bytes('search/'+name),{level:9}).length*0.60,'selective first search must reduce total index bytes');
   await fast('Sod test','ja',scope);assert.equal(requests.length,coldRequests,'repeat query uses the in-memory index');
+  for(const query of ['DG','MUSCL','WENO','共役勾配法']){
+   const start=requests.length;
+   assert.deepEqual(signature(await fast(query,'ja',scope)),signature(baseline(query,'ja',scope)));
+   assert.ok(requests.slice(start).every(url=>url.pathname!=='/'+termsPath(header.fallback)),'method names must not load the full vocabulary');
+   const selected=header[(query==='共役勾配法'?'unicode_':'')+'directories'][gramBucket(query.toLowerCase())];
+   const required=gzipSync(bytes('search/'+route),{level:9}).length+gzipSync(bytes(termsPath(selected)),{level:9}).length;
+   assert.ok(required<gzipSync(bytes('search/'+name),{level:9}).length*0.60,'complete method result metadata and counts must reduce cold bytes');
+  }
+  const bodyOnly=[...new Set(bodies.flatMap(body=>body.split(' ')))].find(term=>term.length>=4&&term.length<80&&!/^[a-z0-9]+$/.test(term)&&!knownUnicode.has(term));
+  assert.ok(bodyOnly,'retain queries outside the identity statistics');
+  const beforeFallback=requests.length;
+  assert.deepEqual(signature(await fast(bodyOnly,'ja',scope)),signature(baseline(bodyOnly,'ja',scope)));
+  assert.ok(requests.slice(beforeFallback).some(url=>url.pathname==='/'+termsPath(header.fallback)),'unregistered terms still use every full-text word');
   const methods=json('catalog/atlas-methods.json').methods;
-  const queries=new Set(['DG','MUSCL','WENO','WENO-Z','Godunov','Fourier','HLL','HLLC','Roe','HLLE','HLLD','CG','GMRES','BiCGSTAB','Sod test','Roe run','量子化学','保存則','数値','a','the and','oe','xroe','∂u/∂t','c++','0.25','日本語','反応 拡散','😀','\ud800','thisworddoesnotexistxyz']);
+  const queries=new Set(['DG','MUSCL','WENO','共役勾配法','共役勾配法 実行','共役勾配法 CG','共役勾配法 未登録語','WENO-Z','Godunov','Fourier','HLL','HLLC','Roe','HLLE','HLLD','CG','GMRES','BiCGSTAB','Sod test','Roe run','量子化学','保存則','数値','a','the and','oe','xroe','∂u/∂t','c++','0.25','日本語','反応 拡散','😀','\ud800','thisworddoesnotexistxyz']);
   for(const method of methods){queries.add(method.id);for(const language of ['ja','en'])if(method.name?.[language])queries.add(method.name[language]);}
   let rare=0;
   for(const doc of documents){
@@ -80,17 +112,32 @@ for(const kind of ['atlas','site'])test(`${kind}: every word remains searchable;
  }finally{globalThis.fetch=originalFetch;}
 });
 
+test('older routing metadata without Unicode statistics still uses the complete vocabulary',async()=>{
+ const original=json('search/atlas-query-index.json'),metadata=json('search/atlas-route-index.json');
+ delete metadata.partitioned_search.unicode_directories;
+ const oldFetch=globalThis.fetch;
+ globalThis.fetch=async value=>{
+  const path=new URL(value,'https://hrkoyama.github.io').pathname;
+  return path==='/search/atlas-route-index.json'?Response.json(metadata):new Response(bytes(path.slice(1)),{status:200});
+ };
+ try{
+  const engine=await loadPartitionedSearch('/search/atlas-query-index.json?compat=prior-identity-statistics');
+  assert.deepEqual(signature(await engine('共役勾配法','ja','atlas')),signature(legacy.atlasSearch(original)('共役勾配法','ja','atlas')));
+ }finally{globalThis.fetch=oldFetch;}
+});
+
 test('failed or corrupt partitions show a load failure and allow a successful retry',async()=>{
  const values=new Map(),put=value=>{const raw=Buffer.from(JSON.stringify(value));const hash=sha(raw);values.set('/'+termsPath(hash),raw);return hash;};
  const shard=put({format:'search-word-shard-v1',words:[['onlybodyword',[0]]]}),bucket=gramBucket('onlybodyword');
  const directories=Array.from({length:DIRECTORY_BUCKETS},(_,id)=>put({format:'search-ascii-statistics-v1',bucket:id,terms:id===bucket?[['onlybodyword',[[0,1,1]]]]:[]}));
- const header={version:1,records:1,word_count:1,source_sha256:'f'.repeat(64),fallback:shard,directories};
- const metadata={format:'compact-search-v1',kind:'site',terms:[],vocabulary_encoding:'unicode-prefix-flat-v1',documents:[{url:'/example/',title:'Example',text:'Preview'}],partitioned_search:header};
- const originalFetch=globalThis.fetch;let corrupt=true,fail=false;
+ const unicodeBucket=gramBucket('日本語'),unicode_directories=Array.from({length:DIRECTORY_BUCKETS},(_,bucket)=>put({format:'search-unicode-statistics-v1',bucket,terms:bucket===unicodeBucket?[['日本語',[[0,1,1]]]]:[]}));
+ const header={version:1,records:1,word_count:1,source_sha256:'f'.repeat(64),fallback:shard,directories,unicode_directories};
+ const metadata={format:'compact-search-v1',kind:'site',terms:[],vocabulary_encoding:'unicode-prefix-flat-v1',documents:[{url:'/example/',title:'Example 日本語',text:'Preview'}],partitioned_search:header};
+ const originalFetch=globalThis.fetch;let corrupt=true,fail=false,selected=directories[bucket];
  globalThis.fetch=async value=>{
   const path=new URL(value,'https://hrkoyama.github.io').pathname;
   if(path==='/search/route-index.json')return Response.json(metadata);
-  if(path==='/'+termsPath(directories[bucket])){if(fail){fail=false;throw Error('temporary offline');}if(corrupt){corrupt=false;return Response.json({wrong:'checksum'});}}
+  if(path==='/'+termsPath(selected)){if(fail){fail=false;throw Error('temporary offline');}if(corrupt){corrupt=false;return Response.json({wrong:'checksum'});}}
   return new Response(values.get(path),{status:200});
  };
  try{
@@ -99,6 +146,9 @@ test('failed or corrupt partitions show a load failure and allow a successful re
   fail=true;await assert.rejects(engine('onlybodyword'),/temporary offline/);
   assert.equal((await engine('onl')).length,0,'ASCII word boundaries remain exact');
   assert.equal((await engine('onlybodyword')).length,1,'retry returns the complete matching result');
+  selected=unicode_directories[unicodeBucket];corrupt=true;
+  await assert.rejects(engine('日本語'),/checksum mismatch/);
+  assert.equal((await engine('日本語')).length,1,'Unicode statistics can be retried after a corrupt response');
   assert.throws(()=>loadPartitionedSearch('https://example.org/search/query-index.json'),/Invalid search corpus/);
  }finally{globalThis.fetch=originalFetch;}
 });
