@@ -18,32 +18,6 @@ test('the generated identity data covers every literal name, ID and alias',()=>{
  assert.equal(new Set(queries.map(row=>row.id)).size,queries.length);
  assert.ok(queries.length>methods.length*5);assert.equal(new Set(queries.flatMap(row=>row.owners)).size,methods.length);
 });
-for(const kind of ['atlas','site'])test(kind+': every literal identity preserves every result, score and position in both languages and scopes',async()=>{
- const name=kind==='atlas'?'atlas-query-index.json':'query-index.json',data=unpackSearchIndex(json('search/'+name)),docs=kind==='atlas'?atlasDocuments(data):data.documents;
- const baseline=kind==='atlas'?legacy.atlasSearch(json('search/'+name)):legacy.makeSearch(docs),directoryPath='search/'+(kind==='atlas'?'atlas-':'')+'method-routes.json',directory=json(directoryPath),routes=new Map(directory.queries);
- assert.equal(directory.source_sha256,sha(bytes('search/'+name)));assert.equal(directory.methods,methods.length);assert.equal(directory.raw_queries,queries.length);assert.equal(directory.normalized_queries,new Set(queries.map(row=>row.normalized)).size);
- assert.deepEqual([...routes.keys()],[...new Set(queries.map(row=>row.normalized))]);
- const originalFetch=globalThis.fetch,requests=[];let maxBytes=0,maxQuery='',comparisons=0;
- globalThis.fetch=async value=>{const url=new URL(value,'https://hrkoyama.github.io');assert.equal(url.origin,'https://hrkoyama.github.io');assert.ok(url.pathname==='/'+directoryPath||/^\/search\/terms\/[a-f0-9]{64}\.json$/.test(url.pathname),'complete fallback must not replace a registered query: '+url.pathname);requests.push(url);return new Response(bytes(url.pathname.slice(1)),{status:200});};
- try{
-  const engine=await loadPartitionedSearch('/search/'+name+'?v='+directory.source_sha256.slice(0,12)+'&audit=all-literals');
-  for(const row of queries){
-   const hash=routes.get(row.normalized),path='search/terms/'+hash+'.json',raw=bytes(path);assert.equal(sha(raw),hash);
-   const required=gzipSync(bytes(directoryPath),{level:9}).length+gzipSync(bytes('search/method-query-names.mjs'),{level:9}).length+gzipSync(raw,{level:9}).length;
-   if(required>maxBytes){maxBytes=required;maxQuery=row.query;}
-   for(const language of ['ja','en'])for(const scope of ['atlas','all']){
-    const expected=baseline(row.query,language,scope),actual=await engine(row.query,language,scope);
-    assert.deepEqual(resultSignature(actual),resultSignature(expected),kind+'/'+language+'/'+scope+'/'+row.query);
-    for(const owner of row.owners)assert.ok(actual.some(result=>result.kind==='method'&&result.id===owner),row.query+'/'+owner);
-    comparisons++;
-   }
-  }
-  const ordinary=gzipSync(bytes('search/'+name.replace('query-index','route-index')),{level:9}).length;
-  assert.ok(maxBytes<ordinary,'every registered name reduces even the old metadata-only bytes');
-  assert.equal(requests.filter(url=>url.pathname==='/'+directoryPath).length,1);
-  console.log(JSON.stringify({kind,methods:methods.length,raw_queries:queries.length,comparisons,max_cold_gzip_bytes:maxBytes,max_query:maxQuery,previous_metadata_only_gzip_bytes:ordinary,complete_results_and_scores:true}));
- }finally{globalThis.fetch=originalFetch;}
-});
 test('method corpus hash, schema, source binding and retry fail closed',async()=>{
  const oldFetch=globalThis.fetch,values=new Map();let mode='hash',attempt=0;
  const put=value=>{const raw=Buffer.from(JSON.stringify(value)),hash=sha(raw);values.set(hash,raw);return hash;};
@@ -63,4 +37,15 @@ test('method corpus hash, schema, source binding and retry fail closed',async()=
   mode='schema';const bad=await loadPartitionedSearch('/search/query-index.json?audit=invalid-schema');await assert.rejects(bad('DG'),/Invalid method query count/);
   const stale=await loadPartitionedSearch('/search/query-index.json?v='+ 'b'.repeat(12)+'&audit=stale');await assert.rejects(stale('DG'),/source version mismatch/);
  }finally{globalThis.fetch=oldFetch;}
+});
+test('independent consumers retain their own legacy response and reuse it for repeat searches',async()=>{
+ const originalFetch=globalThis.fetch;let requests=0;
+ globalThis.fetch=async()=>Response.json({documents:[{url:++requests===1?'/first/':'/second/',title:'Legacy',text:'compatfixtureword'}]});
+ try{
+  const one=await loadPartitionedSearch('/search/query-index.json?compat=independent-consumers');
+  assert.equal((await one('compatfixtureword'))[0].url,'/first/');
+  const two=await loadPartitionedSearch('/search/query-index.json?compat=independent-consumers');
+  assert.equal((await two('compatfixtureword'))[0].url,'/second/');
+  assert.equal((await one('compatfixtureword'))[0].url,'/first/');assert.equal(requests,2);
+ }finally{globalThis.fetch=originalFetch;}
 });

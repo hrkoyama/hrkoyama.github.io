@@ -52,6 +52,7 @@ def build_partitioned_search(root):
 def build_method_search(root):
     """Pack one proven identity corpus at a time; never retain raw bundle copies."""
     indexes = {}
+    checks = {}
     command = ['node', str(root/'scripts/build-method-search.mjs')]
     with subprocess.Popen(command, cwd=root, stdout=subprocess.PIPE, text=True) as process:
         try:
@@ -83,6 +84,12 @@ def build_method_search(root):
                 if header['source_sha256'] != index['source_sha256']:
                     raise ValueError('Mixed method-query source')
                 index['queries'].append([key, sha])
+                expected = record['checks']
+                if set(expected) != {'ja/atlas', 'ja/all', 'en/atlas', 'en/all'} or any(
+                        not isinstance(value, str) or len(value) != 64 or
+                        any(c not in '0123456789abcdef' for c in value) for value in expected.values()):
+                    raise ValueError('Invalid full-corpus result checks')
+                checks.setdefault(kind, []).append([key, expected])
             if process.wait() != 0:
                 raise ValueError('Method-query equivalence verification failed')
         except BaseException:
@@ -96,3 +103,6 @@ def build_method_search(root):
             raise ValueError('Incomplete registered-query coverage')
         name = 'atlas-method-routes.json' if kind == 'atlas' else 'method-routes.json'
         (root/'search'/name).write_bytes(encoded(index))
+        name = 'atlas-method-checks.json' if kind == 'atlas' else 'method-checks.json'
+        (root/'search'/name).write_bytes(encoded({**index, 'format': 'method-search-checks-v1',
+                                               'queries': checks[kind]}))

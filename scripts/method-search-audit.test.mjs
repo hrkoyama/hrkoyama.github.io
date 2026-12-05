@@ -4,7 +4,17 @@ import {readFileSync} from 'node:fs';
 import {methodAuditPlan,methodAuditResultURL} from './method-search-audit.mjs';
 import {summarizeMethodSearch} from './summarize-method-search.mjs';
 import {slowSearchConditions} from './search-index-assets.mjs';
+import {methodResultDigest} from './method-search-queries.mjs';
 const methods=JSON.parse(readFileSync(new URL('../catalog/atlas-methods.json',import.meta.url))).methods;
+test('result receipts bind every score, position, language and priority',()=>{
+ const values=[{kind:'method',id:'a',method:{url:'/a/'},title:'A',locale:'ja',score:10000,exactMethod:true},{kind:'chapter',id:'b',url:'/b/',title:'B',score:10}];
+ const expected=methodResultDigest(values);
+ for(const field of ['score','locale','title','url','exactMethod','executionPriority','entityPriority']){
+  const changed=structuredClone(values);changed[0][field]=field==='score'?999:field.includes('Priority')?true:field==='exactMethod'?false:'changed';assert.notEqual(methodResultDigest(changed),expected,field);
+ }
+ assert.notEqual(methodResultDigest([...values].reverse()),expected);assert.notEqual(methodResultDigest(values.slice(0,1)),expected);
+ assert.throws(()=>methodResultDigest([{score:NaN}]));
+});
 test('sixteen disjoint small batches cover every raw identity and both scopes',()=>{
  const all=methodAuditPlan(methods),batches=Array.from({length:16},(_,batch)=>methodAuditPlan(methods,{batch}));
  assert.equal(batches.reduce((n,plan)=>n+plan.expected_samples,0),all.raw_queries*2);

@@ -107,7 +107,8 @@ test('inline cards expose real code and test destinations, collapse mentions and
     globalThis.document={head,getElementById:id=>nodes[id],querySelectorAll:()=>[],
       querySelector:()=>head.children.find(node=>node.tag==='link'),
       createElement:tag=>new Element(tag),createTextNode:value=>({textContent:value})};
-    globalThis.fetch=async()=>({ok:true,json:async()=>index});
+    globalThis.fetch=async value=>new URL(value,globalThis.location.origin).pathname.endsWith('method-routes.json')
+      ? {ok:false,status:404} : {ok:true,json:async()=>index};
     wireHomeSearch();
     form.listeners.submit({preventDefault(){}});
     await new Promise(resolve=>setTimeout(resolve,0));

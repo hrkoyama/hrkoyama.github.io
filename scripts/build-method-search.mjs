@@ -10,7 +10,7 @@ import {isDeepStrictEqual} from 'node:util';
 import {unpackSearchIndex} from '../search/compact-index.mjs';
 import {atlasDocuments,makeSearch,searchVocabulary,queryTerms,safePath} from '../search/engine.mjs';
 import {methodIdentities,tokenIncludes} from '../search/method-search.mjs';
-import {methodSearchQueries} from './method-search-queries.mjs';
+import {methodSearchQueries,methodResultDigest} from './method-search-queries.mjs';
 
 export const resultSignature=rows=>rows.map(({search_text,atlasEntry,...row})=>({...row,...(atlasEntry?{atlasEntry:Object.fromEntries(Object.entries(atlasEntry).filter(([key])=>key!=='search_text'))}:{})}));
 
@@ -46,15 +46,17 @@ export function methodQueryCorpus(context,identity,variants=[identity]){
  const statistics=indexes.map(index=>terms.map(term=>[Math.min(255,bodies[index].split(term).length-1),tokenIncludes(bodies[index],term)?1:0]));
  const stats=statistics.map(row=>({counts:new Map(terms.map((term,index)=>[term,row[index][0]])),matches:new Set(terms.filter((_,index)=>row[index][1]))}));
  const search=makeSearch(subset,stats);
+ const checks=Object.fromEntries([...expected].map(([pair,results])=>[pair,methodResultDigest(results)]));
  for(const variant of variants)for(const [pair,results]of expected){
   const [language,scope]=pair.split('/');
   const full=variant.query===identity.query?results:baseline(variant.query,language,scope);
   assert.ok(isDeepStrictEqual(resultSignature(search(variant.query,language,scope)),resultSignature(full)),'Search results/scores/order differ: '+kind+'/'+variant.query+'/'+pair);
+  assert.equal(methodResultDigest(full),checks[pair],'Normalized variants changed the result sequence: '+variant.query);
   for(const owner of variant.owners)assert.ok(full.some(result=>result.kind==='method'&&result.id===owner),'Registered identity lost its method: '+owner+'/'+variant.query);
  }
- return {format:'compact-search-v1',kind,[field]:rows,terms:[],vocabulary_encoding:'unicode-prefix-flat-v1',
+ return {checks,value:{format:'compact-search-v1',kind,[field]:rows,terms:[],vocabulary_encoding:'unicode-prefix-flat-v1',
   details:{...metadata.details,keys:[...new Set(rows.flatMap(row=>row.text_ref?[row.text_ref]:[]))]},
-  method_query:{version:1,query:key,source_sha256:metadata.partitioned_search.source_sha256,original_records:documents.length,terms,statistics}};
+  method_query:{version:1,query:key,source_sha256:metadata.partitioned_search.source_sha256,original_records:documents.length,terms,statistics}}};
 }
 
 export function* buildMethodSearch(root=fileURLToPath(new URL('../',import.meta.url))){
@@ -67,8 +69,8 @@ export function* buildMethodSearch(root=fileURLToPath(new URL('../',import.meta.
   assert.equal(context.methods.size,registered.length);
   for(const method of registered){const published=context.documents[context.methods.get(method.id)]?.method;assert.ok(published);assert.deepEqual(published.name,method.name);assert.deepEqual([...published.aliases].sort(),[...method.aliases].sort());}
   for(const [key,variants]of groups){
-   const value=methodQueryCorpus(context,variants[0],variants);
-   yield {kind,key,methods:registered.length,raw_queries:queries.length,normalized_queries:groups.size,value};
+   const {value,checks}=methodQueryCorpus(context,variants[0],variants);
+   yield {kind,key,methods:registered.length,raw_queries:queries.length,normalized_queries:groups.size,value,checks};
   }
  }
 }

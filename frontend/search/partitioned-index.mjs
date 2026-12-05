@@ -99,7 +99,9 @@ function loadFullSearch(source){
 export function loadPartitionedSearch(source){
  const ordinaryURL=routeURL(source);if(ordinaryURL===null)return loadFullSearch(source);
  const url=ordinaryURL.replace('route-index','method-routes'),kind=url.startsWith('/search/atlas-')?'atlas':'site';
- return once('method-router:'+url,async()=>{
+ // The entry point owns this query engine. Only immutable data are shared;
+ // a legacy unpartitioned response must not leak into another consumer.
+ return Promise.resolve().then(async()=>{
   const prepared=new Map();let full;
   const fullEngine=()=>full||(full=loadFullSearch(source).catch(error=>{full=null;throw error;}));
   async function routes(){

@@ -2,6 +2,16 @@
 import {createHash} from 'node:crypto';
 import {normalize} from '../search/engine.mjs';
 
+// Metadata are checked separately, field for field. This small digest binds
+// the complete result sequence, language choice, priorities and exact scores.
+export function methodResultDigest(results){
+ const values=results.map(row=>{
+  if(!Number.isFinite(row.score))throw Error('Invalid result score');
+  return [row.kind??null,row.id??null,row.url??row.method?.url??null,row.title??null,row.titleEn??null,row.locale??null,row.score,!!row.exactMethod,!!row.executionPriority,!!row.entityPriority,row.purposeScope??null];
+ });
+ return createHash('sha256').update(JSON.stringify(values)).digest('hex');
+}
+
 export function methodSearchQueries(methods){
  if(!Array.isArray(methods)||!methods.length||methods.length>2000)throw Error('Invalid method inventory');
  const ids=new Set(),queries=new Map();
