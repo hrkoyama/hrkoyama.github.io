@@ -8,7 +8,7 @@ import os from 'node:os';
 import {atlasSearch,makeSearch} from '../search/engine.mjs';
 import {unpackSearchIndex} from '../search/compact-index.mjs';
 import {methodAuditResultURL as resultURL} from '../scripts/method-search-audit.mjs';
-import {generalSearchPlan} from '../scripts/general-search-queries.mjs';
+import {generalSearchPlan,generalSearchDisplayRows} from '../scripts/general-search-queries.mjs';
 import {isSearchIndexPath,searchMetadataPath,slowSearchConditions as conditions,QUERY_NAMES_PATH} from '../scripts/search-index-assets.mjs';
 
 const json=path=>JSON.parse(readFileSync(new URL('..'+path,import.meta.url))),sha=value=>createHash('sha256').update(value).digest('hex');
@@ -20,7 +20,7 @@ const expectedHash=path=>{if(!hashes.has(path))hashes.set(path,sha(readFileSync(
 
 
 for(const row of plan.cases)test(`cold ${row.scope} ${row.language} ${row.id}`,async({page,browser},info)=>{
- const expected=engines[row.scope](row.query,row.language,row.scope);
+ const expected=generalSearchDisplayRows(engines[row.scope](row.query,row.language,row.scope));
  const indexPath=searchMetadataPath(row.scope,false),ordinaryPath=searchMetadataPath(row.scope,true),sourcePath=row.scope==='atlas'?'/search/atlas-query-index.json':'/search/query-index.json';
  const client=await page.context().newCDPSession(page),requests=[],requestNames=new Map(),applied=new Map(),responses=new Map(),errors=[],failed=[];
  await client.send('Network.enable');await client.send('Network.setCacheDisabled',{cacheDisabled:true});
