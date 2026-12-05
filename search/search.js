@@ -1,7 +1,7 @@
 // Generated from frontend/search/search.js by scripts/search_assets.py. Edit the source template.
 import {excerpt,safePath} from './engine.mjs?v=2b5c56b0f8e4';
 import {loadSearchDetail} from './compact-index.mjs?v=5ac38c56172d';
-import {loadPartitionedSearch} from './partitioned-index.mjs?v=b8d41264558e';
+import {loadPartitionedSearch} from './partitioned-index.mjs?v=8e53911c7153';
 import {appendMethodCard} from './method-search.mjs?v=4e232938761d';
 import {appendSearchNavigation,publicNavigationPath} from './navigation.mjs?v=cbd24e09fe05';
 const main = document.querySelector('[data-search-index]');

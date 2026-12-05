@@ -1,6 +1,6 @@
 // Generated from frontend/atlas/app.js by scripts/atlas_runtime_assets.py. Edit the source template.
 import {atlasIntroDescriptions,atlasDocumentVersions} from './atlas-runtime-data.mjs?v=93a3ca6ee641';
-import {homeOverviewPage,wireHomeOverview} from './home-overview.js?v=af8a334d7eca';
+import {homeOverviewPage,wireHomeOverview} from './home-overview.js?v=b6ae728958e3';
 import {resolveHomeLegacyURL} from './home-navigation.mjs?v=050dff43d614';
 import {readingURL,rewriteReadingLinks} from './reading-urls.js';
 import {chapterEditions} from './chapter-resources.mjs?v=531b38572a06';

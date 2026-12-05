@@ -1,18 +1,26 @@
 {
   "schema_version": 1,
   "generator": "scripts/search_assets.py",
+  "data_modules": [
+    {
+      "source": "catalog/atlas-methods.json",
+      "output": "search/method-query-names.mjs",
+      "source_sha256": "0cc0a7140dd7fbf6563ce88d986f2333a931a6bfc44a6f4da5dae8c6e280292a",
+      "sha256": "5fc016ba1814c44e0970c434f90bda2b37066f0ce0a14bcc2f422f80add1d3da"
+    }
+  ],
   "modules": [
     {
       "source": "frontend/search/home-search.js",
       "output": "numerical-methods-atlas/home-search.js",
       "source_sha256": "2b5eb34c8605eaef657309db49bf92f7ec17341d340c92b3f36be3beda037450",
-      "sha256": "2d1e282a617024b141ffb3ed48e63a3462c9ae506cbfcfd7776f52a8571d7e80",
+      "sha256": "299c1f87711be25b198f2503ef4c33d518c7efc2581f84b6292ea20bcfbd0869",
       "dependencies": {
         "search/atlas-query-index.json": "e7318f8d7ede1d89fea87716d1e9c85f5e4489c704afdac99b57fce23d7f5cff",
         "search/engine.mjs": "2b5c56b0f8e4e9e07ce8885d0c88f0d8c91b62418447828de29213fe216104cc",
         "search/method-search.mjs": "4e232938761de6d7845a176aa773846480bb3dd51f9552e77d963d339fbc1374",
         "search/navigation.mjs": "cbd24e09fe0584a5e25143938746ebc2e3ffd5e276fdceb6fb9d324b64dad74b",
-        "search/partitioned-index.mjs": "b8d41264558e8549e27a5ffc068c80c43936bbb84ca93ba8b7398824051cce8c"
+        "search/partitioned-index.mjs": "8e53911c7153728b506038e1e0b3a2417a9629af25a95ccb10d2cac34d1a7df8"
       }
     },
     {
@@ -64,13 +72,16 @@
     {
       "source": "frontend/search/partitioned-index.mjs",
       "output": "search/partitioned-index.mjs",
-      "source_sha256": "dae1b5acb701cc90fb4283c7ecfc237a26e83355afbbbb6397cd56af13cff1d2",
-      "sha256": "b8d41264558e8549e27a5ffc068c80c43936bbb84ca93ba8b7398824051cce8c",
+      "source_sha256": "f3f9a082a08fabf29d3e020ad38253d6fd57fd475234776ede58bb30f64aef6d",
+      "sha256": "8e53911c7153728b506038e1e0b3a2417a9629af25a95ccb10d2cac34d1a7df8",
       "dependencies": {
+        "scripts/build-method-search.mjs": "47e0fb6443afe79d0d6d23432da64902763a241dd2cb412445bf919bb8f72e09",
         "scripts/build-query-shards.mjs": "7219161a2a2ef2c226bd0717716ddc1ade1eabac68528b42c636ddda32052269",
-        "scripts/partitioned_search.py": "db023fa22b8d56b6bd21ee15bebfd29f6266147d3e4221307293e0acbe305e3a",
+        "scripts/method-search-queries.mjs": "509f7a0ce67ac7067250efe89be593958f51561ea4764966f86c349128a4a5c9",
+        "scripts/partitioned_search.py": "fdad7675df9f3cbcffb228b683f89ddf9748eb5dbf3ff8d72dd04a3587ac6133",
         "search/compact-index.mjs": "5ac38c56172d0431611e0bd9fd4c3cc40fb8680a2568f716561713b5d6f22931",
         "search/engine.mjs": "2b5c56b0f8e4e9e07ce8885d0c88f0d8c91b62418447828de29213fe216104cc",
+        "search/method-query-names.mjs": "5fc016ba1814c44e0970c434f90bda2b37066f0ce0a14bcc2f422f80add1d3da",
         "search/partition-routing.mjs": "8ac51571004034efa9fd1202a3426f70997100559e19671e0d8f44b7cd6930ce"
       }
     },
@@ -78,13 +89,13 @@
       "source": "frontend/search/search.js",
       "output": "search/search.js",
       "source_sha256": "43c6a9d40aa5dee8b9aba0aa39d6360ff7be0cc44adc90530b26136928376c62",
-      "sha256": "d617c0969d1b282ac66e59f0168fa9fdb9d0dcca2530ee567e5834e28ca0e17a",
+      "sha256": "0d6bf33893e44844503c4add49d2799e83874d31ed6ee795de2fa8d179f9bd65",
       "dependencies": {
         "search/compact-index.mjs": "5ac38c56172d0431611e0bd9fd4c3cc40fb8680a2568f716561713b5d6f22931",
         "search/engine.mjs": "2b5c56b0f8e4e9e07ce8885d0c88f0d8c91b62418447828de29213fe216104cc",
         "search/method-search.mjs": "4e232938761de6d7845a176aa773846480bb3dd51f9552e77d963d339fbc1374",
         "search/navigation.mjs": "cbd24e09fe0584a5e25143938746ebc2e3ffd5e276fdceb6fb9d324b64dad74b",
-        "search/partitioned-index.mjs": "b8d41264558e8549e27a5ffc068c80c43936bbb84ca93ba8b7398824051cce8c"
+        "search/partitioned-index.mjs": "8e53911c7153728b506038e1e0b3a2417a9629af25a95ccb10d2cac34d1a7df8"
       }
     }
   ],
