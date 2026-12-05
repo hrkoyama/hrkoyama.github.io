@@ -1,5 +1,6 @@
 import {projectCatalogBeforeFinal23} from './fixtures/atlas-final23-projection.mjs';
 import {projectReviewedSearchPerformance,searchPerformanceExtension} from './fixtures/search-performance-projection.mjs';
+import {projectPartitionedSearchSource,partitionedSearchExtension} from './fixtures/search-partition-preservation.mjs';
 import {projectEquationBeforeBatch78} from './fixtures/atlas-batch78-projection.mjs';
 import {projectMethodBeforeBatch68,groupsAddedAfterBatch47,problemsAddedAfterBatch47,equationsAddedAfterBatch47,projectPointerBeforeBatch48,projectReleaseBeforeBatch48} from './fixtures/atlas-inventory.mjs';
 import test from 'node:test';
@@ -91,6 +92,9 @@ test('batch38–47 preserves existing scientific files, search details, equation
   }else if(Object.hasOwn(searchPerformanceExtension.files,path)){
    const projected=projectReviewedSearchPerformance(path,bytes(path).toString('utf8'));
    assert.equal(createHash('sha256').update(projected).digest('hex'),hash,path+'/preserved-incoming-release-before-reviewed-2026-12-05-measurements');
+  }else if(Object.hasOwn(partitionedSearchExtension.files,path)){
+   const projected=projectPartitionedSearchSource(path,bytes(path).toString('utf8'));
+   assert.equal(createHash('sha256').update(projected).digest('hex'),hash,path+'/preserved-incoming-release-before-selective-search');
   }else assert.equal(sha(path),hash,path+'/preserved-incoming-release');
  }
  const methods=json('catalog/atlas-methods.json').methods.map(projectMethodBeforeBatch68);

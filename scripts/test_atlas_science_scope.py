@@ -129,6 +129,23 @@ class ScienceSelectionTests(unittest.TestCase):
         self.snapshot.rows=[change(p,'A')for p in paths]
         self.assertEqual(self.choose()['mode'],'not-required')
 
+    def test_selective_search_assets_remain_separate_from_numerical_execution(self):
+        paths=['scripts/build-query-shards.mjs','scripts/partitioned_search.py',
+               'scripts/partitioned-search.test.mjs','scripts/build-search.py','scripts/search_assets.py',
+               'scripts/wait-search-publication.py','frontend/search/engine.mjs',
+               'frontend/search/partitioned-index.mjs','frontend/search/partition-routing.mjs',
+               'search/partition-routing.mjs','frontend/search/home-search.js',
+               'frontend/search/search.js','search/partitioned-index.mjs','search/engine.mjs',
+               'search/search.js','search/atlas-route-index.json','search/route-index.json',
+               'search/terms/'+'a'*64+'.json']
+        self.snapshot.rows=[change(p,'A') for p in paths]
+        self.assertEqual(self.choose()['mode'],'not-required')
+        for path in ['code/case/solver.py','code/case/inputs.json','code/case/tolerances.json',
+                     'search/terms/unknown-input.json','frontend/search/numerical-input.json']:
+            with self.subTest(path=path):
+                self.snapshot.rows=[change(p,'A') for p in paths]+[change(path)]
+                self.assertEqual(self.choose()['mode'],'full')
+
     def test_every_scientific_source_input_tolerance_reference_and_verifier_stays_full(self):
         paths=['code/case/solver.py','code/case/inputs.json','code/case/acceptance.json',
                'code/case/tests/test_solver.py','code/case/reference.csv','code/case/README.md',

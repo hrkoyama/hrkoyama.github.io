@@ -23,8 +23,8 @@ test('home → search → execution, method filter and mathematical article',asy
  await stylesApplied('/numerical-methods-atlas/home-overview.css');
  await expect(page.locator('.home-search-controls')).toHaveCSS('display','flex');
  await noOverflow();
- expect(requests.some(url=>/\/search\/(?:atlas-)?query-index[.]json/.test(url))).toBe(false);
- const responsePromise=page.waitForResponse(response=>new URL(response.url()).pathname==='/search/atlas-query-index.json');
+ expect(requests.some(url=>/\/search\/(?:atlas-)?(?:query|route)-index[.]json/.test(url))).toBe(false);
+ const responsePromise=page.waitForResponse(response=>new URL(response.url()).pathname==='/search/atlas-route-index.json');
  await input.fill('Sod test');await input.press('Tab');
  const button=page.locator('#home-search-form button');await expect(button).toBeFocused();await button.press('Enter');
  const first=page.locator('#home-search-results > li').first().locator('a').first();

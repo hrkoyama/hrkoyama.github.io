@@ -65,6 +65,10 @@ SITE_TOOLS = frozenset("scripts/" + name for name in (
     "test_atlas_depth_scope.py", "test_atlas_presentation_scope.py",
     "atlas-depth-scope.test.mjs", "compact_search.py", "compact-search-locality.test.mjs",
     "summarize-search-performance.mjs", "search-performance.test.mjs",
+    "build-query-shards.mjs", "partitioned_search.py", "partitioned-search.test.mjs",
+    "fixtures/search-engine-before-partitions-2026-12-05.json",
+    "fixtures/search-partition-preservation.mjs", "fixtures/search-partition-extension-2026-12-05.json",
+    "search_assets.py", "build-search.py", "wait-search-publication.py",
     "atlas-batch38-47.test.mjs", "fixtures/search-performance-projection.mjs",
     "fixtures/search-performance-extension-2026-12-05.json",
     "atlas-conservation-reading.test.mjs", "atlas-detailed-reading.test.mjs",
@@ -80,6 +84,12 @@ SITE_TOOLS = frozenset("scripts/" + name for name in (
 SITE_PERFORMANCE = frozenset({
     "search/budgets.json", "performance/atlas-search.spec.mjs",
     "playwright.search-performance.config.mjs", ".github/workflows/atlas-search-quality.yml",
+    "frontend/search/engine.mjs", "frontend/search/partitioned-index.mjs",
+    "frontend/search/partition-routing.mjs", "search/partition-routing.mjs",
+    "frontend/search/home-search.js", "frontend/search/search.js",
+    "search/engine.mjs", "search/partitioned-index.mjs", "search/search.js",
+    "search/atlas-route-index.json", "search/route-index.json",
+    "browser/atlas-smoke.spec.mjs", "browser/search-partitions.spec.mjs",
 })
 GENERATED_DOCS = frozenset(GENERATED_PRESENTATION_PATHS) | frozenset({
     *(f"numerical-methods-atlas/{language}/equation-guide/index.{extension}"
@@ -271,7 +281,7 @@ def documentation_kind(path):
     if path in GENERATED_DOCS or path in CACHE_IMPORTS or re.fullmatch(
         r"numerical-methods-atlas/(?:(?:ja|en)/read|methods|problems)(?:/[^/]+)?/(?:index\.(?:html|json|md)|resources\.(?:json|md))", path
     ) or re.fullmatch(r"numerical-methods-atlas/(?:code-and-data/examples|validation)(?:/[^/]+)?/index\.(?:html|json|md)", path
-    ) or re.fullmatch(r"guide/packs/[^/]+\.md", path) or re.fullmatch(r"search/details/[0-9a-f]{64}\.json", path):
+    ) or re.fullmatch(r"guide/packs/[^/]+\.md", path) or re.fullmatch(r"search/(?:details|terms)/[0-9a-f]{64}\.json", path):
         return "generated-document"
     if path.endswith('.html'):
         return "html"

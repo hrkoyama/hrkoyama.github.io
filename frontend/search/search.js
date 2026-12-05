@@ -1,5 +1,6 @@
-import {makeSearch,atlasSearch,excerpt,safePath} from './engine.mjs?v={{asset:search/engine.mjs}}';
-import {unpackSearchIndex,loadSearchDetail} from './compact-index.mjs?v={{asset:search/compact-index.mjs}}';
+import {excerpt,safePath} from './engine.mjs?v={{asset:search/engine.mjs}}';
+import {loadSearchDetail} from './compact-index.mjs?v={{asset:search/compact-index.mjs}}';
+import {loadPartitionedSearch} from './partitioned-index.mjs?v={{asset:search/partitioned-index.mjs}}';
 import {appendMethodCard} from './method-search.mjs?v={{asset:search/method-search.mjs}}';
 import {appendSearchNavigation,publicNavigationPath} from './navigation.mjs?v={{asset:search/navigation.mjs}}';
 const main = document.querySelector('[data-search-index]');
@@ -73,14 +74,7 @@ function showRows() {
 async function load(scope) {
   const url=scope==='atlas'&&main.dataset.atlasSearchIndex?main.dataset.atlasSearchIndex:main.dataset.searchIndex;
   if(engines.has(url))return engines.get(url);
-  const loading=(async () => {
-    const response=await fetch(url,{credentials:'omit'});
-    if (!response.ok) throw Error('Search index HTTP '+response.status);
-    const data=unpackSearchIndex(await response.json());
-    if(Array.isArray(data.entries))return atlasSearch(data);
-    if (!Array.isArray(data.documents) || data.documents.length>2000) throw Error('Invalid search index');
-    return makeSearch(data.documents);
-  })();
+  const loading=loadPartitionedSearch(url);
   engines.set(url,loading);
   try {return await loading;} catch(error){engines.delete(url);throw error;}
 }
@@ -97,14 +91,13 @@ async function render() {
   }
   status.textContent=words('loading');
   let engine;
-  try {engine=await load(scope);} catch {
+  try {engine=await load(scope);matches=await engine(query,locale(),scope);} catch {
     if (ticket!==version)return;
     status.textContent=words('failed');results.replaceChildren();related.hidden=true;more.hidden=true;return;
   }
   // Ignore an earlier response if the user changed the fragment during the fetch.
   if (ticket!==version)return;
   if (query!==readQuery()) {render();return;}
-  matches=query ? engine(query,locale(),scope) : [];
   const methods=matches.filter(row=>row.kind==='method').length;
   const executions=matches.filter(row=>row.executionPriority).length;
   const equations=matches.filter(row=>row.entityPriority&&row.kind==='equation').length;

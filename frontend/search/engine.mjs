@@ -14,6 +14,7 @@ export function normalize(value) {
 }
 const stop = new Set(['the','a','an','of','and','or','in','for','to','with']);
 export const searchVocabulary=text=>[...new Set(normalize(text).split(' ').filter(Boolean))].sort().join(' ');
+export const queryTerms=query=>[...new Set(normalize(String(query).slice(0,200)).split(/\s+/).filter(term=>term&&!stop.has(term)))];
 const atlasEngines=new WeakMap();
 export function atlasSearchPath(entry,language){
  const path=publicNavigationPath(entry.routes?.[language]);if(!path)return null;
@@ -27,7 +28,11 @@ export function atlasSearchPath(entry,language){
 export function atlasSearch(input){
  if(atlasEngines.has(input))return atlasEngines.get(input);
  const index=unpackSearchIndex(input);
- const documents=index.entries.flatMap(entry=>{
+ const documents=atlasDocuments(index);
+ const engine=makeSearch(documents);atlasEngines.set(input,engine);return engine;
+}
+export function atlasDocuments(index){
+ return index.entries.flatMap(entry=>{
   const routes=Object.fromEntries(['ja','en'].map(language=>[language,atlasSearchPath(entry,language)]).filter(([,path])=>path));
   const url=routes.ja||routes.en;if(!url)return [];
   const text=entry.text||{},search=entry.search_text||text;
@@ -44,18 +49,21 @@ export function atlasSearch(input){
    search_navigation:entry.search_navigation,text_ref:entry.text_ref,
    categoryJa:'数値解析',categoryEn:'Numerical methods',categoryText:'数値解析 Numerical methods',atlasEntry:entry}];
  });
- const engine=makeSearch(documents);atlasEngines.set(input,engine);return engine;
 }
-export function makeSearch(documents) {
-  const entries = documents.filter(doc => doc && typeof doc.text === 'string' && safePath(doc.url)).map(doc => ({
+export function makeSearch(documents, vocabularies=null) {
+  const valid=documents.filter(doc => doc && typeof doc.text === 'string' && safePath(doc.url));
+  if(vocabularies!==null&&(!Array.isArray(vocabularies)||vocabularies.length!==valid.length||vocabularies.some(text=>typeof text!=='string'&&!(text?.matches instanceof Set&&text?.counts instanceof Map))))throw Error('Invalid prepared search vocabulary');
+  const entries = valid.map((doc,position) => ({
     doc, title: normalize(doc.title + ' ' + (doc.titleEn || '') + ' ' + (Array.isArray(doc.title_aliases)?doc.title_aliases.filter(value=>typeof value==='string').join(' '):'')),
-    text: searchVocabulary(doc.search_text||doc.text), headings: normalize(doc.headings || ''), category: normalize(doc.categoryText || ''),
+    text: vocabularies===null?searchVocabulary(doc.search_text||doc.text):typeof vocabularies[position]==='string'?vocabularies[position]:'',
+    stats:vocabularies!==null&&typeof vocabularies[position]!=='string'?vocabularies[position]:null,
+    headings: normalize(doc.headings || ''), category: normalize(doc.categoryText || ''),
     family: safePath(doc.url).replace(/\/(ja|en)\//, '/')
   }));
   return function search(query, language = 'ja', scope = 'all') {
     const phrase = normalize(String(query).slice(0,200));
     if (!phrase) return [];
-    const terms = [...new Set(phrase.split(/\s+/).filter(term => !stop.has(term)))];
+    const terms = queryTerms(query);
     if (!terms.length) return [];
     const scoped=entries.filter(entry => {
       if(scope==='atlas'&&!entry.doc.url.startsWith('/numerical-methods-atlas/'))return false;
@@ -84,8 +92,8 @@ export function makeSearch(documents) {
         entry.doc.title,entry.doc.titleEn,...Object.values(entry.doc.name||{})
       ].filter(value=>typeof value==='string'&&value).some(identity=>normalize(identity)===phrase);
       const haystack = entry.title + ' ' + entry.category + ' ' + entry.text;
-      if (!entityPriority&&!terms.every(term => tokenIncludes(haystack,term))) continue;
-      let score = terms.reduce((total,term) => total + (entry.title.includes(term) ? 30 : entry.headings.includes(term) ? 16 : entry.category.includes(term) ? 12 : 1) + Math.min(8,Math.log2(1+entry.text.split(term).length-1)),0);
+      if (!entityPriority&&!terms.every(term => tokenIncludes(haystack,term)||entry.stats?.matches.has(term))) continue;
+      let score = terms.reduce((total,term) => total + (entry.title.includes(term) ? 30 : entry.headings.includes(term) ? 16 : entry.category.includes(term) ? 12 : 1) + Math.min(8,Math.log2(1+(entry.stats?(entry.stats.counts.get(term)||0):entry.text.split(term).length-1))),0);
       if (entry.title.includes(phrase)) score += 50;
       if (entry.headings.includes(phrase)) score += 20;
       if (entry.category.includes(phrase) && /^\/[^/]+\/$/.test(safePath(entry.doc.url))) score += 45;

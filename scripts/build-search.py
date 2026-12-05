@@ -149,4 +149,6 @@ data=json.dumps(source_data,ensure_ascii=False,separators=(',',':'))+'\n'
 (ROOT/'search/index.json').write_text(data)
 compact_path=write_compact(ROOT,source_data,'site')
 build_search_assets(ROOT)
+from partitioned_search import build_partitioned_search
+build_partitioned_search(ROOT)
 print('Built site search:',len(documents),'public pages/resources;',len(data.encode()),'bytes;',len(notebooks),'notebook records. No PDF/image OCR or external content.')

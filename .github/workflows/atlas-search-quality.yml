@@ -7,6 +7,11 @@ on:
       - 'search/atlas-query-index.json'
       - 'search/query-index.json'
       - 'search/budgets.json'
+      - 'search/atlas-route-index.json'
+      - 'search/route-index.json'
+      - 'search/terms/**'
+      - 'scripts/build-query-shards.mjs'
+      - 'scripts/partitioned_search.py'
       - 'scripts/build-atlas-execution-entries.py'
       - 'performance/**'
       - 'playwright.search-performance.config.mjs'
@@ -101,12 +106,32 @@ jobs:
         env:
           ATLAS_PERF_SCOPE: all
         run: npm run test:search-performance
+      - name: Measure six Unicode fallback searches in the atlas
+        env:
+          ATLAS_PERF_QUERY: unicode
+        run: npm run test:search-performance
+      - name: Measure six Unicode fallback searches across the site
+        env:
+          ATLAS_PERF_QUERY: unicode
+          ATLAS_PERF_SCOPE: all
+        run: npm run test:search-performance
       - name: Summarize all samples without discarding failures
         if: always()
         run: node scripts/summarize-search-performance.mjs
       - name: Summarize full-site samples without discarding failures
         if: always()
         env:
+          ATLAS_PERF_SCOPE: all
+        run: node scripts/summarize-search-performance.mjs
+      - name: Summarize atlas Unicode fallback samples without discarding failures
+        if: always()
+        env:
+          ATLAS_PERF_QUERY: unicode
+        run: node scripts/summarize-search-performance.mjs
+      - name: Summarize whole-site Unicode fallback samples without discarding failures
+        if: always()
+        env:
+          ATLAS_PERF_QUERY: unicode
           ATLAS_PERF_SCOPE: all
         run: node scripts/summarize-search-performance.mjs
       - name: Retain measurements and explicit-generation evidence
@@ -117,5 +142,7 @@ jobs:
           path: |
             test-results/search-performance/
             test-results/site-search-performance/
+            test-results/search-performance-unicode/
+            test-results/site-search-performance-unicode/
             test-results/search-quality-build/
           if-no-files-found: error
