@@ -7,7 +7,7 @@ import {createHash} from 'node:crypto';
 import os from 'node:os';
 import {atlasSearch,makeSearch} from '../search/engine.mjs';
 import {unpackSearchIndex} from '../search/compact-index.mjs';
-import {methodAuditPlan} from '../scripts/method-search-audit.mjs';
+import {methodAuditPlan,methodAuditResultURL as resultURL} from '../scripts/method-search-audit.mjs';
 import {isSearchIndexPath,searchMetadataPath,slowSearchConditions as conditions,QUERY_NAMES_PATH} from '../scripts/search-index-assets.mjs';
 
 const json=path=>JSON.parse(readFileSync(new URL('..'+path,import.meta.url))),sha=value=>createHash('sha256').update(value).digest('hex');
@@ -17,12 +17,7 @@ const source=execFileSync('git',['rev-parse','HEAD'],{encoding:'utf8'}).trim(),t
 const atlas=json('/search/atlas-query-index.json'),site=json('/search/query-index.json');
 const engines={atlas:atlasSearch(atlas),all:makeSearch(unpackSearchIndex(site).documents)},hashes=new Map();
 const expectedHash=path=>{if(!hashes.has(path))hashes.set(path,sha(readFileSync(new URL('..'+path,import.meta.url))));return hashes.get(path);};
-function resultURL(result){
- const url=new URL(result.routes?.ja||result.url,'https://hrkoyama.github.io');
- if(result.kind==='method'){if(url.pathname.endsWith('/')||url.pathname.endsWith('.html'))url.searchParams.set('lang','ja');}
- else if(!result.routes?.ja)url.searchParams.set('lang','ja');
- return url.pathname+url.search+url.hash;
-}
+
 
 for(const row of plan.cases)test(`cold ${row.scope} ${row.id}`,async({page,browser},info)=>{
  const expected=engines[row.scope](row.query,'ja',row.scope);expect(expected.length).toBeGreaterThan(0);

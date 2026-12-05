@@ -15,3 +15,13 @@ export function methodAuditPlan(methods,{batch=null,ids='',repetitions=1}={}){
   selected_queries:queries.length,repetitions,batch,batches,queries:rows,expected_samples:rows.length*2*repetitions,
   cases:rows.flatMap(row=>['atlas','all'].map(scope=>({id:row.id,query:row.query,owners:row.owners,scope})))};
 }
+
+// Method results keep their canonical URL inside the method object. Page
+// results instead expose a root URL and optional language routes.
+export function methodAuditResultURL(result,language='ja'){
+ const source=result.kind==='method'?result.method.url:(result.routes?.[language]||result.url);
+ const url=new URL(source,'https://hrkoyama.github.io');
+ if(result.kind==='method'){if(url.pathname.endsWith('/')||url.pathname.endsWith('.html'))url.searchParams.set('lang',language);}
+ else if(!result.routes?.[language])url.searchParams.set('lang',language);
+ return url.pathname+url.search+url.hash;
+}

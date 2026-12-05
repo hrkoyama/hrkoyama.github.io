@@ -1,7 +1,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import {readFileSync} from 'node:fs';
-import {methodAuditPlan} from './method-search-audit.mjs';
+import {methodAuditPlan,methodAuditResultURL} from './method-search-audit.mjs';
 import {summarizeMethodSearch} from './summarize-method-search.mjs';
 import {slowSearchConditions} from './search-index-assets.mjs';
 const methods=JSON.parse(readFileSync(new URL('../catalog/atlas-methods.json',import.meta.url))).methods;
@@ -30,4 +30,10 @@ test('audit rejects missing, duplicated, mixed, unshaped or unaccounted samples'
   if(damage==='missing')rows.pop();else if(damage==='duplicate')rows[1]=rows[0];else if(damage==='mixed-sha')rows[0].source_commit='c'.repeat(40);else if(damage==='mixed-tree')rows[0].tested_tree='c'.repeat(40);else if(damage==='mixed-inventory')rows[0].inventory_sha256='c'.repeat(64);else if(damage==='wrong-query')rows[0].query='other';else if(damage==='wrong-owner')rows[0].owners=[];else if(damage==='failed')rows[0].passed=false;else if(damage==='conditions')rows[0].conditions.latency_ms=0;else if(damage==='warm-refetch')rows[0].measurements.warm_index_requests=1;else if(damage==='missing-keys')rows[0].index_assets.shift();else if(damage==='partial-bytes')rows[0].measurements.index_encoded_bytes=1;else if(damage==='unshaped')rows[0].index_assets[0].network_rule_applied=false;else if(damage==='missing-runner')actualRunner=null;else if(damage==='skipped')runner.stats.skipped=1;else if(damage==='nonfinite')rows[0].measurements.input_to_actionable_result_ms=NaN;
   const report=summarizeMethodSearch(rows,actualRunner,plan);assert.equal(report.passed,false,damage);assert.equal(report.samples.length,rows.length);
  }
+});
+
+test('the audit follows method-card URLs and language-specific page routes',()=>{
+ assert.equal(methodAuditResultURL({kind:'method',method:{url:'/numerical-methods-atlas/methods/dg/'}}),'/numerical-methods-atlas/methods/dg/?lang=ja');
+ assert.equal(methodAuditResultURL({kind:'chapter',url:'/fallback/',routes:{ja:'/numerical-methods-atlas/ja/read/example/'}}),'/numerical-methods-atlas/ja/read/example/');
+ assert.equal(methodAuditResultURL({kind:'page',url:'/example/'}),'/example/?lang=ja');
 });
