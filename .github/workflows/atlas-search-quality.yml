@@ -122,6 +122,8 @@ jobs:
           PY
       - name: Reject oversized or lossy compact corpora before browser measurements
         run: node --test --test-name-pattern='compact corpora preserve every normalized text token' scripts/atlas-priority1.test.mjs
+      - name: Verify complete general-query results and metadata before timing
+        run: node --test scripts/general-query-atlas.test.mjs scripts/general-query-site.test.mjs
       - name: Install the pinned Chromium browser
         run: npx --no-install playwright install --with-deps chromium
       - name: Bind the measurement to its exact staged tree and target

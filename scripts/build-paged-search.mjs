@@ -24,7 +24,7 @@ export function* buildPagedSearch(root=fileURLToPath(new URL('../',import.meta.u
   const documents=kind==='atlas'?atlasDocuments(source):source.documents,metadataDocs=kind==='atlas'?atlasDocuments(metadata):metadata.documents;
   assert.equal(documents.length,metadataDocs.length);assert.ok(documents.length<=2000&&documents.every(doc=>typeof doc.text==='string'&&safePath(doc.url)));
   const bodies=documents.map(doc=>searchVocabulary(doc.search_text||doc.text));
-  for(let index=0;index<documents.length;index++){const{search_text,...row}=metadataDocs[index];if(row.atlasEntry){const{search_text,...entry}=row.atlasEntry;row.atlasEntry=entry;}yield{kind,type:'record',index,value:{format:'compact-search-v1',kind:'site',documents:[row],terms:[],vocabulary_encoding:'unicode-prefix-flat-v1',result_record:{version:1}}};}
+  for(let index=0;index<documents.length;index++){const{search_text,...row}=(kind==='atlas'?metadata.entries[index]:metadataDocs[index]);if(row.atlasEntry){const{search_text,...entry}=row.atlasEntry;row.atlasEntry=entry;}yield{kind,type:'record',index,value:{format:'compact-search-v1',kind,[kind==='atlas'?'entries':'documents']:[row],terms:[],vocabulary_encoding:'unicode-prefix-flat-v1',result_record:{version:1}}};}
   const{words,directories}=unicodeGramStatistics(bodies),ends=[];let start=0,size=0,block=[];
   function flush(){const value={kind,type:'vocabulary',index:ends.length,value:{format:'search-word-block-v1',start,words:block}};ends.push(start+block.length-1);start+=block.length;size=0;block=[];return value;}
   for(const row of words){const length=Buffer.byteLength(JSON.stringify(row));if(block.length&&(block.length>=32||size+length>24576))yield flush();block.push(row);size+=length;}

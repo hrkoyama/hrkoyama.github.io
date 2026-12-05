@@ -1,5 +1,5 @@
 import{unpackSearchIndex}from'./compact-index.mjs?v={{asset:search/compact-index.mjs}}';
-import{makeSearch,normalize,queryTerms,safePath}from'./engine.mjs?v={{asset:search/engine.mjs}}';
+import{atlasDocuments,makeSearch,normalize,queryTerms,safePath}from'./engine.mjs?v={{asset:search/engine.mjs}}';
 import{loadPartitionedSearch}from'./partitioned-index.mjs?v={{asset:search/partitioned-index.mjs}}';
 import{methodQueryNames}from'./method-query-names.mjs?v={{asset:search/method-query-names.mjs}}';
 import{gramBucket,DIRECTORY_BUCKETS}from'./partition-routing.mjs?v={{asset:search/partition-routing.mjs}}';
@@ -60,7 +60,7 @@ export function loadPagedSearch(source){
    await mapLimit([...blocks],8,async block=>{const value=await vocabulary(block);value.words.forEach(([word,ids],offset)=>{if(!wanted.has(value.start+offset))return;const count=Math.min(255,word.split(term).length-1);if(count)for(const id of ids)counts.set(id,Math.min(255,(counts.get(id)||0)+count));});});
    return[...counts].sort(([a],[b])=>a-b).map(([id,count])=>[id,count,1]);
   }
-  async function record(index){return once(records,index,async()=>{const value=unpackSearchIndex(await part(header.record_hashes[index]));if(value.result_record?.version!==1||!Array.isArray(value.documents)||value.documents.length!==1)throw Error('Invalid search result record');const doc=value.documents[0];if(!doc||typeof doc.text!=='string'||!safePath(doc.url)||stable(rankingDocument(doc))!==stable(rankingDocument(documents[index])))throw Error('Search record metadata mismatch');return doc;},128);}
+  async function record(index){return once(records,index,async()=>{const value=unpackSearchIndex(await part(header.record_hashes[index]));const rows=value.kind==='atlas'?atlasDocuments(value):value.documents;if(value.kind!==header.kind||value.result_record?.version!==1||!Array.isArray(rows)||rows.length!==1)throw Error('Invalid search result record');const doc=rows[0];if(!doc||typeof doc.text!=='string'||!safePath(doc.url)||stable(rankingDocument(doc))!==stable(rankingDocument(documents[index])))throw Error('Search record metadata mismatch');return doc;},128);}
   return async(query,language,scope)=>{
    const terms=queryTerms(query),stats=docs.map(()=>({counts:new Map(),matches:new Set()}));
    await Promise.all(terms.map(async term=>{for(const[id,count,match]of await termStatistics(term)){stats[id].counts.set(term,count);if(match)stats[id].matches.add(term);}}));
