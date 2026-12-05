@@ -90,6 +90,22 @@ class ScienceSelectionTests(unittest.TestCase):
         r=self.choose();self.assertEqual(r['mode'],'full');self.assertTrue(r['run_full'])
         self.assertEqual(r['comparison']['files'],801)
 
+    def test_editorial_math_pass_skips_science_but_never_hides_numeric_changes(self):
+        editorial=['catalog/atlas-method-explanations.json',
+                   'scripts/atlas_method_explanations.py',
+                   'scripts/test_atlas_method_explanations.py',
+                   'scripts/atlas-method-explanations.test.mjs',
+                   'scripts/fixtures/atlas-method-explanations-projection.mjs',
+                   'scripts/fixtures/atlas-method-explanations-2026-12-05.json']
+        self.snapshot.rows=[change(path,'A') for path in editorial]
+        result=self.choose()
+        self.assertEqual(result['mode'],'not-required')
+        self.assertFalse(result['numerical_execution_performed_by_planner'])
+        for path in ['code/case/solver.py','code/case/inputs.json','code/case/acceptance.json']:
+            with self.subTest(path=path):
+                self.snapshot.rows=[change(p,'A') for p in editorial]+[change(path)]
+                self.assertEqual(self.choose()['mode'],'full')
+
     def test_generated_reading_method_resources_and_search_outputs(self):
         paths=['guide/index.json','guide/packs/all.md','sitemap.xml','search/index.json',
                'search/details/'+'a'*64+'.json','search/detail-references.json',

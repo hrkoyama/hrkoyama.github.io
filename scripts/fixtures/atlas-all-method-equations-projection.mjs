@@ -2,6 +2,7 @@
 import {readFileSync} from 'node:fs';
 import {createHash} from 'node:crypto';
 import assert from 'node:assert/strict';
+import {projectExplanationCatalog} from './atlas-method-explanations-projection.mjs';
 const sha=x=>createHash('sha256').update(x).digest('hex');
 const raw=readFileSync(new URL('./atlas-all-method-equations-2026-12-05.json',import.meta.url));
 assert.equal(sha(raw),'e5e914b2313b1a003ed4d9ed4d65dbf9820e1166167321379a273c093ba3cb0d');
@@ -21,6 +22,7 @@ export function projectAllMethodsMethod(row){
  assert.equal(hash(copy),change.before_hash,row.id+'/all scientific fields reconstruct exactly');return copy;
 }
 export function projectAllMethodsCatalog(path,value){
+ value=projectExplanationCatalog(path,value);
  path=local(path);const expected=fixture.catalogs[path];if(!expected)return value;
  if(bytesHash(value)===expected.before_sha256)return structuredClone(value);
  const present=path==='catalog/atlas-methods.json'

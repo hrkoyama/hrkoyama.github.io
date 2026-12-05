@@ -1,0 +1,197 @@
+{
+  "baseline_commit": "2269de362472ab50ec5f30a3045fb6137212b1a7",
+  "catalogs": {
+    "catalog/atlas-detailed-reading.json": {
+      "before_sha256": "37f91292a8c8bd2348beb3d88be69396a991c7c0b8d908d9ef672250a17dbdbd",
+      "after_sha256": "ee7e6ed0208d5519ec40d42f1b78d023e945770fa9357472b8e8d3668e58d477",
+      "operations": [
+        {
+          "path": [
+            "formulas",
+            "am-electronic-structure-steps-multireference-1"
+          ],
+          "before": "|\\Psi(c,\\kappa)\\rangle=\\sum_{I\\in\\mathrm{CAS}}c_I|\\Phi_I(e^\\kappa C)\\rangle,\\quad\\kappa^\\dagger=-\\kappa,\\qquad E=\\frac{\\langle\\Psi|H|\\Psi\\rangle}{\\langle\\Psi|\\Psi\\rangle}.",
+          "after": "|\\Psi(c,\\kappa)\\rangle=\\sum_{I\\in\\mathrm{CAS}}c_I|\\Phi_I(C e^\\kappa)\\rangle,\\quad\\kappa^\\dagger=-\\kappa,\\qquad E=\\frac{\\langle\\Psi|H|\\Psi\\rangle}{\\langle\\Psi|\\Psi\\rangle}."
+        },
+        {
+          "path": [
+            "chapters",
+            41,
+            "html",
+            "ja"
+          ],
+          "before": "<h1>同じAx=bからThomas・Jacobi・Gauss–Seidel・SOR・マルチグリッドを比べる</h1><p>消去・古い値による更新・逐次更新・粗格子補正を、右辺を含む式から区別します。</p><h2 id=\"common-system\">同じAx=bから始め、更新と誤差を分ける</h2><p>Dは対角、LとUはそれぞれ狭義の下・上三角部分で、Aの実際の符号を含めます。残差と解誤差を同じ量とは扱いません。ここで三重対角のbᵢを使う節だけは、bᵢが行列の対角係数、dᵢが右辺です。</p><math-placeholder id=\"am-sl-system\"></math-placeholder><p>分割A=M−NでMを容易に解けるように選ぶと、残差にMの逆作用を加える反復になります。未知の真の誤差を更新式へ代入すれば、反復行列T=I−M⁻¹Aが現れます。M⁻¹は式の記号であり、実装で逆行列を明示的に作る指示ではありません。</p><math-placeholder id=\"am-sl-split\"></math-placeholder><h2 id=\"thomas\">Thomas法：行の消去から前進・後退の式を得る</h2><p>三重対角系では、前の行だけを使って現在行の下側成分を消せます。初期行を保ち、第i行から前の消去済み行のmᵢ倍を引くと、下の更新です。</p><math-placeholder id=\"am-sl-thomas-system\"></math-placeholder><math-placeholder id=\"am-sl-thomas-eliminate\"></math-placeholder><p>上三角となった最後の行から逆向きに代入します。各行の仕事と必要な配列数は一定で、全体はO(n)です。消去途中または後退代入のピボットがゼロ・小さいと破綻します。対称正定値や狭義対角優位は安全に適用できる重要な条件ですが、一般の三重対角系にピボット選択なしの安全性を主張しません。</p><math-placeholder id=\"am-sl-thomas-back\"></math-placeholder><h2 id=\"jacobi-iteration\">Jacobi反復：全成分で古い値を使う</h2><p>M=Dを選びます。各成分の右辺は古い反復値だけなので同時に更新できます。対角がゼロならこの形は定義できず、非ゼロでも収束条件は別に必要です。</p><math-placeholder id=\"am-sl-jacobi\"></math-placeholder><p>狭義対角優位は収束の十分条件です。一方、SPDだけではJacobiの収束は保証されません。次の対称行列は、行和方向の固有値が5/2、成分和ゼロの部分空間では1/4で正ですが、Tの固有値−3/2が誤差を増幅します。これは表示行列の代数的な反例で、新しい計算実験ではありません。</p><math-placeholder id=\"am-sl-spd-counterexample\"></math-placeholder><h2 id=\"gauss-seidel\">Gauss–Seidel：計算済みの成分を直ちに使う</h2><p>M=D+Lを選ぶと、1回の前進三角代入に相当します。j&lt;iは新しい値、j&gt;iは古い値です。未知数を並べ替えるとLとUが変わるので、結果の写像と収束速度も一般に変わります。</p><math-placeholder id=\"am-sl-gs\"></math-placeholder><p>実SPD行列なら収束します。対角優位もよく使う十分条件ですが、任意の非対称行列へ拡張した保証ではありません。Jacobiの並列更新を単に順番に実行するだけではなく、代入する反復時刻が異なる方法です。</p><h2 id=\"sor\">SOR：Gauss–Seidelの補正を緩和する</h2><p>各成分で得たGauss–Seidel候補と古い値を、重みωで組み合わせます。成分式をまとめると、右辺にはωbが必要です。ω=1でGauss–Seidelに戻ります。</p><math-placeholder id=\"am-sl-sor\"></math-placeholder><p>SPDでは0&lt;ω&lt;2で収束しますが、その範囲だけで任意の行列の収束を保証できません。過緩和を大きくすれば常に速いわけでもありません。最適ωの特別なPoisson公式には格子・順序・演算子の仮定があり、一般問題へ流用しません。</p><h2 id=\"rbgs\">赤黒Gauss–Seidel：同色に依存しないブロック更新</h2><p>5点Poisson格子を(i+j)の偶奇で分けます。同色間に非対角の結合がないため、赤の全成分を古い黒から更新し、その赤を使って黒を更新できます。</p><math-placeholder id=\"am-sl-rb\"></math-placeholder><p>これは赤黒の順に並べたGauss–Seidelで、辞書順と同じ反復行列ではありません。9点ステンシルや非構造格子で同色の結合が残るなら、この対角ブロックの式をそのまま並列に使えません。多色化またはブロック内の求解が必要になります。</p><h2 id=\"multigrid\">幾何マルチグリッド：残差から粗格子の誤差を補正する</h2><p>単位正方形の零Dirichlet Poisson系を例にします。平滑化で減りにくい誤差を粗格子で表すため、未知の誤差の方程式Aₕeₕ=rₕを制限します。粗格子では解そのものではなく誤差を求め、補間して足します。</p><math-placeholder id=\"am-sl-poisson\"></math-placeholder><math-placeholder id=\"am-sl-coarse-correction\"></math-placeholder><p>既存の幾何Vサイクルは全重み付けと双線形補間を使います。次のコロンは対応する9要素の積の和です。補間の残る辺の式は座標を入れ替えた形です。</p><math-placeholder id=\"am-sl-restriction\"></math-placeholder><math-placeholder id=\"am-sl-transfer\"></math-placeholder><p>前後の平滑化の間に粗格子補正を挟むと、2格子の誤差写像は次式になります。Vサイクルは粗格子の求解をさらに同じ処理で再帰化し、最粗格子を直接解きます。</p><math-placeholder id=\"am-sl-two-grid\"></math-placeholder><p>Galerkin粗演算子RAPと、粗格子で5点式を再離散化する演算子は一般には同じではありません。既存の基本幾何例は再離散化です。固定スイープと有界ステンシルなら1サイクルの仕事は幾何級数でO(N)ですが、任意の異方性・係数ジャンプに対する格子独立収束や全求解O(N)までは示しません。</p><h2 id=\"judge-convergence\">判断する量：反復行列、真の残差、離散化誤差</h2><p>有限次元の固定された定常反復では、すべての初期誤差がゼロへ向かうこととρ(T)&lt;1が同値です。非正規なTでは途中でノルムが増えることがあり、ρだけから単調な履歴は結論できません。</p><math-placeholder id=\"am-sl-convergence\"></math-placeholder><p>真の残差b−Axで停止を判断しても、解誤差には条件数が掛かります。b=0では相対残差を割らず絶対基準を別に用います。ここでの線形系を解く誤差と、連続PDEへの格子誤差は別です。公開済み比較の入力・停止基準・保存履歴は変更しません。</p><math-placeholder id=\"am-sl-residual\"></math-placeholder><h2 id=\"related-reading\">既存の解説と実装の範囲</h2><p>表示した仮定のもとで式を導く解説です。既存の入力・数値コード・公差・保存結果を保持し、今回の追加のための数値追試は行いません。</p><p><a href=\"/numerical-methods-atlas/ja/read/elliptic/\">拡散・境界条件と既存Poisson比較</a> · <a href=\"/numerical-methods-atlas/ja/read/krylov-methods/\">CG・GMRES・BiCGSTAB</a> · <a href=\"/numerical-methods-atlas/ja/read/amg/\">代数的な粗視化とSA-AMG</a></p>",
+          "after": "<h1>同じAx=bからThomas・Jacobi・Gauss–Seidel・SOR・マルチグリッドを比べる</h1><p>消去・古い値による更新・逐次更新・粗格子補正を、右辺を含む式から区別します。</p><h2 id=\"common-system\">同じAx=bから始め、更新と誤差を分ける</h2><p>Dは対角、LとUはそれぞれ狭義の下・上三角部分で、Aの実際の符号を含めます。残差と解誤差を同じ量とは扱いません。ここで三重対角のbᵢを使う節だけは、bᵢが行列の対角係数、dᵢが右辺です。</p><math-placeholder id=\"am-sl-system\"></math-placeholder><p>分割A=M−NでMを容易に解けるように選ぶと、残差にMの逆作用を加える反復になります。未知の真の誤差を更新式へ代入すれば、反復行列T=I−M⁻¹Aが現れます。M⁻¹は式の記号であり、実装で逆行列を明示的に作る指示ではありません。</p><math-placeholder id=\"am-sl-split\"></math-placeholder><h2 id=\"thomas\">Thomas法：行の消去から前進・後退の式を得る</h2><p>三重対角系では、前の行だけを使って現在行の下側成分を消せます。初期行を保ち、第i行から前の消去済み行のmᵢ倍を引くと、下の更新です。</p><math-placeholder id=\"am-sl-thomas-system\"></math-placeholder><math-placeholder id=\"am-sl-thomas-eliminate\"></math-placeholder><p>上三角となった最後の行から逆向きに代入します。各行の仕事と必要な配列数は一定で、全体はO(n)です。消去途中または後退代入のピボットがゼロ・小さいと破綻します。対称正定値や狭義対角優位は安全に適用できる重要な条件ですが、一般の三重対角系にピボット選択なしの安全性を主張しません。</p><math-placeholder id=\"am-sl-thomas-back\"></math-placeholder><h2 id=\"jacobi-iteration\">Jacobi反復：全成分で古い値を使う</h2><p>M=Dを選びます。各成分の右辺は古い反復値だけなので同時に更新できます。対角がゼロならこの形は定義できず、非ゼロでも収束条件は別に必要です。</p><math-placeholder id=\"am-sl-jacobi\"></math-placeholder><p>狭義対角優位は収束の十分条件です。一方、SPDだけではJacobiの収束は保証されません。次の対称行列は、行和方向の固有値が5/2、成分和ゼロの部分空間では1/4で正ですが、Tの固有値−3/2が誤差を増幅します。これは表示行列の代数的な反例で、新しい計算実験ではありません。</p><math-placeholder id=\"am-sl-spd-counterexample\"></math-placeholder><h2 id=\"gauss-seidel\">Gauss–Seidel：計算済みの成分を直ちに使う</h2><p>M=D+Lを選ぶと、1回の前進三角代入に相当します。j&lt;iは新しい値、j&gt;iは古い値です。未知数を並べ替えるとLとUが変わるので、結果の写像と収束速度も一般に変わります。</p><math-placeholder id=\"am-sl-gs\"></math-placeholder><p>実SPD行列なら収束します。別の十分条件は、すべての行で成り立つ狭義対角優位です。Jacobiの並列更新を単に順番に実行するだけではなく、代入する反復時刻が異なる方法です。</p><h2 id=\"sor\">SOR：Gauss–Seidelの補正を緩和する</h2><p>各成分で得たGauss–Seidel候補と古い値を、重みωで組み合わせます。成分式をまとめると、右辺にはωbが必要です。ω=1でGauss–Seidelに戻ります。</p><math-placeholder id=\"am-sl-sor\"></math-placeholder><p>SPDでは0&lt;ω&lt;2で収束しますが、その範囲だけで任意の行列の収束を保証できません。過緩和を大きくすれば常に速いわけでもありません。最適ωの特別なPoisson公式には格子・順序・演算子の仮定があり、一般問題へ流用しません。</p><h2 id=\"rbgs\">赤黒Gauss–Seidel：同色に依存しないブロック更新</h2><p>5点Poisson格子を(i+j)の偶奇で分けます。同色間に非対角の結合がないため、赤の全成分を古い黒から更新し、その赤を使って黒を更新できます。</p><math-placeholder id=\"am-sl-rb\"></math-placeholder><p>これは赤黒の順に並べたGauss–Seidelで、辞書順と同じ反復行列ではありません。9点ステンシルや非構造格子で同色の結合が残るなら、この対角ブロックの式をそのまま並列に使えません。多色化またはブロック内の求解が必要になります。</p><h2 id=\"multigrid\">幾何マルチグリッド：残差から粗格子の誤差を補正する</h2><p>単位正方形の零Dirichlet Poisson系を例にします。平滑化で減りにくい誤差を粗格子で表すため、未知の誤差の方程式Aₕeₕ=rₕを制限します。粗格子では解そのものではなく誤差を求め、補間して足します。</p><math-placeholder id=\"am-sl-poisson\"></math-placeholder><math-placeholder id=\"am-sl-coarse-correction\"></math-placeholder><p>既存の幾何Vサイクルは全重み付けと双線形補間を使います。次のコロンは対応する9要素の積の和です。補間の残る辺の式は座標を入れ替えた形です。</p><math-placeholder id=\"am-sl-restriction\"></math-placeholder><math-placeholder id=\"am-sl-transfer\"></math-placeholder><p>前後の平滑化の間に粗格子補正を挟むと、2格子の誤差写像は次式になります。Vサイクルは粗格子の求解をさらに同じ処理で再帰化し、最粗格子を直接解きます。</p><math-placeholder id=\"am-sl-two-grid\"></math-placeholder><p>Galerkin粗演算子RAPと、粗格子で5点式を再離散化する演算子は一般には同じではありません。既存の基本幾何例は再離散化です。固定スイープと有界ステンシルなら1サイクルの仕事は幾何級数でO(N)ですが、任意の異方性・係数ジャンプに対する格子独立収束や全求解O(N)までは示しません。</p><h2 id=\"judge-convergence\">判断する量：反復行列、真の残差、離散化誤差</h2><p>有限次元の固定された定常反復では、すべての初期誤差がゼロへ向かうこととρ(T)&lt;1が同値です。非正規なTでは途中でノルムが増えることがあり、ρだけから単調な履歴は結論できません。</p><math-placeholder id=\"am-sl-convergence\"></math-placeholder><p>真の残差b−Axで停止を判断しても、解誤差には条件数が掛かります。b=0では相対残差を割らず絶対基準を別に用います。ここでの線形系を解く誤差と、連続PDEへの格子誤差は別です。公開済み比較の入力・停止基準・保存履歴は変更しません。</p><math-placeholder id=\"am-sl-residual\"></math-placeholder><h2 id=\"related-reading\">既存の解説と実装の範囲</h2><p>表示した仮定のもとで式を導く解説です。既存の入力・数値コード・公差・保存結果を保持し、今回の追加のための数値追試は行いません。</p><p><a href=\"/numerical-methods-atlas/ja/read/elliptic/\">拡散・境界条件と既存Poisson比較</a> · <a href=\"/numerical-methods-atlas/ja/read/krylov-methods/\">CG・GMRES・BiCGSTAB</a> · <a href=\"/numerical-methods-atlas/ja/read/amg/\">代数的な粗視化とSA-AMG</a></p>"
+        },
+        {
+          "path": [
+            "chapters",
+            41,
+            "html",
+            "en"
+          ],
+          "before": "<h1>Thomas, Jacobi, Gauss–Seidel, SOR and multigrid on one Ax=b</h1><p>Distinguish elimination, old-iterate updates, sequential updates and coarse correction through complete equations including the right-hand side.</p><h2 id=\"common-system\">Start with one Ax=b and separate updates from errors</h2><p>D is diagonal and L,U are the strictly lower and upper triangular parts, including their actual signs. Residual and solution error are different quantities. Only in the tridiagonal section below, bᵢ denotes a matrix diagonal and dᵢ the right-hand side.</p><math-placeholder id=\"am-sl-system\"></math-placeholder><p>Choose a splitting A=M−N with an easily solved M. The update adds the action of M inverse on the residual. Substitution of the true error gives T=I−M⁻¹A. An inverse here denotes a solve, not an instruction to form a dense inverse.</p><math-placeholder id=\"am-sl-split\"></math-placeholder><h2 id=\"thomas\">Thomas: derive forward elimination and back substitution</h2><p>For a tridiagonal system, eliminate each subdiagonal entry using only the preceding row. Keep the first row, then subtract mᵢ times the already eliminated previous row to obtain the displayed recurrence.</p><math-placeholder id=\"am-sl-thomas-system\"></math-placeholder><math-placeholder id=\"am-sl-thomas-eliminate\"></math-placeholder><p>Back-substitute from the last triangular row. Constant work and storage per row give O(n) total cost. Zero or small pivots during elimination or substitution cause breakdown. SPD or strict diagonal dominance provide important safe settings; arbitrary tridiagonal matrices are not guaranteed safe without pivoting.</p><math-placeholder id=\"am-sl-thomas-back\"></math-placeholder><h2 id=\"jacobi-iteration\">Jacobi iteration: every component uses the old iterate</h2><p>Choose M=D. Every right-hand side uses only old components, permitting simultaneous updates. A zero diagonal makes this form undefined, and nonzero diagonal entries alone do not guarantee convergence.</p><math-placeholder id=\"am-sl-jacobi\"></math-placeholder><p>Strict diagonal dominance is sufficient for convergence. SPD alone is not: this symmetric example has eigenvalue5/2 on the constant vector and1/4 on the zero-sum subspace, yet T has eigenvalue−3/2 and amplifies that error. This is an algebraic counterexample, not a new numerical experiment.</p><math-placeholder id=\"am-sl-spd-counterexample\"></math-placeholder><h2 id=\"gauss-seidel\">Gauss–Seidel: use new components as soon as they are available</h2><p>Choose M=D+L, equivalent to a forward triangular solve. Components j&lt;i use new values; j&gt;i use old ones. Reordering the unknowns changes L,U and generally changes both the iteration map and its convergence rate.</p><math-placeholder id=\"am-sl-gs\"></math-placeholder><p>It converges for real SPD matrices; diagonal dominance is another common sufficient condition. This is not a guarantee for arbitrary nonsymmetric matrices. The distinction from Jacobi is which iterate is substituted, not merely the order in which an unchanged Jacobi formula is executed.</p><h2 id=\"sor\">SOR: relax the Gauss–Seidel correction</h2><p>Blend each Gauss–Seidel candidate with the old component using ω. Collecting the component equations gives the matrix equation with ωb on the right. Setting ω=1 recovers Gauss–Seidel.</p><math-placeholder id=\"am-sl-sor\"></math-placeholder><p>For SPD systems, 0&lt;ω&lt;2 gives convergence; this interval is not sufficient for arbitrary matrices. Larger overrelaxation is not always faster. Special Poisson formulas for an optimal ω depend on the grid, ordering and operator and are not universal choices.</p><h2 id=\"rbgs\">Red-black Gauss–Seidel: independent updates within each colour</h2><p>Colour the five-point Poisson grid by the parity of i+j. There are no off-diagonal same-colour couplings, so all red components use the old black components, followed by black components using the new red ones.</p><math-placeholder id=\"am-sl-rb\"></math-placeholder><p>This is Gauss–Seidel under a red-black ordering, generally different from lexicographic ordering. If a nine-point stencil or unstructured graph has same-colour edges, these diagonal-block formulas cannot be used unchanged for parallel updates; more colours or block solves are needed.</p><h2 id=\"multigrid\">Geometric multigrid: correct error through a coarse residual equation</h2><p>Take zero-Dirichlet Poisson on the unit square. To represent error poorly reduced by smoothing, restrict the error equation Aₕeₕ=rₕ. Solve for coarse error, rather than for the original solution, and prolongate this correction.</p><math-placeholder id=\"am-sl-poisson\"></math-placeholder><math-placeholder id=\"am-sl-coarse-correction\"></math-placeholder><p>The existing geometric V-cycle uses full weighting and bilinear interpolation. The colon means the sum of nine elementwise products; the other edge interpolation is obtained by exchanging the coordinates.</p><math-placeholder id=\"am-sl-restriction\"></math-placeholder><math-placeholder id=\"am-sl-transfer\"></math-placeholder><p>Sandwiching the coarse correction between pre- and postsmoothing gives this two-grid error map. A V-cycle applies the same procedure recursively to the coarse solve and solves the smallest level directly.</p><math-placeholder id=\"am-sl-two-grid\"></math-placeholder><p>Galerkin RAP and rediscretizing a five-point coarse operator are generally different; the basic geometric example uses rediscretization. Fixed sweeps and bounded stencils give O(N) work per cycle by a geometric sum. This does not establish grid-independent convergence or O(N) total solve cost for arbitrary anisotropy and coefficient jumps.</p><h2 id=\"judge-convergence\">What to judge: iteration matrix, true residual and discretization error</h2><p>For a fixed finite-dimensional stationary iteration, convergence for every initial error is equivalent to spectral radius below one. A nonnormal T can have transient growth, so its spectral radius does not imply monotone error norms.</p><math-placeholder id=\"am-sl-convergence\"></math-placeholder><p>Even with stopping based on the true residual b−Ax, the forward-error bound includes conditioning. For b=0 use a separate absolute criterion. Algebraic error in the linear system and grid error relative to the continuous PDE are different; published comparison inputs, stopping rules and histories are unchanged.</p><math-placeholder id=\"am-sl-residual\"></math-placeholder><h2 id=\"related-reading\">Related explanations and implementation scope</h2><p>These equations are derived under the stated assumptions. Existing inputs, numerical code, tolerances and saved results are preserved; no new numerical solve is performed for this addition.</p><p><a href=\"/numerical-methods-atlas/en/read/elliptic/\">Diffusion, boundaries and existing Poisson comparisons</a> · <a href=\"/numerical-methods-atlas/en/read/krylov-methods/\">CG, GMRES and BiCGSTAB</a> · <a href=\"/numerical-methods-atlas/en/read/amg/\">Algebraic coarsening and SA-AMG</a></p>",
+          "after": "<h1>Thomas, Jacobi, Gauss–Seidel, SOR and multigrid on one Ax=b</h1><p>Distinguish elimination, old-iterate updates, sequential updates and coarse correction through complete equations including the right-hand side.</p><h2 id=\"common-system\">Start with one Ax=b and separate updates from errors</h2><p>D is diagonal and L,U are the strictly lower and upper triangular parts, including their actual signs. Residual and solution error are different quantities. Only in the tridiagonal section below, bᵢ denotes a matrix diagonal and dᵢ the right-hand side.</p><math-placeholder id=\"am-sl-system\"></math-placeholder><p>Choose a splitting A=M−N with an easily solved M. The update adds the action of M inverse on the residual. Substitution of the true error gives T=I−M⁻¹A. An inverse here denotes a solve, not an instruction to form a dense inverse.</p><math-placeholder id=\"am-sl-split\"></math-placeholder><h2 id=\"thomas\">Thomas: derive forward elimination and back substitution</h2><p>For a tridiagonal system, eliminate each subdiagonal entry using only the preceding row. Keep the first row, then subtract mᵢ times the already eliminated previous row to obtain the displayed recurrence.</p><math-placeholder id=\"am-sl-thomas-system\"></math-placeholder><math-placeholder id=\"am-sl-thomas-eliminate\"></math-placeholder><p>Back-substitute from the last triangular row. Constant work and storage per row give O(n) total cost. Zero or small pivots during elimination or substitution cause breakdown. SPD or strict diagonal dominance provide important safe settings; arbitrary tridiagonal matrices are not guaranteed safe without pivoting.</p><math-placeholder id=\"am-sl-thomas-back\"></math-placeholder><h2 id=\"jacobi-iteration\">Jacobi iteration: every component uses the old iterate</h2><p>Choose M=D. Every right-hand side uses only old components, permitting simultaneous updates. A zero diagonal makes this form undefined, and nonzero diagonal entries alone do not guarantee convergence.</p><math-placeholder id=\"am-sl-jacobi\"></math-placeholder><p>Strict diagonal dominance is sufficient for convergence. SPD alone is not: this symmetric example has eigenvalue5/2 on the constant vector and1/4 on the zero-sum subspace, yet T has eigenvalue−3/2 and amplifies that error. This is an algebraic counterexample, not a new numerical experiment.</p><math-placeholder id=\"am-sl-spd-counterexample\"></math-placeholder><h2 id=\"gauss-seidel\">Gauss–Seidel: use new components as soon as they are available</h2><p>Choose M=D+L, equivalent to a forward triangular solve. Components j&lt;i use new values; j&gt;i use old ones. Reordering the unknowns changes L,U and generally changes both the iteration map and its convergence rate.</p><math-placeholder id=\"am-sl-gs\"></math-placeholder><p>It converges for real SPD matrices. A separate sufficient condition is strict diagonal dominance in every row. The distinction from Jacobi is which iterate is substituted, not merely the order in which an unchanged Jacobi formula is executed.</p><h2 id=\"sor\">SOR: relax the Gauss–Seidel correction</h2><p>Blend each Gauss–Seidel candidate with the old component using ω. Collecting the component equations gives the matrix equation with ωb on the right. Setting ω=1 recovers Gauss–Seidel.</p><math-placeholder id=\"am-sl-sor\"></math-placeholder><p>For SPD systems, 0&lt;ω&lt;2 gives convergence; this interval is not sufficient for arbitrary matrices. Larger overrelaxation is not always faster. Special Poisson formulas for an optimal ω depend on the grid, ordering and operator and are not universal choices.</p><h2 id=\"rbgs\">Red-black Gauss–Seidel: independent updates within each colour</h2><p>Colour the five-point Poisson grid by the parity of i+j. There are no off-diagonal same-colour couplings, so all red components use the old black components, followed by black components using the new red ones.</p><math-placeholder id=\"am-sl-rb\"></math-placeholder><p>This is Gauss–Seidel under a red-black ordering, generally different from lexicographic ordering. If a nine-point stencil or unstructured graph has same-colour edges, these diagonal-block formulas cannot be used unchanged for parallel updates; more colours or block solves are needed.</p><h2 id=\"multigrid\">Geometric multigrid: correct error through a coarse residual equation</h2><p>Take zero-Dirichlet Poisson on the unit square. To represent error poorly reduced by smoothing, restrict the error equation Aₕeₕ=rₕ. Solve for coarse error, rather than for the original solution, and prolongate this correction.</p><math-placeholder id=\"am-sl-poisson\"></math-placeholder><math-placeholder id=\"am-sl-coarse-correction\"></math-placeholder><p>The existing geometric V-cycle uses full weighting and bilinear interpolation. The colon means the sum of nine elementwise products; the other edge interpolation is obtained by exchanging the coordinates.</p><math-placeholder id=\"am-sl-restriction\"></math-placeholder><math-placeholder id=\"am-sl-transfer\"></math-placeholder><p>Sandwiching the coarse correction between pre- and postsmoothing gives this two-grid error map. A V-cycle applies the same procedure recursively to the coarse solve and solves the smallest level directly.</p><math-placeholder id=\"am-sl-two-grid\"></math-placeholder><p>Galerkin RAP and rediscretizing a five-point coarse operator are generally different; the basic geometric example uses rediscretization. Fixed sweeps and bounded stencils give O(N) work per cycle by a geometric sum. This does not establish grid-independent convergence or O(N) total solve cost for arbitrary anisotropy and coefficient jumps.</p><h2 id=\"judge-convergence\">What to judge: iteration matrix, true residual and discretization error</h2><p>For a fixed finite-dimensional stationary iteration, convergence for every initial error is equivalent to spectral radius below one. A nonnormal T can have transient growth, so its spectral radius does not imply monotone error norms.</p><math-placeholder id=\"am-sl-convergence\"></math-placeholder><p>Even with stopping based on the true residual b−Ax, the forward-error bound includes conditioning. For b=0 use a separate absolute criterion. Algebraic error in the linear system and grid error relative to the continuous PDE are different; published comparison inputs, stopping rules and histories are unchanged.</p><math-placeholder id=\"am-sl-residual\"></math-placeholder><h2 id=\"related-reading\">Related explanations and implementation scope</h2><p>These equations are derived under the stated assumptions. Existing inputs, numerical code, tolerances and saved results are preserved; no new numerical solve is performed for this addition.</p><p><a href=\"/numerical-methods-atlas/en/read/elliptic/\">Diffusion, boundaries and existing Poisson comparisons</a> · <a href=\"/numerical-methods-atlas/en/read/krylov-methods/\">CG, GMRES and BiCGSTAB</a> · <a href=\"/numerical-methods-atlas/en/read/amg/\">Algebraic coarsening and SA-AMG</a></p>"
+        }
+      ]
+    },
+    "catalog/atlas-equation-guide.json": {
+      "before_sha256": "1522ead7dfccc6e4515d6d3cca52f2452b83593f86e32af6babf3401cfbf20f5",
+      "after_sha256": "ed2a7c4d6d0f7aec68d5890bf416d59d20dc965e5c7efd0af0062867bc8b315e",
+      "operations": [
+        {
+          "path": [
+            "label_overrides"
+          ],
+          "before": {
+            "lu-partial-pivoting": {
+              "ja": "部分ピボットLU",
+              "en": "Partial-pivot LU"
+            },
+            "eigensolvers": {
+              "ja": "Arnoldi・Lanczos",
+              "en": "Arnoldi and Lanczos"
+            },
+            "lobpcg": {
+              "ja": "LOBPCG",
+              "en": "LOBPCG"
+            },
+            "minres": {
+              "ja": "MINRES",
+              "en": "MINRES"
+            },
+            "pseudopotentials": {
+              "ja": "擬ポテンシャル",
+              "en": "Pseudopotentials"
+            },
+            "coupled-cluster": {
+              "ja": "結合クラスター（CC）",
+              "en": "Coupled cluster (CC)"
+            },
+            "car-parrinello-md": {
+              "ja": "Car–Parrinello法（CPMD）",
+              "en": "Car–Parrinello MD (CPMD)"
+            },
+            "wavelets": {
+              "ja": "Haarウェーブレット・Mallat変換",
+              "en": "Haar wavelets and the Mallat transform"
+            },
+            "quadrature": {
+              "ja": "Gauss–Legendre求積",
+              "en": "Gauss–Legendre quadrature"
+            },
+            "fmm": {
+              "ja": "FMM（2次元対数核）",
+              "en": "FMM (2D logarithmic kernel)"
+            },
+            "vof": {
+              "ja": "VOF（1次元の幾何輸送）",
+              "en": "VOF (1D geometric transport)"
+            },
+            "pic": {
+              "ja": "静電PIC",
+              "en": "Electrostatic PIC"
+            },
+            "pinn-operators": {
+              "ja": "PINN・FNO",
+              "en": "PINNs and FNOs"
+            },
+            "dogleg-trust-region": {
+              "ja": "Dogleg信頼領域法",
+              "en": "Dogleg trust regions"
+            }
+          },
+          "after": {
+            "eigensolvers": {
+              "ja": "Arnoldi・Lanczos",
+              "en": "Arnoldi and Lanczos"
+            },
+            "lobpcg": {
+              "ja": "LOBPCG",
+              "en": "LOBPCG"
+            },
+            "minres": {
+              "ja": "MINRES",
+              "en": "MINRES"
+            },
+            "car-parrinello-md": {
+              "ja": "Car–Parrinello法（CPMD）",
+              "en": "Car–Parrinello MD (CPMD)"
+            },
+            "wavelets": {
+              "ja": "Haarウェーブレット・Mallat変換",
+              "en": "Haar wavelets and the Mallat transform"
+            },
+            "quadrature": {
+              "ja": "Gauss–Legendre求積",
+              "en": "Gauss–Legendre quadrature"
+            },
+            "fmm": {
+              "ja": "FMM（2次元対数核）",
+              "en": "FMM (2D logarithmic kernel)"
+            },
+            "vof": {
+              "ja": "VOF（1次元の幾何輸送）",
+              "en": "VOF (1D geometric transport)"
+            },
+            "pic": {
+              "ja": "静電PIC",
+              "en": "Electrostatic PIC"
+            },
+            "pinn-operators": {
+              "ja": "PINN・FNO",
+              "en": "PINNs and FNOs"
+            },
+            "dogleg-trust-region": {
+              "ja": "Dogleg信頼領域法",
+              "en": "Dogleg trust regions"
+            }
+          }
+        }
+      ]
+    }
+  },
+  "explanation_source_sha256": "247c155f5b2df6865adc0e5098d0698a27e5b1b1c105b7ab8f8c8e6f25b5a386",
+  "markdown_blocks": {
+    "advanced/ja": "5ba0c8a584fdffae795e3e9e5da65d23690ca74a735f01f2b0386ce7f3c9ea7d",
+    "advanced/en": "894d731fca24b3a6dcddbb5444edc61387e6707f4c50d2e2c131937b1fc4c0e7",
+    "advanced-limiters/ja": "8856a87a81d6584773334c9065faeb0efb7435565a9d1cbe895bfbbd0c19c435",
+    "advanced-limiters/en": "4e6426854114de0f2e7fced9ffd4dcd2bf59ecfe16a283b78b2690202f2bbe68",
+    "approximation-quadrature-steps/ja": "b723db2b9913928900cc1d24f2f9f4e67803b0a00da41dbc2c3f364fa4f78a3b",
+    "approximation-quadrature-steps/en": "7de7a9ca8d24d909e15a4c7ceeafce86fc4a1105865da34b3a46c729b81b8afe",
+    "automatic-differentiation/ja": "9eea5694e4b85230cb8f7e1080230dc4f1fe83f1d440b5f858d40980292b6b1f",
+    "automatic-differentiation/en": "9c89414f135fde77ded0e26efdc2435597d1f2c14ddac3d6b7f68ee79a081d87",
+    "coupled-field-steps/ja": "d4c10545e7b0da1c40c10b37a1eedfaefab158510e9d8647127e278b6e2cd0f1",
+    "coupled-field-steps/en": "426e2a8a56a66f85a73e083419f3471465412a2ae5dcb1532e1e2661abe1ee80",
+    "dg-muscl-weno/ja": "d87d0e35a06467a2103c666e7b91a11b72da2b3ac7b49e2968a568e9671effe0",
+    "dg-muscl-weno/en": "33125e91899636000a0aa20f53b024e6a71b6c7a6ab25f6fa0e01322a078d1ee",
+    "electronic-structure-steps/ja": "52c25fb4a3562562eac1ed5faee104dd6563fba5238b01a25791723e8019a42b",
+    "electronic-structure-steps/en": "b2c70ce7723c51e451422d0ef32b21e0fd540306405595258a438c2606aaf576",
+    "elliptic/ja": "c3cb5bfa9c8f3fa78179aa2354031e365a09a754156c4d53a92a1d9608334d64",
+    "elliptic/en": "bdb459e65cf628416e969db64dd4778ec139dea5189a041286e7101e4a90a413",
+    "hyperbolic-diffusion/ja": "7d021512bd49a225bd8290be1c11a67c4fce558152c2a2141d24ad30b12df9fb",
+    "hyperbolic-diffusion/en": "93696456d2593f0380bd2575d7c32daa4b2a21389becea37fba0c30a1d61b6c8",
+    "linear-algebra-steps/ja": "54ee8b068e5a1158d9a9d6efad9683ea4ca95cdcbfd0ce9a10bef3f6ab65d65a",
+    "linear-algebra-steps/en": "f5117559564d113b552d625658409b59774196cac665c7d5d6e95d2c8b88fa4e",
+    "nonlinear-equation-steps/ja": "c1a34a95d114333494f5425eeccc1587862d2debe978f654dc016a7b3abf4790",
+    "nonlinear-equation-steps/en": "eb81a4e40f324b75e2716521f4a13e3c2d009c79971c0ced8a270d8ad9eb8a17",
+    "particle-field-steps/ja": "1e6f51da417df441c843cdf6cb1bc9b31cd9be91f6b63d1852f6b96297121c3a",
+    "particle-field-steps/en": "1268e54f67c48c8212987df73dab8cfee497bacb6fc1dd1584002d4a82c958f2",
+    "particles-sph/ja": "3e6e685d0dcdb9052a1f766af04d977eba00af70bc32e0eb6388acbb8d031f94",
+    "particles-sph/en": "a8272f586c938be6cf09d11ba6c2bbf61b9a1a8dcc9885bad3c5bfda9c3a2053",
+    "quantum-chemistry/ja": "250925bffe793369509d6abfe83cc77bf2a53d337370113e71f27a3a45c08ec1",
+    "quantum-chemistry/en": "2ff6bf89d4c1682bb696e374f02143352f8ca6205880e44185a4ef86decfd941",
+    "riemann-fluxes/ja": "ac4841749d08aad903f1d0ddddaa713a29dc171b0e25aeae34f2dd1cea0e9da4",
+    "riemann-fluxes/en": "5db29c45d683916bdccb7a75a551c12ff9937494ea0c209dc8a255de59f3e1c5",
+    "stationary-linear/ja": "5b4585b73cffea90b1c256c3fed77ff9c09b2d5f92c39d58682330df76393e6e",
+    "stationary-linear/en": "f99a8ac951ca2db07ef14da33cc1c8e343cd68883c23a51fa8ccefc4ad20659b",
+    "symplectic/ja": "fd2a581e990c1a7e866356f739b7827bdd1c5c3c2cf396a8099d920d26b4aab1",
+    "symplectic/en": "29121ddff1cbc2a2df0cd57bbaeaddeb946373522f5841f2cd088b51db9e2275",
+    "thermostat-equations/ja": "d859d47b05cbd4ffa27a41b8f15f80918904086afbe0215aa0ce9f5b394def3e",
+    "thermostat-equations/en": "38a4f5cd29f4562408ea6be02eeb201a6a6e4d5a53f6616d259c8e920f71bef6",
+    "time-integration/ja": "e6db73e891bf823d2c954067e8985e097a4338eed86724146d5ede6d375b2562",
+    "time-integration/en": "5b1feefffcd4d742fe0f4026504b41d08036c867a9e1eade0526fcfeae04c686",
+    "variable-eddington/ja": "5bb9fef310e93d470a5de9ab3d8004f5e294418e9c4aff3a8bab8c476cf735ec",
+    "variable-eddington/en": "be62a9ed1ccdb9ecdcde31f3b56e2feff5e26e89f44024d8e74f0b198951ccfe"
+  }
+}

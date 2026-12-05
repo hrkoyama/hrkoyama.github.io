@@ -1,0 +1,1348 @@
+{
+  "schema_version": 1,
+  "reviewed_on": "2026-12-05",
+  "baseline_commit": "2269de362472ab50ec5f30a3045fb6137212b1a7",
+  "reviewed_methods": [
+    "forward-difference",
+    "backward-difference",
+    "centered-difference",
+    "upwind",
+    "lax-friedrichs",
+    "lax-wendroff",
+    "leapfrog",
+    "forward-euler",
+    "backward-euler",
+    "kutta3",
+    "ssprk33",
+    "ssprk43",
+    "rk4",
+    "ssprk54",
+    "implicit-midpoint",
+    "bdf2",
+    "sdirk2",
+    "imex-euler",
+    "step-doubling",
+    "rk45",
+    "dae",
+    "shake",
+    "rattle",
+    "heun",
+    "explicit-midpoint",
+    "ralston",
+    "lie-trotter",
+    "strang-splitting",
+    "symplectic-euler",
+    "verlet",
+    "yoshida4",
+    "cg",
+    "gmres",
+    "bicgstab",
+    "fourier",
+    "crank-nicolson",
+    "thomas",
+    "jacobi-iteration",
+    "gauss-seidel",
+    "sor",
+    "rbgs",
+    "multigrid",
+    "jacobi-preconditioner",
+    "ilu0",
+    "amg",
+    "qr-svd",
+    "eigensolvers",
+    "lu-partial-pivoting",
+    "cholesky",
+    "minres",
+    "lobpcg",
+    "splines",
+    "quadrature",
+    "chebyshev",
+    "wavelets",
+    "gauss-kronrod",
+    "tanh-sinh",
+    "smolyak-sparse-grid",
+    "pchip",
+    "hyperbolic-diffusion",
+    "legendre-basis",
+    "nodal-basis",
+    "automatic-differentiation",
+    "adjoint",
+    "newton",
+    "newton-krylov",
+    "optimization",
+    "pseudo-arclength-continuation",
+    "jacobian-free-newton-krylov",
+    "dogleg-trust-region",
+    "godunov",
+    "hll",
+    "hllc",
+    "roe",
+    "hlle",
+    "hlld",
+    "muscl",
+    "weno-js",
+    "dg",
+    "rusanov",
+    "weno-z",
+    "rotated-hybrid",
+    "ppm",
+    "characteristic-reconstruction",
+    "ausm",
+    "minmod",
+    "superbee",
+    "mc",
+    "van-leer",
+    "van-albada",
+    "tvb",
+    "positive-scaling",
+    "level-set",
+    "keep",
+    "dual-time",
+    "entropy-fix",
+    "low-mach-preconditioning",
+    "jameson-steady-rk",
+    "p1-fem",
+    "residual-distribution",
+    "vof",
+    "q1-fem",
+    "semi-lagrangian",
+    "spectral-element",
+    "flux-reconstruction",
+    "ale",
+    "cip",
+    "projection",
+    "sph",
+    "d2q9-bgk",
+    "guo",
+    "ct",
+    "glm",
+    "bounce-back",
+    "gsph",
+    "pic",
+    "radiation-transport",
+    "dsmc",
+    "cic",
+    "pm",
+    "barnes-hut",
+    "multipole",
+    "p3m",
+    "treepm",
+    "fmm",
+    "pme",
+    "spme",
+    "hockney",
+    "slab",
+    "variable-eddington-factor",
+    "variable-eddington-tensor",
+    "ewald",
+    "slab-ewald",
+    "fdtd",
+    "schrodinger",
+    "electronic-bases",
+    "kohn-sham-dft",
+    "scf",
+    "hartree-poisson",
+    "xc-functionals",
+    "band-symmetry",
+    "mp2",
+    "configuration-interaction",
+    "born-oppenheimer-md",
+    "hartree-fock",
+    "diis",
+    "pseudopotentials",
+    "coupled-cluster",
+    "multireference",
+    "tddft",
+    "quantum-monte-carlo",
+    "dmrg",
+    "car-parrinello-md",
+    "k-point",
+    "monte-carlo",
+    "mcmc",
+    "sde",
+    "pinn-operators",
+    "gillespie-ssa",
+    "stochastic-velocity-rescaling",
+    "velocity-rescaling",
+    "berendsen-thermostat",
+    "andersen-thermostat",
+    "langevin-thermostat",
+    "nose-thermostat",
+    "nose-hoover",
+    "nose-hoover-chains",
+    "gaussian-isokinetic",
+    "generalized-langevin",
+    "dpd-thermostat",
+    "lowe-andersen"
+  ],
+  "notes": [
+    {
+      "id": "leapfrog",
+      "methods": [
+        "leapfrog"
+      ],
+      "chapter": "time-integration",
+      "anchor": "leapfrog-needs-two-roots",
+      "title": {
+        "ja": "減衰問題で計算モードが増える理由",
+        "en": "Why a damped problem excites a growing mode"
+      },
+      "blocks": [
+        {
+          "paragraph": {
+            "ja": "テスト方程式のλを負の実数とし、η=−hλ>0を置きます。特性方程式のもう一方の根は次のとおりです。",
+            "en": "For a negative real test eigenvalue λ, set η=−hλ>0. The other characteristic root is"
+          }
+        },
+        {
+          "formula": "\\xi_-=-\\eta-\\sqrt{1+\\eta^2},\\qquad |\\xi_-|=\\eta+\\sqrt{1+\\eta^2}>1."
+        },
+        {
+          "paragraph": {
+            "ja": "したがって、負の実軸上には絶対安定な区間がありません。開始値の誤差や丸めがこの寄生モードを励起します。振動問題での有用性と、散逸的・剛性のある問題への適性は分けて判断します。この増幅根の議論だけで、固定した有限時間での整合性・収束性まで否定するものではありません。",
+            "en": "There is no absolute-stability interval on the negative real axis. Starting and roundoff errors can excite this parasitic mode. Suitability for oscillatory problems therefore differs from suitability for dissipative or stiff problems. This root argument alone does not deny convergence on a fixed finite time interval."
+          }
+        }
+      ],
+      "references": []
+    },
+    {
+      "id": "symplectic-euler",
+      "methods": [
+        "symplectic-euler"
+      ],
+      "chapter": "symplectic",
+      "anchor": "split-the-hamiltonian-compose-exact-subflows",
+      "title": {
+        "ja": "更新順序と安定性の範囲",
+        "en": "Update order and the scope of stability"
+      },
+      "blocks": [
+        {
+          "paragraph": {
+            "ja": "単位質量の分離可能Hamiltonian H=|p|²/2+V(q)で、kickを先に行う形を固定します。前進Eulerとの違いは、qの更新に新しいpを代入する点です。",
+            "en": "For the unit-mass separable Hamiltonian H=|p|²/2+V(q), fix the kick-first variant. Its position update uses the new momentum."
+          }
+        },
+        {
+          "formula": "p^{n+1}=p^n-h\\nabla V(q^n),\\qquad q^{n+1}=q^n+h p^{n+1}."
+        },
+        {
+          "formula": "V(q)=\\tfrac12\\omega^2q^2:\\quad \\begin{pmatrix}q^{n+1}\\\\p^{n+1}\\end{pmatrix}=M\\begin{pmatrix}q^n\\\\p^n\\end{pmatrix},\\quad M=\\begin{pmatrix}1-h^2\\omega^2&h\\\\-h\\omega^2&1\\end{pmatrix},\\quad\\det M=1,\\quad\\operatorname{tr}M=2-h^2\\omega^2."
+        },
+        {
+          "paragraph": {
+            "ja": "この調和例では0<hω<2で増幅固有値が単位円上にあり、反復は有界です。端点や一般の非線形Hamiltonianへの無条件安定性は得られません。固定刻みでのシンプレクティック性、1次精度、時間対称性を持たないことは別々の性質です。",
+            "en": "In this harmonic example, 0<hω<2 gives unit-modulus eigenvalues and bounded iterates. This excludes the endpoints and is not unconditional stability for nonlinear Hamiltonians. Fixed-step symplecticity, first-order accuracy and lack of time symmetry are separate properties."
+          }
+        }
+      ],
+      "references": []
+    },
+    {
+      "id": "yoshida4",
+      "methods": [
+        "yoshida4"
+      ],
+      "chapter": "symplectic",
+      "anchor": "fourth-order-by-composition",
+      "title": {
+        "ja": "4次になる打消し条件",
+        "en": "Cancellation conditions for fourth order"
+      },
+      "blocks": [
+        {
+          "paragraph": {
+            "ja": "対称な2次写像S₂の対数を滑らかな流れの形式展開で表します。Lは元の流れの生成子です。対称合成では偶数次の対数項が消えるため、次の2条件で3次誤差を打ち消せます。",
+            "en": "For smooth flows, write the formal logarithm of the symmetric second-order map S₂, with flow generator L. Symmetry removes even powers from the logarithm; the following two conditions cancel the cubic error."
+          }
+        },
+        {
+          "formula": "\\log S_2(h)=hL+h^3E_3+O(h^5),\\quad S_4(h)=S_2(ah)S_2(bh)S_2(ah),\\quad 2a+b=1,\\quad 2a^3+b^3=0."
+        },
+        {
+          "formula": "a=\\frac1{2-2^{1/3}},\\qquad b=-\\frac{2^{1/3}}{2-2^{1/3}},\\qquad \\log S_4(h)=hL+O(h^5)."
+        },
+        {
+          "paragraph": {
+            "ja": "bは負です。逆向きの部分流が定義でき、十分に滑らかな保存系が前提です。散逸・拡散の半群、衝突や不連続なイベント、刻み依存の非対称な処理へそのまま移して4次とはしません。",
+            "en": "The negative b requires well-defined backward subflows and sufficient smoothness. The fourth-order claim does not automatically extend to dissipative semigroups, collisions, discontinuous events or asymmetric step-dependent operations."
+          }
+        }
+      ],
+      "references": []
+    },
+    {
+      "id": "crank-nicolson",
+      "methods": [
+        "crank-nicolson"
+      ],
+      "chapter": "elliptic",
+      "anchor": "parabolic-problems-evolving-diffusion",
+      "title": {
+        "ja": "台形則と陰的中点則の一致条件",
+        "en": "When trapezoidal and implicit midpoint coincide"
+      },
+      "blocks": [
+        {
+          "paragraph": {
+            "ja": "線形自律系では同じ増幅関数になりますが、非線形ODEでは別の式です。Yを次の値として並べると、評価する場所の違いが見えます。",
+            "en": "These methods share a stability function for linear autonomous systems, but evaluate a nonlinear ODE differently. With next value Y,"
+          }
+        },
+        {
+          "formula": "\\mathrm{trap}:\\quad Y=y+\\frac h2\\{f(t,y)+f(t+h,Y)\\},\\qquad \\mathrm{mid}:\\quad Y=y+h f(t+h/2,(y+Y)/2)."
+        },
+        {
+          "formula": "f(y)=y^2:\\qquad \\frac h2(y^2+Y^2)-h\\left(\\frac{y+Y}{2}\\right)^2=\\frac h4(Y-y)^2."
+        },
+        {
+          "paragraph": {
+            "ja": "同じ有理関数R(z)だけでは非線形アルゴリズムを同一視できません。またA安定性は高周波成分の強い減衰や解の正値性を保証しません。本文の熱方程式の増幅率と合わせて判断します。",
+            "en": "A common R(z) does not identify the nonlinear algorithm. A-stability also does not guarantee strong high-frequency damping or positivity; use the heat-equation amplification factors above as well."
+          }
+        }
+      ],
+      "references": []
+    },
+    {
+      "id": "gauss-seidel",
+      "methods": [
+        "gauss-seidel"
+      ],
+      "chapter": "stationary-linear",
+      "anchor": "gauss-seidel",
+      "title": {
+        "ja": "狭義対角優位と、弱い条件の反例",
+        "en": "Strict dominance and a counterexample to weak dominance"
+      },
+      "blocks": [
+        {
+          "formula": "|a_{ii}|>\\sum_{j\\ne i}|a_{ij}|\\quad(i=1,\\ldots,n)."
+        },
+        {
+          "paragraph": {
+            "ja": "すべての行での狭義対角優位は十分条件です。等号を許す弱い対角優位だけでは、正則でも不十分です。次の代数的な反例は、誤差の符号を交互に変える固有値−1を持ちます。",
+            "en": "Strict row diagonal dominance is sufficient. Weak dominance alone is insufficient even for a nonsingular matrix: this algebraic counterexample has an alternating error mode with eigenvalue −1."
+          }
+        },
+        {
+          "formula": "A=\\begin{pmatrix}1&1\\\\-1&1\\end{pmatrix},\\quad\\det A=2,\\quad T_{\\rm GS}=-(D+L)^{-1}U=\\begin{pmatrix}0&-1\\\\0&-1\\end{pmatrix},\\quad\\rho(T_{\\rm GS})=1."
+        },
+        {
+          "paragraph": {
+            "ja": "一般の行列では、本文の反復行列に対するρ(T)<1で判断します。",
+            "en": "For a general matrix, use the iteration-matrix criterion ρ(T)<1."
+          }
+        }
+      ],
+      "references": [
+        {
+          "title": "Netlib Templates §2.4",
+          "url": "https://netlib.org/templates/templates.html",
+          "scope": {
+            "ja": "定常反復の適用条件の節を確認。",
+            "en": "Selected stationary-iteration applicability section."
+          }
+        }
+      ]
+    },
+    {
+      "id": "lu-partial-pivoting",
+      "methods": [
+        "lu-partial-pivoting"
+      ],
+      "chapter": "linear-algebra-steps",
+      "anchor": "lu-partial-pivoting",
+      "title": {
+        "ja": "混合精度反復改良をLUと組み合わせる",
+        "en": "Combining LU with mixed-precision refinement"
+      },
+      "blocks": [
+        {
+          "paragraph": {
+            "ja": "低精度の部分ピボット分解を補正方程式の近似解法として再利用し、残差と解の加算を高い精度で行います。Bは保存した因子と置換による近似逆作用です。",
+            "en": "Reuse low-precision pivoted factors for correction solves, computing residuals and accumulating the solution at higher precision. B denotes the approximate inverse action of the stored factors and permutation."
+          }
+        },
+        {
+          "formula": "PA\\simeq L_{\\ell}U_{\\ell},\\quad r_k=b-Ax_k\\ \\text{(higher precision)},\\quad L_{\\ell}z_k=Pr_k,\\quad U_{\\ell}d_k=z_k,\\quad x_{k+1}=x_k+d_k."
+        },
+        {
+          "formula": "e_k=x_*-x_k,\\qquad e_{k+1}=(I-BA)e_k\\quad\\text{(idealized fixed }B\\text{)},\\qquad\\rho(I-BA)<1."
+        },
+        {
+          "paragraph": {
+            "ja": "最後の条件は固定B・丸めを除いた誤差反復の判定です。κ(A)u_low<1は因子の後退誤差や成長率も小さい場合の目安で、普遍的な保証ではありません。残差の丸め、解への加算精度、スケーリングで到達精度が制限されます。これは説明用の精度区分で、既存の計算例の精度・公差を変更しません。",
+            "en": "The final condition concerns an ideal fixed-B error iteration. The rule of thumb κ(A)u_low<1 additionally relies on controlled factorization backward error and growth. Residual rounding, accumulation precision and scaling limit attainable accuracy. These explanatory precision roles do not change any existing example’s precision or tolerance."
+          }
+        }
+      ],
+      "references": []
+    },
+    {
+      "id": "qr-svd",
+      "methods": [
+        "qr-svd"
+      ],
+      "chapter": "linear-algebra-steps",
+      "anchor": "qr-svd",
+      "title": {
+        "ja": "小さい特異値が解へ入る場所",
+        "en": "Where small singular values enter the solution"
+      },
+      "blocks": [
+        {
+          "paragraph": {
+            "ja": "実行列Aの階数をrとし、非零特異値をσᵢとします。直交分解すると最小二乗目的が成分ごとに分かれます。フル列階数ならQRとSVDは同じ最小二乗解を与えます。",
+            "en": "For a real rank-r matrix with nonzero singular values σᵢ, orthogonality separates the least-squares objective. Full-column-rank QR and SVD give the same least-squares solution."
+          }
+        },
+        {
+          "formula": "\\|Ax-b\\|_2^2=\\sum_{i=1}^{r}(\\sigma_i v_i^Tx-u_i^Tb)^2+\\|(I-U_rU_r^T)b\\|_2^2,\\qquad x^\\dagger=\\sum_{i=1}^{r}\\frac{u_i^Tb}{\\sigma_i}v_i."
+        },
+        {
+          "formula": "\\delta x^\\dagger=\\sum_{i=1}^{r}\\frac{u_i^T\\delta b}{\\sigma_i}v_i,\\qquad x_\\tau=\\sum_{\\sigma_i>\\tau}\\frac{u_i^Tb}{\\sigma_i}v_i."
+        },
+        {
+          "paragraph": {
+            "ja": "小さいσᵢはデータ誤差を拡大します。打切りSVDはその成分を捨てる正則化であり、一般には元の無制約最小二乗問題の厳密解とは異なります。階数判定・閾値・雑音モデルを分けて示します。",
+            "en": "Small singular values amplify data error. Truncated SVD regularizes by removing components; it generally changes the solution of the original unregularized problem. State rank decisions, cutoff and noise assumptions separately."
+          }
+        }
+      ],
+      "references": []
+    },
+    {
+      "id": "eigensolvers",
+      "methods": [
+        "eigensolvers"
+      ],
+      "chapter": "linear-algebra-steps",
+      "anchor": "eigensolvers",
+      "title": {
+        "ja": "Lanczosの開始と正常終了",
+        "en": "Lanczos initialization and exact termination"
+      },
+      "blocks": [
+        {
+          "paragraph": {
+            "ja": "Hermitian Aに対して、零でない開始ベクトルを正規化します。最初の反復を明記すると、存在しない前のベクトルを参照したり、零で割ったりする必要はありません。",
+            "en": "For Hermitian A, normalize a nonzero seed. The first step can be written without an undefined previous vector:"
+          }
+        },
+        {
+          "formula": "v_1=v/\\|v\\|_2,\\quad\\alpha_1=v_1^\\dagger A v_1,\\quad w=Av_1-\\alpha_1v_1,\\quad\\beta_2=\\|w\\|_2,\\quad v_2=w/\\beta_2\\ \\text{only if }\\beta_2>0."
+        },
+        {
+          "paragraph": {
+            "ja": "β₂=0ならAv₁=α₁v₁であり、不変部分空間が見つかった正常終了です。後続の残差ノルムが零の場合も同様です。有限精度の直交性喪失と再直交化は別の問題です。MINRES等でβ₁を初期残差ノルムと書く規約とは、局所の添字を区別します。",
+            "en": "If β₂=0, Av₁=α₁v₁: an invariant subspace has been reached and the recurrence stops. Later zero residual norms have the same interpretation. Loss of orthogonality and reorthogonalization are finite-precision issues. Keep these local indices distinct from conventions using β₁ for an initial MINRES residual norm."
+          }
+        }
+      ],
+      "references": []
+    },
+    {
+      "id": "chebyshev",
+      "methods": [
+        "chebyshev"
+      ],
+      "chapter": "approximation-quadrature-steps",
+      "anchor": "chebyshev",
+      "title": {
+        "ja": "幾何収束には解析接続の条件がある",
+        "en": "Geometric convergence requires analyticity"
+      },
+      "blocks": [
+        {
+          "paragraph": {
+            "ja": "次数nのLobatto補間を考えます。fが焦点±1のBernstein楕円Eρ（ρ>1）の近傍まで解析的に続き、その閉領域で|f|≤Mなら、次の一様誤差評価が使えます。",
+            "en": "For degree-n Lobatto interpolation, suppose f is analytic in a neighbourhood of the closed Bernstein ellipse Eρ, ρ>1, with foci ±1, and |f|≤M there. Then"
+          }
+        },
+        {
+          "formula": "E_\\rho:\\quad z=\\tfrac12(w+w^{-1}),\\ |w|=\\rho,\\qquad\\|f-p_n\\|_\\infty\\le\\frac{4M\\rho^{-n}}{\\rho-1}."
+        },
+        {
+          "paragraph": {
+            "ja": "近い複素特異点は使えるρを小さくします。無限回微分可能でも、この解析性がなければ幾何収束を自動では主張できません。節点で捉えられない細いピークと、丸めによる停滞も別に考えます。",
+            "en": "Nearby complex singularities restrict ρ. Infinite differentiability alone does not imply this geometric rate. Unresolved narrow peaks and roundoff stagnation remain separate concerns."
+          }
+        }
+      ],
+      "references": [
+        {
+          "title": "Chebfun Guide §4.5, Theorem 3",
+          "url": "https://www.chebfun.org/docs/guide/guide04.html",
+          "scope": {
+            "ja": "解析関数の補間誤差評価を確認。",
+            "en": "Selected analytic-interpolation error theorem."
+          }
+        }
+      ]
+    },
+    {
+      "id": "smolyak-sparse-grid",
+      "methods": [
+        "smolyak-sparse-grid"
+      ],
+      "chapter": "approximation-quadrature-steps",
+      "anchor": "smolyak-sparse-grid",
+      "title": {
+        "ja": "どの仮定で評価回数を減らせるか",
+        "en": "Assumptions behind sparse-grid savings"
+      },
+      "blocks": [
+        {
+          "paragraph": {
+            "ja": "本文と同じ|i|≤qの階層和を使います。完全なテンソル階層展開が絶対収束し、混合方向の各増分が次のように減ると仮定します。これは任意の高次元関数に成り立つ仮定ではありません。",
+            "en": "Use the same |i|≤q hierarchy. Assume an absolutely convergent full tensor hierarchy and decay of its mixed increments as follows; this is not true for arbitrary high-dimensional functions."
+          }
+        },
+        {
+          "formula": "\\left|(\\Delta_{i_1}\\otimes\\cdots\\otimes\\Delta_{i_d})f\\right|\\le C2^{-r|i|},\\quad r>0,\\qquad |If-A(q,d)f|\\le C\\sum_{s>q}\\binom{s-1}{d-1}2^{-rs}=O(q^{d-1}2^{-rq})."
+        },
+        {
+          "paragraph": {
+            "ja": "Ifは完全な積分則の極限です。1次元レベルiの節点数がO(2ⁱ)なら、この打切り和の評価回数の上界はO(2^q q^(d−1))です。入れ子性で評価を共有できますが、混合正則性を欠く関数の誤差や大きな次元定数は消えません。符号付き重みなので、正の関数から正の近似積分が得られる保証もありません。",
+            "en": "Here If is the limiting integral. If one-dimensional level i costs O(2ⁱ) nodes, the truncated hierarchy costs at most O(2^q q^(d−1)). Nesting shares evaluations but does not remove missing mixed regularity or dimension-dependent constants. Signed weights also need not preserve positivity."
+          }
+        }
+      ],
+      "references": []
+    },
+    {
+      "id": "hyperbolic-diffusion",
+      "methods": [
+        "hyperbolic-diffusion"
+      ],
+      "chapter": "hyperbolic-diffusion",
+      "anchor": "evolve-the-solution-and-its-gradient",
+      "title": {
+        "ja": "定常解の可解条件と擬似時間の減衰",
+        "en": "Steady solvability and pseudo-time decay"
+      },
+      "blocks": [
+        {
+          "paragraph": {
+            "ja": "ν>0、緩和時間Tᵣ>0を仮定し、ここでは一定のνに対してq=νpと置きます。周期境界で本文の擬似時間方程式を空間平均すると、平均源が零でなければ定常解に達しないことが分かります。",
+            "en": "Assume constant ν>0 and relaxation time Tᵣ>0, and set q=νp to match the gradient variable above. Spatial averaging over a periodic domain shows that a nonzero mean source prevents a steady solution."
+          }
+        },
+        {
+          "formula": "\\partial_\\tau u-\\nabla\\cdot q=f,\\quad T_r\\partial_\\tau q+q=\\nu\\nabla u\\quad\\Longrightarrow\\quad \\frac{d\\langle u\\rangle}{d\\tau}=\\langle f\\rangle."
+        },
+        {
+          "formula": "\\langle f\\rangle=0,\\qquad s^2+\\frac{s}{T_r}+\\frac{\\nu |k|^2}{T_r}=0\\quad\\text{for homogeneous nonzero Fourier modes}."
+        },
+        {
+          "paragraph": {
+            "ja": "可解な場合にも平均値を指定して定数の不定性を除きます。上の根は擬似時間の減衰で、物理的な熱方程式の固有値−ν|k|²とは異なります。定常問題を速く解くための緩和と、物理時間の正しい過渡応答を分けます。",
+            "en": "Fix the mean even when the source is compatible. These roots describe pseudo-time relaxation, rather than the physical heat eigenvalue −ν|k|². Accelerating a steady solve and reproducing a physical transient are different aims."
+          }
+        }
+      ],
+      "references": []
+    },
+    {
+      "id": "automatic-differentiation",
+      "methods": [
+        "automatic-differentiation"
+      ],
+      "chapter": "automatic-differentiation",
+      "anchor": "forward-mode",
+      "title": {
+        "ja": "逆伝播では共有節点の寄与を加算する",
+        "en": "Reverse mode accumulates shared-node contributions"
+      },
+      "blocks": [
+        {
+          "paragraph": {
+            "ja": "計算グラフの節点zⱼ=gⱼ(zparents)について、JVPは接方向を前へ、VJPは出力の重みから随伴を後ろへ流します。逆向きでは、同じ節点へ戻る寄与を上書きせず加算します。",
+            "en": "For graph nodes zⱼ=gⱼ(zparents), a JVP propagates tangents forward and a VJP propagates an output-weighted adjoint backward. Reverse contributions to a shared node must be accumulated."
+          }
+        },
+        {
+          "formula": "\\dot z_j=\\sum_{i\\in\\mathrm{parents}(j)}\\frac{\\partial g_j}{\\partial z_i}\\dot z_i,\\qquad \\bar z_i\\mathrel{+}=\\left(\\frac{\\partial g_j}{\\partial z_i}\\right)^T\\bar z_j,\\qquad \\bar y=w\\ \\Longrightarrow\\ \\bar x=J^Tw."
+        },
+        {
+          "formula": "u=x^2,\\quad v=\\sin u,\\quad L=u+v:\\qquad\\bar u=1+\\cos u,\\quad\\frac{dL}{dx}=2x(1+\\cos(x^2))."
+        },
+        {
+          "paragraph": {
+            "ja": "共有されたuの直接経路とsinを通る経路の両方が必要です。高階微分やHessian–vector積には対応する滑らかさを要し、分岐で選ばれた経路の微分が元の非滑らかな写像の一意な微分とは限りません。",
+            "en": "Both paths through u are required. Higher derivatives and Hessian–vector products require the corresponding smoothness; a selected branch derivative need not be a unique derivative of a nonsmooth map."
+          }
+        }
+      ],
+      "references": []
+    },
+    {
+      "id": "pseudo-arclength-continuation",
+      "methods": [
+        "pseudo-arclength-continuation"
+      ],
+      "chapter": "nonlinear-equation-steps",
+      "anchor": "pseudo-arclength-continuation",
+      "title": {
+        "ja": "折返しを通れる条件を境界行列で見る",
+        "en": "Checking fold traversal with the bordered matrix"
+      },
+      "blocks": [
+        {
+          "paragraph": {
+            "ja": "F(x,λ)=0の正則な解曲線では、[Fₓ Fλ]の行階数がnです。Wを正定値の弧長計量、tを現在の接線、tₖを前の接線とすると、Newton境界行列はtₖᵀWt≠0の場合に可逆です。",
+            "en": "A regular curve F(x,λ)=0 has rank [Fₓ Fλ]=n. With positive-definite arclength metric W, current tangent t and previous tangent tₖ, the bordered Newton matrix is nonsingular if tₖᵀWt≠0."
+          }
+        },
+        {
+          "formula": "B=\\begin{pmatrix}F_x&F_\\lambda\\\\ t_k^TW\\end{pmatrix},\\qquad \\ker[F_x\\ F_\\lambda]=\\operatorname{span}\\{t\\},\\qquad t_k^TWt\\ne0."
+        },
+        {
+          "formula": "F(x,\\lambda)=x^2-\\lambda:\\quad (x,\\lambda)=(0,0),\\quad W=I,\\quad t_k=t=(1,0)^T,\\quad B=\\begin{pmatrix}0&-1\\\\1&0\\end{pmatrix}."
+        },
+        {
+          "paragraph": {
+            "ja": "この折返しではFₓ=0でもBは可逆です。一方、分岐点で行階数が落ちる場合や、刻みが大きく接線がほぼ直交する場合に同じ保証はありません。",
+            "en": "At this fold, B is invertible although Fₓ=0. Rank loss at a branch point or nearly orthogonal tangents after a large step removes this guarantee."
+          }
+        }
+      ],
+      "references": []
+    },
+    {
+      "id": "godunov",
+      "methods": [
+        "godunov"
+      ],
+      "chapter": "riemann-fluxes",
+      "anchor": "godunov",
+      "title": {
+        "ja": "弱解からエントロピー解を選ぶ",
+        "en": "Selecting the entropy solution"
+      },
+      "blocks": [
+        {
+          "paragraph": {
+            "ja": "Riemann問題の弱解だけでは流束が一意に定まらない場合があります。凸なスカラー流束fに対するGodunov流束は、エントロピー解の界面値から次のように書けます。",
+            "en": "A weak Riemann solution alone need not select a unique flux. For a convex scalar flux f, the entropy Godunov flux is"
+          }
+        },
+        {
+          "formula": "\\widehat f_G(u_L,u_R)=\\begin{cases}\\displaystyle\\min_{u\\in[u_L,u_R]}f(u),&u_L\\le u_R,\\\\\\displaystyle\\max_{u\\in[u_R,u_L]}f(u),&u_L>u_R.\\end{cases}"
+        },
+        {
+          "formula": "f(u)=u^2/2,\\quad u_L<0<u_R\\quad\\Longrightarrow\\quad \\widehat f_G=0."
+        },
+        {
+          "paragraph": {
+            "ja": "最後はBurgers方程式の原点をまたぐ希薄波です。左右の流束を単に平均したり、膨張衝撃波を選んだりする値とは異なります。スカラー凸流束の式をEuler・MHDの全Riemann解へそのまま拡張しません。",
+            "en": "The example is a transonic Burgers rarefaction. Its flux differs from averaging the two fluxes or accepting an expansion shock. This scalar convex formula is not a general Euler or MHD Riemann solver."
+          }
+        }
+      ],
+      "references": []
+    },
+    {
+      "id": "muscl",
+      "methods": [
+        "muscl"
+      ],
+      "chapter": "dg-muscl-weno",
+      "anchor": "muscl",
+      "title": {
+        "ja": "TVDを述べるときの流束・制限・CFL",
+        "en": "Flux, limiter and CFL behind a TVD claim"
+      },
+      "blocks": [
+        {
+          "paragraph": {
+            "ja": "一定速度a>0の線形移流、上流流束a(uᵢ+sᵢ/2)、前進Eulerを考えます。Δᵢ=uᵢ−uᵢ₋₁、C=aΔt/Δxとし、Sweby領域の制限が0≤sᵢ/Δᵢ≤2および0≤sᵢ₋₁/Δᵢ≤2を与える場合です。",
+            "en": "Consider constant-speed a>0 advection, upwind flux a(uᵢ+sᵢ/2) and forward Euler. Set Δᵢ=uᵢ−uᵢ₋₁ and C=aΔt/Δx. Suppose Sweby limiter bounds give both displayed slope ratios in [0,2]."
+          }
+        },
+        {
+          "formula": "u_i^+=u_i-c_i\\Delta_i,\\qquad c_i=C\\left(1+\\frac{s_i}{2\\Delta_i}-\\frac{s_{i-1}}{2\\Delta_i}\\right),\\qquad 0\\le c_i\\le2C\\le1\\quad(C\\le1/2)."
+        },
+        {
+          "formula": "\\Delta_i^+=(1-c_i)\\Delta_i+c_{i-1}\\Delta_{i-1}\\quad\\Longrightarrow\\quad \\sum_i|\\Delta_i^+|\\le\\sum_i|\\Delta_i|\\quad\\text{(periodic grid)}."
+        },
+        {
+          "paragraph": {
+            "ja": "Δᵢ=0なら対応する2つの制限勾配を0として元の更新式を使い、0/0は計算しません。SSP時間積分は許された前進Euler写像の凸結合としてこの十分条件を継承します。これは本文の制限関数章とも共通の十分条件で、任意の系・流束・MUSCL–Hancockに同じCFLを保証する定理ではありません。",
+            "en": "If Δᵢ=0, both corresponding limited slopes vanish; use the original update without evaluating 0/0. An SSP integrator inherits this sufficient bound through convex combinations of allowed Euler maps. It is not a universal CFL theorem for systems, other fluxes or MUSCL–Hancock."
+          }
+        }
+      ],
+      "references": []
+    },
+    {
+      "id": "weno-js",
+      "methods": [
+        "weno-js"
+      ],
+      "chapter": "dg-muscl-weno",
+      "anchor": "weno",
+      "title": {
+        "ja": "重みの誤差から界面精度を読む",
+        "en": "Reading interface accuracy from weight errors"
+      },
+      "blocks": [
+        {
+          "paragraph": {
+            "ja": "滑らかな関数の正確なセル平均、一様格子を仮定します。3つの候補pₖは界面値u_fの3次近似、線形最適重みdₖの和は5次近似です。重みの和が1なら誤差を次のように分けられます。",
+            "en": "Assume exact cell averages of a smooth function on a uniform grid. The three candidates pₖ are third-order interface approximations and their optimal linear combination is fifth order. Normalized weights give"
+          }
+        },
+        {
+          "formula": "\\sum_k\\omega_k p_k-u_f=\\left(\\sum_kd_kp_k-u_f\\right)+\\sum_k(\\omega_k-d_k)(p_k-u_f),\\qquad \\sum_k\\omega_k=\\sum_kd_k=1."
+        },
+        {
+          "formula": "p_k-u_f=O(h^3),\\quad \\sum_kd_kp_k-u_f=O(h^5),\\quad \\omega_k-d_k=O(h^2)\\quad\\Longrightarrow\\quad \\sum_k\\omega_kp_k-u_f=O(h^5)."
+        },
+        {
+          "paragraph": {
+            "ja": "したがって、βₖ・τ・εと重みの式からωₖ−dₖの次数を調べます。臨界点とεのh依存で評価が変わるため、JSが必ず何次へ落ちる、Zが常に5次を回復すると一律には言えません。これは有限体積の界面再構成の十分条件で、流束差分や時間離散まで含む全体の5次精度の証明ではありません。",
+            "en": "Inspect βₖ, τ, ε and the resulting order of ωₖ−dₖ. Critical points and the h-scaling of ε matter; neither a universal JS order loss nor unconditional fifth-order recovery by Z follows. This is a sufficient finite-volume interface condition, not a proof of fifth order for the flux derivative or full time-dependent scheme."
+          }
+        }
+      ],
+      "references": []
+    },
+    {
+      "id": "weno-z",
+      "methods": [
+        "weno-z"
+      ],
+      "chapter": "dg-muscl-weno",
+      "anchor": "weno-weights",
+      "title": {
+        "ja": "重みの誤差から界面精度を読む",
+        "en": "Reading interface accuracy from weight errors"
+      },
+      "blocks": [
+        {
+          "paragraph": {
+            "ja": "滑らかな関数の正確なセル平均、一様格子を仮定します。3つの候補pₖは界面値u_fの3次近似、線形最適重みdₖの和は5次近似です。重みの和が1なら誤差を次のように分けられます。",
+            "en": "Assume exact cell averages of a smooth function on a uniform grid. The three candidates pₖ are third-order interface approximations and their optimal linear combination is fifth order. Normalized weights give"
+          }
+        },
+        {
+          "formula": "\\sum_k\\omega_k p_k-u_f=\\left(\\sum_kd_kp_k-u_f\\right)+\\sum_k(\\omega_k-d_k)(p_k-u_f),\\qquad \\sum_k\\omega_k=\\sum_kd_k=1."
+        },
+        {
+          "formula": "p_k-u_f=O(h^3),\\quad \\sum_kd_kp_k-u_f=O(h^5),\\quad \\omega_k-d_k=O(h^2)\\quad\\Longrightarrow\\quad \\sum_k\\omega_kp_k-u_f=O(h^5)."
+        },
+        {
+          "paragraph": {
+            "ja": "したがって、βₖ・τ・εと重みの式からωₖ−dₖの次数を調べます。臨界点とεのh依存で評価が変わるため、JSが必ず何次へ落ちる、Zが常に5次を回復すると一律には言えません。これは有限体積の界面再構成の十分条件で、流束差分や時間離散まで含む全体の5次精度の証明ではありません。",
+            "en": "Inspect βₖ, τ, ε and the resulting order of ωₖ−dₖ. Critical points and the h-scaling of ε matter; neither a universal JS order loss nor unconditional fifth-order recovery by Z follows. This is a sufficient finite-volume interface condition, not a proof of fifth order for the flux derivative or full time-dependent scheme."
+          }
+        }
+      ],
+      "references": []
+    },
+    {
+      "id": "dg",
+      "methods": [
+        "dg"
+      ],
+      "chapter": "dg-muscl-weno",
+      "anchor": "dg",
+      "title": {
+        "ja": "上流流束が散逸させる量",
+        "en": "What the upwind flux dissipates"
+      },
+      "blocks": [
+        {
+          "paragraph": {
+            "ja": "周期境界の一定速度aの線形移流に限り、空間積分を厳密に評価する半離散DGを考えます。試験関数をu_hとし、各要素の部分積分と界面寄与を足すと、跳び[u_h]による散逸が残ります。",
+            "en": "For periodic constant-speed a advection, consider semidiscrete DG with exact quadrature. Testing with u_h and summing element integration-by-parts and interface terms gives"
+          }
+        },
+        {
+          "formula": "\\frac12\\frac{d}{dt}\\sum_K\\int_K u_h^2\\,dx=-\\frac{|a|}{2}\\sum_{\\text{faces}}[u_h]^2\\le0."
+        },
+        {
+          "paragraph": {
+            "ja": "これはL²エネルギーの安定性です。TVD、節点ごとの正値性、非線形系のエントロピー安定性、任意の時間刻みでの安定性は別の条件を要します。求積のaliasing、流束、制限と時間積分を指定してから一般化します。",
+            "en": "This is L² energy stability. TVD, nodal positivity, nonlinear entropy stability and fully discrete stability require additional conditions. Specify quadrature aliasing, fluxes, limiting and time integration before generalizing."
+          }
+        }
+      ],
+      "references": []
+    },
+    {
+      "id": "positive-scaling",
+      "methods": [
+        "positive-scaling"
+      ],
+      "chapter": "advanced-limiters",
+      "anchor": "a-mean-preserving-scaling-building-block",
+      "title": {
+        "ja": "平均値自身が床値を満たす必要がある",
+        "en": "The mean itself must satisfy the floors"
+      },
+      "blocks": [
+        {
+          "paragraph": {
+            "ja": "理想気体Euler、γ>1、保守変数U=(ρ,m,E)で、ρと圧力pに正の床値を指定します。共通θによる縮小の中心であるセル平均が、この床値込みの許容集合に入っている必要があります。",
+            "en": "For ideal-gas Euler, γ>1 and conservative U=(ρ,m,E), prescribe positive density and pressure floors. The cell mean, which is the centre of common-θ scaling, must already belong to the floor-admissible set."
+          }
+        },
+        {
+          "formula": "G_\\varepsilon=\\{U:\\rho\\ge\\varepsilon_\\rho>0,\\ p(U)\\ge\\varepsilon_p>0\\},\\quad p=(\\gamma-1)\\left(E-\\frac{|m|^2}{2\\rho}\\right),\\quad U_q^\\theta=\\bar U+\\theta(U_q-\\bar U)."
+        },
+        {
+          "paragraph": {
+            "ja": "ρ>0でのpの凹性からGεは凸です。θ=0では全点が平均値になるので、平均がGε内なら少なくともその選択は可能です。一方、正の重みを持つ全求積点をGεに入れて平均を保てば、凸性から平均もGε内です。平均自身が床値を破る場合は、この操作だけでは修復できません。平均が単にρ,p>0という条件では、より大きい指定床値まで保証しません。",
+            "en": "Pressure concavity for ρ>0 makes Gε convex. At θ=0 every point equals the mean, so an admissible mean gives a feasible choice. Conversely, admissible points with positive averaging weights imply an admissible mean. Scaling alone cannot repair a mean outside Gε while preserving it. Merely positive mean density and pressure need not meet the prescribed floors."
+          }
+        }
+      ],
+      "references": []
+    },
+    {
+      "id": "dual-time",
+      "methods": [
+        "dual-time"
+      ],
+      "chapter": "advanced",
+      "anchor": "dual-time-stepping",
+      "title": {
+        "ja": "内部残差の単位と時間精度",
+        "en": "Inner-residual units and temporal accuracy"
+      },
+      "blocks": [
+        {
+          "paragraph": {
+            "ja": "一定刻みBDF2の方程式を、状態量と同じ単位のGへ規格化します。δQ=Q−Q*を近似した次状態と厳密な離散方程式の解との差とすると、局所線形化で次の関係にあります。",
+            "en": "Normalize fixed-step BDF2 to a state-scaled residual G. Define δQ=Q−Q* as the approximate next state minus the exact solution of the discrete equation. Local linearization gives"
+          }
+        },
+        {
+          "formula": "G(Q)=Q-\\tfrac43U^n+\\tfrac13U^{n-1}+\\tfrac{2\\Delta t}{3}R(Q),\\qquad \\delta Q\\simeq\\left[I+\\tfrac{2\\Delta t}{3}J_R\\right]^{-1}G(Q)."
+        },
+        {
+          "paragraph": {
+            "ja": "逆行列のノルムが刻みに対して一様に抑えられ、固定した時間区間で安定に誤差が伝播する場合、各ステップのG=O(Δt³)は2次時間精度を保つ十分な残差尺度です。単位時間当たりの残差を使うなら次のように次数が1つ変わります。",
+            "en": "If the inverse is uniformly bounded and error propagation is stable on a fixed interval, G=O(Δt³) per step is a sufficient residual scale for second-order accuracy. A rate-scaled residual has one lower power:"
+          }
+        },
+        {
+          "formula": "\\mathcal R_{\\rm rate}=\\frac{3}{2\\Delta t}G,\\qquad G=O(\\Delta t^3)\\ \\Longleftrightarrow\\ \\mathcal R_{\\rm rate}=O(\\Delta t^2)."
+        },
+        {
+          "paragraph": {
+            "ja": "固定した内部公差は、刻みを細かくしたとき誤差の下限を作り得ます。この式は普遍的な公差の数値を指定せず、既存の入力・停止基準を変更しません。",
+            "en": "A fixed inner tolerance can create an error floor under refinement. These scaling conditions prescribe no universal numerical tolerance and change no existing stopping criterion."
+          }
+        }
+      ],
+      "references": []
+    },
+    {
+      "id": "sph",
+      "methods": [
+        "sph"
+      ],
+      "chapter": "particles-sph",
+      "anchor": "from-an-integral-to-particles",
+      "title": {
+        "ja": "カーネル補間から流体の運動・熱へ",
+        "en": "From kernel interpolation to hydrodynamic evolution"
+      },
+      "blocks": [
+        {
+          "paragraph": {
+            "ja": "代表例を、固定された共通のh、一定粒子質量、球対称カーネル、外力・粘性のない圧縮性流体に限定します。ρᵢ>0、状態方程式p(ρ,e)を使い、eは単位質量当たりの内部エネルギーです。",
+            "en": "Take a representative inviscid, unforced compressible fluid with fixed common h, constant particle masses and a radial kernel. Require ρᵢ>0 and an equation of state p(ρ,e), with specific internal energy e."
+          }
+        },
+        {
+          "formula": "\\rho_i=\\sum_jm_jW(x_i-x_j,h),\\quad\\dot x_i=v_i,\\qquad \\dot v_i=-\\sum_jm_j\\left(\\frac{p_i}{\\rho_i^2}+\\frac{p_j}{\\rho_j^2}\\right)\\nabla_iW_{ij},"
+        },
+        {
+          "formula": "\\dot e_i=\\frac{p_i}{\\rho_i^2}\\sum_jm_j(v_i-v_j)\\cdot\\nabla_iW_{ij},\\qquad \\frac d{dt}\\sum_i m_iv_i=0,\\quad\\frac d{dt}\\sum_i m_i\\left(\\tfrac12|v_i|^2+e_i\\right)=0."
+        },
+        {
+          "paragraph": {
+            "ja": "閉じた系の半離散保存は、∇ᵢWᵢⱼ=−∇ⱼWⱼᵢによる対の相殺から従います。時間積分による誤差は別です。可変hには整合したgrad-h項、衝撃波には散逸やRiemann処理を要します。カーネル近似の既存例を、この流体更新の実装・検証済みとは扱いません。",
+            "en": "For a closed semidiscrete system, pair cancellation follows from ∇ᵢWᵢⱼ=−∇ⱼWⱼᵢ. Time-integration error is separate. Adaptive h requires consistent grad-h terms; shocks require dissipation or Riemann treatment. Existing kernel examples are not implementations or validations of this evolution system."
+          }
+        }
+      ],
+      "references": [
+        {
+          "title": "D. J. Price, SPH review (2012)",
+          "url": "https://arxiv.org/pdf/1012.1885",
+          "scope": {
+            "ja": "§3.3–3.4の固定hの運動式・内部エネルギー式と保存性を確認。",
+            "en": "Selected §§3.3–3.4: fixed-h motion, internal energy and conservation."
+          }
+        }
+      ]
+    },
+    {
+      "id": "radiation-transport",
+      "methods": [
+        "radiation-transport"
+      ],
+      "chapter": "coupled-field-steps",
+      "anchor": "radiation-transport",
+      "title": {
+        "ja": "輸送式を積分して得るモーメントの発展",
+        "en": "Moment evolution obtained by angular integration"
+      },
+      "blocks": [
+        {
+          "paragraph": {
+            "ja": "本文の定義E=c⁻¹∫I dΩ、F=∫ΩI dΩ、P=c⁻¹∫ΩΩI dΩを使います。ηが等方的、吸収係数κが方向に依存しない、散乱を含まないモデルを角度積分します。",
+            "en": "Use E=c⁻¹∫I dΩ, F=∫ΩI dΩ and P=c⁻¹∫ΩΩI dΩ as above. Take isotropic η, angle-independent absorption κ and no scattering."
+          }
+        },
+        {
+          "formula": "\\frac1c\\partial_tI+\\Omega\\cdot\\nabla I=\\eta-\\kappa I\\quad\\Longrightarrow\\quad \\partial_tE+\\nabla\\cdot F=4\\pi\\eta-c\\kappa E,\\qquad \\partial_tF+c^2\\nabla\\cdot P=-c\\kappa F."
+        },
+        {
+          "formula": "P=DE,\\quad D\\simeq I_3/3,\\quad\\partial_tF\\simeq0\\quad\\Longrightarrow\\quad F\\simeq-\\frac{c}{3\\kappa}\\nabla E\\quad(\\kappa>0)."
+        },
+        {
+          "paragraph": {
+            "ja": "最後の拡散則には光学的に厚くほぼ等方・準定常な流束という追加近似があります。M1は本文のDで閉じますが、交差ビーム等の角度構造を一般に再現しません。散乱を加えるとモーメントの源項も変わり、この連続極限だけでは離散法の漸近保存性は証明されません。",
+            "en": "The diffusion law adds optically thick, nearly isotropic and quasistationary-flux assumptions. M1 uses the stated D and need not represent crossing beams. Scattering changes moment source terms; this continuous limit alone does not prove an asymptotic-preserving discretization."
+          }
+        }
+      ],
+      "references": []
+    },
+    {
+      "id": "dsmc",
+      "methods": [
+        "dsmc"
+      ],
+      "chapter": "coupled-field-steps",
+      "anchor": "dsmc",
+      "title": {
+        "ja": "衝突を局所に扱える時間・空間尺度",
+        "en": "Scales required for local collision sampling"
+      },
+      "blocks": [
+        {
+          "paragraph": {
+            "ja": "DSMCの代表モデルは希薄気体の二体Boltzmann衝突です。1模擬粒子がF_N個の分子を表し、セル体積VにN_c粒子があるとき、密度と平均衝突時間の尺度を次のように見積もります。",
+            "en": "The representative model is dilute-gas binary Boltzmann collisions. With F_N molecules per simulator, N_c simulators and cell volume V, estimate number density and mean collision time by"
+          }
+        },
+        {
+          "formula": "n\\simeq F_NN_c/V,\\qquad \\tau_{\\rm coll}^{-1}\\simeq n\\langle g\\sigma(g)\\rangle,\\qquad \\Delta t/\\tau_{\\rm coll}\\ll1."
+        },
+        {
+          "paragraph": {
+            "ja": "粒子のセル通過時間も分離します。衝突セルは平均自由行程程度以下とし、さらに流れの変化長を十分解像する必要があります。局所衝突の精度条件であって、任意の断面積・非平衡分布に共通の単一の定数閾値ではありません。セル内粒子数と統計誤差も別に評価します。",
+            "en": "Resolve cell transit time as well. Collision cells should be no larger than the mean-free-path scale and should resolve macroscopic gradients. These locality conditions are not a single universal constant threshold for every cross section or nonequilibrium distribution. Particle count and statistical uncertainty remain separate."
+          }
+        }
+      ],
+      "references": [
+        {
+          "title": "SPARTA compute dt/grid",
+          "url": "https://sparta.github.io/doc/compute_dt_grid.html",
+          "scope": {
+            "ja": "平均衝突時間とセル通過時間から刻みを制約する説明を確認。",
+            "en": "Selected collision-time and cell-transit timestep restrictions."
+          }
+        }
+      ]
+    },
+    {
+      "id": "p3m",
+      "methods": [
+        "p3m"
+      ],
+      "chapter": "particle-field-steps",
+      "anchor": "p3m",
+      "title": {
+        "ja": "近傍の除外と自己力の規約",
+        "en": "Neighbour exclusions and the self-force convention"
+      },
+      "blocks": [
+        {
+          "paragraph": {
+            "ja": "近傍集合Nᵢからj=iを除きます。一般の離散PM応答では自己応答K_h(i,i)が零とは限らないため、自己項も明記した形は次です。",
+            "en": "Exclude j=i from Nᵢ. A general discrete PM response need not have K_h(i,i)=0, so write the self-subtracted form explicitly:"
+          }
+        },
+        {
+          "formula": "a_i=a_i^{\\rm PM}-m_iK_h(i,i)+\\sum_{\\substack{j\\in\\mathcal N_i\\\\j\\ne i}}m_j\\{K_{\\rm target}(x_i-x_j)-K_h(i,j)\\}."
+        },
+        {
+          "paragraph": {
+            "ja": "同じ割当て・補間の重みwᵢを使い、格子の微分とGreen作用素の積DG_hが反対称なら、下式により自己応答は零となり、この引算は消えます。周期・並進不変な対称G_hと可換な中心差分Dはその例です。境界・核・微分を変えた場合は零自己力を仮定し直さず、PMに何が含まれるかを確認します。",
+            "en": "With matched assignment/interpolation weights wᵢ and a skew product DG_h, the identity below gives zero self-response and removes the subtraction. A periodic translation-invariant symmetric G_h commuting with centred D is one example. Recheck the property when changing boundaries, kernels or differentiation."
+          }
+        },
+        {
+          "formula": "(DG_h)^T=-DG_h\\quad\\Longrightarrow\\quad K_h(i,i)=-w_i^T DG_hw_i=0."
+        }
+      ],
+      "references": []
+    },
+    {
+      "id": "variable-eddington-factor",
+      "methods": [
+        "variable-eddington-factor",
+        "variable-eddington-tensor"
+      ],
+      "chapter": "variable-eddington",
+      "anchor": "model",
+      "title": {
+        "ja": "周期定常解と閉包が満たす条件",
+        "en": "Periodic steady solvability and closure constraints"
+      },
+      "blocks": [
+        {
+          "paragraph": {
+            "ja": "本文の周期・一定係数・q>0のモデルでは、受動媒質0≤σ_s≤σ_tを仮定しても、吸収が零なら定常の収支が合いません。領域積分すると必要条件が得られます。",
+            "en": "For the stated periodic, constant-coefficient model with q>0, passivity 0≤σ_s≤σ_t alone is insufficient. Integration gives the necessary balance"
+          }
+        },
+        {
+          "formula": "\\sigma_a\\int E\\,dx=\\int q\\,dx>0,\\qquad\\sigma_a=\\sigma_t-\\sigma_s>0."
+        },
+        {
+          "paragraph": {
+            "ja": "零吸収なら、零の総源または境界からの流出など別の条件が必要です。さらにI≥0、E>0なら、角度平均を確率分布として使い、次の閉包の実現可能性条件が得られます。",
+            "en": "Zero absorption requires a different balance, such as zero total source or boundary leakage. For I≥0 and E>0, the normalized angular distribution also implies"
+          }
+        },
+        {
+          "formula": "h=H/E,\\qquad D=D^T\\succeq0,\\quad\\operatorname{tr}D=1,\\quad D-hh^T\\succeq0,\\qquad 0\\le f=D_{xx}\\le1."
+        },
+        {
+          "paragraph": {
+            "ja": "これらは角度分布の共分散の条件です。細いビームではDが階数落ちし得るため、一様楕円性や外部反復の収束保証まで意味しません。",
+            "en": "These are covariance constraints. A narrow beam can make D rank deficient, so they imply neither uniform ellipticity nor convergence of the outer iteration."
+          }
+        }
+      ],
+      "references": []
+    },
+    {
+      "id": "scf",
+      "methods": [
+        "scf"
+      ],
+      "chapter": "quantum-chemistry",
+      "anchor": "scf",
+      "title": {
+        "ja": "混合率を小さくしても収束しない場合",
+        "en": "When smaller mixing cannot stabilize SCF"
+      },
+      "blocks": [
+        {
+          "paragraph": {
+            "ja": "自己無撞着解n*の近くでMを微分し、密度誤差δnの一次の写像を調べます。電子数を保つ部分空間など、実際に反復する空間に制限して判定します。",
+            "en": "Linearize M near a self-consistent density n*. Evaluate the iteration on the actual subspace, including electron-number constraints."
+          }
+        },
+        {
+          "formula": "\\delta n_{k+1}=T_\\alpha\\delta n_k+O(\\|\\delta n_k\\|^2),\\qquad T_\\alpha=(1-\\alpha)I+\\alpha M\\prime[n_*],\\qquad\\rho(T_\\alpha)<1."
+        },
+        {
+          "formula": "M\\prime[n_*]v=\\mu v\\quad\\Longrightarrow\\quad T_\\alpha v=[1+\\alpha(\\mu-1)]v."
+        },
+        {
+          "paragraph": {
+            "ja": "実固有値μ>1のモードは、どの正のαでもこの単純混合では縮まりません。局所の収縮条件と、大域収束・正しい電子状態の選択は別です。DIISや前処理は写像を変えますが、自動で全問題に収束するわけではありません。",
+            "en": "A real mode μ>1 cannot be contracted by any positive α in this simple mixing scheme. Local contraction differs from global convergence and selection of the desired electronic state. DIIS and preconditioning alter the map without universally guaranteeing convergence."
+          }
+        }
+      ],
+      "references": []
+    },
+    {
+      "id": "xc-functionals",
+      "methods": [
+        "xc-functionals"
+      ],
+      "chapter": "quantum-chemistry",
+      "anchor": "xc-functionals",
+      "title": {
+        "ja": "GGAの変分微分とhybridの非局所交換",
+        "en": "GGA variation and nonlocal hybrid exchange"
+      },
+      "blocks": [
+        {
+          "paragraph": {
+            "ja": "スピン非偏極で境界変分項が消える場合、GGAの密度・勾配依存を変分すると勾配の発散項が現れます。fはエネルギー密度です。",
+            "en": "For an unpolarized GGA with vanishing boundary variation terms, varying its density-and-gradient energy density f gives"
+          }
+        },
+        {
+          "formula": "E_{\\rm xc}^{\\rm GGA}=\\int f(n,\\nabla n)\\,dr,\\qquad v_{\\rm xc}=\\frac{\\partial f}{\\partial n}-\\nabla\\cdot\\frac{\\partial f}{\\partial(\\nabla n)}."
+        },
+        {
+          "paragraph": {
+            "ja": "一定混合率0≤a≤1のglobal hybridの代表形は、半局所交換の一部をHF交換へ置き換えます。以下の交換作用は同じスピンの占有スピン軌道で書きます。",
+            "en": "A representative global hybrid with fixed 0≤a≤1 replaces part of semilocal exchange by HF exchange. The exchange action below sums occupied spin orbitals of the same spin."
+          }
+        },
+        {
+          "formula": "E_{\\rm xc}^{\\rm hyb}=aE_x^{\\rm HF}+(1-a)E_x^{\\rm sl}+E_c^{\\rm sl},\\qquad (\\hat v_x^{\\rm HF}\\phi_i)(r)=-\\sum_{j\\in\\mathrm{occ}}\\phi_j(r)\\int\\frac{\\phi_j^*(r\\prime)\\phi_i(r\\prime)}{|r-r\\prime|}\\,dr\\prime."
+        },
+        {
+          "paragraph": {
+            "ja": "この非局所作用を密度だけの局所関数v_x(n)とは同一視しません。実際のB3系や範囲分離hybridは成分・混合率の式が異なり、meta-GGAの軌道依存性も別途指定します。モデル誤差と基底・格子・SCF誤差を分けます。",
+            "en": "The nonlocal action is not a local density function v_x(n). B3 and range-separated hybrids use different component formulas; orbital-dependent meta-GGAs need their own specification. Separate model error from basis, grid and SCF errors."
+          }
+        }
+      ],
+      "references": []
+    },
+    {
+      "id": "band-symmetry",
+      "methods": [
+        "band-symmetry"
+      ],
+      "chapter": "quantum-chemistry",
+      "anchor": "band-symmetry",
+      "title": {
+        "ja": "鏡映で混ざれない状態を式で判定する",
+        "en": "A mirror selection rule for state mixing"
+      },
+      "blocks": [
+        {
+          "paragraph": {
+            "ja": "SOCのないsymmorphicな鏡映不変のk線に限定し、単位的な鏡映MとH(k)が可換とします。正規直交な鏡映固有状態における行列要素を比較します。",
+            "en": "Restrict to a symmorphic mirror-invariant k line without SOC, where unitary mirror M commutes with H(k). For orthonormal mirror eigenstates,"
+          }
+        },
+        {
+          "formula": "M|a\\rangle=\\eta_a|a\\rangle,\\quad\\eta_a=\\pm1,\\quad M^\\dagger H M=H\\quad\\Longrightarrow\\quad (1-\\eta_a^*\\eta_b)\\langle a|H|b\\rangle=0."
+        },
+        {
+          "paragraph": {
+            "ja": "固有値が+1と−1なら非対角結合は零で、対称性を保つ摂動でも混ざりません。同じ固有値なら結合を禁じるこの条件はなく、縮退を要求する式でもありません。SOC・映進・反ユニタリ操作では表現と位相を変更してから判定します。",
+            "en": "Opposite mirror eigenvalues force zero coupling, also for symmetry-preserving perturbations. Equal eigenvalues are not protected by this rule, which does not itself require degeneracy. SOC, glide phases and antiunitary operations require the corresponding representations."
+          }
+        }
+      ],
+      "references": []
+    },
+    {
+      "id": "diis",
+      "methods": [
+        "diis"
+      ],
+      "chapter": "electronic-structure-steps",
+      "anchor": "diis",
+      "title": {
+        "ja": "複素残差でHermitian性を保つGram行列",
+        "en": "A Hermitian-compatible Gram matrix for complex residuals"
+      },
+      "blocks": [
+        {
+          "paragraph": {
+            "ja": "本文の転置による内積は実残差の表記です。複素軌道の行列残差Eᵢを使い、実係数cでHermitianなFᵢを外挿する場合は、Frobeniusノルムの実二次形式を使います。",
+            "en": "The transpose dot product above denotes real residuals. For complex matrix residuals Eᵢ and real coefficients c extrapolating Hermitian Fᵢ, use the real Frobenius quadratic form:"
+          }
+        },
+        {
+          "formula": "B_{ij}=\\operatorname{Re}\\operatorname{Tr}(E_i^\\dagger E_j),\\qquad \\left\\|\\sum_i c_iE_i\\right\\|_F^2=c^TBc,\\quad c_i\\in\\mathbb R,\\quad\\sum_i c_i=1,\\qquad F_{\\rm ext}=\\sum_i c_iF_i=F_{\\rm ext}^\\dagger."
+        },
+        {
+          "paragraph": {
+            "ja": "これで同じ制約付きGram系を使えます。係数は負になり得るため、凸結合やエネルギー単調減少ではありません。ほぼ線形従属な履歴には選別・正則化等が必要で、その変更も収束保証とは区別します。",
+            "en": "The same constrained Gram system then applies. Coefficients may be negative, so this is not a convex combination or monotone energy descent. Nearly dependent histories need selection or regularization, without a general convergence guarantee."
+          }
+        }
+      ],
+      "references": []
+    },
+    {
+      "id": "pseudopotentials",
+      "methods": [
+        "pseudopotentials"
+      ],
+      "chapter": "electronic-structure-steps",
+      "anchor": "pseudopotentials",
+      "title": {
+        "ja": "PAWでは変換された計量で直交化する",
+        "en": "PAW orthogonality uses a transformed metric"
+      },
+      "blocks": [
+        {
+          "paragraph": {
+            "ja": "PAWの部分波とprojectorは、各原子の増強領域で双対関係を満たし、真の部分波と滑らかな部分波を領域外で一致させます。原子添字を省略すると、本文の再構成は次の作用素です。",
+            "en": "PAW partial waves and projectors are dual in each augmentation region; true and smooth partial waves match outside. Suppressing atom indices, the reconstruction is"
+          }
+        },
+        {
+          "formula": "\\langle\\tilde p_i|\\tilde\\phi_j\\rangle=\\delta_{ij},\\quad T=I+\\sum_i(|\\phi_i\\rangle-|\\tilde\\phi_i\\rangle)\\langle\\tilde p_i|,\\quad\\mathcal S=T^\\dagger T,\\quad\\mathcal H=T^\\dagger H T."
+        },
+        {
+          "formula": "\\mathcal H|\\tilde\\psi_n\\rangle=\\varepsilon_n\\mathcal S|\\tilde\\psi_n\\rangle,\\qquad\\langle\\tilde\\psi_m|\\mathcal S|\\tilde\\psi_n\\rangle=\\delta_{mn}."
+        },
+        {
+          "paragraph": {
+            "ja": "Tが対象空間で単射なら、この計量は正定値です。これは基底そのものの非直交重なりSとは別の起源で、ノルム保存擬ポテンシャルでも非直交AO基底なら行列Sは単位行列ではありません。有限部分波・projector、凍結内殻、データセットの移植性が近似を制限します。",
+            "en": "An injective T gives a positive metric on the represented space. This differs from basis nonorthogonality: norm-conserving pseudopotentials can still have a nonidentity AO overlap matrix. Finite partial waves/projectors, frozen cores and dataset transferability limit the approximation."
+          }
+        }
+      ],
+      "references": [
+        {
+          "title": "C. Rostgaard, The PAW Method (2010)",
+          "url": "https://gpaw.readthedocs.io/_downloads/9bddceb4e7b454cb847ab3f4edd12d38/paw_note.pdf",
+          "scope": {
+            "ja": "§1.1と§1.6の変換・双対性・一般化固有値問題を確認。",
+            "en": "Selected §§1.1 and 1.6: transformation, duality and generalized eigenproblem."
+          }
+        }
+      ]
+    },
+    {
+      "id": "coupled-cluster",
+      "methods": [
+        "coupled-cluster"
+      ],
+      "chapter": "electronic-structure-steps",
+      "anchor": "coupled-cluster",
+      "title": {
+        "ja": "CCSD(T)の非反復三重励起補正",
+        "en": "The noniterative triples correction in CCSD(T)"
+      },
+      "blocks": [
+        {
+          "paragraph": {
+            "ja": "実数の正準HFスピン軌道を使います。S,D,Tをそれぞれ一意な正規直交1・2・3重励起行列式の集合とし、a_sは収束したCCSDのT₁またはT₂振幅を、その行列式へ作用させた係数です。VはMP分割の残余相互作用、V_st=〈Φ_s|V|Φ_t〉です。",
+            "en": "Use real canonical HF spin orbitals. S,D,T contain distinct orthonormal singly, doubly and triply excited determinants. Let a_s be coefficients generated by converged CCSD T₁ or T₂, and V_st=〈Φ_s|V|Φ_t〉 for the MP residual interaction."
+          }
+        },
+        {
+          "formula": "W_t=\\sum_{u\\in D}V_{tu}a_u,\\qquad L_t=\\sum_{s\\in S\\cup D}a_sV_{st},\\qquad D_t=\\varepsilon_i+\\varepsilon_j+\\varepsilon_k-\\varepsilon_a-\\varepsilon_b-\\varepsilon_c,\\quad t=(ijk\\to abc)."
+        },
+        {
+          "formula": "\\tilde t_t=W_t/D_t,\\qquad E_{\\rm CCSD(T)}=E_{\\rm CCSD}+\\sum_{t\\in T}L_t\\tilde t_t."
+        },
+        {
+          "paragraph": {
+            "ja": "これは原論文の式(14)を中間量で書いた形です。一意な行列式の和なので、無制限の添字和に現れる階乗を重ねません。CCSD(T)ではこの補正を一度評価し、CCSDTのようにT₃を含む連立振幅方程式を反復しません。小さいD_tや多参照性は摂動近似を損ない、変分上界も保証しません。",
+            "en": "This rewrites original Eq. (14); distinct determinants require no extra unrestricted-index factorial. Evaluate the correction once, rather than solving coupled T₃ amplitude equations as in CCSDT. Small denominators and multireference character undermine the perturbation, which gives no variational bound."
+          }
+        }
+      ],
+      "references": [
+        {
+          "title": "K. Raghavachari et al. (1989), Eq. (14)",
+          "url": "https://jupiter.chem.uoa.gr/thanost/papers/papers4/CPL_157%281989%29479.pdf",
+          "scope": {
+            "ja": "式(7),(11),(14)と1重・2重からの三重励起補正の区別を確認。",
+            "en": "Selected Eqs. (7), (11), (14), distinguishing singles/doubles contributions."
+          }
+        }
+      ]
+    },
+    {
+      "id": "multireference",
+      "methods": [
+        "multireference"
+      ],
+      "chapter": "electronic-structure-steps",
+      "anchor": "multireference",
+      "title": {
+        "ja": "軌道係数を列に並べた回転の規約",
+        "en": "Rotation convention for column orbital coefficients"
+      },
+      "blocks": [
+        {
+          "paragraph": {
+            "ja": "HF節と同じくCの第i列を軌道iのAO展開係数とします。軌道添字に作用する反Hermitian κは右から掛けます。",
+            "en": "As in the HF section, column i of C contains orbital i’s AO coefficients. An anti-Hermitian orbital-index κ acts from the right."
+          }
+        },
+        {
+          "formula": "C\\prime=C e^\\kappa,\\quad\\kappa^\\dagger=-\\kappa,\\quad C^\\dagger S C=I\\quad\\Longrightarrow\\quad C\\prime{}^\\dagger S C\\prime=e^{-\\kappa}e^\\kappa=I."
+        },
+        {
+          "paragraph": {
+            "ja": "これにより非直交AOでも軌道の直交性を保てます。Cを転置して行に軌道を並べる表記とは積の順序が変わります。CASCIはこの回転を固定し、CASSCFは独立な回転と配置係数の両方を最適化します。",
+            "en": "This preserves orbital orthogonality in a nonorthogonal AO basis. Storing orbitals in rows changes multiplication order. CASCI holds the orbitals fixed; CASSCF optimizes independent rotations as well as configuration coefficients."
+          }
+        }
+      ],
+      "references": []
+    },
+    {
+      "id": "car-parrinello-md",
+      "methods": [
+        "car-parrinello-md"
+      ],
+      "chapter": "electronic-structure-steps",
+      "anchor": "car-parrinello-md",
+      "title": {
+        "ja": "架空質量と速い電子モードの制約",
+        "en": "Fictitious mass and fast electronic modes"
+      },
+      "blocks": [
+        {
+          "paragraph": {
+            "ja": "BO面の近くで拘束に接する電子変位δCを取り、正の電子曲率κ_eで線形化します。本文の有限次元Lagrangianの規約では、架空質量μと電子周波数は次の関係です。",
+            "en": "Near a BO minimum, linearize a tangent electronic displacement δC with positive constrained curvature κ_e. In the stated finite-dimensional Lagrangian convention,"
+          }
+        },
+        {
+          "formula": "\\mu\\,\\delta\\ddot C+\\kappa_e\\delta C=0,\\qquad\\omega_e=\\sqrt{\\kappa_e/\\mu},\\qquad\\Omega_{\\rm ion}\\ll\\omega_e."
+        },
+        {
+          "paragraph": {
+            "ja": "小さいμはイオンとの時間尺度分離を助けますが、速い電子モードを解像する短い刻みを要します。例えばその調和モードへのleapfrogはhω_e<2が安定条件、hω_e≪1が精度の目安です。曲率・ギャップが閉じる場合や電子初期励起が大きい場合、有限μの軌道をBO面上の運動と同一視できません。",
+            "en": "Smaller μ helps ionic/electronic scale separation but requires shorter steps. For this harmonic mode, leapfrog needs hω_e<2 for stability and hω_e≪1 for accuracy. Closing curvature/gaps or large initial electronic excitation prevent identification of finite-μ motion with BO dynamics."
+          }
+        }
+      ],
+      "references": []
+    },
+    {
+      "id": "generalized-langevin",
+      "methods": [
+        "generalized-langevin"
+      ],
+      "chapter": "thermostat-equations",
+      "anchor": "generalized-langevin",
+      "title": {
+        "ja": "浴の共分散と全系の正準不変性",
+        "en": "Bath covariance and full canonical invariance"
+      },
+      "blocks": [
+        {
+          "paragraph": {
+            "ja": "du=−Au dt+B dWだけの定常共分散条件と、Hamiltonianの力F(q)をpへ結合した全系の条件を分けます。1つの物理運動量pと補助変数sなら、十分な平衡設定は次のブロック対角共分散です。",
+            "en": "Distinguish stationarity of the bath du=−Au dt+B dW from invariance after coupling F(q) to p. For one physical momentum and auxiliaries s, a sufficient equilibrium choice is"
+          }
+        },
+        {
+          "formula": "C=\\begin{pmatrix}mk_BT_0&0\\\\0&C_{ss}\\end{pmatrix}\\succ0,\\quad AC+CA^T=BB^T,\\quad\\operatorname{Re}\\lambda(A)>0,\\qquad C^{-1}e_p=\\frac{e_p}{mk_BT_0}."
+        },
+        {
+          "paragraph": {
+            "ja": "最後の関係で、q̇=p/mとṗ=FのLiouville項が正準密度上で打ち消し合います。C_ppだけを合わせ、C_ps≠0を任意に許す条件では、この打消しは一般に得られません。力を凍結した浴部分は次のGaussian核で厳密に進められます。",
+            "en": "The last relation makes Hamiltonian position/force Liouville terms cancel in the canonical density. Matching C_pp while allowing arbitrary C_ps does not generally do so. The isolated bath has the exact Gaussian update"
+          }
+        },
+        {
+          "formula": "u^+=e^{-Ah}u+\\xi,\\qquad\\xi\\sim N\\!\\left(0,C-e^{-Ah}Ce^{-A^Th}\\right)."
+        },
+        {
+          "paragraph": {
+            "ja": "これは浴部分だけの厳密性で、力・座標との有限刻み分割や有限時間でのエルゴード性を保証しません。",
+            "en": "Bath exactness does not guarantee exact full-system splitting or finite-time ergodicity."
+          }
+        }
+      ],
+      "references": []
+    }
+  ]
+}

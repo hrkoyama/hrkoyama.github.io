@@ -4,6 +4,7 @@ import {readFileSync} from 'node:fs';
 import {createHash} from 'node:crypto';
 import {projectAllMethodsCatalog,projectAllMethodsMethod} from './fixtures/atlas-all-method-equations-projection.mjs';
 import {projectKrylovHlldCatalog} from './fixtures/atlas-krylov-hlld-projection.mjs';
+import {stripExplanationMarkdown} from './fixtures/atlas-method-explanations-projection.mjs';
 const root=new URL('../',import.meta.url),read=p=>JSON.parse(readFileSync(new URL(p,root),'utf8'));
 const fixture=read('scripts/fixtures/atlas-all-method-equations-2026-12-05.json');
 const sha=x=>createHash('sha256').update(x).digest('hex'),hash=x=>sha(JSON.stringify(x)),bytesHash=x=>sha(JSON.stringify(x,null,2)+'\n');
@@ -53,7 +54,7 @@ test('all generated canonical method routes reach visible equations and every ne
   const section=body.slice(0,next?.index??body.length);assert.ok(section.includes('katex-mathml'),`${lang}/${id}: visible defining math at destination`);
  }
  for(const id of fixture.added_chapters)for(const lang of ['ja','en']){
-  const c=source.chapters.find(c=>c.id===id),md=readFileSync(new URL(`numerical-methods-atlas/${lang}/read/${id}/index.md`,root),'utf8');
+  const c=source.chapters.find(c=>c.id===id),md=stripExplanationMarkdown(readFileSync(new URL(`numerical-methods-atlas/${lang}/read/${id}/index.md`,root),'utf8'),id,lang);
   const blocks=[...md.matchAll(/^\$\$\n([\s\S]*?)\n\$\$$/gm)].map(m=>m[1]);
   assert.deepEqual(blocks,formulas(c.html[lang]).map(id=>source.formulas[id]),`${lang}/${id}: exact complete Markdown equations`);
  }

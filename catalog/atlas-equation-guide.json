@@ -10,10 +10,6 @@
     "en": "Browse existing explanations and added chapters together. Choose a method to jump to its defining equations or update formulas, or a chapter title to read the whole chapter."
   },
   "label_overrides": {
-    "lu-partial-pivoting": {
-      "ja": "部分ピボットLU",
-      "en": "Partial-pivot LU"
-    },
     "eigensolvers": {
       "ja": "Arnoldi・Lanczos",
       "en": "Arnoldi and Lanczos"
@@ -25,14 +21,6 @@
     "minres": {
       "ja": "MINRES",
       "en": "MINRES"
-    },
-    "pseudopotentials": {
-      "ja": "擬ポテンシャル",
-      "en": "Pseudopotentials"
-    },
-    "coupled-cluster": {
-      "ja": "結合クラスター（CC）",
-      "en": "Coupled cluster (CC)"
     },
     "car-parrinello-md": {
       "ja": "Car–Parrinello法（CPMD）",

@@ -187,6 +187,9 @@ def equation_guide_markdown(record):
 
 
 def build(root=ROOT):
+    # All chapter owners have run; publish editorial mathematics before indexing.
+    from atlas_method_explanations import build as build_explanations
+    build_explanations(root)
     atlas = root / 'numerical-methods-atlas'
     source_path = root / 'catalog/atlas-reading-index.json'
     catalog = json.loads(source_path.read_text())

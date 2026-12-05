@@ -31,6 +31,7 @@ WORKFLOW_JOBS = {WORKFLOW_PATH: "public-supplements",
     ".github/workflows/rkdg-agent-kit-linux.yml": "downloaded-kit"}
 DOC_CATALOGS = frozenset("catalog/" + name for name in (
     "atlas-equation-guide.json",
+    "atlas-method-explanations.json",
     "atlas-detailed-reading.json", "atlas-reading-index.json", "atlas-methods.json",
     "atlas-home.json", "atlas-purpose.json", "atlas-sharing.json", "atlas-goals.json",
     "atlas-test-problems.json", "atlas-equations.json", "atlas-identities.json",
@@ -42,6 +43,10 @@ DOC_CATALOGS = frozenset("catalog/" + name for name in (
 # the public verifier/template/registry/packagers are deliberately not exempt.
 SITE_TOOLS = frozenset("scripts/" + name for name in (
     "build-atlas-reading-index.py", "atlas-equation-guide.test.mjs",
+    "atlas_method_explanations.py", "atlas-method-explanations.test.mjs",
+    "test_atlas_method_explanations.py",
+    "fixtures/atlas-method-explanations-projection.mjs",
+    "fixtures/atlas-method-explanations-2026-12-05.json",
     "atlas-bratu-multinverse.test.mjs", "atlas-operator-splitting.test.mjs",
     "atlas-periodic.test.mjs", "atlas-resources.test.mjs",
     "fixtures/legacy_overlay_presentation.py",
