@@ -1,5 +1,5 @@
 import {homeLandingCopy,homeCollectionInventory} from './atlas-home-data.js?v=e258bb8fd08d';
-import {homeSearchPage,wireHomeSearch} from './home-search.js?v=c84e772a2870';
+import {homeSearchPage,wireHomeSearch} from './home-search.js?v=2d1e282a6170';
 import {t,currentLanguage} from './i18n.js';
 import {homeAreas,homeCopy,homePaths,homeReadingLanguages} from './home-overview-data.js?v=677dbf33dd43';
 const esc=value=>String(value).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));

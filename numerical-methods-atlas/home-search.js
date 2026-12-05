@@ -1,6 +1,6 @@
 // Generated from frontend/search/home-search.js by scripts/search_assets.py. Edit the source template.
 import {atlasSearch} from '../search/engine.mjs?v=2b5c56b0f8e4';
-import {loadPartitionedSearch} from '../search/partitioned-index.mjs?v=89cd045c859d';
+import {loadPartitionedSearch} from '../search/partitioned-index.mjs?v=b8d41264558e';
 import {currentLanguage} from './i18n.js';
 import {readingURL} from './reading-urls.js';
 import {appendMethodCard,tokenIncludes} from '../search/method-search.mjs?v=4e232938761d';

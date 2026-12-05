@@ -6,13 +6,13 @@
       "source": "frontend/search/home-search.js",
       "output": "numerical-methods-atlas/home-search.js",
       "source_sha256": "2b5eb34c8605eaef657309db49bf92f7ec17341d340c92b3f36be3beda037450",
-      "sha256": "c84e772a2870e827cfbe24deae9eac651474442436224a6d1baf9e146343769c",
+      "sha256": "2d1e282a617024b141ffb3ed48e63a3462c9ae506cbfcfd7776f52a8571d7e80",
       "dependencies": {
         "search/atlas-query-index.json": "e7318f8d7ede1d89fea87716d1e9c85f5e4489c704afdac99b57fce23d7f5cff",
         "search/engine.mjs": "2b5c56b0f8e4e9e07ce8885d0c88f0d8c91b62418447828de29213fe216104cc",
         "search/method-search.mjs": "4e232938761de6d7845a176aa773846480bb3dd51f9552e77d963d339fbc1374",
         "search/navigation.mjs": "cbd24e09fe0584a5e25143938746ebc2e3ffd5e276fdceb6fb9d324b64dad74b",
-        "search/partitioned-index.mjs": "89cd045c859d0a6f19f04ff6160da642a73df4fa5934f5231f85f7094e13e080"
+        "search/partitioned-index.mjs": "b8d41264558e8549e27a5ffc068c80c43936bbb84ca93ba8b7398824051cce8c"
       }
     },
     {
@@ -57,34 +57,34 @@
     {
       "source": "frontend/search/partition-routing.mjs",
       "output": "search/partition-routing.mjs",
-      "source_sha256": "9ee0ea2a71428a05cb7e760e22b0a4d783eb9bb42904bc75dc42c4edc898cd7e",
-      "sha256": "cf01b8871e7a10e6b7ec446eec79167b74bfcfa330fbce3ae25bd54d14ce6c46",
+      "source_sha256": "32ab5b5ed93ea1b236fe6bafac9430fca0026db232c6c9508e50a716be32e1da",
+      "sha256": "8ac51571004034efa9fd1202a3426f70997100559e19671e0d8f44b7cd6930ce",
       "dependencies": {}
     },
     {
       "source": "frontend/search/partitioned-index.mjs",
       "output": "search/partitioned-index.mjs",
-      "source_sha256": "4d32bc424332546b983bf6b94b0c80eb91d996856450c761315eded2a80b32ce",
-      "sha256": "89cd045c859d0a6f19f04ff6160da642a73df4fa5934f5231f85f7094e13e080",
+      "source_sha256": "dae1b5acb701cc90fb4283c7ecfc237a26e83355afbbbb6397cd56af13cff1d2",
+      "sha256": "b8d41264558e8549e27a5ffc068c80c43936bbb84ca93ba8b7398824051cce8c",
       "dependencies": {
-        "scripts/build-query-shards.mjs": "ba942a1467f42609c85e4935e45a3247ad016c727e96f3fe3f9e4541ddcb3d5e",
+        "scripts/build-query-shards.mjs": "7219161a2a2ef2c226bd0717716ddc1ade1eabac68528b42c636ddda32052269",
         "scripts/partitioned_search.py": "db023fa22b8d56b6bd21ee15bebfd29f6266147d3e4221307293e0acbe305e3a",
         "search/compact-index.mjs": "5ac38c56172d0431611e0bd9fd4c3cc40fb8680a2568f716561713b5d6f22931",
         "search/engine.mjs": "2b5c56b0f8e4e9e07ce8885d0c88f0d8c91b62418447828de29213fe216104cc",
-        "search/partition-routing.mjs": "cf01b8871e7a10e6b7ec446eec79167b74bfcfa330fbce3ae25bd54d14ce6c46"
+        "search/partition-routing.mjs": "8ac51571004034efa9fd1202a3426f70997100559e19671e0d8f44b7cd6930ce"
       }
     },
     {
       "source": "frontend/search/search.js",
       "output": "search/search.js",
       "source_sha256": "43c6a9d40aa5dee8b9aba0aa39d6360ff7be0cc44adc90530b26136928376c62",
-      "sha256": "4ac7165bf115fd16e4b5fbdc6ce28802fd85e895e39e58569080992b4ef275a9",
+      "sha256": "d617c0969d1b282ac66e59f0168fa9fdb9d0dcca2530ee567e5834e28ca0e17a",
       "dependencies": {
         "search/compact-index.mjs": "5ac38c56172d0431611e0bd9fd4c3cc40fb8680a2568f716561713b5d6f22931",
         "search/engine.mjs": "2b5c56b0f8e4e9e07ce8885d0c88f0d8c91b62418447828de29213fe216104cc",
         "search/method-search.mjs": "4e232938761de6d7845a176aa773846480bb3dd51f9552e77d963d339fbc1374",
         "search/navigation.mjs": "cbd24e09fe0584a5e25143938746ebc2e3ffd5e276fdceb6fb9d324b64dad74b",
-        "search/partitioned-index.mjs": "89cd045c859d0a6f19f04ff6160da642a73df4fa5934f5231f85f7094e13e080"
+        "search/partitioned-index.mjs": "b8d41264558e8549e27a5ffc068c80c43936bbb84ca93ba8b7398824051cce8c"
       }
     }
   ],

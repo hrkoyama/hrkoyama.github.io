@@ -1,9 +1,9 @@
 // Generated from frontend/search/partitioned-index.mjs by scripts/search_assets.py. Edit the source template.
 import {unpackSearchIndex} from './compact-index.mjs?v=5ac38c56172d';
 import {atlasDocuments,atlasSearch,makeSearch,queryTerms,normalize,safePath} from './engine.mjs?v=2b5c56b0f8e4';
-import {gramBucket,DIRECTORY_BUCKETS} from './partition-routing.mjs?v=cf01b8871e7a';
+import {gramBucket,DIRECTORY_BUCKETS,unicodeQueryTerms} from './partition-routing.mjs?v=8ac515710040';
 
-const revision='ba942a1467f4-db023fa22b8d';
+const revision='7219161a2a2e-db023fa22b8d';
 const loads=new Map(),hashPattern=/^[a-f0-9]{64}$/;
 function once(key,load){if(!loads.has(key))loads.set(key,Promise.resolve().then(load).catch(error=>{loads.delete(key);throw error;}));return loads.get(key);}
 function routeURL(source){
@@ -24,7 +24,7 @@ async function hashed(hash){
  });
 }
 
-/** ASCII terms use exact word-boundary matches and capped occurrence counts.
+/** ASCII and registered Unicode identity terms use exact occurrence counts.
  * Other queries use every original Unicode word. Both paths call the unchanged
  * ranking rules; no partial result is shown while required files are loading.
  */
@@ -45,27 +45,30 @@ export function loadPartitionedSearch(source){
   if(sourceVersion&&(!/^[a-f0-9]{12}$/.test(sourceVersion)||!header?.source_sha256?.startsWith(sourceVersion)))throw Error('Search source version mismatch');
   const documents=(data.kind==='atlas'?atlasDocuments(data):data.documents)?.filter(doc=>doc&&typeof doc.text==='string'&&safePath(doc.url));
   if(!documents||documents.length>2000||header?.version!==1||header.records!==documents.length||!hashPattern.test(header.source_sha256)||!Number.isInteger(header.word_count)||header.word_count<0||header.word_count>500000||!hashPattern.test(header.fallback)||!Array.isArray(header.directories)||header.directories.length!==DIRECTORY_BUCKETS||header.directories.some(hash=>!hashPattern.test(hash)))throw Error('Invalid partitioned search index');
-  const maps=new Map(),prepared=new Map();
-  async function directory(bucket){
-   if(!maps.has(bucket))maps.set(bucket,(async()=>{
-    const value=await hashed(header.directories[bucket]);
-    if(value.format!=='search-ascii-statistics-v1'||value.bucket!==bucket||!Array.isArray(value.terms)||value.terms.length>500000)throw Error('Invalid ASCII search statistics');
+  if(header.unicode_directories!==undefined&&(!Array.isArray(header.unicode_directories)||header.unicode_directories.length!==DIRECTORY_BUCKETS||header.unicode_directories.some(hash=>!hashPattern.test(hash))))throw Error('Invalid Unicode search directories');
+  const maps=new Map(),prepared=new Map();let unicodeTerms;
+  async function directory(bucket,unicode=false){
+   const key=(unicode?'u':'a')+bucket;
+   if(!maps.has(key))maps.set(key,(async()=>{
+    const value=await hashed((unicode?header.unicode_directories:header.directories)[bucket]);
+    if(value.format!==(unicode?'search-unicode-statistics-v1':'search-ascii-statistics-v1')||value.bucket!==bucket||!Array.isArray(value.terms)||value.terms.length>500000)throw Error('Invalid search statistics');
     const map=new Map();let previous=null;
     for(const row of value.terms){
-     if(!Array.isArray(row)||row.length!==2||typeof row[0]!=='string'||!/^[a-z0-9]{1,200}$/.test(row[0])||gramBucket(row[0])!==bucket||(previous!==null&&row[0]<=previous)||!Array.isArray(row[1])||row[1].length>documents.length)throw Error('Invalid ASCII search term');
+     if(!Array.isArray(row)||row.length!==2||typeof row[0]!=='string'||(unicode?(!row[0]||row[0]!==normalize(row[0])||/\s/.test(row[0])||/^[a-z0-9]+$/.test(row[0])):!/^[a-z0-9]{1,200}$/.test(row[0]))||gramBucket(row[0])!==bucket||(previous!==null&&row[0]<=previous)||!Array.isArray(row[1])||row[1].length>documents.length)throw Error('Invalid search term');
      previous=row[0];let old=-1;
-     for(const item of row[1]){if(!Array.isArray(item)||item.length!==3||!Number.isInteger(item[0])||item[0]<=old||item[0]>=documents.length||!Number.isInteger(item[1])||item[1]<1||item[1]>255||![0,1].includes(item[2]))throw Error('Invalid ASCII search posting');old=item[0];}
+     for(const item of row[1]){if(!Array.isArray(item)||item.length!==3||!Number.isInteger(item[0])||item[0]<=old||item[0]>=documents.length||!Number.isInteger(item[1])||item[1]<1||item[1]>255||(unicode?item[2]!==1:![0,1].includes(item[2])))throw Error('Invalid search posting');old=item[0];}
      map.set(row[0],row[1]);
     }
     return map;
-   })().catch(error=>{maps.delete(bucket);throw error;}));
-   return maps.get(bucket);
+   })().catch(error=>{maps.delete(key);throw error;}));
+   return maps.get(key);
   }
   async function prepare(query){
    const terms=queryTerms(query);
-   if(terms.every(term=>/^[a-z0-9]+$/.test(term))){
+   if(header.unicode_directories&&terms.some(term=>!/^[a-z0-9]+$/.test(term)))unicodeTerms??=unicodeQueryTerms(documents,queryTerms);
+   if(terms.every(term=>/^[a-z0-9]+$/.test(term)||unicodeTerms?.has(term))){
     const stats=documents.map(()=>({matches:new Set(),counts:new Map()}));
-    await Promise.all(terms.map(async term=>{for(const [id,count,match]of (await directory(gramBucket(term))).get(term)||[]){stats[id].counts.set(term,count);if(match)stats[id].matches.add(term);}}));
+    await Promise.all(terms.map(async term=>{for(const [id,count,match]of (await directory(gramBucket(term),!/^[a-z0-9]+$/.test(term))).get(term)||[]){stats[id].counts.set(term,count);if(match)stats[id].matches.add(term);}}));
     return makeSearch(documents,stats);
    }
    const value=unpackSearchIndex(await hashed(header.fallback));
