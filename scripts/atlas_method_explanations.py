@@ -85,7 +85,9 @@ def html_note(note, language, rendered):
         if 'paragraph' in block:
             parts.append('<p>'+escape(block['paragraph'][language])+'</p>')
         else:
-            parts.append('<div class="math-block">'+next(formulas)+'</div>')
+            # Exported fragments also appear in legacy chapters without the
+            # atlas stylesheet. Keep long equations scrollable in every host.
+            parts.append('<div class="math-block" style="max-width:100%;overflow-x:auto">'+next(formulas)+'</div>')
     for ref in note['references']:
         label = '確認した一次資料：' if language == 'ja' else 'Primary source checked: '
         parts.append('<p class="explanation-source">'+label+'<a href="'+escape(ref['url'], quote=True)+'">'+escape(ref['title'])+'</a> '+escape(ref['scope'][language])+'</p>')
