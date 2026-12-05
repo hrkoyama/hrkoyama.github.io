@@ -6,14 +6,17 @@ import {createHash} from 'node:crypto';
 import {execFileSync} from 'node:child_process';
 import os from 'node:os';
 import {performanceQuery} from '../scripts/summarize-search-performance.mjs';
+import {methodQueryNames} from '../search/method-query-names.mjs';
+import {normalize} from '../search/engine.mjs';
+import {isSearchIndexPath,searchMetadataPath,slowSearchConditions,QUERY_NAMES_PATH} from '../scripts/search-index-assets.mjs';
 const profile=process.env.ATLAS_PERF_QUERY||'default';
 const {query,expectedFirst}=performanceQuery(profile);
 const scope=process.env.ATLAS_PERF_SCOPE||'atlas';
 if(!['atlas','all'].includes(scope))throw Error('Unknown search scope');
 const sourcePath=scope==='all'?'/search/query-index.json':'/search/atlas-query-index.json';
-const indexPath=sourcePath.replace('query-index','route-index');
-const isIndex=path=>path===indexPath||/^\/search\/terms\/[a-f0-9]{64}\.json$/.test(path);
-const conditions={download_bits_per_second:1_600_000,upload_bits_per_second:750_000,latency_ms:150,cpu_slowdown_multiplier:4,viewport:{width:390,height:844},cache:'fresh context, HTTP cache disabled, service workers blocked',scope:'All page requests shaped before navigation. Synthetic Chromium on a shared Linux runner; not a physical smartphone.'};
+const registered=new Set(methodQueryNames.map(name=>normalize(name))).has(normalize(query));
+const indexPath=searchMetadataPath(scope,registered),isIndex=isSearchIndexPath;
+const conditions=slowSearchConditions;
 const expectedHash=createHash('sha256').update(readFileSync(new URL('..'+indexPath,import.meta.url))).digest('hex');
 const sourceHash=createHash('sha256').update(readFileSync(new URL('..'+sourcePath,import.meta.url))).digest('hex');
 
@@ -62,7 +65,7 @@ test(`cold navigation and first actionable ${scope} search result`,async({page,b
  const metric=await page.evaluate(()=>({end:performance.now(),state:window.__atlasSearchPerformance,navigation:performance.getEntriesByType('navigation')[0].toJSON(),resources:performance.getEntriesByType('resource').map(x=>x.toJSON())}));
  const indexResponse=await indexPromise,body=await indexResponse.body();
  const actualHash=createHash('sha256').update(body).digest('hex');expect(actualHash).toBe(expectedHash);
- expect(JSON.parse(body).partitioned_search.source_sha256).toBe(sourceHash);
+ const header=JSON.parse(body);expect(header.partitioned_search?.source_sha256||header.source_sha256).toBe(sourceHash);
  const transfer=metric.resources.find(r=>new URL(r.name).pathname===indexPath);
  expect(transfer.encodedBodySize).toBeGreaterThan(0);expect(transfer.decodedBodySize).toBe(body.length);
  const indexRequest=[...requestNames].find(([,u])=>new URL(u).pathname===indexPath);
@@ -79,7 +82,9 @@ test(`cold navigation and first actionable ${scope} search result`,async({page,b
   assets.push({path,sha256:hash,encoded_bytes:resource.encodedBodySize,decoded_bytes:raw.length,network_rule_applied:applied.get(request[0])});
  }
  expect(assets.length).toBeGreaterThan(1);
+ expect(assets.some(asset=>asset.path===QUERY_NAMES_PATH)).toBe(true);
  expect(requestURLs.some(url=>new URL(url).pathname===sourcePath)).toBe(false);
+ expect(requestURLs.some(url=>new URL(url).pathname===searchMetadataPath(scope,!registered))).toBe(false);
  expect(errors).toEqual([]);expect(resourcesFailed).toEqual([]);
  expect(requestURLs.some(u=>[...new URL(u).searchParams.values()].some(value=>value.includes(query)))).toBe(false);
  expect(metric.state.input).not.toBeNull();expect(metric.state.submit).not.toBeNull();
@@ -100,7 +105,7 @@ test(`cold navigation and first actionable ${scope} search result`,async({page,b
  expect(requestURLs.some(u=>[...new URL(u).searchParams.values()].some(value=>value.includes(query)))).toBe(false);
  const source=execFileSync('git',['rev-parse','HEAD'],{encoding:'utf8'}).trim();
  const row={passed:true,source_commit:source,tested_tree:process.env.ATLAS_PERF_TREE||execFileSync('git',['write-tree'],{encoding:'utf8'}).trim(),target:process.env.ATLAS_PERF_TARGET||'candidate',search_scope:scope,query_profile:profile,language,entry,repetition:info.repeatEachIndex,query,conditions,
-  measurements:{navigation_to_search_ready_ms:ready,input_to_actionable_result_ms:metric.end-metric.state.input,submit_to_actionable_result_ms:metric.end-metric.state.submit,navigation_to_actionable_result_ms:metric.end,index_transfer_ms:Math.max(...transfers.map(r=>r.responseEnd))-transfer.startTime,index_encoded_bytes:assets.reduce((n,a)=>n+a.encoded_bytes,0),index_decoded_bytes:assets.reduce((n,a)=>n+a.decoded_bytes,0),index_response_to_json_ready_ms:Math.max(0,jsonEnd-transfer.responseEnd),json_ready_to_actionable_result_ms:metric.end-jsonEnd,search_long_task_ms:metric.state.longTasks.filter(t=>t.start>=metric.state.input).reduce((n,t)=>n+t.duration,0),warm_input_to_actionable_result_ms:warm.end-warm.input,warm_submit_to_actionable_result_ms:warm.end-warm.submit,warm_index_requests:warmIndexRequests},
+  measurements:{navigation_to_search_ready_ms:ready,input_to_actionable_result_ms:metric.end-metric.state.input,submit_to_actionable_result_ms:metric.end-metric.state.submit,navigation_to_actionable_result_ms:metric.end,index_transfer_ms:Math.max(...transfers.map(r=>r.responseEnd))-Math.min(...transfers.map(r=>r.startTime)),index_encoded_bytes:assets.reduce((n,a)=>n+a.encoded_bytes,0),index_decoded_bytes:assets.reduce((n,a)=>n+a.decoded_bytes,0),index_response_to_json_ready_ms:Math.max(0,jsonEnd-transfer.responseEnd),json_ready_to_actionable_result_ms:metric.end-jsonEnd,search_long_task_ms:metric.state.longTasks.filter(t=>t.start>=metric.state.input).reduce((n,t)=>n+t.duration,0),warm_input_to_actionable_result_ms:warm.end-warm.input,warm_submit_to_actionable_result_ms:warm.end-warm.submit,warm_index_requests:warmIndexRequests},
   index_sha256:actualHash,source_index_sha256:sourceHash,index_assets:assets,index_content_encoding:indexResponse.headers()['content-encoding'],first_result:await first.getAttribute('href'),network_rule_ids:ruleIds,index_rule_applied:applied.get(indexRequest[0]),
   browser:browser.version(),host:{platform:os.platform(),arch:os.arch(),release:os.release(),cpus:os.cpus().length,cpu_model:os.cpus()[0]?.model,node:process.version,runner_image:process.env.ImageOS||'',runner_image_version:process.env.ImageVersion||''},
   diagnostics:metric,request_paths:requestURLs.map(u=>new URL(u).pathname),

@@ -13,7 +13,7 @@ sys.path.insert(0,'scripts')
 from search_assets import build_search_assets,OUTPUTS
 with tempfile.TemporaryDirectory(prefix='atlas-search-assets-') as temporary:
  root=Path(temporary)
- for name in ['frontend/search','scripts/build-query-shards.mjs','scripts/partitioned_search.py','search/goals-data.mjs','search/navigation.css','search/methods.css','search/search.css','search/index.html','search/atlas-query-index.json','search/query-index.json','numerical-methods-atlas/home-overview.js']:
+ for name in ['frontend/search','catalog/atlas-methods.json','scripts/build-query-shards.mjs','scripts/build-method-search.mjs','scripts/method-search-queries.mjs','scripts/partitioned_search.py','search/goals-data.mjs','search/navigation.css','search/methods.css','search/search.css','search/index.html','search/atlas-query-index.json','search/query-index.json','numerical-methods-atlas/home-overview.js']:
   src=Path(name);dst=root/name;dst.parent.mkdir(parents=True,exist_ok=True)
   if src.is_dir():shutil.copytree(src,dst)
   else:shutil.copyfile(src,dst)

@@ -105,7 +105,7 @@ test('global atlas search waits for a query and loads the same compact corpus as
   const requested=new URL(dom.fetches[0].url,'https://hrkoyama.github.io');
   assert.equal(requested.pathname,'/search/atlas-route-index.json');
   assert.equal(requested.searchParams.get('v'),version);
-  assert.match(requested.searchParams.get('parts'),/^[a-f0-9]{12}-[a-f0-9]{12}$/);
+  assert.match(requested.searchParams.get('parts'),/^[a-f0-9]{12}(?:-[a-f0-9]{12}){3}$/);
   assert.deepEqual([...requested.searchParams.keys()],['v','parts']);
   const deadline=Date.now()+5000;
   while(!descendants(dom.nodes('search-results')).some(x=>x.tag==='a')&&Date.now()<deadline)await new Promise(resolve=>setTimeout(resolve,10));

@@ -45,7 +45,7 @@ function fixture() {
   cpSync(join(root,'frontend/search'),join(directory,'frontend/search'),{recursive:true});
   write(directory, 'package.json', {type:'module'});
   write(directory, 'llms.txt', '');
-  for (const file of ['scripts/build-query-shards.mjs','scripts/partitioned_search.py','numerical-methods-atlas/home-search.js','numerical-methods-atlas/i18n.js','numerical-methods-atlas/reading-urls.js','search/compact-index.mjs','search/engine.mjs','search/search.js','search/partitioned-index.mjs','search/partition-routing.mjs','search/method-search.mjs','search/methods.css','search/goals-data.mjs','search/navigation.mjs','search/navigation.css']) {
+  for (const file of ['scripts/build-query-shards.mjs','scripts/build-method-search.mjs','scripts/method-search-queries.mjs','scripts/partitioned_search.py','numerical-methods-atlas/home-search.js','numerical-methods-atlas/i18n.js','numerical-methods-atlas/reading-urls.js','search/compact-index.mjs','search/engine.mjs','search/search.js','search/partitioned-index.mjs','search/partition-routing.mjs','search/method-search.mjs','search/methods.css','search/goals-data.mjs','search/navigation.mjs','search/navigation.css']) {
     const target = join(directory,file); mkdirSync(join(target,'..'),{recursive:true}); copyFileSync(join(root,file),target);
   }
   write(directory, 'numerical-methods-atlas/home-overview.js', "import {} from './home-search.js';\n");

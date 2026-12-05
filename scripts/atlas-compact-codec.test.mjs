@@ -19,6 +19,7 @@ for(const name of ['compact-index.mjs','engine.mjs','method-search.mjs','navigat
 copyFileSync(new URL('frontend/search/home-search.js',root),join(client,'numerical-methods-atlas/home-search.js'));
 for(const name of ['i18n.js','reading-urls.js'])copyFileSync(new URL('numerical-methods-atlas/'+name,root),join(client,'numerical-methods-atlas',name));
 copyFileSync(new URL('search/goals-data.mjs',root),join(client,'search/goals-data.mjs'));
+copyFileSync(new URL('search/method-query-names.mjs',root),join(client,'search/method-query-names.mjs'));
 const {atlasSearch}=await import(pathToFileURL(join(client,'search/engine.mjs')));
 const {searchChapters}=await import(pathToFileURL(join(client,'numerical-methods-atlas/home-search.js')));
 function pack(index,inverted=false){

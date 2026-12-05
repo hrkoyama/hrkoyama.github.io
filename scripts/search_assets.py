@@ -21,6 +21,27 @@ def digest(path):
     return hashlib.sha256(path.read_bytes()).hexdigest()
 
 
+def build_method_query_names(root):
+    """A small data module lets unknown queries retain the original request path."""
+    source = root/'catalog/atlas-methods.json'
+    methods = json.loads(source.read_text())['methods']
+    if not isinstance(methods, list) or not 1 <= len(methods) <= 2000:
+        raise ValueError('Invalid method inventory')
+    names = set()
+    for method in methods:
+        values = [method['id'], method['name']['ja'], method['name']['en'], *method['aliases']]
+        if any(not isinstance(value, str) or not value.strip() or len(value) > 200 for value in values):
+            raise ValueError('Invalid registered search identity')
+        names.update(values)
+    target = root/'search/method-query-names.mjs'
+    target.parent.mkdir(parents=True, exist_ok=True)
+    target.write_text('// Generated from catalog/atlas-methods.json by scripts/search_assets.py. Data only.\n'
+                      'export const methodQueryNames=Object.freeze('
+                      + json.dumps(sorted(names), ensure_ascii=False, separators=(',', ':')) + ');\n')
+    return {'source': 'catalog/atlas-methods.json', 'output': 'search/method-query-names.mjs',
+            'source_sha256': digest(source), 'sha256': digest(target)}
+
+
 def render_templates(root, templates, generator='scripts/search_assets.py'):
     root = Path(root)
     rows, visiting, built = [], set(), {}
@@ -62,6 +83,7 @@ def render_templates(root, templates, generator='scripts/search_assets.py'):
 
 def build_search_assets(root, page=True):
     root = Path(root)
+    identities = build_method_query_names(root)
     rows, built = render_templates(root, {output:'frontend/search/'+name for output,name in OUTPUTS.items()})
     # These parents own their UI logic. Only the declared import cache version
     # and HTML data attributes are configuration outputs of this renderer.
@@ -91,6 +113,7 @@ def build_search_assets(root, page=True):
             raise ValueError('Expected one search-page index configuration')
         target.write_text(text)
     manifest = {'schema_version': 1, 'generator': 'scripts/search_assets.py',
+                'data_modules': [identities],
                 'modules': sorted(rows, key=lambda row: row['output']),
                 'configuration_consumers': ['numerical-methods-atlas/home-overview.js', 'search/index.html']}
     (root/'search/asset-manifest.json').write_text(json.dumps(manifest,ensure_ascii=False,indent=2)+'\n')

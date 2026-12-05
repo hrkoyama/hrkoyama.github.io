@@ -4,7 +4,8 @@ import datetime,gzip,hashlib,json,pathlib,time,urllib.request
 ROOT=pathlib.Path(__file__).resolve().parents[1]
 FILES=['numerical-methods-atlas/index.html','search/index.html','search/atlas-query-index.json','search/search.js','numerical-methods-atlas/home-search.js','numerical-methods-atlas/code-and-data/examples/index.html']
 FILES+=['search/query-index.json','search/atlas-route-index.json','search/route-index.json',
-        'search/engine.mjs','search/partitioned-index.mjs','search/partition-routing.mjs']
+        'search/engine.mjs','search/partitioned-index.mjs','search/partition-routing.mjs',
+        'search/method-query-names.mjs','search/atlas-method-routes.json','search/method-routes.json']
 def main():
     expected={p:hashlib.sha256((ROOT/p).read_bytes()).hexdigest() for p in FILES}
     deadline=time.monotonic()+360;attempts=0;last=[]

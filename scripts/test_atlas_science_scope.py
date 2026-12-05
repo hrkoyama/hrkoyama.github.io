@@ -131,6 +131,15 @@ class ScienceSelectionTests(unittest.TestCase):
 
     def test_selective_search_assets_remain_separate_from_numerical_execution(self):
         paths=['scripts/build-query-shards.mjs','scripts/partitioned_search.py',
+               'scripts/build-method-search.mjs','scripts/method-search-queries.mjs',
+               'scripts/method-query-search.test.mjs','scripts/method-search-audit.mjs',
+               'scripts/method-search-audit.test.mjs','scripts/plan-method-search-audit.mjs',
+               'scripts/summarize-method-search.mjs','scripts/wait-method-search.py',
+               'scripts/search-index-assets.mjs','performance/method-identities.spec.mjs',
+               'playwright.method-search-performance.config.mjs',
+               'scripts/fixtures/method-query-preservation.mjs',
+               'scripts/fixtures/method-query-extension-2026-12-06.json',
+               'search/method-query-names.mjs','search/atlas-method-routes.json','search/method-routes.json',
                'scripts/search-assets.test.mjs','scripts/atlas-compact-codec.test.mjs',
                'scripts/atlas-search-inventory.test.mjs',
                'scripts/atlas-priority1.test.mjs',

@@ -6,10 +6,11 @@ import {performancePlan,performanceQuery,summarizePerformance} from './summarize
 import {projectMethodLatencySource,methodLatencyExtension} from './fixtures/search-method-latency-preservation.mjs';
 import {projectReviewedSearchPerformance,searchPerformanceExtension} from './fixtures/search-performance-projection.mjs';
 import {projectPartitionedSearchSource,partitionedSearchExtension} from './fixtures/search-partition-preservation.mjs';
+import {projectMethodQuerySource,methodQueryExtension} from './fixtures/method-query-preservation.mjs';
 const metrics={navigation_to_search_ready_ms:100,input_to_actionable_result_ms:15000,submit_to_actionable_result_ms:14900,navigation_to_actionable_result_ms:15100,index_transfer_ms:10000,index_encoded_bytes:2000000,index_decoded_bytes:6000000,index_response_to_json_ready_ms:200,json_ready_to_actionable_result_ms:4500,search_long_task_ms:4000,warm_input_to_actionable_result_ms:200,warm_submit_to_actionable_result_ms:150,warm_index_requests:0};
 function fixture(scope,profile='default'){
  const plan=performancePlan(scope,profile),rows=plan.groups.flatMap(({language,entry})=>[0,1,2].map(repetition=>({passed:true,source_commit:'a'.repeat(40),tested_tree:'b'.repeat(40),index_sha256:'c'.repeat(64),target:'candidate',search_scope:scope,query_profile:profile,language,entry,repetition,conditions:{download_bits_per_second:1600000},measurements:{...metrics,input_to_actionable_result_ms:15000+repetition}})));
- for(const row of rows){row.source_index_sha256='d'.repeat(64);row.index_assets=[{path:scope==='atlas'?'/search/atlas-route-index.json':'/search/route-index.json',sha256:'c'.repeat(64),encoded_bytes:1900000,decoded_bytes:5900000},{path:'/search/terms/'+'e'.repeat(64)+'.json',sha256:'e'.repeat(64),encoded_bytes:100000,decoded_bytes:100000}];}
+ for(const row of rows){row.source_index_sha256='d'.repeat(64);row.index_assets=[{path:scope==='atlas'?'/search/atlas-route-index.json':'/search/route-index.json',sha256:'c'.repeat(64),encoded_bytes:1870000,decoded_bytes:5870000},{path:'/search/method-query-names.mjs',sha256:'f'.repeat(64),encoded_bytes:30000,decoded_bytes:30000},{path:'/search/terms/'+'e'.repeat(64)+'.json',sha256:'e'.repeat(64),encoded_bytes:100000,decoded_bytes:100000}];}
  return {rows,runner:{stats:{expected:plan.expectedSamples,unexpected:0,flaky:0,skipped:0}}};
 }
 test('the original twelve Atlas cases remain, and whole-site search has six separate cases',()=>{
@@ -90,5 +91,15 @@ test('individual-query measurements retain the complete previous harness sources
   assert.equal(projectMethodLatencySource(path,current),record.before);
   assert.equal(projectMethodLatencySource(path,record.before),record.before);
   assert.throws(()=>projectMethodLatencySource(path,current+'\n// unrelated revision\n'));
+ }
+});
+test('all-identity measurement changes preserve the full preceding harness and reject extra edits',()=>{
+ const sha=value=>createHash('sha256').update(value).digest('hex');
+ for(const [path,record]of Object.entries(methodQueryExtension.files)){
+  assert.equal(sha(record.before),record.before_sha256);
+  const current=readFileSync(new URL('../'+path,import.meta.url),'utf8');
+  assert.equal(projectMethodQuerySource(path,current),record.before);
+  assert.equal(projectMethodQuerySource(path,record.before),record.before);
+  assert.throws(()=>projectMethodQuerySource(path,current+'\n// unreviewed change\n'));
  }
 });

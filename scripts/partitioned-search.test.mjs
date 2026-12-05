@@ -72,7 +72,7 @@ for(const kind of ['atlas','site'])test(`${kind}: every word remains searchable;
  assert.deepEqual(restored.map(words=>words.sort().join(' ')),documents.map(doc=>searchVocabulary(doc.search_text||doc.text)));
  restored.forEach((words,id)=>{for(const run of new Set(words.join(' ').match(/[a-z0-9]+/g)||[]))if(run.length<=200)assert.equal(directories[gramBucket(run)].get(run)?.find(item=>item[0]===id)?.[2],1,'missing full ASCII word '+run);});
  const originalFetch=globalThis.fetch,requests=[];
- globalThis.fetch=async value=>{const url=new URL(value,'https://hrkoyama.github.io');assert.equal(url.origin,'https://hrkoyama.github.io');assert.ok(/^\/search\/(?:atlas-)?route-index\.json$|^\/search\/terms\/[a-f0-9]{64}\.json$/.test(url.pathname));requests.push(url);return new Response(bytes(url.pathname.slice(1)),{status:200});};
+ globalThis.fetch=async value=>{const url=new URL(value,'https://hrkoyama.github.io');assert.equal(url.origin,'https://hrkoyama.github.io');assert.ok(/^\/search\/(?:atlas-)?(?:route-index|method-routes)\.json$|^\/search\/terms\/[a-f0-9]{64}\.json$/.test(url.pathname));requests.push(url);return new Response(bytes(url.pathname.slice(1)),{status:200});};
  try{
   const baseline=kind==='atlas'?legacy.atlasSearch(original):legacy.makeSearch(documents),scope=kind==='atlas'?'atlas':'all';
   const fast=await loadPartitionedSearch('/search/'+name+'?v='+header.source_sha256.slice(0,12));
@@ -85,8 +85,9 @@ for(const kind of ['atlas','site'])test(`${kind}: every word remains searchable;
    const start=requests.length;
    assert.deepEqual(signature(await fast(query,'ja',scope)),signature(baseline(query,'ja',scope)));
    assert.ok(requests.slice(start).every(url=>url.pathname!=='/'+termsPath(header.fallback)),'method names must not load the full vocabulary');
-   const selected=header[(query==='共役勾配法'?'unicode_':'')+'directories'][gramBucket(query.toLowerCase())];
-   const required=gzipSync(bytes('search/'+route),{level:9}).length+gzipSync(bytes(termsPath(selected)),{level:9}).length;
+   const methodRoute='search/'+(kind==='atlas'?'atlas-':'')+'method-routes.json',methodIndex=json(methodRoute),selected=new Map(methodIndex.queries).get(query.toLowerCase());
+   assert.ok(selected);
+   const required=gzipSync(bytes(methodRoute),{level:9}).length+gzipSync(bytes(termsPath(selected)),{level:9}).length+gzipSync(bytes('search/method-query-names.mjs'),{level:9}).length;
    assert.ok(required<gzipSync(bytes('search/'+name),{level:9}).length*0.60,'complete method result metadata and counts must reduce cold bytes');
   }
   const bodyOnly=[...new Set(bodies.flatMap(body=>body.split(' ')))].find(term=>term.length>=4&&term.length<80&&!/^[a-z0-9]+$/.test(term)&&!knownUnicode.has(term));
@@ -118,6 +119,7 @@ test('older routing metadata without Unicode statistics still uses the complete 
  const oldFetch=globalThis.fetch;
  globalThis.fetch=async value=>{
   const path=new URL(value,'https://hrkoyama.github.io').pathname;
+  if(path==='/search/atlas-method-routes.json')return new Response('older deployment',{status:404});
   return path==='/search/atlas-route-index.json'?Response.json(metadata):new Response(bytes(path.slice(1)),{status:200});
  };
  try{

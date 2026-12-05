@@ -46,3 +46,53 @@ def encode_partitioned_search(root):
 def build_partitioned_search(root):
     subprocess.run(['node', str(root/'scripts/build-query-shards.mjs')], cwd=root, check=True)
     encode_partitioned_search(root)
+    build_method_search(root)
+
+
+def build_method_search(root):
+    """Pack one proven identity corpus at a time; never retain raw bundle copies."""
+    indexes = {}
+    command = ['node', str(root/'scripts/build-method-search.mjs')]
+    with subprocess.Popen(command, cwd=root, stdout=subprocess.PIPE, text=True) as process:
+        try:
+            while True:
+                line = process.stdout.readline(16_000_001)
+                if not line:
+                    break
+                if len(line) > 16_000_000 or not line.endswith('\n'):
+                    raise ValueError('Oversized method-query corpus')
+                record = json.loads(line)
+                kind, key, value = record['kind'], record['key'], record['value']
+                if kind not in ['atlas', 'site'] or value['method_query']['query'] != key:
+                    raise ValueError('Invalid method-query record')
+                header = value['method_query']
+                raw = encoded(encode_row_literals(encode_row_shapes(
+                    encode_row_pool(encode_row_strings(value)))))
+                sha = hashlib.sha256(raw).hexdigest()
+                target = root/'search/terms'/(sha+'.json')
+                if target.exists():
+                    assert target.read_bytes() == raw, 'Changed immutable method-query corpus'
+                else:
+                    target.write_bytes(raw)
+                if kind not in indexes:
+                    indexes[kind] = {'format': 'method-search-routes-v1', 'kind': kind,
+                                     'source_sha256': header['source_sha256'],
+                                     'methods': record['methods'], 'raw_queries': record['raw_queries'],
+                                     'normalized_queries': record['normalized_queries'], 'queries': []}
+                index = indexes[kind]
+                if header['source_sha256'] != index['source_sha256']:
+                    raise ValueError('Mixed method-query source')
+                index['queries'].append([key, sha])
+            if process.wait() != 0:
+                raise ValueError('Method-query equivalence verification failed')
+        except BaseException:
+            process.kill()
+            process.wait()
+            raise
+    if set(indexes) != {'atlas', 'site'}:
+        raise ValueError('Missing method-query corpus')
+    for kind, index in indexes.items():
+        if len(index['queries']) != index['normalized_queries']:
+            raise ValueError('Incomplete registered-query coverage')
+        name = 'atlas-method-routes.json' if kind == 'atlas' else 'method-routes.json'
+        (root/'search'/name).write_bytes(encoded(index))

@@ -1,17 +1,24 @@
 import {unpackSearchIndex} from './compact-index.mjs?v={{asset:search/compact-index.mjs}}';
 import {atlasDocuments,atlasSearch,makeSearch,queryTerms,normalize,safePath} from './engine.mjs?v={{asset:search/engine.mjs}}';
 import {gramBucket,DIRECTORY_BUCKETS,unicodeQueryTerms} from './partition-routing.mjs?v={{asset:search/partition-routing.mjs}}';
+import {methodQueryNames} from './method-query-names.mjs?v={{asset:search/method-query-names.mjs}}';
 
-const revision='{{asset:scripts/build-query-shards.mjs}}-{{asset:scripts/partitioned_search.py}}';
-const loads=new Map(),hashPattern=/^[a-f0-9]{64}$/;
-function once(key,load){if(!loads.has(key))loads.set(key,Promise.resolve().then(load).catch(error=>{loads.delete(key);throw error;}));return loads.get(key);}
+const revision='{{asset:scripts/build-query-shards.mjs}}-{{asset:scripts/partitioned_search.py}}-{{asset:scripts/build-method-search.mjs}}-{{asset:scripts/method-search-queries.mjs}}';
+const loads=new Map(),methodParts=new Map(),hashPattern=/^[a-f0-9]{64}$/;
+const methodQueries=new Set(methodQueryNames.map(name=>normalize(name.slice(0,200))));
+function once(key,load,cache=loads,limit=Infinity){
+ if(cache.has(key)){const value=cache.get(key);if(cache!==loads){cache.delete(key);cache.set(key,value);}return value;}
+ if(cache.size>=limit)cache.delete(cache.keys().next().value);
+ const value=Promise.resolve().then(load).catch(error=>{if(cache.get(key)===value)cache.delete(key);throw error;});
+ cache.set(key,value);return value;
+}
 function routeURL(source){
  const origin=globalThis.location?.origin||'https://hrkoyama.github.io',url=new URL(source,origin);
  if(url.origin!==origin||url.username||url.password||!safePath(url.pathname+url.search))throw Error('Invalid search corpus');
  if(!/^\/search\/(?:atlas-)?query-index\.json$/.test(url.pathname))return null;
  url.pathname=url.pathname.replace('query-index','route-index');url.searchParams.set('parts',revision);return url.pathname+url.search;
 }
-async function hashed(hash){
+async function hashed(hash,temporary=false){
  if(!hashPattern.test(hash))throw Error('Invalid search partition hash');
  const path='/search/terms/'+hash+'.json';
  return once(path,async()=>{
@@ -20,14 +27,14 @@ async function hashed(hash){
   const actual=[...new Uint8Array(await crypto.subtle.digest('SHA-256',body))].map(n=>n.toString(16).padStart(2,'0')).join('');
   if(actual!==hash)throw Error('Search partition checksum mismatch');
   return JSON.parse(new TextDecoder('utf-8',{fatal:true}).decode(body));
- });
+ },temporary?methodParts:loads,temporary?16:Infinity);
 }
 
 /** ASCII and registered Unicode identity terms use exact occurrence counts.
  * Other queries use every original Unicode word. Both paths call the unchanged
  * ranking rules; no partial result is shown while required files are loading.
  */
-export function loadPartitionedSearch(source){
+function loadFullSearch(source){
  const url=routeURL(source);
  const legacy=data=>{
   const rows=data.entries||data.documents;if(!Array.isArray(rows)||rows.length>2000)throw Error('Invalid search index');
@@ -81,6 +88,67 @@ export function loadPartitionedSearch(source){
     prepared.set(key,prepare(query).catch(error=>{prepared.delete(key);throw error;}));
    }
    return (await prepared.get(key))(query,language,scope);
+  };
+ });
+}
+
+/** Registered identities use a proven subset containing every final result,
+ * both language editions, exact-name context, and exact full-body statistics.
+ * The ordinary complete search path remains available for every other query.
+ */
+export function loadPartitionedSearch(source){
+ const ordinaryURL=routeURL(source);if(ordinaryURL===null)return loadFullSearch(source);
+ const url=ordinaryURL.replace('route-index','method-routes'),kind=url.startsWith('/search/atlas-')?'atlas':'site';
+ return once('method-router:'+url,async()=>{
+  const prepared=new Map();let full;
+  const fullEngine=()=>full||(full=loadFullSearch(source).catch(error=>{full=null;throw error;}));
+  async function routes(){
+   return once(url,async()=>{
+    const response=await fetch(url,{credentials:'omit'});
+    // Older deployments can still supply the complete original search path.
+    if(response.status===404)return null;
+    if(!response.ok)throw Error('Method search index HTTP '+response.status);
+    const value=await response.json(),version=new URL(source,'https://hrkoyama.github.io').searchParams.get('v');
+    if(value.format!=='method-search-routes-v1'||value.kind!==kind||!hashPattern.test(value.source_sha256)||!Number.isInteger(value.methods)||value.methods<1||value.methods>2000||!Number.isInteger(value.raw_queries)||value.raw_queries<1||value.raw_queries>10000||!Number.isInteger(value.normalized_queries)||value.normalized_queries<1||value.normalized_queries>value.raw_queries||!Array.isArray(value.queries)||value.queries.length!==value.normalized_queries)throw Error('Invalid method search directory');
+    if(version&&(!/^[a-f0-9]{12}$/.test(version)||!value.source_sha256.startsWith(version)))throw Error('Method search source version mismatch');
+    const entries=new Map();let previous=null,units=0;
+    for(const row of value.queries){
+     if(!Array.isArray(row)||row.length!==2||typeof row[0]!=='string'||!row[0]||row[0].length>3600||(previous!==null&&row[0]<=previous)||!hashPattern.test(row[1]))throw Error('Invalid method search route');
+     units+=row[0].length;if(units>1000000)throw Error('Method search directory exceeds limit');
+     previous=row[0];entries.set(row[0],row[1]);
+    }
+    return {source:value.source_sha256,entries};
+   });
+  }
+  async function prepare(query,key,directory){
+   const data=unpackSearchIndex(await hashed(directory.entries.get(key),true)),header=data.method_query;
+   const documents=(data.kind==='atlas'?atlasDocuments(data):data.documents)?.filter(doc=>doc&&typeof doc.text==='string'&&safePath(doc.url));
+   const terms=queryTerms(query);
+   if(data.kind!==kind||!documents||documents.length>2000||header?.version!==1||header.query!==key||header.source_sha256!==directory.source||!Number.isInteger(header.original_records)||header.original_records<documents.length||header.original_records>2000||JSON.stringify(header.terms)!==JSON.stringify(terms)||!Array.isArray(header.statistics)||header.statistics.length!==documents.length)throw Error('Invalid method search corpus');
+   const statistics=header.statistics.map(row=>{
+    if(!Array.isArray(row)||row.length!==terms.length)throw Error('Invalid method query statistics');
+    const counts=new Map(),matches=new Set();
+    row.forEach((cell,index)=>{
+     if(!Array.isArray(cell)||cell.length!==2||!Number.isInteger(cell[0])||cell[0]<0||cell[0]>255||![0,1].includes(cell[1])||(cell[1]&&!cell[0]))throw Error('Invalid method query count');
+     counts.set(terms[index],cell[0]);if(cell[1])matches.add(terms[index]);
+    });
+    return {counts,matches};
+   });
+   return makeSearch(documents,statistics);
+  }
+  return async(query,language='ja',scope='all')=>{
+   const key=normalize(String(query).slice(0,200));
+   if(methodQueries.has(key)){
+    const directory=await routes();
+    if(directory?.entries.has(key)){
+     if(!prepared.has(key)){
+      if(prepared.size>=8)prepared.delete(prepared.keys().next().value);
+      prepared.set(key,prepare(query,key,directory).catch(error=>{prepared.delete(key);throw error;}));
+     }
+     return (await prepared.get(key))(query,language,scope);
+    }
+   }
+   return (await fullEngine())(query,language,scope);
   };
  });
 }
