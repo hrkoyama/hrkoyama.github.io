@@ -447,8 +447,8 @@ def order_vocabulary(words, rows):
                 memberships[index].append(channel)
             channel += 1
     return sorted(words, key=lambda word: (
-        len(word) > 32,
-        tuple(memberships[words[word]]) if len(word) > 32 else (), word))
+        len(word) > 16,
+        tuple(memberships[words[word]]) if len(word) > 16 else (), word))
 
 
 def write_compact(root, source, kind):
