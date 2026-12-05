@@ -71,6 +71,7 @@ SITE_TOOLS = frozenset("scripts/" + name for name in (
     "search_assets.py", "build-search.py", "wait-search-publication.py",
     "search-failure-order.test.mjs",
     "search-assets.test.mjs", "atlas-compact-codec.test.mjs", "atlas-search-inventory.test.mjs",
+    "atlas-priority1.test.mjs",
     "atlas-batch38-47.test.mjs", "fixtures/search-performance-projection.mjs",
     "fixtures/search-performance-extension-2026-12-05.json",
     "atlas-conservation-reading.test.mjs", "atlas-detailed-reading.test.mjs",

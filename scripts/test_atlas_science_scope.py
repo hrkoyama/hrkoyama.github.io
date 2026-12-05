@@ -133,6 +133,7 @@ class ScienceSelectionTests(unittest.TestCase):
         paths=['scripts/build-query-shards.mjs','scripts/partitioned_search.py',
                'scripts/search-assets.test.mjs','scripts/atlas-compact-codec.test.mjs',
                'scripts/atlas-search-inventory.test.mjs',
+               'scripts/atlas-priority1.test.mjs',
                'scripts/partitioned-search.test.mjs','scripts/build-search.py','scripts/search_assets.py',
                'scripts/wait-search-publication.py','frontend/search/engine.mjs',
                'frontend/search/partitioned-index.mjs','frontend/search/partition-routing.mjs',
