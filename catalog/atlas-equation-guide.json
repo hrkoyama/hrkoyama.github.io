@@ -1,0 +1,87 @@
+{
+  "schema_version": 1,
+  "id": "method-equation-guide",
+  "title": {
+    "ja": "数式で追う15章",
+    "en": "Follow the equations: 15 chapters"
+  },
+  "description": {
+    "ja": "手法名を選ぶと、定義式・更新式がある節へ直接移動します。章名からは章全体を読めます。",
+    "en": "Choose a method to jump directly to its defining equations or update formulas. Choose a chapter title to read the whole chapter."
+  },
+  "chapters": [
+    "spatial-differences",
+    "stationary-linear",
+    "time-step-updates",
+    "nonlinear-equation-steps",
+    "linear-algebra-steps",
+    "stiff-adaptive-steps",
+    "constrained-time-steps",
+    "electronic-structure-steps",
+    "thermostat-equations",
+    "approximation-quadrature-steps",
+    "particle-field-steps",
+    "reconstruction-flux-steps",
+    "spatial-assembly-steps",
+    "coupled-field-steps",
+    "probability-learning-steps"
+  ],
+  "label_overrides": {
+    "lu-partial-pivoting": {
+      "ja": "部分ピボットLU",
+      "en": "Partial-pivot LU"
+    },
+    "eigensolvers": {
+      "ja": "Arnoldi・Lanczos",
+      "en": "Arnoldi and Lanczos"
+    },
+    "lobpcg": {
+      "ja": "LOBPCG",
+      "en": "LOBPCG"
+    },
+    "minres": {
+      "ja": "MINRES",
+      "en": "MINRES"
+    },
+    "pseudopotentials": {
+      "ja": "擬ポテンシャル",
+      "en": "Pseudopotentials"
+    },
+    "coupled-cluster": {
+      "ja": "結合クラスター（CC）",
+      "en": "Coupled cluster (CC)"
+    },
+    "car-parrinello-md": {
+      "ja": "Car–Parrinello法（CPMD）",
+      "en": "Car–Parrinello MD (CPMD)"
+    },
+    "wavelets": {
+      "ja": "Haarウェーブレット・Mallat変換",
+      "en": "Haar wavelets and the Mallat transform"
+    },
+    "quadrature": {
+      "ja": "Gauss–Legendre求積",
+      "en": "Gauss–Legendre quadrature"
+    },
+    "fmm": {
+      "ja": "FMM（2次元対数核）",
+      "en": "FMM (2D logarithmic kernel)"
+    },
+    "vof": {
+      "ja": "VOF（1次元の幾何輸送）",
+      "en": "VOF (1D geometric transport)"
+    },
+    "pic": {
+      "ja": "静電PIC",
+      "en": "Electrostatic PIC"
+    },
+    "pinn-operators": {
+      "ja": "PINN・FNO",
+      "en": "PINNs and FNOs"
+    },
+    "dogleg-trust-region": {
+      "ja": "Dogleg信頼領域法",
+      "en": "Dogleg trust regions"
+    }
+  }
+}

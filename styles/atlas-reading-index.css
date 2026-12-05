@@ -30,4 +30,15 @@
 .reading-footer {display:flex;flex-wrap:wrap;gap:12px 24px;border-top:1px solid #d4d8d0;padding-top:20px;font-size:.875rem}
 .reading-footer a {min-height:40px;align-content:center;text-decoration:underline}
 .reading-empty {padding:20px;border:1px solid #d4d8d0}
+.reading-equation-guide {border:1px solid #c8cdc5;padding:18px 20px;margin-bottom:28px}
+.reading-equation-guide h2 {font-size:1.15rem;font-weight:500;margin:0 0 8px}
+.reading-equation-guide p {margin:0;color:#58635c}
+.reading-equation-guide a,.equation-guide-chapter h2 a {text-decoration:underline;text-underline-offset:4px}
+.equation-guide-toc {border-block:1px solid #d4d8d0;padding:12px 0;margin-bottom:32px}
+.equation-guide-toc summary {cursor:pointer;min-height:44px;align-content:center}
+.equation-guide-toc summary:focus-visible {outline:3px solid #986044;outline-offset:4px}
+.equation-guide-toc a {overflow-wrap:anywhere}
+.equation-guide-methods {display:flex;flex-wrap:wrap;gap:8px 10px;margin:14px 0 0;padding:0;list-style:none}
+.equation-guide-methods li {max-width:100%;min-width:0}
+.equation-guide-methods a {display:flex;align-items:center;box-sizing:border-box;min-height:44px;border:1px solid #c8cdc5;padding:7px 11px;font-size:.95rem;overflow-wrap:anywhere}
 @media(max-width:700px){.reading-index{padding:20px 20px 40px}.reading-heading{margin-bottom:24px}.reading-jump{gap:4px 16px;margin-bottom:30px}.reading-group{margin-bottom:32px}.reading-chapters{grid-template-columns:minmax(0,1fr)}.reading-chapters a{min-height:50px}.reading-filter-row{gap:8px}.reading-filter button{padding-inline:12px}}

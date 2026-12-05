@@ -30,6 +30,7 @@ WORKFLOW_JOBS = {WORKFLOW_PATH: "public-supplements",
     ".github/workflows/foundations-course-candidate.yml": "candidate-course",
     ".github/workflows/rkdg-agent-kit-linux.yml": "downloaded-kit"}
 DOC_CATALOGS = frozenset("catalog/" + name for name in (
+    "atlas-equation-guide.json",
     "atlas-detailed-reading.json", "atlas-reading-index.json", "atlas-methods.json",
     "atlas-home.json", "atlas-purpose.json", "atlas-sharing.json", "atlas-goals.json",
     "atlas-test-problems.json", "atlas-equations.json", "atlas-identities.json",
@@ -40,6 +41,7 @@ DOC_CATALOGS = frozenset("catalog/" + name for name in (
 # imported by the public-only numerical job. Numerical tests inside code/ and
 # the public verifier/template/registry/packagers are deliberately not exempt.
 SITE_TOOLS = frozenset("scripts/" + name for name in (
+    "build-atlas-reading-index.py", "atlas-equation-guide.test.mjs",
     "atlas-bratu-multinverse.test.mjs", "atlas-operator-splitting.test.mjs",
     "atlas-periodic.test.mjs", "atlas-resources.test.mjs",
     "fixtures/legacy_overlay_presentation.py",
@@ -66,6 +68,8 @@ SITE_TOOLS = frozenset("scripts/" + name for name in (
     "fixtures/atlas-vef-vet-projection.mjs",
 ))
 GENERATED_DOCS = frozenset(GENERATED_PRESENTATION_PATHS) | frozenset({
+    *(f"numerical-methods-atlas/{language}/equation-guide/index.{extension}"
+      for language in ["ja", "en"] for extension in ["html", "json", "md"]),
     "guide/index.json", "sitemap.xml", "numerical-methods-atlas/sitemap.xml",
     "numerical-methods-atlas/content.json", "numerical-methods-atlas/content.ja.json",
     "numerical-methods-atlas/content.en.json", "numerical-methods-atlas/coverage.json",
