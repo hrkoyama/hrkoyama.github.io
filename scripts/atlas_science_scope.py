@@ -68,6 +68,7 @@ SITE_TOOLS = frozenset("scripts/" + name for name in (
     "build-query-shards.mjs", "partitioned_search.py", "partitioned-search.test.mjs",
     "fixtures/search-engine-before-partitions-2026-12-05.json",
     "fixtures/search-partition-preservation.mjs", "fixtures/search-partition-extension-2026-12-05.json",
+    "fixtures/search-method-latency-preservation.mjs", "fixtures/search-method-latency-extension-2026-12-05.json",
     "search_assets.py", "build-search.py", "wait-search-publication.py",
     "search-failure-order.test.mjs",
     "search-assets.test.mjs", "atlas-compact-codec.test.mjs", "atlas-search-inventory.test.mjs",

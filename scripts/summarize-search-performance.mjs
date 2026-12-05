@@ -2,12 +2,23 @@ import {readdir,readFile,writeFile,mkdir} from 'node:fs/promises';
 import path from 'node:path';
 import {pathToFileURL} from 'node:url';
 
+const queries={
+ default:{query:'Sod test',expectedFirst:'/numerical-methods-atlas/code-and-data/examples/sod/'},
+ unicode:{query:'共役勾配法',expectedFirst:'/numerical-methods-atlas/methods/cg/'},
+ dg:{query:'DG',expectedFirst:'/numerical-methods-atlas/methods/dg/'},
+ muscl:{query:'MUSCL',expectedFirst:'/numerical-methods-atlas/methods/muscl/'},
+ weno:{query:'WENO',expectedFirst:'/numerical-methods-atlas/methods/weno-js/'},
+};
+export function performanceQuery(profile='default'){
+ if(!Object.hasOwn(queries,profile))throw Error('Unknown query profile');
+ return {...queries[profile]};
+}
 export function performancePlan(scope='atlas',profile='default'){
  if(!['atlas','all'].includes(scope))throw Error('Unknown search scope');
- if(!['default','unicode'].includes(profile))throw Error('Unknown query profile');
+ performanceQuery(profile);
  const entries=scope==='atlas'&&profile==='default'?['home','global']:['global'];
  const groups=['ja','en'].flatMap(language=>entries.map(entry=>({language,entry})));
- return {scope,profile,groups,expectedSamples:groups.length*3,outputRoot:'test-results/'+(scope==='atlas'?'search-performance':'site-search-performance')+(profile==='unicode'?'-unicode':'')};
+ return {scope,profile,groups,expectedSamples:groups.length*3,outputRoot:'test-results/'+(scope==='atlas'?'search-performance':'site-search-performance')+(profile==='default'?'':'-'+profile)};
 }
 const metricNames=['navigation_to_search_ready_ms','input_to_actionable_result_ms','submit_to_actionable_result_ms','navigation_to_actionable_result_ms','index_transfer_ms','index_encoded_bytes','index_decoded_bytes','index_response_to_json_ready_ms','json_ready_to_actionable_result_ms','search_long_task_ms','warm_input_to_actionable_result_ms','warm_submit_to_actionable_result_ms'];
 function validAssets(row){

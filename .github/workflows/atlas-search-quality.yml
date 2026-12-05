@@ -115,6 +115,15 @@ jobs:
           ATLAS_PERF_QUERY: unicode
           ATLAS_PERF_SCOPE: all
         run: npm run test:search-performance
+      - name: Measure DG, MUSCL and WENO separately in both search scopes
+        shell: bash
+        run: |
+          set -euo pipefail
+          for profile in dg muscl weno; do
+            for scope in atlas all; do
+              ATLAS_PERF_QUERY="$profile" ATLAS_PERF_SCOPE="$scope" npm run test:search-performance
+            done
+          done
       - name: Summarize all samples without discarding failures
         if: always()
         run: node scripts/summarize-search-performance.mjs
@@ -134,6 +143,17 @@ jobs:
           ATLAS_PERF_QUERY: unicode
           ATLAS_PERF_SCOPE: all
         run: node scripts/summarize-search-performance.mjs
+      - name: Summarize every DG, MUSCL and WENO sample
+        if: always()
+        shell: bash
+        run: |
+          status=0
+          for profile in dg muscl weno; do
+            for scope in atlas all; do
+              ATLAS_PERF_QUERY="$profile" ATLAS_PERF_SCOPE="$scope" node scripts/summarize-search-performance.mjs || status=1
+            done
+          done
+          exit "$status"
       - name: Retain measurements and explicit-generation evidence
         if: always()
         uses: actions/upload-artifact@v4
@@ -144,5 +164,11 @@ jobs:
             test-results/site-search-performance/
             test-results/search-performance-unicode/
             test-results/site-search-performance-unicode/
+            test-results/search-performance-dg/
+            test-results/site-search-performance-dg/
+            test-results/search-performance-muscl/
+            test-results/site-search-performance-muscl/
+            test-results/search-performance-weno/
+            test-results/site-search-performance-weno/
             test-results/search-quality-build/
           if-no-files-found: error

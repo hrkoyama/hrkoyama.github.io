@@ -2,7 +2,8 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import {readFileSync} from 'node:fs';
 import {createHash} from 'node:crypto';
-import {performancePlan,summarizePerformance} from './summarize-search-performance.mjs';
+import {performancePlan,performanceQuery,summarizePerformance} from './summarize-search-performance.mjs';
+import {projectMethodLatencySource,methodLatencyExtension} from './fixtures/search-method-latency-preservation.mjs';
 import {projectReviewedSearchPerformance,searchPerformanceExtension} from './fixtures/search-performance-projection.mjs';
 import {projectPartitionedSearchSource,partitionedSearchExtension} from './fixtures/search-partition-preservation.mjs';
 const metrics={navigation_to_search_ready_ms:100,input_to_actionable_result_ms:15000,submit_to_actionable_result_ms:14900,navigation_to_actionable_result_ms:15100,index_transfer_ms:10000,index_encoded_bytes:2000000,index_decoded_bytes:6000000,index_response_to_json_ready_ms:200,json_ready_to_actionable_result_ms:4500,search_long_task_ms:4000,warm_input_to_actionable_result_ms:200,warm_submit_to_actionable_result_ms:150,warm_index_requests:0};
@@ -30,6 +31,21 @@ test('both scope reports retain every sample, medians, warm timings and slow out
   assert.deepEqual(report.groups[0].measurements.input_to_actionable_result_ms,{min:15000,median:15001,max:900000});
   assert.equal(report.groups[0].measurements.warm_input_to_actionable_result_ms.median,200);
  }
+});
+test('DG, MUSCL and WENO have independent complete language/scope reports',()=>{
+ const outputs=new Set();
+ for(const scope of ['atlas','all'])for(const profile of ['default','unicode','dg','muscl','weno']){
+  const plan=performancePlan(scope,profile);assert.ok(!outputs.has(plan.outputRoot));outputs.add(plan.outputRoot);
+  if(['dg','muscl','weno'].includes(profile)){
+   assert.equal(plan.expectedSamples,6);assert.ok(plan.groups.every(group=>group.entry==='global'));
+   assert.equal(performanceQuery(profile).query,profile.toUpperCase());
+   const {rows,runner}=fixture(scope,profile);
+   assert.equal(summarizePerformance(rows,runner,scope,undefined,profile).passed,true);
+   rows[0].query_profile='unicode';assert.equal(summarizePerformance(rows,runner,scope,undefined,profile).passed,false);
+  }
+ }
+ assert.equal(performanceQuery('unicode').query,'共役勾配法');
+ assert.throws(()=>performanceQuery('__proto__'));
 });
 test('missing, duplicate, mixed, failed or invalid measurements fail without discarding evidence',()=>{
  for(const scope of ['atlas','all'])for(const damage of ['missing','duplicate','mixed-sha','mixed-index','wrong-scope','failed','flaky','skipped','missing-runner','nonfinite','warm-refetch','missing-assets','incomplete-bytes','duplicate-asset','mixed-source']){
@@ -66,5 +82,13 @@ test('selective-search revisions preserve the complete previous sources and reje
   assert.equal(projectPartitionedSearchSource(path,current),record.before);
   assert.equal(projectPartitionedSearchSource(path,record.before),record.before);
   assert.throws(()=>projectPartitionedSearchSource(path,current+'\n// unreviewed extra change\n'));
+ }
+});
+test('individual-query measurements retain the complete previous harness sources',()=>{
+ for(const [path,record]of Object.entries(methodLatencyExtension.files)){
+  const current=readFileSync(new URL('../'+path,import.meta.url),'utf8');
+  assert.equal(projectMethodLatencySource(path,current),record.before);
+  assert.equal(projectMethodLatencySource(path,record.before),record.before);
+  assert.throws(()=>projectMethodLatencySource(path,current+'\n// unrelated revision\n'));
  }
 });

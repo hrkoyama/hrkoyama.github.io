@@ -134,6 +134,8 @@ class ScienceSelectionTests(unittest.TestCase):
                'scripts/search-assets.test.mjs','scripts/atlas-compact-codec.test.mjs',
                'scripts/atlas-search-inventory.test.mjs',
                'scripts/atlas-priority1.test.mjs',
+               'scripts/fixtures/search-method-latency-preservation.mjs',
+               'scripts/fixtures/search-method-latency-extension-2026-12-05.json',
                'scripts/partitioned-search.test.mjs','scripts/build-search.py','scripts/search_assets.py',
                'scripts/wait-search-publication.py','frontend/search/engine.mjs',
                'frontend/search/partitioned-index.mjs','frontend/search/partition-routing.mjs',
