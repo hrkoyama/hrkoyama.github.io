@@ -19,7 +19,10 @@ test('selective search retains all links, Unicode queries and retry behavior',as
   const disclosure=page.locator('#search-related');if(await disclosure.isVisible())await disclosure.locator('summary').first().click();
   const more=page.locator('#search-more');while(await more.isVisible())await more.click();
   const links=await page.locator('#search-results > li h2 a, #search-related-results > li h2 a').evaluateAll(links=>links.map(link=>link.getAttribute('href')));
-  const expected=baseline('Sod test',language,scope).map(row=>{const url=new URL(row.routes?.[language]||row.url,'https://hrkoyama.github.io');if(!row.routes?.[language])url.searchParams.set('lang',language);return url.pathname+url.search+url.hash;});
+  const rows=baseline('Sod test',language,scope),direct=row=>row.kind==='method'||row.executionPriority||row.entityPriority;
+  // Keep the existing presentation: method cards precede related page mentions.
+  // The separate engine tests compare the complete original ranking and scores.
+  const expected=[...rows.filter(direct),...rows.filter(row=>!direct(row))].map(row=>{const url=new URL(row.routes?.[language]||row.url,'https://hrkoyama.github.io');if(!row.routes?.[language])url.searchParams.set('lang',language);return url.pathname+url.search+url.hash;});
   expect(links).toEqual(expected);
   for(const query of ['GMRES','HLLD','共役勾配法']){
    await input.fill(query);await input.press('Enter');

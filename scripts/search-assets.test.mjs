@@ -13,7 +13,7 @@ sys.path.insert(0,'scripts')
 from search_assets import build_search_assets,OUTPUTS
 with tempfile.TemporaryDirectory(prefix='atlas-search-assets-') as temporary:
  root=Path(temporary)
- for name in ['frontend/search','search/goals-data.mjs','search/navigation.css','search/methods.css','search/search.css','search/index.html','search/atlas-query-index.json','search/query-index.json','numerical-methods-atlas/home-overview.js']:
+ for name in ['frontend/search','scripts/build-query-shards.mjs','scripts/partitioned_search.py','search/goals-data.mjs','search/navigation.css','search/methods.css','search/search.css','search/index.html','search/atlas-query-index.json','search/query-index.json','numerical-methods-atlas/home-overview.js']:
   src=Path(name);dst=root/name;dst.parent.mkdir(parents=True,exist_ok=True)
   if src.is_dir():shutil.copytree(src,dst)
   else:shutil.copyfile(src,dst)
@@ -28,7 +28,9 @@ with tempfile.TemporaryDirectory(prefix='atlas-search-assets-') as temporary:
   for name,sha in row['dependencies'].items():assert hashlib.sha256((root/name).read_bytes()).hexdigest()==sha
  (root/'frontend/search/compact-index.mjs').write_text((root/'frontend/search/compact-index.mjs').read_text()+'\n// changed source\n')
  second=build_search_assets(root)
- assert all((root/name).read_bytes()!=before[name] for name in OUTPUTS)
+ # The pure hash router has no dependency on the compact decoder.
+ assert all((root/name).read_bytes()!=before[name] for name in OUTPUTS if name!='search/partition-routing.mjs')
+ assert (root/'search/partition-routing.mjs').read_bytes()==before['search/partition-routing.mjs']
  (root/'search/engine.mjs').write_text('Generated output edited accidentally')
  assert build_search_assets(root)==second
  assert 'Generated output edited accidentally' not in (root/'search/engine.mjs').read_text()

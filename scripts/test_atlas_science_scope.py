@@ -131,6 +131,8 @@ class ScienceSelectionTests(unittest.TestCase):
 
     def test_selective_search_assets_remain_separate_from_numerical_execution(self):
         paths=['scripts/build-query-shards.mjs','scripts/partitioned_search.py',
+               'scripts/search-assets.test.mjs','scripts/atlas-compact-codec.test.mjs',
+               'scripts/atlas-search-inventory.test.mjs',
                'scripts/partitioned-search.test.mjs','scripts/build-search.py','scripts/search_assets.py',
                'scripts/wait-search-publication.py','frontend/search/engine.mjs',
                'frontend/search/partitioned-index.mjs','frontend/search/partition-routing.mjs',
