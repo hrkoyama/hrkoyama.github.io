@@ -4,7 +4,7 @@ import {createHash} from 'node:crypto';
 import {readFileSync} from 'node:fs';
 const sha=x=>createHash('sha256').update(x).digest('hex');
 const bytes=readFileSync(new URL('./atlas-method-explanations-2026-12-05.json',import.meta.url));
-assert.equal(sha(bytes),'ebdd867b62f3f3bccdbdbbdd0bebbabbd347dc45459c42b25b9ffdc7b25eac4b');
+assert.equal(sha(bytes),'9d27ec680eec83dd73d07a0b48c76d981231582d5fe5ff94b7408cf1c4ffc4cc');
 export const explanationFixture=JSON.parse(bytes);
 const encode=x=>JSON.stringify(x,null,2)+'\n';
 export function projectExplanationCatalog(path,value){

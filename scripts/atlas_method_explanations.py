@@ -100,7 +100,8 @@ def markdown_notes(notes, language):
              '## '+('式の補足と適用条件' if language == 'ja' else 'Equation notes and applicability')+'\n\n']
     for note in notes:
         parts.append('### '+note['title'][language]+'\n\n')
-        parts.append('['+('該当する式の節' if language == 'ja' else 'Defining-equation section')+'](#'+note['anchor']+')\n\n')
+        target = 'https://hrkoyama.github.io/numerical-methods-atlas/'+language+'/read/'+note['chapter']+'/#'+note['anchor']
+        parts.append('['+('該当する式の節' if language == 'ja' else 'Defining-equation section')+']('+target+')\n\n')
         for block in note['blocks']:
             parts.append((block['paragraph'][language] if 'paragraph' in block else '$$\n'+block['formula']+'\n$$')+'\n\n')
         for ref in note['references']:

@@ -59,6 +59,7 @@ class EditorialNotes(unittest.TestCase):
         self.assertEqual(m.strip_markdown_notes(updated), original)
         self.assertEqual(m.strip_markdown_notes(updated)+block, updated)
         self.assertIn('$$\nx=y\n$$', updated)
+        self.assertIn('https://hrkoyama.github.io/numerical-methods-atlas/en/read/chapter/#kept', updated)
         with self.assertRaises(ValueError):
             m.strip_markdown_notes(updated+block)
 
