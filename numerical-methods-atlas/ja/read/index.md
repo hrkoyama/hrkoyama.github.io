@@ -6,7 +6,7 @@
 
 [学習ガイド（おすすめの順番）](https://hrkoyama.github.io/numerical-methods-atlas/explore/?lang=ja)
 
-[数式で追う15章](https://hrkoyama.github.io/numerical-methods-atlas/ja/equation-guide/) — 手法名を選ぶと、定義式・更新式がある節へ直接移動します。章名からは章全体を読めます。
+[全手法の式一覧](https://hrkoyama.github.io/numerical-methods-atlas/ja/equation-guide/) — 既存の解説と追加章を横断し、手法名から定義式・更新式がある節へ直接移動できます。章名からは章全体を読めます。
 
 ## [初学者のための数値計算の基礎：全19章](https://hrkoyama.github.io/numerical-methods-atlas/learn/numerical-foundations/)
 

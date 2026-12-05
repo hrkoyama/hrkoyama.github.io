@@ -1,12 +1,12 @@
 {
-  "schema_version": 1,
+  "schema_version": 2,
   "language": "en",
-  "title": "Follow the equations: 15 chapters",
-  "description": "Choose a method to jump directly to its defining equations or update formulas. Choose a chapter title to read the whole chapter.",
+  "title": "Equations for every method",
+  "description": "Browse existing explanations and added chapters together. Choose a method to jump to its defining equations or update formulas, or a chapter title to read the whole chapter.",
   "url": "/numerical-methods-atlas/en/equation-guide/",
   "source": "/catalog/atlas-equation-guide.json",
-  "chapter_count": 15,
-  "method_count": 98,
+  "chapter_count": 54,
+  "method_count": 171,
   "chapters": [
     {
       "id": "spatial-differences",
@@ -46,39 +46,14 @@
       ]
     },
     {
-      "id": "stationary-linear",
-      "title": "Thomas, Jacobi, Gauss–Seidel, SOR and multigrid on one Ax=b",
-      "url": "/numerical-methods-atlas/en/read/stationary-linear/",
+      "id": "time-integration",
+      "title": "Time integration and leapfrog",
+      "url": "/numerical-methods-atlas/en/read/time-integration/",
       "methods": [
         {
-          "id": "thomas",
-          "name": "Thomas tridiagonal elimination",
-          "url": "/numerical-methods-atlas/en/read/stationary-linear/#thomas"
-        },
-        {
-          "id": "jacobi-iteration",
-          "name": "Jacobi iteration",
-          "url": "/numerical-methods-atlas/en/read/stationary-linear/#jacobi-iteration"
-        },
-        {
-          "id": "gauss-seidel",
-          "name": "Gauss–Seidel iteration",
-          "url": "/numerical-methods-atlas/en/read/stationary-linear/#gauss-seidel"
-        },
-        {
-          "id": "sor",
-          "name": "Successive over-relaxation / SOR",
-          "url": "/numerical-methods-atlas/en/read/stationary-linear/#sor"
-        },
-        {
-          "id": "rbgs",
-          "name": "Red-black Gauss–Seidel",
-          "url": "/numerical-methods-atlas/en/read/stationary-linear/#rbgs"
-        },
-        {
-          "id": "multigrid",
-          "name": "Geometric multigrid V-cycle",
-          "url": "/numerical-methods-atlas/en/read/stationary-linear/#multigrid"
+          "id": "leapfrog",
+          "name": "Two-step leapfrog",
+          "url": "/numerical-methods-atlas/en/read/time-integration/#leapfrog-needs-two-roots"
         }
       ]
     },
@@ -126,95 +101,6 @@
           "id": "implicit-midpoint",
           "name": "Implicit midpoint",
           "url": "/numerical-methods-atlas/en/read/time-step-updates/#implicit-midpoint"
-        }
-      ]
-    },
-    {
-      "id": "nonlinear-equation-steps",
-      "title": "Nonlinear equations and optimization: linearize, accept and continue",
-      "url": "/numerical-methods-atlas/en/read/nonlinear-equation-steps/",
-      "methods": [
-        {
-          "id": "newton",
-          "name": "Armijo-damped Newton",
-          "url": "/numerical-methods-atlas/en/read/nonlinear-equation-steps/#newton"
-        },
-        {
-          "id": "newton-krylov",
-          "name": "Newton–Krylov with assembled Jacobian",
-          "url": "/numerical-methods-atlas/en/read/nonlinear-equation-steps/#newton-krylov"
-        },
-        {
-          "id": "jacobian-free-newton-krylov",
-          "name": "Jacobian-free Newton-Krylov",
-          "url": "/numerical-methods-atlas/en/read/nonlinear-equation-steps/#jacobian-free-newton-krylov"
-        },
-        {
-          "id": "pseudo-arclength-continuation",
-          "name": "Weighted pseudo-arclength continuation",
-          "url": "/numerical-methods-atlas/en/read/nonlinear-equation-steps/#pseudo-arclength-continuation"
-        },
-        {
-          "id": "dogleg-trust-region",
-          "name": "Dogleg trust regions",
-          "url": "/numerical-methods-atlas/en/read/nonlinear-equation-steps/#dogleg-trust-region"
-        },
-        {
-          "id": "optimization",
-          "name": "Gradient and quasi-Newton optimization",
-          "url": "/numerical-methods-atlas/en/read/nonlinear-equation-steps/#optimization"
-        }
-      ]
-    },
-    {
-      "id": "linear-algebra-steps",
-      "title": "Linear algebra: construct factors, preconditioners and eigenspaces",
-      "url": "/numerical-methods-atlas/en/read/linear-algebra-steps/",
-      "methods": [
-        {
-          "id": "lu-partial-pivoting",
-          "name": "Partial-pivot LU",
-          "url": "/numerical-methods-atlas/en/read/linear-algebra-steps/#lu-partial-pivoting"
-        },
-        {
-          "id": "cholesky",
-          "name": "Cholesky factorization and triangular solves",
-          "url": "/numerical-methods-atlas/en/read/linear-algebra-steps/#cholesky"
-        },
-        {
-          "id": "jacobi-preconditioner",
-          "name": "Jacobi / diagonal preconditioning",
-          "url": "/numerical-methods-atlas/en/read/linear-algebra-steps/#jacobi-preconditioner"
-        },
-        {
-          "id": "ilu0",
-          "name": "Unpivoted ILU(0)",
-          "url": "/numerical-methods-atlas/en/read/linear-algebra-steps/#ilu0"
-        },
-        {
-          "id": "amg",
-          "name": "Algebraic multigrid / AMG",
-          "url": "/numerical-methods-atlas/en/read/linear-algebra-steps/#amg"
-        },
-        {
-          "id": "qr-svd",
-          "name": "QR, SVD and least squares",
-          "url": "/numerical-methods-atlas/en/read/linear-algebra-steps/#qr-svd"
-        },
-        {
-          "id": "eigensolvers",
-          "name": "Arnoldi and Lanczos",
-          "url": "/numerical-methods-atlas/en/read/linear-algebra-steps/#eigensolvers"
-        },
-        {
-          "id": "minres",
-          "name": "MINRES",
-          "url": "/numerical-methods-atlas/en/read/linear-algebra-steps/#minres"
-        },
-        {
-          "id": "lobpcg",
-          "name": "LOBPCG",
-          "url": "/numerical-methods-atlas/en/read/linear-algebra-steps/#lobpcg"
         }
       ]
     },
@@ -273,6 +159,898 @@
       ]
     },
     {
+      "id": "runge-kutta",
+      "title": "Runge–Kutta families: stages, order, stability, and SSP",
+      "url": "/numerical-methods-atlas/en/read/runge-kutta/",
+      "methods": [
+        {
+          "id": "heun",
+          "name": "Heun / SSPRK(2,2)",
+          "url": "/numerical-methods-atlas/en/read/runge-kutta/#rk2-is-a-family"
+        },
+        {
+          "id": "explicit-midpoint",
+          "name": "Explicit midpoint RK2",
+          "url": "/numerical-methods-atlas/en/read/runge-kutta/#rk2-is-a-family"
+        },
+        {
+          "id": "ralston",
+          "name": "Ralston RK2",
+          "url": "/numerical-methods-atlas/en/read/runge-kutta/#rk2-is-a-family"
+        }
+      ]
+    },
+    {
+      "id": "operator-splitting",
+      "title": "Operator splitting: Lie–Trotter and Strang",
+      "url": "/numerical-methods-atlas/en/read/operator-splitting/",
+      "methods": [
+        {
+          "id": "lie-trotter",
+          "name": "Lie–Trotter splitting",
+          "url": "/numerical-methods-atlas/en/read/operator-splitting/#lie-trotter"
+        },
+        {
+          "id": "strang-splitting",
+          "name": "Strang splitting",
+          "url": "/numerical-methods-atlas/en/read/operator-splitting/#strang"
+        }
+      ]
+    },
+    {
+      "id": "symplectic",
+      "title": "Symplectic integration: a canonical map, not an exact energy promise",
+      "url": "/numerical-methods-atlas/en/read/symplectic/",
+      "methods": [
+        {
+          "id": "symplectic-euler",
+          "name": "Symplectic Euler",
+          "url": "/numerical-methods-atlas/en/read/symplectic/#split-the-hamiltonian-compose-exact-subflows"
+        },
+        {
+          "id": "verlet",
+          "name": "Velocity Verlet / particle leapfrog",
+          "url": "/numerical-methods-atlas/en/read/symplectic/#split-the-hamiltonian-compose-exact-subflows"
+        },
+        {
+          "id": "yoshida4",
+          "name": "Yoshida fourth-order composition",
+          "url": "/numerical-methods-atlas/en/read/symplectic/#fourth-order-by-composition"
+        }
+      ]
+    },
+    {
+      "id": "krylov-methods",
+      "title": "CG, GMRES and BiCGSTAB: follow the recurrences for the same Ax=b",
+      "url": "/numerical-methods-atlas/en/read/krylov-methods/",
+      "methods": [
+        {
+          "id": "cg",
+          "name": "Conjugate gradients",
+          "url": "/numerical-methods-atlas/en/read/krylov-methods/#cg"
+        },
+        {
+          "id": "gmres",
+          "name": "Restarted GMRES",
+          "url": "/numerical-methods-atlas/en/read/krylov-methods/#gmres"
+        },
+        {
+          "id": "bicgstab",
+          "name": "BiCGSTAB",
+          "url": "/numerical-methods-atlas/en/read/krylov-methods/#bicgstab"
+        }
+      ]
+    },
+    {
+      "id": "fourier-spectral",
+      "title": "Fourier methods: DFT, spectral differentiation and linear evolution",
+      "url": "/numerical-methods-atlas/en/read/fourier-spectral/",
+      "methods": [
+        {
+          "id": "fourier",
+          "name": "Fourier differentiation and evolution",
+          "url": "/numerical-methods-atlas/en/read/fourier-spectral/#fourier-differentiation"
+        }
+      ]
+    },
+    {
+      "id": "elliptic",
+      "title": "Diffusion, elliptic equations, boundary conditions, and iteration",
+      "url": "/numerical-methods-atlas/en/read/elliptic/",
+      "methods": [
+        {
+          "id": "crank-nicolson",
+          "name": "Crank–Nicolson",
+          "url": "/numerical-methods-atlas/en/read/elliptic/#parabolic-problems-evolving-diffusion"
+        }
+      ]
+    },
+    {
+      "id": "stationary-linear",
+      "title": "Thomas, Jacobi, Gauss–Seidel, SOR and multigrid on one Ax=b",
+      "url": "/numerical-methods-atlas/en/read/stationary-linear/",
+      "methods": [
+        {
+          "id": "thomas",
+          "name": "Thomas tridiagonal elimination",
+          "url": "/numerical-methods-atlas/en/read/stationary-linear/#thomas"
+        },
+        {
+          "id": "jacobi-iteration",
+          "name": "Jacobi iteration",
+          "url": "/numerical-methods-atlas/en/read/stationary-linear/#jacobi-iteration"
+        },
+        {
+          "id": "gauss-seidel",
+          "name": "Gauss–Seidel iteration",
+          "url": "/numerical-methods-atlas/en/read/stationary-linear/#gauss-seidel"
+        },
+        {
+          "id": "sor",
+          "name": "Successive over-relaxation / SOR",
+          "url": "/numerical-methods-atlas/en/read/stationary-linear/#sor"
+        },
+        {
+          "id": "rbgs",
+          "name": "Red-black Gauss–Seidel",
+          "url": "/numerical-methods-atlas/en/read/stationary-linear/#rbgs"
+        },
+        {
+          "id": "multigrid",
+          "name": "Geometric multigrid V-cycle",
+          "url": "/numerical-methods-atlas/en/read/stationary-linear/#multigrid"
+        }
+      ]
+    },
+    {
+      "id": "linear-algebra-steps",
+      "title": "Linear algebra: construct factors, preconditioners and eigenspaces",
+      "url": "/numerical-methods-atlas/en/read/linear-algebra-steps/",
+      "methods": [
+        {
+          "id": "jacobi-preconditioner",
+          "name": "Jacobi / diagonal preconditioning",
+          "url": "/numerical-methods-atlas/en/read/linear-algebra-steps/#jacobi-preconditioner"
+        },
+        {
+          "id": "ilu0",
+          "name": "Unpivoted ILU(0)",
+          "url": "/numerical-methods-atlas/en/read/linear-algebra-steps/#ilu0"
+        },
+        {
+          "id": "amg",
+          "name": "Algebraic multigrid / AMG",
+          "url": "/numerical-methods-atlas/en/read/linear-algebra-steps/#amg"
+        },
+        {
+          "id": "qr-svd",
+          "name": "QR, SVD and least squares",
+          "url": "/numerical-methods-atlas/en/read/linear-algebra-steps/#qr-svd"
+        },
+        {
+          "id": "eigensolvers",
+          "name": "Arnoldi and Lanczos",
+          "url": "/numerical-methods-atlas/en/read/linear-algebra-steps/#eigensolvers"
+        },
+        {
+          "id": "lu-partial-pivoting",
+          "name": "Partial-pivot LU",
+          "url": "/numerical-methods-atlas/en/read/linear-algebra-steps/#lu-partial-pivoting"
+        },
+        {
+          "id": "cholesky",
+          "name": "Cholesky factorization and triangular solves",
+          "url": "/numerical-methods-atlas/en/read/linear-algebra-steps/#cholesky"
+        },
+        {
+          "id": "minres",
+          "name": "MINRES",
+          "url": "/numerical-methods-atlas/en/read/linear-algebra-steps/#minres"
+        },
+        {
+          "id": "lobpcg",
+          "name": "LOBPCG",
+          "url": "/numerical-methods-atlas/en/read/linear-algebra-steps/#lobpcg"
+        }
+      ]
+    },
+    {
+      "id": "approximation-quadrature-steps",
+      "title": "Interpolation, quadrature and transforms: construct coefficients and weights",
+      "url": "/numerical-methods-atlas/en/read/approximation-quadrature-steps/",
+      "methods": [
+        {
+          "id": "splines",
+          "name": "Spline interpolation",
+          "url": "/numerical-methods-atlas/en/read/approximation-quadrature-steps/#splines"
+        },
+        {
+          "id": "quadrature",
+          "name": "Gauss–Legendre quadrature",
+          "url": "/numerical-methods-atlas/en/read/approximation-quadrature-steps/#quadrature"
+        },
+        {
+          "id": "chebyshev",
+          "name": "Chebyshev approximation",
+          "url": "/numerical-methods-atlas/en/read/approximation-quadrature-steps/#chebyshev"
+        },
+        {
+          "id": "wavelets",
+          "name": "Haar wavelets and the Mallat transform",
+          "url": "/numerical-methods-atlas/en/read/approximation-quadrature-steps/#wavelets"
+        },
+        {
+          "id": "gauss-kronrod",
+          "name": "Gauss–Kronrod G7/K15",
+          "url": "/numerical-methods-atlas/en/read/approximation-quadrature-steps/#gauss-kronrod"
+        },
+        {
+          "id": "tanh-sinh",
+          "name": "Tanh–sinh double-exponential quadrature",
+          "url": "/numerical-methods-atlas/en/read/approximation-quadrature-steps/#tanh-sinh"
+        },
+        {
+          "id": "smolyak-sparse-grid",
+          "name": "Smolyak sparse-grid quadrature",
+          "url": "/numerical-methods-atlas/en/read/approximation-quadrature-steps/#smolyak-sparse-grid"
+        },
+        {
+          "id": "pchip",
+          "name": "PCHIP monotone cubic Hermite interpolation",
+          "url": "/numerical-methods-atlas/en/read/approximation-quadrature-steps/#pchip"
+        }
+      ]
+    },
+    {
+      "id": "hyperbolic-diffusion",
+      "title": "Nishikawa's hyperbolic diffusion: iterate a first-order system",
+      "url": "/numerical-methods-atlas/en/read/hyperbolic-diffusion/",
+      "methods": [
+        {
+          "id": "hyperbolic-diffusion",
+          "name": "First-order hyperbolic diffusion baseline",
+          "url": "/numerical-methods-atlas/en/read/hyperbolic-diffusion/#evolve-the-solution-and-its-gradient"
+        }
+      ]
+    },
+    {
+      "id": "basis-functions",
+      "title": "Orthogonal polynomials and mesh basis functions",
+      "url": "/numerical-methods-atlas/en/read/basis-functions/",
+      "methods": [
+        {
+          "id": "legendre-basis",
+          "name": "Legendre modal basis / orthonormal scaling",
+          "url": "/numerical-methods-atlas/en/read/basis-functions/#legendre-modes-and-orthonormal-modes"
+        },
+        {
+          "id": "nodal-basis",
+          "name": "Lagrange nodal basis / GLL collocation",
+          "url": "/numerical-methods-atlas/en/read/basis-functions/#nodal-lagrange-functions-represent-the-same-space"
+        }
+      ]
+    },
+    {
+      "id": "automatic-differentiation",
+      "title": "Automatic differentiation: derivatives for numerical solvers",
+      "url": "/numerical-methods-atlas/en/read/automatic-differentiation/",
+      "methods": [
+        {
+          "id": "automatic-differentiation",
+          "name": "Automatic differentiation",
+          "url": "/numerical-methods-atlas/en/read/automatic-differentiation/#forward-mode"
+        }
+      ]
+    },
+    {
+      "id": "adjoint",
+      "title": "Implicit differentiation and adjoints: Bratu parameter sensitivity",
+      "url": "/numerical-methods-atlas/en/read/adjoint/",
+      "methods": [
+        {
+          "id": "adjoint",
+          "name": "Implicit differentiation and adjoint methods",
+          "url": "/numerical-methods-atlas/en/read/adjoint/#discrete-adjoint"
+        }
+      ]
+    },
+    {
+      "id": "nonlinear-equation-steps",
+      "title": "Nonlinear equations and optimization: linearize, accept and continue",
+      "url": "/numerical-methods-atlas/en/read/nonlinear-equation-steps/",
+      "methods": [
+        {
+          "id": "newton",
+          "name": "Armijo-damped Newton",
+          "url": "/numerical-methods-atlas/en/read/nonlinear-equation-steps/#newton"
+        },
+        {
+          "id": "newton-krylov",
+          "name": "Newton–Krylov with assembled Jacobian",
+          "url": "/numerical-methods-atlas/en/read/nonlinear-equation-steps/#newton-krylov"
+        },
+        {
+          "id": "optimization",
+          "name": "Gradient and quasi-Newton optimization",
+          "url": "/numerical-methods-atlas/en/read/nonlinear-equation-steps/#optimization"
+        },
+        {
+          "id": "pseudo-arclength-continuation",
+          "name": "Weighted pseudo-arclength continuation",
+          "url": "/numerical-methods-atlas/en/read/nonlinear-equation-steps/#pseudo-arclength-continuation"
+        },
+        {
+          "id": "jacobian-free-newton-krylov",
+          "name": "Jacobian-free Newton-Krylov",
+          "url": "/numerical-methods-atlas/en/read/nonlinear-equation-steps/#jacobian-free-newton-krylov"
+        },
+        {
+          "id": "dogleg-trust-region",
+          "name": "Dogleg trust regions",
+          "url": "/numerical-methods-atlas/en/read/nonlinear-equation-steps/#dogleg-trust-region"
+        }
+      ]
+    },
+    {
+      "id": "riemann-fluxes",
+      "title": "Godunov, HLL, HLLE, HLLC and Roe: numerical fluxes from conservation",
+      "url": "/numerical-methods-atlas/en/read/riemann-fluxes/",
+      "methods": [
+        {
+          "id": "godunov",
+          "name": "Godunov-type finite volumes",
+          "url": "/numerical-methods-atlas/en/read/riemann-fluxes/#godunov"
+        },
+        {
+          "id": "hll",
+          "name": "HLL",
+          "url": "/numerical-methods-atlas/en/read/riemann-fluxes/#hll"
+        },
+        {
+          "id": "hllc",
+          "name": "HLLC",
+          "url": "/numerical-methods-atlas/en/read/riemann-fluxes/#hllc"
+        },
+        {
+          "id": "roe",
+          "name": "Roe",
+          "url": "/numerical-methods-atlas/en/read/riemann-fluxes/#roe"
+        },
+        {
+          "id": "hlle",
+          "name": "HLLE / Einfeldt wave speeds",
+          "url": "/numerical-methods-atlas/en/read/riemann-fluxes/#hlle"
+        }
+      ]
+    },
+    {
+      "id": "hlld",
+      "title": "HLLD: construct a five-wave, four-intermediate-state flux from MHD conservation",
+      "url": "/numerical-methods-atlas/en/read/hlld/",
+      "methods": [
+        {
+          "id": "hlld",
+          "name": "HLLD MHD Riemann solver",
+          "url": "/numerical-methods-atlas/en/read/hlld/#hlld"
+        }
+      ]
+    },
+    {
+      "id": "dg-muscl-weno",
+      "title": "DG, MUSCL and WENO from one conservation law: unknowns, traces and updates",
+      "url": "/numerical-methods-atlas/en/read/dg-muscl-weno/",
+      "methods": [
+        {
+          "id": "muscl",
+          "name": "MUSCL reconstruction",
+          "url": "/numerical-methods-atlas/en/read/dg-muscl-weno/#muscl"
+        },
+        {
+          "id": "weno-js",
+          "name": "WENO5-JS",
+          "url": "/numerical-methods-atlas/en/read/dg-muscl-weno/#weno"
+        },
+        {
+          "id": "dg",
+          "name": "Discontinuous Galerkin / Legendre",
+          "url": "/numerical-methods-atlas/en/read/dg-muscl-weno/#dg"
+        },
+        {
+          "id": "rusanov",
+          "name": "Rusanov / local Lax–Friedrichs flux",
+          "url": "/numerical-methods-atlas/en/read/dg-muscl-weno/#numerical-flux"
+        },
+        {
+          "id": "weno-z",
+          "name": "FD WENO5-Z",
+          "url": "/numerical-methods-atlas/en/read/dg-muscl-weno/#weno-weights"
+        }
+      ]
+    },
+    {
+      "id": "reconstruction-flux-steps",
+      "title": "Separate reconstruction and flux: PPM, characteristics, AUSM and rotation",
+      "url": "/numerical-methods-atlas/en/read/reconstruction-flux-steps/",
+      "methods": [
+        {
+          "id": "rotated-hybrid",
+          "name": "Rotated-hybrid Riemann solver",
+          "url": "/numerical-methods-atlas/en/read/reconstruction-flux-steps/#rotated-hybrid"
+        },
+        {
+          "id": "ppm",
+          "name": "Limited PPM reconstruction",
+          "url": "/numerical-methods-atlas/en/read/reconstruction-flux-steps/#ppm"
+        },
+        {
+          "id": "characteristic-reconstruction",
+          "name": "Euler characteristic reconstruction",
+          "url": "/numerical-methods-atlas/en/read/reconstruction-flux-steps/#characteristic-reconstruction"
+        },
+        {
+          "id": "ausm",
+          "name": "AUSM-family flux splitting",
+          "url": "/numerical-methods-atlas/en/read/reconstruction-flux-steps/#ausm"
+        }
+      ]
+    },
+    {
+      "id": "limiters",
+      "title": "Slope limiters: minmod, Superbee, MC, van Leer, and van Albada",
+      "url": "/numerical-methods-atlas/en/read/limiters/",
+      "methods": [
+        {
+          "id": "minmod",
+          "name": "Minmod",
+          "url": "/numerical-methods-atlas/en/read/limiters/#five-limiter-functions"
+        },
+        {
+          "id": "superbee",
+          "name": "Superbee",
+          "url": "/numerical-methods-atlas/en/read/limiters/#five-limiter-functions"
+        },
+        {
+          "id": "mc",
+          "name": "Monotonized central / MC",
+          "url": "/numerical-methods-atlas/en/read/limiters/#five-limiter-functions"
+        },
+        {
+          "id": "van-leer",
+          "name": "Van Leer limiter",
+          "url": "/numerical-methods-atlas/en/read/limiters/#five-limiter-functions"
+        },
+        {
+          "id": "van-albada",
+          "name": "Clipped Van Albada limiter",
+          "url": "/numerical-methods-atlas/en/read/limiters/#five-limiter-functions"
+        }
+      ]
+    },
+    {
+      "id": "advanced-limiters",
+      "title": "Advanced limiters: TVB and positivity preservation",
+      "url": "/numerical-methods-atlas/en/read/advanced-limiters/",
+      "methods": [
+        {
+          "id": "tvb",
+          "name": "TVB modified minmod",
+          "url": "/numerical-methods-atlas/en/read/advanced-limiters/#tvb-modified-minmod"
+        },
+        {
+          "id": "positive-scaling",
+          "name": "Mean-preserving positive-state scaling",
+          "url": "/numerical-methods-atlas/en/read/advanced-limiters/#a-mean-preserving-scaling-building-block"
+        }
+      ]
+    },
+    {
+      "id": "level-set",
+      "title": "Level sets: moving interfaces and comparison with VOF",
+      "url": "/numerical-methods-atlas/en/read/level-set/",
+      "methods": [
+        {
+          "id": "level-set",
+          "name": "Level-set method",
+          "url": "/numerical-methods-atlas/en/read/level-set/#advection"
+        }
+      ]
+    },
+    {
+      "id": "keep",
+      "title": "KEEP schemes: preserve the smooth-flow balance, test the limits",
+      "url": "/numerical-methods-atlas/en/read/keep/",
+      "methods": [
+        {
+          "id": "keep",
+          "name": "Original Cartesian KEEP split flux",
+          "url": "/numerical-methods-atlas/en/read/keep/#the-implemented-two-point-flux"
+        }
+      ]
+    },
+    {
+      "id": "advanced",
+      "title": "Preconditioning, dual time stepping, and residual distribution",
+      "url": "/numerical-methods-atlas/en/read/advanced/",
+      "methods": [
+        {
+          "id": "dual-time",
+          "name": "Dual time stepping",
+          "url": "/numerical-methods-atlas/en/read/advanced/#dual-time-stepping"
+        }
+      ]
+    },
+    {
+      "id": "low-mach-preconditioning",
+      "title": "Preconditioning matrices, low Mach numbers, sonic points and entropy fixes",
+      "url": "/numerical-methods-atlas/en/read/low-mach-preconditioning/",
+      "methods": [
+        {
+          "id": "entropy-fix",
+          "name": "Acoustic Roe entropy correction",
+          "url": "/numerical-methods-atlas/en/read/low-mach-preconditioning/#transonic-entropy-fix"
+        },
+        {
+          "id": "low-mach-preconditioning",
+          "name": "Low-Mach PDE preconditioning",
+          "url": "/numerical-methods-atlas/en/read/low-mach-preconditioning/#weiss-smith-example"
+        }
+      ]
+    },
+    {
+      "id": "steady-runge-kutta",
+      "title": "Damping Runge–Kutta iterations for steady solutions",
+      "url": "/numerical-methods-atlas/en/read/steady-runge-kutta/",
+      "methods": [
+        {
+          "id": "jameson-steady-rk",
+          "name": "Jameson-type steady multistage Runge–Kutta",
+          "url": "/numerical-methods-atlas/en/read/steady-runge-kutta/#jameson-four-stage"
+        }
+      ]
+    },
+    {
+      "id": "spatial-assembly-steps",
+      "title": "Spatial constructions: finite elements, residuals, characteristics and fractions",
+      "url": "/numerical-methods-atlas/en/read/spatial-assembly-steps/",
+      "methods": [
+        {
+          "id": "p1-fem",
+          "name": "Continuous P1 Galerkin FEM",
+          "url": "/numerical-methods-atlas/en/read/spatial-assembly-steps/#p1-fem"
+        },
+        {
+          "id": "residual-distribution",
+          "name": "Scalar residual distribution",
+          "url": "/numerical-methods-atlas/en/read/spatial-assembly-steps/#residual-distribution"
+        },
+        {
+          "id": "vof",
+          "name": "VOF (1D geometric transport)",
+          "url": "/numerical-methods-atlas/en/read/spatial-assembly-steps/#vof"
+        },
+        {
+          "id": "q1-fem",
+          "name": "Q1 FEM for scalar diffusion and mapped vector BVPs",
+          "url": "/numerical-methods-atlas/en/read/spatial-assembly-steps/#q1-fem"
+        },
+        {
+          "id": "semi-lagrangian",
+          "name": "Semi-Lagrangian transport: a limited prescribed sphere rotation",
+          "url": "/numerical-methods-atlas/en/read/spatial-assembly-steps/#semi-lagrangian"
+        }
+      ]
+    },
+    {
+      "id": "spectral-element",
+      "title": "Spectral elements: high-order finite elements and 2D Poisson",
+      "url": "/numerical-methods-atlas/en/read/spectral-element/",
+      "methods": [
+        {
+          "id": "spectral-element",
+          "name": "Spectral element method (SEM)",
+          "url": "/numerical-methods-atlas/en/read/spectral-element/#gll"
+        }
+      ]
+    },
+    {
+      "id": "flux-reconstruction",
+      "title": "Flux reconstruction: flux correction, DG and 1D periodic advection",
+      "url": "/numerical-methods-atlas/en/read/flux-reconstruction/",
+      "methods": [
+        {
+          "id": "flux-reconstruction",
+          "name": "Flux reconstruction (FR)",
+          "url": "/numerical-methods-atlas/en/read/flux-reconstruction/#corrected-flux"
+        }
+      ]
+    },
+    {
+      "id": "ale",
+      "title": "Arbitrary Lagrangian–Eulerian methods",
+      "url": "/numerical-methods-atlas/en/read/ale/",
+      "methods": [
+        {
+          "id": "ale",
+          "name": "ALE uniform-state / geometric-conservation model",
+          "url": "/numerical-methods-atlas/en/read/ale/#the-flux-is-relative-to-the-moving-face"
+        }
+      ]
+    },
+    {
+      "id": "cip",
+      "title": "CIP: carry the value and the gradient",
+      "url": "/numerical-methods-atlas/en/read/cip/",
+      "methods": [
+        {
+          "id": "cip",
+          "name": "Cubic-Hermite CIP",
+          "url": "/numerical-methods-atlas/en/read/cip/#four-endpoint-constraints-determine-a-cubic"
+        }
+      ]
+    },
+    {
+      "id": "incompressible",
+      "title": "Incompressible flow: project with compatible discrete operators",
+      "url": "/numerical-methods-atlas/en/read/incompressible/",
+      "methods": [
+        {
+          "id": "projection",
+          "name": "MAC pressure projection",
+          "url": "/numerical-methods-atlas/en/read/incompressible/#1968-the-projection-branch"
+        }
+      ]
+    },
+    {
+      "id": "particles-sph",
+      "title": "Particle methods and smoothed particle hydrodynamics",
+      "url": "/numerical-methods-atlas/en/read/particles-sph/",
+      "methods": [
+        {
+          "id": "sph",
+          "name": "SPH kernel reconstruction",
+          "url": "/numerical-methods-atlas/en/read/particles-sph/#from-an-integral-to-particles"
+        }
+      ]
+    },
+    {
+      "id": "lattice-boltzmann",
+      "title": "Lattice Boltzmann: collide, stream, recover fluid motion",
+      "url": "/numerical-methods-atlas/en/read/lattice-boltzmann/",
+      "methods": [
+        {
+          "id": "d2q9-bgk",
+          "name": "D2Q9–BGK collision and streaming",
+          "url": "/numerical-methods-atlas/en/read/lattice-boltzmann/#1954-1992-2002"
+        },
+        {
+          "id": "guo",
+          "name": "Guo forcing",
+          "url": "/numerical-methods-atlas/en/read/lattice-boltzmann/#1954-1992-2002"
+        }
+      ]
+    },
+    {
+      "id": "coupled-field-steps",
+      "title": "Coupled fields and particles: shared edges, walls, forces and collisions",
+      "url": "/numerical-methods-atlas/en/read/coupled-field-steps/",
+      "methods": [
+        {
+          "id": "ct",
+          "name": "Constrained transport / CT",
+          "url": "/numerical-methods-atlas/en/read/coupled-field-steps/#ct"
+        },
+        {
+          "id": "glm",
+          "name": "GLM divergence cleaning",
+          "url": "/numerical-methods-atlas/en/read/coupled-field-steps/#glm"
+        },
+        {
+          "id": "bounce-back",
+          "name": "Half-way bounce-back",
+          "url": "/numerical-methods-atlas/en/read/coupled-field-steps/#bounce-back"
+        },
+        {
+          "id": "gsph",
+          "name": "Godunov SPH / GSPH",
+          "url": "/numerical-methods-atlas/en/read/coupled-field-steps/#gsph"
+        },
+        {
+          "id": "pic",
+          "name": "Electrostatic PIC",
+          "url": "/numerical-methods-atlas/en/read/coupled-field-steps/#pic"
+        },
+        {
+          "id": "radiation-transport",
+          "name": "Radiation transport and moment methods",
+          "url": "/numerical-methods-atlas/en/read/coupled-field-steps/#radiation-transport"
+        },
+        {
+          "id": "dsmc",
+          "name": "DSMC and kinetic transport",
+          "url": "/numerical-methods-atlas/en/read/coupled-field-steps/#dsmc"
+        }
+      ]
+    },
+    {
+      "id": "particle-field-steps",
+      "title": "Particles and long-range fields: assignment, kernels and translations",
+      "url": "/numerical-methods-atlas/en/read/particle-field-steps/",
+      "methods": [
+        {
+          "id": "cic",
+          "name": "Cloud-in-cell assignment and interpolation",
+          "url": "/numerical-methods-atlas/en/read/particle-field-steps/#cic"
+        },
+        {
+          "id": "pm",
+          "name": "FFT particle–mesh forces",
+          "url": "/numerical-methods-atlas/en/read/particle-field-steps/#pm"
+        },
+        {
+          "id": "barnes-hut",
+          "name": "Barnes–Hut octree",
+          "url": "/numerical-methods-atlas/en/read/particle-field-steps/#barnes-hut"
+        },
+        {
+          "id": "multipole",
+          "name": "Monopole and second-moment expansion",
+          "url": "/numerical-methods-atlas/en/read/particle-field-steps/#multipole"
+        },
+        {
+          "id": "p3m",
+          "name": "P³M short-range correction",
+          "url": "/numerical-methods-atlas/en/read/particle-field-steps/#p3m"
+        },
+        {
+          "id": "treepm",
+          "name": "TreePM force splitting",
+          "url": "/numerical-methods-atlas/en/read/particle-field-steps/#treepm"
+        },
+        {
+          "id": "fmm",
+          "name": "FMM (2D logarithmic kernel)",
+          "url": "/numerical-methods-atlas/en/read/particle-field-steps/#fmm"
+        },
+        {
+          "id": "pme",
+          "name": "Particle mesh Ewald / PME",
+          "url": "/numerical-methods-atlas/en/read/particle-field-steps/#pme"
+        },
+        {
+          "id": "spme",
+          "name": "Smooth particle mesh Ewald / SPME",
+          "url": "/numerical-methods-atlas/en/read/particle-field-steps/#spme"
+        }
+      ]
+    },
+    {
+      "id": "gravity-boundaries",
+      "title": "Gravity kernels: isolated FFTs and a periodic slab",
+      "url": "/numerical-methods-atlas/en/read/gravity-boundaries/",
+      "methods": [
+        {
+          "id": "hockney",
+          "name": "Isolated doubled-grid FFT convolution",
+          "url": "/numerical-methods-atlas/en/read/gravity-boundaries/#isolated-gravity-linear-convolution-on-a-doubled-grid"
+        },
+        {
+          "id": "slab",
+          "name": "Horizontal-periodic slab Green-function FFT",
+          "url": "/numerical-methods-atlas/en/read/gravity-boundaries/#horizontal-fourier-transform-of-a-slab"
+        }
+      ]
+    },
+    {
+      "id": "variable-eddington",
+      "title": "Variable Eddington factors and tensors: closing moments with angular transport",
+      "url": "/numerical-methods-atlas/en/read/variable-eddington/",
+      "methods": [
+        {
+          "id": "variable-eddington-factor",
+          "name": "Variable Eddington factor (1D VEF)",
+          "url": "/numerical-methods-atlas/en/read/variable-eddington/#model"
+        },
+        {
+          "id": "variable-eddington-tensor",
+          "name": "Variable Eddington tensor (VET)",
+          "url": "/numerical-methods-atlas/en/read/variable-eddington/#model"
+        }
+      ]
+    },
+    {
+      "id": "ewald",
+      "title": "Ewald summation",
+      "url": "/numerical-methods-atlas/en/read/ewald/",
+      "methods": [
+        {
+          "id": "ewald",
+          "name": "Ewald summation",
+          "url": "/numerical-methods-atlas/en/read/ewald/#model"
+        }
+      ]
+    },
+    {
+      "id": "slab-ewald",
+      "title": "Slab electrostatics and 2D-periodic Ewald",
+      "url": "/numerical-methods-atlas/en/read/slab-ewald/",
+      "methods": [
+        {
+          "id": "slab-ewald",
+          "name": "Slab electrostatics and 2D-periodic Ewald",
+          "url": "/numerical-methods-atlas/en/read/slab-ewald/#model"
+        }
+      ]
+    },
+    {
+      "id": "fdtd",
+      "title": "Yee FDTD: foundations and verified examples",
+      "url": "/numerical-methods-atlas/en/read/fdtd/",
+      "methods": [
+        {
+          "id": "fdtd",
+          "name": "Yee finite-difference time-domain method",
+          "url": "/numerical-methods-atlas/en/read/fdtd/#algorithm"
+        }
+      ]
+    },
+    {
+      "id": "quantum-chemistry",
+      "title": "Quantum chemistry and DFT: approximations and equations",
+      "url": "/numerical-methods-atlas/en/read/quantum-chemistry/",
+      "methods": [
+        {
+          "id": "schrodinger",
+          "name": "Schrodinger eigenproblems",
+          "url": "/numerical-methods-atlas/en/read/quantum-chemistry/#schrodinger"
+        },
+        {
+          "id": "electronic-bases",
+          "name": "Electronic-structure basis sets",
+          "url": "/numerical-methods-atlas/en/read/quantum-chemistry/#electronic-bases"
+        },
+        {
+          "id": "kohn-sham-dft",
+          "name": "Kohn–Sham density functional theory / DFT",
+          "url": "/numerical-methods-atlas/en/read/quantum-chemistry/#kohn-sham-dft"
+        },
+        {
+          "id": "scf",
+          "name": "Self-consistent field iteration / SCF",
+          "url": "/numerical-methods-atlas/en/read/quantum-chemistry/#scf"
+        },
+        {
+          "id": "hartree-poisson",
+          "name": "Coulomb and Hartree potentials",
+          "url": "/numerical-methods-atlas/en/read/quantum-chemistry/#hartree-poisson"
+        },
+        {
+          "id": "xc-functionals",
+          "name": "LDA, GGA and hybrid functionals",
+          "url": "/numerical-methods-atlas/en/read/quantum-chemistry/#xc-functionals"
+        },
+        {
+          "id": "band-symmetry",
+          "name": "Band symmetry groups and irreducible representations",
+          "url": "/numerical-methods-atlas/en/read/quantum-chemistry/#band-symmetry"
+        },
+        {
+          "id": "mp2",
+          "name": "MP2 perturbation theory",
+          "url": "/numerical-methods-atlas/en/read/quantum-chemistry/#mp2"
+        },
+        {
+          "id": "configuration-interaction",
+          "name": "Configuration interaction / CI",
+          "url": "/numerical-methods-atlas/en/read/quantum-chemistry/#configuration-interaction"
+        },
+        {
+          "id": "born-oppenheimer-md",
+          "name": "Born–Oppenheimer molecular dynamics / BOMD",
+          "url": "/numerical-methods-atlas/en/read/quantum-chemistry/#born-oppenheimer-md"
+        }
+      ]
+    },
+    {
       "id": "electronic-structure-steps",
       "title": "Electronic structure: determine operators, amplitudes and orbitals",
       "url": "/numerical-methods-atlas/en/read/electronic-structure-steps/",
@@ -321,6 +1099,83 @@
           "id": "car-parrinello-md",
           "name": "Car–Parrinello MD (CPMD)",
           "url": "/numerical-methods-atlas/en/read/electronic-structure-steps/#car-parrinello-md"
+        }
+      ]
+    },
+    {
+      "id": "periodic-dft",
+      "title": "Periodic DFT: Γ points, k-point integration, basis sets, SCF and an independent reference",
+      "url": "/numerical-methods-atlas/en/read/periodic-dft/",
+      "methods": [
+        {
+          "id": "k-point",
+          "name": "Periodic electronic structure and k-point sampling",
+          "url": "/numerical-methods-atlas/en/read/periodic-dft/#kpoint-quadrature"
+        }
+      ]
+    },
+    {
+      "id": "monte-carlo",
+      "title": "Monte Carlo integration",
+      "url": "/numerical-methods-atlas/en/read/monte-carlo/",
+      "methods": [
+        {
+          "id": "monte-carlo",
+          "name": "Monte Carlo integration",
+          "url": "/numerical-methods-atlas/en/read/monte-carlo/#model"
+        }
+      ]
+    },
+    {
+      "id": "mcmc",
+      "title": "Markov-chain Monte Carlo / MCMC",
+      "url": "/numerical-methods-atlas/en/read/mcmc/",
+      "methods": [
+        {
+          "id": "mcmc",
+          "name": "Markov-chain Monte Carlo / MCMC",
+          "url": "/numerical-methods-atlas/en/read/mcmc/#model"
+        }
+      ]
+    },
+    {
+      "id": "sde",
+      "title": "Stochastic differential equations",
+      "url": "/numerical-methods-atlas/en/read/sde/",
+      "methods": [
+        {
+          "id": "sde",
+          "name": "Stochastic differential equations",
+          "url": "/numerical-methods-atlas/en/read/sde/#model"
+        }
+      ]
+    },
+    {
+      "id": "probability-learning-steps",
+      "title": "Stochastic processes and learning: transitions, losses and updates",
+      "url": "/numerical-methods-atlas/en/read/probability-learning-steps/",
+      "methods": [
+        {
+          "id": "pinn-operators",
+          "name": "PINNs and FNOs",
+          "url": "/numerical-methods-atlas/en/read/probability-learning-steps/#pinn-operators"
+        },
+        {
+          "id": "gillespie-ssa",
+          "name": "Gillespie direct stochastic simulation (SSA)",
+          "url": "/numerical-methods-atlas/en/read/probability-learning-steps/#gillespie-ssa"
+        }
+      ]
+    },
+    {
+      "id": "thermostats",
+      "title": "Thermostats: temperature control and distributions",
+      "url": "/numerical-methods-atlas/en/read/thermostats/",
+      "methods": [
+        {
+          "id": "stochastic-velocity-rescaling",
+          "name": "Stochastic velocity rescaling (CSVR)",
+          "url": "/numerical-methods-atlas/en/read/thermostats/#csvr-exact"
         }
       ]
     },
@@ -385,228 +1240,116 @@
           "url": "/numerical-methods-atlas/en/read/thermostat-equations/#lowe-andersen"
         }
       ]
-    },
+    }
+  ],
+  "fields": [
     {
-      "id": "approximation-quadrature-steps",
-      "title": "Interpolation, quadrature and transforms: construct coefficients and weights",
-      "url": "/numerical-methods-atlas/en/read/approximation-quadrature-steps/",
-      "methods": [
-        {
-          "id": "splines",
-          "name": "Spline interpolation",
-          "url": "/numerical-methods-atlas/en/read/approximation-quadrature-steps/#splines"
-        },
-        {
-          "id": "pchip",
-          "name": "PCHIP monotone cubic Hermite interpolation",
-          "url": "/numerical-methods-atlas/en/read/approximation-quadrature-steps/#pchip"
-        },
-        {
-          "id": "chebyshev",
-          "name": "Chebyshev approximation",
-          "url": "/numerical-methods-atlas/en/read/approximation-quadrature-steps/#chebyshev"
-        },
-        {
-          "id": "wavelets",
-          "name": "Haar wavelets and the Mallat transform",
-          "url": "/numerical-methods-atlas/en/read/approximation-quadrature-steps/#wavelets"
-        },
-        {
-          "id": "quadrature",
-          "name": "Gauss–Legendre quadrature",
-          "url": "/numerical-methods-atlas/en/read/approximation-quadrature-steps/#quadrature"
-        },
-        {
-          "id": "gauss-kronrod",
-          "name": "Gauss–Kronrod G7/K15",
-          "url": "/numerical-methods-atlas/en/read/approximation-quadrature-steps/#gauss-kronrod"
-        },
-        {
-          "id": "tanh-sinh",
-          "name": "Tanh–sinh double-exponential quadrature",
-          "url": "/numerical-methods-atlas/en/read/approximation-quadrature-steps/#tanh-sinh"
-        },
-        {
-          "id": "smolyak-sparse-grid",
-          "name": "Smolyak sparse-grid quadrature",
-          "url": "/numerical-methods-atlas/en/read/approximation-quadrature-steps/#smolyak-sparse-grid"
-        }
+      "id": "foundations-time",
+      "title": "Foundations, error and time integration",
+      "chapters": [
+        "spatial-differences",
+        "time-integration",
+        "time-step-updates",
+        "stiff-adaptive-steps",
+        "constrained-time-steps",
+        "runge-kutta",
+        "operator-splitting",
+        "symplectic"
       ]
     },
     {
-      "id": "particle-field-steps",
-      "title": "Particles and long-range fields: assignment, kernels and translations",
-      "url": "/numerical-methods-atlas/en/read/particle-field-steps/",
-      "methods": [
-        {
-          "id": "cic",
-          "name": "Cloud-in-cell assignment and interpolation",
-          "url": "/numerical-methods-atlas/en/read/particle-field-steps/#cic"
-        },
-        {
-          "id": "pm",
-          "name": "FFT particle–mesh forces",
-          "url": "/numerical-methods-atlas/en/read/particle-field-steps/#pm"
-        },
-        {
-          "id": "barnes-hut",
-          "name": "Barnes–Hut octree",
-          "url": "/numerical-methods-atlas/en/read/particle-field-steps/#barnes-hut"
-        },
-        {
-          "id": "multipole",
-          "name": "Monopole and second-moment expansion",
-          "url": "/numerical-methods-atlas/en/read/particle-field-steps/#multipole"
-        },
-        {
-          "id": "p3m",
-          "name": "P³M short-range correction",
-          "url": "/numerical-methods-atlas/en/read/particle-field-steps/#p3m"
-        },
-        {
-          "id": "treepm",
-          "name": "TreePM force splitting",
-          "url": "/numerical-methods-atlas/en/read/particle-field-steps/#treepm"
-        },
-        {
-          "id": "fmm",
-          "name": "FMM (2D logarithmic kernel)",
-          "url": "/numerical-methods-atlas/en/read/particle-field-steps/#fmm"
-        },
-        {
-          "id": "pme",
-          "name": "Particle mesh Ewald / PME",
-          "url": "/numerical-methods-atlas/en/read/particle-field-steps/#pme"
-        },
-        {
-          "id": "spme",
-          "name": "Smooth particle mesh Ewald / SPME",
-          "url": "/numerical-methods-atlas/en/read/particle-field-steps/#spme"
-        }
+      "id": "linear-approximation",
+      "title": "Elliptic problems, linear algebra and approximation",
+      "chapters": [
+        "krylov-methods",
+        "fourier-spectral",
+        "elliptic",
+        "stationary-linear",
+        "linear-algebra-steps",
+        "approximation-quadrature-steps",
+        "hyperbolic-diffusion",
+        "basis-functions"
       ]
     },
     {
-      "id": "reconstruction-flux-steps",
-      "title": "Separate reconstruction and flux: PPM, characteristics, AUSM and rotation",
-      "url": "/numerical-methods-atlas/en/read/reconstruction-flux-steps/",
-      "methods": [
-        {
-          "id": "ppm",
-          "name": "Limited PPM reconstruction",
-          "url": "/numerical-methods-atlas/en/read/reconstruction-flux-steps/#ppm"
-        },
-        {
-          "id": "characteristic-reconstruction",
-          "name": "Euler characteristic reconstruction",
-          "url": "/numerical-methods-atlas/en/read/reconstruction-flux-steps/#characteristic-reconstruction"
-        },
-        {
-          "id": "ausm",
-          "name": "AUSM-family flux splitting",
-          "url": "/numerical-methods-atlas/en/read/reconstruction-flux-steps/#ausm"
-        },
-        {
-          "id": "rotated-hybrid",
-          "name": "Rotated-hybrid Riemann solver",
-          "url": "/numerical-methods-atlas/en/read/reconstruction-flux-steps/#rotated-hybrid"
-        }
+      "id": "differentiation-inverse",
+      "title": "Differentiation, optimization and inverse problems",
+      "chapters": [
+        "automatic-differentiation",
+        "adjoint",
+        "nonlinear-equation-steps"
       ]
     },
     {
-      "id": "spatial-assembly-steps",
-      "title": "Spatial constructions: finite elements, residuals, characteristics and fractions",
-      "url": "/numerical-methods-atlas/en/read/spatial-assembly-steps/",
-      "methods": [
-        {
-          "id": "p1-fem",
-          "name": "Continuous P1 Galerkin FEM",
-          "url": "/numerical-methods-atlas/en/read/spatial-assembly-steps/#p1-fem"
-        },
-        {
-          "id": "q1-fem",
-          "name": "Q1 FEM for scalar diffusion and mapped vector BVPs",
-          "url": "/numerical-methods-atlas/en/read/spatial-assembly-steps/#q1-fem"
-        },
-        {
-          "id": "residual-distribution",
-          "name": "Scalar residual distribution",
-          "url": "/numerical-methods-atlas/en/read/spatial-assembly-steps/#residual-distribution"
-        },
-        {
-          "id": "semi-lagrangian",
-          "name": "Semi-Lagrangian transport: a limited prescribed sphere rotation",
-          "url": "/numerical-methods-atlas/en/read/spatial-assembly-steps/#semi-lagrangian"
-        },
-        {
-          "id": "vof",
-          "name": "VOF (1D geometric transport)",
-          "url": "/numerical-methods-atlas/en/read/spatial-assembly-steps/#vof"
-        }
+      "id": "conservation-shocks",
+      "title": "Fluids, shocks and steady solvers",
+      "chapters": [
+        "riemann-fluxes",
+        "hlld",
+        "dg-muscl-weno",
+        "reconstruction-flux-steps",
+        "limiters",
+        "advanced-limiters",
+        "level-set",
+        "keep",
+        "advanced",
+        "low-mach-preconditioning",
+        "steady-runge-kutta"
       ]
     },
     {
-      "id": "coupled-field-steps",
-      "title": "Coupled fields and particles: shared edges, walls, forces and collisions",
-      "url": "/numerical-methods-atlas/en/read/coupled-field-steps/",
-      "methods": [
-        {
-          "id": "ct",
-          "name": "Constrained transport / CT",
-          "url": "/numerical-methods-atlas/en/read/coupled-field-steps/#ct"
-        },
-        {
-          "id": "glm",
-          "name": "GLM divergence cleaning",
-          "url": "/numerical-methods-atlas/en/read/coupled-field-steps/#glm"
-        },
-        {
-          "id": "bounce-back",
-          "name": "Half-way bounce-back",
-          "url": "/numerical-methods-atlas/en/read/coupled-field-steps/#bounce-back"
-        },
-        {
-          "id": "pic",
-          "name": "Electrostatic PIC",
-          "url": "/numerical-methods-atlas/en/read/coupled-field-steps/#pic"
-        },
-        {
-          "id": "gsph",
-          "name": "Godunov SPH / GSPH",
-          "url": "/numerical-methods-atlas/en/read/coupled-field-steps/#gsph"
-        },
-        {
-          "id": "radiation-transport",
-          "name": "Radiation transport and moment methods",
-          "url": "/numerical-methods-atlas/en/read/coupled-field-steps/#radiation-transport"
-        },
-        {
-          "id": "dsmc",
-          "name": "DSMC and kinetic transport",
-          "url": "/numerical-methods-atlas/en/read/coupled-field-steps/#dsmc"
-        }
+      "id": "meshes-coupled",
+      "title": "Meshes, finite elements and coupled equations",
+      "chapters": [
+        "spatial-assembly-steps",
+        "spectral-element",
+        "flux-reconstruction",
+        "ale",
+        "cip",
+        "incompressible"
       ]
     },
     {
-      "id": "probability-learning-steps",
-      "title": "Stochastic processes and learning: transitions, losses and updates",
-      "url": "/numerical-methods-atlas/en/read/probability-learning-steps/",
-      "methods": [
-        {
-          "id": "gillespie-ssa",
-          "name": "Gillespie direct stochastic simulation (SSA)",
-          "url": "/numerical-methods-atlas/en/read/probability-learning-steps/#gillespie-ssa"
-        },
-        {
-          "id": "pinn-operators",
-          "name": "PINNs and FNOs",
-          "url": "/numerical-methods-atlas/en/read/probability-learning-steps/#pinn-operators"
-        }
+      "id": "particles-transport",
+      "title": "Particles, kinetic methods and transport",
+      "chapters": [
+        "particles-sph",
+        "lattice-boltzmann",
+        "coupled-field-steps",
+        "particle-field-steps",
+        "gravity-boundaries",
+        "variable-eddington"
+      ]
+    },
+    {
+      "id": "fields-electronic",
+      "title": "Electromagnetic fields, electrostatics and electronic structure",
+      "chapters": [
+        "ewald",
+        "slab-ewald",
+        "fdtd",
+        "quantum-chemistry",
+        "electronic-structure-steps",
+        "periodic-dft"
+      ]
+    },
+    {
+      "id": "stochastic-models",
+      "title": "Stochastic computation, biology and temperature control",
+      "chapters": [
+        "monte-carlo",
+        "mcmc",
+        "sde",
+        "probability-learning-steps",
+        "thermostats",
+        "thermostat-equations"
       ]
     }
   ],
   "source_sha256": {
-    "catalog/atlas-equation-guide.json": "38315c6b3937fefee7ffbd1429446e3876c12cf3caea193b9eacea230cfcac3c",
+    "catalog/atlas-equation-guide.json": "1522ead7dfccc6e4515d6d3cca52f2452b83593f86e32af6babf3401cfbf20f5",
     "catalog/atlas-methods.json": "0cc0a7140dd7fbf6563ce88d986f2333a931a6bfc44a6f4da5dae8c6e280292a",
-    "catalog/atlas-detailed-reading.json": "37f91292a8c8bd2348beb3d88be69396a991c7c0b8d908d9ef672250a17dbdbd"
+    "catalog/atlas-detailed-reading.json": "37f91292a8c8bd2348beb3d88be69396a991c7c0b8d908d9ef672250a17dbdbd",
+    "catalog/atlas-reading-index.json": "dfe856b12bccadde77973d51cc07ebf020022204b3013fe9a9c189bb702d194c"
   }
 }

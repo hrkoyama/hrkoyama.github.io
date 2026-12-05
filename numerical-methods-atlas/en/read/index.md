@@ -6,7 +6,7 @@ This index covers every chapter and resource in 10 categories. The learning guid
 
 [Learning guide (suggested order)](https://hrkoyama.github.io/numerical-methods-atlas/explore/?lang=en)
 
-[Follow the equations: 15 chapters](https://hrkoyama.github.io/numerical-methods-atlas/en/equation-guide/) — Choose a method to jump directly to its defining equations or update formulas. Choose a chapter title to read the whole chapter.
+[Equations for every method](https://hrkoyama.github.io/numerical-methods-atlas/en/equation-guide/) — Browse existing explanations and added chapters together. Choose a method to jump to its defining equations or update formulas, or a chapter title to read the whole chapter.
 
 ## [Numerical foundations: a 19-chapter beginner course](https://hrkoyama.github.io/numerical-methods-atlas/learn/numerical-foundations/en/)
 
