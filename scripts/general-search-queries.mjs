@@ -7,3 +7,6 @@ export function generalSearchPlan(batch=null,repetitions=3){
  const cases=rows.flatMap(row=>['atlas','all'].flatMap(scope=>['ja','en'].map(language=>({...row,scope,language}))));
  return {inventory_sha256:createHash('sha256').update(JSON.stringify(inventory)).digest('hex'),raw_queries:inventory.length,batch,repetitions,cases,expected_samples:cases.length*repetitions};
 }
+// Match the existing UI's direct cards before its related-page disclosure.
+// Do not change the complete engine ranking or remove any result.
+export function generalSearchDisplayRows(results){const direct=row=>row.kind==='method'||row.executionPriority||row.entityPriority;return[...results.filter(direct),...results.filter(row=>!direct(row))];}
