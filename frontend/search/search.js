@@ -90,14 +90,18 @@ async function render() {
     matches=[];status.textContent=words('ready',{count});showRows();return;
   }
   status.textContent=words('loading');
-  let engine;
-  try {engine=await load(scope);matches=await engine(query,locale(),scope);} catch {
+  let found;
+  try {
+    const engine=await load(scope);if(ticket!==version)return;
+    found=await engine(query,locale(),scope);
+  } catch {
     if (ticket!==version)return;
     status.textContent=words('failed');results.replaceChildren();related.hidden=true;more.hidden=true;return;
   }
   // Ignore an earlier response if the user changed the fragment during the fetch.
   if (ticket!==version)return;
   if (query!==readQuery()) {render();return;}
+  matches=found;
   const methods=matches.filter(row=>row.kind==='method').length;
   const executions=matches.filter(row=>row.executionPriority).length;
   const equations=matches.filter(row=>row.entityPriority&&row.kind==='equation').length;
