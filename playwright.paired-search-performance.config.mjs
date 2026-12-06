@@ -1,0 +1,2 @@
+import original from './playwright.general-search-performance.config.mjs';
+export default {...original,testMatch:'paired-general-search.spec.mjs',webServer:[original.webServer,{...original.webServer,command:'python3 -B scripts/serve-search-paired.py --port 4199 --revision b51700592b417423043c286c1018368890c07bcd --candidate 40c5dc922f55abb0c701f6110060522d0e6ecf8b',url:'http://127.0.0.1:4199/'}]};
