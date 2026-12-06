@@ -158,7 +158,7 @@ test('execution search retains same-site path validation and renders untrusted l
     globalThis.document={getElementById:id=>nodes[id],querySelectorAll:()=>[],
       createElement:tag=>{const node=new Element(tag);created.push(node);return node;},
       createTextNode:value=>({textContent:value})};
-    globalThis.fetch=async()=>({ok:true,json:async()=>({entries:[item(valid)]})});
+    globalThis.fetch=async url=>new URL(url,'https://hrkoyama.github.io').pathname.endsWith('/atlas-paged-index.json')?{ok:false,status:404}:{ok:true,json:async()=>({entries:[item(valid)]})};
     wireHomeSearch();
     form.listeners.submit({preventDefault(){}});
     await new Promise(resolve=>setTimeout(resolve,0));

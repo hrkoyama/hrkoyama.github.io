@@ -186,7 +186,7 @@ test('both live searches display cross-navigation for all six result types witho
           }
           assert.equal(descendants(rendered[0]).filter(node=>node.tag==='img').length,1,'one real saved preview');
         }
-        assert.equal(dom.fetches.length,1,'each entry point caches its fixed public index');
+        assert.deepEqual(dom.fetches.map(({url})=>new URL(url,origin).pathname).sort(),kind==='home'?['/search/atlas-paged-index.json','/search/atlas-route-index.json']:['/search/index.json'],'each entry point caches its fixed public index and probes an absent paged index only once');
         for(const fetch of dom.fetches){const url=new URL(fetch.url,origin);assert.ok(!url.href.includes('zaf'));assert.ok(!url.searchParams.has('q'));assert.ok(!url.hash);}
         assert.ok(dom.historyWrites.every(url=>!new URL(url,origin).searchParams.has('q')));
         assert.ok(!dom.location.search.includes('q='));

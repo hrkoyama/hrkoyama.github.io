@@ -81,7 +81,7 @@ SITE_TOOLS = frozenset("scripts/" + name for name in (
     "fixtures/search-method-latency-preservation.mjs", "fixtures/search-method-latency-extension-2026-12-05.json",
     "search_assets.py", "build-search.py", "wait-search-publication.py",
     "search-failure-order.test.mjs",
-    "search-assets.test.mjs", "atlas-compact-codec.test.mjs", "atlas-search-inventory.test.mjs",
+    "search-assets.test.mjs", "atlas-compact-codec.test.mjs", "atlas-search-inventory.test.mjs", "atlas-discovery-search.test.mjs", "atlas-search-navigation.test.mjs",
     "atlas-priority1.test.mjs",
     "atlas-batch38-47.test.mjs", "fixtures/search-performance-projection.mjs",
     "fixtures/search-performance-extension-2026-12-05.json",

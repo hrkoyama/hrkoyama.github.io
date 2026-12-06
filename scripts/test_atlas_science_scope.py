@@ -152,7 +152,7 @@ class ScienceSelectionTests(unittest.TestCase):
                'search/method-query-names.mjs','search/atlas-method-routes.json','search/method-routes.json',
                'search/atlas-method-checks.json','search/method-checks.json',
                'scripts/search-assets.test.mjs','scripts/atlas-compact-codec.test.mjs',
-               'scripts/atlas-search-inventory.test.mjs',
+               'scripts/atlas-search-inventory.test.mjs','scripts/atlas-discovery-search.test.mjs','scripts/atlas-search-navigation.test.mjs',
                'scripts/atlas-priority1.test.mjs',
                'scripts/fixtures/search-method-latency-preservation.mjs',
                'scripts/fixtures/search-method-latency-extension-2026-12-05.json',
