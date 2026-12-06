@@ -4,7 +4,7 @@ import {atlasDocuments,atlasSearch,makeSearch,queryTerms,normalize,safePath} fro
 import {gramBucket,DIRECTORY_BUCKETS,unicodeQueryTerms} from './partition-routing.mjs?v=8ac515710040';
 import {methodQueryNames} from './method-query-names.mjs?v=5fc016ba1814';
 
-const revision='7219161a2a2e-1f53e16e6d6b-2f89be1eb632-9d4769d353a2';
+const revision='7219161a2a2e-4db3e7d1580a-2f89be1eb632-9d4769d353a2';
 const loads=new Map(),methodParts=new Map(),hashPattern=/^[a-f0-9]{64}$/;
 const methodQueries=new Set(methodQueryNames.map(name=>normalize(name.slice(0,200))));
 function once(key,load,cache=loads,limit=Infinity){
