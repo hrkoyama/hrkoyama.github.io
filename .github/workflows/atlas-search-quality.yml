@@ -71,13 +71,11 @@ jobs:
     if: >-
       github.repository == 'hrkoyama/hrkoyama.github.io' &&
       !inputs.method_audit && !inputs.general_audit &&
-      ((github.ref == 'refs/heads/main' && (github.event_name == 'push' || inputs.target == 'published')) ||
-       (github.ref != 'refs/heads/main' &&
-        ((github.event_name == 'workflow_dispatch' && inputs.target != 'published') ||
-         contains(github.event.head_commit.message, '[atlas-search-build]') ||
-         contains(github.event.head_commit.message, '[atlas-search-measure]'))))
+      github.event_name == 'workflow_dispatch'
     runs-on: ubuntu-24.04
-    timeout-minutes: 35
+    timeout-minutes: 25
+    permissions:
+      contents: write
     env:
       CI: 'true'
       PYTHONDONTWRITEBYTECODE: '1'
@@ -86,131 +84,51 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: '22'
-          cache: npm
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
-      - name: Install locked browser tooling
-        run: npm ci --ignore-scripts
-      - name: Prepare Japanese sharing-image rendering dependencies
-        if: github.ref != 'refs/heads/main' && (inputs.target == 'candidate-build' || contains(github.event.head_commit.message, '[atlas-search-build]'))
-        run: |
-          sudo apt-get update
-          sudo apt-get install --no-install-recommends -y fonts-noto-cjk
-          python3 -m pip install --only-binary=:all: --no-cache-dir -r numerical-methods-atlas/share/render-requirements.txt
-      - name: Explicitly aggregate derived files in this isolated candidate
-        if: github.ref != 'refs/heads/main' && (inputs.target == 'candidate-build' || contains(github.event.head_commit.message, '[atlas-search-build]'))
-        shell: bash
-        run: |
-          set -euo pipefail
-          mkdir -p test-results/search-quality-build
-          python3 - <<'PY'
-          import datetime,json,pathlib,subprocess
-          def git(*a):return subprocess.check_output(['git',*a],text=True).strip()
-          pathlib.Path('test-results/search-quality-build/generation.json').write_text(json.dumps({'passed':False,'source_commit':git('rev-parse','HEAD'),'input_tree':git('write-tree'),'started_at_utc':datetime.datetime.now(datetime.timezone.utc).isoformat()},indent=2)+'\n')
-          PY
-          python3 scripts/prepare-indexes.py > test-results/search-quality-build/prepare.log 2>&1
-          git diff --cached --binary > test-results/search-quality-build/generated.patch
-          python3 - <<'PY'
-          import datetime,hashlib,json,pathlib,subprocess
-          def git(*a):return subprocess.check_output(['git',*a],text=True).strip()
-          out=pathlib.Path('test-results/search-quality-build');p=out/'generation.json';data=json.loads(p.read_text())
-          changed=git('diff','--cached','--name-only').splitlines()
-          assert not any(x.startswith('code/') or x.endswith('.zip') for x in changed), 'Scientific distributions must be unchanged'
-          data.update(passed=True,output_tree=git('write-tree'),completed_at_utc=datetime.datetime.now(datetime.timezone.utc).isoformat(),changed_paths=changed,patch_sha256=hashlib.sha256((out/'generated.patch').read_bytes()).hexdigest(),log_sha256=hashlib.sha256((out/'prepare.log').read_bytes()).hexdigest())
-          p.write_text(json.dumps(data,indent=2)+'\n')
-          PY
-      - name: Reject oversized or lossy compact corpora before browser measurements
-        run: node --test --test-name-pattern='compact corpora preserve every normalized text token' scripts/atlas-priority1.test.mjs
-      - name: Verify complete general-query results and metadata before timing
-        run: node --test scripts/general-query-atlas.test.mjs scripts/general-query-site.test.mjs
-      - name: Install the pinned Chromium browser
-        run: npx --no-install playwright install --with-deps chromium
-      - name: Bind the measurement to its exact staged tree and target
-        shell: bash
-        run: |
-          set -euo pipefail
-          echo "ATLAS_PERF_TREE=$(git write-tree)" >> "$GITHUB_ENV"
-          if [ "$GITHUB_REF" = 'refs/heads/main' ]; then
-            echo 'ATLAS_PERF_TARGET=published' >> "$GITHUB_ENV"
-          else
-            echo 'ATLAS_PERF_TARGET=candidate' >> "$GITHUB_ENV"
-          fi
-      - name: Wait for the same reviewed files at the HR origin
-        if: github.ref == 'refs/heads/main'
-        run: python3 scripts/wait-search-publication.py
-      - name: Measure twelve cold searches with full network and CPU shaping
-        run: npm run test:search-performance
-      - name: Measure six full-site cold searches and parsed-index repeat searches
-        env:
-          ATLAS_PERF_SCOPE: all
-        run: npm run test:search-performance
-      - name: Measure six Unicode fallback searches in the atlas
-        env:
-          ATLAS_PERF_QUERY: unicode
-        run: npm run test:search-performance
-      - name: Measure six Unicode fallback searches across the site
-        env:
-          ATLAS_PERF_QUERY: unicode
-          ATLAS_PERF_SCOPE: all
-        run: npm run test:search-performance
-      - name: Measure DG, MUSCL and WENO separately in both search scopes
-        shell: bash
-        run: |
-          set -euo pipefail
-          for profile in dg muscl weno; do
-            for scope in atlas all; do
-              ATLAS_PERF_QUERY="$profile" ATLAS_PERF_SCOPE="$scope" npm run test:search-performance
-            done
-          done
-      - name: Summarize all samples without discarding failures
-        if: always()
-        run: node scripts/summarize-search-performance.mjs
-      - name: Summarize full-site samples without discarding failures
-        if: always()
-        env:
-          ATLAS_PERF_SCOPE: all
-        run: node scripts/summarize-search-performance.mjs
-      - name: Summarize atlas Unicode fallback samples without discarding failures
-        if: always()
-        env:
-          ATLAS_PERF_QUERY: unicode
-        run: node scripts/summarize-search-performance.mjs
-      - name: Summarize whole-site Unicode fallback samples without discarding failures
-        if: always()
-        env:
-          ATLAS_PERF_QUERY: unicode
-          ATLAS_PERF_SCOPE: all
-        run: node scripts/summarize-search-performance.mjs
-      - name: Summarize every DG, MUSCL and WENO sample
-        if: always()
-        shell: bash
-        run: |
-          status=0
-          for profile in dg muscl weno; do
-            for scope in atlas all; do
-              ATLAS_PERF_QUERY="$profile" ATLAS_PERF_SCOPE="$scope" node scripts/summarize-search-performance.mjs || status=1
-            done
-          done
-          exit "$status"
-      - name: Retain measurements and explicit-generation evidence
+      - name: Generate and checkpoint only the explicit remote candidate
+        if: inputs.target == 'candidate-build' && startsWith(github.ref, 'refs/heads/codex/')
+        run: python3 -B scripts/remote-search-build.py
+      - name: Retain the small generation receipt immediately
         if: always()
         uses: actions/upload-artifact@v4
         with:
-          name: atlas-cold-search-${{ github.sha }}-${{ github.run_id }}-${{ github.run_attempt }}
+          name: site-generation-${{ github.sha }}-${{ github.run_id }}-${{ github.run_attempt }}
+          path: test-results/search-quality-build/
+          if-no-files-found: warn
+      - name: Compare every public body and real queries against the retained engine
+        run: node scripts/remote-genre-verify.mjs
+      - name: Bind a published probe to the exact public genre manifest
+        if: inputs.target == 'published'
+        run: |
+          python3 -B - <<'PY'
+          import hashlib,pathlib,urllib.request,os
+          url='https://hrkoyama.github.io/search/genres/manifest.json?verify='+os.environ['GITHUB_SHA']
+          with urllib.request.urlopen(url,timeout=30) as response: raw=response.read(256001)
+          assert len(raw)<=256000
+          assert raw==pathlib.Path('search/genres/manifest.json').read_bytes(), 'Published search manifest differs from this commit'
+          print('Exact public search manifest SHA256:',hashlib.sha256(raw).hexdigest())
+          PY
+          python3 -B scripts/check-public-genre.py
+      - name: Install locked browser tooling
+        run: npm ci --ignore-scripts
+      - name: Install the pinned Chromium browser
+        run: npx --no-install playwright install --with-deps chromium
+      - name: Verify independent genres and bounded overview in four profiles
+        env:
+          GENRE_SEARCH_BASE_URL: ${{ inputs.target == 'published' && 'https://hrkoyama.github.io' || '' }}
+        run: npx --no-install playwright test --config=playwright.genre-search.config.mjs
+      - name: Retain comparison and browser evidence
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: genre-search-verification-${{ github.sha }}-${{ github.run_id }}-${{ github.run_attempt }}
           path: |
-            test-results/search-performance/
-            test-results/site-search-performance/
-            test-results/search-performance-unicode/
-            test-results/site-search-performance-unicode/
-            test-results/search-performance-dg/
-            test-results/site-search-performance-dg/
-            test-results/search-performance-muscl/
-            test-results/site-search-performance-muscl/
-            test-results/search-performance-weno/
-            test-results/site-search-performance-weno/
             test-results/search-quality-build/
-          if-no-files-found: error
+            test-results/genre-search/
+            test-results/genre-search-report.json
+          if-no-files-found: warn
   plan-method-audit:
     if: github.repository == 'hrkoyama/hrkoyama.github.io' && github.event_name == 'workflow_dispatch' && inputs.method_audit
     runs-on: ubuntu-24.04

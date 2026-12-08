@@ -463,7 +463,8 @@ def _baseline(client, current_run_id, failed_attempts=None):
     raise ScopeError("no-full-success-baseline-in-history-window")
 
 
-SITE_CHECK_STEP = "Regenerate every index and reject stale generated files"
+SITE_CHECK_STEP = "Check scoped freshness or rebuild the full site"
+LEGACY_SITE_CHECK_STEP = "Regenerate every index and reject stale generated files"
 CONTENT_REASONS = {"catalog-prose-comparison-required",
                    "derived-detail-comparison-required", "presentation-content-comparison-required",
                    "document-prose-comparison-required"}
@@ -488,20 +489,21 @@ def _verified_site_check(client, event, sha):
     require(type(attempt) is int and attempt > 0, "invalid-site-check-attempt")
     value = client.get(f"/actions/runs/{identifier}/attempts/{attempt}/jobs?per_page=100")
     jobs = value.get("jobs")
-    require(isinstance(jobs, list) and value.get("total_count") == len(jobs) == 3,
+    require(isinstance(jobs, list) and value.get("total_count") == len(jobs) and len(jobs) in {3,4},
             "incomplete-site-check-jobs")
     require(all(isinstance(job, dict) for job in jobs)
-            and {job.get("name") for job in jobs} == {"check", "logic", "browser-smoke"},
+            and {job.get("name") for job in jobs} in [
+                {"check", "logic", "browser-smoke"}, {"plan", "check", "logic", "browser-smoke"}],
             "unexpected-site-check-jobs")
     require(all(job.get("head_sha") == sha and job.get("run_id") == identifier
                 and job.get("status") == "completed" and job.get("conclusion") == "success"
                 for job in jobs), "unsuccessful-or-mismatched-site-check-job")
     check = next(job for job in jobs if job["name"] == "check")
-    steps = [step for step in check.get("steps", []) if step.get("name") == SITE_CHECK_STEP]
+    steps = [step for step in check.get("steps", []) if step.get("name") in {SITE_CHECK_STEP,LEGACY_SITE_CHECK_STEP}]
     require(len(steps) == 1 and steps[0].get("status") == "completed"
             and steps[0].get("conclusion") == "success", "missing-successful-freshness-step")
     return {"run_id": identifier, "run_attempt": attempt, "sha": sha,
-            "workflow_path": run["path"], "freshness_step": SITE_CHECK_STEP,
+            "workflow_path": run["path"], "freshness_step": steps[0]['name'],
             "all_three_jobs_succeeded": True}
 
 

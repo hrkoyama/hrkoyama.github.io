@@ -12,6 +12,7 @@ OUTPUTS = {
     'search/partitioned-index.mjs': 'partitioned-index.mjs',
     'search/paged-index.mjs': 'paged-index.mjs',
     'search/paged-routing.mjs': 'paged-routing.mjs',
+    'search/genre-index.mjs': 'genre-index.mjs',
     'search/partition-routing.mjs': 'partition-routing.mjs',
     'numerical-methods-atlas/home-search.js': 'home-search.js',
     'search/search.js': 'search.js',
@@ -85,6 +86,7 @@ def render_templates(root, templates, generator='scripts/search_assets.py'):
 
 def build_search_assets(root, page=True):
     root = Path(root)
+    old_home_search = digest(root/'numerical-methods-atlas/home-search.js') if (root/'numerical-methods-atlas/home-search.js').exists() else None
     identities = build_method_query_names(root)
     rows, built = render_templates(root, {output:'frontend/search/'+name for output,name in OUTPUTS.items()})
     # These parents own their UI logic. Only the declared import cache version
@@ -95,6 +97,18 @@ def build_search_assets(root, page=True):
     if count != 1:
         raise ValueError('Expected the declared home-search import in home-overview.js')
     parent.write_text(text)
+    if old_home_search != built['numerical-methods-atlas/home-search.js'] and (root/'numerical-methods-atlas/app.js').is_file():
+        # Propagate only declared module cache bindings. Do not rebuild lesson
+        # documents, figures, the home layout or any numerical data.
+        runtime_path=root/'numerical-methods-atlas/runtime-asset-manifest.json'
+        runtime=json.loads(runtime_path.read_text())
+        runtime_rows,runtime_built=render_templates(root,{'numerical-methods-atlas/app.js':'frontend/atlas/app.js'},'scripts/atlas_runtime_assets.py')
+        runtime['modules']=runtime_rows
+        runtime_path.write_text(json.dumps(runtime,ensure_ascii=False,indent=2)+'\n')
+        entry=root/'numerical-methods-atlas/index.html'
+        body,count=re.subn(r'src="app\.js(?:\?v=[a-f0-9]+)?"','src="app.js?v='+runtime_built['numerical-methods-atlas/app.js'][:12]+'"',entry.read_text())
+        if count!=1:raise ValueError('Expected one declared atlas app import')
+        entry.write_text(body)
     if page:
         target = root/'search/index.html'
         text = target.read_text()
@@ -106,10 +120,17 @@ def build_search_assets(root, page=True):
         text = re.sub(r'\sdata-atlas-search-index="[^"]*"|\sdata-search-count="[^"]*"|\sdata-atlas-search-count="[^"]*"', '', text)
         home = root/'search/atlas-query-index.json'
         site = root/'search/query-index.json'
-        counts = (len(json.loads(home.read_text())['entries']), len(json.loads(site.read_text())['documents']))
-        attrs = ('data-atlas-search-index="/search/atlas-query-index.json?v='+digest(home)[:12]+
-                 '" data-search-count="'+str(counts[1])+'" data-atlas-search-count="'+str(counts[0])+
-                 '" data-search-index="/search/query-index.json?v='+digest(site)[:12]+'"')
+        genre_manifest = root/'search/genres/manifest.json'
+        if genre_manifest.exists():
+            genres = json.loads(genre_manifest.read_text())
+            atlas_count = next(g['search_records'] for g in genres['genres'] if g['id']=='atlas')
+            attrs = ('data-atlas-search-index="/search/genres/manifest.json" data-search-count="'+str(genres['records'])+
+                     '" data-atlas-search-count="'+str(atlas_count)+'" data-search-index="/search/genres/manifest.json"')
+        else:
+            counts = (len(json.loads(home.read_text())['entries']), len(json.loads(site.read_text())['documents']))
+            attrs = ('data-atlas-search-index="/search/atlas-query-index.json?v='+digest(home)[:12]+
+                     '" data-search-count="'+str(counts[1])+'" data-atlas-search-count="'+str(counts[0])+
+                     '" data-search-index="/search/query-index.json?v='+digest(site)[:12]+'"')
         text, count = re.subn(r'data-search-index="[^"]*"', lambda _: attrs, text)
         if count != 1:
             raise ValueError('Expected one search-page index configuration')

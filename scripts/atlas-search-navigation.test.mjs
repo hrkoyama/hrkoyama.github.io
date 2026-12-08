@@ -5,6 +5,8 @@ import {createHash} from 'node:crypto';
 import {execFileSync} from 'node:child_process';
 import {fileURLToPath} from 'node:url';
 import {searchDOM,descendants,flushSearch} from './fixtures/search-dom.mjs';
+import {genreUINetwork} from './fixtures/genre-ui-network.mjs';
+import {atlasSearch,atlasDocuments} from '../search/engine.mjs';
 import {configureLocale,currentLanguage} from '../numerical-methods-atlas/i18n.js';
 
 const root=new URL('../',import.meta.url),origin='https://hrkoyama.github.io';
@@ -156,7 +158,7 @@ test('both live searches display cross-navigation for all six result types witho
     code:[{...item('sod','/numerical-methods-atlas/code-and-data/examples/sod/'),availability:'run'}]
   }});
   const fixtures=[['method','zafmethod'],['problem','zafproblem'],['execution','zafrun'],['equation','zafequation'],['reference','zafreference'],['chapter','zafchapter']].map(([kind,id])=>{
-    const navigation=graph(kind,id),route={ja:`/numerical-methods-atlas/problems/sod/?lang=ja`,en:`/numerical-methods-atlas/problems/sod/?lang=en`};
+    const navigation=graph(kind,id),route={ja:`/numerical-methods-atlas/problems/${id}/?lang=ja`,en:`/numerical-methods-atlas/problems/${id}/?lang=en`};
     const entry={id,title:{ja:id,en:id},headings:{ja:[],en:[]},keywords:[id],focus_keywords:[id],kind:kind==='execution'?'execution-example':kind,routes:route,search_navigation:navigation};
     if(kind==='method')entry.method={...publicMethods.find(row=>row.id==='keep'),id,name:{ja:id,en:id},aliases:[],search_navigation:navigation,search_navigation_by_goal:{}};
     const doc={url:route.en,title:id,titleEn:id,text:id,headings:id,lang:'both',categoryJa:'数値解析',categoryEn:'Numerical methods',search_navigation:navigation,routes:route};
@@ -168,14 +170,16 @@ test('both live searches display cross-navigation for all six result types witho
   try{
     for(const kind of ['home','site'])for(const language of ['ja','en']){
       configureLocale({},language);
-      const dom=searchDOM({kind,language,index:kind==='home'?{entries:fixtures.map(row=>row.entry)}:{documents:fixtures.map(row=>row.doc)}});
+      const source={entries:fixtures.map(row=>row.entry)},network=genreUINetwork({atlas:fixtures.map(row=>row.doc)});
+      const dom=searchDOM({kind,language,fetch:async path=>network.response(path)});
       try{
-        if(kind==='home'){const {wireHomeSearch}=await fresh('../numerical-methods-atlas/home-search.js');wireHomeSearch();}
+        if(kind==='home'){const {wireHomeSearch}=await fresh('../numerical-methods-atlas/home-search.js');const engine=async(q,l,s)=>atlasSearch(source)(q,l,s);engine.preview=async()=>[];wireHomeSearch({load:async()=>engine});}
         else{await fresh('../search/search.js');await flushSearch();}
         for(const fixture of fixtures){
           if(kind==='home'){dom.input.value=fixture.id;dom.form.fire('submit');}
           else{dom.location.hash='q='+fixture.id;dom.document.fire('site-search-query');}
           await flushSearch();
+          if(kind==='site'){const end=Date.now()+5000;while(dom.nodes('search-main').dataset.searchPhase!=='complete'&&Date.now()<end)await new Promise(r=>setTimeout(r,2));await flushSearch();}
           const rendered=descendants(dom.document).filter(node=>node.dataset.searchNavigation===fixture.id);
           assert.equal(rendered.length,1,kind+'/'+language+'/'+fixture.kind);
           assert.deepEqual(keyed(rendered[0],'searchNavigationCategory').map(node=>node.dataset.searchNavigationCategory),groups);
@@ -186,7 +190,8 @@ test('both live searches display cross-navigation for all six result types witho
           }
           assert.equal(descendants(rendered[0]).filter(node=>node.tag==='img').length,1,'one real saved preview');
         }
-        assert.deepEqual(dom.fetches.map(({url})=>new URL(url,origin).pathname).sort(),kind==='home'?['/search/atlas-paged-index.json','/search/atlas-route-index.json']:['/search/index.json'],'each entry point caches its fixed public index and probes an absent paged index only once');
+        assert.ok(dom.fetches.every(({url})=>new URL(url,origin).pathname.startsWith('/search/genres/')),'render-only home fixture and real hashed site assets never probe legacy corpora');
+        assert.equal(new Set(dom.fetches.map(row=>row.url)).size,dom.fetches.length,'verified assets are cached across all six queries');
         for(const fetch of dom.fetches){const url=new URL(fetch.url,origin);assert.ok(!url.href.includes('zaf'));assert.ok(!url.searchParams.has('q'));assert.ok(!url.hash);}
         assert.ok(dom.historyWrites.every(url=>!new URL(url,origin).searchParams.has('q')));
         assert.ok(!dom.location.search.includes('q='));
@@ -207,9 +212,11 @@ test('exact equation and reference searches remain in the main results of both i
   try{
     for(const kind of ['home','site'])for(const language of ['ja','en']){
       configureLocale({},language);
-      const dom=searchDOM({kind,language,index:kind==='home'?home:site});
+      const entities=home.entries.filter(row=>selected.some(x=>row.kind===x.kind&&row.search_navigation?.id===x.record.id));
+      const network=genreUINetwork({atlas:atlasDocuments({entries:entities})});
+      const dom=searchDOM({kind,language,fetch:async path=>network.response(path)});
       try{
-        if(kind==='home'){const {wireHomeSearch}=await fresh('../numerical-methods-atlas/home-search.js');wireHomeSearch();}
+        if(kind==='home'){const {wireHomeSearch}=await fresh('../numerical-methods-atlas/home-search.js');const engine=async(q,l,s)=>atlasSearch(home)(q,l,s);engine.preview=async()=>[];wireHomeSearch({load:async()=>engine});}
         else{await fresh('../search/search.js');await flushSearch();}
         for(const selectedEntry of selected){
           const {record}=selectedEntry;
@@ -217,6 +224,7 @@ test('exact equation and reference searches remain in the main results of both i
             if(kind==='home'){dom.input.value=query;dom.form.fire('submit');}
             else{dom.location.hash='q='+encodeURIComponent(query);dom.document.fire('site-search-query');}
             await flushSearch();
+            if(kind==='site'){const end=Date.now()+5000;while(dom.nodes('search-main').dataset.searchPhase!=='complete'&&Date.now()<end)await new Promise(r=>setTimeout(r,2));await flushSearch();}
             const direct=dom.nodes(kind==='home'?'home-search-results':'search-results');
             const cards=descendants(direct).filter(node=>node.dataset.searchNavigation===record.id);
             assert.equal(cards.length,1,kind+'/'+language+'/'+query+' exact typed result must not be hidden among related pages');

@@ -70,6 +70,46 @@ class ScienceSelectionTests(unittest.TestCase):
         self.assertFalse(r['numerical_execution_performed_by_planner'])
         self.assertNotEqual(r['science_execution'],'not-rerun-reused-proof')
 
+    def test_genre_and_policy_files_do_not_schedule_unrelated_science(self):
+        paths=['hpci-policy/comparison.json','hpci-policy/comparison-data.csv',
+               'hpci-policy/comparison-render.mjs','frontend/search/genre-index.mjs',
+               'scripts/genre_search.py','scripts/site_generation_scope.py',
+               'search/genres/manifest.json','search/genres/hpci/receipt.json',
+               'search/genres/hpci/documents.'+'a'*64+'.json.gz']
+        self.snapshot.rows=[change(path)for path in paths]
+        self.assertEqual(self.choose()['mode'],'not-required')
+        for path in ['code/case/inputs.json','code/case/solver.py','hpci-policy/unknown.csv',
+                     'search/genres/hpci/unreviewed.py','catalog/unknown.json']:
+            self.snapshot.rows=[change(p)for p in paths]+[change(path)]
+            self.assertEqual(self.choose()['mode'],'full',path)
+
+    def test_prepare_keeps_its_existing_executable_mode_only(self):
+        self.snapshot.rows=[change('scripts/prepare-indexes.py',old_mode='100755',new_mode='100755')]
+        self.assertEqual(self.choose()['mode'],'not-required')
+        for old,new in [('100755','100644'),('100644','100755'),('120000','120000')]:
+            self.snapshot.rows=[change('scripts/prepare-indexes.py',old_mode=old,new_mode=new)]
+            self.assertEqual(self.choose()['mode'],'full')
+
+    def test_pipeline_metadata_cannot_hide_a_changed_build_command(self):
+        path='catalog/site-build-pipeline.json'
+        before={'stages':[{'id':'render','runner':'python','script':'scripts/render.py','args':[],'depends_on':[]}]}
+        after=copy.deepcopy(before);after['stages'][0]['outputs']=['search/genres/manifest.json']
+        self.snapshot.rows=[change(path)]
+        self.snapshot.blobs[(BASE,path)]=json.dumps(before).encode()
+        self.snapshot.blobs[(TARGET,path)]=json.dumps(after).encode()
+        self.assertEqual(self.choose()['mode'],'not-required')
+        after['stages'][0]['script']='code/case/solver.py'
+        self.snapshot.blobs[(TARGET,path)]=json.dumps(after).encode()
+        self.assertEqual(self.choose()['mode'],'full')
+
+    def test_planning_job_is_additional_and_must_succeed(self):
+        value=self.client.responses[PUBLIC_JOBS]
+        job=copy.deepcopy(value['jobs'][0]);job.update(id=99999,name='plan',steps=[])
+        value['jobs'].append(job);value['total_count']=4
+        self.assertEqual(self.choose()['mode'],'not-required')
+        value['jobs'][-1]['conclusion']='failure'
+        self.assertEqual(self.choose()['mode'],'blocked')
+
     def test_only_the_pinned_decorative_home_image_is_documentation(self):
         path = "assets/home/owl-engraving.png"
         raw = (Path(__file__).resolve().parents[1] / path).read_bytes()

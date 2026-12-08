@@ -658,6 +658,10 @@ class ScopeTests(unittest.TestCase):
         version = hashlib.sha256(query_after).hexdigest()[:12].encode()
         search_path = 'search/index.html'
         search_before = (root / search_path).read_bytes()
+        # Retain the historical query-index cache contract after the live page
+        # moves to genre manifests. The DOM and negative mutations stay real.
+        search_before = search_before.replace(b'data-search-index="/search/genres/manifest.json"',
+            b'data-search-index="/search/query-index.json?v=000000000000"')
         self.assertIn(b'<main class="profile-main search-main"', search_before)
         pattern = re.compile(rb'(data-search-index="/search/query-index.json\?v=)([0-9a-f]{12})(")')
         search_after, replacements = pattern.subn(lambda match: match[1] + version + match[3], search_before)

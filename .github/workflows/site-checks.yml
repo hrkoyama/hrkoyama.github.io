@@ -5,14 +5,41 @@ on:
   workflow_dispatch:
 permissions:
   contents: read
+env:
+  PYTHONDONTWRITEBYTECODE: '1'
 jobs:
+  plan:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    outputs:
+      scope: ${{ steps.scope.outputs.scope }}
+      base: ${{ steps.scope.outputs.base }}
+      checkout: ${{ steps.scope.outputs.checkout }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /scripts/plan-site-validation.py
+            /scripts/site_validation_scope.py
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Classify the complete immutable Git diff
+        id: scope
+        run: python3 -B scripts/plan-site-validation.py
   check:
+    needs: plan
     runs-on: ubuntu-latest
     timeout-minutes: 20
     env:
-      PYTHONDONTWRITEBYTECODE: '1'
+      SITE_VALIDATION_BASE_SHA: ${{ needs.plan.outputs.base }}
+      SITE_VALIDATION_SCOPE: ${{ needs.plan.outputs.scope }}
     steps:
       - uses: actions/checkout@v4
+        with:
+          sparse-checkout-cone-mode: false
+          sparse-checkout: ${{ needs.plan.outputs.checkout }}
       - uses: actions/setup-node@v4
         with:
           node-version: '22'
@@ -20,45 +47,75 @@ jobs:
         with:
           python-version: '3.12'
       - name: Check atlas problem, fixed-case and source identity bindings
-        env:
-          ATLAS_IDENTITY_BASE_SHA: ${{ github.event.pull_request.base.sha || github.event.before || '' }}
+        if: needs.plan.outputs.scope == 'full'
         run: |
-          baseline_args=()
-          if [[ -n "$ATLAS_IDENTITY_BASE_SHA" && ! "$ATLAS_IDENTITY_BASE_SHA" =~ ^0{40}$ ]]; then
-            [[ "$ATLAS_IDENTITY_BASE_SHA" =~ ^[0-9a-f]{40}$ ]] || exit 1
-            if ! git cat-file -e "$ATLAS_IDENTITY_BASE_SHA^{commit}" 2>/dev/null; then
-              git fetch --no-tags --depth=1 origin "$ATLAS_IDENTITY_BASE_SHA"
-            fi
-            baseline_args+=(--baseline-ref "$ATLAS_IDENTITY_BASE_SHA")
+          if ! git cat-file -e "$SITE_VALIDATION_BASE_SHA^{commit}" 2>/dev/null; then
+            git fetch --no-tags --depth=1 origin "$SITE_VALIDATION_BASE_SHA"
           fi
-          python3 scripts/check-atlas-identities.py "${baseline_args[@]}"
-      - name: Regenerate every index and reject stale generated files
-        run: python3 scripts/prepare-indexes.py --check
-      - name: Check public links, data and generated indexes
-        run: python3 scripts/check-site.py
+          python3 scripts/check-atlas-identities.py --baseline-ref "$SITE_VALIDATION_BASE_SHA"
+      - name: Check scoped freshness or rebuild the full site
+        run: |
+          if ! git cat-file -e "$SITE_VALIDATION_BASE_SHA^{commit}" 2>/dev/null; then
+            git fetch --no-tags --depth=1 origin "$SITE_VALIDATION_BASE_SHA"
+          fi
+          if [ "$SITE_VALIDATION_SCOPE" = full ]; then
+            python3 scripts/prepare-indexes.py --check --full
+          else
+            python3 -B scripts/check-remote-search.py --scope "$SITE_VALIDATION_SCOPE"
+          fi
+      - name: Check active public links and search data
+        run: |
+          if [ "$SITE_VALIDATION_SCOPE" = policy ]; then
+            python3 -B scripts/check-search-update.py --scope hpci
+          else
+            python3 scripts/check-site.py
+          fi
   logic:
+    needs: plan
     runs-on: ubuntu-latest
-    timeout-minutes: 10
+    timeout-minutes: 20
     env:
-      PYTHONDONTWRITEBYTECODE: '1'
+      SITE_VALIDATION_SCOPE: ${{ needs.plan.outputs.scope }}
     steps:
       - uses: actions/checkout@v4
+        with:
+          sparse-checkout-cone-mode: false
+          sparse-checkout: ${{ needs.plan.outputs.checkout }}
       - uses: actions/setup-node@v4
         with:
           node-version: '22'
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
+      - name: Check genre isolation and staged-generation transactions
+        run: |
+          python3 -B -m unittest discover -s scripts -p test_genre_search.py
+          python3 -B -m unittest discover -s scripts -p test_site_validation_scope.py
+          python3 -B -m unittest discover -s scripts -p test_site_generation_scope.py
+      - name: Check scientific selection invariants
+        if: needs.plan.outputs.scope != 'policy'
+        run: |
+          python3 -B -m unittest discover -s scripts -p test_atlas_science_scope.py
+          python3 -B -m unittest discover -s scripts -p test_atlas_depth_scope.py
       - name: Check browser-local research and search logic
-        run: node --test scripts/*.test.mjs
+        run: |
+          if [ "$SITE_VALIDATION_SCOPE" = policy ]; then
+            node --test scripts/genre-search.test.mjs
+          else
+            node --test scripts/*.test.mjs
+          fi
   browser-smoke:
+    needs: plan
     runs-on: ubuntu-latest
     timeout-minutes: 10
     env:
       CI: 'true'
-      PYTHONDONTWRITEBYTECODE: '1'
+      SITE_VALIDATION_SCOPE: ${{ needs.plan.outputs.scope }}
     steps:
       - uses: actions/checkout@v4
+        with:
+          sparse-checkout-cone-mode: false
+          sparse-checkout: ${{ needs.plan.outputs.checkout }}
       - uses: actions/setup-node@v4
         with:
           node-version: '22'
@@ -71,7 +128,10 @@ jobs:
       - name: Install the pinned Chromium browser
         run: npx --no-install playwright install --with-deps chromium
       - name: Check Japanese and English routes at narrow and standard widths
+        if: needs.plan.outputs.scope != 'policy'
         run: npm run test:browser
+      - name: Check genre search, loading failures and transfer bounds
+        run: npx --no-install playwright test --config=playwright.genre-search.config.mjs
       - name: Retain browser results and screenshots
         if: always()
         uses: actions/upload-artifact@v4

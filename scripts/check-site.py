@@ -67,11 +67,16 @@ for record in guide['records']:
     path = local(record['url']); fragment = unquote(urlparse(record['url']).fragment)
     if not path.is_file() or (fragment and fragment not in pages[path.resolve()].ids): errors.append('Invalid Research Compass citation: ' + record['url'])
 
-search = json.loads((ROOT / 'search/index.json').read_text())
-if not search.get('sourceSha256'): errors.append('Search freshness receipts missing; run refresh-site.py')
-for relative, expected in search.get('sourceSha256', {}).items():
-    path = ROOT / relative
-    if not path.is_file() or digest(path) != expected: errors.append('Stale site search input: ' + relative)
+if (ROOT / 'search/genres/manifest.json').exists():
+    from genre_search import check as check_genre_search
+    try: check_genre_search(ROOT)
+    except (ValueError, OSError, KeyError) as error: errors.append('Genre search: ' + str(error))
+else:
+    search = json.loads((ROOT / 'search/index.json').read_text())
+    if not search.get('sourceSha256'): errors.append('Search freshness receipts missing; run refresh-site.py')
+    for relative, expected in search.get('sourceSha256', {}).items():
+        path = ROOT / relative
+        if not path.is_file() or digest(path) != expected: errors.append('Stale site search input: ' + relative)
 
 manifest = json.loads((ROOT / 'notebooks/public-manifest.json').read_text())
 for entry in manifest['files']:
