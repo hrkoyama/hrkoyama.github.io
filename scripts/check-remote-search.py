@@ -16,6 +16,11 @@ def main():
     parser=argparse.ArgumentParser(description=__doc__);parser.add_argument('--scope',choices=['policy','search'],required=True)
     args=parser.parse_args();started=time.monotonic()
     assert not subprocess.check_output(['git','status','--porcelain']), 'CI input must be clean'
+    # A partial clone can contain the baseline tree without this old blob.
+    # Materialize only the named metadata before entering the no-lazy-fetch
+    # staged transaction; missing metadata must never start a full rebuild.
+    subprocess.run(['git','show',os.environ['SITE_VALIDATION_BASE_SHA']+':catalog/site-build-pipeline.json'],
+                   check=True,stdout=subprocess.DEVNULL)
     spec=importlib.util.spec_from_file_location('remote_staged_inputs','scripts/prepare-indexes.py')
     module=importlib.util.module_from_spec(spec);sys.modules[spec.name]=module;spec.loader.exec_module(module)
     from site_generation_scope import generation_scope

@@ -24,8 +24,8 @@ def generation_scope(repository, tree, entries, baseline=None):
             metadata_ok=pipeline_metadata_only(old,new)
             if not metadata_ok:scope='full'
         except Exception as error:
-            print('Generation scope metadata fallback: '+str(error)[:300],flush=True)
-            scope='full'
+            print('Scoped baseline metadata is unavailable; no full build started. '+str(error)[:300],flush=True)
+            raise
     mode_args=('--raw','--no-renames',baseline,tree,'--') if baseline else ('--cached','--raw','--no-renames','--')
     mode_rows=repository.git('diff',*mode_args).decode().splitlines()
     abnormal=[line for line in mode_rows if not regular_diff_row(line)]

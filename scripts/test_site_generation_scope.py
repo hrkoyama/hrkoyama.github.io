@@ -17,6 +17,17 @@ sys.modules[spec.name]=prepare_module
 spec.loader.exec_module(prepare_module)
 
 
+class MissingBaselineTests(unittest.TestCase):
+    def test_missing_baseline_metadata_stops_instead_of_selecting_a_full_build(self):
+        from site_generation_scope import generation_scope
+        class Missing:
+            def git(self,*args):
+                if args[0]=='diff':return b'catalog/site-build-pipeline.json\0'
+                raise OSError('baseline metadata is not materialized')
+        with self.assertRaises(OSError):
+            generation_scope(Missing(),'a'*40,{'search/genres/manifest.json':object()},'b'*40)
+
+
 @unittest.skipUnless((SOURCE/'search/genres/manifest.json').is_file(),'requires generated genre data')
 class ScopedPreparationTests(unittest.TestCase):
     def setUp(self):

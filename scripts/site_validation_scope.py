@@ -27,7 +27,7 @@ SEARCH_TOOLS = frozenset('scripts/'+name for name in (
     'check-search-update.py', 'genre-search-browser.spec.mjs',
     'prepare-indexes.py', 'check-site.py', 'build-policy.mjs', 'build-history.mjs'))
 SEARCH_TOOLS = SEARCH_TOOLS | frozenset('scripts/'+name for name in (
-    'genre-preservation.test.mjs','check-public-genre.py','check-remote-search.py',
+    'genre-preservation.test.mjs','check-public-genre.py','check-remote-search.py','run-site-logic.mjs',
     'atlas-priority1.test.mjs','atlas-discovery-search.test.mjs','atlas-search-navigation.test.mjs',
     'test_atlas_presentation_scope.py','search-failure-order.test.mjs','fixtures/genre-ui-network.mjs','fixtures/genre-search-preservation.mjs',
     'fixtures/genre-search-extension-2026-12-08.json','fixtures/general-search-preservation.mjs'))

@@ -98,12 +98,7 @@ jobs:
           python3 -B -m unittest discover -s scripts -p test_atlas_science_scope.py
           python3 -B -m unittest discover -s scripts -p test_atlas_depth_scope.py
       - name: Check browser-local research and search logic
-        run: |
-          if [ "$SITE_VALIDATION_SCOPE" = policy ]; then
-            node --test scripts/genre-search.test.mjs
-          else
-            node --test scripts/*.test.mjs
-          fi
+        run: node scripts/run-site-logic.mjs
   browser-smoke:
     needs: plan
     runs-on: ubuntu-latest
