@@ -27,9 +27,12 @@ SEARCH_TOOLS = frozenset('scripts/'+name for name in (
     'check-search-update.py', 'genre-search-browser.spec.mjs',
     'prepare-indexes.py', 'check-site.py', 'build-policy.mjs', 'build-history.mjs'))
 SEARCH_TOOLS = SEARCH_TOOLS | frozenset('scripts/'+name for name in (
-    'genre-preservation.test.mjs','check-public-genre.py','search-failure-order.test.mjs','fixtures/genre-ui-network.mjs','fixtures/genre-search-preservation.mjs',
+    'genre-preservation.test.mjs','check-public-genre.py','check-remote-search.py',
+    'atlas-priority1.test.mjs','atlas-discovery-search.test.mjs','atlas-search-navigation.test.mjs',
+    'test_atlas_presentation_scope.py','search-failure-order.test.mjs','fixtures/genre-ui-network.mjs','fixtures/genre-search-preservation.mjs',
     'fixtures/genre-search-extension-2026-12-08.json','fixtures/general-search-preservation.mjs'))
 SEARCH_CONFIG = frozenset((
+    'browser/atlas-smoke.spec.mjs','browser/search-partitions.spec.mjs',
     'catalog/search-genres.json', 'catalog/site-build-pipeline.json',
     '.github/workflows/site-checks.yml', '.github/workflows/atlas-search-quality.yml',
     'playwright.genre-search.config.mjs'))

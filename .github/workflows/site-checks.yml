@@ -61,7 +61,7 @@ jobs:
           if [ "$SITE_VALIDATION_SCOPE" = full ]; then
             python3 scripts/prepare-indexes.py --check --full
           else
-            python3 scripts/prepare-indexes.py --check --base "$SITE_VALIDATION_BASE_SHA"
+            python3 -B scripts/check-remote-search.py --scope "$SITE_VALIDATION_SCOPE"
           fi
       - name: Check active public links and search data
         run: |

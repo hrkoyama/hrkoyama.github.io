@@ -1,18 +1,16 @@
 // UI/resource checks only. Scientific solvers, references and ZIP bodies are
 // covered by their independent immutable-release and public-Linux checks.
 import {test,expect} from '@playwright/test';
-import {readFileSync} from 'node:fs';
 import {writeFile} from 'node:fs/promises';
-import {gzipSync} from 'node:zlib';
 import {methodCount,methodStatusCounts} from '../scripts/fixtures/atlas-inventory.mjs';
-const budgets=JSON.parse(readFileSync(new URL('../search/budgets.json',import.meta.url)));
 
 test('home → search → execution, method filter and mathematical article',async({page},info)=>{
  const language=info.project.metadata.language;
- const assetErrors=[],pageErrors=[],requests=[];
+ const assetErrors=[],pageErrors=[],requests=[],genreResponses=[];
  page.on('pageerror',error=>pageErrors.push(error.message));
  page.on('request',request=>requests.push(request.url()));
  page.on('response',response=>{
+  if(new URL(response.url()).pathname.startsWith('/search/genres/'))genreResponses.push(response);
   if(response.status()>=400&&['document','script','stylesheet','image','font','fetch'].includes(response.request().resourceType()))assetErrors.push(`${response.status()} ${response.url()}`);
  });
  const noOverflow=async()=>expect(await page.evaluate(()=>document.documentElement.scrollWidth-document.documentElement.clientWidth)).toBeLessThanOrEqual(1);
@@ -24,15 +22,20 @@ test('home → search → execution, method filter and mathematical article',asy
  await expect(page.locator('.home-search-controls')).toHaveCSS('display','flex');
  await noOverflow();
  expect(requests.some(url=>/\/search\/(?:atlas-)?(?:query|route|paged)-index[.]json/.test(url))).toBe(false);
- const responsePromise=page.waitForResponse(response=>new URL(response.url()).pathname==='/search/atlas-paged-index.json');
+ expect(requests.some(url=>new URL(url).pathname.startsWith('/search/genres/'))).toBe(false);
+ const responsePromise=page.waitForResponse(response=>new URL(response.url()).pathname==='/search/genres/manifest.json');
  await input.fill('Sod test');await input.press('Tab');
  const button=page.locator('#home-search-form button');await expect(button).toBeFocused();await button.press('Enter');
  const first=page.locator('#home-search-results > li').first().locator('a').first();
  await expect(first).toHaveAttribute('href',new RegExp('/examples/sod/[?]lang='+language));
- const indexResponse=await responsePromise,body=await indexResponse.body();
- expect(body.length).toBeLessThanOrEqual(budgets.atlas.decoded_bytes);
- expect(gzipSync(body,{level:9}).length).toBeLessThanOrEqual(budgets.atlas.gzip_bytes);
- const transfer={index:new URL(indexResponse.url()).pathname,decoded_bytes:body.length,gzip_level9_bytes:gzipSync(body,{level:9}).length,content_encoding:indexResponse.headers()['content-encoding']||'identity',scope:'Local CI static server; gzip is a modeled byte budget, not a network timing or CDN transfer measurement.'};
+ await expect(page.locator('#home-search-form')).toHaveAttribute('data-search-phase','complete');
+ const indexResponse=await responsePromise,manifest=await indexResponse.json();
+ expect(manifest.format).toBe('genre-search-v2');expect(manifest.overview_gzip_bytes).toBeLessThanOrEqual(manifest.overview_gzip_budget_bytes);
+ const samples=await Promise.all(genreResponses.map(async response=>({path:new URL(response.url()).pathname,bytes:(await response.body()).length,content_encoding:response.headers()['content-encoding']||'identity'})));
+ expect(samples.every(row=>row.path==='/search/genres/manifest.json'||row.path.startsWith('/search/genres/atlas/'))).toBe(true);
+ expect(samples.every(row=>row.bytes<=24*1024*1024+128)).toBe(true);
+ expect(samples.reduce((total,row)=>total+row.bytes,0)).toBeLessThanOrEqual(48*1024*1024);
+ const transfer={assets:samples,scope:'Observed local static-server response bytes; hashed gzip assets, no CDN timing claim.'};
  await writeFile(info.outputPath('index-transfer.json'),JSON.stringify(transfer,null,2));
  const homeHref=await first.getAttribute('href');
  await page.locator('#home-search-all').click();

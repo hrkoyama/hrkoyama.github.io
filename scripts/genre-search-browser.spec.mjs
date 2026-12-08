@@ -11,9 +11,9 @@ async function submit(page,query){await page.locator('#search-query').fill(query
 test('the policy comparison retains Roadrunner and adds Sequoia with sourced dates',async({page},info)=>{
  const errors=[];page.on('pageerror',error=>errors.push(error.message));
  await page.goto(`/hpci-policy/?lang=${language(info)}#japan-us`);
- await expect(page.locator('[data-sc-select]')).toHaveCount(14);
- await expect(page.locator('[data-sc-select="road"]')).toBeVisible();
- const sequoia=page.locator('[data-sc-select="sequoia"]');await expect(sequoia).toBeVisible();
+ await expect(page.locator('.sc-row[data-sc-select]')).toHaveCount(14);
+ await expect(page.locator('.sc-row[data-sc-select="road"]')).toBeVisible();
+ const sequoia=page.locator('.sc-row[data-sc-select="sequoia"]');await expect(sequoia).toBeVisible();
  await expect(sequoia).toContainText('2009—2012');await sequoia.click();
  await expect(page.locator('#japan-us')).toContainText('Sequoia');
  expect(errors).toEqual([]);

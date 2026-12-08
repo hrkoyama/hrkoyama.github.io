@@ -26,7 +26,10 @@
 4. 小さな生成receiptは生成直後にartifactへ保存する。後続の本文比較やブラウザー検査の完了を待たず取得できる。
    Macへ索引、binary patch、artifact ZIP全体、Node依存やChromiumを取り込まない。
 5. 全公開本文の移行照合、独立した従来エンジンとの実クエリ比較、日英×390/1280px、障害時再試行と通信範囲の検査をリモートで行う。
-6. 最終候補の同じSHAでPublic site checksのplan/check/logic/browser-smokeすべてを確認する。
+6. 公開mainが開始時から進んでいないことを照合し、確認済みの出力treeからmain直上の公開用コミットを作る。
+   作業中の履歴はcodexの作業枝に保持する。`[skip ci]`付きの作業コミットをmainのpush範囲へ混ぜない。
+   mainに別作業があれば全treeをそのまま採用せず、変更範囲を統合して再検証する。
+   最終候補の同じSHAでPublic site checksのplan/check/logic/browser-smokeすべてを確認する。
    ソース候補の鮮度未完了と、生成後の候補の成功を混同しない。
 7. 公開先・最新main・差分を照合してfast-forwardで公開する。Pagesと同SHAの検査、実配信を確認する。
 
@@ -40,6 +43,9 @@ HPCIだけなら他ジャンルの入力を展開せず、HPCIのreceiptと表�
 検索基盤の更新は全ジャンルの入力・全Node検査・既存画面検査も対象にする。
 未知のファイル、科学コード・固定入力・公差・配布物の変更はfullへ戻す。
 pipelineの説明注記だけの変更と、実行コマンドの変更を区別する。
-`prepare-indexes.py --check --base <SHA>`は隔離したstaged snapshotで再生成を照合し、実worktreeとindexを変更しない。
+CIのpolicy/search検査は`check-remote-search.py`を使う。隔離済みCI checkoutで小さな表示用出力だけを再現してGit差分なしを確認し、
+全入力・出力のreceiptを読み取り専用で照合する。search変更時は全公開本文と従来エンジンとの独立比較も行う。
+確認のために全索引を再生成・再展開しない。未知・科学変更のfull検査は従来の完全パイプラインを維持する。
+手動の`prepare-indexes.py --check --base <SHA>`は隔離したstaged snapshotで再生成を照合し、実worktreeとindexを変更しない。
 `build-search.py --check`は再生成せずreceiptと有効資産を照合する。
 初回移行・基盤変更の実測時間とHPCI単独更新の実測時間は、対象範囲が違うため別記する。

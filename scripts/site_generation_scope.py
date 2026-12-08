@@ -16,15 +16,23 @@ def generation_scope(repository, tree, entries, baseline=None):
         raw = repository.git('diff', '--cached', '--name-only', '-z', '--no-renames', '--')
     paths = [p.decode() for p in raw.split(b'\0') if p]
     scope = classify(paths)
+    metadata_ok=True
     if 'catalog/site-build-pipeline.json' in paths:
         try:
             old=repository.git('show',(baseline or 'HEAD')+':catalog/site-build-pipeline.json')
             new=repository.git('show',tree+':catalog/site-build-pipeline.json')
-            if not pipeline_metadata_only(old,new):scope='full'
-        except Exception:scope='full'
+            metadata_ok=pipeline_metadata_only(old,new)
+            if not metadata_ok:scope='full'
+        except Exception as error:
+            print('Generation scope metadata fallback: '+str(error)[:300],flush=True)
+            scope='full'
     mode_args=('--raw','--no-renames',baseline,tree,'--') if baseline else ('--cached','--raw','--no-renames','--')
-    if not all(regular_diff_row(line) for line in repository.git('diff',*mode_args).decode().splitlines()):scope='full'
+    mode_rows=repository.git('diff',*mode_args).decode().splitlines()
+    abnormal=[line for line in mode_rows if not regular_diff_row(line)]
+    if abnormal:scope='full'
     if scope == 'full':
+        print(json.dumps({'generation_fallback':'full','changed_files':len(paths),'metadata_only':metadata_ok,'unknown':[p for p in paths if classify([p])=='full'][:5],
+                          'nonregular':abnormal[:3]}),flush=True)
         return scope, entries
     required = set()
     for path in entries:
