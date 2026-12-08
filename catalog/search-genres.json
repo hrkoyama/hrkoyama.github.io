@@ -1,0 +1,18 @@
+{
+  "version": 2,
+  "overview_text_characters": 120,
+  "overview_gzip_budget_bytes": 300000,
+  "document_buckets": 64,
+  "routing_shards": 32,
+  "genres": [
+    {"id":"atlas","prefix":"/numerical-methods-atlas/","title":{"ja":"数値計算法アトラス","en":"Numerical Methods Atlas"}},
+    {"id":"hpci","prefix":"/hpci-policy/","title":{"ja":"計算科学政策・HPCI","en":"Computing policy / HPCI"}},
+    {"id":"astronomy","prefix":"/astronomy-step-by-step/","title":{"ja":"宇宙物理の教材","en":"Astrophysics"}},
+    {"id":"thermal","prefix":"/the-art-of-thermal-instability/","title":{"ja":"熱的不安定性","en":"Thermal instability"}},
+    {"id":"notebooks","prefix":"/notebooks/","title":{"ja":"大学ノート","en":"College Notes"}},
+    {"id":"gordon-bell","prefix":"/gordon-bell/","title":{"ja":"ゴードンベル賞","en":"Gordon Bell archive"}},
+    {"id":"guide","prefix":"/guide/","title":{"ja":"研究相談","en":"Research Compass"}},
+    {"id":"roots","prefix":"/academic-roots/","title":{"ja":"学術系譜","en":"Academic roots"}},
+    {"id":"other","prefix":"/","title":{"ja":"プロフィール・サイト案内","en":"Profile / site information"}}
+  ]
+}

@@ -548,21 +548,24 @@
         "build-guide"
       ],
       "inputs": [
-        "search/index.html",
-        "numerical-methods-atlas/home-search-index.json",
+        "sitemap.xml",
+        "catalog/search-genres.json",
+        "catalog/atlas-methods.json",
         "frontend/search/*",
-        "guide/index.json"
+        "search/atlas-query-index.json",
+        "公開HTMLと明示metadata（ジャンル別receipt.jsonに列挙）"
       ],
       "outputs": [
-        "search/index.json",
-        "search/query-index.json",
-        "search/detail-references.json",
-        "search/details/*.json",
+        "search/genres/manifest.json",
+        "search/genres/*/receipt.json",
+        "search/genres/*/*.json",
+        "search/genres/*/*.json.gz",
         "search/asset-manifest.json"
       ],
       "checks": [
-        "scripts/atlas-priority1.test.mjs",
-        "browser/atlas-smoke.spec.mjs"
+        "scripts/test_genre_search.py",
+        "scripts/genre-search.test.mjs",
+        "scripts/genre-search-browser.spec.mjs"
       ]
     },
     {

@@ -273,7 +273,7 @@ def apply_changes(repository, snapshot, temporary_index, paths, before, after, o
             lock.unlink(missing_ok=True)
 
 
-def prepare(check=False):
+def prepare(check=False, baseline=None, force_full=False):
     repository = Repository()
     original_index = index_bytes(repository)
     base = os.environ.get('ATLAS_INDEX_SCRATCH') or os.environ.get('TMPDIR')
@@ -290,16 +290,28 @@ def prepare(check=False):
         original_state = index_state(repository, env)
         tree = repository.git('write-tree', env=env).decode().strip()
         before = repository.entries(tree)
+        if not force_full and 'search/genres/manifest.json' in before:
+            from site_generation_scope import generation_scope, scoped_commands
+            scope, exported = generation_scope(repository, tree, before, baseline)
+        else:
+            scope, exported = 'full', before
         snapshot = scratch/'site'
         snapshot.mkdir()
-        repository.export(before, snapshot)
+        repository.export(exported, snapshot)
         build_env = {key:value for key,value in os.environ.items() if not key.startswith('GIT_')}
         build_env.update(PYTHONDONTWRITEBYTECODE='1', GIT_NO_LAZY_FETCH='1', GIT_TERMINAL_PROMPT='0')
-        result = subprocess.run([sys.executable, 'scripts/refresh-site.py'], cwd=snapshot, env=build_env)
-        if result.returncode:
-            raise PreparationError('Index refresh failed; the real working tree and Git index were not changed.')
+        commands = ([[sys.executable,'scripts/refresh-site.py']] if scope=='full'
+                    else scoped_commands(sys.executable,scope,check))
+        print('Generation scope: '+scope+'; snapshot inputs: '+str(len(exported)),flush=True)
+        for command in commands:
+            result = subprocess.run(command,cwd=snapshot,env=build_env)
+            if result.returncode:
+                raise PreparationError('Index refresh failed; the real working tree and Git index were not changed.')
         after = snapshot_entries(snapshot, repository.algorithm)
-        paths = sorted(name for name in before.keys() | after.keys() if before.get(name) != after.get(name))
+        paths = sorted(name for name in exported.keys() | after.keys() if exported.get(name) != after.get(name))
+        undeclared = [name for name in paths if name in before and name not in exported]
+        if undeclared:
+            raise PreparationError('Scoped generator touched an undeclared existing output: '+', '.join(undeclared[:4]))
         for name in paths:
             print(('A' if name not in before else 'D' if name not in after else 'M')+' '+name)
         if index_state(repository) != original_state:
@@ -316,10 +328,12 @@ def prepare(check=False):
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--check', action='store_true', help='Report stale staged outputs without changing files or the active index')
+    parser.add_argument('--base', default=os.environ.get('SITE_VALIDATION_BASE_SHA'), help='Verified source comparison base; unknown changes keep the full pipeline')
+    parser.add_argument('--full',action='store_true',help='Explicitly run the complete site pipeline')
     args = parser.parse_args()
     if sys.version_info < (3, 10):
         raise PreparationError('Python 3.10+ is required; rerun the installer with the site build interpreter.')
-    return prepare(args.check)
+    return prepare(args.check,args.base,args.full)
 
 
 if __name__ == '__main__':

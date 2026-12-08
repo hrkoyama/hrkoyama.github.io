@@ -232,8 +232,8 @@ class _ActiveHTML(HTMLParser):
         if tag in {"textarea", "option"}:
             self.input_text += 1
         search_data = {
-            "data-search-index": r"/search/query-index\.json\?v=[0-9a-f]{12}",
-            "data-atlas-search-index": r"/search/atlas-query-index\.json\?v=[0-9a-f]{12}",
+            "data-search-index": r"/search/(?:query-index\.json\?v=[0-9a-f]{12}|genres/manifest\.json)",
+            "data-atlas-search-index": r"/search/(?:atlas-query-index\.json\?v=[0-9a-f]{12}|genres/manifest\.json)",
             "data-search-count": r"[0-9]{1,8}", "data-atlas-search-count": r"[0-9]{1,8}",
         }
         data = [(k, v) for k, v in attrs if k.startswith("data-") and not (
@@ -289,8 +289,43 @@ DECORATIVE_HOME_IMAGES = {
     "assets/home/owl-engraving.png": "81275b57a44ea3ec42ce34b4b4deeed289690ca9",
 }
 
+# These exact files implement public search/policy presentation. They do not
+# broaden the treatment of arbitrary CSV, executable or scientific paths.
+GENRE_SEARCH_TOOLS = frozenset({
+    'catalog/search-genres.json', '.github/workflows/site-checks.yml',
+    'frontend/search/genre-index.mjs', 'search/genre-index.mjs',
+    'playwright.genre-search.config.mjs',
+    *('scripts/'+name for name in (
+        'genre_search.py','public_search_documents.py','export-atlas-genre.mjs','remote-search-build.py','remote-genre-verify.mjs',
+        'test_genre_search.py','genre-search.test.mjs','genre-search-browser.spec.mjs',
+        'site_validation_scope.py','test_site_validation_scope.py','site_generation_scope.py',
+        'test_site_generation_scope.py','plan-site-validation.py','check-search-update.py',
+        'prepare-indexes.py','check-site.py')),
+    *('hpci-policy/'+name for name in (
+        'index.html','content.json','committees.json','comparison.json','comparison-render.mjs',
+        'comparison.js','comparison.css','comparison-data.csv','history.html','history.json',
+        'history-render.mjs','history.js','history.css','budget-chart.mjs','budget-data.csv',
+        'spending-render.mjs','site.js','style.css')),
+})
+
+
+def pipeline_commands(raw):
+    try:
+        data = strict_json(raw)
+        return {**{k:v for k,v in data.items()if k not in {'scope','stages'}},
+                'stages':[{k:v for k,v in stage.items()if k not in {'inputs','outputs','checks','purpose'}}for stage in data['stages']]}
+    except (KeyError,TypeError,ValueError,AttributeError):return None
+
 
 def documentation_kind(path):
+    if path in GENRE_SEARCH_TOOLS:
+        return 'site-tool'
+    if path == 'catalog/site-build-pipeline.json':
+        return 'site-build-metadata'
+    if path == 'search/genres/manifest.json' or re.fullmatch(
+            r'search/genres/(?:atlas|hpci|astronomy|thermal|notebooks|gordon-bell|guide|roots|other)/'
+            r'(?:receipt\.json|(?:documents|routing|identities|overview|manifest)\.[a-f0-9]{64}\.json(?:\.gz)?)',path):
+        return 'generated-document'
     if path.startswith(SCIENCE_PREFIXES) or path.lower().endswith((".zip", ".npz", ".npy", ".csv", ".h5")):
         return None
     if path in DECORATIVE_HOME_IMAGES:
@@ -361,11 +396,14 @@ def compare_scope(snapshot, base, sha):
                 if row[side + "_sha"] != ("0" * 40 if absent else approved):
                     return "full", "unapproved-decorative-image", comparison, changed
             continue
-        if kind not in {"catalog", "html", "workflow-selector"}:
+        if kind not in {"catalog", "html", "workflow-selector", "site-build-metadata"}:
             continue
         before = b"" if row["status"] == "A" else snapshot.blob(base, path)
         after = b"" if row["status"] == "D" else snapshot.blob(sha, path)
-        if kind == "workflow-selector":
+        if kind == 'site-build-metadata':
+            if not before or not after or pipeline_commands(before) is None or pipeline_commands(before) != pipeline_commands(after):
+                return 'full','site-build-commands-changed',comparison,changed
+        elif kind == "workflow-selector":
             if not before or not after or scientific_workflow(before, path) != scientific_workflow(after, path):
                 return "full", "scientific-workflow-changed", comparison, changed
         elif active_content(before or b"{}", kind == "catalog", path) != active_content(after or b"{}", kind == "catalog", path):

@@ -1,5 +1,5 @@
 import {atlasSearch} from '../search/engine.mjs?v={{asset:search/engine.mjs}}';
-import {loadPagedSearch,hydrateSearchResults} from '../search/paged-index.mjs?v={{asset:search/paged-index.mjs}}';
+import {loadGenreSearch,hydrateSearchResults} from '../search/genre-index.mjs?v={{asset:search/genre-index.mjs}}';
 import {currentLanguage} from './i18n.js';
 import {readingURL} from './reading-urls.js';
 import {appendMethodCard,tokenIncludes} from '../search/method-search.mjs?v={{asset:search/method-search.mjs}}';
@@ -70,10 +70,10 @@ export function homeSearchPage({compact=false,staticMode=false}={}){
 }
 let indexPromise;
 function loadIndex(){
- if(!indexPromise)indexPromise=loadPagedSearch('/search/atlas-query-index.json?v={{asset:search/atlas-query-index.json}}').catch(error=>{indexPromise=null;throw error;});
+ if(!indexPromise)indexPromise=loadGenreSearch('/search/genres/manifest.json').catch(error=>{indexPromise=null;throw error;});
  return indexPromise;
 }
-export function wireHomeSearch(){
+export function wireHomeSearch({load=loadIndex}={}){
  const form=document.getElementById('home-search-form');if(!form)return;
  const input=form.querySelector('input'),status=document.getElementById('home-search-status'),list=document.getElementById('home-search-results'),language=currentLanguage(),c=copy[language];
  const related=document.getElementById('home-search-related'),relatedList=document.getElementById('home-search-related-results'),relatedLabel=document.getElementById('home-search-related-label'),allLink=document.getElementById('home-search-all');
@@ -94,15 +94,16 @@ export function wireHomeSearch(){
   if(related){related.hidden=true;related.open=false;}
   if(relatedList)relatedList.replaceChildren();
   if(allLink)allLink.hidden=true;
-  if(!query){status.textContent='';return;}
-  status.textContent=c.loading;
-  try{
-   const engine=await loadIndex(),matches=await engine(query,language,'atlas');if(ticket!==version||!form.isConnected)return;
+  if(!query){status.textContent='';form.dataset.searchPhase='ready';return;}
+  status.textContent=c.loading;form.dataset.searchPhase='loading';
+  async function paint(matches,partial=false){
    const hasMethods=matches.some(row=>row.kind==='method'),isDirect=row=>!hasMethods||row.kind==='method'||row.executionPriority||row.entityPriority;
    const direct=matches.filter(isDirect),mentions=matches.filter(row=>!isDirect(row)),selected=[...direct.slice(0,8),...mentions.slice(0,8)];
    const hydrated=await hydrateSearchResults(selected);if(ticket!==version||!form.isConnected)return;
    const found=chapterResults(hydrated,query,language,hasMethods),shown=found.filter(result=>!result.related);
-   status.textContent=matches.length?c.count(direct.length,shown.length):c.none;
+   status.textContent=partial?(language==='ja'?'見出し・要約の結果です。本文も検索中…':'Title and summary matches. Searching full text…'):(matches.length?c.count(direct.length,shown.length):c.none);
+   form.dataset.searchPhase=partial?'preview':'complete';
+   list.replaceChildren();if(relatedList)relatedList.replaceChildren();
    for(const result of shown)renderResult(result,list);
    if(related&&relatedList&&mentions.length){
     for(const result of found.filter(result=>result.related))renderResult(result,relatedList);
@@ -114,7 +115,14 @@ export function wireHomeSearch(){
     allLink.hidden=false;
    }
    list.hidden=!shown.length;
-  }catch{if(ticket===version&&form.isConnected)status.textContent=c.failed;}
+  }
+  try{
+   const engine=await load();if(ticket!==version||!form.isConnected)return;
+   const preview=await engine.preview(query,language,'atlas');if(ticket!==version||!form.isConnected)return;
+   if(preview.length)await paint(preview,true);
+   const matches=await engine(query,language,'atlas');if(ticket!==version||!form.isConnected)return;
+   await paint(matches);
+  }catch{if(ticket===version&&form.isConnected){status.textContent=c.failed;form.dataset.searchPhase='error';}}
  }
  // Public word-search entry
  document.querySelectorAll('[data-atlas-word-search]').forEach(link=>link.addEventListener('click',event=>{event.preventDefault();input.focus({preventScroll:true});form.scrollIntoView({block:'center',behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'instant':'smooth'});}));
