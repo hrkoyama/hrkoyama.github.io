@@ -32,11 +32,16 @@ def main():
     baseline=git('rev-parse','FETCH_HEAD')
     paths=git('diff','--name-only','--no-renames',baseline,'HEAD','--').splitlines()
     scope=classify(paths)
+    pipeline_safe=True
     if 'catalog/site-build-pipeline.json' in paths:
-        if not pipeline_metadata_only(git('show',baseline+':catalog/site-build-pipeline.json'),
-                                      git('show','HEAD:catalog/site-build-pipeline.json')):scope='full'
-    if any(any(mode not in {'000000','100644'} for mode in line.split('\t',1)[0].lstrip(':').split()[:2])
-           for line in git('diff','--raw','--no-renames',baseline,'HEAD','--').splitlines()):scope='full'
+        pipeline_safe=pipeline_metadata_only(git('show',baseline+':catalog/site-build-pipeline.json'),
+                                             git('show','HEAD:catalog/site-build-pipeline.json'))
+        if not pipeline_safe:scope='full'
+    abnormal=[line for line in git('diff','--raw','--no-renames',baseline,'HEAD','--').splitlines()
+              if any(mode not in {'000000','100644'} for mode in line.split('\t',1)[0].lstrip(':').split()[:2])]
+    if abnormal:scope='full'
+    print(json.dumps({'scope':scope,'changed_paths':len(paths),'pipeline_metadata_only':pipeline_safe,
+                      'nonregular_changes':abnormal[:3]}),flush=True)
     assert scope != 'full', ('Unrelated/scientific changes require the full-site generation workflow: '+
                             ', '.join(p for p in paths if classify([p])=='full')[:1000])
     if not Path('search/genres/manifest.json').exists():scope='search'

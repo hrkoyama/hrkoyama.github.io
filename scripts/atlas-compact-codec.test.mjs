@@ -15,7 +15,7 @@ const client=mkdtempSync(join(process.env.ATLAS_INDEX_SCRATCH||tmpdir(),'atlas-c
 after(()=>rmSync(client,{recursive:true,force:true}));
 for(const directory of ['search','numerical-methods-atlas'])mkdirSync(join(client,directory));
 writeFileSync(join(client,'package.json'),'{"type":"module"}');
-for(const name of ['compact-index.mjs','engine.mjs','method-search.mjs','navigation.mjs','partitioned-index.mjs','partition-routing.mjs','paged-index.mjs','paged-routing.mjs'])copyFileSync(new URL('frontend/search/'+name,root),join(client,'search',name));
+for(const name of ['compact-index.mjs','engine.mjs','method-search.mjs','navigation.mjs','genre-index.mjs','partitioned-index.mjs','partition-routing.mjs','paged-index.mjs','paged-routing.mjs'])copyFileSync(new URL('frontend/search/'+name,root),join(client,'search',name));
 copyFileSync(new URL('frontend/search/home-search.js',root),join(client,'numerical-methods-atlas/home-search.js'));
 for(const name of ['i18n.js','reading-urls.js'])copyFileSync(new URL('numerical-methods-atlas/'+name,root),join(client,'numerical-methods-atlas',name));
 copyFileSync(new URL('search/goals-data.mjs',root),join(client,'search/goals-data.mjs'));

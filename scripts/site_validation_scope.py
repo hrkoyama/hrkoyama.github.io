@@ -12,7 +12,7 @@ POLICY = frozenset('hpci-policy/'+name for name in (
     'budget-chart.mjs', 'budget-data.csv', 'spending-render.mjs', 'site.js', 'style.css'))
 SEARCH_TOOLS = frozenset('scripts/'+name for name in (
     'genre_search.py', 'public_search_documents.py', 'build-search.py', 'search_assets.py',
-    'export-atlas-genre.mjs', 'remote-search-build.py', 'remote-genre-verify.mjs', 'atlas-search-methods.test.mjs', 'test_genre_search.py', 'genre-search.test.mjs',
+    'export-atlas-genre.mjs', 'remote-search-build.py', 'remote-genre-verify.mjs', 'atlas-search-methods.test.mjs', 'atlas-compact-codec.test.mjs', 'test_genre_search.py', 'genre-search.test.mjs',
     'site_validation_scope.py', 'test_site_validation_scope.py',
     'site_generation_scope.py', 'test_site_generation_scope.py', 'plan-site-validation.py',
     'atlas_science_scope.py', 'atlas_depth_scope.py', 'test_atlas_science_scope.py', 'test_atlas_depth_scope.py',
