@@ -297,6 +297,8 @@ GENRE_SEARCH_TOOLS = frozenset({
     'playwright.genre-search.config.mjs',
     *('scripts/'+name for name in (
         'genre_search.py','public_search_documents.py','export-atlas-genre.mjs','remote-search-build.py','remote-genre-verify.mjs',
+        'genre-preservation.test.mjs','fixtures/genre-search-preservation.mjs',
+        'fixtures/genre-search-extension-2026-12-08.json','fixtures/general-search-preservation.mjs',
         'test_genre_search.py','genre-search.test.mjs','genre-search-browser.spec.mjs',
         'site_validation_scope.py','test_site_validation_scope.py','site_generation_scope.py',
         'test_site_generation_scope.py','plan-site-validation.py','check-search-update.py',

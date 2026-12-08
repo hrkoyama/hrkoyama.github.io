@@ -10,6 +10,9 @@ class SiteValidationScopeTests(unittest.TestCase):
 
     def test_search_core_has_its_own_full_search_checks(self):
         self.assertEqual(classify(['frontend/search/genre-index.mjs','scripts/genre_search.py']), 'search')
+        self.assertEqual(classify(['scripts/atlas-search-methods.test.mjs',
+            'scripts/genre-preservation.test.mjs','scripts/fixtures/genre-search-preservation.mjs',
+            'scripts/fixtures/genre-search-extension-2026-12-08.json']), 'search')
 
     def test_science_and_unknown_paths_cannot_be_hidden_in_search_updates(self):
         for path in ['code/example/inputs.json','scripts/depth-sedov/core.py',

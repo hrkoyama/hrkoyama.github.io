@@ -37,7 +37,8 @@ def main():
                                       git('show','HEAD:catalog/site-build-pipeline.json')):scope='full'
     if any(any(mode not in {'000000','100644'} for mode in line.split('\t',1)[0].lstrip(':').split()[:2])
            for line in git('diff','--raw','--no-renames',baseline,'HEAD','--').splitlines()):scope='full'
-    assert scope != 'full', 'Unrelated/scientific changes require the full-site generation workflow'
+    assert scope != 'full', ('Unrelated/scientific changes require the full-site generation workflow: '+
+                            ', '.join(p for p in paths if classify([p])=='full')[:1000])
     if not Path('search/genres/manifest.json').exists():scope='search'
     record.update(baseline=baseline,scope=scope)
     commands = scoped_commands('python3',scope)
