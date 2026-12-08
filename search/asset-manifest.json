@@ -13,14 +13,13 @@
     {
       "source": "frontend/search/home-search.js",
       "output": "numerical-methods-atlas/home-search.js",
-      "source_sha256": "2bdbd52ddeec2a29d5ea07598717dbe1c6d1642111d57beb21e4611ac79412a7",
-      "sha256": "155fef2f0176507a8bf917c30ebfc37a16fe1d6fe86a52831933fa08b8c04570",
+      "source_sha256": "61d48d24c3f96b666dce2ddddd6c07fd9a36a00ab9e2fbf5e9fc2541fabbf2af",
+      "sha256": "fbcd1ff36981334e8b948f9cdec44b104675105a694b518235caa2db2817dd9a",
       "dependencies": {
-        "search/atlas-query-index.json": "e7318f8d7ede1d89fea87716d1e9c85f5e4489c704afdac99b57fce23d7f5cff",
         "search/engine.mjs": "2b5c56b0f8e4e9e07ce8885d0c88f0d8c91b62418447828de29213fe216104cc",
+        "search/genre-index.mjs": "c2127f4656d55bed618d71bd4b7fd13eedfa5f6fea0649269aa85c03161a702a",
         "search/method-search.mjs": "4e232938761de6d7845a176aa773846480bb3dd51f9552e77d963d339fbc1374",
-        "search/navigation.mjs": "cbd24e09fe0584a5e25143938746ebc2e3ffd5e276fdceb6fb9d324b64dad74b",
-        "search/paged-index.mjs": "97da686467204f95840a060601bcc10efecd03e56d99adc05b1aab2ad6ac40df"
+        "search/navigation.mjs": "cbd24e09fe0584a5e25143938746ebc2e3ffd5e276fdceb6fb9d324b64dad74b"
       }
     },
     {
@@ -39,6 +38,15 @@
         "search/compact-index.mjs": "5ac38c56172d0431611e0bd9fd4c3cc40fb8680a2568f716561713b5d6f22931",
         "search/method-search.mjs": "4e232938761de6d7845a176aa773846480bb3dd51f9552e77d963d339fbc1374",
         "search/navigation.mjs": "cbd24e09fe0584a5e25143938746ebc2e3ffd5e276fdceb6fb9d324b64dad74b"
+      }
+    },
+    {
+      "source": "frontend/search/genre-index.mjs",
+      "output": "search/genre-index.mjs",
+      "source_sha256": "f35d92244ea077ea5c6d52bccea44470b539400b23e7194c5fa18f47a6c95fbb",
+      "sha256": "c2127f4656d55bed618d71bd4b7fd13eedfa5f6fea0649269aa85c03161a702a",
+      "dependencies": {
+        "search/engine.mjs": "2b5c56b0f8e4e9e07ce8885d0c88f0d8c91b62418447828de29213fe216104cc"
       }
     },
     {
@@ -111,14 +119,14 @@
     {
       "source": "frontend/search/search.js",
       "output": "search/search.js",
-      "source_sha256": "55721d3bc0728c31b80f31450769edf0e0dbe30a8cf77f2e4b0c7a85878ac5db",
-      "sha256": "e68778f6942ba10b296845548e4fe1cfed106c1455aae17b4db315d26a5c537a",
+      "source_sha256": "81909c9e41c6870144a37899663197af00dd1b23324aa159a40212ad8ae6974f",
+      "sha256": "ed083cbd29399808e86f2d5a61a68280664a88369256806329bbac683a98149a",
       "dependencies": {
         "search/compact-index.mjs": "5ac38c56172d0431611e0bd9fd4c3cc40fb8680a2568f716561713b5d6f22931",
         "search/engine.mjs": "2b5c56b0f8e4e9e07ce8885d0c88f0d8c91b62418447828de29213fe216104cc",
+        "search/genre-index.mjs": "c2127f4656d55bed618d71bd4b7fd13eedfa5f6fea0649269aa85c03161a702a",
         "search/method-search.mjs": "4e232938761de6d7845a176aa773846480bb3dd51f9552e77d963d339fbc1374",
-        "search/navigation.mjs": "cbd24e09fe0584a5e25143938746ebc2e3ffd5e276fdceb6fb9d324b64dad74b",
-        "search/paged-index.mjs": "97da686467204f95840a060601bcc10efecd03e56d99adc05b1aab2ad6ac40df"
+        "search/navigation.mjs": "cbd24e09fe0584a5e25143938746ebc2e3ffd5e276fdceb6fb9d324b64dad74b"
       }
     }
   ],
