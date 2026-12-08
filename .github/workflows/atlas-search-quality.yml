@@ -71,7 +71,7 @@ jobs:
     if: >-
       github.repository == 'hrkoyama/hrkoyama.github.io' &&
       !inputs.method_audit && !inputs.general_audit &&
-      github.event_name == 'workflow_dispatch' && inputs.target != 'published'
+      github.event_name == 'workflow_dispatch'
     runs-on: ubuntu-24.04
     timeout-minutes: 25
     permissions:
@@ -99,11 +99,24 @@ jobs:
           if-no-files-found: warn
       - name: Compare every public body and real queries against the retained engine
         run: node scripts/remote-genre-verify.mjs
+      - name: Bind a published probe to the exact public genre manifest
+        if: inputs.target == 'published'
+        run: |
+          python3 -B - <<'PY'
+          import hashlib,pathlib,urllib.request,os
+          url='https://hrkoyama.github.io/search/genres/manifest.json?verify='+os.environ['GITHUB_SHA']
+          with urllib.request.urlopen(url,timeout=30) as response: raw=response.read(256001)
+          assert len(raw)<=256000
+          assert raw==pathlib.Path('search/genres/manifest.json').read_bytes(), 'Published search manifest differs from this commit'
+          print('Exact public search manifest SHA256:',hashlib.sha256(raw).hexdigest())
+          PY
       - name: Install locked browser tooling
         run: npm ci --ignore-scripts
       - name: Install the pinned Chromium browser
         run: npx --no-install playwright install --with-deps chromium
       - name: Verify independent genres and bounded overview in four profiles
+        env:
+          GENRE_SEARCH_BASE_URL: ${{ inputs.target == 'published' && 'https://hrkoyama.github.io' || '' }}
         run: npx --no-install playwright test --config=playwright.genre-search.config.mjs
       - name: Retain comparison and browser evidence
         if: always()

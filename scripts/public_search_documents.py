@@ -154,9 +154,16 @@ def collect(root, selected=None):
   if path.is_dir():path=path/'index.html'
   if path.suffix=='.html':inputs[ident].add(path.relative_to(ROOT).as_posix())
  extras={
-  'atlas':['numerical-methods-atlas/methods/index.json','numerical-methods-atlas/home-search-index.json','search/atlas-navigation.json','catalog/atlas-methods.json'],
+  'atlas':['numerical-methods-atlas/methods/index.json','numerical-methods-atlas/home-search-index.json','search/atlas-navigation.json','catalog/atlas-methods.json',
+           'scripts/atlas_search_methods.py','search/atlas-query-index.json',
+           'search/engine.mjs','search/compact-index.mjs','search/method-search.mjs','search/goals-data.mjs','search/navigation.mjs'],
   'hpci':['hpci-policy/'+n for n in ['content.json','committees.json','comparison.json','history.json']],
   'notebooks':['notebooks/catalog.js'],'gordon-bell':['gordon-bell/data.json']}
+ if selected is None or 'atlas' in selected:
+  # search_methods enriches execution labels from these public JSON records.
+  # Include them in scoped snapshots instead of silently losing enrichment.
+  extras['atlas'].extend(path.relative_to(ROOT).as_posix() for path in
+      sorted((ROOT/'numerical-methods-atlas/code-and-data/examples').glob('*/index.json')))
  for ident,paths in extras.items():
   if selected is None or ident in selected:inputs[ident].update(paths)
  return documents,inputs

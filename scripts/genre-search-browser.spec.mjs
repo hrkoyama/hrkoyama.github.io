@@ -8,6 +8,18 @@ async function completed(page,query){
 }
 async function submit(page,query){await page.locator('#search-query').fill(query);await page.locator('#search-query').press('Enter');}
 
+test('the policy comparison retains Roadrunner and adds Sequoia with sourced dates',async({page},info)=>{
+ const errors=[];page.on('pageerror',error=>errors.push(error.message));
+ await page.goto(`/hpci-policy/?lang=${language(info)}#japan-us`);
+ await expect(page.locator('[data-sc-select]')).toHaveCount(14);
+ await expect(page.locator('[data-sc-select="road"]')).toBeVisible();
+ const sequoia=page.locator('[data-sc-select="sequoia"]');await expect(sequoia).toBeVisible();
+ await expect(sequoia).toContainText('2009—2012');await sequoia.click();
+ await expect(page.locator('#japan-us')).toContainText('Sequoia');
+ expect(errors).toEqual([]);
+ expect(await page.evaluate(()=>document.documentElement.scrollWidth>innerWidth)).toBe(false);
+});
+
 test('HPCI full text finds both Sequoia and Roadrunner without another genre body',async({page},info)=>{
  const requests=[],errors=[];let bytes=0;
  page.on('request',request=>{const path=new URL(request.url()).pathname;if(path.startsWith('/search/genres/'))requests.push(path);});

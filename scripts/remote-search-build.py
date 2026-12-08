@@ -10,6 +10,8 @@ import os
 from pathlib import Path
 import subprocess
 import time
+from site_validation_scope import classify, pipeline_metadata_only
+from site_generation_scope import scoped_commands
 
 
 def git(*args):
@@ -26,9 +28,19 @@ def main():
               'input_tree': git('rev-parse', 'HEAD^{tree}'),
               'started_at_utc': datetime.datetime.now(datetime.timezone.utc).isoformat(), 'stages': []}
     started = time.monotonic()
-    commands = [['node', 'scripts/build-policy.mjs'], ['node', 'scripts/build-history.mjs'],
-                ['python3', '-B', 'scripts/build-search.py'],
-                ['python3', '-B', 'scripts/check-search-update.py']]
+    subprocess.run(['git','fetch','--no-tags','--depth=1','origin','main'],check=True)
+    baseline=git('rev-parse','FETCH_HEAD')
+    paths=git('diff','--name-only','--no-renames',baseline,'HEAD','--').splitlines()
+    scope=classify(paths)
+    if 'catalog/site-build-pipeline.json' in paths:
+        if not pipeline_metadata_only(git('show',baseline+':catalog/site-build-pipeline.json'),
+                                      git('show','HEAD:catalog/site-build-pipeline.json')):scope='full'
+    if any(any(mode not in {'000000','100644'} for mode in line.split('\t',1)[0].lstrip(':').split()[:2])
+           for line in git('diff','--raw','--no-renames',baseline,'HEAD','--').splitlines()):scope='full'
+    assert scope != 'full', 'Unrelated/scientific changes require the full-site generation workflow'
+    if not Path('search/genres/manifest.json').exists():scope='search'
+    record.update(baseline=baseline,scope=scope)
+    commands = scoped_commands('python3',scope)
     try:
         with (output/'prepare.log').open('w') as log:
             for command in commands:
