@@ -1,24 +1,24 @@
 /* Home only: an open research library inspired by classic technical books. */
 html:has(body.home-page){--site-visual-paper:#fff;--site-visual-surface:#fff;--site-visual-ink:#20201e;--site-visual-muted:#62625d;--site-visual-link:#952e35;--site-visual-rule:#deded8;--site-visual-accent:#952e35}
 body.home-page{margin:0;background:#fff;color:#20201e;font:16px/1.8 system-ui,-apple-system,"Hiragino Kaku Gothic ProN","Yu Gothic",sans-serif}
-.home-page *{box-sizing:border-box}
-.home-page .site-inner{max-width:1200px;padding:20px 32px;gap:16px 28px}
-.home-page .site-top{border-top:7px solid #952e35;border-bottom:1px solid #20201e}
-.home-page .site-brand{font-family:Georgia,serif;font-size:23px;font-weight:700;letter-spacing:-.04em}
-.home-page .site-nav a,.home-page .site-languages a{text-decoration:none}
-.home-page .site-nav a:hover,.home-page .site-languages a:hover{text-decoration:underline}
-.home-page .site-search{flex-basis:230px}
-.home-page .site-search input,.home-page .site-search button{border-radius:0}
-.home-page .site-search input{background:#fff;border-color:#bbb}
-.home-page .site-search button{background:#20201e;border-color:#20201e}
-.home-page .home-main{max-width:1200px;padding:0 32px;margin:0 auto 72px}
-.home-page a{color:inherit;text-underline-offset:5px;text-decoration-thickness:1px}
-.home-page a:hover{text-decoration-thickness:2px}
-.home-page a:focus-visible{outline:3px solid #952e35;outline-offset:5px}
+body.home-page *{box-sizing:border-box}
+body.home-page .site-inner{max-width:1200px;padding:20px 32px;gap:16px 28px}
+body.home-page .site-top{border-top:7px solid #952e35;border-bottom:1px solid #20201e}
+body.home-page .site-brand{font-family:Georgia,serif;font-size:23px;font-weight:700;letter-spacing:-.04em}
+body.home-page .site-nav a,body.home-page .site-languages a{text-decoration:none}
+body.home-page .site-nav a:hover,body.home-page .site-languages a:hover{text-decoration:underline}
+body.home-page .site-search{flex-basis:230px}
+body.home-page .site-search input,body.home-page .site-search button{border-radius:0}
+body.home-page .site-search input{background:#fff;border-color:#bbb}
+body.home-page .site-search button{background:#20201e;border-color:#20201e}
+body.home-page .home-main{max-width:1200px;padding:0 32px;margin:0 auto 72px}
+body.home-page a{color:inherit;text-underline-offset:5px;text-decoration-thickness:1px}
+body.home-page a:hover{text-decoration-thickness:2px}
+body.home-page a:focus-visible{outline:3px solid #952e35;outline-offset:5px}
 .home-skip{position:fixed;top:8px;left:16px;z-index:10;padding:10px 20px;background:#20201e;color:#fff!important;transform:translateY(-160%)}
 .home-skip:focus{transform:none}
-.home-page .home-intro{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);gap:60px;align-items:center;padding:52px 0 42px}
-.home-page .home-intro .eyebrow{font:600 13px/1.5 system-ui,sans-serif;letter-spacing:.16em;color:#952e35;margin:0 0 22px}
+body.home-page .home-intro{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);gap:60px;align-items:center;padding:52px 0 42px}
+body.home-page .home-intro .eyebrow{font:600 13px/1.5 system-ui,sans-serif;letter-spacing:.16em;color:#952e35;margin:0 0 22px}
 html body.home-page .home-main .home-intro h1{font-family:Georgia,"Hiragino Mincho ProN","Yu Mincho",serif;font-size:clamp(32px,3.5vw,49px);line-height:1.55;letter-spacing:-.045em;margin:0 0 18px;font-weight:700}
 html[lang=en] body.home-page .home-main .home-intro h1{font-size:clamp(32px,3.6vw,48px);line-height:1.16;letter-spacing:-.045em}
 html body.home-page .home-main .home-author{font:600 16px/1.6 system-ui,sans-serif;margin:0 0 24px}
@@ -26,83 +26,83 @@ html body.home-page .home-main .home-author{font:600 16px/1.6 system-ui,sans-ser
 html body.home-page .home-main .home-intro .intro{font-size:17px;line-height:1.8;margin:0 0 14px;max-width:35em}
 html body.home-page .home-main .home-audience{font-size:14px;line-height:1.85;color:#62625d;max-width:38em;margin:0 0 12px}
 html body.home-page .home-main .home-resource-note{font-size:13px;line-height:1.7;color:#62625d;margin:12px 0 0}
-.home-page .home-frontispiece{margin:0;border:1px solid #20201e;align-self:center;background:white}
+body.home-page .home-frontispiece{margin:0;border:1px solid #20201e;align-self:center;background:white}
 .home-frontispiece img{display:block;width:100%;height:255px;object-fit:contain;padding:10px 0}
 .home-frontispiece figcaption{display:flex;flex-direction:column;background:#952e35;color:#fff;padding:20px 24px 18px;border-top:1px solid #20201e}
 .home-cover-kicker{font:500 10px/1.5 system-ui,sans-serif;letter-spacing:.1em}
 .home-cover-title{font:700 28px/1.5 Georgia,"Hiragino Mincho ProN","Yu Mincho",serif;letter-spacing:-.02em;margin:8px 0 14px}
 .home-cover-author{font:400 13px/1.5 system-ui,sans-serif;align-self:flex-end}
-.home-page .home-jumps{display:flex;flex-wrap:wrap;gap:12px 40px;border-top:2px solid #20201e;border-bottom:1px solid #20201e;padding:8px 0;margin:0 0 44px}
-.home-page .home-jumps a{min-height:44px;display:flex;align-items:center;text-decoration:none;font-size:14px;font-weight:600}
-.home-page .home-jumps a:hover{color:#952e35;text-decoration:underline}
-.home-page .home-section{margin:0 0 60px;scroll-margin-top:24px}
-.home-page .home-section-heading{display:flex;justify-content:space-between;align-items:baseline;gap:12px 30px;margin-bottom:24px}
+body.home-page .home-jumps{display:flex;flex-wrap:wrap;gap:12px 40px;border-top:2px solid #20201e;border-bottom:1px solid #20201e;padding:8px 0;margin:0 0 44px}
+body.home-page .home-jumps a{min-height:44px;display:flex;align-items:center;text-decoration:none;font-size:14px;font-weight:600}
+body.home-page .home-jumps a:hover{color:#952e35;text-decoration:underline}
+body.home-page .home-section{margin:0 0 60px;scroll-margin-top:24px}
+body.home-page .home-section-heading{display:flex;justify-content:space-between;align-items:baseline;gap:12px 30px;margin-bottom:24px}
 html body.home-page .home-main .home-section h2{font-family:Georgia,"Hiragino Mincho ProN","Yu Mincho",serif;font-size:27px;margin:0;letter-spacing:-.025em}
 html body.home-page .home-main .home-section-heading>p{font-size:14px;color:#62625d;margin:0}
-.home-page .home-features{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px}
-.home-page .home-feature{--book-color:#176368;display:flex;flex-direction:column;min-width:0;border:1px solid #bfbfba;background:#fff;transition:border-color .2s}
-.home-page .home-feature:nth-child(2){--book-color:#705276}
-.home-page .home-feature:nth-child(3){--book-color:#a24c27}
-.home-page .home-feature:hover{border-color:var(--book-color)}
-.home-page .home-feature-image{display:flex;align-items:center;justify-content:center;height:176px;padding:16px 24px;overflow:hidden;border-bottom:1px solid #20201e}
+body.home-page .home-features{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px}
+body.home-page .home-feature{--book-color:#176368;display:flex;flex-direction:column;min-width:0;border:1px solid #bfbfba;background:#fff;transition:border-color .2s}
+body.home-page .home-feature:nth-child(2){--book-color:#705276}
+body.home-page .home-feature:nth-child(3){--book-color:#a24c27}
+body.home-page .home-feature:hover{border-color:var(--book-color)}
+body.home-page .home-feature-image{display:flex;align-items:center;justify-content:center;height:176px;padding:16px 24px;overflow:hidden;border-bottom:1px solid #20201e}
 .home-feature-image img{display:block;width:100%;height:100%;object-fit:contain;filter:grayscale(1);mix-blend-mode:multiply}
-.home-page .home-feature-copy{display:flex;flex:1;flex-direction:column;min-width:0;padding:0 22px 22px}
+body.home-page .home-feature-copy{display:flex;flex:1;flex-direction:column;min-width:0;padding:0 22px 22px}
 html body.home-page .home-main .home-feature h3{display:flex;align-items:center;min-height:108px;margin:0 -22px 20px;padding:18px 22px;background:var(--book-color);color:#fff;font-family:Georgia,"Hiragino Mincho ProN","Yu Mincho",serif;font-size:23px;line-height:1.45;letter-spacing:-.02em}
 .home-feature h3 a{text-decoration:none}
 .home-feature h3 a:hover{text-decoration:underline}
 html body.home-page .home-main .home-feature-copy>p{font-size:15px;line-height:1.85;margin:0 0 14px}
 html body.home-page .home-main .home-feature-copy>.home-resource-note{font-size:13px;color:#62625d;margin:0 0 14px}
-.home-page .home-action{display:inline-flex;align-items:center;align-self:flex-start;min-height:44px;margin-top:auto;font-size:14px;font-weight:650}
-.home-page .home-action+.home-action{margin-top:0}
-.home-page .home-records{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px;border-top:1px solid #20201e;padding-top:24px}
-.home-page .home-records article{min-width:0;border-left:4px solid #952e35;padding:0 0 0 18px}
+body.home-page .home-action{display:inline-flex;align-items:center;align-self:flex-start;min-height:44px;margin-top:auto;font-size:14px;font-weight:650}
+body.home-page .home-action+.home-action{margin-top:0}
+body.home-page .home-records{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px;border-top:1px solid #20201e;padding-top:24px}
+body.home-page .home-records article{min-width:0;border-left:4px solid #952e35;padding:0 0 0 18px}
 html body.home-page .home-main .home-records h3,html body.home-page .home-main .home-tools h3{font-family:Georgia,"Hiragino Mincho ProN","Yu Mincho",serif;font-size:20px;line-height:1.6;margin:0 0 12px}
 .home-records h3 a,.home-tools h3 a{text-decoration:none}
 .home-records h3 a:hover,.home-tools h3 a:hover{text-decoration:underline}
 html body.home-page .home-main .home-records p,html body.home-page .home-main .home-tools p{font-size:15px;line-height:1.85;margin:0 0 10px}
 html body.home-page .home-main .home-records .home-resource-note{font-size:13px}
-.home-page .home-tools{padding:28px;background:#f4f4f1;border-top:2px solid #20201e}
+body.home-page .home-tools{padding:28px;background:#f4f4f1;border-top:2px solid #20201e}
 .home-tools>div{display:grid;grid-template-columns:1fr 1fr;gap:32px;margin-top:22px}
-.home-page .home-profile{border-top:1px solid #20201e;padding-top:28px}
+body.home-page .home-profile{border-top:1px solid #20201e;padding-top:28px}
 .home-profile-grid{display:grid;grid-template-columns:1.3fr 1fr;gap:48px;margin-top:28px}
 html body.home-page .home-main .home-profile h3{font-family:system-ui,sans-serif;font-size:14px;margin:0 0 6px}
 html body.home-page .home-main .home-profile p{font-size:14px;line-height:1.85;margin:0 0 22px}
-.home-page .profile-links{gap:8px 22px}
-.home-page .profile-links a{display:inline-flex;align-items:center;min-height:38px;font-size:14px}
-.home-page .home-policy-links{margin-top:20px}
-.home-page .site-bottom{background:#f4f4f1;border-top:1px solid #20201e;margin-top:0}
-.home-page .site-bottom .site-inner{padding-top:30px;padding-bottom:30px}
-.home-page .site-bottom .site-legal{flex-basis:60%}
-.home-page .site-bottom .site-links{flex:1;gap:12px 22px}
+body.home-page .profile-links{gap:8px 22px}
+body.home-page .profile-links a{display:inline-flex;align-items:center;min-height:38px;font-size:14px}
+body.home-page .home-policy-links{margin-top:20px}
+body.home-page .site-bottom{background:#f4f4f1;border-top:1px solid #20201e;margin-top:0}
+body.home-page .site-bottom .site-inner{padding-top:30px;padding-bottom:30px}
+body.home-page .site-bottom .site-legal{flex-basis:60%}
+body.home-page .site-bottom .site-links{flex:1;gap:12px 22px}
 @media(min-width:601px) and (max-width:1000px){
- .home-page .site-search{flex:1 1 100%}.home-page .home-intro{gap:28px}
+ body.home-page .site-search{flex:1 1 100%}body.home-page .home-intro{gap:28px}
  .home-frontispiece img{height:225px}.home-cover-title{font-size:23px}
- .home-page .home-features,.home-page .home-records{gap:18px}
+ body.home-page .home-features,body.home-page .home-records{gap:18px}
  html body.home-page .home-main .home-feature h3{font-size:20px;min-height:120px}
- .home-page .home-section-heading{display:block}.home-page .home-section-heading>p{margin-top:8px}
+ body.home-page .home-section-heading{display:block}body.home-page .home-section-heading>p{margin-top:8px}
 }
 @media(max-width:600px){
- .home-page .site-inner{padding:16px 20px;gap:12px 16px}.home-page .site-brand{font-size:21px}
- .home-page .site-nav{order:3}.home-page .site-languages{font-size:13px;gap:10px}
- .home-page .site-search{flex:1 1 100%}.home-page .home-main{padding:0 20px;margin-bottom:40px}
- .home-page .home-intro{grid-template-columns:1fr;gap:28px;padding:34px 0 28px}
- .home-page .home-intro .eyebrow{font-size:11px;margin-bottom:18px;letter-spacing:.14em}
+ body.home-page .site-inner{padding:16px 20px;gap:12px 16px}body.home-page .site-brand{font-size:21px}
+ body.home-page .site-nav{order:3}body.home-page .site-languages{font-size:13px;gap:10px}
+ body.home-page .site-search{flex:1 1 100%}body.home-page .home-main{padding:0 20px;margin-bottom:40px}
+ body.home-page .home-intro{grid-template-columns:1fr;gap:28px;padding:34px 0 28px}
+ body.home-page .home-intro .eyebrow{font-size:11px;margin-bottom:18px;letter-spacing:.14em}
  html body.home-page .home-main .home-intro h1{font-size:32px;line-height:1.55;margin-bottom:14px}
  html[lang=en] body.home-page .home-main .home-intro h1{font-size:36px;line-height:1.18}
  html body.home-page .home-main .home-author{font-size:14px;margin-bottom:18px}
  html body.home-page .home-main .home-intro .intro{font-size:16px}
- .home-page .home-frontispiece{display:grid;grid-template-columns:42% 58%;align-items:stretch}
+ body.home-page .home-frontispiece{display:grid;grid-template-columns:42% 58%;align-items:stretch}
  .home-frontispiece img{height:100%;min-height:180px;padding:6px;object-fit:cover;object-position:48% center}
  .home-frontispiece figcaption{border-top:0;border-left:1px solid #20201e;padding:20px 16px;justify-content:center}
  .home-cover-kicker{font-size:9px;line-height:1.7}.home-cover-title{font-size:22px;margin:10px 0 18px}.home-cover-author{font-size:11px}
- .home-page .home-jumps{gap:4px 20px;margin-bottom:32px}.home-page .home-jumps a{font-size:13px}
- .home-page .home-section{margin-bottom:40px}.home-page .home-section-heading{display:block;margin-bottom:20px}
+ body.home-page .home-jumps{gap:4px 20px;margin-bottom:32px}body.home-page .home-jumps a{font-size:13px}
+ body.home-page .home-section{margin-bottom:40px}body.home-page .home-section-heading{display:block;margin-bottom:20px}
  html body.home-page .home-main .home-section h2{font-size:24px}
  html body.home-page .home-main .home-section-heading>p{margin-top:8px;font-size:13px}
- .home-page .home-features,.home-page .home-records,.home-tools>div,.home-profile-grid{grid-template-columns:1fr;gap:24px}
- .home-page .home-feature-image{height:190px}.home-page .home-feature-copy{padding:0 22px 20px}
+ body.home-page .home-features,body.home-page .home-records,.home-tools>div,.home-profile-grid{grid-template-columns:1fr;gap:24px}
+ body.home-page .home-feature-image{height:190px}body.home-page .home-feature-copy{padding:0 22px 20px}
  html body.home-page .home-main .home-feature h3{min-height:0;padding-top:20px;padding-bottom:20px;font-size:24px}
- .home-page .home-records article{padding-left:16px}.home-page .home-tools{padding:24px 20px}
- .home-profile-grid{gap:12px}.home-page .site-bottom .site-legal{flex-basis:100%}
+ body.home-page .home-records article{padding-left:16px}body.home-page .home-tools{padding:24px 20px}
+ .home-profile-grid{gap:12px}body.home-page .site-bottom .site-legal{flex-basis:100%}
 }
-@media(prefers-reduced-motion:reduce){.home-page *{transition:none!important;scroll-behavior:auto!important}}
+@media(prefers-reduced-motion:reduce){body.home-page *{transition:none!important;scroll-behavior:auto!important}}
