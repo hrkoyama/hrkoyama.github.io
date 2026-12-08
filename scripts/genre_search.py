@@ -112,6 +112,8 @@ def overview(document, limit):
         result['method'] = {key: method[key] for key in (
             'id','name','aliases','url','group','status','resource_type','summary','reading',
             'code_urls','test_urls','execution_examples') if key in method}
+        result['method']['summary'] = {language: str(text)[:limit]
+            for language, text in method.get('summary', {}).items()}
     elif result.get('kind') == 'method':
         result['kind'] = 'resource'
     return result

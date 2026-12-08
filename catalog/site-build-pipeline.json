@@ -552,8 +552,7 @@
         "catalog/search-genres.json",
         "catalog/atlas-methods.json",
         "frontend/search/*",
-        "search/atlas-query-index.json",
-        "公開HTMLと明示metadata（ジャンル別receipt.jsonに列挙）"
+        "search/atlas-query-index.json"
       ],
       "outputs": [
         "search/genres/manifest.json",
@@ -566,7 +565,8 @@
         "scripts/test_genre_search.py",
         "scripts/genre-search.test.mjs",
         "scripts/genre-search-browser.spec.mjs"
-      ]
+      ],
+      "purpose": "ジャンル別receiptに列挙した公開本文と明示metadataを収集し、本文索引と容量制限付き総合索引を生成する"
     },
     {
       "id": "check-site",
