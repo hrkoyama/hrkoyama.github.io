@@ -70,6 +70,25 @@ class ScienceSelectionTests(unittest.TestCase):
         self.assertFalse(r['numerical_execution_performed_by_planner'])
         self.assertNotEqual(r['science_execution'],'not-rerun-reused-proof')
 
+    def test_only_the_pinned_decorative_home_image_is_documentation(self):
+        path = "assets/home/owl-engraving.png"
+        raw = (Path(__file__).resolve().parents[1] / path).read_bytes()
+        approved = scope.DECORATIVE_HOME_IMAGES[path]
+        self.assertEqual(blob_sha(raw), approved)
+        row = change(path, "A", after=raw)
+        self.snapshot.rows = [row]
+        self.assertEqual(self.choose()["mode"], "not-required")
+        # An altered file or a neighboring image must not inherit the exception.
+        self.snapshot.rows = [change(path, "A", after=raw + b"changed")]
+        self.assertEqual(self.choose()["mode"], "full")
+        self.snapshot.rows = [change("assets/home/other.png", "A", after=raw)]
+        self.assertEqual(self.choose()["mode"], "full")
+        # Even the approved artwork cannot hide a simultaneous solver change.
+        self.snapshot.rows = [row, change("code/case/solver.py")]
+        self.assertEqual(self.choose()["mode"], "full")
+        self.snapshot.rows = [{**row, "after_mode": "120000"}]
+        self.assertEqual(self.choose()["mode"], "full")
+
     def test_links_numbers_formulas_and_new_reading_are_documentation(self):
         for path in ['README.md','MAINTENANCE.md','docs/new-chapter.md',
                      'catalog/atlas-methods.json','catalog/atlas-detailed-reading.json',

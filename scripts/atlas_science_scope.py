@@ -281,9 +281,20 @@ def active_content(raw, json_document=False, path=None):
     return canonical_digest(events)
 
 
+# Exact identity of the decorative home-page frontispiece approved on 2026-12-08.
+# This is a single pinned Git blob, not an image-directory or PNG exemption.
+# Any different bytes, path, or simultaneous scientific change still require
+# full numerical verification. The image has no scientific meaning.
+DECORATIVE_HOME_IMAGES = {
+    "assets/home/owl-engraving.png": "81275b57a44ea3ec42ce34b4b4deeed289690ca9",
+}
+
+
 def documentation_kind(path):
     if path.startswith(SCIENCE_PREFIXES) or path.lower().endswith((".zip", ".npz", ".npy", ".csv", ".h5")):
         return None
+    if path in DECORATIVE_HOME_IMAGES:
+        return "decorative-home-image"
     if path in WORKFLOW_JOBS:
         return "workflow-selector"
     if path in SITE_TOOLS or path in SITE_PERFORMANCE:
@@ -343,6 +354,13 @@ def compare_scope(snapshot, base, sha):
         return "full", "scientific-or-unclassified-change", comparison, changed
     for row in changed:
         path, kind = row["filename"], row["kind"]
+        if kind == "decorative-home-image":
+            approved = DECORATIVE_HOME_IMAGES[path]
+            for side in ("before", "after"):
+                absent = row[side + "_mode"] == "000000"
+                if row[side + "_sha"] != ("0" * 40 if absent else approved):
+                    return "full", "unapproved-decorative-image", comparison, changed
+            continue
         if kind not in {"catalog", "html", "workflow-selector"}:
             continue
         before = b"" if row["status"] == "A" else snapshot.blob(base, path)
