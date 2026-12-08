@@ -193,7 +193,7 @@ class PresentationScopeTests(unittest.TestCase):
             self.assertEqual(count, 1)
             self.equivalent(path, before, after)
         for old, new in [
-            (b"RESEARCH, LEARNING & ARCHIVES", b"OTHER MATERIAL"),
+            (b"THE OPEN RESEARCH LIBRARY", b"OTHER MATERIAL"),
             (b"/numerical-methods-atlas/?lang=ja", b"/other/?lang=ja"),
             (b"/numerical-methods-atlas/assets/particle-gravity.png", b"/other/figure.png"),
             (b'<html lang="ja">', b'<html lang="en">'),
