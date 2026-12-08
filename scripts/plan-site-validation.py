@@ -5,7 +5,7 @@ import json
 import os
 import re
 import subprocess
-from site_validation_scope import classify,pipeline_metadata_only
+from site_validation_scope import classify,pipeline_metadata_only,regular_diff_row
 
 POLICY_CHECKOUT = '''/hpci-policy/
 /scripts/*.py
@@ -51,7 +51,7 @@ def main():
             if not pipeline_metadata_only(git('show',base+':catalog/site-build-pipeline.json'),git('show','HEAD:catalog/site-build-pipeline.json')):scope='full'
         except subprocess.CalledProcessError:scope='full'
     modes=git('diff','--raw','--no-renames',base,'HEAD','--').splitlines()
-    if any(any(mode not in {'000000','100644'}for mode in line.split('\t',1)[0].lstrip(':').split()[:2])for line in modes):scope='full'
+    if not all(regular_diff_row(line) for line in modes):scope='full'
     checkout=POLICY_CHECKOUT if scope=='policy' else '/*'
     with Path(os.environ['GITHUB_OUTPUT']).open('a') as output:
         output.write('scope='+scope+'\nbase='+base+'\ncheckout<<CHECKOUT_PATHS\n'+checkout+'\nCHECKOUT_PATHS\n')

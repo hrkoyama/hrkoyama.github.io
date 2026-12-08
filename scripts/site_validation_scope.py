@@ -5,6 +5,14 @@ This selects website generation/tests, never scientific inputs or tolerances.
 import re
 import json
 
+
+def regular_diff_row(line):
+    header, separator, path = line.partition('\t')
+    modes = header.lstrip(':').split()[:2]
+    if not separator or len(modes) != 2:return False
+    return (all(mode in {'000000','100644'} for mode in modes)
+            or (path == 'scripts/prepare-indexes.py' and modes == ['100755','100755']))
+
 POLICY = frozenset('hpci-policy/'+name for name in (
     'index.html', 'content.json', 'committees.json', 'comparison.json',
     'comparison-render.mjs', 'comparison.js', 'comparison.css', 'comparison-data.csv',
@@ -19,7 +27,7 @@ SEARCH_TOOLS = frozenset('scripts/'+name for name in (
     'check-search-update.py', 'genre-search-browser.spec.mjs',
     'prepare-indexes.py', 'check-site.py', 'build-policy.mjs', 'build-history.mjs'))
 SEARCH_TOOLS = SEARCH_TOOLS | frozenset('scripts/'+name for name in (
-    'genre-preservation.test.mjs','fixtures/genre-search-preservation.mjs',
+    'genre-preservation.test.mjs','search-failure-order.test.mjs','fixtures/genre-ui-network.mjs','fixtures/genre-search-preservation.mjs',
     'fixtures/genre-search-extension-2026-12-08.json','fixtures/general-search-preservation.mjs'))
 SEARCH_CONFIG = frozenset((
     'catalog/search-genres.json', 'catalog/site-build-pipeline.json',

@@ -1,9 +1,17 @@
 import unittest
-from site_validation_scope import classify,pipeline_metadata_only
+from site_validation_scope import classify,pipeline_metadata_only,regular_diff_row
 import json
 
 
 class SiteValidationScopeTests(unittest.TestCase):
+    def test_existing_prepare_executable_is_preserved_but_mode_changes_stay_full(self):
+        self.assertTrue(regular_diff_row(':100755 100755 aaaaaaa bbbbbbb M\tscripts/prepare-indexes.py'))
+        for old,new,path in [('100644','100755','scripts/prepare-indexes.py'),
+                             ('100755','100644','scripts/prepare-indexes.py'),
+                             ('120000','120000','scripts/prepare-indexes.py'),
+                             ('100755','100755','scripts/unknown.py')]:
+            self.assertFalse(regular_diff_row(f':{old} {new} aaaaaaa bbbbbbb M\t{path}'))
+
     def test_policy_and_its_generated_genre_are_local(self):
         self.assertEqual(classify(['hpci-policy/comparison.json','hpci-policy/comparison-data.csv',
                                   'search/genres/hpci/receipt.json','search/genres/manifest.json']), 'policy')

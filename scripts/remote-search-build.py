@@ -10,7 +10,7 @@ import os
 from pathlib import Path
 import subprocess
 import time
-from site_validation_scope import classify, pipeline_metadata_only
+from site_validation_scope import classify, pipeline_metadata_only, regular_diff_row
 from site_generation_scope import scoped_commands
 
 
@@ -38,7 +38,7 @@ def main():
                                              git('show','HEAD:catalog/site-build-pipeline.json'))
         if not pipeline_safe:scope='full'
     abnormal=[line for line in git('diff','--raw','--no-renames',baseline,'HEAD','--').splitlines()
-              if any(mode not in {'000000','100644'} for mode in line.split('\t',1)[0].lstrip(':').split()[:2])]
+              if not regular_diff_row(line)]
     if abnormal:scope='full'
     print(json.dumps({'scope':scope,'changed_paths':len(paths),'pipeline_metadata_only':pipeline_safe,
                       'nonregular_changes':abnormal[:3]}),flush=True)

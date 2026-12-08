@@ -2,7 +2,7 @@
 import json
 from pathlib import PurePosixPath
 import re
-from site_validation_scope import classify,pipeline_metadata_only
+from site_validation_scope import classify,pipeline_metadata_only,regular_diff_row
 
 
 def generation_scope(repository, tree, entries, baseline=None):
@@ -22,7 +22,8 @@ def generation_scope(repository, tree, entries, baseline=None):
             new=repository.git('show',tree+':catalog/site-build-pipeline.json')
             if not pipeline_metadata_only(old,new):scope='full'
         except Exception:scope='full'
-    if any(entries.get(path) and entries[path].mode not in {'100644'}for path in paths):scope='full'
+    mode_args=('--raw','--no-renames',baseline,tree,'--') if baseline else ('--cached','--raw','--no-renames','--')
+    if not all(regular_diff_row(line) for line in repository.git('diff',*mode_args).decode().splitlines()):scope='full'
     if scope == 'full':
         return scope, entries
     required = set()

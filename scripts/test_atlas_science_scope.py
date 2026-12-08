@@ -83,6 +83,13 @@ class ScienceSelectionTests(unittest.TestCase):
             self.snapshot.rows=[change(p)for p in paths]+[change(path)]
             self.assertEqual(self.choose()['mode'],'full',path)
 
+    def test_prepare_keeps_its_existing_executable_mode_only(self):
+        self.snapshot.rows=[change('scripts/prepare-indexes.py',old_mode='100755',new_mode='100755')]
+        self.assertEqual(self.choose()['mode'],'not-required')
+        for old,new in [('100755','100644'),('100644','100755'),('120000','120000')]:
+            self.snapshot.rows=[change('scripts/prepare-indexes.py',old_mode=old,new_mode=new)]
+            self.assertEqual(self.choose()['mode'],'full')
+
     def test_pipeline_metadata_cannot_hide_a_changed_build_command(self):
         path='catalog/site-build-pipeline.json'
         before={'stages':[{'id':'render','runner':'python','script':'scripts/render.py','args':[],'depends_on':[]}]}

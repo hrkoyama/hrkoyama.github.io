@@ -297,7 +297,7 @@ GENRE_SEARCH_TOOLS = frozenset({
     'playwright.genre-search.config.mjs',
     *('scripts/'+name for name in (
         'genre_search.py','public_search_documents.py','export-atlas-genre.mjs','remote-search-build.py','remote-genre-verify.mjs',
-        'genre-preservation.test.mjs','fixtures/genre-search-preservation.mjs',
+        'genre-preservation.test.mjs','fixtures/genre-ui-network.mjs','fixtures/genre-search-preservation.mjs',
         'fixtures/genre-search-extension-2026-12-08.json','fixtures/general-search-preservation.mjs',
         'test_genre_search.py','genre-search.test.mjs','genre-search-browser.spec.mjs',
         'site_validation_scope.py','test_site_validation_scope.py','site_generation_scope.py',
@@ -385,7 +385,9 @@ def compare_scope(snapshot, base, sha):
     comparison = {"source": "complete-git-tree-diff", "base": base,
                   "head": sha, "files": len(rows), "sha256": canonical_digest(rows)}
     changed = [{**row, "kind": documentation_kind(row["filename"]),
-                "regular": all(row[key] in {"000000", "100644"} for key in ("before_mode", "after_mode"))}
+                "regular": (all(row[key] in {"000000", "100644"} for key in ("before_mode", "after_mode"))
+                    or (row['filename']=='scripts/prepare-indexes.py' and
+                        row['before_mode']==row['after_mode']=='100755'))}
                for row in rows]
     if any(not row["kind"] or not row["regular"] for row in changed):
         return "full", "scientific-or-unclassified-change", comparison, changed
