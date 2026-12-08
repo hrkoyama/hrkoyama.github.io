@@ -110,6 +110,7 @@ jobs:
           assert raw==pathlib.Path('search/genres/manifest.json').read_bytes(), 'Published search manifest differs from this commit'
           print('Exact public search manifest SHA256:',hashlib.sha256(raw).hexdigest())
           PY
+          python3 -B scripts/check-public-genre.py
       - name: Install locked browser tooling
         run: npm ci --ignore-scripts
       - name: Install the pinned Chromium browser
