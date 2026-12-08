@@ -66,7 +66,7 @@ The history page’s `#links` section groups nine official destinations for comm
 
 ## Japan–U.S. supercomputer comparison
 
-The HPCI archive itself includes an interactive comparison at [`/hpci-policy/?lang=ja#japan-us`](https://hrkoyama.github.io/hpci-policy/?lang=ja#japan-us), without changes to the personal homepage. Tabs cover a 13-system timeline, published costs, a two-system comparison, decision-making and 30 primary sources. The archive’s existing Japanese/English switch also controls this section.
+The HPCI archive itself includes an interactive comparison at [`/hpci-policy/?lang=ja#japan-us`](https://hrkoyama.github.io/hpci-policy/?lang=ja#japan-us), without changes to the personal homepage. Tabs cover a 14-system timeline, published costs, a two-system comparison, decision-making and 32 primary sources. The archive’s existing Japanese/English switch also controls this section.
 
 - `hpci-policy/comparison.json` preserves system-specific milestone definitions, cost scopes, historical source dates, evidence links and English descriptions. `cost` is in the explicitly declared `costUnit` (JPY 100 million or USD million), not base currency.
 - `comparison-render.mjs` shares static and interactive rendering and validates source references and data. `comparison.js` handles scoped controls, keyboard-operable tabs and language changes. `comparison.css` uses a separate `sc-` namespace.
