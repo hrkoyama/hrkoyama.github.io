@@ -4,6 +4,7 @@ import assert from 'node:assert/strict';
 import {readFileSync} from 'node:fs';
 import {searchChapters,homeSearchPage,wireHomeSearch} from '../numerical-methods-atlas/home-search.js';
 import {configureLocale,currentLanguage} from '../numerical-methods-atlas/i18n.js';
+import {atlasSearch} from '../search/engine.mjs';
 
 const root=new URL('../',import.meta.url);
 const json=path=>JSON.parse(readFileSync(new URL(path,root),'utf8'));
@@ -107,9 +108,11 @@ test('inline cards expose real code and test destinations, collapse mentions and
     globalThis.document={head,getElementById:id=>nodes[id],querySelectorAll:()=>[],
       querySelector:()=>head.children.find(node=>node.tag==='link'),
       createElement:tag=>new Element(tag),createTextNode:value=>({textContent:value})};
-    globalThis.fetch=async value=>new URL(value,globalThis.location.origin).pathname.endsWith('method-routes.json')
-      ? {ok:false,status:404} : {ok:true,json:async()=>index};
-    wireHomeSearch();
+    // UI rendering is independent of the new hashed network protocol, which is
+    // exercised by genre-search.test.mjs and the real browser tests.
+    const engine=async(query,language,scope)=>atlasSearch(index)(query,language,scope);
+    engine.preview=async()=>[];
+    wireHomeSearch({load:async()=>engine});
     form.listeners.submit({preventDefault(){}});
     await new Promise(resolve=>setTimeout(resolve,0));
     assert.equal(list.children.length,1,'one direct method card');

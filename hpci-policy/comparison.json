@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-08",
+  "updated": "2026-12-08",
   "machines": [
     {
       "id": "nwt",
@@ -226,6 +226,37 @@
         "costLabel": "Procurement expenditure reported by GAO, not lifecycle cost",
         "costYear": "2009 GAO report",
         "note": "Approximately $98M is a retrospective procurement-spending total, rather than an announced contract value or a facility-inclusive project total."
+      },
+      "costUnit": "USD million"
+    },
+    {
+      "id": "sequoia",
+      "name": "Sequoia（セコイア）",
+      "subtitle": "IBM BlueGene/Q / 「京」と同時期のペタスケール機",
+      "org": "Livermore / NNSA",
+      "country": "US",
+      "mission": "nuclear",
+      "start": 2009,
+      "startLabel": "IBMとの契約発表（2月3日）",
+      "end": 2012,
+      "endLabel": "納入・導入（年初）",
+      "cost": null,
+      "currency": "USD",
+      "costKind": "unknown",
+      "costLabel": "確認した一次資料では総額を未確認",
+      "note": "2012年6月のTOP500で「京」を抜いて首位。2013年4月に核備蓄管理の機密計算へ移行。2009年の契約発表は前段システムDawnも含む。導入と機密業務開始は別の節目。",
+      "sources": [
+        "U17",
+        "U18"
+      ],
+      "en": {
+        "name": "Sequoia",
+        "subtitle": "IBM BlueGene/Q / A petascale contemporary of the K computer",
+        "org": "Livermore / NNSA",
+        "startLabel": "IBM contract announced (3 February)",
+        "endLabel": "Delivered and deployed (early in the year)",
+        "costLabel": "No total verified in the reviewed primary sources",
+        "note": "Overtook the K computer as TOP500 No. 1 in June 2012. Transitioned to classified stockpile-stewardship computing in April 2013. The 2009 contract announcement also covers the initial Dawn system. Deployment and classified production are distinct milestones."
       },
       "costUnit": "USD million"
     },
@@ -613,6 +644,20 @@
       "publisher": "U.S. DOE",
       "description": "2025年9月のEl Capitan本番運用（2026年公表）",
       "url": "https://www.energy.gov/sites/default/files/2026-02/LLNL%20FY%202025%20Performance%20Evaluation%20Report_Redacted.pdf"
+    },
+    {
+      "id": "U17",
+      "title": "NNSA awards IBM contract to build next generation supercomputer",
+      "publisher": "LLNL / NNSA",
+      "description": "2009年2月3日：Sequoia・Dawnの契約発表。Sequoiaは2012年導入予定",
+      "url": "https://www.llnl.gov/article/33011/nnsa-awards-ibm-contract-build-next-generation-supercomputer"
+    },
+    {
+      "id": "U18",
+      "title": "Sequoia supercomputer transitions to classified work",
+      "publisher": "LLNL / NNSA",
+      "description": "2012年初めの納入・導入、同年6月TOP500首位、2013年4月の機密計算移行",
+      "url": "https://www.llnl.gov/article/38991/sequoia-supercomputer-transitions-classified-work"
     },
     {
       "id": "P1",

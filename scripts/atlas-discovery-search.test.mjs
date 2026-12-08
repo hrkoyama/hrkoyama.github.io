@@ -3,7 +3,7 @@ import assert from 'node:assert/strict';
 import {readFileSync,existsSync} from 'node:fs';
 import {searchChapters,wireHomeSearch} from '../numerical-methods-atlas/home-search.js';
 import {configureLocale,currentLanguage} from '../numerical-methods-atlas/i18n.js';
-import {makeSearch} from '../search/engine.mjs';
+import {makeSearch,atlasSearch} from '../search/engine.mjs';
 
 const root=new URL('../',import.meta.url);
 const json=path=>JSON.parse(readFileSync(new URL(path,root),'utf8'));
@@ -141,7 +141,7 @@ test('execution search retains same-site path validation and renders untrusted l
   assert.equal(searchChapters({entries:[item(valid)]},'needle run')[0].url,valid);
 
   class Element{
-    constructor(tag){this.tag=tag;this.children=[];this.listeners={};this.isConnected=true;this.textContent='';}
+    constructor(tag){this.tag=tag;this.children=[];this.listeners={};this.dataset={};this.isConnected=true;this.textContent='';}
     set innerHTML(value){throw new Error('Untrusted search labels must not use innerHTML');}
     append(...values){this.children.push(...values);}
     prepend(...values){this.children.unshift(...values);}
@@ -159,7 +159,9 @@ test('execution search retains same-site path validation and renders untrusted l
       createElement:tag=>{const node=new Element(tag);created.push(node);return node;},
       createTextNode:value=>({textContent:value})};
     globalThis.fetch=async url=>new URL(url,'https://hrkoyama.github.io').pathname.endsWith('/atlas-paged-index.json')?{ok:false,status:404}:{ok:true,json:async()=>({entries:[item(valid)]})};
-    wireHomeSearch();
+    const engine=async(query,language,scope)=>atlasSearch({entries:[item(valid)]})(query,language,scope);
+    engine.preview=async()=>[];
+    wireHomeSearch({load:async()=>engine});
     form.listeners.submit({preventDefault(){}});
     await new Promise(resolve=>setTimeout(resolve,0));
     assert.equal(list.children.length,1);

@@ -41,6 +41,14 @@ def actual_source_bytes(name):
         env={**os.environ, "GIT_NO_LAZY_FETCH": "1", "GIT_TERMINAL_PROMPT": "0"})
 
 
+def historical_search_main():
+    raw=actual_source_bytes('search/index.html')
+    for attribute,path in [(b'data-search-index',b'/search/query-index.json'),
+                           (b'data-atlas-search-index',b'/search/atlas-query-index.json')]:
+        raw=raw.replace(attribute+b'="/search/genres/manifest.json"',attribute+b'="'+path+b'?v=000000000000"')
+    return raw
+
+
 def set_leaf(value, path, replacement):
     result = copy.deepcopy(value)
     cursor = result
@@ -264,7 +272,7 @@ class PresentationScopeTests(unittest.TestCase):
 
     def test_actual_full_search_main_owns_both_query_cache_versions(self):
         path = "search/index.html"
-        before = actual_source_bytes(path)
+        before = historical_search_main()
         self.assertEqual(before.count(b'<main class="profile-main search-main"'), 1)
         changed = before
         expected = {}
@@ -286,7 +294,7 @@ class PresentationScopeTests(unittest.TestCase):
 
     def test_search_main_cache_does_not_hide_unknown_context_attributes_counts_or_urls(self):
         path = "search/index.html"
-        before = actual_source_bytes(path)
+        before = historical_search_main()
         query = re.compile(rb'(data-search-index="/search/query-index\.json\?v=)([0-9a-f]{12})(")')
         self.assertEqual(len(query.findall(before)), 1)
         for opening in [

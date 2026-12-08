@@ -66,7 +66,7 @@ The history page’s `#links` section groups nine official destinations for comm
 
 ## Japan–U.S. supercomputer comparison
 
-The HPCI archive itself includes an interactive comparison at [`/hpci-policy/?lang=ja#japan-us`](https://hrkoyama.github.io/hpci-policy/?lang=ja#japan-us), without changes to the personal homepage. Tabs cover a 13-system timeline, published costs, a two-system comparison, decision-making and 30 primary sources. The archive’s existing Japanese/English switch also controls this section.
+The HPCI archive itself includes an interactive comparison at [`/hpci-policy/?lang=ja#japan-us`](https://hrkoyama.github.io/hpci-policy/?lang=ja#japan-us), without changes to the personal homepage. Tabs cover a 14-system timeline, published costs, a two-system comparison, decision-making and 32 primary sources. The archive’s existing Japanese/English switch also controls this section.
 
 - `hpci-policy/comparison.json` preserves system-specific milestone definitions, cost scopes, historical source dates, evidence links and English descriptions. `cost` is in the explicitly declared `costUnit` (JPY 100 million or USD million), not base currency.
 - `comparison-render.mjs` shares static and interactive rendering and validates source references and data. `comparison.js` handles scoped controls, keyboard-operable tabs and language changes. `comparison.css` uses a separate `sc-` namespace.
@@ -136,7 +136,7 @@ The rights page, licensing notices, bibliography and AI guide do not publish an 
 
 The shared header provides a search field on every content page. /search/ searches only public same-site HTML listed in the root sitemap, public Gordon Bell metadata and the notebook catalog. It does not index image/PDF contents, unpublished files, external pages or browser-local user data. Queries stay in the URL fragment and are not sent to an external search provider or to the hosting server. The two-domain Research Compass retains its separate scope.
 
-After adding or editing searchable pages, run the shared chrome build, rebuild the local Research Compass snapshot, then run python3 scripts/build-search.py. Commit the generated /search/index.json and the versioned search page/module links together. The search builder takes no network input and performs no OCR. Search result URLs are restricted to this site and results render using text nodes.
+Search uses independent genre full-text indexes and a separate title/summary overview capped at 300,000 gzip bytes. Generate and verify large updates on the remote candidate, retaining the generated commit on GitHub instead of downloading corpora to the development Mac. See [the current search maintenance procedure](docs/genre-search.md). The search builder takes no network input and performs no OCR. Search result URLs are restricted to this site and results render using text nodes.
 
 ## Maintenance and public resource guidance
 
