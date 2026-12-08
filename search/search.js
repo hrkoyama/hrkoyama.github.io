@@ -138,6 +138,19 @@ async function render() {
   try{await showRows();}catch{if(ticket===version){status.textContent=words('failed');results.replaceChildren();related.hidden=true;more.hidden=true;}}
 }
 related.addEventListener('toggle',()=>{if(related.open)relatedExcerpts.forEach(update=>update());});
+// The shared chrome predates genre scopes and normalizes submissions to two
+// choices. Own submissions on this page so retrying/changing a query retains
+// the selected genre, including submissions from the shared header form.
+document.addEventListener('submit',event=>{
+  const form=event.target.closest('[data-site-search-form]');if(!form)return;
+  event.preventDefault();event.stopPropagation();
+  const query=form.querySelector('[data-site-search-input]').value.trim().slice(0,200);
+  const url=new URL('/search/',location.origin);
+  url.searchParams.set('lang',locale());url.searchParams.set('scope',scopeControl.value||'all');
+  if(query)url.hash=new URLSearchParams({q:query}).toString();
+  if(url.href!==location.href)history.pushState(null,'',url);
+  document.dispatchEvent(new CustomEvent('site-search-query'));
+},true);
 scopeControl.addEventListener('change',()=>{
   const url=new URL(location.href);url.searchParams.set('scope',scopeControl.value);
   history.pushState(null,'',url);document.dispatchEvent(new CustomEvent('site-search-query'));

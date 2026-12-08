@@ -119,8 +119,8 @@
     {
       "source": "frontend/search/search.js",
       "output": "search/search.js",
-      "source_sha256": "81909c9e41c6870144a37899663197af00dd1b23324aa159a40212ad8ae6974f",
-      "sha256": "ed083cbd29399808e86f2d5a61a68280664a88369256806329bbac683a98149a",
+      "source_sha256": "7eab68eb0bc11614a6466a74b4595581f258fcea95e6e864f1c2e2803118779f",
+      "sha256": "831e844fb50e57c3c3f88695e4450b776fdd0da6136c647d72ac8b5f7a7d035e",
       "dependencies": {
         "search/compact-index.mjs": "5ac38c56172d0431611e0bd9fd4c3cc40fb8680a2568f716561713b5d6f22931",
         "search/engine.mjs": "2b5c56b0f8e4e9e07ce8885d0c88f0d8c91b62418447828de29213fe216104cc",
