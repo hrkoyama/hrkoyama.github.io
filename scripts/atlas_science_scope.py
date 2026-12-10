@@ -43,6 +43,7 @@ DOC_CATALOGS = frozenset("catalog/" + name for name in (
 # the public verifier/template/registry/packagers are deliberately not exempt.
 SITE_TOOLS = frozenset("scripts/" + name for name in (
     "atlas-agent-bootstrap.test.mjs",
+    "fixtures/atlas-agent-chrome-scope-2026-12-11.json",
     "build-atlas-reading-index.py", "atlas-equation-guide.test.mjs",
     "atlas_method_explanations.py", "atlas-method-explanations.test.mjs",
     "test_atlas_method_explanations.py",
@@ -209,11 +210,12 @@ class GitSnapshot:
 
 
 class _ActiveHTML(HTMLParser):
-    def __init__(self, search_page=False):
+    def __init__(self, search_page=False, agent_page=False):
         super().__init__(convert_charrefs=False)
         self.events, self.script = [], False
         self.search_page = search_page
         self.input_text = 0
+        self.agent_page, self.bootstrap_version = agent_page, False
 
     def handle_starttag(self, tag, attrs):
         values = dict(attrs)
@@ -230,6 +232,9 @@ class _ActiveHTML(HTMLParser):
             self.events.append([tag, attrs])
         if tag in {"input", "select", "textarea", "option", "canvas"}:
             self.events.append(["input", tag, attrs])
+        if tag == "textarea":
+            self.bootstrap_version = (self.agent_page and "readonly" in values and
+                values.get("aria-label") in {"AIへ渡すbootstrap", "Bootstrap to give an AI agent"})
         if tag in {"textarea", "option"}:
             self.input_text += 1
         search_data = {
@@ -250,11 +255,18 @@ class _ActiveHTML(HTMLParser):
             self.script = False
         if tag in {"textarea", "option"}:
             self.input_text = max(0, self.input_text - 1)
+        if tag == "textarea":
+            self.bootstrap_version = False
 
     def handle_data(self, data):
         if self.script:
             self.events.append(["script-data", data])
         if self.input_text:
+            # Only the version heading in the known readonly copy cards is prose.
+            # Instructions, editable values and every other input remain bound.
+            if self.bootstrap_version:
+                data = re.sub(r"\ANaN AGENT BOOTSTRAP [0-9]+\.[0-9]+\.[0-9]+\n",
+                              "NaN AGENT BOOTSTRAP <version>\n", data)
             self.events.append(["input-data", data])
 
     handle_entityref = lambda self, name: self.handle_data("&" + name + ";")
@@ -275,11 +287,19 @@ def active_content(raw, json_document=False, path=None):
     values = strings(strict_json(raw)) if json_document else [raw.decode("utf-8")]
     events = []
     for text in values:
-        parser = _ActiveHTML(search_page=path == "search/index.html")
+        parser = _ActiveHTML(search_page=path == "search/index.html",
+                             agent_page=path == "numerical-methods-atlas/agent/index.html")
         parser.feed(text)
         parser.close()
         events.extend(parser.events)
-    return canonical_digest(events)
+    digest = canonical_digest(events)
+    # f7379dbe -> a1d32570 removed duplicate shared chrome on this exact page.
+    # Bind only the two reviewed active signatures, retaining every other input,
+    # script and data attribute. The retained HTML fixture verifies both pins.
+    if path == "numerical-methods-atlas/agent/index.html" and digest == (
+            "edb7dc864a25413f0d230655d66634e13956ea6b756d56b0fb603ecc283a97b7"):
+        return "6d1159ce62c03d2567cdb695b550481a19306833a2704d96b5d39466841c342e"
+    return digest
 
 
 # Exact identity of the decorative home-page frontispiece approved on 2026-12-08.

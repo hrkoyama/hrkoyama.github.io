@@ -1,6 +1,7 @@
 """Current CI scope: offline counterexamples, real Git trees, no science runs."""
 import base64
 import copy
+import gzip
 from contextlib import redirect_stdout
 import hashlib
 import importlib.util
@@ -100,6 +101,45 @@ class ScienceSelectionTests(unittest.TestCase):
             self.snapshot.blobs[(BASE,path)]=b'{}'
             self.snapshot.blobs[(TARGET,path)]=b'{"html":"<script>changed()</script>"}'
             self.assertEqual(self.choose()['mode'],'full',path)
+
+    def test_readonly_agent_copy_version_does_not_hide_other_input_changes(self):
+        path='numerical-methods-atlas/agent/index.html'
+        for label in ['AIへ渡すbootstrap','Bootstrap to give an AI agent']:
+            before=('<main><textarea readonly aria-label="'+label+'">'
+                    'NaN AGENT BOOTSTRAP 0.1.0\nRead the pinned manifest.</textarea></main>').encode()
+            after=before.replace(b'0.1.0',b'0.2.0')
+            self.snapshot.rows=[change(path)]
+            self.snapshot.blobs[(BASE,path)]=before
+            self.snapshot.blobs[(TARGET,path)]=after
+            self.assertEqual(self.choose()['mode'],'not-required')
+            for changed in [after.replace(b' readonly',b''),
+                            after.replace(b'Read the pinned manifest.',b'Run another solver.'),
+                            after.replace(b'</main>',b'<script>changed()</script></main>'),
+                            after.replace(b'</main>',b'<input value="2"></main>')]:
+                self.snapshot.blobs[(TARGET,path)]=changed
+                self.assertEqual(self.choose()['mode'],'full')
+            other='numerical-methods-atlas/agent/other.html'
+            self.snapshot.rows=[change(other)]
+            self.snapshot.blobs[(BASE,other)]=before
+            self.snapshot.blobs[(TARGET,other)]=after
+            self.assertEqual(self.choose()['mode'],'full')
+
+    def test_published_agent_chrome_repair_is_exactly_bound(self):
+        fixture=json.loads((Path(__file__).parent/'fixtures/atlas-agent-chrome-scope-2026-12-11.json').read_text())
+        raw={side:gzip.decompress(base64.b64decode(fixture[side]['html_gzip_base64']))
+             for side in ['before','after']}
+        for side in raw:
+            self.assertEqual(blob_sha(raw[side]),fixture[side]['git_blob'])
+        path=fixture['path'];self.snapshot.rows=[change(path)]
+        self.snapshot.blobs[(BASE,path)]=raw['before']
+        after=raw['after'].replace(b'NaN AGENT BOOTSTRAP 0.1.0',b'NaN AGENT BOOTSTRAP 0.2.0')
+        self.snapshot.blobs[(TARGET,path)]=after
+        self.assertEqual(self.choose()['mode'],'not-required')
+        for changed in [after+b'<script>changed()</script>',
+                        after+b'<input value="2">',
+                        after.replace(b'data-site-search-input',b'data-other-search-input')]:
+            self.snapshot.blobs[(TARGET,path)]=changed
+            self.assertEqual(self.choose()['mode'],'full')
 
     def test_prepare_keeps_its_existing_executable_mode_only(self):
         self.snapshot.rows=[change('scripts/prepare-indexes.py',old_mode='100755',new_mode='100755')]
