@@ -11,10 +11,8 @@
 - [Rights & AI policy — English](https://hrkoyama.github.io/rights/?lang=en): AI-friendly use, code/content license boundaries and privacy.
 - [Sitemap](https://hrkoyama.github.io/sitemap.xml): Public entry pages.
 
-## Numerical methods, thermal instability & consultation
+## Numerical methods, thermal instability & AI agents
 
-- [Research Compass — 日本語](https://hrkoyama.github.io/guide/?lang=ja): 数値計算と熱的不安定性の公開本文を探し、出典付きの相談文を利用者自身のLLMへ渡す。質問はブラウザ内で処理し、運営者へ送信しない。
-- [Research Compass — English](https://hrkoyama.github.io/guide/?lang=en): Browser-local lexical retrieval and manual handoff of selected source excerpts to the visitor's own LLM. No hosted LLM, API key or inference endpoint. Index and knowledge packs are bounded snapshots, not full-site mirrors or guarantees of complete ingestion.
 - [Numerical Methods Atlas](https://hrkoyama.github.io/numerical-methods-atlas/): Bilingual atlas, reading chapters and interactive educational experiments. Distinguish implementations, limited validation, literature surveys and future work. Japanese translations may be drafts or unavailable. A mentioned method does not establish implementation.
 - [NaN agent entry / AIエージェント用入口](https://hrkoyama.github.io/numerical-methods-atlas/agent/): Give an agent one small bootstrap, then route it to the relevant task profile, Skill, JSON records, pinned code and verification evidence. [Integrated manifest / JSON](https://hrkoyama.github.io/numerical-methods-atlas/agent/manifest.json) and [Atlas-scoped AI guide](https://hrkoyama.github.io/numerical-methods-atlas/llms.txt). This is a static router, not a hosted model or proof that all cataloged methods are executable.
 - [NaN skill / スキルのダウンロード](https://hrkoyama.github.io/numerical-methods-atlas/skills/): Versioned Agent Skills instructions for source-linked method selection and verification planning. Explicitly load for a chosen task; see the bilingual guide for scope and MIT package terms. / 出典・条件・検証をたどる手順の固定版。利用する作業で明示的に読み込む。
@@ -41,7 +39,7 @@
 - [Numbers and units — English](https://hrkoyama.github.io/astronomy-step-by-step/en/appendix/numbers/)
 - [Textbook sitemap](https://hrkoyama.github.io/astronomy-step-by-step/sitemap.xml)
 
-The Research Compass search corpus remains limited to numerical methods and thermal instability; the astrophysics textbook is available through the links above rather than that search index. Linked commercial books are bibliographic guidance, not bundled full texts.
+The source-excerpt packs remain limited to numerical methods and thermal instability; use the NaN agent entry for current task routing and the links above for the astrophysics textbook. Linked commercial books are bibliographic guidance, not bundled full texts.
 
 ## Resources / 公開資料
 
