@@ -1,4 +1,4 @@
-import {copy,initialState,shown,renderComparison,renderTimeline,renderBudget,renderPair,renderProcess,renderFinance,financeCSV} from './comparison-render.mjs';
+import {copy,initialState,shown,renderComparison,renderTimeline,renderBudget,renderPair,renderProcess,renderFinance,financeCSV} from './comparison-render.mjs?v=20261210-finance';
 const data=JSON.parse(document.getElementById('comparison-data').textContent);
 const state={...initialState,pair:[...initialState.pair],lang:document.documentElement.lang==='en'?'en':'ja'};
 let root=document.getElementById('japan-us');
