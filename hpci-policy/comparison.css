@@ -3,3 +3,30 @@
 @media(max-width:800px){.sc-comparison .section-label{display:block}.sc-comparison .section-label .minor{display:block;margin-top:12px}.sc-chart-grid{grid-template-columns:1fr}.sc-detail{border-left:0;border-top:1px solid var(--line);display:grid;grid-template-columns:1fr 1fr;gap:0 28px}.sc-detail-top,.sc-detail h4,.sc-detail-subtitle,.sc-detail-money,.sc-detail .sc-evidence,.sc-add{grid-column:1}.sc-detail h4{margin-top:16px}.sc-milestones{grid-column:2;grid-row:1/5;margin:8px 0 22px}.sc-detail-note{grid-column:2;grid-row:5/8;margin-top:15px}.sc-detail-money{margin-top:22px}.sc-detail .sc-evidence{margin-top:20px}.sc-scope{grid-template-columns:1fr;gap:10px}.sc-budget-grid{grid-template-columns:1fr;gap:40px}.sc-process-steps{grid-template-columns:1fr 1fr;gap:25px}.sc-methods{grid-template-columns:1fr;gap:15px}.sc-caveats{gap:18px}.sc-meta{gap:17px}.sc-meta>span:last-child{margin-left:0}.sc-tabs button{padding:11px 15px}}
 @media(max-width:540px){.sc-comparison{margin-top:30px;padding-top:25px}.sc-comparison .section-label h2{font-size:23px}.sc-intro{font-size:12px}.sc-tabs{gap:3px}.sc-tabs button{padding:10px 13px;font-size:11px}.sc-toolbar{gap:10px}.sc-country button{padding:8px 12px;font-size:10px}.sc-comparison select{font-size:10px}.sc-search{width:100%;margin-top:5px}.sc-search input{flex:1;width:auto}.sc-search>span{font-size:9px}.sc-count{font-size:9px;margin-left:0}.sc-timeline{min-width:620px;padding-left:16px;padding-right:16px}.sc-detail{display:block;padding:24px}.sc-detail-top{font-size:10px}.sc-detail h4{margin-top:20px}.sc-detail-subtitle{font-size:11px}.sc-milestones{display:grid;grid-template-columns:1fr 1fr;border-left:0;padding:0;margin:23px 0;gap:22px}.sc-milestones>div:before{display:none}.sc-detail-money{margin-top:0}.sc-detail-note{font-size:11px;margin:18px 0}.sc-detail .sc-evidence{margin-top:0}.sc-budget-tools{gap:15px;align-items:flex-start}.sc-budget-tools>small{font-size:9px;line-height:1.8}.sc-budget-tools select{max-width:155px}.sc-budget-head{align-items:flex-start}.sc-budget-head h4{font-size:20px}.sc-budget-head>small{font-size:8px}.sc-budget-row{grid-template-columns:76px 1fr 90px;gap:5px}.sc-budget-axis{margin-left:81px;margin-right:95px}.sc-budget-row>strong{font-size:12px}.sc-budget-label{font-size:10px}.sc-caveats{grid-template-columns:1fr;gap:24px}.sc-pair-grid{grid-template-columns:1fr;gap:30px}.sc-pair dl>div{grid-template-columns:95px 1fr;gap:15px}.sc-process-steps h4{font-size:15px;margin-top:17px}.sc-process-steps p{font-size:10px}.sc-sources{grid-template-columns:1fr}.sc-meta{gap:14px;font-size:9px}.sc-hint{font-size:10px}}
 @media print{.sc-tabs,.sc-toolbar,.sc-add,.sc-pair-top button,.sc-budget-tools select{display:none!important}.sc-panel[hidden]{display:block!important}.sc-panel-title{position:static!important;width:auto!important;height:auto!important;clip-path:none!important}.sc-comparison{break-before:page}.sc-timeline-scroll{overflow:visible}.sc-chart-grid{display:block}.sc-detail{border-left:0}.sc-timeline{min-width:0}}
+
+/* Historical currency conversions and development-era corporate finances. */
+.sc-unified-budget{grid-template-columns:minmax(0,1fr)}
+.sc-native-cost,.sc-fx-note{display:block;font-size:11px;font-weight:400;line-height:1.65;color:var(--muted,#586777);margin-top:5px;overflow-wrap:anywhere}
+.sc-budget-scope{font-size:12px;line-height:1.7;color:var(--muted,#586777)}
+.sc-budget-tools label{font-size:12px;display:flex;gap:8px;align-items:center;flex-wrap:wrap}
+.sc-machine-finance{border-top:1px solid #d7dde2;margin:20px 0;padding-top:16px;min-width:0}
+.sc-machine-finance>h4{font-size:13px;margin:0 0 12px}
+.sc-finance-card{padding:12px 0;border-bottom:1px solid #e0e5e9;min-width:0}
+.sc-finance-card h5{font-size:15px;margin:0 0 6px}
+.sc-finance-card p{font-size:11px;line-height:1.8;margin:6px 0;overflow-wrap:anywhere}
+.sc-finance-metrics{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin:12px 0}
+.sc-finance-metrics div{min-width:0}.sc-finance-metrics dt{font-size:10px;color:#586777}.sc-finance-metrics dd{font-size:12px;margin:4px 0;overflow-wrap:anywhere}
+.sc-finance-metrics dd small,.sc-finance-table small{display:block;font-size:10px;line-height:1.65;color:#586777;margin-top:5px}
+.sc-finance-select{display:flex;align-items:center;gap:12px;flex-wrap:wrap;font-size:13px;margin:20px 0}
+.sc-finance-select select,.sc-budget-tools select{max-width:100%;font:inherit;padding:8px;border:1px solid #bdc8d0;background:white;color:#263a46;border-radius:4px}
+.sc-finance-scroll{max-width:100%;overflow-x:auto;border:1px solid #d7dde2;border-radius:6px;margin:20px 0;overscroll-behavior-x:contain}
+.sc-finance-table{border-collapse:collapse;width:100%;min-width:1040px;font-size:12px;line-height:1.7;text-align:left}
+.sc-finance-table caption{text-align:left;font-weight:600;padding:16px}
+.sc-finance-table th,.sc-finance-table td{border-top:1px solid #d7dde2;padding:14px 12px;vertical-align:top}
+.sc-finance-table thead th{background:#edf2f5;font-size:11px;font-weight:600}
+.sc-finance-table tbody th{width:190px;font-weight:400;background:#f7f9fa}
+.sc-finance-table tbody th strong,.sc-finance-table tbody th span{display:block}
+.sc-finance-table td:nth-child(2){min-width:150px}.sc-finance-table td:nth-child(3),.sc-finance-table td:nth-child(4),.sc-finance-table td:nth-child(5){min-width:130px}
+.sc-finance-table td:last-child{min-width:250px;max-width:360px}.sc-finance-table hr{border:0;border-top:1px solid #e4e8eb;margin:9px 0}
+.sc-finance-table .sc-evidence{margin-top:10px}.sc-finance-table .sc-evidence a{font-size:10px}
+@media(max-width:600px){.sc-finance-metrics{grid-template-columns:1fr 1fr}.sc-budget-tools{align-items:flex-start;flex-direction:column}.sc-fx-note{font-size:10px}.sc-tabs{gap:2px}.sc-tabs button{white-space:nowrap}}

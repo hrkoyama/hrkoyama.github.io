@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-08",
+  "updated": "2026-12-10",
   "machines": [
     {
       "id": "nwt",
@@ -29,7 +29,20 @@
         "costLabel": "No total verified in the reviewed primary sources",
         "note": "An aerospace computational-fluid-dynamics system. Included as a historical precursor, rather than a nationwide shared-use flagship."
       },
-      "costUnit": "JPY 100 million"
+      "costUnit": "JPY 100 million",
+      "finance": [
+        {
+          "profile": "fujitsu1989",
+          "phase": {
+            "ja": "開発開始期",
+            "en": "Development start"
+          },
+          "role": {
+            "ja": "共同開発・システム",
+            "en": "Co-development / system"
+          }
+        }
+      ]
     },
     {
       "id": "earth",
@@ -62,7 +75,28 @@
         "costYear": "FY1997–2001 total",
         "note": "Main system: JPY 42.76bn; peripherals: 4.12bn; facilities, etc.: 9.46bn. Excludes later Earth Simulator generations."
       },
-      "costUnit": "JPY 100 million"
+      "costUnit": "JPY 100 million",
+      "finance": [
+        {
+          "profile": "nec2002",
+          "phase": {
+            "ja": "完成期",
+            "en": "Completion"
+          },
+          "role": {
+            "ja": "システム・ベクトル計算機",
+            "en": "System / vector computer"
+          }
+        }
+      ],
+      "fx": {
+        "year": 2001,
+        "method": "aggregate-reference-year",
+        "note": {
+          "ja": "複数年度総額を最終年度の暦年平均で参考換算。年度別支出の比重は反映していない。",
+          "en": "Multi-year aggregate converted at the final fiscal year’s calendar-year average; not annual-expenditure weighted."
+        }
+      }
     },
     {
       "id": "k",
@@ -95,7 +129,50 @@
         "costYear": "FY2006–2012",
         "note": "Includes system development and manufacture, software evaluation, facilities and Grand Challenge applications. This is not a machine-only price."
       },
-      "costUnit": "JPY 100 million"
+      "costUnit": "JPY 100 million",
+      "finance": [
+        {
+          "profile": "fujitsu2006",
+          "phase": {
+            "ja": "開発着手直前",
+            "en": "Before development"
+          },
+          "role": {
+            "ja": "システム・CPU",
+            "en": "System / CPU"
+          }
+        },
+        {
+          "profile": "fujitsu2009",
+          "phase": {
+            "ja": "開発中・計画変更期",
+            "en": "Development / plan change"
+          },
+          "role": {
+            "ja": "開発継続企業",
+            "en": "Continuing developer"
+          }
+        },
+        {
+          "profile": "nec2009",
+          "phase": {
+            "ja": "2009年撤退直前",
+            "en": "Before May 2009 withdrawal"
+          },
+          "role": {
+            "ja": "当初のベクトル部開発担当",
+            "en": "Original vector subsystem developer"
+          }
+        }
+      ],
+      "fx": {
+        "year": 2012,
+        "method": "aggregate-reference-year",
+        "note": {
+          "ja": "複数年度総額を最終年度の暦年平均で参考換算。年度別支出の比重は反映していない。",
+          "en": "Multi-year aggregate converted at the final fiscal year’s calendar-year average; not annual-expenditure weighted."
+        }
+      }
     },
     {
       "id": "fugaku",
@@ -129,7 +206,28 @@
         "costYear": "2018 review",
         "note": "Approximately JPY 110bn in national funding for FY2014–2020. Early use in 2020 is distinct from formal shared use in 2021."
       },
-      "costUnit": "JPY 100 million"
+      "costUnit": "JPY 100 million",
+      "finance": [
+        {
+          "profile": "fujitsu2014",
+          "phase": {
+            "ja": "開発着手直前",
+            "en": "Before development"
+          },
+          "role": {
+            "ja": "システム・CPU",
+            "en": "System / CPU"
+          }
+        }
+      ],
+      "fx": {
+        "year": 2018,
+        "method": "publication-year-reference",
+        "note": {
+          "ja": "公表年の暦年平均による参考換算。実際の支払時期・外貨調達レートではない。",
+          "en": "Converted at the publication year’s calendar-year average, not actual payment dates or transaction rates."
+        }
+      }
     },
     {
       "id": "next",
@@ -162,7 +260,31 @@
         "costLabel": "No full-project total verified in the reviewed sources",
         "note": "FY2024 supplementary funding of JPY 6.9bn and FY2025 initial funding of JPY 0.8bn are separate annual appropriations, not the total project budget. Around 2030 remains a target."
       },
-      "costUnit": "JPY 100 million"
+      "costUnit": "JPY 100 million",
+      "finance": [
+        {
+          "profile": "fujitsu2025",
+          "phase": {
+            "ja": "2025年着手期",
+            "en": "2025 start period"
+          },
+          "role": {
+            "ja": "システム・CPU開発",
+            "en": "System / CPU development"
+          }
+        },
+        {
+          "profile": "nvidia2025",
+          "phase": {
+            "ja": "2025年着手期",
+            "en": "2025 start period"
+          },
+          "role": {
+            "ja": "GPU技術の連携企業",
+            "en": "GPU technology partner"
+          }
+        }
+      ]
     },
     {
       "id": "red",
@@ -193,7 +315,20 @@
         "costLabel": "No cost verified directly in the reviewed primary sources",
         "note": "The endpoint is a performance demonstration, not the start of production. Developed through DOE’s ASCI nuclear stockpile stewardship program."
       },
-      "costUnit": "USD million"
+      "costUnit": "USD million",
+      "finance": [
+        {
+          "profile": "intel1995",
+          "phase": {
+            "ja": "1995年開発着手年",
+            "en": "1995 start year"
+          },
+          "role": {
+            "ja": "システム・CPU",
+            "en": "System / CPU"
+          }
+        }
+      ]
     },
     {
       "id": "road",
@@ -227,7 +362,28 @@
         "costYear": "2009 GAO report",
         "note": "Approximately $98M is a retrospective procurement-spending total, rather than an announced contract value or a facility-inclusive project total."
       },
-      "costUnit": "USD million"
+      "costUnit": "USD million",
+      "finance": [
+        {
+          "profile": "ibm2006",
+          "phase": {
+            "ja": "2006年開発着手年",
+            "en": "2006 start year"
+          },
+          "role": {
+            "ja": "システム統合・Cell開発参加",
+            "en": "System integration / Cell co-developer"
+          }
+        }
+      ],
+      "fx": {
+        "year": 2009,
+        "method": "publication-year-reference",
+        "note": {
+          "ja": "公表年の暦年平均による参考換算。実際の支払時期・外貨調達レートではない。",
+          "en": "Converted at the publication year’s calendar-year average, not actual payment dates or transaction rates."
+        }
+      }
     },
     {
       "id": "sequoia",
@@ -258,7 +414,20 @@
         "costLabel": "No total verified in the reviewed primary sources",
         "note": "Overtook the K computer as TOP500 No. 1 in June 2012. Transitioned to classified stockpile-stewardship computing in April 2013. The 2009 contract announcement also covers the initial Dawn system. Deployment and classified production are distinct milestones."
       },
-      "costUnit": "USD million"
+      "costUnit": "USD million",
+      "finance": [
+        {
+          "profile": "ibm2009",
+          "phase": {
+            "ja": "2009年契約年",
+            "en": "2009 contract year"
+          },
+          "role": {
+            "ja": "Blue Gene/Q開発",
+            "en": "Blue Gene/Q developer"
+          }
+        }
+      ]
     },
     {
       "id": "titan",
@@ -292,7 +461,39 @@
         "costYear": "2011 announcement",
         "note": "An upgrade of the existing Jaguar system. The displayed endpoint is its 2012 unveiling; acceptance testing completed in June 2013. It was not a new facility built from scratch."
       },
-      "costUnit": "USD million"
+      "costUnit": "USD million",
+      "finance": [
+        {
+          "profile": "cray2011",
+          "phase": {
+            "ja": "2011年契約年",
+            "en": "2011 contract year"
+          },
+          "role": {
+            "ja": "システム統合",
+            "en": "System integration"
+          }
+        },
+        {
+          "profile": "nvidia2012",
+          "phase": {
+            "ja": "2011〜2012年開発期",
+            "en": "2011–2012 development"
+          },
+          "role": {
+            "ja": "GPU供給・開発",
+            "en": "GPU supply / development"
+          }
+        }
+      ],
+      "fx": {
+        "year": 2011,
+        "method": "publication-year-reference",
+        "note": {
+          "ja": "公表年の暦年平均による参考換算。実際の支払時期・外貨調達レートではない。",
+          "en": "Converted at the publication year’s calendar-year average, not actual payment dates or transaction rates."
+        }
+      }
     },
     {
       "id": "summit",
@@ -325,7 +526,31 @@
         "costYear": "2014 announcement",
         "note": "Unveiled in June 2018, with user programs from 2019. The $425M announcement included $325M for two systems and $100M in separate technology R&D. No per-system allocation is inferred."
       },
-      "costUnit": "USD million"
+      "costUnit": "USD million",
+      "finance": [
+        {
+          "profile": "ibm2014",
+          "phase": {
+            "ja": "2014年CORAL契約年",
+            "en": "2014 CORAL contracts"
+          },
+          "role": {
+            "ja": "システム・POWER CPU",
+            "en": "System / POWER CPU"
+          }
+        },
+        {
+          "profile": "nvidia2015",
+          "phase": {
+            "ja": "2014年CORAL契約期",
+            "en": "2014 CORAL contract period"
+          },
+          "role": {
+            "ja": "GPU供給・開発",
+            "en": "GPU supply / development"
+          }
+        }
+      ]
     },
     {
       "id": "sierra",
@@ -358,7 +583,31 @@
         "costYear": "2014 announcement",
         "note": "The 2018 dedication and spring 2019 start of classified use are distinct milestones. The combined contract value is not divided between the two systems."
       },
-      "costUnit": "USD million"
+      "costUnit": "USD million",
+      "finance": [
+        {
+          "profile": "ibm2014",
+          "phase": {
+            "ja": "2014年CORAL契約年",
+            "en": "2014 CORAL contracts"
+          },
+          "role": {
+            "ja": "システム・POWER CPU",
+            "en": "System / POWER CPU"
+          }
+        },
+        {
+          "profile": "nvidia2015",
+          "phase": {
+            "ja": "2014年CORAL契約期",
+            "en": "2014 CORAL contract period"
+          },
+          "role": {
+            "ja": "GPU供給・開発",
+            "en": "GPU supply / development"
+          }
+        }
+      ]
     },
     {
       "id": "frontier",
@@ -392,7 +641,50 @@
         "costYear": "2019 announcement",
         "note": "The bar shows the announced lower bound of $600M. The 2022 exascale demonstration is distinct from 2023 science operations. Delivery was originally expected in 2021."
       },
-      "costUnit": "USD million"
+      "costUnit": "USD million",
+      "finance": [
+        {
+          "profile": "cray2018",
+          "phase": {
+            "ja": "2019年契約直前",
+            "en": "Before 2019 contract"
+          },
+          "role": {
+            "ja": "契約時のシステム企業",
+            "en": "System contractor"
+          }
+        },
+        {
+          "profile": "amd2019",
+          "phase": {
+            "ja": "2019年契約年",
+            "en": "2019 contract year"
+          },
+          "role": {
+            "ja": "CPU・GPU開発",
+            "en": "CPU / GPU development"
+          }
+        },
+        {
+          "profile": "hpe2019",
+          "phase": {
+            "ja": "2019年Cray取得後",
+            "en": "After 2019 Cray acquisition"
+          },
+          "role": {
+            "ja": "取得後の親会社",
+            "en": "Parent after acquisition"
+          }
+        }
+      ],
+      "fx": {
+        "year": 2019,
+        "method": "publication-year-reference",
+        "note": {
+          "ja": "公表年の暦年平均による参考換算。実際の支払時期・外貨調達レートではない。",
+          "en": "Converted at the publication year’s calendar-year average, not actual payment dates or transaction rates."
+        }
+      }
     },
     {
       "id": "aurora",
@@ -426,7 +718,61 @@
         "costYear": "2019 announcement",
         "note": "The bar shows the $500M lower bound. The 2015 $200M plan had a different scope; the two figures are not added. Installation in 2023 and performance demonstration in 2024 are distinct milestones."
       },
-      "costUnit": "USD million"
+      "costUnit": "USD million",
+      "finance": [
+        {
+          "profile": "intel2019",
+          "phase": {
+            "ja": "2019年改定契約年",
+            "en": "2019 revised contract"
+          },
+          "role": {
+            "ja": "CPU・GPU開発",
+            "en": "CPU / GPU development"
+          }
+        },
+        {
+          "profile": "cray2018",
+          "phase": {
+            "ja": "2019年改定契約直前",
+            "en": "Before 2019 revised contract"
+          },
+          "role": {
+            "ja": "契約時のシステム企業",
+            "en": "System contractor"
+          }
+        },
+        {
+          "profile": "hpe2020",
+          "phase": {
+            "ja": "Cray取得後の開発期",
+            "en": "Development after Cray acquisition"
+          },
+          "role": {
+            "ja": "取得後の親会社",
+            "en": "Parent after acquisition"
+          }
+        },
+        {
+          "profile": "intel2024",
+          "phase": {
+            "ja": "2025年本番開始直前年度",
+            "en": "Before 2025 production"
+          },
+          "role": {
+            "ja": "開発期間末の経営状況",
+            "en": "Late-development finances"
+          }
+        }
+      ],
+      "fx": {
+        "year": 2019,
+        "method": "publication-year-reference",
+        "note": {
+          "ja": "公表年の暦年平均による参考換算。実際の支払時期・外貨調達レートではない。",
+          "en": "Converted at the publication year’s calendar-year average, not actual payment dates or transaction rates."
+        }
+      }
     },
     {
       "id": "elcap",
@@ -459,7 +805,50 @@
         "costYear": "2019 announcement",
         "note": "Distinguishes the January 2025 dedication, March transition to classified computing and production operations. Delivery was originally expected in late 2022. Facility costs are not merged into the contract figure."
       },
-      "costUnit": "USD million"
+      "costUnit": "USD million",
+      "finance": [
+        {
+          "profile": "cray2018",
+          "phase": {
+            "ja": "2019年契約直前",
+            "en": "Before 2019 contract"
+          },
+          "role": {
+            "ja": "契約時のシステム企業",
+            "en": "System contractor"
+          }
+        },
+        {
+          "profile": "hpe2020",
+          "phase": {
+            "ja": "Cray取得後の開発期",
+            "en": "Development after Cray acquisition"
+          },
+          "role": {
+            "ja": "取得後の親会社",
+            "en": "Parent after acquisition"
+          }
+        },
+        {
+          "profile": "amd2019",
+          "phase": {
+            "ja": "2020年AMD採用発表直前年度",
+            "en": "Fiscal year before 2020 AMD selection"
+          },
+          "role": {
+            "ja": "CPU・GPU開発",
+            "en": "CPU / GPU development"
+          }
+        }
+      ],
+      "fx": {
+        "year": 2019,
+        "method": "publication-year-reference",
+        "note": {
+          "ja": "公表年の暦年平均による参考換算。実際の支払時期・外貨調達レートではない。",
+          "en": "Converted at the publication year’s calendar-year average, not actual payment dates or transaction rates."
+        }
+      }
     }
   ],
   "sources": [
@@ -686,6 +1075,913 @@
       "publisher": "DOE ECP",
       "description": "2016–2024年、約$1.8Bの開発事業",
       "url": "https://www.exascaleproject.org/"
+    },
+    {
+      "id": "FX1",
+      "title": "Official exchange rate (LCU per US$, period average) — Japan",
+      "publisher": "World Bank / IMF IFS",
+      "url": "https://api.worldbank.org/v2/country/JPN/indicator/PA.NUS.FCRF?date=1989:2025&format=json&per_page=100",
+      "description": "PA.NUS.FCRF。換算の基準年を機種・財務行ごとに明記。暦年平均であり決算日相場ではない。"
+    },
+    {
+      "id": "F89",
+      "title": "Fujitsu (A), Exhibit 7 (p.53)",
+      "publisher": "T. Madhavan & P. S. Thomas / Vikalpa (1993)",
+      "url": "https://journals.sagepub.com/doi/pdf/10.1177/0256090919930206#page=13",
+      "description": "二次資料。富士通提供表のFY1989 R&D 2,991億円。決算終了日・連結範囲・CF・現預金は未照合。"
+    },
+    {
+      "id": "F06",
+      "title": "Annual Report 2007 — FY ended March 2006 comparative figures",
+      "publisher": "Fujitsu",
+      "url": "https://global.fujitsu/-/media/Project/Fujitsu/Fujitsu-HQ/about/integrated-report/download-annual-report/annual-report_2007_en.pdf?rev=f8b1bd5bb79b4230b18de1cb8922fd5d#page=51",
+      "description": "本文pp.49,51,66。2006年3月期の財務・CF。CFOは公表概数4,055億円を採用。"
+    },
+    {
+      "id": "F06C",
+      "title": "Annual Report 2007 — comparative cash flows",
+      "publisher": "Fujitsu",
+      "url": "https://global.fujitsu/-/media/Project/Fujitsu/Fujitsu-HQ/about/integrated-report/download-annual-report/annual-report_2007_en.pdf?rev=f8b1bd5bb79b4230b18de1cb8922fd5d",
+      "description": "2006年3月期の比較キャッシュフロー表。営業CFは概数405.5 billion yen。旧2006年報告URLの転送に備え現行2007年報告へリンク。"
+    },
+    {
+      "id": "F09",
+      "title": "Annual Report 2009 — financial summary and cash flows",
+      "publisher": "Fujitsu",
+      "url": "https://global.fujitsu/-/media/Project/Fujitsu/Fujitsu-HQ/about/integrated-report/download-annual-report/annual-report_2009_en.pdf?rev=3393c867b70c4f77a733ffdb4ed6b40e#page=78",
+      "description": "本文pp.76,82,90,105。2009年3月期。CFOは公表概数2,480億円を採用。"
+    },
+    {
+      "id": "F14",
+      "title": "Annual Report 2014 — five-year summary and cash flows",
+      "publisher": "Fujitsu",
+      "url": "https://global.fujitsu/-/media/Project/Fujitsu/Fujitsu-HQ/about/integrated-report/download-annual-report/annual-report_2014_en.pdf?rev=a43f268b8da540b382fc8dd5bff79683#page=106",
+      "description": "本文pp.104,122,131。2014年3月期。日本基準。"
+    },
+    {
+      "id": "F25",
+      "title": "有価証券報告書・2025年3月期（S100W1DS）",
+      "publisher": "Fujitsu / EDINET",
+      "url": "https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100W1DS.pdf",
+      "description": "本文pp.2,52,64,128–132。R&D・売上・営業利益は継続事業、純利益は親会社所有者帰属、CFは非継続事業も含む。"
+    },
+    {
+      "id": "N02",
+      "title": "Annual Report 2002 — financial statements and R&D",
+      "publisher": "NEC",
+      "url": "https://group.nec/assets/global/en/about/ir/library/annual/pdf/2002/ar2002-e.pdf#page=38",
+      "description": "本文pp.1,34–41,59。2002年3月期、US GAAP。地球シミュレータ完成期の決算。"
+    },
+    {
+      "id": "N09",
+      "title": "Annual Report 2009 — Japan GAAP summary",
+      "publisher": "NEC",
+      "url": "https://group.nec/assets/global/en/about/ir/library/annual/pdf/2009/ar2009-e.pdf#page=35",
+      "description": "本文pp.1,33–40。2009年3月期。日本基準のR&D 346,529百万円を採用し、別掲US GAAPの342,425百万円と混在させない。"
+    },
+    {
+      "id": "N09C",
+      "title": "Annual Report 2009 — liquidity and cash flows",
+      "publisher": "NEC",
+      "url": "https://www.nec.com/en/global/ir/pdf/annual/2009/ar09-08.pdf#page=8",
+      "description": "2009年3月期。営業CF 274億円、現金・現金同等物3,173億円、未使用融資枠は現金に含めない。"
+    },
+    {
+      "id": "N09W",
+      "title": "次世代スパコン・プロジェクトからNEC撤退",
+      "publisher": "JST Science Portal",
+      "url": "https://scienceportal.jst.go.jp/newsflash/20090514_03/",
+      "description": "2009年5月14日の報道。NECの撤退と計画変更。財務数値だけから撤退の原因を断定しない。"
+    },
+    {
+      "id": "I06",
+      "title": "Annual Report 2006",
+      "publisher": "IBM",
+      "url": "https://www.ibm.com/annualreport/assets/past-reports/2006-ibm-annual-report.pdf",
+      "description": "本文pp.10,27,56–58。連結US GAAP。RD&Eは製品関連engineeringを含む。独自定義のnon-GAAP営業利益は採用しない。"
+    },
+    {
+      "id": "I09",
+      "title": "Annual Report 2009",
+      "publisher": "IBM",
+      "url": "https://www.ibm.com/investor/att/pdf/IBM_Annual_Report_2009.pdf",
+      "description": "本文pp.16,64–68。連結US GAAP。RD&Eは製品関連engineeringを含む。独自定義のnon-GAAP営業利益は採用しない。"
+    },
+    {
+      "id": "I14",
+      "title": "Annual Report 2014",
+      "publisher": "IBM",
+      "url": "https://www.ibm.com/annualreport/assets/past-reports/2014-ibm-annual-report.pdf",
+      "description": "本文pp.19,80–84,127。連結US GAAP。RD&Eは製品関連engineeringを含む。独自定義のnon-GAAP営業利益は採用しない。"
+    },
+    {
+      "id": "T95",
+      "title": "Annual Report 1995 — statements of income and cash flows",
+      "publisher": "Intel",
+      "url": "https://www.intel.com/content/dam/www/central-libraries/us/en/documents/2025-05/history-1995-annual-report.pdf#page=16",
+      "description": "本文pp.14–16。US GAAP。ASCI Red着手年の通期。"
+    },
+    {
+      "id": "T19",
+      "title": "Fourth Quarter and Annual 2019 Financial Results",
+      "publisher": "Intel",
+      "url": "https://www.intc.com/news-events/press-releases/detail/1087/intel-reports-fourth-quarter-2019-financial-results",
+      "description": "2019年通期のGAAP損益・営業CF・現金同等物。2020年1月公表。"
+    },
+    {
+      "id": "T24",
+      "title": "Fourth Quarter and Full-Year 2024 Financial Results",
+      "publisher": "Intel",
+      "url": "https://www.intc.com/news-events/press-releases/detail/1726/intel-reports-fourth-quarter-and-full-year-2024-financial",
+      "description": "2024年通期GAAP値。2025年1月公表。Aurora本番開始直前年度で、2019年契約当時の判断材料とは分ける。"
+    },
+    {
+      "id": "C11",
+      "title": "Form 10-K 2011 — financial statements and Note 15",
+      "publisher": "Cray",
+      "url": "https://www.sec.gov/Archives/edgar/data/949158/000119312512081580/d278623d10k.htm",
+      "description": "本文pp.24,29,49–52,F-26。R&D総額76.993M、純費用49.452M、費用補填27.131M。"
+    },
+    {
+      "id": "C18",
+      "title": "Form 10-K 2018 — financial statements and R&D",
+      "publisher": "Cray",
+      "url": "https://www.sec.gov/Archives/edgar/data/949158/000094915819000010/cray-12312018x10k.htm",
+      "description": "2018年通期。R&D総額158.077M、純費用115.174M、費用補填40.285M。契約発表前の独立企業。"
+    },
+    {
+      "id": "H20",
+      "title": "Form 10-K 2020 — financial statements (2019 and 2020)",
+      "publisher": "Hewlett Packard Enterprise",
+      "url": "https://investors.hpe.com/~/media/Files/H/HP-Enterprise-IR/documents/hpe-fy20-10-k.pdf#page=72",
+      "description": "本文pp.45,56,69–73。Cray取得後の連結。2019年と2020年を独立Crayの財務と合算しない。"
+    },
+    {
+      "id": "HC",
+      "title": "HPE completes acquisition of Cray",
+      "publisher": "Hewlett Packard Enterprise",
+      "url": "https://www.hpe.com/us/en/newsroom/press-release/2019/09/hewlett-packard-enterprise-completes-acquisition-of-cray.html",
+      "description": "2019年9月25日の買収完了。契約発表時のCrayとその後の親会社を区別。"
+    },
+    {
+      "id": "A19",
+      "title": "Form 10-K 2019 — consolidated financial statements",
+      "publisher": "AMD",
+      "url": "https://ir.amd.com/financial-information/sec-filings/content/0000002488-20-000008/amdform10-kfy2019.htm",
+      "description": "本文pp.33–38,42–47。2019年通期。営業CF493M、設備投資217M。2020年2月公表。"
+    },
+    {
+      "id": "V12",
+      "title": "Annual and Fourth Quarter Fiscal 2012 Financial Results",
+      "publisher": "NVIDIA",
+      "url": "https://nvidianews.nvidia.com/news/nvidia-reports-financial-results-for-annual-and-fourth-quarter-fiscal-2012",
+      "description": "2012年1月29日終了期。GAAP損益。手元資金は有価証券を含む3,129.576M。"
+    },
+    {
+      "id": "V15",
+      "title": "Fourth Quarter and Fiscal 2015 Financial Results",
+      "publisher": "NVIDIA",
+      "url": "https://nvidianews.nvidia.com/news/nvidia-announces-financial-results-for-fourth-quarter-and-fiscal-2015",
+      "description": "2015年1月25日終了期。GAAP。手元資金は有価証券を含む4,623.339M。"
+    },
+    {
+      "id": "V25",
+      "title": "Fourth Quarter and Fiscal 2025 Financial Results",
+      "publisher": "NVIDIA",
+      "url": "https://nvidianews.nvidia.com/news/nvidia-announces-financial-results-for-fourth-quarter-and-fiscal-2025",
+      "description": "2025年1月26日終了期。GAAP。手元資金は有価証券を含む43,210M。"
     }
-  ]
+  ],
+  "exchangeRates": {
+    "source": "FX1",
+    "indicator": "PA.NUS.FCRF",
+    "definition": {
+      "ja": "世界銀行・公定為替レート（暦年平均、円／米ドル）",
+      "en": "World Bank official exchange rate, calendar-year average, JPY per USD"
+    },
+    "annual": {
+      "2025": 149.657926890951,
+      "2024": 151.366291302751,
+      "2023": 140.49110006234,
+      "2022": 131.498140443763,
+      "2021": 109.754323839417,
+      "2020": 106.774582262437,
+      "2019": 109.009665900863,
+      "2018": 110.42317934106,
+      "2017": 112.166141081871,
+      "2016": 108.792900046834,
+      "2015": 121.044025684011,
+      "2014": 105.944781034024,
+      "2013": 97.5956582776385,
+      "2012": 79.7904554170065,
+      "2011": 79.8070198321891,
+      "2010": 87.779875,
+      "2009": 93.5700890870456,
+      "2008": 103.359493968254,
+      "2007": 117.753529166666,
+      "2006": 116.299311666666,
+      "2005": 110.218211666666,
+      "2004": 108.192569166666,
+      "2003": 115.933464166666,
+      "2002": 125.388019166666,
+      "2001": 121.5289475,
+      "2000": 107.765498333333,
+      "1999": 113.906805,
+      "1998": 130.905300666666,
+      "1997": 120.9908625,
+      "1996": 108.779056666666,
+      "1995": 94.0595791666666,
+      "1994": 102.207805833333,
+      "1993": 111.197785833333,
+      "1992": 126.651333333333,
+      "1991": 134.706666666666,
+      "1990": 144.7925,
+      "1989": 137.964416666666
+    }
+  },
+  "finance": {
+    "unit": "million",
+    "selection": {
+      "ja": "開発期間内または節目直前の通期決算を選択。契約年通期・終了期の決算は後日公表された実績で、当時の意思決定者の既知情報とは限らない。全期間の年次系列ではなく代表的なスナップショット。主要な製造・統合・CPU/GPU企業を選び、部品・製造委託先を網羅しない。",
+      "en": "Annual snapshots within development or immediately before a milestone. Contract-year and completion-year results may have been published later and were not necessarily known to decision-makers. Selected snapshots, not a complete annual series; principal integrators/CPU/GPU firms, not every component or foundry supplier."
+    },
+    "profiles": [
+      {
+        "id": "fujitsu1989",
+        "company": "Fujitsu",
+        "currency": "JPY",
+        "unit": "million",
+        "period": {
+          "ja": "資料表記 FY1989（終了日・連結範囲未照合）",
+          "en": "Source FY1989; exact closing date / consolidation boundary not verified"
+        },
+        "fxYear": 1989,
+        "rd": 299100,
+        "revenue": null,
+        "cfo": null,
+        "cash": null,
+        "operatingIncome": null,
+        "netIncome": null,
+        "context": {
+          "ja": "開発開始期のR&D。1993年の論文にある富士通提供表を参照した二次資料。営業CF・現預金・損益は未確認で、資金余力の強弱は判定しない。",
+          "en": "Development-start-era R&D, from Fujitsu-supplied figures reproduced in a 1993 academic case. Cash flow, cash and profit are unverified; no liquidity ranking is assigned."
+        },
+        "sources": [
+          "F89"
+        ],
+        "rdDefinition": {
+          "ja": "富士通提供表のR&D、二次資料",
+          "en": "R&D in Fujitsu-supplied table; secondary evidence"
+        },
+        "cashDefinition": {
+          "ja": "現金・現金同等物（有価証券・未使用融資枠を除く）",
+          "en": "Cash and equivalents; excludes marketable securities and undrawn credit"
+        }
+      },
+      {
+        "id": "fujitsu2006",
+        "company": "Fujitsu",
+        "currency": "JPY",
+        "unit": "million",
+        "period": {
+          "ja": "2005-04-01〜2006-03-31",
+          "en": "2005-04-01 to 2006-03-31"
+        },
+        "fxYear": 2005,
+        "rd": 241566,
+        "revenue": 4791416,
+        "cfo": 405500,
+        "cash": 420894,
+        "operatingIncome": 181488,
+        "netIncome": 68545,
+        "context": {
+          "ja": "「京」着手直前決算。営業・純損益とも黒字。営業CFは年次報告の概数4,055億円。2007年報告の2006年比較欄も参照。",
+          "en": "Fiscal close immediately before K development. Operating and net results were positive. OCF uses the report’s rounded JPY 405.5bn; 2006 comparative data are also in the 2007 report."
+        },
+        "sources": [
+          "F06",
+          "F06C"
+        ],
+        "rdDefinition": {
+          "ja": "連結R&D費用",
+          "en": "Consolidated R&D expense"
+        },
+        "cashDefinition": {
+          "ja": "現金・現金同等物（有価証券・未使用融資枠を除く）",
+          "en": "Cash and equivalents; excludes marketable securities and undrawn credit"
+        }
+      },
+      {
+        "id": "fujitsu2009",
+        "company": "Fujitsu",
+        "currency": "JPY",
+        "unit": "million",
+        "period": {
+          "ja": "2008-04-01〜2009-03-31",
+          "en": "2008-04-01 to 2009-03-31"
+        },
+        "fxYear": 2008,
+        "rd": 249902,
+        "revenue": 4692991,
+        "cfo": 248000,
+        "cash": 528174,
+        "operatingIncome": 68772,
+        "netIncome": -112388,
+        "context": {
+          "ja": "「京」開発中の金融危機期。営業黒字と最終赤字が並存。営業CFは公表概数2,480億円。企業全体の損失を「京」の開発損失とはみなさない。",
+          "en": "Financial-crisis year during K development: positive operating income but a net loss. OCF uses the published rounded JPY 248.0bn. Group losses are not attributed to K."
+        },
+        "sources": [
+          "F09"
+        ],
+        "rdDefinition": {
+          "ja": "連結R&D費用",
+          "en": "Consolidated R&D expense"
+        },
+        "cashDefinition": {
+          "ja": "現金・現金同等物（有価証券・未使用融資枠を除く）",
+          "en": "Cash and equivalents; excludes marketable securities and undrawn credit"
+        }
+      },
+      {
+        "id": "nec2002",
+        "company": "NEC",
+        "currency": "JPY",
+        "unit": "million",
+        "period": {
+          "ja": "2001-04-01〜2002-03-31（US GAAP）",
+          "en": "2001-04-01 to 2002-03-31 (US GAAP)"
+        },
+        "fxYear": 2001,
+        "rd": 333632,
+        "revenue": 5101022,
+        "cfo": 136600,
+        "cash": 377772,
+        "operatingIncome": null,
+        "netIncome": -312020,
+        "context": {
+          "ja": "地球シミュレータ完成期。最終赤字、営業CFも前年から減少。研究開発費は全社分で、同機の開発費ではない。営業CFは公表概数。",
+          "en": "Earth Simulator completion year. Net loss and lower operating cash flow than the preceding year. R&D covers the entire group, not this machine. OCF is rounded as disclosed."
+        },
+        "sources": [
+          "N02"
+        ],
+        "rdDefinition": {
+          "ja": "連結R&D費用",
+          "en": "Consolidated R&D expense"
+        },
+        "cashDefinition": {
+          "ja": "現金・現金同等物（有価証券・未使用融資枠を除く）",
+          "en": "Cash and equivalents; excludes marketable securities and undrawn credit"
+        }
+      },
+      {
+        "id": "nec2009",
+        "company": "NEC",
+        "currency": "JPY",
+        "unit": "million",
+        "period": {
+          "ja": "2008-04-01〜2009-03-31（日本基準）",
+          "en": "2008-04-01 to 2009-03-31 (Japan GAAP)"
+        },
+        "fxYear": 2008,
+        "rd": 346529,
+        "revenue": 4215603,
+        "cfo": 27400,
+        "cash": 317300,
+        "operatingIncome": -6201,
+        "netIncome": -296646,
+        "context": {
+          "ja": "最終赤字2,966億円、会社定義FCFは約−1,458億円。2009年5月に「京」計画から撤退。CF・現金は公表概数。財務だけを撤退の唯一の原因とは断定しない。",
+          "en": "Net loss of JPY 296.6bn; company-defined FCF approximately −JPY 145.8bn. NEC withdrew in May 2009. OCF/cash are rounded disclosures; financial results alone do not establish the sole cause."
+        },
+        "sources": [
+          "N09",
+          "N09C",
+          "N09W"
+        ],
+        "rdDefinition": {
+          "ja": "日本基準R&D。US GAAP別表と区別",
+          "en": "Japan-GAAP R&D; distinct from separate US-GAAP figures"
+        },
+        "cashDefinition": {
+          "ja": "現金・現金同等物（有価証券・未使用融資枠を除く）",
+          "en": "Cash and equivalents; excludes marketable securities and undrawn credit"
+        }
+      },
+      {
+        "id": "fujitsu2014",
+        "company": "Fujitsu",
+        "currency": "JPY",
+        "unit": "million",
+        "period": {
+          "ja": "2013-04-01〜2014-03-31（日本基準）",
+          "en": "2013-04-01 to 2014-03-31 (Japan GAAP)"
+        },
+        "fxYear": 2013,
+        "rd": 221389,
+        "revenue": 4762445,
+        "cfo": 175532,
+        "cash": 301162,
+        "operatingIncome": 142567,
+        "netIncome": 48610,
+        "context": {
+          "ja": "ポスト「京」着手直前決算。前期の最終赤字から黒字へ回復し、営業CFも増加。過年度損益には海外子会社のIAS19遡及適用がある。",
+          "en": "Fiscal close immediately before post-K. Returned to net profit from the preceding year’s loss, with higher OCF. Comparative earnings reflect retrospective IAS 19 changes at overseas subsidiaries."
+        },
+        "sources": [
+          "F14"
+        ],
+        "rdDefinition": {
+          "ja": "連結R&D費用",
+          "en": "Consolidated R&D expense"
+        },
+        "cashDefinition": {
+          "ja": "現金・現金同等物（有価証券・未使用融資枠を除く）",
+          "en": "Cash and equivalents; excludes marketable securities and undrawn credit"
+        }
+      },
+      {
+        "id": "fujitsu2025",
+        "company": "Fujitsu",
+        "currency": "JPY",
+        "unit": "million",
+        "period": {
+          "ja": "2024-04-01〜2025-03-31（IFRS）",
+          "en": "2024-04-01 to 2025-03-31 (IFRS)"
+        },
+        "fxYear": 2024,
+        "rd": 101200,
+        "revenue": 3550116,
+        "cfo": 303882,
+        "cash": 236079,
+        "operatingIncome": 265089,
+        "netIncome": 219807,
+        "context": {
+          "ja": "富岳NEXT着手年の決算。R&D・売上・営業利益は非継続事業を除く。純利益は親会社所有者帰属、営業CFは非継続事業も含む。年度終了後の公表値。 手元資金はBSの現金同等物で、CF計算書の期末残高とは売却目的資産中の現金だけ異なる。",
+          "en": "FugakuNEXT start-year fiscal results. R&D, revenue and operating profit exclude discontinued operations; net income is attributable to owners, while OCF includes discontinued operations. Published after year-end. Liquidity uses balance-sheet cash; the cash-flow closing balance additionally includes cash held for sale."
+        },
+        "sources": [
+          "F25"
+        ],
+        "rdDefinition": {
+          "ja": "継続事業のR&D総額、公表概数",
+          "en": "R&D of continuing operations, rounded disclosure"
+        },
+        "cashDefinition": {
+          "ja": "BSの現金・現金同等物。売却目的資産中の84,020百万円を除く（注16）",
+          "en": "Balance-sheet cash and equivalents, excluding JPY 84,020M held for sale (Note 16)"
+        }
+      },
+      {
+        "id": "intel1995",
+        "company": "Intel",
+        "currency": "USD",
+        "unit": "million",
+        "period": {
+          "ja": "1995年通期・1995-12-30終了",
+          "en": "FY ended 1995-12-30"
+        },
+        "fxYear": 1995,
+        "rd": 1296,
+        "revenue": 16202,
+        "cfo": 4026,
+        "cash": 1463,
+        "operatingIncome": 5252,
+        "netIncome": 3566,
+        "context": {
+          "ja": "ASCI Red着手年。売上・研究開発費・営業利益が拡大。通期決算は着手時点より後に公表された実績。",
+          "en": "ASCI Red start year; revenue, R&D and operating profit grew. These full-year results were published after development began."
+        },
+        "sources": [
+          "T95"
+        ],
+        "rdDefinition": {
+          "ja": "連結R&D費用",
+          "en": "Consolidated R&D expense"
+        },
+        "cashDefinition": {
+          "ja": "現金・現金同等物（有価証券・未使用融資枠を除く）",
+          "en": "Cash and equivalents; excludes marketable securities and undrawn credit"
+        }
+      },
+      {
+        "id": "ibm2006",
+        "company": "IBM",
+        "currency": "USD",
+        "unit": "million",
+        "period": {
+          "ja": "2006-01-01〜2006-12-31",
+          "en": "2006-01-01 to 2006-12-31"
+        },
+        "fxYear": 2006,
+        "rd": 6107,
+        "revenue": 91424,
+        "cfo": 15019,
+        "cash": 8022,
+        "operatingIncome": null,
+        "netIncome": 9492,
+        "context": {
+          "ja": "Roadrunner開発着手年。営業CFは継続事業分。RD&Eにはengineeringを含む。GAAP営業利益の共通値は掲載せず、non-GAAP値へ置き換えない。",
+          "en": "Roadrunner start year. OCF is from continuing operations. RD&E includes engineering. A common GAAP operating-income value is not shown or replaced by non-GAAP earnings."
+        },
+        "sources": [
+          "I06"
+        ],
+        "rdDefinition": {
+          "ja": "RD&E（engineeringを含む）",
+          "en": "RD&E, including engineering"
+        },
+        "cashDefinition": {
+          "ja": "現金・現金同等物（有価証券・未使用融資枠を除く）",
+          "en": "Cash and equivalents; excludes marketable securities and undrawn credit"
+        }
+      },
+      {
+        "id": "ibm2009",
+        "company": "IBM",
+        "currency": "USD",
+        "unit": "million",
+        "period": {
+          "ja": "2009-01-01〜2009-12-31",
+          "en": "2009-01-01 to 2009-12-31"
+        },
+        "fxYear": 2009,
+        "rd": 5820,
+        "revenue": 95758,
+        "cfo": 20773,
+        "cash": 12183,
+        "operatingIncome": null,
+        "netIncome": 13425,
+        "context": {
+          "ja": "Sequoia契約年。前年から減収でも純利益・営業CFは増加。金融事業を含む連結営業CFであり、機器開発だけの資金ではない。",
+          "en": "Sequoia contract year. Revenue declined but net income and OCF increased. Consolidated OCF includes financing activities within the business; it is not a hardware-development cash budget."
+        },
+        "sources": [
+          "I09"
+        ],
+        "rdDefinition": {
+          "ja": "RD&E（engineeringを含む）",
+          "en": "RD&E, including engineering"
+        },
+        "cashDefinition": {
+          "ja": "現金・現金同等物（有価証券・未使用融資枠を除く）",
+          "en": "Cash and equivalents; excludes marketable securities and undrawn credit"
+        }
+      },
+      {
+        "id": "ibm2014",
+        "company": "IBM",
+        "currency": "USD",
+        "unit": "million",
+        "period": {
+          "ja": "2014-01-01〜2014-12-31",
+          "en": "2014-01-01 to 2014-12-31"
+        },
+        "fxYear": 2014,
+        "rd": 5437,
+        "revenue": 92793,
+        "cfo": 16868,
+        "cash": 8476,
+        "operatingIncome": null,
+        "netIncome": 12022,
+        "context": {
+          "ja": "CORAL契約年。減収・減益でも営業CFは黒字。RD&Eは継続事業分で、非継続事業分368Mを含まない。営業利益の代わりに調整後利益を使わない。",
+          "en": "CORAL contract year: lower revenue and net income, with positive OCF. RD&E excludes $368M in discontinued operations. Adjusted earnings are not substituted for operating income."
+        },
+        "sources": [
+          "I14"
+        ],
+        "rdDefinition": {
+          "ja": "継続事業RD&E（engineeringを含む）",
+          "en": "Continuing-operations RD&E, including engineering"
+        },
+        "cashDefinition": {
+          "ja": "現金・現金同等物（有価証券・未使用融資枠を除く）",
+          "en": "Cash and equivalents; excludes marketable securities and undrawn credit"
+        }
+      },
+      {
+        "id": "cray2011",
+        "company": "Cray",
+        "currency": "USD",
+        "unit": "million",
+        "period": {
+          "ja": "2011-01-01〜2011-12-31",
+          "en": "2011-01-01 to 2011-12-31"
+        },
+        "fxYear": 2011,
+        "rd": 49.452,
+        "revenue": 236.046,
+        "cfo": -3.8,
+        "cash": 50.411,
+        "operatingIncome": 1.157,
+        "netIncome": 14.329,
+        "context": {
+          "ja": "Titan契約年。R&D総額76.993Mから原価算入0.410M・費用補填27.131Mを控除した純費用。純利益には繰延税金資産評価性引当金の取崩し効果14.7Mを含む。営業CFは公表概数。",
+          "en": "Titan contract year. Net R&D deducts $0.410M in cost of revenue and $27.131M reimbursements from $76.993M gross R&D. Net income includes a $14.7M deferred-tax valuation-allowance benefit. OCF is rounded."
+        },
+        "sources": [
+          "C11"
+        ],
+        "rdDefinition": {
+          "ja": "費用補填など控除後の純R&D",
+          "en": "Net R&D after reimbursements and cost reclassification"
+        },
+        "cashDefinition": {
+          "ja": "現金・現金同等物（有価証券・未使用融資枠を除く）",
+          "en": "Cash and equivalents; excludes marketable securities and undrawn credit"
+        }
+      },
+      {
+        "id": "cray2018",
+        "company": "Cray",
+        "currency": "USD",
+        "unit": "million",
+        "period": {
+          "ja": "2018-01-01〜2018-12-31",
+          "en": "2018-01-01 to 2018-12-31"
+        },
+        "fxYear": 2018,
+        "rd": 115.174,
+        "revenue": 455.948,
+        "cfo": 101.85,
+        "cash": 228.434,
+        "operatingIncome": -74.248,
+        "netIncome": -71.681,
+        "context": {
+          "ja": "2019年契約発表前の独立Cray。R&D総額158.077Mから原価算入2.618M・補填40.285Mを控除。営業赤字でも顧客回収・在庫減少で営業CFは黒字。HPEとは合算しない。",
+          "en": "Independent Cray before the 2019 contracts. Net R&D deducts $2.618M cost reclassification and $40.285M reimbursements from $158.077M gross R&D. Collections/inventory reductions produced positive OCF despite an operating loss. Not added to HPE."
+        },
+        "sources": [
+          "C18"
+        ],
+        "rdDefinition": {
+          "ja": "費用補填など控除後の純R&D",
+          "en": "Net R&D after reimbursements and cost reclassification"
+        },
+        "cashDefinition": {
+          "ja": "現金・現金同等物（有価証券・未使用融資枠を除く）",
+          "en": "Cash and equivalents; excludes marketable securities and undrawn credit"
+        }
+      },
+      {
+        "id": "hpe2019",
+        "company": "HPE",
+        "currency": "USD",
+        "unit": "million",
+        "period": {
+          "ja": "2018-11-01〜2019-10-31",
+          "en": "2018-11-01 to 2019-10-31"
+        },
+        "fxYear": 2019,
+        "rd": 1842,
+        "revenue": 29135,
+        "cfo": 3997,
+        "cash": 3753,
+        "operatingIncome": 1274,
+        "netIncome": 1049,
+        "context": {
+          "ja": "2019年9月にCrayを取得。取得後のCrayを含む親会社連結で、契約発表時の独立Crayとは範囲が異なる。",
+          "en": "Acquired Cray in September 2019. Parent consolidation includes Cray after acquisition and differs from independent Cray at contract announcement."
+        },
+        "sources": [
+          "H20",
+          "HC"
+        ],
+        "rdDefinition": {
+          "ja": "連結R&D費用",
+          "en": "Consolidated R&D expense"
+        },
+        "cashDefinition": {
+          "ja": "現金・現金同等物（有価証券・未使用融資枠を除く）",
+          "en": "Cash and equivalents; excludes marketable securities and undrawn credit"
+        }
+      },
+      {
+        "id": "hpe2020",
+        "company": "HPE",
+        "currency": "USD",
+        "unit": "million",
+        "period": {
+          "ja": "2019-11-01〜2020-10-31",
+          "en": "2019-11-01 to 2020-10-31"
+        },
+        "fxYear": 2020,
+        "rd": 1874,
+        "revenue": 26982,
+        "cfo": 2240,
+        "cash": 4233,
+        "operatingIncome": -329,
+        "netIncome": -322,
+        "context": {
+          "ja": "Cray取得後の開発期。減収・営業赤字で、営業CFも前期3,997Mから2,240Mに減少。Cray単体のR&Dと二重計上しない。",
+          "en": "Development after acquiring Cray. Revenue declined, operating results were negative, and OCF fell from $3,997M to $2,240M. Not double-counted with standalone Cray R&D."
+        },
+        "sources": [
+          "H20"
+        ],
+        "rdDefinition": {
+          "ja": "連結R&D費用",
+          "en": "Consolidated R&D expense"
+        },
+        "cashDefinition": {
+          "ja": "現金・現金同等物（有価証券・未使用融資枠を除く）",
+          "en": "Cash and equivalents; excludes marketable securities and undrawn credit"
+        }
+      },
+      {
+        "id": "amd2019",
+        "company": "AMD",
+        "currency": "USD",
+        "unit": "million",
+        "period": {
+          "ja": "2018-12-30〜2019-12-28",
+          "en": "2018-12-30 to 2019-12-28"
+        },
+        "fxYear": 2019,
+        "rd": 1547,
+        "revenue": 6731,
+        "cfo": 493,
+        "cash": 1466,
+        "operatingIncome": 631,
+        "netIncome": 341,
+        "context": {
+          "ja": "Frontier契約年、El CapitanのAMD採用発表直前年度。営業CFは2017年12M→2018年34M→2019年493M。黒字でも研究開発・資金規模は当時のIntelと異なる。",
+          "en": "Frontier contract year and the fiscal year before El Capitan’s AMD selection. OCF: $12M in 2017, $34M in 2018, $493M in 2019. Profitable, with R&D/liquidity on a different scale from Intel at that time."
+        },
+        "sources": [
+          "A19"
+        ],
+        "rdDefinition": {
+          "ja": "連結R&D費用",
+          "en": "Consolidated R&D expense"
+        },
+        "cashDefinition": {
+          "ja": "現金・現金同等物（有価証券・未使用融資枠を除く）",
+          "en": "Cash and equivalents; excludes marketable securities and undrawn credit"
+        }
+      },
+      {
+        "id": "intel2019",
+        "company": "Intel",
+        "currency": "USD",
+        "unit": "million",
+        "period": {
+          "ja": "2018-12-30〜2019-12-28",
+          "en": "2018-12-30 to 2019-12-28"
+        },
+        "fxYear": 2019,
+        "rd": 13362,
+        "revenue": 71965,
+        "cfo": 33145,
+        "cash": 4194,
+        "operatingIncome": 22035,
+        "netIncome": 21048,
+        "context": {
+          "ja": "Aurora改定契約年。研究開発費133.62億ドル、営業CF331.45億ドル。将来の2024年損失をこの時点の経営状況へ遡及させない。",
+          "en": "Aurora revised-contract year. R&D $13.362bn and OCF $33.145bn. Later losses in 2024 are not projected backward into this financial position."
+        },
+        "sources": [
+          "T19"
+        ],
+        "rdDefinition": {
+          "ja": "連結R&D費用",
+          "en": "Consolidated R&D expense"
+        },
+        "cashDefinition": {
+          "ja": "現金・現金同等物（有価証券・未使用融資枠を除く）",
+          "en": "Cash and equivalents; excludes marketable securities and undrawn credit"
+        }
+      },
+      {
+        "id": "intel2024",
+        "company": "Intel",
+        "currency": "USD",
+        "unit": "million",
+        "period": {
+          "ja": "2023-12-31〜2024-12-28",
+          "en": "2023-12-31 to 2024-12-28"
+        },
+        "fxYear": 2024,
+        "rd": 16546,
+        "revenue": 53101,
+        "cfo": 8288,
+        "cash": 8249,
+        "operatingIncome": -11678,
+        "netIncome": -18756,
+        "context": {
+          "ja": "Aurora本番開始直前年度。高額のR&Dを維持しつつ営業・最終赤字。減損・償却加速・構造改革などが損益に影響。2019年契約時と区別。",
+          "en": "Fiscal year before Aurora production. Large R&D coexisted with operating/net losses. Impairments, accelerated depreciation and restructuring affected results; distinct from 2019."
+        },
+        "sources": [
+          "T24"
+        ],
+        "rdDefinition": {
+          "ja": "連結R&D費用",
+          "en": "Consolidated R&D expense"
+        },
+        "cashDefinition": {
+          "ja": "現金・現金同等物（有価証券・未使用融資枠を除く）",
+          "en": "Cash and equivalents; excludes marketable securities and undrawn credit"
+        }
+      },
+      {
+        "id": "nvidia2012",
+        "company": "NVIDIA",
+        "currency": "USD",
+        "unit": "million",
+        "period": {
+          "ja": "2011-01-31〜2012-01-29（FY2012）",
+          "en": "2011-01-31 to 2012-01-29 (FY2012)"
+        },
+        "fxYear": 2011,
+        "rd": 1002.605,
+        "revenue": 3997.93,
+        "cfo": null,
+        "cash": 3129.576,
+        "operatingIncome": 648.299,
+        "netIncome": 581.09,
+        "context": {
+          "ja": "Titan開発期。売上・純利益が増加。手元資金は有価証券込みで、他社の現金同等物だけの欄と範囲が異なる。選択した決算発表では営業CFの年額を未照合。",
+          "en": "Titan development. Revenue and net income grew. Liquidity includes marketable securities, unlike cash-only entries for other companies. Annual OCF is not verified from the selected release."
+        },
+        "sources": [
+          "V12"
+        ],
+        "rdDefinition": {
+          "ja": "連結R&D費用",
+          "en": "Consolidated R&D expense"
+        },
+        "cashDefinition": {
+          "ja": "現金・現金同等物・有価証券の合計",
+          "en": "Cash, equivalents and marketable securities combined"
+        }
+      },
+      {
+        "id": "nvidia2015",
+        "company": "NVIDIA",
+        "currency": "USD",
+        "unit": "million",
+        "period": {
+          "ja": "2014-01-27〜2015-01-25（FY2015）",
+          "en": "2014-01-27 to 2015-01-25 (FY2015)"
+        },
+        "fxYear": 2014,
+        "rd": 1359.725,
+        "revenue": 4681.507,
+        "cfo": 905.656,
+        "cash": 4623.339,
+        "operatingIncome": 758.989,
+        "netIncome": 630.587,
+        "context": {
+          "ja": "Summit・Sierra契約期。FY2015は主に暦年2014に対応し、為替も2014年平均を使用。手元資金は有価証券を含む。",
+          "en": "Summit/Sierra contract period. FY2015 falls mainly in calendar 2014, whose average FX is used. Liquidity includes marketable securities."
+        },
+        "sources": [
+          "V15"
+        ],
+        "rdDefinition": {
+          "ja": "連結R&D費用",
+          "en": "Consolidated R&D expense"
+        },
+        "cashDefinition": {
+          "ja": "現金・現金同等物・有価証券の合計",
+          "en": "Cash, equivalents and marketable securities combined"
+        }
+      },
+      {
+        "id": "nvidia2025",
+        "company": "NVIDIA",
+        "currency": "USD",
+        "unit": "million",
+        "period": {
+          "ja": "2024-01-29〜2025-01-26（FY2025）",
+          "en": "2024-01-29 to 2025-01-26 (FY2025)"
+        },
+        "fxYear": 2024,
+        "rd": 12914,
+        "revenue": 130497,
+        "cfo": 64089,
+        "cash": 43210,
+        "operatingIncome": 81453,
+        "netIncome": 72880,
+        "context": {
+          "ja": "富岳NEXT着手期。売上は前期比114%増、営業CFは28,090Mから64,089M。手元資金は有価証券を含む。FY2025に対応する主な暦年は2024年。",
+          "en": "FugakuNEXT start period. Revenue rose 114%; OCF increased from $28,090M to $64,089M. Liquidity includes marketable securities. FY2025 falls mainly in calendar 2024."
+        },
+        "sources": [
+          "V25"
+        ],
+        "rdDefinition": {
+          "ja": "連結R&D費用",
+          "en": "Consolidated R&D expense"
+        },
+        "cashDefinition": {
+          "ja": "現金・現金同等物・有価証券の合計",
+          "en": "Cash, equivalents and marketable securities combined"
+        }
+      }
+    ]
+  }
 }
