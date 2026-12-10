@@ -56,6 +56,9 @@ test('the human entry, atlas guide and Skill index expose the same bootstrap', (
   assert.ok(page.includes('data-copy-bootstrap'));
   assert.ok(page.includes('AIエージェントでNaNを使う'));
   assert.ok(page.includes('Use NaN with an AI agent'));
+  assert.equal((page.match(/class="site-chrome site-top"/g) || []).length, 1);
+  assert.equal((page.match(/class="site-chrome site-bottom"/g) || []).length, 1);
+  assert.equal((page.match(/data-site-search-input/g) || []).length, 1);
   assert.ok(bootstrap.includes('choose exactly one task profile'));
   assert.ok(atlasGuide.includes(manifestURL()));
   assert.ok(siteGuide.includes(manifestURL()));
