@@ -30,3 +30,6 @@
 .sc-finance-table td:last-child{min-width:250px;max-width:360px}.sc-finance-table hr{border:0;border-top:1px solid #e4e8eb;margin:9px 0}
 .sc-finance-table .sc-evidence{margin-top:10px}.sc-finance-table .sc-evidence a{font-size:10px}
 @media(max-width:600px){.sc-finance-metrics{grid-template-columns:1fr 1fr}.sc-budget-tools{align-items:flex-start;flex-direction:column}.sc-fx-note{font-size:10px}.sc-tabs{gap:2px}.sc-tabs button{white-space:nowrap}}
+.sc-budget-row.sc-us{--sc-series:var(--sc-us)}
+.sc-budget-row.sc-jp{--sc-series:var(--sc-jp)}
+.sc-budget-tools [data-sc-currency]{max-width:240px}
