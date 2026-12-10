@@ -1,4 +1,4 @@
-import {homeLandingCopy,homeCollectionInventory} from './atlas-home-data.js?v=4cdd48c0aec3';
+import {homeLandingCopy,homeCollectionInventory} from './atlas-home-data.js?v=30cbde2d178f';
 import {homeSearchPage,wireHomeSearch} from './home-search.js?v=fbcd1ff36981';
 import {t,currentLanguage} from './i18n.js';
 import {homeAreas,homeCopy,homePaths,homeReadingLanguages} from './home-overview-data.js?v=677dbf33dd43';
@@ -77,7 +77,7 @@ export function renderHomeCollection(lang=currentLanguage(),{headingId,inventory
  return `<section class="page-width home-collection" aria-labelledby="${esc(headingId)}"><h2 id="${esc(headingId)}">${esc(copy.title)}</h2><p>${esc(copy.description)}</p><ul class="home-collection-grid">${items}</ul><p class="home-collection-note">${esc(copy.note)} <a href="${esc(copy.overview_href)}">${esc(copy.overview_label)} →</a></p></section>`;
 }
 
-/** The front door offers one search, an agent handoff and three human paths. */
+/** The front door offers one search and four equal paths, including the agent entry. */
 export function homeOverviewPage(coverage,selected,{staticMode=false}={}){
  const lang=currentLanguage(),copy=homeLandingCopy[lang],suffix=staticMode?'-'+lang:'';
  return `<div class="home-overview home-landing" id="home-overview${suffix}" data-localize="false">
@@ -85,9 +85,8 @@ export function homeOverviewPage(coverage,selected,{staticMode=false}={}){
  ${copy.equation_guide?`<div class="page-width landing-equation-guide"><a class="equation-guide-entry" href="${esc(copy.equation_guide.href)}">${esc(copy.equation_guide.label)} →</a><p>${esc(copy.equation_guide.description)}</p></div>`:''}
  <div class="page-width landing-beginner"><p id="home-beginner-title${suffix}">${esc(copy.beginner.title)}</p><nav class="home-primary-actions" aria-labelledby="home-beginner-title${suffix}"><a data-home-beginner="web" href="${esc(copy.beginner.web.href)}">${esc(copy.beginner.web.label)}</a><a data-home-beginner="pdf" href="${esc(copy.beginner.pdf.href)}" type="application/pdf">${esc(copy.beginner.pdf.label)}</a></nav></div>
  ${homeSearchPage({compact:true,staticMode})}
- <aside class="page-width home-agent-entry" aria-labelledby="home-agent-title${suffix}"><div><p class="eyebrow">AI AGENT ENTRY</p><h2 id="home-agent-title${suffix}">${esc(copy.agent_kit.title)}</h2><p>${esc(copy.agent_kit.description)}</p></div><a href="${esc(copy.agent_kit.href)}">${esc(copy.agent_kit.label)} <span aria-hidden="true">→</span></a></aside>
  <p class="page-width landing-ways">${esc(copy.introduction.ways)}</p>
- <nav class="page-width home-entrypoints" aria-label="${lang==='ja'?'3つの入口':'Three ways to begin'}"><ul class="home-entry-grid">${copy.entries.map(entry=>`<li><a class="home-entry" data-home-entry="${esc(entry.id)}" href="${esc(entry.href)}"><h2>${esc(entry.title)}</h2><p>${esc(entry.description)}</p><span class="home-entry-arrow" aria-hidden="true">→</span></a></li>`).join('')}</ul></nav>
+ <nav class="page-width home-entrypoints" aria-label="${lang==='ja'?'4つの入口':'Four ways to begin'}"><ul class="home-entry-grid">${copy.entries.map(entry=>`<li><a class="home-entry" data-home-entry="${esc(entry.id)}" href="${esc(entry.href)}"><h2>${esc(entry.title)}</h2><p>${esc(entry.description)}</p><span class="home-entry-arrow" aria-hidden="true">→</span></a></li>`).join('')}</ul></nav>
  ${renderHomeCollection(lang,{headingId:'home-collection-title'+suffix})}
  <aside class="page-width home-reference-links" aria-labelledby="home-reference-title${suffix}"><h2 id="home-reference-title${suffix}">${lang==='ja'?'教科書・参考文献を探す':'Find textbooks and references'}</h2><p><a href="/numerical-methods-atlas/${lang}/read/textbooks/">${lang==='ja'?'教科書案内':'Textbook guide'}</a><a href="/numerical-methods-atlas/${lang}/read/references/">${lang==='ja'?'参考文献一覧':'Reference list'}</a></p></aside>
  <details class="page-width landing-about"><summary id="home-about-title${suffix}">${esc(copy.introduction.details_title)}</summary>

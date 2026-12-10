@@ -321,7 +321,7 @@ test('textbooks and references are labeled as learning resources in both edition
   }
 });
 
-test('both home renderings and the published fallback visibly expose textbooks and references while retaining three entrances', () => {
+test('both home renderings and the published fallback visibly expose textbooks and references while retaining four entrances', () => {
   const messages = json('numerical-methods-atlas/locales/messages.json'), coverage = json('numerical-methods-atlas/coverage.json');
   const rendered = JSON.parse(execFileSync(process.execPath, ['scripts/render-atlas-landing.mjs'], {cwd:fileURLToPath(root),encoding:'utf8'}));
   const fallback = read('numerical-methods-atlas/index.html').match(/<!-- atlas-intro-fallback -->([\s\S]*?)<!-- \/atlas-intro-fallback -->/)?.[1];
@@ -331,12 +331,12 @@ test('both home renderings and the published fallback visibly expose textbooks a
     const dynamic = homeOverviewPage(coverage,'foundations');
     for (const [mode,html] of [['client',dynamic],['static',rendered[lang]]]) {
       resourceLinksAreVisible(html,lang,lang+' '+mode+' home');
-      assert.deepEqual([...html.matchAll(/\bdata-home-entry="([^"]+)"/g)].map(match => match[1]), ['goals','try','read']);
+      assert.deepEqual([...html.matchAll(/\bdata-home-entry="([^"]+)"/g)].map(match => match[1]), ['goals','try','read','agent']);
       const resources = html.match(/<aside\b[^>]*class="[^"]*\bhome-reference-links\b[^"]*"[^>]*>([\s\S]*?)<\/aside>/)?.[1];
       assert.ok(resources, 'resources have a named home section');
       assert.match(text(resources),lang === 'ja' ? /教科書・参考文献を探す/ : /Find textbooks and references/);
       resourceLinksAreVisible(resources,lang,lang+' '+mode+' named resource section');
-      assert.ok(html.indexOf('home-reference-links') > html.indexOf('home-entrypoints'),'the search and three entrances retain their priority');
+      assert.ok(html.indexOf('home-reference-links') > html.indexOf('home-entrypoints'),'the search and four entrances retain their priority');
     }
     assert.equal((dynamic.match(/<form\b[^>]*\brole="search"/g)||[]).length,1);
     resourceLinksAreVisible(fallback,lang,lang+' published home fallback');

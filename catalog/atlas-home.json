@@ -7,7 +7,7 @@
       "introduction": {
         "why": "式・適用条件・図・参照解・誤差や残差を読み、数値コードの結果を何に基づいて、どこまで確かめたかをたどれます。",
         "connections": "実行例のある問題では、版を固定したソースコード・入力・実行手順・参照値・許容誤差・判定基準を公開し、人とAIが同じ条件で結果を照合できます。",
-        "ways": "次の3つの入口から利用できます。",
+        "ways": "次の4つの入口から利用できます。",
         "ai": "日本語・英語の本文とJSON/Markdownから、問題の条件・出典・検証記録と限界を参照できます。教育用の実行例、解説のみ、整備予定を区別し、確認済みの範囲を各項目で示します。",
         "feedback": "このアトラスは整備の途中です。研究者、技術者、教育に携わる方、AIを使って科学技術ソフトウェアを開発する方など、皆さんからのご意見をお待ちしています。",
         "details_title": "根拠の読み方・人とAIでの利用"
@@ -30,6 +30,12 @@
           "title": "体系的に読む",
           "description": "おすすめの学習順から読み、全章目次へ進めます。",
           "href": "/numerical-methods-atlas/explore/?lang=ja"
+        },
+        {
+          "id": "agent",
+          "title": "AIエージェントで使う",
+          "description": "AI向けの案内と索引から、必要な資料・コード・検証条件を選びます。",
+          "href": "/numerical-methods-atlas/agent/?lang=ja"
         }
       ],
       "agent_kit": {
@@ -128,7 +134,7 @@
       "introduction": {
         "why": "Read equations, assumptions, figures, reference solutions, errors and residuals to see the basis and scope of the checks on numerical code.",
         "connections": "Problems with runnable examples provide versioned source code and inputs, execution steps, reference values, tolerances and acceptance criteria so people and AI agents can compare results under the same conditions.",
-        "ways": "You can explore it in three ways:",
+        "ways": "You can explore it in four ways:",
         "ai": "Japanese and English text, JSON and Markdown provide problem conditions, sources, verification records and limitations. Educational examples, reading-only material and planned coverage remain distinct, with the scope of each check stated.",
         "feedback": "It’s a work in progress. I’d welcome feedback from researchers, engineers, educators, and anyone using AI to develop scientific software.",
         "details_title": "Reading the evidence and using it with AI"
@@ -151,6 +157,12 @@
           "title": "Read systematically",
           "description": "Follow a learning path or open the complete chapter index.",
           "href": "/numerical-methods-atlas/explore/?lang=en"
+        },
+        {
+          "id": "agent",
+          "title": "Use with an AI agent",
+          "description": "Start with the agent guide and load the resources, code and verification conditions needed for the task.",
+          "href": "/numerical-methods-atlas/agent/?lang=en"
         }
       ],
       "agent_kit": {

@@ -232,14 +232,14 @@ test('historical cards retain SPA views while reviewed supplements open their ow
   }
 });
 
-test('static and client home add three secondary browse links below the books while keeping the three main entrances',()=>{
+test('static and client home add three secondary browse links below the books while keeping the four main entrances',()=>{
   const coverage=json('numerical-methods-atlas/coverage.json');
   const staticPages=JSON.parse(execFileSync(process.execPath,['scripts/render-atlas-landing.mjs'],{cwd:fileURLToPath(root),encoding:'utf8'}));
   const expected=['solutions','gallery','equations'];
   for(const language of ['ja','en']){
     configureLocale(messages,language);
     for(const html of [homeOverviewPage(coverage,'foundations'),staticPages[language]]){
-      assert.deepEqual([...html.matchAll(/data-home-entry="([^"]+)"/g)].map(match=>match[1]),['goals','try','read']);
+      assert.deepEqual([...html.matchAll(/data-home-entry="([^"]+)"/g)].map(match=>match[1]),['goals','try','read','agent']);
       const links=[...html.matchAll(/<a\b[^>]*data-home-browse="([^"]+)"[^>]*>/g)];
       assert.deepEqual(links.map(link=>link[1]),expected);
       assert.ok(html.indexOf('home-browse-card')>html.indexOf('home-reference-links'));

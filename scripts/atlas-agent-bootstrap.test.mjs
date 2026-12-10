@@ -65,15 +65,17 @@ test('the human entry, atlas guide and Skill index expose the same bootstrap', (
   for (const url of [skill.page, skill.skill, skill.manifest, skill.archive]) assert.ok(existsSync(new URL(localPath(url), root)), url);
 });
 
-test('the atlas home promotes the agent entry without replacing the three human paths', async () => {
+test('the atlas home exposes four equal entry paths including the agent route', async () => {
   const copy = json('catalog/atlas-home.json').landing;
   for (const lang of ['ja','en']) {
-    assert.equal(copy[lang].entries.length, 3);
+    assert.equal(copy[lang].entries.length, 4);
+    assert.deepEqual(copy[lang].entries.map(entry => entry.id), ['goals','try','read','agent']);
+    assert.equal(copy[lang].entries.at(-1).href, `/numerical-methods-atlas/agent/?lang=${lang}`);
     assert.equal(copy[lang].agent_kit.href, `/numerical-methods-atlas/agent/?lang=${lang}`);
   }
   const source = read('numerical-methods-atlas/home-overview.js');
-  assert.ok(source.includes('home-agent-entry'));
-  assert.ok(source.indexOf('home-agent-entry') < source.indexOf('home-entrypoints'));
+  assert.ok(source.includes("'4つの入口':'Four ways to begin'"));
+  assert.ok(!source.includes('home-agent-entry'));
 });
 
 function manifestURL() {

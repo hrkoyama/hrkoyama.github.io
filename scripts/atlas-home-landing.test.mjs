@@ -27,18 +27,18 @@ function actualDestination(href) {
   return url;
 }
 
-test('the bilingual landing offers exactly one local search and the three requested entrances', () => {
-  const expectedPaths = ['/numerical-methods-atlas/start/', '/numerical-methods-atlas/code-and-data/examples/', '/numerical-methods-atlas/explore/'];
-  assert.deepEqual(copy.ja.entries.map(entry => entry.title), ['目的から探す','まず計算を試す','体系的に読む']);
+test('the bilingual landing offers exactly one local search and the four requested entrances', () => {
+  const expectedPaths = ['/numerical-methods-atlas/start/', '/numerical-methods-atlas/code-and-data/examples/', '/numerical-methods-atlas/explore/', '/numerical-methods-atlas/agent/'];
+  assert.deepEqual(copy.ja.entries.map(entry => entry.title), ['目的から探す','まず計算を試す','体系的に読む','AIエージェントで使う']);
   for (const lang of ['ja','en']) {
     configureLocale(messages, lang);
     const html = homeOverviewPage(coverage, 'quantum');
     const choices = entries(html);
-    assert.deepEqual(choices.map(entry => entry['data-home-entry']), ['goals','try','read']);
+    assert.deepEqual(choices.map(entry => entry['data-home-entry']), ['goals','try','read','agent']);
     assert.equal((html.match(/<h1\b/g)||[]).length, 1);
     assert.equal((html.match(/<form\b[^>]*\brole="search"/g)||[]).length, 1);
     assert.equal((html.match(/\bid="home-search-input"/g)||[]).length, 1);
-    assert.ok(html.indexOf('home-search-form') < html.indexOf('home-entrypoints'), 'search precedes the three paths');
+    assert.ok(html.indexOf('home-search-form') < html.indexOf('home-entrypoints'), 'search precedes the four paths');
     const order = ['landing-heading','landing-beginner','home-search-form','home-entrypoints','home-collection-grid','landing-about'].map(value=>html.indexOf(value));
     assert.ok(order.every((value,index)=>value>=0&&(index===0||value>order[index-1])), 'beginner, search, choices and inventories precede the long introduction');
     const about = html.match(/<details\b[^>]*class="page-width landing-about"[^>]*>[\s\S]*?<\/details>/)?.[0];
@@ -60,7 +60,7 @@ test('the bilingual landing offers exactly one local search and the three reques
     assert.ok(continuity[0].includes(copy[lang].continuity.label));
     const continuityURL = actualDestination(attributes(continuity[0]).href);
     assert.equal(continuityURL.pathname,'/rights/');assert.equal(continuityURL.searchParams.get('lang'),lang);assert.equal(continuityURL.hash,'#site-continuity');
-    assert.ok(html.indexOf(continuity[0])>html.indexOf('landing-feedback'),'the new link does not compete with the three primary entrances');
+    assert.ok(html.indexOf(continuity[0])>html.indexOf('landing-feedback'),'the new link does not compete with the four primary entrances');
     assert.ok(!/<input\b[^>]*\bname="(?:q|query|search)"/.test(html), 'keywords are not submitted to a server');
     assert.ok(!/home-goal-choice|data-home-area=|data-static-area=|data-goal-controls|atlas-metrics|atlas-crossover-teaser|atlas-way-grid|data-featured-example=/.test(html), 'detailed inventories do not compete on the landing');
     for (const [index, choice] of choices.entries()) {
@@ -88,12 +88,12 @@ test('static and client landings keep the same entrances without requiring JavaS
   const homepage = read('numerical-methods-atlas/index.html');
   const fallback = homepage.match(/<!-- atlas-intro-fallback -->([\s\S]*?)<!-- \/atlas-intro-fallback -->/)?.[1];
   assert.ok(fallback, 'one server-readable landing fallback');
-  assert.equal(entries(fallback).length, 6, 'three choices in each language');
+  assert.equal(entries(fallback).length, 8, 'four choices in each language');
   assert.ok(!homepage.includes('atlas-purpose-fallback'), 'the old full directory is not hidden in the homepage');
   assert.ok(!/data-static-area=|data-goal-controls|atlas-metrics|atlas-crossover-teaser/.test(fallback));
   for (const lang of ['ja','en']) {
     const html = rendered[lang], choices = entries(html);
-    assert.equal(choices.length, 3);
+    assert.equal(choices.length, 4);
     const published = entries(fallback).filter(choice => new URL(choice.href, origin).searchParams.get('lang') === lang);
     assert.deepEqual(published.map(choice => [choice['data-home-entry'],choice.href]), choices.map(choice => [choice['data-home-entry'],choice.href]), lang+' static choices match the shared renderer');
     assert.ok(html.includes(`id="home-overview-${lang}"`));
