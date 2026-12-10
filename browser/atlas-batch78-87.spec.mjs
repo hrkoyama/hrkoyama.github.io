@@ -82,7 +82,7 @@ test('three new groups render their own figures, code and reference routes',asyn
  await expect(home.locator('[data-home-purpose="why"]')).not.toBeVisible();
  await expect(home.locator('[data-home-purpose="connections"]')).toBeVisible();
  await expect(home.locator('.landing-ways')).toHaveText(intro.ways);
- await expect(home.locator('.home-entrypoints [data-home-entry]')).toHaveCount(3);
+ await expect(home.locator('.home-entrypoints [data-home-entry]')).toHaveCount(4);
  await expect(home.locator('.landing-feedback p')).toBeVisible();await expect(home.locator('.landing-feedback p')).toHaveText(intro.feedback);
  expect(await home.evaluate(root=>{
   const nodes=['.landing-description','.landing-beginner','.home-search','.landing-ways','.home-entrypoints','.home-collection','.landing-about','.landing-feedback','a[href^="mailto:"]'].map(selector=>root.querySelector(selector));

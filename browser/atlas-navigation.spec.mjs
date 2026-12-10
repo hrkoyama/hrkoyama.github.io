@@ -19,7 +19,9 @@ test('choose learning order, full chapter index and the matching Bratu and Noh c
 
  await page.goto(`/numerical-methods-atlas/?lang=${lang}`);
  await expect(page.locator('#home-search-input')).toBeVisible();
- await expect(page.locator('[data-home-entry]')).toHaveCount(3);
+ const homeEntries=page.locator('[data-home-entry]');
+ await expect(homeEntries).toHaveCount(4);
+ await expect(page.locator('[data-home-entry="agent"]')).toHaveAttribute('href',`/numerical-methods-atlas/agent/?lang=${lang}`);
  await expect(page.locator('[data-home-beginner="web"]')).toBeVisible();
  await expect(page.locator('[data-home-beginner="pdf"]')).toBeVisible();
  await page.locator('[data-home-entry="read"]').click();
