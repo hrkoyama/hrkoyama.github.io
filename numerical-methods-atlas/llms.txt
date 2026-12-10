@@ -1,0 +1,31 @@
+# NaN — Numerical Methods Atlas: AI entry guide
+
+Canonical agent manifest: https://hrkoyama.github.io/numerical-methods-atlas/agent/manifest.json
+Small copyable bootstrap: https://hrkoyama.github.io/numerical-methods-atlas/agent/bootstrap.txt
+Human guide: https://hrkoyama.github.io/numerical-methods-atlas/agent/
+Agent Skill index: https://hrkoyama.github.io/numerical-methods-atlas/skills/index.json
+
+Use this atlas as scoped evidence, not as a claim that every listed method is implemented or validated. Start from the agent manifest, choose one task profile, then retrieve only task-relevant records by stable ID. Preserve the distinction between planned, reading-only, educational-example and verified execution states.
+
+## Core machine-readable indexes
+
+- Methods: https://hrkoyama.github.io/numerical-methods-atlas/methods/index.json
+- Reviewed methods: https://hrkoyama.github.io/numerical-methods-atlas/methods/reviewed.json
+- Method-to-evidence navigation: https://hrkoyama.github.io/numerical-methods-atlas/methods/navigation.json
+- Test problems: https://hrkoyama.github.io/numerical-methods-atlas/test-cases/index.json
+- Equations and models: https://hrkoyama.github.io/numerical-methods-atlas/equations/index.json
+- Exact and reference solutions: https://hrkoyama.github.io/numerical-methods-atlas/solutions/index.json
+- Execution examples: https://hrkoyama.github.io/numerical-methods-atlas/code-and-data/examples.json
+- Reading-resource connections: https://hrkoyama.github.io/numerical-methods-atlas/reading-resources.json
+
+## Skill and executable kit
+
+- nan-numerics Skill: https://hrkoyama.github.io/numerical-methods-atlas/skills/0.1.0/nan-numerics/SKILL.md
+- Skill release manifest: https://hrkoyama.github.io/numerical-methods-atlas/skills/0.1.0/manifest.json
+- 2D Euler RKDG agent kit: https://hrkoyama.github.io/numerical-methods-atlas/agent-kits/rkdg2d/manifest.json
+
+## Required reporting discipline
+
+For executable work, report the selected record, source URLs, release and hashes, assumptions, inputs, commands actually run, measured checks, failures, and remaining unverified scope. Never present a saved result as a fresh run. A successful reproduction does not validate a changed problem automatically.
+
+Quantum-chemistry coverage currently includes explanations plus hydrogenic, spherical-helium HF / exchange-only LDA, scoped H2 RHF and fixed-helium periodic-cell examples. It does not establish general molecular DFT or arbitrary periodic-material capability.

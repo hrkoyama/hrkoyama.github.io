@@ -1,0 +1,24 @@
+{
+  "schema_version": 1,
+  "id": "implement-and-verify",
+  "goal": "Adapt a versioned numerical implementation and verify the changed problem without weakening its evidence.",
+  "read": [
+    "https://hrkoyama.github.io/numerical-methods-atlas/code-and-data/examples.json",
+    "https://hrkoyama.github.io/numerical-methods-atlas/skills/0.1.0/nan-numerics/SKILL.md"
+  ],
+  "procedure": [
+    "Choose an execution record whose equation and boundary conventions match the task.",
+    "Pin the archive, manifest and SHA-256; work in a fresh directory and keep the supplied evaluator unchanged.",
+    "Run the smallest original check before editing and record the environment and result.",
+    "Make the smallest task-scoped change and add checks for the changed problem.",
+    "Rerun relevant original acceptance checks and the new checks; preserve failures and incomplete runs."
+  ],
+  "output_contract": [
+    "source and release hashes",
+    "files changed and scientific rationale",
+    "commands actually run",
+    "measured checks with pass/fail",
+    "difference between original and changed-problem validation",
+    "remaining unverified regimes"
+  ]
+}

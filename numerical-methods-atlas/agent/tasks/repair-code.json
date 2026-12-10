@@ -1,0 +1,25 @@
+{
+  "schema_version": 1,
+  "id": "repair-code",
+  "goal": "Repair a numerical implementation against unchanged tests and explicit scientific invariants.",
+  "preferred_kit": "https://hrkoyama.github.io/numerical-methods-atlas/agent-kits/rkdg2d/manifest.json",
+  "procedure": [
+    "Reproduce the failure and preserve the failing output before editing.",
+    "Separate implementation defects from baseline limitations, portability differences and invalid inputs.",
+    "Keep evaluator, reference data, tolerances and fixed inputs outside the editable candidate area.",
+    "Make one evidence-based change at a time and retain each candidate hash.",
+    "Run focused diagnostics, then the complete applicable fixed suite for the final candidate."
+  ],
+  "output_contract": [
+    "failure reproduction",
+    "root cause and repair rationale",
+    "candidate hashes and changes",
+    "focused and full-suite results",
+    "known failures and tests not run"
+  ],
+  "prohibitions": [
+    "Do not change a threshold to make a result pass.",
+    "Do not hard-code expected outputs or bypass cases by name.",
+    "Do not claim a saved-array comparison as a new PDE run."
+  ]
+}

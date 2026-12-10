@@ -1,0 +1,29 @@
+{
+  "schema_version": 1,
+  "id": "quantum-chemistry",
+  "goal": "Route quantum-chemistry and DFT questions to the current explanations and the small executable atomic examples without overstating coverage.",
+  "read": [
+    "https://hrkoyama.github.io/numerical-methods-atlas/en/read/quantum-chemistry/",
+    "https://hrkoyama.github.io/numerical-methods-atlas/en/read/quantum-atoms/",
+    "https://hrkoyama.github.io/numerical-methods-atlas/code-and-data/examples.json"
+  ],
+  "execution_ids": ["hydrogenic-atoms", "helium-ground-state", "h2-rhf", "periodic-he-dft", "periodic-he-forces"],
+  "procedure": [
+    "Classify the request as analytic one-electron, atomic HF/LDA, molecular, periodic or first-principles MD.",
+    "Use the small atomic execution records only for the regimes explicitly stated in their assumptions and boundaries.",
+    "For molecular or periodic work, distinguish explanatory material and fixed demonstrations from general validated implementation coverage.",
+    "Define energy, density, force, SCF and basis/grid convergence checks appropriate to the changed task."
+  ],
+  "current_limits": [
+    "The compact examples cover hydrogenic states, spherical helium 1s-squared HF / exchange-only LDA, scoped H2 RHF, and fixed helium periodic-cell calculations.",
+    "These examples do not establish a general molecular DFT package or arbitrary periodic-material workflow.",
+    "A changed functional, pseudopotential, basis, boundary or material requires its own references and verification."
+  ],
+  "output_contract": [
+    "regime classification",
+    "applicable atlas evidence",
+    "implementation or literature gap",
+    "proposed convergence and reference checks",
+    "sources and explicit limits"
+  ]
+}

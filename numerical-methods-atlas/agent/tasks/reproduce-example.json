@@ -1,0 +1,23 @@
+{
+  "schema_version": 1,
+  "id": "reproduce-example",
+  "goal": "Repeat one fixed-input example and compare fresh outputs with its published acceptance rules.",
+  "read": [
+    "https://hrkoyama.github.io/numerical-methods-atlas/code-and-data/examples/index.json",
+    "https://hrkoyama.github.io/numerical-methods-atlas/code-and-data/examples.json"
+  ],
+  "procedure": [
+    "Select one example by stable ID and read its assumptions, input, release, commands, outputs, checks and expected failures.",
+    "Verify the archive and input hashes before execution.",
+    "Use a new output directory and record environment, command, exit status and elapsed time.",
+    "Evaluate fresh outputs with the published comparisons and tolerances.",
+    "Keep saved-result inspection separate from fresh execution."
+  ],
+  "output_contract": [
+    "example ID and release",
+    "hash verification",
+    "fresh command and environment",
+    "measured values versus thresholds",
+    "failures, skips and scope limits"
+  ]
+}

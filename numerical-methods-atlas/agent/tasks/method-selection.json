@@ -1,0 +1,23 @@
+{
+  "schema_version": 1,
+  "id": "method-selection",
+  "goal": "Select a numerical method whose assumptions and evidence match the user's problem.",
+  "read": [
+    "https://hrkoyama.github.io/numerical-methods-atlas/methods/index.json",
+    "https://hrkoyama.github.io/numerical-methods-atlas/methods/reviewed.json",
+    "https://hrkoyama.github.io/numerical-methods-atlas/methods/navigation.json"
+  ],
+  "procedure": [
+    "Extract the equation, observable, units, geometry, boundaries, initial conditions, parameter regime and accuracy goal.",
+    "Filter method records by stable ID and status; retrieve full records only for a short candidate list.",
+    "Compare adopted variants, use and avoid conditions, limitations, linked test problems and actual execution evidence.",
+    "If no reviewed record covers the regime, state the gap and consult appropriate primary sources."
+  ],
+  "output_contract": [
+    "selected method and alternatives",
+    "problem-to-method fit",
+    "required assumptions and missing information",
+    "source URLs and evidence status",
+    "verification plan and limitations"
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "schema_version": 1,
+  "version": "0.1.0",
+  "capabilities": [
+    {
+      "id": "ask",
+      "label": {"ja": "調べる", "en": "Ask"},
+      "can": "Select relevant methods, equations, problems, sources and limitations from machine-readable records.",
+      "start_with": ["method_selection"],
+      "evidence_level": "source-linked catalog and reviewed subsets"
+    },
+    {
+      "id": "build",
+      "label": {"ja": "実装する", "en": "Build"},
+      "can": "Start from a versioned public implementation or agent kit and adapt code in a separate workspace.",
+      "start_with": ["implement_and_verify", "quantum_chemistry"],
+      "evidence_level": "varies by selected release; inspect its manifest"
+    },
+    {
+      "id": "verify",
+      "label": {"ja": "検証する", "en": "Verify"},
+      "can": "Run fixed inputs and compare measured quantities with published acceptance rules, while preserving failures.",
+      "start_with": ["reproduce_example", "repair_code"],
+      "evidence_level": "fresh execution only when commands are actually run"
+    }
+  ],
+  "task_profile_base": "https://hrkoyama.github.io/numerical-methods-atlas/agent/tasks/"
+}

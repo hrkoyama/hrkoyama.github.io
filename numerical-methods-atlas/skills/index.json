@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "updated": "2026-12-10",
+  "skills": [
+    {
+      "id": "nan-numerics",
+      "name": "nan-numerics",
+      "version": "0.1.0",
+      "description": "Choose and adapt numerical algorithms with source-linked equations, runnable examples and explicit verification scope.",
+      "page": "https://hrkoyama.github.io/numerical-methods-atlas/skills/",
+      "skill": "https://hrkoyama.github.io/numerical-methods-atlas/skills/0.1.0/nan-numerics/SKILL.md",
+      "manifest": "https://hrkoyama.github.io/numerical-methods-atlas/skills/0.1.0/manifest.json",
+      "archive": "https://hrkoyama.github.io/numerical-methods-atlas/skills/0.1.0/nan-numerics-0.1.0.zip",
+      "archive_sha256": "0be858df2e290a9df5c5b4fb49dc2a7e269db89f3587829eb15053deb8834139",
+      "checked_scope": "One independent read-only Bratu resource-selection and verification-planning trial; modified-code execution and new science remain unverified."
+    }
+  ]
+}
