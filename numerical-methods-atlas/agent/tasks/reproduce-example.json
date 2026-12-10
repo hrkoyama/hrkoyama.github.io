@@ -4,17 +4,21 @@
   "goal": "Repeat one fixed-input example and compare fresh outputs with its published acceptance rules.",
   "read": [
     "https://hrkoyama.github.io/numerical-methods-atlas/code-and-data/examples/index.json",
-    "https://hrkoyama.github.io/numerical-methods-atlas/code-and-data/examples.json"
+    "https://hrkoyama.github.io/numerical-methods-atlas/code-and-data/examples.json",
+    "https://hrkoyama.github.io/numerical-methods-atlas/validation/index.json",
+    "https://hrkoyama.github.io/numerical-methods-atlas/validation/releases.json"
   ],
   "procedure": [
-    "Select one example by stable ID and read its assumptions, input, release, commands, outputs, checks and expected failures.",
+    "Search the curated common registry first, then the supplemental validation cases when no common example matches the equation, dimensions, boundaries and intended diagnostic.",
+    "Select one case by stable ID and record whether it came from the common or supplemental registry; do not add the two registry counts or treat a nearby case as the same problem.",
+    "Read the case assumptions, algorithm, validation, limits, group and edition; for a supplemental case, resolve its group in releases.json before retrieving the immutable archive and verification record.",
     "Verify the archive and input hashes before execution.",
     "Use a new output directory and record environment, command, exit status and elapsed time.",
     "Evaluate fresh outputs with the published comparisons and tolerances.",
     "Keep saved-result inspection separate from fresh execution."
   ],
   "output_contract": [
-    "example ID and release",
+    "example ID, registry kind, group and release",
     "hash verification",
     "fresh command and environment",
     "measured values versus thresholds",

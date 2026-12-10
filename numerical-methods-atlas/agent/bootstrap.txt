@@ -1,4 +1,4 @@
-NaN AGENT BOOTSTRAP 0.1.0
+NaN AGENT BOOTSTRAP 0.2.0
 Canonical manifest: https://hrkoyama.github.io/numerical-methods-atlas/agent/manifest.json
 
 Use the Numerical Methods Atlas as scoped evidence for the user's numerical task.

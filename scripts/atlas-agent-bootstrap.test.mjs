@@ -19,7 +19,7 @@ function localPath(url) {
 test('the agent manifest routes to existing scoped resources', () => {
   const manifest = json('numerical-methods-atlas/agent/manifest.json');
   assert.equal(manifest.schema_version, 1);
-  assert.equal(manifest.version, '0.1.0');
+  assert.equal(manifest.version, '0.2.0');
   for (const group of ['start','registries','task_profiles','executable_kits']) {
     for (const url of Object.values(manifest[group])) {
       const path = localPath(url);
@@ -28,7 +28,23 @@ test('the agent manifest routes to existing scoped resources', () => {
     }
   }
   assert.ok(manifest.operating_rules.some(rule => rule.includes('do not place every registry')));
+  assert.ok(manifest.operating_rules.some(rule => rule.includes('common examples') && rule.includes('supplemental')));
   assert.ok(manifest.limitations.some(limit => limit.includes('not a hosted model')));
+});
+
+test('the agent can discover more than fifty verified cases without conflating registries', () => {
+  const manifest = json('numerical-methods-atlas/agent/manifest.json');
+  const common = json(localPath(manifest.registries.execution_examples));
+  const supplemental = json(localPath(manifest.registries.supplemental_validation_cases));
+  const releases = json(localPath(manifest.registries.supplemental_validation_releases));
+  assert.equal(common.examples.length, 22);
+  assert.equal(supplemental.cases.length, supplemental.case_count);
+  assert.equal(supplemental.groups.length, releases.releases.length);
+  assert.equal(supplemental.cases.length, releases.case_count);
+  assert.ok(supplemental.cases.length >= 50);
+  assert.equal(new Set(supplemental.cases.map(row => row.id)).size, supplemental.cases.length);
+  assert.deepEqual(new Set(supplemental.groups.map(row => row.id)), new Set(releases.releases.map(row => row.group)));
+  assert.ok(supplemental.cases.every(row => row.group && row.edition && row.validation && row.limits));
 });
 
 test('task profiles have distinct goals, procedures and reporting contracts', () => {
@@ -56,9 +72,12 @@ test('the human entry, atlas guide and Skill index expose the same bootstrap', (
   assert.ok(page.includes('data-copy-bootstrap'));
   assert.ok(page.includes('AIエージェントでNaNを使う'));
   assert.ok(page.includes('Use NaN with an AI agent'));
+  assert.ok(page.includes('補助検証159ケース'));
+  assert.ok(page.includes('159 supplemental validation cases'));
   assert.equal((page.match(/class="site-chrome site-top"/g) || []).length, 1);
   assert.equal((page.match(/class="site-chrome site-bottom"/g) || []).length, 1);
   assert.equal((page.match(/data-site-search-input/g) || []).length, 1);
+  assert.ok(bootstrap.startsWith('NaN AGENT BOOTSTRAP 0.2.0'));
   assert.ok(bootstrap.includes('choose exactly one task profile'));
   assert.ok(atlasGuide.includes(manifestURL()));
   assert.ok(siteGuide.includes(manifestURL()));
