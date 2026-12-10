@@ -83,6 +83,24 @@ class ScienceSelectionTests(unittest.TestCase):
             self.snapshot.rows=[change(p)for p in paths]+[change(path)]
             self.assertEqual(self.choose()['mode'],'full',path)
 
+    def test_agent_routing_documents_keep_numerical_changes_in_full_scope(self):
+        paths=['numerical-methods-atlas/agent/bootstrap.txt',
+               'numerical-methods-atlas/agent/manifest.json',
+               'numerical-methods-atlas/agent/tasks/reproduce-example.json',
+               'scripts/atlas-agent-bootstrap.test.mjs']
+        self.snapshot.rows=[change(path) for path in paths]
+        self.assertEqual(self.choose()['mode'],'not-required')
+        for path in ['code/case/solver.py','code/case/inputs.json',
+                     'numerical-methods-atlas/agent/solver.py',
+                     'numerical-methods-atlas/agent/tasks/unreviewed.json']:
+            self.snapshot.rows=[change(p) for p in paths]+[change(path)]
+            self.assertEqual(self.choose()['mode'],'full',path)
+        for path in paths[1:3]:
+            self.snapshot.rows=[change(path)]
+            self.snapshot.blobs[(BASE,path)]=b'{}'
+            self.snapshot.blobs[(TARGET,path)]=b'{"html":"<script>changed()</script>"}'
+            self.assertEqual(self.choose()['mode'],'full',path)
+
     def test_prepare_keeps_its_existing_executable_mode_only(self):
         self.snapshot.rows=[change('scripts/prepare-indexes.py',old_mode='100755',new_mode='100755')]
         self.assertEqual(self.choose()['mode'],'not-required')

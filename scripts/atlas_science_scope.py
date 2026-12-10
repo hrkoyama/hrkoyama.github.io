@@ -42,6 +42,7 @@ DOC_CATALOGS = frozenset("catalog/" + name for name in (
 # imported by the public-only numerical job. Numerical tests inside code/ and
 # the public verifier/template/registry/packagers are deliberately not exempt.
 SITE_TOOLS = frozenset("scripts/" + name for name in (
+    "atlas-agent-bootstrap.test.mjs",
     "build-atlas-reading-index.py", "atlas-equation-guide.test.mjs",
     "atlas_method_explanations.py", "atlas-method-explanations.test.mjs",
     "test_atlas_method_explanations.py",
@@ -319,6 +320,12 @@ def pipeline_commands(raw):
     except (KeyError,TypeError,ValueError,AttributeError):return None
 
 
+AGENT_ROUTING_JSON = frozenset({
+    "numerical-methods-atlas/agent/manifest.json",
+    "numerical-methods-atlas/agent/tasks/reproduce-example.json",
+})
+
+
 def documentation_kind(path):
     if path in GENRE_SEARCH_TOOLS:
         return 'site-tool'
@@ -336,6 +343,12 @@ def documentation_kind(path):
         return "workflow-selector"
     if path in SITE_TOOLS or path in SITE_PERFORMANCE:
         return "site-tool"
+    # Static routing metadata is not imported by any numerical runner.
+    # Keep the same active-content checks as other document catalogs.
+    if path in AGENT_ROUTING_JSON:
+        return "catalog"
+    if path == "numerical-methods-atlas/agent/bootstrap.txt":
+        return "document"
     if path in DOC_CATALOGS:
         return "catalog"
     if path in DOC_PAGES:
