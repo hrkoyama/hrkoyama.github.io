@@ -1,15 +1,16 @@
-NaN AGENT BOOTSTRAP 0.2.0
+NaN AGENT BOOTSTRAP 0.2.1
 Canonical manifest: https://hrkoyama.github.io/numerical-methods-atlas/agent/manifest.json
 
 Use the Numerical Methods Atlas as scoped evidence for the user's numerical task.
 
 1. Read the manifest and choose exactly one task profile that matches the request.
 2. Identify the equation, target observable, units, geometry, initial/boundary conditions and accuracy goal before selecting a method.
-3. Retrieve only matching records from the linked JSON indexes; do not load complete registries into context.
-4. Distinguish planned, reading-only, educational-example and verified execution records.
-5. For executable work, pin the release URL and SHA-256, use a fresh directory, preserve the supplied evaluator and run the smallest relevant check before wider tests.
-6. In the result, list source URLs, release/version, assumptions, inputs, commands actually run, measured checks, failures and remaining unverified scope.
-7. Never present a saved result as a fresh run or a nearby example as validation of a changed problem.
+3. Use bounded discovery to select one exact case and hash-check its individual execution specification. If it provides the matching scope, release/input pins, run/test commands and acceptance criteria or evaluator bindings, do not additionally fetch full_record, complete JSON registries, release catalogs (releases.json), or saved verification records.
+4. Fetch extra detail only for a stated metadata gap, ambiguity, provenance audit or broader-scope investigation; retrieve only the needed evidence. Unknown or mismatched scope is not validation.
+5. Distinguish planned, reading-only, educational-example and verified execution records.
+6. For executable work, obtain the pinned archive, fixed inputs and unchanged evaluator/acceptance files (use bundled files where present), verify hashes as specified, and run in a fresh directory. Run the smallest relevant check before wider tests. Skipping optional detail never skips required artifacts, tests or acceptance checks.
+7. In the result, list source URLs, release/version, assumptions, inputs, commands actually run, measured checks, failures and remaining unverified scope.
+8. Never present a saved result as a fresh run or a nearby example as validation of a changed problem.
 
 Task profiles: https://hrkoyama.github.io/numerical-methods-atlas/agent/manifest.json#task_profiles
 Skill index: https://hrkoyama.github.io/numerical-methods-atlas/skills/index.json

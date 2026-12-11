@@ -11,8 +11,9 @@
     "Fetch only the selected contract, check its SHA-256 from cases.json, then verify its immutable archive and input hashes. A supplemental run command executes the whole named release; do not invent a case-only flag.",
     "Search common examples first, then supplemental cases, and read the selected contract to match the equation, spatial dimension, boundaries and diagnostic. Null facets are unknown; a nearby case is not validation of the requested problem.",
     "Select one case by stable ID and record whether it came from the common or supplemental registry; do not add the two registry counts or treat a nearby case as the same problem.",
-    "Read the case assumptions, algorithm, validation, limits, group and edition; for a supplemental case, resolve its group in releases.json before retrieving the immutable archive and verification record.",
-    "Verify the archive and input hashes before execution.",
+    "Read assumptions, algorithm, acceptance, limits, group and edition from the selected individual execution specification. When its scope, pinned archive/input, commands and acceptance/evaluator bindings are sufficient, use them directly; do not additionally fetch full_record, releases.json or saved verification records.",
+    "Retrieve additional detail only for a stated metadata gap, ambiguity, provenance audit or broader-scope investigation. Fetch only the needed evidence; an unknown or mismatched scope remains unverified.",
+    "Obtain the required archive, fixed inputs and unchanged evaluator/acceptance files, using the hash-verified archive members where bundled. Verify their required hashes before execution; optional-detail savings never replace these checks.",
     "Use a new output directory and record environment, command, exit status and elapsed time.",
     "Evaluate fresh outputs with the published comparisons and tolerances.",
     "Keep saved-result inspection separate from fresh execution."
@@ -36,5 +37,6 @@
     "network_denial": "Report unavailable access honestly; do not invent source contents or a successful run.",
     "hash_verification": "For a Markdown contract, extract the fenced JSON payload with its trailing newline and compare its SHA-256 with contract_sha256. Index Markdown hashes are in discovery/index.json.",
     "index_markdown": "https://hrkoyama.github.io/numerical-methods-atlas/agent/discovery/index.md"
-  }
+  },
+  "optional_full_resources_policy": "Do not prefetch these resources when the selected individual execution specification is sufficient. Use them only for the stated gaps, ambiguity, audit or broader-scope investigation."
 }

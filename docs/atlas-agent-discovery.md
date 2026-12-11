@@ -2,10 +2,21 @@
 
 Start at `/numerical-methods-atlas/agent/discovery/index.json`. Its raw byte and
 SHA-256 descriptors bind two selection indexes. Select an exact identity, fetch
-its pinned execution contract, then retrieve the immutable release and complete
-evidence. The legacy registries and individual JSON URLs remain available.
-Manifest 0.3.0 supports the unchanged bootstrap 0.2.0: it resolves the current
-manifest before selecting a task.
+its pinned execution specification, then retrieve the required immutable code,
+fixed inputs and frozen acceptance evidence. The legacy registries and individual
+JSON URLs remain available. Manifest 0.3.1 supports bootstrap 0.2.0 and 0.2.1:
+both resolve the current manifest before selecting a task. Immutable older Skill
+archives remain supported.
+
+If the selected specification already provides the matching scope, release/input
+pins, run/test commands and acceptance criteria or evaluator bindings, do not
+also fetch `full_record`, complete JSON registries, release catalogs such as
+`releases.json`, or saved verification records. Additional detail is for a stated
+metadata gap, ambiguity, provenance audit or broader-scope investigation; retrieve
+only the needed evidence. This does not broaden an unknown or mismatched scope.
+Always obtain and hash-check the required archive, fixed inputs and unchanged
+evaluator/acceptance files, using bundled files where present. Skipping optional
+detail never substitutes for executing the supplied checks.
 
 Common examples and supplemental cases keep separate `kind` values, including
 when their IDs overlap. Their counts are not additive physical-problem counts.
@@ -52,5 +63,6 @@ or network refuses the URL.
 The eight-task paired protocol at
 `/numerical-methods-atlas/agent/discovery-evaluation.json` controls model,
 tools, environment and budgets and measures selection, transfer, fresh
-execution and scope errors. It is a protocol, **not a completed model A/B
-experiment**. No model-success improvement is claimed before measurement.
+execution and scope errors. The public file describes the protocol and does not
+embed completed trial results. Updating routing instructions alone does not establish model-success
+improvement.

@@ -19,8 +19,8 @@ function localPath(url) {
 test('the agent manifest routes to existing scoped resources', () => {
   const manifest = json('numerical-methods-atlas/agent/manifest.json');
   assert.equal(manifest.schema_version, 1);
-  assert.equal(manifest.version, '0.3.0');
-  assert.equal(manifest.bootstrap_version, '0.2.0');
+  assert.equal(manifest.version, '0.3.1');
+  assert.equal(manifest.bootstrap_version, '0.2.1');
   for (const group of ['start','registries','task_profiles','executable_kits']) {
     for (const url of Object.values(manifest[group])) {
       const path = localPath(url);
@@ -78,7 +78,7 @@ test('the human entry, atlas guide and Skill index expose the same bootstrap', (
   assert.equal((page.match(/class="site-chrome site-top"/g) || []).length, 1);
   assert.equal((page.match(/class="site-chrome site-bottom"/g) || []).length, 1);
   assert.equal((page.match(/data-site-search-input/g) || []).length, 1);
-  assert.ok(bootstrap.startsWith('NaN AGENT BOOTSTRAP 0.2.0'));
+  assert.ok(bootstrap.startsWith('NaN AGENT BOOTSTRAP 0.2.1'));
   assert.ok(bootstrap.includes('choose exactly one task profile'));
   assert.ok(atlasGuide.includes(manifestURL()));
   assert.ok(siteGuide.includes(manifestURL()));
