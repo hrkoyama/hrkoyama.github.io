@@ -29,3 +29,8 @@ Use this atlas as scoped evidence, not as a claim that every listed method is im
 For executable work, report the selected record, source URLs, release and hashes, assumptions, inputs, commands actually run, measured checks, failures, and remaining unverified scope. Never present a saved result as a fresh run. A successful reproduction does not validate a changed problem automatically.
 
 Quantum-chemistry coverage currently includes explanations plus hydrogenic, spherical-helium HF / exchange-only LDA, scoped H2 RHF and fixed-helium periodic-cell examples. It does not establish general molecular DFT or arbitrary periodic-material capability.
+
+## Compact agent discovery
+
+- [Small discovery manifest](https://hrkoyama.github.io/numerical-methods-atlas/agent/discovery/index.json) / [Markdown entry](https://hrkoyama.github.io/numerical-methods-atlas/agent/discovery/index.md): choose a bounded method/case index, then one hash-bound execution contract. Full registries are audit resources rather than initial downloads.
+- Case records distinguish published receipts and saved reproduction results from fresh execution. Null physical facets mean unreviewed. JSON and Markdown contracts retain frozen inputs, acceptance tests and case limits; retrieval denial is not evidence of execution.

@@ -51,6 +51,8 @@ class AgentDiscoveryTests(unittest.TestCase):
     def test_markdown_preserves_states_and_exact_hashable_contract_payloads(self):
         self.assertIn(b'[planned]', self.files['methods.md'])
         self.assertIn(b'[saved-pass]', self.files['cases.md'])
+        self.assertIn(self.cases[0]['contract_sha256'].encode(), self.files['cases.md'])
+        self.assertIn(b'Markdown SHA-256', self.files['index.md'])
         for path, raw in self.files.items():
             if path.startswith('contracts/') and path.endswith('.md'):
                 payload = raw.split(b'```json\n', 1)[1].split(b'```', 1)[0]

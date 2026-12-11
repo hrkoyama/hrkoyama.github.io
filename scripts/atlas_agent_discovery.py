@@ -270,7 +270,8 @@ def render(root):
                 suffix = (' | methods: ' + ','.join(row['method_ids'])
                           + ' | problem: ' + str(row['problem_id'])
                           + ' | spatial dimension: ' + str(row['spatial_dimension'])
-                          + ' | governing equations: ' + str(row['governing_equation_ids']))
+                          + ' | governing equations: ' + str(row['governing_equation_ids'])
+                          + ' | contract SHA-256: ' + row['contract_sha256'])
                 if row.get('keywords'):
                     suffix += ' | keywords: ' + ', '.join(row['keywords'])
             lines.append('- [' + state + '] ' + (row.get('kind', 'method') + ':' + row['id']) + ' — '
@@ -290,12 +291,21 @@ def render(root):
                               'markdown_sha256': sha(files[path[:-5] + '.md'])} for path in objects}
     files['index.json'] = encoded({'schema_version': 1, 'purpose': 'Small selection indexes, then one pinned execution contract, then complete evidence.',
                                    'counts': counts, 'indexes': descriptors, 'rules': RULES,
+                                   'text_entry': ORIGIN + '/' + BASE + 'index.md',
                                    'raw_byte_budgets': BUDGETS,
                                    'sources': {key: {'url': ORIGIN + '/' + SOURCES[key], 'sha256': sha(value)} for key, value in raw.items()},
                                    'facet_coverage': {'reviewed_cases': len(facets), 'unreviewed_cases': len(cases) - len(facets)},
                                    'evaluation': {'model_ab_test': 'not performed; no claim of improved model success',
                                                   'protocol': ORIGIN + '/numerical-methods-atlas/agent/discovery-evaluation.json'}})
-    if len(files['index.json']) > BUDGETS['index.json']:
+    lines = ['# NaN compact discovery', '', *['- ' + text for text in RULES], '']
+    for key, item in descriptors.items():
+        lines.extend(['## ' + key, '', '- JSON: ' + item['url'],
+                      '- JSON SHA-256: ' + item['sha256'],
+                      '- Markdown: ' + item['markdown'],
+                      '- Markdown SHA-256: ' + item['markdown_sha256'], ''])
+    lines.append('Case Markdown lists contract hashes. A Markdown contract wraps the exact JSON payload; extract its fenced payload with the trailing newline before checking its hash.')
+    files['index.md'] = ('\n'.join(lines) + '\n').encode()
+    if max(len(files['index.json']), len(files['index.md'])) > BUDGETS['index.json']:
         raise ValueError('Discovery root manifest exceeds byte budget')
     return files
 

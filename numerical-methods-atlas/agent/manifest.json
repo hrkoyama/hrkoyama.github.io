@@ -12,7 +12,8 @@
     "atlas_guide": "https://hrkoyama.github.io/numerical-methods-atlas/llms.txt",
     "capabilities": "https://hrkoyama.github.io/numerical-methods-atlas/agent/capabilities.json",
     "skills": "https://hrkoyama.github.io/numerical-methods-atlas/skills/index.json",
-    "discovery": "https://hrkoyama.github.io/numerical-methods-atlas/agent/discovery/index.json"
+    "discovery": "https://hrkoyama.github.io/numerical-methods-atlas/agent/discovery/index.json",
+    "discovery_text": "https://hrkoyama.github.io/numerical-methods-atlas/agent/discovery/index.md"
   },
   "discovery": {
     "first_read": "https://hrkoyama.github.io/numerical-methods-atlas/agent/discovery/index.json",
