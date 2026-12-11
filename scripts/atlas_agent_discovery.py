@@ -220,13 +220,16 @@ def render(root):
                       'contract': ORIGIN + '/' + BASE + relative,
                       'contract_sha256': sha(payload), 'page': page}
             if kind == 'common':
+                record['validation_state'] = 'published-receipt'
                 record['keywords'] = keywords[case_id]['keywords']
             else:
+                saved = row.get('measured', {}).get('passed')
+                record['validation_state'] = ('saved-pass' if saved is True else 'saved-fail' if saved is False else 'unknown')
                 record['release'] = row['group'] + '@' + row['edition']
             if kind == 'supplemental' and facet and facet.get('keywords'):
                 record['keywords'] = facet['keywords']
             cases.append(record)
-    method_rows = [{key: row[key] for key in ['id', 'name', 'aliases', 'status', 'json_url', 'url']}
+    method_rows = [{key: row[key] for key in ['id', 'name', 'aliases', 'status', 'json_url']}
                    | {'group': row['group']['id']} for row in methods]
     counts = {'methods': len(methods), 'common_examples': len(common),
               'supplemental_cases': len(supplemental), 'supplemental_releases': len(groups)}
@@ -241,6 +244,11 @@ def render(root):
     objects = {
         'methods.json': {'schema_version': 1, 'rules': RULES, 'methods': method_rows},
         'cases.json': {'schema_version': 1, 'rules': RULES, 'counts': counts,
+                       'validation_states': {
+                           'published-receipt': 'Common fixed-input record with a linked published verification receipt; not a fresh run.',
+                           'saved-pass': 'Saved reproduction checks passed; original scientific study goals may differ.',
+                           'saved-fail': 'Saved reproduction checks failed.',
+                           'unknown': 'No Boolean saved reproduction result is available.'},
                        'reviewed_case_facets': facets, 'method_terms': method_terms, 'problem_terms': problem_terms,
                        'equation_terms': equation_terms, 'cases': cases},
     }

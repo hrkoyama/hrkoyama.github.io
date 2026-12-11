@@ -9,6 +9,8 @@ manifest before selecting a task.
 
 Common examples and supplemental cases keep separate `kind` values, including
 when their IDs overlap. Their counts are not additive physical-problem counts.
+Each case states whether it has a published receipt or a saved pass/fail/unknown
+reproduction result; none of those states means a fresh run.
 Case discovery includes a shared Japanese/English method-name and alias
 lookup, so a Japanese algorithm name does not require the full method registry.
 

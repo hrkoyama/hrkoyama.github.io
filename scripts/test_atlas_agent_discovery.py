@@ -72,6 +72,16 @@ class AgentDiscoveryTests(unittest.TestCase):
         self.assertIn('zero cycle budget', amg['acceptance']['description']['en'])
         self.assertIn('small residual alone', amg['limits']['en'])
 
+    def test_saved_validation_state_is_explicit_and_not_a_fresh_run(self):
+        by_key = {(x['kind'], x['id']): x for x in self.cases}
+        for row in self.common['examples']:
+            self.assertEqual(by_key['common', row['id']]['validation_state'], 'published-receipt')
+        for row in self.supplements['cases']:
+            passed = row['measured'].get('passed')
+            expected = 'saved-pass' if passed is True else 'saved-fail' if passed is False else 'unknown'
+            self.assertEqual(by_key['supplemental', row['id']]['validation_state'], expected)
+        self.assertIn('original scientific study goals', json.loads(self.files['cases.json'])['validation_states']['saved-pass'])
+
     def test_only_explicitly_reviewed_cases_get_typed_facets(self):
         known = {(x['kind'], x['id']): x for x in self.cases if x['spatial_dimension'] is not None}
         self.assertEqual(set(known), {('common', 'bratu'), ('supplemental', 'sa-amg')})
