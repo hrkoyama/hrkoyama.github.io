@@ -48,6 +48,16 @@ class AgentDiscoveryTests(unittest.TestCase):
             self.assertEqual((contract['kind'], contract['id']), (row['kind'], row['id']))
             self.assertTrue(any('not a fresh run' in text for text in contract['rules']))
 
+    def test_markdown_preserves_states_and_exact_hashable_contract_payloads(self):
+        self.assertIn(b'[planned]', self.files['methods.md'])
+        self.assertIn(b'[saved-pass]', self.files['cases.md'])
+        for path, raw in self.files.items():
+            if path.startswith('contracts/') and path.endswith('.md'):
+                payload = raw.split(b'```json\n', 1)[1].split(b'```', 1)[0]
+                self.assertEqual(payload, self.files[path[:-3] + '.json'])
+        self.assertLessEqual(len(self.files['methods.md']), BUDGETS['methods.json'])
+        self.assertLessEqual(len(self.files['cases.md']), BUDGETS['cases.json'])
+
     def test_common_acceptance_and_negative_controls_are_unchanged(self):
         for row in self.common['examples']:
             contract = json.loads(self.files['contracts/common/' + row['id'] + '.json'])

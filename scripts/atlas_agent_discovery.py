@@ -262,12 +262,32 @@ def render(root):
         lines = ['# NaN ' + path + ' discovery', '', *['- ' + rule for rule in RULES], '']
         for row in rows:
             target = row.get('contract') or row['json_url']
-            lines.append('- ' + (row.get('kind', 'method') + ':' + row['id']) + ' — '
-                         + row['name']['ja'] + ' / ' + row['name']['en'] + ' — ' + target)
+            state = row.get('validation_state') or row['status']
+            suffix = ''
+            if path == 'methods':
+                suffix = ' | aliases: ' + ', '.join(row['aliases'])
+            else:
+                suffix = (' | methods: ' + ','.join(row['method_ids'])
+                          + ' | problem: ' + str(row['problem_id'])
+                          + ' | spatial dimension: ' + str(row['spatial_dimension'])
+                          + ' | governing equations: ' + str(row['governing_equation_ids']))
+                if row.get('keywords'):
+                    suffix += ' | keywords: ' + ', '.join(row['keywords'])
+            lines.append('- [' + state + '] ' + (row.get('kind', 'method') + ':' + row['id']) + ' — '
+                         + row['name']['ja'] + ' / ' + row['name']['en'] + ' — ' + target + suffix)
+        if path == 'cases':
+            lines.extend(['', '## Shared search terms', '',
+                          'Join these stable IDs to the case records above. Null dimensions/equations are unknown.', '',
+                          '```json', encoded({'methods': method_terms, 'problems': problem_terms,
+                                             'equations': equation_terms}).decode().rstrip(), '```'])
         files[path + '.md'] = ('\n'.join(lines) + '\n').encode()
+        if len(files[path + '.md']) > BUDGETS[path + '.json']:
+            raise ValueError('Markdown discovery byte budget exceeded: ' + path)
     descriptors = {path[:-5]: {'url': ORIGIN + '/' + BASE + path, 'bytes': len(files[path]),
                               'sha256': sha(files[path]),
-                              'markdown': ORIGIN + '/' + BASE + path[:-5] + '.md'} for path in objects}
+                              'markdown': ORIGIN + '/' + BASE + path[:-5] + '.md',
+                              'markdown_bytes': len(files[path[:-5] + '.md']),
+                              'markdown_sha256': sha(files[path[:-5] + '.md'])} for path in objects}
     files['index.json'] = encoded({'schema_version': 1, 'purpose': 'Small selection indexes, then one pinned execution contract, then complete evidence.',
                                    'counts': counts, 'indexes': descriptors, 'rules': RULES,
                                    'raw_byte_budgets': BUDGETS,

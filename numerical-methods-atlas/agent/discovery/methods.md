@@ -6,174 +6,174 @@
 - Null facets mean unreviewed, not unrestricted applicability. Read assumptions, boundaries and limits.
 - If retrieval is denied, report it; a smaller static index cannot grant network or tool access.
 
-- method:forward-difference — 空間前進差分 / Forward spatial difference — https://hrkoyama.github.io/numerical-methods-atlas/methods/forward-difference/index.json
-- method:backward-difference — 空間後退差分 / Backward spatial difference — https://hrkoyama.github.io/numerical-methods-atlas/methods/backward-difference/index.json
-- method:centered-difference — 空間中心差分 / Centered spatial difference — https://hrkoyama.github.io/numerical-methods-atlas/methods/centered-difference/index.json
-- method:upwind — 風上差分（upwind） / Upwind finite differences — https://hrkoyama.github.io/numerical-methods-atlas/methods/upwind/index.json
-- method:lax-friedrichs — Lax–Friedrichs法 / Lax–Friedrichs — https://hrkoyama.github.io/numerical-methods-atlas/methods/lax-friedrichs/index.json
-- method:lax-wendroff — Lax–Wendroff法 / Lax–Wendroff — https://hrkoyama.github.io/numerical-methods-atlas/methods/lax-wendroff/index.json
-- method:godunov — Godunov型有限体積法 / Godunov-type finite volumes — https://hrkoyama.github.io/numerical-methods-atlas/methods/godunov/index.json
-- method:muscl — MUSCL再構成 / MUSCL reconstruction — https://hrkoyama.github.io/numerical-methods-atlas/methods/muscl/index.json
-- method:weno-js — WENO5-JS / WENO5-JS — https://hrkoyama.github.io/numerical-methods-atlas/methods/weno-js/index.json
-- method:dg — 不連続Galerkin法／Legendre / Discontinuous Galerkin / Legendre — https://hrkoyama.github.io/numerical-methods-atlas/methods/dg/index.json
-- method:fourier — Fourier微分と時間発展 / Fourier differentiation and evolution — https://hrkoyama.github.io/numerical-methods-atlas/methods/fourier/index.json
-- method:cip — 3次Hermite CIP / Cubic-Hermite CIP — https://hrkoyama.github.io/numerical-methods-atlas/methods/cip/index.json
-- method:p1-fem — 連続P1 Galerkin有限要素法 / Continuous P1 Galerkin FEM — https://hrkoyama.github.io/numerical-methods-atlas/methods/p1-fem/index.json
-- method:rusanov — Rusanov／局所Lax–Friedrichs流束 / Rusanov / local Lax–Friedrichs flux — https://hrkoyama.github.io/numerical-methods-atlas/methods/rusanov/index.json
-- method:hll — HLL / HLL — https://hrkoyama.github.io/numerical-methods-atlas/methods/hll/index.json
-- method:hllc — HLLC / HLLC — https://hrkoyama.github.io/numerical-methods-atlas/methods/hllc/index.json
-- method:roe — Roe法 / Roe — https://hrkoyama.github.io/numerical-methods-atlas/methods/roe/index.json
-- method:hlle — HLLE／Einfeldt波速 / HLLE / Einfeldt wave speeds — https://hrkoyama.github.io/numerical-methods-atlas/methods/hlle/index.json
-- method:entropy-fix — Roe音響波のエントロピー修正 / Acoustic Roe entropy correction — https://hrkoyama.github.io/numerical-methods-atlas/methods/entropy-fix/index.json
-- method:rotated-hybrid — 回転ハイブリッド・リーマンソルバー / Rotated-hybrid Riemann solver — https://hrkoyama.github.io/numerical-methods-atlas/methods/rotated-hybrid/index.json
-- method:minmod — Minmod / Minmod — https://hrkoyama.github.io/numerical-methods-atlas/methods/minmod/index.json
-- method:superbee — Superbee / Superbee — https://hrkoyama.github.io/numerical-methods-atlas/methods/superbee/index.json
-- method:mc — 単調中心勾配制限／MC / Monotonized central / MC — https://hrkoyama.github.io/numerical-methods-atlas/methods/mc/index.json
-- method:van-leer — Van Leer勾配制限 / Van Leer limiter — https://hrkoyama.github.io/numerical-methods-atlas/methods/van-leer/index.json
-- method:van-albada — 切り詰めたVan Albada勾配制限 / Clipped Van Albada limiter — https://hrkoyama.github.io/numerical-methods-atlas/methods/van-albada/index.json
-- method:tvb — TVB修正minmod / TVB modified minmod — https://hrkoyama.github.io/numerical-methods-atlas/methods/tvb/index.json
-- method:positive-scaling — 平均を保つ正値状態スケーリング / Mean-preserving positive-state scaling — https://hrkoyama.github.io/numerical-methods-atlas/methods/positive-scaling/index.json
-- method:forward-euler — 前進Euler法 / Forward Euler — https://hrkoyama.github.io/numerical-methods-atlas/methods/forward-euler/index.json
-- method:backward-euler — 後退Euler法 / Backward Euler — https://hrkoyama.github.io/numerical-methods-atlas/methods/backward-euler/index.json
-- method:heun — Heun法／SSPRK(2,2) / Heun / SSPRK(2,2) — https://hrkoyama.github.io/numerical-methods-atlas/methods/heun/index.json
-- method:explicit-midpoint — 陽的中点RK2 / Explicit midpoint RK2 — https://hrkoyama.github.io/numerical-methods-atlas/methods/explicit-midpoint/index.json
-- method:ralston — Ralston RK2 / Ralston RK2 — https://hrkoyama.github.io/numerical-methods-atlas/methods/ralston/index.json
-- method:kutta3 — Kutta RK3 / Kutta RK3 — https://hrkoyama.github.io/numerical-methods-atlas/methods/kutta3/index.json
-- method:ssprk33 — SSPRK(3,3) / SSPRK(3,3) — https://hrkoyama.github.io/numerical-methods-atlas/methods/ssprk33/index.json
-- method:ssprk43 — SSPRK(4,3) / SSPRK(4,3) — https://hrkoyama.github.io/numerical-methods-atlas/methods/ssprk43/index.json
-- method:rk4 — 古典的RK4 / Classical RK4 — https://hrkoyama.github.io/numerical-methods-atlas/methods/rk4/index.json
-- method:ssprk54 — SSPRK(5,4) / SSPRK(5,4) — https://hrkoyama.github.io/numerical-methods-atlas/methods/ssprk54/index.json
-- method:implicit-midpoint — 陰的中点則 / Implicit midpoint — https://hrkoyama.github.io/numerical-methods-atlas/methods/implicit-midpoint/index.json
-- method:leapfrog — 2ステップleapfrog法 / Two-step leapfrog — https://hrkoyama.github.io/numerical-methods-atlas/methods/leapfrog/index.json
-- method:crank-nicolson — Crank–Nicolson法 / Crank–Nicolson — https://hrkoyama.github.io/numerical-methods-atlas/methods/crank-nicolson/index.json
-- method:bdf2 — BDF2 / BDF2 — https://hrkoyama.github.io/numerical-methods-atlas/methods/bdf2/index.json
-- method:sdirk2 — L安定なSDIRK2 / L-stable SDIRK2 — https://hrkoyama.github.io/numerical-methods-atlas/methods/sdirk2/index.json
-- method:imex-euler — IMEX Euler / IMEX Euler — https://hrkoyama.github.io/numerical-methods-atlas/methods/imex-euler/index.json
-- method:step-doubling — 適応SDIRK2／ステップ倍分割 / Adaptive SDIRK2 / step doubling — https://hrkoyama.github.io/numerical-methods-atlas/methods/step-doubling/index.json
-- method:symplectic-euler — シンプレクティックEuler法 / Symplectic Euler — https://hrkoyama.github.io/numerical-methods-atlas/methods/symplectic-euler/index.json
-- method:verlet — 速度Verlet／粒子leapfrog法 / Velocity Verlet / particle leapfrog — https://hrkoyama.github.io/numerical-methods-atlas/methods/verlet/index.json
-- method:yoshida4 — 吉田の4次合成法 / Yoshida fourth-order composition — https://hrkoyama.github.io/numerical-methods-atlas/methods/yoshida4/index.json
-- method:thomas — Thomas法／三重対角消去 / Thomas tridiagonal elimination — https://hrkoyama.github.io/numerical-methods-atlas/methods/thomas/index.json
-- method:jacobi-iteration — Jacobi反復 / Jacobi iteration — https://hrkoyama.github.io/numerical-methods-atlas/methods/jacobi-iteration/index.json
-- method:gauss-seidel — Gauss–Seidel反復 / Gauss–Seidel iteration — https://hrkoyama.github.io/numerical-methods-atlas/methods/gauss-seidel/index.json
-- method:sor — 逐次過緩和法／SOR / Successive over-relaxation / SOR — https://hrkoyama.github.io/numerical-methods-atlas/methods/sor/index.json
-- method:cg — 共役勾配法 / Conjugate gradients — https://hrkoyama.github.io/numerical-methods-atlas/methods/cg/index.json
-- method:rbgs — 赤黒Gauss–Seidel法 / Red-black Gauss–Seidel — https://hrkoyama.github.io/numerical-methods-atlas/methods/rbgs/index.json
-- method:multigrid — 幾何マルチグリッドVサイクル / Geometric multigrid V-cycle — https://hrkoyama.github.io/numerical-methods-atlas/methods/multigrid/index.json
-- method:gmres — 再始動GMRES / Restarted GMRES — https://hrkoyama.github.io/numerical-methods-atlas/methods/gmres/index.json
-- method:bicgstab — BiCGSTAB / BiCGSTAB — https://hrkoyama.github.io/numerical-methods-atlas/methods/bicgstab/index.json
-- method:jacobi-preconditioner — Jacobi／対角前処理 / Jacobi / diagonal preconditioning — https://hrkoyama.github.io/numerical-methods-atlas/methods/jacobi-preconditioner/index.json
-- method:ilu0 — ピボット選択なしILU(0) / Unpivoted ILU(0) — https://hrkoyama.github.io/numerical-methods-atlas/methods/ilu0/index.json
-- method:newton — Armijo減衰Newton法 / Armijo-damped Newton — https://hrkoyama.github.io/numerical-methods-atlas/methods/newton/index.json
-- method:newton-krylov — 組み立てたJacobianによるNewton–Krylov法 / Newton–Krylov with assembled Jacobian — https://hrkoyama.github.io/numerical-methods-atlas/methods/newton-krylov/index.json
-- method:dual-time — 二重時間積分 / Dual time stepping — https://hrkoyama.github.io/numerical-methods-atlas/methods/dual-time/index.json
-- method:residual-distribution — スカラー残差分配法 / Scalar residual distribution — https://hrkoyama.github.io/numerical-methods-atlas/methods/residual-distribution/index.json
-- method:low-mach-preconditioning — 低Mach数のPDE前処理 / Low-Mach PDE preconditioning — https://hrkoyama.github.io/numerical-methods-atlas/methods/low-mach-preconditioning/index.json
-- method:ct — 制約輸送法／CT / Constrained transport / CT — https://hrkoyama.github.io/numerical-methods-atlas/methods/ct/index.json
-- method:glm — GLM発散クリーニング / GLM divergence cleaning — https://hrkoyama.github.io/numerical-methods-atlas/methods/glm/index.json
-- method:projection — MAC圧力射影法 / MAC pressure projection — https://hrkoyama.github.io/numerical-methods-atlas/methods/projection/index.json
-- method:d2q9-bgk — D2Q9–BGK衝突・並進 / D2Q9–BGK collision and streaming — https://hrkoyama.github.io/numerical-methods-atlas/methods/d2q9-bgk/index.json
-- method:guo — Guo外力 / Guo forcing — https://hrkoyama.github.io/numerical-methods-atlas/methods/guo/index.json
-- method:bounce-back — 中間壁バウンスバック / Half-way bounce-back — https://hrkoyama.github.io/numerical-methods-atlas/methods/bounce-back/index.json
-- method:hyperbolic-diffusion — 1次の双曲型拡散ベースライン / First-order hyperbolic diffusion baseline — https://hrkoyama.github.io/numerical-methods-atlas/methods/hyperbolic-diffusion/index.json
-- method:sph — SPHカーネル再構成 / SPH kernel reconstruction — https://hrkoyama.github.io/numerical-methods-atlas/methods/sph/index.json
-- method:ale — ALE一様状態・幾何保存モデル / ALE uniform-state / geometric-conservation model — https://hrkoyama.github.io/numerical-methods-atlas/methods/ale/index.json
-- method:gsph — Godunov SPH／GSPH / Godunov SPH / GSPH — https://hrkoyama.github.io/numerical-methods-atlas/methods/gsph/index.json
-- method:cic — Cloud-in-cellの割当てと補間 / Cloud-in-cell assignment and interpolation — https://hrkoyama.github.io/numerical-methods-atlas/methods/cic/index.json
-- method:pm — FFT粒子格子力 / FFT particle–mesh forces — https://hrkoyama.github.io/numerical-methods-atlas/methods/pm/index.json
-- method:barnes-hut — Barnes–Hut八分木 / Barnes–Hut octree — https://hrkoyama.github.io/numerical-methods-atlas/methods/barnes-hut/index.json
-- method:multipole — 単極と2次モーメント展開 / Monopole and second-moment expansion — https://hrkoyama.github.io/numerical-methods-atlas/methods/multipole/index.json
-- method:hockney — 孤立境界の倍格子FFT畳み込み / Isolated doubled-grid FFT convolution — https://hrkoyama.github.io/numerical-methods-atlas/methods/hockney/index.json
-- method:slab — 水平周期スラブGreen関数FFT / Horizontal-periodic slab Green-function FFT — https://hrkoyama.github.io/numerical-methods-atlas/methods/slab/index.json
-- method:p3m — P³M短距離補正 / P³M short-range correction — https://hrkoyama.github.io/numerical-methods-atlas/methods/p3m/index.json
-- method:treepm — TreePM力分割 / TreePM force splitting — https://hrkoyama.github.io/numerical-methods-atlas/methods/treepm/index.json
-- method:fmm — 高速多重極法の移動演算 / Fast multipole translations — https://hrkoyama.github.io/numerical-methods-atlas/methods/fmm/index.json
-- method:keep — 直交座標の原KEEP分割流束 / Original Cartesian KEEP split flux — https://hrkoyama.github.io/numerical-methods-atlas/methods/keep/index.json
-- method:legendre-basis — Legendreモード基底・正規直交化 / Legendre modal basis / orthonormal scaling — https://hrkoyama.github.io/numerical-methods-atlas/methods/legendre-basis/index.json
-- method:nodal-basis — Lagrange節点基底・GLL選点法 / Lagrange nodal basis / GLL collocation — https://hrkoyama.github.io/numerical-methods-atlas/methods/nodal-basis/index.json
-- method:hlld — HLLDのMHDリーマン解法 / HLLD MHD Riemann solver — https://hrkoyama.github.io/numerical-methods-atlas/methods/hlld/index.json
-- method:ppm — 制限付きPPM再構成 / Limited PPM reconstruction — https://hrkoyama.github.io/numerical-methods-atlas/methods/ppm/index.json
-- method:characteristic-reconstruction — Eulerの特性変数再構成 / Euler characteristic reconstruction — https://hrkoyama.github.io/numerical-methods-atlas/methods/characteristic-reconstruction/index.json
-- method:weno-z — 有限差分WENO5-Z / FD WENO5-Z — https://hrkoyama.github.io/numerical-methods-atlas/methods/weno-z/index.json
-- method:ausm — AUSM系列の流束分割 / AUSM-family flux splitting — https://hrkoyama.github.io/numerical-methods-atlas/methods/ausm/index.json
-- method:ewald — Ewald法 / Ewald summation — https://hrkoyama.github.io/numerical-methods-atlas/methods/ewald/index.json
-- method:pme — Particle Mesh Ewald（PME） / Particle mesh Ewald / PME — https://hrkoyama.github.io/numerical-methods-atlas/methods/pme/index.json
-- method:spme — Smooth PME（SPME） / Smooth particle mesh Ewald / SPME — https://hrkoyama.github.io/numerical-methods-atlas/methods/spme/index.json
-- method:slab-ewald — スラブ静電場と2次元周期Ewald / Slab electrostatics and 2D-periodic Ewald — https://hrkoyama.github.io/numerical-methods-atlas/methods/slab-ewald/index.json
-- method:schrodinger — Schrödinger固有値問題 / Schrodinger eigenproblems — https://hrkoyama.github.io/numerical-methods-atlas/methods/schrodinger/index.json
-- method:electronic-bases — 電子状態計算の基底 / Electronic-structure basis sets — https://hrkoyama.github.io/numerical-methods-atlas/methods/electronic-bases/index.json
-- method:hartree-fock — Hartree–Fock法 / Hartree–Fock — https://hrkoyama.github.io/numerical-methods-atlas/methods/hartree-fock/index.json
-- method:kohn-sham-dft — Kohn–Sham密度汎関数法 / Kohn–Sham density functional theory / DFT — https://hrkoyama.github.io/numerical-methods-atlas/methods/kohn-sham-dft/index.json
-- method:scf — 自己無撞着場反復（SCF） / Self-consistent field iteration / SCF — https://hrkoyama.github.io/numerical-methods-atlas/methods/scf/index.json
-- method:diis — Pulay / DIIS加速 / Pulay / DIIS acceleration — https://hrkoyama.github.io/numerical-methods-atlas/methods/diis/index.json
-- method:hartree-poisson — Coulomb・Hartreeポテンシャル / Coulomb and Hartree potentials — https://hrkoyama.github.io/numerical-methods-atlas/methods/hartree-poisson/index.json
-- method:xc-functionals — LDA・GGA・hybrid汎関数 / LDA, GGA and hybrid functionals — https://hrkoyama.github.io/numerical-methods-atlas/methods/xc-functionals/index.json
-- method:pseudopotentials — 擬ポテンシャル・PAW / Pseudopotentials and PAW — https://hrkoyama.github.io/numerical-methods-atlas/methods/pseudopotentials/index.json
-- method:k-point — 周期電子状態とk点 / Periodic electronic structure and k-point sampling — https://hrkoyama.github.io/numerical-methods-atlas/methods/k-point/index.json
-- method:band-symmetry — バンド計算の対称群・既約表現 / Band symmetry groups and irreducible representations — https://hrkoyama.github.io/numerical-methods-atlas/methods/band-symmetry/index.json
-- method:mp2 — MP2摂動論 / MP2 perturbation theory — https://hrkoyama.github.io/numerical-methods-atlas/methods/mp2/index.json
-- method:configuration-interaction — 配置間相互作用（CI） / Configuration interaction / CI — https://hrkoyama.github.io/numerical-methods-atlas/methods/configuration-interaction/index.json
-- method:coupled-cluster — 結合クラスター・CCSD(T) / Coupled cluster / CCSD(T) — https://hrkoyama.github.io/numerical-methods-atlas/methods/coupled-cluster/index.json
-- method:multireference — CASSCF・多参照法 / CASSCF and multireference methods — https://hrkoyama.github.io/numerical-methods-atlas/methods/multireference/index.json
-- method:tddft — 時間依存DFT / Time-dependent density functional theory / TDDFT — https://hrkoyama.github.io/numerical-methods-atlas/methods/tddft/index.json
-- method:quantum-monte-carlo — 量子Monte Carlo / Quantum Monte Carlo — https://hrkoyama.github.io/numerical-methods-atlas/methods/quantum-monte-carlo/index.json
-- method:dmrg — DMRG・テンソルネットワーク / DMRG and tensor networks — https://hrkoyama.github.io/numerical-methods-atlas/methods/dmrg/index.json
-- method:fdtd — Yee FDTD / Yee finite-difference time-domain method — https://hrkoyama.github.io/numerical-methods-atlas/methods/fdtd/index.json
-- method:pic — Particle-in-Cell（PIC） / Particle-in-cell / PIC — https://hrkoyama.github.io/numerical-methods-atlas/methods/pic/index.json
-- method:amg — 代数的マルチグリッド（AMG） / Algebraic multigrid / AMG — https://hrkoyama.github.io/numerical-methods-atlas/methods/amg/index.json
-- method:qr-svd — QR・SVD・最小二乗 / QR, SVD and least squares — https://hrkoyama.github.io/numerical-methods-atlas/methods/qr-svd/index.json
-- method:eigensolvers — Krylov固有値解法 / Krylov eigenvalue solvers — https://hrkoyama.github.io/numerical-methods-atlas/methods/eigensolvers/index.json
-- method:splines — スプライン補間 / Spline interpolation — https://hrkoyama.github.io/numerical-methods-atlas/methods/splines/index.json
-- method:quadrature — Gauss求積・適応積分 / Gaussian and adaptive quadrature — https://hrkoyama.github.io/numerical-methods-atlas/methods/quadrature/index.json
-- method:chebyshev — Chebyshev近似 / Chebyshev approximation — https://hrkoyama.github.io/numerical-methods-atlas/methods/chebyshev/index.json
-- method:wavelets — ウェーブレット / Wavelets — https://hrkoyama.github.io/numerical-methods-atlas/methods/wavelets/index.json
-- method:optimization — 勾配法・準Newton法 / Gradient and quasi-Newton optimization — https://hrkoyama.github.io/numerical-methods-atlas/methods/optimization/index.json
-- method:monte-carlo — Monte Carlo積分 / Monte Carlo integration — https://hrkoyama.github.io/numerical-methods-atlas/methods/monte-carlo/index.json
-- method:mcmc — Markov連鎖Monte Carlo / Markov-chain Monte Carlo / MCMC — https://hrkoyama.github.io/numerical-methods-atlas/methods/mcmc/index.json
-- method:sde — 確率微分方程式 / Stochastic differential equations — https://hrkoyama.github.io/numerical-methods-atlas/methods/sde/index.json
-- method:adjoint — 陰関数微分・随伴法 / Implicit differentiation and adjoint methods — https://hrkoyama.github.io/numerical-methods-atlas/methods/adjoint/index.json
-- method:radiation-transport — 輻射輸送・モーメント法 / Radiation transport and moment methods — https://hrkoyama.github.io/numerical-methods-atlas/methods/radiation-transport/index.json
-- method:dsmc — DSMC・運動論輸送 / DSMC and kinetic transport — https://hrkoyama.github.io/numerical-methods-atlas/methods/dsmc/index.json
-- method:dae — 微分代数方程式（DAE） / Differential-algebraic equations / DAE — https://hrkoyama.github.io/numerical-methods-atlas/methods/dae/index.json
-- method:automatic-differentiation — 自動微分 / Automatic differentiation — https://hrkoyama.github.io/numerical-methods-atlas/methods/automatic-differentiation/index.json
-- method:pinn-operators — PINN・ニューラル演算子 / PINNs and neural operators — https://hrkoyama.github.io/numerical-methods-atlas/methods/pinn-operators/index.json
-- method:velocity-rescaling — 単純な速度スケーリング / Direct velocity rescaling — https://hrkoyama.github.io/numerical-methods-atlas/methods/velocity-rescaling/index.json
-- method:berendsen-thermostat — Berendsen弱結合サーモスタット / Berendsen weak-coupling thermostat — https://hrkoyama.github.io/numerical-methods-atlas/methods/berendsen-thermostat/index.json
-- method:andersen-thermostat — Andersenサーモスタット / Andersen thermostat — https://hrkoyama.github.io/numerical-methods-atlas/methods/andersen-thermostat/index.json
-- method:langevin-thermostat — Langevinサーモスタット / Langevin thermostat — https://hrkoyama.github.io/numerical-methods-atlas/methods/langevin-thermostat/index.json
-- method:nose-thermostat — Noséの拡張系 / Nosé extended-system thermostat — https://hrkoyama.github.io/numerical-methods-atlas/methods/nose-thermostat/index.json
-- method:nose-hoover — Nosé–Hooverサーモスタット / Nosé–Hoover thermostat — https://hrkoyama.github.io/numerical-methods-atlas/methods/nose-hoover/index.json
-- method:nose-hoover-chains — Nosé–Hoover chain / Nosé–Hoover chains — https://hrkoyama.github.io/numerical-methods-atlas/methods/nose-hoover-chains/index.json
-- method:stochastic-velocity-rescaling — 確率的速度リスケーリング（CSVR） / Stochastic velocity rescaling (CSVR) — https://hrkoyama.github.io/numerical-methods-atlas/methods/stochastic-velocity-rescaling/index.json
-- method:gaussian-isokinetic — Gaussian isokineticサーモスタット / Gaussian isokinetic thermostat — https://hrkoyama.github.io/numerical-methods-atlas/methods/gaussian-isokinetic/index.json
-- method:generalized-langevin — 一般化Langevin・GLE / Generalized Langevin equation (GLE) — https://hrkoyama.github.io/numerical-methods-atlas/methods/generalized-langevin/index.json
-- method:dpd-thermostat — DPDサーモスタット / DPD pair thermostat — https://hrkoyama.github.io/numerical-methods-atlas/methods/dpd-thermostat/index.json
-- method:lowe-andersen — Lowe–Andersenサーモスタット / Lowe–Andersen thermostat — https://hrkoyama.github.io/numerical-methods-atlas/methods/lowe-andersen/index.json
-- method:born-oppenheimer-md — Born–Oppenheimer分子動力学（BOMD） / Born–Oppenheimer molecular dynamics / BOMD — https://hrkoyama.github.io/numerical-methods-atlas/methods/born-oppenheimer-md/index.json
-- method:car-parrinello-md — カー–パリネロ法（CPMD） / Car–Parrinello molecular dynamics / CPMD — https://hrkoyama.github.io/numerical-methods-atlas/methods/car-parrinello-md/index.json
-- method:lie-trotter — Lie–Trotter分割 / Lie–Trotter splitting — https://hrkoyama.github.io/numerical-methods-atlas/methods/lie-trotter/index.json
-- method:strang-splitting — Strang分割 / Strang splitting — https://hrkoyama.github.io/numerical-methods-atlas/methods/strang-splitting/index.json
-- method:level-set — レベルセット法 / Level-set method — https://hrkoyama.github.io/numerical-methods-atlas/methods/level-set/index.json
-- method:vof — VOF法／体積率による界面捕獲 / Volume-of-fluid / VOF — https://hrkoyama.github.io/numerical-methods-atlas/methods/vof/index.json
-- method:spectral-element — スペクトル要素法（SEM） / Spectral element method (SEM) — https://hrkoyama.github.io/numerical-methods-atlas/methods/spectral-element/index.json
-- method:flux-reconstruction — Flux Reconstruction法（FR法） / Flux reconstruction (FR) — https://hrkoyama.github.io/numerical-methods-atlas/methods/flux-reconstruction/index.json
-- method:q1-fem — Q1有限要素法（スカラー拡散・曲線座標ベクトルBVP） / Q1 FEM for scalar diffusion and mapped vector BVPs — https://hrkoyama.github.io/numerical-methods-atlas/methods/q1-fem/index.json
-- method:lu-partial-pivoting — 部分ピボットLUと混合精度反復改良 / Partial-pivot LU and mixed-precision refinement — https://hrkoyama.github.io/numerical-methods-atlas/methods/lu-partial-pivoting/index.json
-- method:cholesky — Cholesky分解と三角代入 / Cholesky factorization and triangular solves — https://hrkoyama.github.io/numerical-methods-atlas/methods/cholesky/index.json
-- method:minres — 対称不定値系の教育用MINRES / Educational MINRES for symmetric-indefinite systems — https://hrkoyama.github.io/numerical-methods-atlas/methods/minres/index.json
-- method:lobpcg — SciPy LOBPCGによる一般化固有値比較 / Generalized eigenpairs with SciPy LOBPCG — https://hrkoyama.github.io/numerical-methods-atlas/methods/lobpcg/index.json
-- method:pseudo-arclength-continuation — 重み付き擬似弧長継続 / Weighted pseudo-arclength continuation — https://hrkoyama.github.io/numerical-methods-atlas/methods/pseudo-arclength-continuation/index.json
-- method:jacobian-free-newton-krylov — Jacobian不要Newton–Krylov / Jacobian-free Newton-Krylov — https://hrkoyama.github.io/numerical-methods-atlas/methods/jacobian-free-newton-krylov/index.json
-- method:dogleg-trust-region — 小固定系のdogleg信頼領域法 / Dogleg trust regions for fixed small systems — https://hrkoyama.github.io/numerical-methods-atlas/methods/dogleg-trust-region/index.json
-- method:rk45 — Dormand–Prince RK45 / Dormand–Prince RK45 — https://hrkoyama.github.io/numerical-methods-atlas/methods/rk45/index.json
-- method:jameson-steady-rk — Jameson型の定常多段Runge–Kutta / Jameson-type steady multistage Runge–Kutta — https://hrkoyama.github.io/numerical-methods-atlas/methods/jameson-steady-rk/index.json
-- method:shake — SHAKE拘束積分 / SHAKE constrained integration — https://hrkoyama.github.io/numerical-methods-atlas/methods/shake/index.json
-- method:rattle — RATTLE拘束積分 / RATTLE constrained integration — https://hrkoyama.github.io/numerical-methods-atlas/methods/rattle/index.json
-- method:gauss-kronrod — Gauss–Kronrod G7/K15 / Gauss–Kronrod G7/K15 — https://hrkoyama.github.io/numerical-methods-atlas/methods/gauss-kronrod/index.json
-- method:tanh-sinh — tanh–sinh二重指数求積 / Tanh–sinh double-exponential quadrature — https://hrkoyama.github.io/numerical-methods-atlas/methods/tanh-sinh/index.json
-- method:smolyak-sparse-grid — Smolyak疎格子求積 / Smolyak sparse-grid quadrature — https://hrkoyama.github.io/numerical-methods-atlas/methods/smolyak-sparse-grid/index.json
-- method:pchip — PCHIP単調3次Hermite補間 / PCHIP monotone cubic Hermite interpolation — https://hrkoyama.github.io/numerical-methods-atlas/methods/pchip/index.json
-- method:gillespie-ssa — Gillespie直接確率シミュレーション（SSA） / Gillespie direct stochastic simulation (SSA) — https://hrkoyama.github.io/numerical-methods-atlas/methods/gillespie-ssa/index.json
-- method:semi-lagrangian — セミラグランジュ法：所与球面回転の限定例 / Semi-Lagrangian transport: a limited prescribed sphere rotation — https://hrkoyama.github.io/numerical-methods-atlas/methods/semi-lagrangian/index.json
-- method:variable-eddington-factor — 可変Eddington因子（1D VEF） / Variable Eddington factor (1D VEF) — https://hrkoyama.github.io/numerical-methods-atlas/methods/variable-eddington-factor/index.json
-- method:variable-eddington-tensor — 可変Eddingtonテンソル（VET） / Variable Eddington tensor (VET) — https://hrkoyama.github.io/numerical-methods-atlas/methods/variable-eddington-tensor/index.json
+- [educational-example] method:forward-difference — 空間前進差分 / Forward spatial difference — https://hrkoyama.github.io/numerical-methods-atlas/methods/forward-difference/index.json | aliases: 前進差分, 前進差分法, forward difference, forward finite difference
+- [educational-example] method:backward-difference — 空間後退差分 / Backward spatial difference — https://hrkoyama.github.io/numerical-methods-atlas/methods/backward-difference/index.json | aliases: 後退差分, 後退差分法, backward difference, backward finite difference
+- [educational-example] method:centered-difference — 空間中心差分 / Centered spatial difference — https://hrkoyama.github.io/numerical-methods-atlas/methods/centered-difference/index.json | aliases: 中心差分, 中心差分法, 中央差分, central difference, central finite difference
+- [educational-example] method:upwind — 風上差分（upwind） / Upwind finite differences — https://hrkoyama.github.io/numerical-methods-atlas/methods/upwind/index.json | aliases: 風上差分, 風上差分法, 風上法, upwind scheme, upwind differencing
+- [educational-example] method:lax-friedrichs — Lax–Friedrichs法 / Lax–Friedrichs — https://hrkoyama.github.io/numerical-methods-atlas/methods/lax-friedrichs/index.json | aliases: Lax-Friedrichs法, Lax Friedrichs scheme, ラックス・フリードリヒス法
+- [educational-example] method:lax-wendroff — Lax–Wendroff法 / Lax–Wendroff — https://hrkoyama.github.io/numerical-methods-atlas/methods/lax-wendroff/index.json | aliases: Lax-Wendroff法, Lax Wendroff scheme, ラックス・ヴェンドロフ法, ラックス・ウェンドロフ法, LW法
+- [educational-example] method:godunov — Godunov型有限体積法 / Godunov-type finite volumes — https://hrkoyama.github.io/numerical-methods-atlas/methods/godunov/index.json | aliases: Godunov法, Godunov method, Godunov scheme, ゴドノフ法, ゴドゥノフ法
+- [educational-example] method:muscl — MUSCL再構成 / MUSCL reconstruction — https://hrkoyama.github.io/numerical-methods-atlas/methods/muscl/index.json | aliases: MUSCL法, MUSCLスキーム, MUSCL scheme
+- [educational-example] method:weno-js — WENO5-JS / WENO5-JS — https://hrkoyama.github.io/numerical-methods-atlas/methods/weno-js/index.json | aliases: WENO-JS, WENO5JS, WENO-JS法, WENO, WENO法, WENOスキーム, Jiang-Shu WENO
+- [educational-example] method:dg — 不連続Galerkin法／Legendre / Discontinuous Galerkin / Legendre — https://hrkoyama.github.io/numerical-methods-atlas/methods/dg/index.json | aliases: DG法, 不連続ガラーキン法, 不連続Galerkin法, discontinuous Galerkin method, discontinuous Galerkin
+- [educational-example] method:fourier — Fourier微分と時間発展 / Fourier differentiation and evolution — https://hrkoyama.github.io/numerical-methods-atlas/methods/fourier/index.json | aliases: フーリエ法, フーリエスペクトル法, Fourier spectral method, Fourier differentiation
+- [educational-example] method:cip — 3次Hermite CIP / Cubic-Hermite CIP — https://hrkoyama.github.io/numerical-methods-atlas/methods/cip/index.json | aliases: CIP法, CIPスキーム, CIP scheme, 三次Hermite CIP, 3次エルミートCIP
+- [educational-example] method:p1-fem — 連続P1 Galerkin有限要素法 / Continuous P1 Galerkin FEM — https://hrkoyama.github.io/numerical-methods-atlas/methods/p1-fem/index.json | aliases: FEM, FEM法, 有限要素法, 有限要素, finite element method, P1 FEM, 連続Galerkin法, continuous Galerkin
+- [educational-example] method:rusanov — Rusanov／局所Lax–Friedrichs流束 / Rusanov / local Lax–Friedrichs flux — https://hrkoyama.github.io/numerical-methods-atlas/methods/rusanov/index.json | aliases: Rusanov法, Rusanov flux, 局所Lax-Friedrichs法, local Lax Friedrichs flux, LLF, ルサノフ法, ルサノフ流束
+- [educational-example] method:hll — HLL / HLL — https://hrkoyama.github.io/numerical-methods-atlas/methods/hll/index.json | aliases: HLL法, HLL流束, HLLリーマンソルバー, Harten-Lax-van Leer
+- [educational-example] method:hllc — HLLC / HLLC — https://hrkoyama.github.io/numerical-methods-atlas/methods/hllc/index.json | aliases: HLLC法, HLLC流束, HLLC solver, HLLCリーマンソルバー
+- [educational-example] method:roe — Roe法 / Roe — https://hrkoyama.github.io/numerical-methods-atlas/methods/roe/index.json | aliases: Roe法, Roeスキーム, Roe solver, Roe method, Roeリーマンソルバー, ロー法
+- [educational-example] method:hlle — HLLE／Einfeldt波速 / HLLE / Einfeldt wave speeds — https://hrkoyama.github.io/numerical-methods-atlas/methods/hlle/index.json | aliases: HLLE法, HLLE流束, Einfeldt, Einfeldt波速, HLLE solver, アインフェルト波速
+- [educational-example] method:entropy-fix — Roe音響波のエントロピー修正 / Acoustic Roe entropy correction — https://hrkoyama.github.io/numerical-methods-atlas/methods/entropy-fix/index.json | aliases: entropy fix, エントロピー修正, エントロピーフィックス, Roe entropy fix, Roeエントロピー修正
+- [educational-example] method:rotated-hybrid — 回転ハイブリッド・リーマンソルバー / Rotated-hybrid Riemann solver — https://hrkoyama.github.io/numerical-methods-atlas/methods/rotated-hybrid/index.json | aliases: rotated Riemann solver, rotated hybrid Riemann solver, 回転リーマンソルバー, rotated-hybrid solver
+- [educational-example] method:minmod — Minmod / Minmod — https://hrkoyama.github.io/numerical-methods-atlas/methods/minmod/index.json | aliases: minmod法, minmod limiter, minmod制限関数, minmod勾配制限
+- [educational-example] method:superbee — Superbee / Superbee — https://hrkoyama.github.io/numerical-methods-atlas/methods/superbee/index.json | aliases: superbee法, superbee limiter, superbee制限関数, スーパービー制限関数
+- [educational-example] method:mc — 単調中心勾配制限／MC / Monotonized central / MC — https://hrkoyama.github.io/numerical-methods-atlas/methods/mc/index.json | aliases: MC制限関数, MC limiter, monotonized central limiter, 単調中心制限関数
+- [educational-example] method:van-leer — Van Leer勾配制限 / Van Leer limiter — https://hrkoyama.github.io/numerical-methods-atlas/methods/van-leer/index.json | aliases: van Leer法, van Leer slope limiter, van Leer制限関数
+- [educational-example] method:van-albada — 切り詰めたVan Albada勾配制限 / Clipped Van Albada limiter — https://hrkoyama.github.io/numerical-methods-atlas/methods/van-albada/index.json | aliases: van Albada法, van Albada limiter, van Albada制限関数
+- [educational-example] method:tvb — TVB修正minmod / TVB modified minmod — https://hrkoyama.github.io/numerical-methods-atlas/methods/tvb/index.json | aliases: TVB法, TVB limiter, TVB制限関数, TVB modified minmod
+- [educational-example] method:positive-scaling — 平均を保つ正値状態スケーリング / Mean-preserving positive-state scaling — https://hrkoyama.github.io/numerical-methods-atlas/methods/positive-scaling/index.json | aliases: 正値性スケーリング, 正値性保持スケーリング, positive state scaling, mean preserving scaling
+- [educational-example] method:forward-euler — 前進Euler法 / Forward Euler — https://hrkoyama.github.io/numerical-methods-atlas/methods/forward-euler/index.json | aliases: 前進オイラー法, 陽的Euler法, 陽的オイラー法, explicit Euler, forward Euler method
+- [educational-example] method:backward-euler — 後退Euler法 / Backward Euler — https://hrkoyama.github.io/numerical-methods-atlas/methods/backward-euler/index.json | aliases: 後退オイラー法, 陰的Euler法, 陰的オイラー法, implicit Euler, backward Euler method
+- [educational-example] method:heun — Heun法／SSPRK(2,2) / Heun / SSPRK(2,2) — https://hrkoyama.github.io/numerical-methods-atlas/methods/heun/index.json | aliases: ホイン法, SSPRK22, SSPRK2, SSP RK2, explicit trapezoidal method, 陽的台形則
+- [educational-example] method:explicit-midpoint — 陽的中点RK2 / Explicit midpoint RK2 — https://hrkoyama.github.io/numerical-methods-atlas/methods/explicit-midpoint/index.json | aliases: 陽的中点法, explicit midpoint method, midpoint RK2
+- [educational-example] method:ralston — Ralston RK2 / Ralston RK2 — https://hrkoyama.github.io/numerical-methods-atlas/methods/ralston/index.json | aliases: Ralston法, ラルストン法, Ralston method
+- [educational-example] method:kutta3 — Kutta RK3 / Kutta RK3 — https://hrkoyama.github.io/numerical-methods-atlas/methods/kutta3/index.json | aliases: Kuttaの3次法, クッタの3次法, Kutta third order
+- [educational-example] method:ssprk33 — SSPRK(3,3) / SSPRK(3,3) — https://hrkoyama.github.io/numerical-methods-atlas/methods/ssprk33/index.json | aliases: SSPRK33, SSPRK3, Shu-Osher RK3, SSP RK3, TVD RK3
+- [educational-example] method:ssprk43 — SSPRK(4,3) / SSPRK(4,3) — https://hrkoyama.github.io/numerical-methods-atlas/methods/ssprk43/index.json | aliases: SSPRK43, SSP RK(4,3), 4段3次SSPRK
+- [educational-example] method:rk4 — 古典的RK4 / Classical RK4 — https://hrkoyama.github.io/numerical-methods-atlas/methods/rk4/index.json | aliases: RK4法, 古典的Runge-Kutta法, classical Runge-Kutta, classical fourth-order Runge-Kutta, 4次ルンゲクッタ法
+- [educational-example] method:ssprk54 — SSPRK(5,4) / SSPRK(5,4) — https://hrkoyama.github.io/numerical-methods-atlas/methods/ssprk54/index.json | aliases: SSPRK54, SSP RK(5,4), 5段4次SSPRK
+- [educational-example] method:implicit-midpoint — 陰的中点則 / Implicit midpoint — https://hrkoyama.github.io/numerical-methods-atlas/methods/implicit-midpoint/index.json | aliases: 陰的中点法, implicit midpoint rule
+- [educational-example] method:leapfrog — 2ステップleapfrog法 / Two-step leapfrog — https://hrkoyama.github.io/numerical-methods-atlas/methods/leapfrog/index.json | aliases: leapfrog法, リープフロッグ法, two step leapfrog
+- [educational-example] method:crank-nicolson — Crank–Nicolson法 / Crank–Nicolson — https://hrkoyama.github.io/numerical-methods-atlas/methods/crank-nicolson/index.json | aliases: Crank Nicolson, Crank-Nicolson法, クランク・ニコルソン法, CN法
+- [educational-example] method:bdf2 — BDF2 / BDF2 — https://hrkoyama.github.io/numerical-methods-atlas/methods/bdf2/index.json | aliases: BDF2法, 2次後退微分公式, second order backward differentiation formula
+- [educational-example] method:sdirk2 — L安定なSDIRK2 / L-stable SDIRK2 — https://hrkoyama.github.io/numerical-methods-atlas/methods/sdirk2/index.json | aliases: SDIRK2法, 2次SDIRK, L-stable SDIRK2
+- [educational-example] method:imex-euler — IMEX Euler / IMEX Euler — https://hrkoyama.github.io/numerical-methods-atlas/methods/imex-euler/index.json | aliases: IMEX Euler法, IMEXオイラー法, implicit explicit Euler
+- [educational-example] method:step-doubling — 適応SDIRK2／ステップ倍分割 / Adaptive SDIRK2 / step doubling — https://hrkoyama.github.io/numerical-methods-atlas/methods/step-doubling/index.json | aliases: ステップ倍分割法, step doubling, 適応SDIRK2, adaptive SDIRK2
+- [educational-example] method:symplectic-euler — シンプレクティックEuler法 / Symplectic Euler — https://hrkoyama.github.io/numerical-methods-atlas/methods/symplectic-euler/index.json | aliases: symplectic Euler法, symplectic Euler method, シンプレクティックオイラー法
+- [educational-example] method:verlet — 速度Verlet／粒子leapfrog法 / Velocity Verlet / particle leapfrog — https://hrkoyama.github.io/numerical-methods-atlas/methods/verlet/index.json | aliases: Verlet法, ベルレ法, 速度ベルレ法, velocity Verlet, particle leapfrog
+- [educational-example] method:yoshida4 — 吉田の4次合成法 / Yoshida fourth-order composition — https://hrkoyama.github.io/numerical-methods-atlas/methods/yoshida4/index.json | aliases: Yoshida4, Yoshida fourth order, 吉田法, 吉田4次法
+- [educational-example] method:thomas — Thomas法／三重対角消去 / Thomas tridiagonal elimination — https://hrkoyama.github.io/numerical-methods-atlas/methods/thomas/index.json | aliases: Thomas algorithm, トーマス法, トーマスアルゴリズム, 三重対角行列算法, TDMA
+- [educational-example] method:jacobi-iteration — Jacobi反復 / Jacobi iteration — https://hrkoyama.github.io/numerical-methods-atlas/methods/jacobi-iteration/index.json | aliases: Jacobi法, Jacobi反復法, ヤコビ法, ヤコビ反復法, Jacobi iteration
+- [educational-example] method:gauss-seidel — Gauss–Seidel反復 / Gauss–Seidel iteration — https://hrkoyama.github.io/numerical-methods-atlas/methods/gauss-seidel/index.json | aliases: Gauss Seidel, Gauss-Seidel法, Gauss-Seidel反復法, ガウス・ザイデル法, ガウスザイデル法
+- [educational-example] method:sor — 逐次過緩和法／SOR / Successive over-relaxation / SOR — https://hrkoyama.github.io/numerical-methods-atlas/methods/sor/index.json | aliases: SOR法, 逐次過緩和, 過緩和法, successive over relaxation
+- [educational-example] method:cg — 共役勾配法 / Conjugate gradients — https://hrkoyama.github.io/numerical-methods-atlas/methods/cg/index.json | aliases: CG法, conjugate gradient, conjugate gradient method, 共役勾配, 共役勾配法
+- [educational-example] method:rbgs — 赤黒Gauss–Seidel法 / Red-black Gauss–Seidel — https://hrkoyama.github.io/numerical-methods-atlas/methods/rbgs/index.json | aliases: RBGS法, red black Gauss Seidel, レッドブラックGauss-Seidel法, 赤黒Gauss-Seidel法, 赤黒ガウスザイデル法
+- [educational-example] method:multigrid — 幾何マルチグリッドVサイクル / Geometric multigrid V-cycle — https://hrkoyama.github.io/numerical-methods-atlas/methods/multigrid/index.json | aliases: マルチグリッド法, 多重格子法, multigrid method, geometric multigrid, GMG, V-cycle, Vサイクル
+- [educational-example] method:gmres — 再始動GMRES / Restarted GMRES — https://hrkoyama.github.io/numerical-methods-atlas/methods/gmres/index.json | aliases: GMRES法, 一般化最小残差法, generalized minimal residual, restarted GMRES
+- [educational-example] method:bicgstab — BiCGSTAB / BiCGSTAB — https://hrkoyama.github.io/numerical-methods-atlas/methods/bicgstab/index.json | aliases: BiCGSTAB法, Bi-CGSTAB, stabilized biconjugate gradient
+- [educational-example] method:jacobi-preconditioner — Jacobi／対角前処理 / Jacobi / diagonal preconditioning — https://hrkoyama.github.io/numerical-methods-atlas/methods/jacobi-preconditioner/index.json | aliases: Jacobi前処理, ヤコビ前処理, 対角前処理, diagonal preconditioner, Jacobi preconditioner
+- [educational-example] method:ilu0 — ピボット選択なしILU(0) / Unpivoted ILU(0) — https://hrkoyama.github.io/numerical-methods-atlas/methods/ilu0/index.json | aliases: ILU(0), ILU0, 不完全LU分解, zero fill incomplete LU, incomplete LU factorization
+- [educational-example] method:newton — Armijo減衰Newton法 / Armijo-damped Newton — https://hrkoyama.github.io/numerical-methods-atlas/methods/newton/index.json | aliases: Newton法, ニュートン法, Newton method, damped Newton, 減衰Newton法, Armijo Newton
+- [educational-example] method:newton-krylov — 組み立てたJacobianによるNewton–Krylov法 / Newton–Krylov with assembled Jacobian — https://hrkoyama.github.io/numerical-methods-atlas/methods/newton-krylov/index.json | aliases: Newton Krylov, Newton-Krylov法, ニュートン・クリロフ法, Newton Krylov method
+- [educational-example] method:dual-time — 二重時間積分 / Dual time stepping — https://hrkoyama.github.io/numerical-methods-atlas/methods/dual-time/index.json | aliases: dual time stepping, デュアルタイムステッピング, 二重時間積分法, 二重時間法
+- [educational-example] method:residual-distribution — スカラー残差分配法 / Scalar residual distribution — https://hrkoyama.github.io/numerical-methods-atlas/methods/residual-distribution/index.json | aliases: residual distribution scheme, 残差分配法, 残差分布法, RD法
+- [educational-example] method:low-mach-preconditioning — 低Mach数のPDE前処理 / Low-Mach PDE preconditioning — https://hrkoyama.github.io/numerical-methods-atlas/methods/low-mach-preconditioning/index.json | aliases: low Mach preconditioning, 低マッハ数前処理, 低Mach数前処理, PDE preconditioning
+- [educational-example] method:ct — 制約輸送法／CT / Constrained transport / CT — https://hrkoyama.github.io/numerical-methods-atlas/methods/ct/index.json | aliases: CT法, constrained transport, 制約輸送, 制約輸送法
+- [educational-example] method:glm — GLM発散クリーニング / GLM divergence cleaning — https://hrkoyama.github.io/numerical-methods-atlas/methods/glm/index.json | aliases: GLM法, GLM divergence cleaning, divergence cleaning, 発散クリーニング, div cleaning
+- [educational-example] method:projection — MAC圧力射影法 / MAC pressure projection — https://hrkoyama.github.io/numerical-methods-atlas/methods/projection/index.json | aliases: 射影法, 圧力射影法, projection method, MAC projection, pressure projection
+- [educational-example] method:d2q9-bgk — D2Q9–BGK衝突・並進 / D2Q9–BGK collision and streaming — https://hrkoyama.github.io/numerical-methods-atlas/methods/d2q9-bgk/index.json | aliases: LBM, LBM法, lattice Boltzmann, lattice Boltzmann method, 格子Boltzmann法, 格子ボルツマン法, D2Q9 BGK, D2Q9-BGK法, D2Q9, BGK collision
+- [educational-example] method:guo — Guo外力 / Guo forcing — https://hrkoyama.github.io/numerical-methods-atlas/methods/guo/index.json | aliases: Guo forcing, Guo外力法, Guo forcing scheme
+- [educational-example] method:bounce-back — 中間壁バウンスバック / Half-way bounce-back — https://hrkoyama.github.io/numerical-methods-atlas/methods/bounce-back/index.json | aliases: bounce back, バウンスバック, バウンスバック境界条件, halfway bounce back, half way bounce back, 中間壁バウンスバック境界
+- [educational-example] method:hyperbolic-diffusion — 1次の双曲型拡散ベースライン / First-order hyperbolic diffusion baseline — https://hrkoyama.github.io/numerical-methods-atlas/methods/hyperbolic-diffusion/index.json | aliases: 双曲型拡散法, 双曲型拡散, hyperbolic diffusion method, Nishikawa hyperbolic diffusion, 西川の双曲型拡散法
+- [educational-example] method:sph — SPHカーネル再構成 / SPH kernel reconstruction — https://hrkoyama.github.io/numerical-methods-atlas/methods/sph/index.json | aliases: SPH法, smoothed particle hydrodynamics, 平滑化粒子法, SPH kernel interpolation, 平滑化粒子流体力学, 粒子法と平滑化粒子流体力学
+- [educational-example] method:ale — ALE一様状態・幾何保存モデル / ALE uniform-state / geometric-conservation model — https://hrkoyama.github.io/numerical-methods-atlas/methods/ale/index.json | aliases: ALE法, 任意ラグランジュ・オイラー法, 任意ラグランジュオイラー法, Arbitrary Lagrangian Eulerian, arbitrary Lagrangian Eulerian method
+- [educational-example] method:gsph — Godunov SPH／GSPH / Godunov SPH / GSPH — https://hrkoyama.github.io/numerical-methods-atlas/methods/gsph/index.json | aliases: GSPH法, Godunov SPH, Godunov smoothed particle hydrodynamics, ゴドノフSPH, Inutsuka GSPH, Inutuka GSPH, 犬塚のGSPH
+- [educational-example] method:cic — Cloud-in-cellの割当てと補間 / Cloud-in-cell assignment and interpolation — https://hrkoyama.github.io/numerical-methods-atlas/methods/cic/index.json | aliases: CIC法, cloud in cell
+- [educational-example] method:pm — FFT粒子格子力 / FFT particle–mesh forces — https://hrkoyama.github.io/numerical-methods-atlas/methods/pm/index.json | aliases: PM法, particle mesh, 粒子格子法, particle mesh method
+- [educational-example] method:barnes-hut — Barnes–Hut八分木 / Barnes–Hut octree — https://hrkoyama.github.io/numerical-methods-atlas/methods/barnes-hut/index.json | aliases: Barnes Hut, Barnes-Hut法, バーンズ・ハット法, Barnes Hut tree, BH tree
+- [educational-example] method:multipole — 単極と2次モーメント展開 / Monopole and second-moment expansion — https://hrkoyama.github.io/numerical-methods-atlas/methods/multipole/index.json | aliases: 多重極展開, multipole expansion, 単極と2次モーメント, monopole and second moment expansion
+- [educational-example] method:hockney — 孤立境界の倍格子FFT畳み込み / Isolated doubled-grid FFT convolution — https://hrkoyama.github.io/numerical-methods-atlas/methods/hockney/index.json | aliases: Hockney法, Hockney-Eastwood法, ホックニー法, isolated boundary FFT, isolated FFT convolution
+- [educational-example] method:slab — 水平周期スラブGreen関数FFT / Horizontal-periodic slab Green-function FFT — https://hrkoyama.github.io/numerical-methods-atlas/methods/slab/index.json | aliases: slab gravity, スラブ重力, slab Green function, 水平周期境界の重力, 水平周期スラブ境界
+- [reading-only] method:p3m — P³M短距離補正 / P³M short-range correction — https://hrkoyama.github.io/numerical-methods-atlas/methods/p3m/index.json | aliases: P3M, P^3M, P³M法, particle particle particle mesh
+- [reading-only] method:treepm — TreePM力分割 / TreePM force splitting — https://hrkoyama.github.io/numerical-methods-atlas/methods/treepm/index.json | aliases: TreePM法, tree PM, Tree Particle Mesh, ツリーPM法
+- [educational-example] method:fmm — 高速多重極法の移動演算 / Fast multipole translations — https://hrkoyama.github.io/numerical-methods-atlas/methods/fmm/index.json | aliases: FMM法, fast multipole method, 高速多重極法, 高速多重極展開法
+- [educational-example] method:keep — 直交座標の原KEEP分割流束 / Original Cartesian KEEP split flux — https://hrkoyama.github.io/numerical-methods-atlas/methods/keep/index.json | aliases: KEEP法, KEEPスキーム, KEEP scheme, kinetic energy and entropy preserving, 運動エネルギー・エントロピー保存法
+- [educational-example] method:legendre-basis — Legendreモード基底・正規直交化 / Legendre modal basis / orthonormal scaling — https://hrkoyama.github.io/numerical-methods-atlas/methods/legendre-basis/index.json | aliases: Legendre基底, Legendre polynomials, ルジャンドル基底, ルジャンドル多項式
+- [educational-example] method:nodal-basis — Lagrange節点基底・GLL選点法 / Lagrange nodal basis / GLL collocation — https://hrkoyama.github.io/numerical-methods-atlas/methods/nodal-basis/index.json | aliases: Lagrange基底, Lagrange interpolation basis, ラグランジュ基底, 節点基底, GLL, Gauss-Lobatto-Legendre
+- [educational-example] method:hlld — HLLDのMHDリーマン解法 / HLLD MHD Riemann solver — https://hrkoyama.github.io/numerical-methods-atlas/methods/hlld/index.json | aliases: HLLD法, HLLD流束, HLLD solver, HLLDリーマンソルバー
+- [educational-example] method:ppm — 制限付きPPM再構成 / Limited PPM reconstruction — https://hrkoyama.github.io/numerical-methods-atlas/methods/ppm/index.json | aliases: PPM法, piecewise parabolic method, 区分放物線法
+- [educational-example] method:characteristic-reconstruction — Eulerの特性変数再構成 / Euler characteristic reconstruction — https://hrkoyama.github.io/numerical-methods-atlas/methods/characteristic-reconstruction/index.json | aliases: 特性変数再構成, 特性再構成, characteristic reconstruction, characteristic variable reconstruction
+- [educational-example] method:weno-z — 有限差分WENO5-Z / FD WENO5-Z — https://hrkoyama.github.io/numerical-methods-atlas/methods/weno-z/index.json | aliases: WENO-Z, WENO5Z, WENO-Z法, WENO, WENO法, WENOスキーム
+- [educational-example] method:ausm — AUSM系列の流束分割 / AUSM-family flux splitting — https://hrkoyama.github.io/numerical-methods-atlas/methods/ausm/index.json | aliases: AUSM法, AUSM流束, advection upstream splitting method
+- [educational-example] method:ewald — Ewald法 / Ewald summation — https://hrkoyama.github.io/numerical-methods-atlas/methods/ewald/index.json | aliases: Ewald summation, エワルド法, エバルト法, エワルド和
+- [educational-example] method:pme — Particle Mesh Ewald（PME） / Particle mesh Ewald / PME — https://hrkoyama.github.io/numerical-methods-atlas/methods/pme/index.json | aliases: PME法, particle mesh Ewald, 粒子メッシュEwald法
+- [educational-example] method:spme — Smooth PME（SPME） / Smooth particle mesh Ewald / SPME — https://hrkoyama.github.io/numerical-methods-atlas/methods/spme/index.json | aliases: SPME法, smooth PME, smooth particle mesh Ewald
+- [educational-example] method:slab-ewald — スラブ静電場と2次元周期Ewald / Slab electrostatics and 2D-periodic Ewald — https://hrkoyama.github.io/numerical-methods-atlas/methods/slab-ewald/index.json | aliases: 2D periodic Ewald, 2次元周期Ewald, slab Ewald, スラブEwald法
+- [educational-example] method:schrodinger — Schrödinger固有値問題 / Schrodinger eigenproblems — https://hrkoyama.github.io/numerical-methods-atlas/methods/schrodinger/index.json | aliases: シュレーディンガー, Schrödinger equation, electronic Hamiltonian
+- [educational-example] method:electronic-bases — 電子状態計算の基底 / Electronic-structure basis sets — https://hrkoyama.github.io/numerical-methods-atlas/methods/electronic-bases/index.json | aliases: Gaussian, Slater, 平面波, plane waves, basis set
+- [educational-example] method:hartree-fock — Hartree–Fock法 / Hartree–Fock — https://hrkoyama.github.io/numerical-methods-atlas/methods/hartree-fock/index.json | aliases: HF, RHF, UHF, ROHF, ハートリー・フォック
+- [educational-example] method:kohn-sham-dft — Kohn–Sham密度汎関数法 / Kohn–Sham density functional theory / DFT — https://hrkoyama.github.io/numerical-methods-atlas/methods/kohn-sham-dft/index.json | aliases: DFT, 密度汎関数法, 密度汎関数理論, コーン・シャム, density functional theory
+- [educational-example] method:scf — 自己無撞着場反復（SCF） / Self-consistent field iteration / SCF — https://hrkoyama.github.io/numerical-methods-atlas/methods/scf/index.json | aliases: 自己無撞着場, self consistency, density mixing
+- [reading-only] method:diis — Pulay / DIIS加速 / Pulay / DIIS acceleration — https://hrkoyama.github.io/numerical-methods-atlas/methods/diis/index.json | aliases: Pulay, DIIS, プーレイ
+- [educational-example] method:hartree-poisson — Coulomb・Hartreeポテンシャル / Coulomb and Hartree potentials — https://hrkoyama.github.io/numerical-methods-atlas/methods/hartree-poisson/index.json | aliases: Hartree potential, 電子密度, Coulomb
+- [educational-example] method:xc-functionals — LDA・GGA・hybrid汎関数 / LDA, GGA and hybrid functionals — https://hrkoyama.github.io/numerical-methods-atlas/methods/xc-functionals/index.json | aliases: LDA, GGA, meta-GGA, hybrid, PBE, PBE0, SCAN, B3LYP, 交換相関汎関数
+- [educational-example] method:pseudopotentials — 擬ポテンシャル・PAW / Pseudopotentials and PAW — https://hrkoyama.github.io/numerical-methods-atlas/methods/pseudopotentials/index.json | aliases: 擬ポテンシャル, PAW, norm-conserving, ultrasoft
+- [educational-example] method:k-point — 周期電子状態とk点 / Periodic electronic structure and k-point sampling — https://hrkoyama.github.io/numerical-methods-atlas/methods/k-point/index.json | aliases: k点, Monkhorst–Pack, Bloch, Brillouin zone
+- [reading-only] method:band-symmetry — バンド計算の対称群・既約表現 / Band symmetry groups and irreducible representations — https://hrkoyama.github.io/numerical-methods-atlas/methods/band-symmetry/index.json | aliases: 対称群, 群論, space group, point group, little group, 小群, 既約表現, irreps, バンド計算, 対称性, Kramers, 二重群, double group, nonsymmorphic, glide, screw, SOC, TRIM, Bilbao, SeeK-path
+- [educational-example] method:mp2 — MP2摂動論 / MP2 perturbation theory — https://hrkoyama.github.io/numerical-methods-atlas/methods/mp2/index.json | aliases: Møller–Plesset, メラー・プレセット
+- [educational-example] method:configuration-interaction — 配置間相互作用（CI） / Configuration interaction / CI — https://hrkoyama.github.io/numerical-methods-atlas/methods/configuration-interaction/index.json | aliases: CI, CISD, FCI, 配置間相互作用
+- [reading-only] method:coupled-cluster — 結合クラスター・CCSD(T) / Coupled cluster / CCSD(T) — https://hrkoyama.github.io/numerical-methods-atlas/methods/coupled-cluster/index.json | aliases: CC, CCSD, CCSD(T), CCSDT, 結合クラスター
+- [reading-only] method:multireference — CASSCF・多参照法 / CASSCF and multireference methods — https://hrkoyama.github.io/numerical-methods-atlas/methods/multireference/index.json | aliases: CAS, CASSCF, CASPT2, NEVPT2, 多参照法, 活性空間
+- [reading-only] method:tddft — 時間依存DFT / Time-dependent density functional theory / TDDFT — https://hrkoyama.github.io/numerical-methods-atlas/methods/tddft/index.json | aliases: TDDFT, Runge–Gross, 時間依存密度汎関数, linear response
+- [reading-only] method:quantum-monte-carlo — 量子Monte Carlo / Quantum Monte Carlo — https://hrkoyama.github.io/numerical-methods-atlas/methods/quantum-monte-carlo/index.json | aliases: VMC, DMC, fixed node, 量子モンテカルロ
+- [reading-only] method:dmrg — DMRG・テンソルネットワーク / DMRG and tensor networks — https://hrkoyama.github.io/numerical-methods-atlas/methods/dmrg/index.json | aliases: DMRG, MPS, tensor networks, 密度行列繰り込み群
+- [educational-example] method:fdtd — Yee FDTD / Yee finite-difference time-domain method — https://hrkoyama.github.io/numerical-methods-atlas/methods/fdtd/index.json | aliases: FDTD法, finite difference time domain, 有限差分時間領域法, Yee法
+- [educational-example] method:pic — Particle-in-Cell（PIC） / Particle-in-cell / PIC — https://hrkoyama.github.io/numerical-methods-atlas/methods/pic/index.json | aliases: PIC法, particle in cell, 粒子セル法, 粒子インセル法
+- [educational-example] method:amg — 代数的マルチグリッド（AMG） / Algebraic multigrid / AMG — https://hrkoyama.github.io/numerical-methods-atlas/methods/amg/index.json | aliases: AMG法, algebraic multigrid, 代数マルチグリッド, 代数的多重格子法
+- [educational-example] method:qr-svd — QR・SVD・最小二乗 / QR, SVD and least squares — https://hrkoyama.github.io/numerical-methods-atlas/methods/qr-svd/index.json | aliases: QR分解, SVD, 特異値分解, singular value decomposition, least squares, 最小二乗法
+- [educational-example] method:eigensolvers — Krylov固有値解法 / Krylov eigenvalue solvers — https://hrkoyama.github.io/numerical-methods-atlas/methods/eigensolvers/index.json | aliases: 固有値解法, eigenvalue solver, Krylov eigensolver, クリロフ固有値法
+- [educational-example] method:splines — スプライン補間 / Spline interpolation — https://hrkoyama.github.io/numerical-methods-atlas/methods/splines/index.json | aliases: スプライン, スプライン補間法, spline interpolation
+- [educational-example] method:quadrature — Gauss求積・適応積分 / Gaussian and adaptive quadrature — https://hrkoyama.github.io/numerical-methods-atlas/methods/quadrature/index.json | aliases: 数値求積, 数値積分, Gauss求積, Gaussian quadrature, ガウス求積, 適応積分
+- [educational-example] method:chebyshev — Chebyshev近似 / Chebyshev approximation — https://hrkoyama.github.io/numerical-methods-atlas/methods/chebyshev/index.json | aliases: チェビシェフ近似, チェビシェフ多項式, Chebyshev polynomials, Chebyshev approximation
+- [educational-example] method:wavelets — ウェーブレット / Wavelets — https://hrkoyama.github.io/numerical-methods-atlas/methods/wavelets/index.json | aliases: ウェーブレット変換, wavelet transform, wavelet method
+- [educational-example] method:optimization — 勾配法・準Newton法 / Gradient and quasi-Newton optimization — https://hrkoyama.github.io/numerical-methods-atlas/methods/optimization/index.json | aliases: 数値最適化, 勾配降下法, 準Newton法, 準ニュートン法, gradient descent, quasi Newton, Bratu, λ推定, パラメータ推定, 逆問題, inverse problem, parameter identification, projected gradient, Armijo, 複数パラメータ推定, 正則化, 識別可能性, Tikhonov regularization, identifiability, singular values, multi-parameter inverse problem
+- [educational-example] method:monte-carlo — Monte Carlo積分 / Monte Carlo integration — https://hrkoyama.github.io/numerical-methods-atlas/methods/monte-carlo/index.json | aliases: モンテカルロ法, モンテカルロ積分, Monte Carlo method, Monte Carlo integration
+- [educational-example] method:mcmc — Markov連鎖Monte Carlo / Markov-chain Monte Carlo / MCMC — https://hrkoyama.github.io/numerical-methods-atlas/methods/mcmc/index.json | aliases: MCMC法, Markov chain Monte Carlo, マルコフ連鎖モンテカルロ, マルコフ連鎖Monte Carlo
+- [educational-example] method:sde — 確率微分方程式 / Stochastic differential equations — https://hrkoyama.github.io/numerical-methods-atlas/methods/sde/index.json | aliases: SDE, SDE法, stochastic differential equation, 確率微分方程式法
+- [educational-example] method:adjoint — 陰関数微分・随伴法 / Implicit differentiation and adjoint methods — https://hrkoyama.github.io/numerical-methods-atlas/methods/adjoint/index.json | aliases: 随伴法, 随伴解析, adjoint method, adjoint analysis, 陰関数微分, implicit differentiation, parameter sensitivity, パラメータ感度, Bratu, 随伴法・逆問題, Adjoint methods and inverse problems
+- [educational-example] method:radiation-transport — 輻射輸送・モーメント法 / Radiation transport and moment methods — https://hrkoyama.github.io/numerical-methods-atlas/methods/radiation-transport/index.json | aliases: 放射輸送法, radiative transfer, radiation transport, 放射モーメント法, 輻射輸送法, 輻射モーメント法, 放射輸送・モーメント法, グレー近似, 灰色近似, grey approximation, gray approximation, 輻射拡散近似, 放射拡散近似, radiation diffusion approximation
+- [educational-example] method:dsmc — DSMC・運動論輸送 / DSMC and kinetic transport — https://hrkoyama.github.io/numerical-methods-atlas/methods/dsmc/index.json | aliases: DSMC法, direct simulation Monte Carlo, 直接シミュレーションモンテカルロ法
+- [educational-example] method:dae — 微分代数方程式（DAE） / Differential-algebraic equations / DAE — https://hrkoyama.github.io/numerical-methods-atlas/methods/dae/index.json | aliases: DAE法, differential algebraic equation, 微分代数方程式法
+- [educational-example] method:automatic-differentiation — 自動微分 / Automatic differentiation — https://hrkoyama.github.io/numerical-methods-atlas/methods/automatic-differentiation/index.json | aliases: AD, 自動微分法, automatic differentiation, アルゴリズム微分, Bratu, JVP, forward mode, 前進モード, 双対数
+- [educational-example] method:pinn-operators — PINN・ニューラル演算子 / PINNs and neural operators — https://hrkoyama.github.io/numerical-methods-atlas/methods/pinn-operators/index.json | aliases: PINN, PINN法, physics informed neural network, 物理情報ニューラルネットワーク, neural operator, ニューラルオペレーター
+- [educational-example] method:velocity-rescaling — 単純な速度スケーリング / Direct velocity rescaling — https://hrkoyama.github.io/numerical-methods-atlas/methods/velocity-rescaling/index.json | aliases: ベロシティースケーリング, ベロシティスケーリング, velocity scaling, simple velocity rescaling
+- [educational-example] method:berendsen-thermostat — Berendsen弱結合サーモスタット / Berendsen weak-coupling thermostat — https://hrkoyama.github.io/numerical-methods-atlas/methods/berendsen-thermostat/index.json | aliases: ベルンゼン, Berendsen thermostat, weak coupling
+- [planned] method:andersen-thermostat — Andersenサーモスタット / Andersen thermostat — https://hrkoyama.github.io/numerical-methods-atlas/methods/andersen-thermostat/index.json | aliases: アンダーセン, stochastic collisions
+- [educational-example] method:langevin-thermostat — Langevinサーモスタット / Langevin thermostat — https://hrkoyama.github.io/numerical-methods-atlas/methods/langevin-thermostat/index.json | aliases: ランジュバン, ランジュヴァン, friction and noise
+- [planned] method:nose-thermostat — Noséの拡張系 / Nosé extended-system thermostat — https://hrkoyama.github.io/numerical-methods-atlas/methods/nose-thermostat/index.json | aliases: ノセ, 能勢, Nose thermostat, extended system
+- [educational-example] method:nose-hoover — Nosé–Hooverサーモスタット / Nosé–Hoover thermostat — https://hrkoyama.github.io/numerical-methods-atlas/methods/nose-hoover/index.json | aliases: のせフーバー, ノセフーバー, ノセ・フーバー, 能勢・フーバー, Nose-Hoover
+- [educational-example] method:nose-hoover-chains — Nosé–Hoover chain / Nosé–Hoover chains — https://hrkoyama.github.io/numerical-methods-atlas/methods/nose-hoover-chains/index.json | aliases: ノセ・フーバー鎖, NHC, Nose-Hoover chain
+- [educational-example] method:stochastic-velocity-rescaling — 確率的速度リスケーリング（CSVR） / Stochastic velocity rescaling (CSVR) — https://hrkoyama.github.io/numerical-methods-atlas/methods/stochastic-velocity-rescaling/index.json | aliases: CSVR, Bussi–Donadio–Parrinello, Bussi thermostat, v-rescale, canonical velocity rescaling, 確率的速度スケーリング
+- [planned] method:gaussian-isokinetic — Gaussian isokineticサーモスタット / Gaussian isokinetic thermostat — https://hrkoyama.github.io/numerical-methods-atlas/methods/gaussian-isokinetic/index.json | aliases: ガウス等運動エネルギー, isokinetic constraint
+- [planned] method:generalized-langevin — 一般化Langevin・GLE / Generalized Langevin equation (GLE) — https://hrkoyama.github.io/numerical-methods-atlas/methods/generalized-langevin/index.json | aliases: 一般化ランジュバン, colored-noise thermostat, 有色雑音
+- [planned] method:dpd-thermostat — DPDサーモスタット / DPD pair thermostat — https://hrkoyama.github.io/numerical-methods-atlas/methods/dpd-thermostat/index.json | aliases: 散逸粒子動力学, dissipative particle dynamics, pairwise thermostat
+- [planned] method:lowe-andersen — Lowe–Andersenサーモスタット / Lowe–Andersen thermostat — https://hrkoyama.github.io/numerical-methods-atlas/methods/lowe-andersen/index.json | aliases: ロウ・アンダーセン, Lowe Andersen
+- [educational-example] method:born-oppenheimer-md — Born–Oppenheimer分子動力学（BOMD） / Born–Oppenheimer molecular dynamics / BOMD — https://hrkoyama.github.io/numerical-methods-atlas/methods/born-oppenheimer-md/index.json | aliases: BOMD, Born Oppenheimer MD, Born–Oppenheimer MD, ボルンオッペンハイマー法, ボルン–オッペンハイマー法, ボルン・オッペンハイマー分子動力学
+- [educational-example] method:car-parrinello-md — カー–パリネロ法（CPMD） / Car–Parrinello molecular dynamics / CPMD — https://hrkoyama.github.io/numerical-methods-atlas/methods/car-parrinello-md/index.json | aliases: CPMD, Car Parrinello, Car–Parrinello, Car Parrinello MD, カー・パリネロ法, カーパリネロ法, 第一原理分子動力学
+- [educational-example] method:lie-trotter — Lie–Trotter分割 / Lie–Trotter splitting — https://hrkoyama.github.io/numerical-methods-atlas/methods/lie-trotter/index.json | aliases: Lie-Trotter splitting, Lie Trotter splitting, Lie splitting, Trotter splitting, Lie–Trotter分割法, リー・トロッター分割, リートロッター分割, リー・トロッタ分割, 1次作用素分割
+- [educational-example] method:strang-splitting — Strang分割 / Strang splitting — https://hrkoyama.github.io/numerical-methods-atlas/methods/strang-splitting/index.json | aliases: Strang splitting, Strang splitting method, Strang分割法, ストラング分割, ストラング分割法, symmetric Strang splitting, Strang–Marchuk splitting, 2次作用素分割
+- [educational-example] method:level-set — レベルセット法 / Level-set method — https://hrkoyama.github.io/numerical-methods-atlas/methods/level-set/index.json | aliases: level set, level-set method, levelset, レベルセット, レベル・セット法, 界面捕獲, 符号付き距離関数
+- [reading-only] method:vof — VOF法／体積率による界面捕獲 / Volume-of-fluid / VOF — https://hrkoyama.github.io/numerical-methods-atlas/methods/vof/index.json | aliases: VOF, volume of fluid, volume-of-fluid method, 体積流体法, 体積率法, VOF法
+- [educational-example] method:spectral-element — スペクトル要素法（SEM） / Spectral element method (SEM) — https://hrkoyama.github.io/numerical-methods-atlas/methods/spectral-element/index.json | aliases: SEM, スペクトル要素, スペクトルエレメント法, spectral element, spectral-element method, spectral element method
+- [educational-example] method:flux-reconstruction — Flux Reconstruction法（FR法） / Flux reconstruction (FR) — https://hrkoyama.github.io/numerical-methods-atlas/methods/flux-reconstruction/index.json | aliases: FR, FR法, Flux Reconstruction, flux reconstruction method, 流束再構成法, CPR, correction procedure via reconstruction
+- [educational-example] method:q1-fem — Q1有限要素法（スカラー拡散・曲線座標ベクトルBVP） / Q1 FEM for scalar diffusion and mapped vector BVPs — https://hrkoyama.github.io/numerical-methods-atlas/methods/q1-fem/index.json | aliases: Q1 FEM, bilinear finite elements, 双線形有限要素法, mapped Q1, Q1有限要素法
+- [educational-example] method:lu-partial-pivoting — 部分ピボットLUと混合精度反復改良 / Partial-pivot LU and mixed-precision refinement — https://hrkoyama.github.io/numerical-methods-atlas/methods/lu-partial-pivoting/index.json | aliases: LU分解, 部分ピボット, Gaussian elimination with partial pivoting
+- [educational-example] method:cholesky — Cholesky分解と三角代入 / Cholesky factorization and triangular solves — https://hrkoyama.github.io/numerical-methods-atlas/methods/cholesky/index.json | aliases: コレスキー分解, 平方根法
+- [educational-example] method:minres — 対称不定値系の教育用MINRES / Educational MINRES for symmetric-indefinite systems — https://hrkoyama.github.io/numerical-methods-atlas/methods/minres/index.json | aliases: MINRES法, 最小残差法
+- [educational-example] method:lobpcg — SciPy LOBPCGによる一般化固有値比較 / Generalized eigenpairs with SciPy LOBPCG — https://hrkoyama.github.io/numerical-methods-atlas/methods/lobpcg/index.json | aliases: 局所最適ブロック前処理共役勾配法, Locally Optimal Block Preconditioned Conjugate Gradient
+- [educational-example] method:pseudo-arclength-continuation — 重み付き擬似弧長継続 / Weighted pseudo-arclength continuation — https://hrkoyama.github.io/numerical-methods-atlas/methods/pseudo-arclength-continuation/index.json | aliases: PALC, 擬似弧長法
+- [educational-example] method:jacobian-free-newton-krylov — Jacobian不要Newton–Krylov / Jacobian-free Newton-Krylov — https://hrkoyama.github.io/numerical-methods-atlas/methods/jacobian-free-newton-krylov/index.json | aliases: JFNK, Jacobian不要Newton–Krylov法
+- [educational-example] method:dogleg-trust-region — 小固定系のdogleg信頼領域法 / Dogleg trust regions for fixed small systems — https://hrkoyama.github.io/numerical-methods-atlas/methods/dogleg-trust-region/index.json | aliases: 信頼領域, dogleg, ドッグレッグ, trust region, Cauchy Gauss Newton
+- [educational-example] method:rk45 — Dormand–Prince RK45 / Dormand–Prince RK45 — https://hrkoyama.github.io/numerical-methods-atlas/methods/rk45/index.json | aliases: RK45, Dormand-Prince 5(4), DOPRI5, 埋込みRunge–Kutta
+- [educational-example] method:jameson-steady-rk — Jameson型の定常多段Runge–Kutta / Jameson-type steady multistage Runge–Kutta — https://hrkoyama.github.io/numerical-methods-atlas/methods/jameson-steady-rk/index.json | aliases: Jameson multistage, steady Runge-Kutta, 定常多段RK
+- [educational-example] method:shake — SHAKE拘束積分 / SHAKE constrained integration — https://hrkoyama.github.io/numerical-methods-atlas/methods/shake/index.json | aliases: SHAKE, SHAKE algorithm
+- [educational-example] method:rattle — RATTLE拘束積分 / RATTLE constrained integration — https://hrkoyama.github.io/numerical-methods-atlas/methods/rattle/index.json | aliases: RATTLE, RATTLE algorithm
+- [educational-example] method:gauss-kronrod — Gauss–Kronrod G7/K15 / Gauss–Kronrod G7/K15 — https://hrkoyama.github.io/numerical-methods-atlas/methods/gauss-kronrod/index.json | aliases: Gauss–Kronrod G7/K15
+- [educational-example] method:tanh-sinh — tanh–sinh二重指数求積 / Tanh–sinh double-exponential quadrature — https://hrkoyama.github.io/numerical-methods-atlas/methods/tanh-sinh/index.json | aliases: tanh–sinh二重指数求積, Tanh–sinh double-exponential quadrature
+- [educational-example] method:smolyak-sparse-grid — Smolyak疎格子求積 / Smolyak sparse-grid quadrature — https://hrkoyama.github.io/numerical-methods-atlas/methods/smolyak-sparse-grid/index.json | aliases: Smolyak疎格子求積, Smolyak sparse-grid quadrature
+- [educational-example] method:pchip — PCHIP単調3次Hermite補間 / PCHIP monotone cubic Hermite interpolation — https://hrkoyama.github.io/numerical-methods-atlas/methods/pchip/index.json | aliases: PCHIP単調3次Hermite補間, PCHIP monotone cubic Hermite interpolation
+- [educational-example] method:gillespie-ssa — Gillespie直接確率シミュレーション（SSA） / Gillespie direct stochastic simulation (SSA) — https://hrkoyama.github.io/numerical-methods-atlas/methods/gillespie-ssa/index.json | aliases: Gillespie SSA, direct method, chemical master equation, chemical reaction SSA, 確率反応シミュレーション
+- [educational-example] method:semi-lagrangian — セミラグランジュ法：所与球面回転の限定例 / Semi-Lagrangian transport: a limited prescribed sphere rotation — https://hrkoyama.github.io/numerical-methods-atlas/methods/semi-lagrangian/index.json | aliases: semi-Lagrangian, セミラグランジュ法
+- [educational-example] method:variable-eddington-factor — 可変Eddington因子（1D VEF） / Variable Eddington factor (1D VEF) — https://hrkoyama.github.io/numerical-methods-atlas/methods/variable-eddington-factor/index.json | aliases: VEF, variable Eddington factor, 可変エディントン因子, quasidiffusion, 準拡散法
+- [educational-example] method:variable-eddington-tensor — 可変Eddingtonテンソル（VET） / Variable Eddington tensor (VET) — https://hrkoyama.github.io/numerical-methods-atlas/methods/variable-eddington-tensor/index.json | aliases: VET, variable Eddington tensor, 可変エディントンテンソル, transport-derived closure
