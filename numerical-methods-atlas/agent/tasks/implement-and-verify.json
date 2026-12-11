@@ -3,10 +3,12 @@
   "id": "implement-and-verify",
   "goal": "Adapt a versioned numerical implementation and verify the changed problem without weakening its evidence.",
   "read": [
-    "https://hrkoyama.github.io/numerical-methods-atlas/code-and-data/examples.json",
-    "https://hrkoyama.github.io/numerical-methods-atlas/skills/0.1.0/nan-numerics/SKILL.md"
+    "https://hrkoyama.github.io/numerical-methods-atlas/agent/discovery/index.json",
+    "https://hrkoyama.github.io/numerical-methods-atlas/agent/discovery/cases.json"
   ],
   "procedure": [
+    "Start with the bounded discovery index. Match a stable identity and its scope; do not initially download the full method or validation registry.",
+    "Fetch only the selected contract, check its SHA-256 from cases.json, then verify its immutable archive and input hashes. A supplemental run command executes the whole named release; do not invent a case-only flag.",
     "Choose an execution record whose equation and boundary conventions match the task.",
     "Pin the archive, manifest and SHA-256; work in a fresh directory and keep the supplied evaluator unchanged.",
     "Run the smallest original check before editing and record the environment and result.",
@@ -20,5 +22,14 @@
     "measured checks with pass/fail",
     "difference between original and changed-problem validation",
     "remaining unverified regimes"
-  ]
+  ],
+  "optional_full_resources": [
+    "https://hrkoyama.github.io/numerical-methods-atlas/code-and-data/examples.json",
+    "https://hrkoyama.github.io/numerical-methods-atlas/skills/0.1.0/nan-numerics/SKILL.md"
+  ],
+  "retrieval_fallback": {
+    "markdown": "https://hrkoyama.github.io/numerical-methods-atlas/agent/discovery/cases.md",
+    "contract_markdown": "Replace a selected contract .json suffix with .md.",
+    "network_denial": "Report unavailable access honestly; do not invent source contents or a successful run."
+  }
 }

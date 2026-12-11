@@ -19,7 +19,8 @@ function localPath(url) {
 test('the agent manifest routes to existing scoped resources', () => {
   const manifest = json('numerical-methods-atlas/agent/manifest.json');
   assert.equal(manifest.schema_version, 1);
-  assert.equal(manifest.version, '0.2.0');
+  assert.equal(manifest.version, '0.3.0');
+  assert.equal(manifest.bootstrap_version, '0.2.0');
   for (const group of ['start','registries','task_profiles','executable_kits']) {
     for (const url of Object.values(manifest[group])) {
       const path = localPath(url);

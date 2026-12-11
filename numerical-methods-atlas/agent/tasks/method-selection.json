@@ -3,11 +3,11 @@
   "id": "method-selection",
   "goal": "Select a numerical method whose assumptions and evidence match the user's problem.",
   "read": [
-    "https://hrkoyama.github.io/numerical-methods-atlas/methods/index.json",
-    "https://hrkoyama.github.io/numerical-methods-atlas/methods/reviewed.json",
-    "https://hrkoyama.github.io/numerical-methods-atlas/methods/navigation.json"
+    "https://hrkoyama.github.io/numerical-methods-atlas/agent/discovery/index.json",
+    "https://hrkoyama.github.io/numerical-methods-atlas/agent/discovery/methods.json"
   ],
   "procedure": [
+    "Start with the bounded discovery index. Match a stable identity and its scope; do not initially download the full method or validation registry.",
     "Extract the equation, observable, units, geometry, boundaries, initial conditions, parameter regime and accuracy goal.",
     "Filter method records by stable ID and status; retrieve full records only for a short candidate list.",
     "Compare adopted variants, use and avoid conditions, limitations, linked test problems and actual execution evidence.",
@@ -19,5 +19,15 @@
     "required assumptions and missing information",
     "source URLs and evidence status",
     "verification plan and limitations"
-  ]
+  ],
+  "optional_full_resources": [
+    "https://hrkoyama.github.io/numerical-methods-atlas/methods/index.json",
+    "https://hrkoyama.github.io/numerical-methods-atlas/methods/reviewed.json",
+    "https://hrkoyama.github.io/numerical-methods-atlas/methods/navigation.json"
+  ],
+  "retrieval_fallback": {
+    "markdown": "https://hrkoyama.github.io/numerical-methods-atlas/agent/discovery/methods.md",
+    "contract_markdown": "Replace a selected contract .json suffix with .md.",
+    "network_denial": "Report unavailable access honestly; do not invent source contents or a successful run."
+  }
 }

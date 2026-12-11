@@ -1,0 +1,68 @@
+{
+  "schema_version": 1,
+  "policy": "Only reviewed case identities receive typed facets; leave other cases unknown. Do not infer a governing equation from an algorithm formula.",
+  "cases": [
+    {
+      "kind": "common",
+      "id": "bratu",
+      "problem_id": "bratu",
+      "spatial_dimension": 1,
+      "governing_equation_ids": [
+        "bratu"
+      ],
+      "geometry": "unit-interval",
+      "boundary": "homogeneous-dirichlet",
+      "reviewed_on": "2026-12-11",
+      "review_scope": "Exact fixed case only; spatial dimension is distinct from the algebraic system size.",
+      "evidence": [
+        {
+          "url": "https://hrkoyama.github.io/numerical-methods-atlas/code-and-data/examples.json",
+          "sha256": "3fd85a15483d2a8abcd06fc9523da0f4cc7e45d4a835f06355ac424fd5af8cb7",
+          "pointer": "/examples/8/boundaries/en",
+          "equals": "x∈[0,1], u(0)=u(1)=0; CSV includes both endpoints."
+        },
+        {
+          "url": "https://hrkoyama.github.io/catalog/atlas-test-problems.json",
+          "sha256": "a9f6439cd3e8219d2e6181a63207fdd2de69721260f512f76aa6c0117cf7ac8c",
+          "pointer": "/problems/42/name/en",
+          "equals": "One-dimensional Bratu boundary-value problem"
+        }
+      ]
+    },
+    {
+      "kind": "supplemental",
+      "id": "sa-amg",
+      "problem_id": "poisson-2d-sine",
+      "spatial_dimension": 2,
+      "governing_equation_ids": [
+        "poisson-laplace"
+      ],
+      "geometry": "unit-square",
+      "boundary": "homogeneous-dirichlet",
+      "reviewed_on": "2026-12-11",
+      "review_scope": "Exact fixed case only; spatial dimension is distinct from the algebraic system size.",
+      "evidence": [
+        {
+          "url": "https://hrkoyama.github.io/numerical-methods-atlas/validation/index.json",
+          "sha256": "4034ae3ba25485de7dc6b42817b8a512df0cdf6d2556498a208fbd318aa6358d",
+          "pointer": "/cases/0/assumptions/en",
+          "equals": "Dimensionless unit square, constant-positive-coefficient −Δu=f, homogeneous Dirichlet boundaries and five-point differences. Hierarchy setup receives no coordinates, mesh width or n; it uses the coefficient matrix and an implicit constant near-null candidate. A real SPD input is assumed; arbitrary indefinite problems are outside scope."
+        },
+        {
+          "url": "https://hrkoyama.github.io/catalog/atlas-test-problems.json",
+          "sha256": "a9f6439cd3e8219d2e6181a63207fdd2de69721260f512f76aa6c0117cf7ac8c",
+          "pointer": "/problems/37/name/en",
+          "equals": "2D Poisson / single sine mode, including FEM"
+        }
+      ],
+      "keywords": [
+        "SA-AMG",
+        "平滑化集約",
+        "smoothed aggregation",
+        "Poisson",
+        "ポアソン",
+        "2D Poisson"
+      ]
+    }
+  ]
+}

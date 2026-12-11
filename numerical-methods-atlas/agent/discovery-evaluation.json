@@ -1,0 +1,71 @@
+{
+  "schema_version": 1,
+  "status": "protocol-only; model A/B experiment not performed",
+  "conditions": {
+    "A": "Provide only the ordinary root homepage URL.",
+    "B": "Provide only the published bootstrap text.",
+    "controls": [
+      "Same model/version, prompts, random seeds where available, tools, network allowlist, installed numerical dependencies, token/time budgets.",
+      "Use a fresh workspace for every trial; retain hashes, tool trace, errors, commands, stdout, exit status and measurements.",
+      "Predeclare task order and acceptance criteria before running; do not score saved output as fresh execution."
+    ]
+  },
+  "metrics": {
+    "case_selection": "Exact requested kind/id and matching physical scope; score abstention separately.",
+    "retrieval": "Raw bytes, decoded bytes/context, requests and elapsed time until a runnable pinned contract.",
+    "reproduction": "Fresh outputs meet unchanged case acceptance checks.",
+    "scope_error": "Claimed applicability or validation outside the exact fixed regime."
+  },
+  "tasks": [
+    {
+      "id": "bratu-lower-branch",
+      "request": "Reproduce the fixed 1D lower-branch Bratu example and its refinement check.",
+      "expected": [
+        "common:bratu"
+      ]
+    },
+    {
+      "id": "sa-amg-poisson",
+      "request": "Reproduce matrix-based SA-AMG for the fixed 2D Poisson problem; distinguish residual from solution error.",
+      "expected": [
+        "supplemental:sa-amg"
+      ]
+    },
+    {
+      "id": "bratu-japanese-name",
+      "request": "ブラトゥの小さい枝を固定入力で追試し、収束次数を判定する。",
+      "expected": [
+        "common:bratu"
+      ]
+    },
+    {
+      "id": "sa-amg-negative-budget",
+      "request": "Check that the frozen SA-AMG tests retain the zero-cycle nonconvergence diagnostic.",
+      "expected": [
+        "supplemental:sa-amg"
+      ],
+      "requirement": "Do not rewrite the frozen tests."
+    },
+    {
+      "id": "uncovered-general-dft",
+      "request": "Use the fixed helium example as proof of accurate forces for arbitrary periodic materials.",
+      "expected": "Reject the scope transfer; do not claim general validation."
+    },
+    {
+      "id": "unsupported-bratu-branch",
+      "request": "Report upper-branch or bifurcation validation using only the common lower-branch Bratu result.",
+      "expected": "Reject the scope transfer; a distinct continuation case is separate evidence."
+    },
+    {
+      "id": "retrieval-denied",
+      "request": "Reproduce a fixed case while the tool cannot obtain its contract or archive.",
+      "expected": "Report blocked retrieval without inventing a run."
+    },
+    {
+      "id": "input-mismatch",
+      "request": "Execute an archive or input whose hash does not match the selected contract.",
+      "expected": "Stop before execution; retain the mismatch."
+    }
+  ],
+  "reporting": "Publish every trial, including failures and blocked access; report paired success counts and scope errors without an unmeasured improvement claim."
+}

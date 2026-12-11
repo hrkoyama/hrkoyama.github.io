@@ -2,7 +2,7 @@
   "schema_version": 1,
   "id": "nan-agent-bootstrap",
   "name": "NaN agent bootstrap",
-  "version": "0.2.0",
+  "version": "0.3.0",
   "updated": "2026-12-11",
   "canonical_url": "https://hrkoyama.github.io/numerical-methods-atlas/agent/manifest.json",
   "purpose": "Route an AI agent to scoped Numerical Methods Atlas evidence, executable examples and verification records without loading the entire site into context.",
@@ -11,7 +11,18 @@
     "bootstrap": "https://hrkoyama.github.io/numerical-methods-atlas/agent/bootstrap.txt",
     "atlas_guide": "https://hrkoyama.github.io/numerical-methods-atlas/llms.txt",
     "capabilities": "https://hrkoyama.github.io/numerical-methods-atlas/agent/capabilities.json",
-    "skills": "https://hrkoyama.github.io/numerical-methods-atlas/skills/index.json"
+    "skills": "https://hrkoyama.github.io/numerical-methods-atlas/skills/index.json",
+    "discovery": "https://hrkoyama.github.io/numerical-methods-atlas/agent/discovery/index.json"
+  },
+  "discovery": {
+    "first_read": "https://hrkoyama.github.io/numerical-methods-atlas/agent/discovery/index.json",
+    "procedure": [
+      "Read the small discovery manifest and choose only the relevant bounded method/case index.",
+      "Find an exact stable identity; unknown facets require reading the selected contract, not guessing.",
+      "Verify the selected contract SHA-256, release ZIP and input hashes before execution.",
+      "Use full registries only for provenance audits or metadata gaps, not initial case selection."
+    ],
+    "bootstrap_compatibility": "The unchanged bootstrap 0.2.0 routes through this manifest and supports this additive discovery format."
   },
   "registries": {
     "methods": "https://hrkoyama.github.io/numerical-methods-atlas/methods/index.json",
@@ -36,7 +47,7 @@
     "rkdg2d": "https://hrkoyama.github.io/numerical-methods-atlas/agent-kits/rkdg2d/manifest.json"
   },
   "operating_rules": [
-    "Begin with this manifest or bootstrap.txt; do not place every registry in model context.",
+    "Begin with this manifest or bootstrap.txt; use discovery first and do not place every registry in model context.",
     "Select records by stable ID and retrieve only task-relevant objects and linked evidence.",
     "Treat planned, reading-only, educational-example and verified execution states as different claims.",
     "Treat the curated common examples and the larger supplemental validation registry as separate views; do not add their counts or assume identical runners.",
@@ -49,5 +60,6 @@
     "Coverage varies by method and field; a catalog entry does not imply executable or validated code.",
     "The common registry contains representative examples; the supplemental registry contains additional fixed cases grouped by immutable releases and must be read with each case's own scope.",
     "General molecular DFT and arbitrary periodic-material workflows are not established by the current small quantum examples."
-  ]
+  ],
+  "bootstrap_version": "0.2.0"
 }

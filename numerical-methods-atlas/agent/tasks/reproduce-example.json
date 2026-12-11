@@ -3,13 +3,13 @@
   "id": "reproduce-example",
   "goal": "Repeat one fixed-input example and compare fresh outputs with its published acceptance rules.",
   "read": [
-    "https://hrkoyama.github.io/numerical-methods-atlas/code-and-data/examples/index.json",
-    "https://hrkoyama.github.io/numerical-methods-atlas/code-and-data/examples.json",
-    "https://hrkoyama.github.io/numerical-methods-atlas/validation/index.json",
-    "https://hrkoyama.github.io/numerical-methods-atlas/validation/releases.json"
+    "https://hrkoyama.github.io/numerical-methods-atlas/agent/discovery/index.json",
+    "https://hrkoyama.github.io/numerical-methods-atlas/agent/discovery/cases.json"
   ],
   "procedure": [
-    "Search the curated common registry first, then the supplemental validation cases when no common example matches the equation, dimensions, boundaries and intended diagnostic.",
+    "Start with the bounded discovery index. Match a stable identity and its scope; do not initially download the full method or validation registry.",
+    "Fetch only the selected contract, check its SHA-256 from cases.json, then verify its immutable archive and input hashes. A supplemental run command executes the whole named release; do not invent a case-only flag.",
+    "Search common examples first, then supplemental cases, and read the selected contract to match the equation, spatial dimension, boundaries and diagnostic. Null facets are unknown; a nearby case is not validation of the requested problem.",
     "Select one case by stable ID and record whether it came from the common or supplemental registry; do not add the two registry counts or treat a nearby case as the same problem.",
     "Read the case assumptions, algorithm, validation, limits, group and edition; for a supplemental case, resolve its group in releases.json before retrieving the immutable archive and verification record.",
     "Verify the archive and input hashes before execution.",
@@ -23,5 +23,16 @@
     "fresh command and environment",
     "measured values versus thresholds",
     "failures, skips and scope limits"
-  ]
+  ],
+  "optional_full_resources": [
+    "https://hrkoyama.github.io/numerical-methods-atlas/code-and-data/examples/index.json",
+    "https://hrkoyama.github.io/numerical-methods-atlas/code-and-data/examples.json",
+    "https://hrkoyama.github.io/numerical-methods-atlas/validation/index.json",
+    "https://hrkoyama.github.io/numerical-methods-atlas/validation/releases.json"
+  ],
+  "retrieval_fallback": {
+    "markdown": "https://hrkoyama.github.io/numerical-methods-atlas/agent/discovery/cases.md",
+    "contract_markdown": "Replace a selected contract .json suffix with .md.",
+    "network_denial": "Report unavailable access honestly; do not invent source contents or a successful run."
+  }
 }

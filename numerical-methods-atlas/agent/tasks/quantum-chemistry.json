@@ -3,12 +3,19 @@
   "id": "quantum-chemistry",
   "goal": "Route quantum-chemistry and DFT questions to the current explanations and the small executable atomic examples without overstating coverage.",
   "read": [
-    "https://hrkoyama.github.io/numerical-methods-atlas/en/read/quantum-chemistry/",
-    "https://hrkoyama.github.io/numerical-methods-atlas/en/read/quantum-atoms/",
-    "https://hrkoyama.github.io/numerical-methods-atlas/code-and-data/examples.json"
+    "https://hrkoyama.github.io/numerical-methods-atlas/agent/discovery/index.json",
+    "https://hrkoyama.github.io/numerical-methods-atlas/agent/discovery/cases.json"
   ],
-  "execution_ids": ["hydrogenic-atoms", "helium-ground-state", "h2-rhf", "periodic-he-dft", "periodic-he-forces"],
+  "execution_ids": [
+    "hydrogenic-atoms",
+    "helium-ground-state",
+    "h2-rhf",
+    "periodic-he-dft",
+    "periodic-he-forces"
+  ],
   "procedure": [
+    "Start with the bounded discovery index. Match a stable identity and its scope; do not initially download the full method or validation registry.",
+    "Fetch only the selected contract, check its SHA-256 from cases.json, then verify its immutable archive and input hashes. A supplemental run command executes the whole named release; do not invent a case-only flag.",
     "Classify the request as analytic one-electron, atomic HF/LDA, molecular, periodic or first-principles MD.",
     "Use the small atomic execution records only for the regimes explicitly stated in their assumptions and boundaries.",
     "For molecular or periodic work, distinguish explanatory material and fixed demonstrations from general validated implementation coverage.",
@@ -25,5 +32,15 @@
     "implementation or literature gap",
     "proposed convergence and reference checks",
     "sources and explicit limits"
-  ]
+  ],
+  "optional_full_resources": [
+    "https://hrkoyama.github.io/numerical-methods-atlas/en/read/quantum-chemistry/",
+    "https://hrkoyama.github.io/numerical-methods-atlas/en/read/quantum-atoms/",
+    "https://hrkoyama.github.io/numerical-methods-atlas/code-and-data/examples.json"
+  ],
+  "retrieval_fallback": {
+    "markdown": "https://hrkoyama.github.io/numerical-methods-atlas/agent/discovery/cases.md",
+    "contract_markdown": "Replace a selected contract .json suffix with .md.",
+    "network_denial": "Report unavailable access honestly; do not invent source contents or a successful run."
+  }
 }

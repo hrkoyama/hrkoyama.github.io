@@ -451,12 +451,40 @@
       ]
     },
     {
+      "id": "build-atlas-agent-discovery",
+      "runner": "python",
+      "script": "scripts/build-atlas-agent-discovery.py",
+      "args": [],
+      "depends_on": [
+        "build-atlas-sharing"
+      ],
+      "purpose": "Bounded AI selection metadata and per-case immutable execution contracts; no scientific execution.",
+      "inputs": [
+        "scripts/atlas_agent_discovery.py",
+        "catalog/atlas-agent-case-facets.json",
+        "catalog/atlas-execution-discovery.json",
+        "catalog/atlas-equations.json",
+        "numerical-methods-atlas/methods/index.json",
+        "numerical-methods-atlas/code-and-data/examples.json",
+        "numerical-methods-atlas/validation/index.json",
+        "code/**/source-manifest.json",
+        "catalog/atlas-test-problems.json"
+      ],
+      "outputs": [
+        "numerical-methods-atlas/agent/discovery/**"
+      ],
+      "checks": [
+        "scripts/test_atlas_agent_discovery.py",
+        "scripts/atlas-agent-discovery.test.mjs"
+      ]
+    },
+    {
       "id": "build-atlas-search",
       "runner": "python",
       "script": "scripts/build-atlas-search.py",
       "args": [],
       "depends_on": [
-        "build-atlas-sharing"
+        "build-atlas-agent-discovery"
       ],
       "inputs": [
         "catalog/atlas-*.json",
