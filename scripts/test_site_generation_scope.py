@@ -34,7 +34,7 @@ class ScopedPreparationTests(unittest.TestCase):
         self.temporary=tempfile.TemporaryDirectory(prefix='genre-transaction-',dir=os.environ.get('TMPDIR'))
         self.addCleanup(self.temporary.cleanup)
         self.root=Path(self.temporary.name)
-        files=['site.css','site.js','favicon.svg','sitemap.xml','catalog/search-genres.json',
+        files=['scripts/atlas-interface-labels.json','site.css','site.js','favicon.svg','sitemap.xml','catalog/search-genres.json',
                'catalog/atlas-methods.json','search/genres/manifest.json',
                'numerical-methods-atlas/home-overview.js']
         for directory in ['hpci-policy','frontend/search','search/genres/hpci']:
