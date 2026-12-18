@@ -24,6 +24,9 @@ ORIGIN = 'https://hrkoyama.github.io'
 BASE = '/numerical-methods-atlas/'
 ROUTE = BASE + 'backlog/'
 SOURCE = 'catalog/atlas-benchmark-backlog.json'
+TRANSLATION_SOURCE = 'catalog/translations/atlas-benchmark-survey.en.json'
+SURVEY_FIELDS = ('initial_coverage', 'current', 'tasks', 'scope_note', 'baseline_evidence', 'sources')
+JAPANESE = re.compile(r'[\u3040-\u30ff\u3400-\u9fff]')
 STATES = {
     'planned': {'ja': '未着手', 'en': 'Planned'},
     'in-progress': {'ja': '作業中', 'en': 'In progress'},
@@ -167,6 +170,46 @@ def workflow_contract(workflow):
     return workflow
 
 
+def english_surveys(data, root):
+    """Translate exact original text only; never infer or update scientific status."""
+    path = root / TRANSLATION_SOURCE
+    catalog = json.loads(path.read_text())
+    if catalog.get('schema_version') != 1 or catalog.get('language') != 'en':
+        raise ValueError('Unknown survey-translation schema')
+    entries = catalog.get('entries', {})
+    for ident, entry in entries.items():
+        if (not isinstance(entry.get('source'), str)
+                or sha256(entry['source'].encode()).hexdigest() != ident
+                or not isinstance(entry.get('en'), str) or not entry['en'].strip()
+                or JAPANESE.search(entry['en'])):
+            raise ValueError('Invalid exact-source English translation: ' + ident)
+    def translate(value, key=''):
+        if isinstance(value, str):
+            if key in ('path', 'url') or not JAPANESE.search(value):
+                return value
+            ident = sha256(value.encode()).hexdigest()
+            entry = entries.get(ident)
+            if entry is None or entry['source'] != value:
+                raise ValueError('Missing English survey translation: ' + value[:80])
+            return entry['en']
+        if isinstance(value, list):
+            return [translate(child) for child in value]
+        if isinstance(value, dict):
+            return {name: translate(child, name) for name, child in value.items()}
+        return value
+    for item in data['items']:
+        item['survey_english'] = {key: translate(item[key]) for key in SURVEY_FIELDS if key in item}
+        note = (item.get('completion') or {}).get('note')
+        if isinstance(note, dict):
+            note = note.get('en') or note.get('ja')
+        if note:
+            item['survey_english']['completion_note'] = translate(note)
+    data['survey_translation'] = {'language': 'en', 'source': ORIGIN + '/' + TRANSLATION_SOURCE,
+                                  'sha256': digest(path), 'translated_on': catalog['translated_on'],
+                                  'scope': catalog['scope'], 'passages': len(entries)}
+    return digest(path)
+
+
 def load(root=ROOT):
     root = Path(root).resolve()
     source = root / SOURCE
@@ -217,6 +260,7 @@ def load(root=ROOT):
                       'states': {key: sum(item['state'] == key for item in data['items']) for key in STATES},
                       'kinds': dict(Counter(item['kind'] for item in data['items'])),
                       'priorities': dict(Counter(item['priority'] for item in data['items']))}
+    receipts[TRANSLATION_SOURCE] = english_surveys(data, root)
     data['source_sha256'] = dict(sorted(receipts.items()))
     return data
 
@@ -283,25 +327,23 @@ def evidence_links(item, language):
             parts.append('<li>' + link(localized_evidence_url(url, language), label) + '</li>')
     partial = item['state'] == 'in-progress'
     heading = ('公開した段階の根拠' if language == 'ja' else 'Evidence for the published stage') if partial else ('確認できる完了の根拠' if language == 'ja' else 'Checked completion evidence')
-    return '<section class="backlog-proof" data-backlog-evidence-scope="' + ('published-stage' if partial else 'completion') + '"><h4>' + heading + '</h4><ul>' + ''.join(parts) + '</ul></section>'
+    note = item.get('survey_english', {}).get('completion_note') if language == 'en' else None
+    translated_note = '<p class="backlog-completion-note">' + text(note) + '</p>' if note else ''
+    return '<section class="backlog-proof" data-backlog-evidence-scope="' + ('published-stage' if partial else 'completion') + '"><h4>' + heading + '</h4><ul>' + ''.join(parts) + '</ul>' + translated_note + '</section>'
 
 
-def item_html(item, data, language):
+def survey_body(item, language):
     ja = language == 'ja'
-    ident = item['id']; title = localized(item['title'], language)
-    search = ' '.join([ident, *item['title'].values(), item['current'], *item['tasks'], item.get('initial_coverage', '')])
-    out = '<li data-backlog-item data-backlog-id="' + ident + '" data-backlog-field="' + item['field_id'] + '" data-backlog-priority="' + item['priority'] + '" data-backlog-state="' + item['state'] + '" data-backlog-kind="' + item['kind'] + '" data-backlog-search="' + escape(search, quote=True) + '">'
-    out += '<details class="backlog-item" id="' + ident + '-' + language + '"><summary><span class="backlog-item-heading">' + language_tag(item['title'], language) + '</span><span class="backlog-item-meta"><span class="backlog-state backlog-state-' + item['state'] + '">' + STATES[item['state']][language] + '</span><span>' + item['priority'] + '</span><span>' + text(data['kind_labels'][item['kind']][language]) + '</span></span></summary>'
-    out += '<div class="backlog-item-body" lang="' + item['detail_language'] + '">'
-    if not ja:
-        out += '<p class="backlog-original" lang="en">Details below are the original Japanese survey text.</p>'
-    out += '<p class="backlog-coverage">調査時の範囲：' + text(item.get('initial_coverage', '')) + '</p>'
-    out += '<h3>調査時の現状</h3><p>' + text(item['current']) + '</p><h3>追加内容・最小の検証</h3><ol>' + ''.join('<li>' + text(task) + '</li>' for task in item['tasks']) + '</ol>'
+    out = '<div class="backlog-item-body" lang="' + language + '">'
+    out += '<p class="backlog-coverage">' + ('調査時の範囲：' if ja else 'Coverage at the time of the survey: ') + text(item.get('initial_coverage', '')) + '</p>'
+    out += '<h3>' + ('調査時の現状' if ja else 'Status recorded in the survey') + '</h3><p>' + text(item['current']) + '</p><h3>' + ('追加内容・最小の検証' if ja else 'Proposed additions and minimum checks') + '</h3><ol>' + ''.join('<li>' + text(task) + '</li>' for task in item['tasks']) + '</ol>'
     if item.get('scope_note'):
         if (item.get('completion_evidence') or {}).get('partial'):
-            out += '<h3>公開した段階と残る範囲</h3>'
+            out += '<h3>' + ('公開した段階と残る範囲' if ja else 'Published stage and remaining scope') + '</h3>'
+        elif not ja:
+            out += '<h3>Scope and limitations</h3>'
         out += '<p class="backlog-scope">' + text(item['scope_note']) + '</p>'
-    out += '<details class="backlog-baseline"><summary>現状の根拠・調査時の参照箇所</summary><ul>'
+    out += '<details class="backlog-baseline"><summary>' + ('現状の根拠・調査時の参照箇所' if ja else 'Evidence and passages checked in the survey') + '</summary><ul>'
     for entry in item.get('baseline_evidence', []):
         out += '<li><code>' + text(entry['path']) + '</code>'
         if entry.get('id'):
@@ -309,7 +351,7 @@ def item_html(item, data, language):
         if entry.get('observation'):
             out += '<p>' + text(entry['observation']) + '</p>'
         out += '</li>'
-    out += '</ul></details><h3>出典と確認範囲</h3>'
+    out += '</ul></details><h3>' + ('出典と確認範囲' if ja else 'Sources and review scope') + '</h3>'
     if item.get('sources'):
         out += '<ul class="backlog-sources">'
         for source in item['sources']:
@@ -319,8 +361,27 @@ def item_html(item, data, language):
             out += '</li>'
         out += '</ul>'
     else:
-        out += '<p>個別の原著・参照資料は着手時に照合します。初等解・製造解に架空の原著を付けません。</p>'
-    out += '</div><section class="backlog-completion" lang="' + language + '"><h3>' + ('完了条件' if ja else 'Completion criteria') + '</h3><ul>' + ''.join('<li>' + text(line) + '</li>' for line in criteria(item, language)) + '</ul></section>'
+        out += '<p>' + ('個別の原著・参照資料は着手時に照合します。初等解・製造解に架空の原著を付けません。' if ja else 'Individual original papers and references will be checked when work starts. No original paper is invented for an elementary or manufactured solution.') + '</p>'
+    return out + '</div>'
+
+
+def item_html(item, data, language):
+    ja = language == 'ja'
+    ident = item['id']; title = localized(item['title'], language)
+    search = ' '.join([ident, *item['title'].values(), item['current'], *item['tasks'], item.get('initial_coverage', ''), json.dumps(item['survey_english'], ensure_ascii=False)])
+    out = '<li data-backlog-item data-backlog-id="' + ident + '" data-backlog-field="' + item['field_id'] + '" data-backlog-priority="' + item['priority'] + '" data-backlog-state="' + item['state'] + '" data-backlog-kind="' + item['kind'] + '" data-backlog-search="' + escape(search, quote=True) + '">'
+    out += '<details class="backlog-item" id="' + ident + '-' + language + '"><summary><span class="backlog-item-heading">' + language_tag(item['title'], language) + '</span><span class="backlog-item-meta"><span class="backlog-state backlog-state-' + item['state'] + '">' + STATES[item['state']][language] + '</span><span>' + item['priority'] + '</span><span>' + text(data['kind_labels'][item['kind']][language]) + '</span></span></summary>'
+    if ja:
+        out += survey_body(item, 'ja')
+    else:
+        translated = {**item, **item['survey_english']}
+        out += '<section data-backlog-translation="en" lang="en">' + survey_body(translated, 'en') + '</section>'
+        original_note = (item.get('completion') or {}).get('note')
+        if isinstance(original_note, dict):
+            original_note = original_note.get('ja') or original_note.get('en')
+        note_html = '<div class="backlog-original-note" lang="ja"><h3>完了に関する原注記</h3><p>' + text(original_note) + '</p></div>' if original_note else ''
+        out += '<details class="backlog-original" data-backlog-original><summary lang="en">Read the original Japanese survey text</summary>' + survey_body(item, 'ja') + note_html + '</details>'
+    out += '<section class="backlog-completion" lang="' + language + '"><h3>' + ('完了条件' if ja else 'Completion criteria') + '</h3><ul>' + ''.join('<li>' + text(line) + '</li>' for line in criteria(item, language)) + '</ul></section>'
     out += evidence_links(item, language)
     out += '<p class="backlog-permalink">' + link(ORIGIN + ROUTE + '?lang=' + language + '#' + ident + '-' + language, 'この候補へのリンク' if ja else 'Link to this item') + '</p></details></li>'
     return out
@@ -341,7 +402,7 @@ def section(data, language):
         out += '</ul><span>' + ('各問題の入力・参照・検査・図を個別に揃え、索引と公開をまとめます。' if ja else 'Keep each item’s inputs, reference, checks and figure independent; refresh indexes and publish together.') + '</span></aside>'
     out += '<details class="backlog-policy"><summary>' + ('進め方・状態と引用の読み方' if ja else 'Workflow, states and citation scope') + '</summary><p>' + text(data['policy'][language]) + '</p><p>' + text(data['workflow']['completion_rule'][language]) + '</p><p>' + text(data['citation_policy'][language]) + '</p><p>' + ('表示の検証済みは保存証拠の確認を指し、ページを開くたびに全計算を走らせるものではありません。' if ja else 'Verified means checked saved evidence; opening this page never starts calculations.') + '</p></details>'
     if not ja:
-        out += '<p class="backlog-language-note">Candidate names, controls and status summaries are available in English. Expanded survey notes preserve the original Japanese research record.</p>'
+        out += '<p class="backlog-language-note">English translations retain the survey-time statements and their limitations. Each item keeps its original Japanese survey text for comparison; current status and completion evidence are shown separately.</p>'
     out += '<form class="backlog-controls" data-backlog-controls hidden role="search"><div class="backlog-selects">'
     definitions = [('field', '分野', 'Field', [(row['id'], localized(row['title'], language)) for row in data['fields']]),
                    ('priority', '優先度', 'Priority', [(key, key + ' · ' + value[language]) for key, value in data['priority_labels'].items()]),
@@ -359,7 +420,7 @@ def section(data, language):
         if not items:
             continue
         out += '<section class="backlog-field" data-backlog-field-group="' + field['id'] + '"><h2>' + language_tag(field['title'], language) + '<small>' + str(len(items)) + '</small></h2><ul class="backlog-items">' + ''.join(item_html(item, data, language) for item in sorted(items, key=lambda item: item['sequence'])) + '</ul></section>'
-    out += '<footer class="backlog-footer">' + link(ORIGIN + ROUTE + 'index.json', 'JSON') + link(ORIGIN + ROUTE + 'index.md', 'Markdown') + link(ORIGIN + '/' + SOURCE, '台帳の正本' if ja else 'Source catalog') + '</footer></section>'
+    out += '<footer class="backlog-footer">' + link(ORIGIN + ROUTE + 'index.json', 'JSON') + link(ORIGIN + ROUTE + 'index.md', 'Markdown' if ja else 'Japanese original / Markdown') + link(ORIGIN + ROUTE + 'index.en.md', '英訳 / Markdown' if ja else 'English translation / Markdown') + link(ORIGIN + '/' + SOURCE, '台帳の正本' if ja else 'Source catalog') + '</footer></section>'
     return out
 
 
@@ -392,6 +453,38 @@ def markdown(data):
     return out
 
 
+def english_markdown(data):
+    out = '# ' + data['title']['en'] + '\n\n' + data['description']['en'] + '\n\n'
+    out += 'English translation of the preserved Japanese survey record. Historical statements and review limits retain their original scope. Current workflow states and completion evidence are separate.\n\n'
+    out += 'Japanese original: ' + ORIGIN + ROUTE + 'index.md\nTranslation source: ' + data['survey_translation']['source'] + '\n\n'
+    for field in data['fields']:
+        out += '## ' + field['title']['en'] + '\n\n'
+        for item in sorted((row for row in data['items'] if row['field_id'] == field['id']), key=lambda row: row['sequence']):
+            record = item['survey_english']
+            out += '### ' + item['title']['en'] + '\n\nID: ' + item['id'] + ' · ' + item['priority'] + ' · ' + STATES[item['state']]['en'] + ' · ' + data['kind_labels'][item['kind']]['en'] + '\n\n'
+            out += 'Coverage at the time of the survey: ' + record.get('initial_coverage', '') + '\n\nStatus recorded in the survey:\n\n' + record['current'] + '\n\nProposed additions and minimum checks:\n\n'
+            out += ''.join('- ' + task + '\n' for task in record['tasks'])
+            if record.get('scope_note'): out += '\nScope and limitations:\n\n' + record['scope_note'] + '\n'
+            out += '\nEvidence and passages checked in the survey:\n\n'
+            for entry in record.get('baseline_evidence', []):
+                out += '- `' + entry['path'] + '`' + (' · ' + str(entry['id']) if entry.get('id') else '') + '\n'
+                if entry.get('observation'): out += '  ' + entry['observation'] + '\n'
+            out += '\nSources and review scope:\n\n'
+            for source in record.get('sources', []):
+                out += '- [' + source['title'].replace('[', '\\[').replace(']', '\\]') + '](<' + source['url'] + '>)\n'
+                if source.get('review'): out += '  ' + source['review'] + '\n'
+            out += '\nCompletion criteria:\n\n' + ''.join('- ' + line + '\n' for line in criteria(item, 'en'))
+            if item.get('completion_evidence'):
+                out += '\n' + ('Evidence for the published stage' if item['state'] == 'in-progress' else 'Checked completion evidence') + ':\n\n'
+                for role, urls in item['completion_evidence']['links'].items():
+                    if role == 'note': continue
+                    if isinstance(urls, str): urls = [urls]
+                    for url in urls: out += '- ' + role + ': ' + url + '\n'
+                if record.get('completion_note'): out += '\nCompletion note: ' + record['completion_note'] + '\n'
+            out += '\nJapanese original and bilingual page: ' + ORIGIN + ROUTE + '?lang=en#' + item['id'] + '-en\n\n'
+    return out
+
+
 def build(root=ROOT):
     root = Path(root).resolve(); data = load(root)
     style = 'styles/atlas-benchmark-backlog.css'; script = 'numerical-methods-atlas/benchmark-backlog.mjs'
@@ -403,6 +496,7 @@ def build(root=ROOT):
     (destination / 'index.html').write_text(html)
     (destination / 'index.json').write_text(json.dumps(data, ensure_ascii=False, indent=2, allow_nan=False) + '\n')
     (destination / 'index.md').write_text(markdown(data).rstrip() + '\n')
+    (destination / 'index.en.md').write_text(english_markdown(data).rstrip() + '\n')
     print('Built sequential benchmark backlog:', data['counts']['total'], 'items;', data['counts']['fields'], 'fields;', data['counts']['states'])
     return data
 

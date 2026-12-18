@@ -10,6 +10,10 @@ Public site checksの `atlas` scopeはアトラス・必要な検索資産だけ
 
 旧partition/paged検索の回帰検査は、旧方式の不変資産に対応する凍結corpusを使う。現行genre/native索引とその新規資源は別の現行テストで検証する。旧資産を新corpusで書き換えない。
 
+## 原調査記録の日英対照（2026-12-18）
+
+拡充候補の原文は `catalog/atlas-benchmark-backlog.json`、英訳は `catalog/translations/atlas-benchmark-survey.en.json`。英訳は原文文字列のSHA256に結び、`build-atlas-benchmark-backlog.py` が欠落・原文不一致を拒否する。原文・状態・受入条件を英訳で上書きしない。英語画面は訳文と開閉できる日本語原文を示し、`index.json` の `survey_english` と `index.en.md` にも出力する。日本語 `index.md` は保持する。修正をまとめて本文生成し、影響するアトラス索引を更新する。
+
 ## 2026-12-08以降の検索更新
 
 検索はジャンル別の本文索引と、gzip合計300,000 bytesを上限とする見出し・要約の総合索引へ移行した。

@@ -1,0 +1,1698 @@
+{
+  "schema_version": 1,
+  "language": "en",
+  "translated_on": "2026-12-18",
+  "source_catalog": "catalog/atlas-benchmark-backlog.json",
+  "source_catalog_sha256_at_translation": "0808d7afc8ef56f9c9b7f4cbffb68d0e0737852bcb152df3af12ca0d80402750",
+  "scope": "English translations of the preserved Japanese survey records. Historical statements, failure histories, numerical conditions and source-review limits retain their original scope. This translation performs no new calculations or literature review.",
+  "entries": {
+    "ad0a13ac8bc53607f310c8b0f34ea2b1ca35807a74d1088b582bc06dede8a873": {
+      "source": "未収録",
+      "en": "Not included at the time of the survey."
+    },
+    "85621219fa163da49aa391c9578ddc6588aa93a9e45976b6610b12f3ff08cfc0": {
+      "source": "初期圧力ゼロの1D平面・円筒・球対称と、正方形全域の実2D Cartesianの固定入力を公開済み。旧配布版・基準・失敗履歴を保持し、公開URLの図・ZIP・Linux追試まで確認。",
+      "en": "Fixed inputs for zero-initial-pressure 1D planar, cylindrical and spherical symmetry, and actual 2D Cartesian calculations over the full square, have been published. Earlier releases, criteria and failure histories are retained. Figures and ZIPs at the public URLs and Linux reruns were also checked."
+    },
+    "f017f4cced03c4699df57f7a1ff6794e43eb366f1fd8e67084e3cba5803e2faf": {
+      "source": "平面1Dの固定gamma=5/3から開始し、衝撃位置/速度、密度圧縮、保存量、原点・反射壁過熱を測る。",
+      "en": "Start with planar 1D and fixed gamma=5/3; measure shock position/speed, density compression, conservation, and overheating at the origin or reflecting wall."
+    },
+    "02d6c0bb1b92dbd95b8eb5cea731e94124ec2a93ed89a455886a5333f9b8c75f": {
+      "source": "円筒・球対称は幾何ソース/原点正則性を別検証し、可能ならCartesian多次元で対称性破れも測る。",
+      "en": "Verify geometric source terms and origin regularity separately for cylindrical and spherical symmetry; where feasible, also measure symmetry breaking in multidimensional Cartesian calculations."
+    },
+    "555bf8ebd550d87239294bb1da1d9238d24208d80d55f5e3d8196f705026d57f": {
+      "source": "セル平均と点値、体積重み付き誤差、衝撃近傍と原点近傍の誤差を分ける。",
+      "en": "Distinguish cell averages from point values, use volume-weighted errors, and separate errors near the shock from errors near the origin."
+    },
+    "8885ef8e0b19863eb7cf3e0e5c00221070a222fbe85f9fb2c653284ca1abbc9c": {
+      "source": "厳密なcold limit p0=0と正圧近似を区別。既存Eulerはp<=0を拒否するので無言のfloor追加で厳密Nohと称さない。",
+      "en": "Distinguish the exact cold limit p0=0 from a positive-pressure approximation. The existing Euler implementation rejects p<=0; do not silently add a floor and call the result exact Noh."
+    },
+    "e2e35825b3dde6712c7c9d2644518f0c21cfcd1fab58e523d987094dc4f7cd22": {
+      "source": "公開完了の範囲は初期圧力ゼロの1D平面・円筒・球対称と、正方形全域の実2D Cartesianの固定入力です。各配布物・受入基準・失敗履歴・過熱誤差・方向差を保持しています。原点位置ずらし・一般摂動安定性・3D Cartesian等の将来拡張は今回の完了範囲外で、未検証です。",
+      "en": "The completed publication covers fixed zero-initial-pressure 1D planar, cylindrical and spherical cases and actual 2D Cartesian calculations over the full square. Every release, acceptance criterion, failure history, overheating error and directional difference is retained. Future extensions such as shifting the origin, general perturbation stability and 3D Cartesian calculations are outside this completed scope and remain unverified."
+    },
+    "6dc44d090a8332519038415eb66db772fe4277f9958f7e3b852c7cf49310f625": {
+      "source": "Noh IDなし。",
+      "en": "No Noh ID was present."
+    },
+    "76fdd1fd3b3bb1f0a3220cb6532c5c6ab5d5074bfb369133b8682b0fff52cf68": {
+      "source": "Nohはfuture extensionsのみ。",
+      "en": "Noh appeared only under future extensions."
+    },
+    "629b6f45b299994eed700abc6539af3440c287b53daa24027036a60da2f841eb": {
+      "source": "非正圧を拒否。",
+      "en": "Nonpositive pressure is rejected."
+    },
+    "ea5f8102e8f9107f315eee6f202641da63d920c9c6a0dc42213874478ab6e980": {
+      "source": "出版社検索結果で著者・JCP72,78–120・DOIと過剰なwall heatingを含む抄録を確認。直接openは403、全文未読。",
+      "en": "Publisher search results were used to check the authors, JCP 72, 78–120, DOI and abstract mentioning excessive wall heating. Direct opening returned 403; the full paper was not read."
+    },
+    "eccdbf717980b19d576b01b13cc2b0a5a563a7b938a225897d15522b41d637bb": {
+      "source": "geometry=1/2/3、既定gamma=5/3、shock_locationと密度式を選択確認。一般gammaを受け付けても圧力実装に4**geometry/3があるため、独立照合は既定gammaで始め、API一般性を無検証で信用しない。",
+      "en": "Selected checks covered geometry=1/2/3, default gamma=5/3, shock_location and the density formula. Although the API accepts general gamma, the pressure implementation contains 4**geometry/3. Start independent comparisons at the default gamma rather than trusting unverified API generality."
+    },
+    "cb160a6bca30d93f9de375c673f655e70d03de2d4dc8d85ff4c503dd4553e0e6": {
+      "source": "整理・登録不足",
+      "en": "Insufficient organization or registration."
+    },
+    "a1d024d337caf84c787cf52fd1b44abfea34a76d9d6635f304fea8493f53169d": {
+      "source": "Bratu、調和振動子、stiff-cosine、水素原子等は既存の解析/参照根拠がある。一覧18件にないことを「解がない」と解釈せず、条件・式・図・実行・出典を一組にする。",
+      "en": "Bratu, the harmonic oscillator, stiff-cosine, hydrogen and related examples already have analytic or reference foundations. Absence from the 18-entry list does not mean that no solution exists. Connect conditions, equations, figures, execution and sources as one record."
+    },
+    "0c7ff4cd10eb19901cf0171f290a345089f92d6e48d26c3c2411b236124ccfef": {
+      "source": "2026-11-25に追加した限定範囲：既存Bratu・調和振動子・stiff-cosine・水素型原子の4参照カードを、実固定パラメータ・標本化・旧配布版/入力SHA・図・実行へ結びました。新規数値実行ではありません。",
+      "en": "Scoped additions on 2026-11-25: four existing reference cards for Bratu, the harmonic oscillator, stiff-cosine and hydrogenic atoms were linked to actual fixed parameters, sampling, earlier releases/input SHAs, figures and execution. No new numerical calculations were performed."
+    },
+    "4edc0bc7c62d102ad9290a3e85ebd96bed1b93feaef91fcc2f5f701fa22ab1e0": {
+      "source": "出典整備不足",
+      "en": "Insufficient source documentation."
+    },
+    "17f3569097d42fbd4f05bb18d7680f9d8352a3deb547060b5ea736565f66b653": {
+      "source": "URL配列だけの参照解カードに、著者・年・題名・DOI・該当式/節と条件を補う。初等解は信頼できる教科書と代入確認、製造解は自分で選んだ場と導いた外力・境界を示す。存在しない原著を付けない。",
+      "en": "Expand reference cards containing only URL arrays with authors, year, title, DOI, relevant equations/sections and conditions. For elementary solutions, cite reliable textbooks and substitution checks. For manufactured solutions, show the chosen field and derived forcing/boundaries. Do not invent an original paper."
+    },
+    "197b6a24d95fc65141f1e71732d432e6293eefdf8be9c053371f3ee42c8e0811": {
+      "source": "2026-11-25に追加した限定範囲：旧18カードに引用役割と実際の閲読範囲を付記し、旧97カードの引用を保持しました。全原著や原厳密解出典を通読・確定したとは扱いません。",
+      "en": "Scoped additions on 2026-11-25: citation roles and the material actually inspected were added to the earlier 18 cards, while citations in the earlier 97 cards were retained. This does not claim that every original paper or original exact-solution source was read in full or definitively established."
+    },
+    "ec3beb5f38c50138c4644f07c71b620377366efa8c28586ef108a28d3c453ae7": {
+      "source": "共通仕様の拡充",
+      "en": "Extend the shared specification."
+    },
+    "ab1f2eeb1e507099efc6d490d99e8f05ebc8a40d377c0003ccd1dca74c445aa0": {
+      "source": "半解析解の根探索/求積誤差、独立参照の解像度/公差と版を記録。同一コードの細格子解は独立参照と別に表示し、点値/セル平均・単位・幾何・境界・時刻を合わせる。",
+      "en": "Record root-finding/quadrature errors for semi-analytic solutions and the resolution, tolerances and edition of independent references. Distinguish a finer-grid result from the same code from an independent reference. Match point values/cell averages, units, geometry, boundaries and time."
+    },
+    "8039e1bedc3707b897078d2144504ee459d628fbb7000a648fa0e0310d1eab70": {
+      "source": "2026-11-25に追加した限定範囲：今回の19ケースを加える前の119カードのうち31を精密な参照種別へ分類し、88は明示的な未分類として残しました。連続厳密解・離散厳密参照・独立数値参照・自己収束を同一視しません。",
+      "en": "Scoped additions on 2026-11-25: of the 119 cards preceding the 19 cases added in this round, 31 were assigned precise reference types and 88 remained explicitly unclassified. Continuous exact solutions, discrete exact references, independent numerical references and self-convergence are not treated as equivalent."
+    },
+    "48efab201cbbcd25663acb23536944c7d8c136cf9e702a72efc8124b100156e5": {
+      "source": "図だけで終えず、固定入力・参照評価コード・結果CSV/JSON・誤差ノルム・保存量・失敗/停止理由・再現コマンドを一組にする。空間・時間・反復・標本誤差を分離し、不連続解に滑らかな解の次数を一律要求しない。",
+      "en": "Go beyond figures alone: retain fixed inputs, reference-evaluation code, CSV/JSON results, error norms, conserved quantities, failure/stopping reasons and reproduction commands together. Separate spatial, temporal, iterative and sampling errors. Do not impose smooth-solution convergence orders uniformly on discontinuous solutions."
+    },
+    "99f3d9e8af3c61f23067b75cc6fbe35c0a28b45cbb1ad213b991bd7ece86dd13": {
+      "source": "2026-11-25に追加した限定範囲：旧63群138ケースのSHA付き契約台帳を作り、保存判定7819件と元のstudy-goal成否を保持しました。52群はacceptance/pre-run資料あり、11群はembedded-only。acceptance.jsonなし13群のうちlevel-set/sem-frにはpre-run資料があります。後付けの事前凍結や新しい収束検証を作りません。",
+      "en": "Scoped additions on 2026-11-25: a SHA-bound contract registry was created for the earlier 63 groups and 138 cases, retaining 7819 saved decisions and the original study-goal outcomes. There are acceptance/pre-run materials for 52 groups and embedded-only evidence for 11. Of the 13 groups without acceptance.json, level-set/sem-fr have pre-run materials. No retrospective preregistration or new convergence verification is fabricated."
+    },
+    "37fa522480e2c2ef853fb196fe3991ee2e13d79568fbb26ca948f64df0847b62": {
+      "source": "greengard1987.note はM2LとFMM solver未実装と記すが、現行の2D log FMMと収束検証がある。利用した原著の範囲を保って現在の限定実装と整合させる。今回のサーベイではサイトを変更していない。",
+      "en": "greengard1987.note says M2L and the FMM solver are unimplemented, although a current 2D log FMM and convergence verification exist. Reconcile the note with the current scoped implementation while preserving the extent of the original paper actually used. This survey itself did not modify the site."
+    },
+    "fb9f6bb6c9bf93f815168d3392152ae6d17d43ef0825d5db11cca7ab3f7a1894": {
+      "source": "2026-11-25に追加した限定範囲：Greengard–Rokhlin(1987)の現行noteだけを限定した2D log M2L/FMMと3D inverse-r実装の現状に合わせ、原著・旧配布版・その他書誌を保持しました。",
+      "en": "Scoped additions on 2026-11-25: only the current note for Greengard–Rokhlin (1987) was aligned with the scoped 2D log M2L/FMM and 3D inverse-r implementations. The original paper, earlier releases and other bibliographic records were retained."
+    },
+    "11e7fba13c36ba5b69801649f342c3a03b90a8e5a3aa518f1827cc2ca2bf7791": {
+      "source": "1D球対称の固定入力・半解析参照・独立ExactPack点値・図・コードを追加。初版のLinux追試はCFL中間比のoverflow警告で失敗したため、その失敗と旧配布物を保持し、新r2で等価なCFL計算へ修正。入力と受入閾値を保って23検査・全4計算を再実行。 修正版r2は指定HRサイトで公開され、公開ZIPだけのLinux458検査（Sedov23検査・全4計算48判定）と匿名取得の照合まで確認済み。",
+      "en": "Added fixed 1D spherical inputs, a semi-analytic reference, independent ExactPack point values, figures and code. The initial Linux rerun failed because of an overflow warning in an intermediate CFL ratio. That failure and the earlier release were retained; the new r2 uses an equivalent CFL calculation. All 23 checks and all 4 calculations were rerun without changing inputs or acceptance thresholds. Revised r2 was published on the designated HR site. Verification also covered 458 public-ZIP-only Linux checks, including 23 Sedov checks and 48 decisions across all 4 calculations, plus anonymous-download comparisons."
+    },
+    "09bb818abd706563f1e0409933860d90c2ebf39f11a19e26f52369f9c96e23d0": {
+      "source": "固定爆発エネルギーの正規化、自己相似の衝撃半径と密度/圧力/速度を比較。",
+      "en": "Compare the normalization of fixed explosion energy, the self-similar shock radius, and density/pressure/velocity."
+    },
+    "d752d542dcaba4020175ff9aee9e8aa5a911a1e4bcf3665c0cc94c3c7fe9e9af": {
+      "source": "有限セルへのエネルギー投入半径の誤差とPDE格子誤差を分け、球対称体積平均で参照を作る。",
+      "en": "Separate the error from depositing energy over a finite cell radius from PDE grid error; construct references using spherical volume averages."
+    },
+    "3e456ba55dd3c1ceb792f54d448fd607f01c470683d6642c233fea7ed0925fa1": {
+      "source": "低密度/負圧、総エネルギー、球対称性、中心特異点を報告。",
+      "en": "Report low density/negative pressure, total energy, spherical symmetry and the central singularity."
+    },
+    "363d78adeeecb0798886eab8d1a95aa9de4dbe98603820bd4032bdc5ee21cdf3": {
+      "source": "軽量検証は128/256/512球殻と同じ最細格子での投入半径.03/.015感度に限定します。r1はMacで成功後、公開ZIPのLinux -Werror本計算でoverflow警告を例外扱いし失敗。r2では1/max(波速/幅)という等価なCFL演算で中間overflowを回避し、数値基準を緩めていません。有限投入半径と理想点源のモデル差が残り、傾きは純粋な空間精度次数ではありません。完全な連続極限分離、実2D Cartesian、非対称安定性、他γ・周囲密度勾配は未検証です。 公開済みという状態は、この固定入力で完了した軽量検証に限ります。",
+      "en": "The lightweight verification is limited to 128/256/512 spherical shells and deposition-radius sensitivities .03/.015 on the same finest grid. After succeeding on Mac, r1 failed when a public-ZIP Linux production run under -Werror treated an overflow warning as an exception. r2 avoids intermediate overflow using the equivalent CFL expression 1/max(wave speed/width), without relaxing numerical criteria. A model difference remains between finite deposition radius and an ideal point source; the slope is not a pure spatial convergence order. Complete separation of continuum limits, actual 2D Cartesian evolution, asymmetric stability, other gamma values and ambient density gradients remain unverified. Published status refers only to the completed lightweight checks for these fixed inputs."
+    },
+    "82acb4208ec58de77d20c8bce3e26f16aa68fe7172b69b8c87c7de25007730ef": {
+      "source": "Sedov IDなし。",
+      "en": "No Sedov ID was present."
+    },
+    "edbae1c89ec397ecf155a386a3447a945b9e185d838cd5089f5c024700bfc558": {
+      "source": "Sedovは将来項目としてのみ言及。",
+      "en": "Sedov was mentioned only as future work."
+    },
+    "232366dac1290684082826bbfc229b4cd55ced31d1f395cdf3956ac8cd5c224a": {
+      "source": "公式READMEでNoh/Sedov/Guderleyと出典一覧を確認。追加して相互検証する候補であり、現アトラスの依存や照合済み実績ではない。",
+      "en": "The official README was checked for Noh/Sedov/Guderley and its reference list. This is a candidate for addition and cross-verification, not an existing Atlas dependency or an already completed comparison."
+    },
+    "ce6252ab8034507eeba008ad82281ee89a8c23cdceddfc9a0a03648f11e047f0": {
+      "source": "検証範囲不足",
+      "en": "Insufficient verification scope."
+    },
+    "c52febfdd1994d5ebbf5c93bba5728feeb75a2009c3ab139a50f450d130cb14f": {
+      "source": "Double Mach反射と前向きステップの固定入力・3格子比較・独立有限体積参照・保存収支・図と実行コードを公開。前向きステップの参照は新規の独立C++17 MUSCL/HLL/Heun実行で、参照Ny160初回の120秒タイムアウトも保存。診断文字列の不要な確保だけを修正し、旧Ny80と配列がビット一致した。角の特別なエントロピー補正は使わず、局所エントロピー極値の変化と単調には減らない全流体の最大密度差を保持する。",
+      "en": "Published fixed-input Double Mach reflection and forward-step calculations with three-grid comparisons, independent finite-volume references, conservation budgets, figures and executable code. The forward-step reference is a new independent C++17 MUSCL/HLL/Heun run; the initial 120-second timeout at reference Ny160 is retained. Only unnecessary diagnostic-string allocations were corrected, and arrays agreed bit for bit with the earlier Ny80 run. No special corner entropy correction was used. Changes in local entropy extrema and the nonmonotone maximum density difference over the whole fluid region are retained."
+    },
+    "50b75c69690c97cdb74f283fcda1e606c6f7f62956913d9dd073360619bb87ba": {
+      "source": "既存初期条件と境界処理を固定し、少数格子で衝撃位置・保存誤差・wall jetを比較。",
+      "en": "Freeze the existing initial conditions and boundary treatment, then compare shock positions, conservation errors and the wall jet on a small set of grids."
+    },
+    "d2550b05137ec3212b5bd9d6549b980c3e903b62dacba76c7e169a5a1be255f5": {
+      "source": "独立コードの有限格子数値参照として保存し厳密2D解とは呼ばない。",
+      "en": "Retain the result as a finite-grid numerical reference from independent code; do not call it an exact 2D solution."
+    },
+    "33f62287bc78f9b5f69d64e35721d11bdd1c7dc84a23bfedb0c19fb23c2df571": {
+      "source": "現時刻まで到達しない計算と成功例を混ぜない。",
+      "en": "Do not mix calculations that fail to reach the requested time with successful runs."
+    },
+    "c966586b1e7d8349aa77cd03976764bea55ad436a7e20194829db9925bbba5ba": {
+      "source": "今回までの公開段階はDouble Mach反射と前向きステップの軽量な固定入力例です。Double Mach参照は過去実行の再利用、前向きステップ参照は新規の独立C++実行です。前向きステップの角無補正条件と元論文の角補正付きPPM像を区別し、高解像度のwall jet・すべり線・渦やfull-patternの収束、一般条件への保証は未検証として残します。 公開済みという状態は、この固定入力で完了した軽量検証に限ります。",
+      "en": "The published stages to date are lightweight fixed-input Double Mach reflection and forward-step examples. The Double Mach reference reuses an earlier run; the forward-step reference is a new independent C++ calculation. Distinguish the uncorrected-corner forward-step setup from the original paper's corner-corrected PPM result. High-resolution wall jets, slip lines, vortices, full-pattern convergence and guarantees for general conditions remain unverified. Published status refers only to completed lightweight verification of these fixed inputs."
+    },
+    "d51621fec87ccc4fc499d54271aa212189ceaae4e9c5946b515d459e6dd75351": {
+      "source": "計算画像あり、標準runner結び付けはなし。",
+      "en": "A computed image existed, but no connection to the standard runner was present."
+    },
+    "5eec94b70222ea7398587dd6799e406f466e5136dde877aa415999cad89dd90c": {
+      "source": "粗格子HLL像でfull-pattern収束・独立比較は未達と明記。",
+      "en": "The coarse-grid HLL image explicitly states that full-pattern convergence and independent comparison were not achieved."
+    },
+    "1decd1ba2cc982c82202878c8817de6bc98722c8739145a10550b13ca2d264f5": {
+      "source": "問題の原著として書誌を引用。原著全文を直接精読したとは表示せず、前向きステップの固定設定と角処理の区別は下記Cockburn–Shuの選択箇所に照合。",
+      "en": "Cited bibliographically as the original source of the problem. No claim is made of directly reading the entire original paper in detail. Fixed forward-step settings and the distinction in corner treatment were checked against the selected Cockburn–Shu passages listed below."
+    },
+    "988cc3b24ca6893cbfc2933c96b2dd43d80097917d70f0380408edb5b89d618c": {
+      "source": "Example2のprintedpage7/PDFpage11とFig3のprintedpage8/PDFpage12の選択本文で、Mach3・形状・初期/流入値・T4と、角の特別処理有無を区別する記述を確認。今回の実装は角無補正。図の転載やRKDG実行は行わない。",
+      "en": "Selected text in Example 2 on printed page 7/PDF page 11 and Fig. 3 on printed page 8/PDF page 12 was checked for Mach 3, geometry, initial/inflow values, T4 and the distinction between including and omitting special corner treatment. This implementation has no corner correction. No figures were reproduced and no RKDG code was executed."
+    },
+    "cf09aa9df0efceda321feb4361385622fbc4e5d40cb0cca82a58ef96b930c212": {
+      "source": "解説のみ",
+      "en": "Explanation only."
+    },
+    "2207d6deb83ea071e88c7eede22d5f454d11352fcbc3bd32fa598f133ed28161": {
+      "source": "背景Mach数.1/.01・3格子・2流束の12計算を、同じ無制限中心primitive MUSCLとSSPRK(3,3)で比較する軽量例を公開。35単体検査・143判定と配布ZIPの独立展開再実行が合格した。初版の区分定数計算は全143判定中142合格で、M∞=.01の全域動圧規格化圧力L1=.16537が固定閾値.1を超えた失敗を保持。物理入力・判定値を変えず、両流束を同じ再構築へ改訂した。最細のM∞=.01では速度誤差と運動エネルギー保持が改善する一方、全域圧力L1は通常Roe .01194に対し前処理側 .01260で、すべての量が改善する結果ではない。",
+      "en": "Published a lightweight example comparing 12 calculations at background Mach numbers .1/.01, on three grids with two fluxes, using the same unlimited centered primitive-variable MUSCL reconstruction and SSPRK(3,3). All 35 unit checks, 143 decisions and an independent ZIP-extraction rerun passed. The first piecewise-constant version passed 142 of 143 decisions; its full-domain dynamic-pressure-normalized pressure L1=.16537 at M∞=.01 exceeded the fixed threshold .1, and this failure is retained. Both fluxes were revised to use the same reconstruction without changing physical inputs or decision thresholds. At the finest M∞=.01 setting, velocity error and kinetic-energy retention improved, but full-domain pressure L1 was .01260 with preconditioning versus .01194 for ordinary Roe. Not every quantity improved."
+    },
+    "49c0ffb5e76fa89ee08c788b5d54aba5140bfbe45f7c3404af9479530e8733d4": {
+      "source": "既存等エントロピー渦と同じ解析場を基準に少数Mach値を固定。",
+      "en": "Fix a small set of Mach values against the same analytic field as the existing isentropic-vortex example."
+    },
+    "5f9b6075d17aac075be71f4d3b8a50e0fd2dd467da340317ba118178d69aceae": {
+      "source": "圧力誤差のMach依存、速度誤差、音響/対流刻み、定常残差を分離。",
+      "en": "Separate Mach dependence of pressure errors, velocity errors, acoustic/advective time steps and steady residuals."
+    },
+    "ce41c2270cdc3491fdfd64225e555b0588df38d96b4b0331ac017b4a82cba6a6": {
+      "source": "原理説明やRoe entropy-fixの成功をPDE前処理の実装と取り違えない。",
+      "en": "Do not mistake an explanation of the principle, or a successful Roe entropy fix, for an implementation of PDE preconditioning."
+    },
+    "18d0dd64d0b61fde70d04fb2e226b5ddac300eadba56650bff4bfddd1c110e57": {
+      "source": "対象はN16/32/64、M∞=.1/.01、T=.1の12固定実行と定数状態の17²標本Fourierモードです。数値散逸を前処理し、元の物理時間項は保ちます。SSPRK(3,3)の名だけから前進Eulerの強安定性や非線形安定性を導かず、陽的な音響刻み制約も保持します。定常反復・二重時間積分の加速、長時間・全Mach数域・衝撃波の検証は今後の範囲です。 初回の失敗した区分定数計算も全域誤差とともに保持し、改訂版だけを初回成功として扱いません。無制限中心MUSCLは滑らかな固定入力向けで、制限関数やTVD・衝撃波の保証は含みません。 公開済みという状態は、この短い固定入力と標本Fourier診断の範囲に限ります。全域圧力誤差は前処理側が大きい場合もあり、中心部の改善や切り出し図だけで全域の精度を主張しません。",
+      "en": "The scope is 12 fixed runs at N16/32/64, M∞=.1/.01 and T=.1, plus 17² sampled Fourier modes of constant states. Numerical dissipation is preconditioned while the original physical time term is preserved. The name SSPRK(3,3) alone does not establish forward-Euler strong stability or nonlinear stability; the explicit acoustic time-step restriction is retained. Acceleration of steady iteration or dual time stepping, long times, the full Mach range and shocks remain future work. The initial failed piecewise-constant calculation and its full-domain errors are retained; the revision is not presented as an initial success. Unlimited centered MUSCL is intended for smooth fixed inputs and supplies no limiter, TVD or shock guarantee. Published status is limited to these short fixed-input runs and sampled Fourier diagnostics. Full-domain pressure error is sometimes larger with preconditioning; improved central regions or cropped figures do not establish full-domain accuracy."
+    },
+    "2a253e47b614f248c4fb70d2ce1d7634010e20a78c393a0ff8f8aa189441e52b": {
+      "source": "原KEEPの既存計算はある。",
+      "en": "An existing calculation using the original KEEP formulation was available."
+    },
+    "7d40d2c3d50a941d5151adc80e87184a9b63882a5f94a1f6c9f14757c19755a6": {
+      "source": "著者版の前処理行列・散逸項とRK3への言及を確認。今回は等エントロピー渦の短い時間区間に適用し、原著のGresho実験や暗黙積分を再現したとは扱いません。",
+      "en": "The author's preconditioning matrix, dissipation term and mention of RK3 were checked. This work applies the method over a short isentropic-vortex interval; it does not claim to reproduce the paper's Gresho experiment or implicit integration."
+    },
+    "8594ba0cd28e4018bacbd7214730e5db37f2429f5e492e7614c3faffa84f4a05": {
+      "source": "前処理散逸P⁻¹|PA|、原始変数行列と前進Eulerの厳しい刻み制限を確認。SSPRK33での本固定入力のFourier診断・実段検査は別に実施し、一般の非線形安定性やSSP保証を借用しません。",
+      "en": "Preconditioned dissipation P⁻¹|PA|, the primitive-variable matrix and the restrictive forward-Euler time-step condition were checked. Fourier diagnostics and actual-stage checks with SSPRK33 were performed separately for these fixed inputs. No general nonlinear-stability or SSP guarantee is borrowed from the reference."
+    },
+    "cacf49cb556f76270b0b528816008d2cae90728cef14e519d0ad7a76544ec842": {
+      "source": "一般化された渦の定義と周期境界の相互作用・せん断層の説明を確認。独自のβ3・流速(1,.5)・M∞.1/.01を明示し、全平面解と有限周期箱の違いを保持します。NASA/FRソルバーや論文図の転載ではありません。",
+      "en": "The generalized vortex definition and the discussion of periodic-boundary interactions and shear layers were checked. The custom β3, flow velocity (1,.5) and M∞.1/.01 are explicit, preserving the distinction between a whole-plane solution and a finite periodic box. This is not a reproduction of a NASA/FR solver or the paper's figures."
+    },
+    "ed7310594ec9979bc2c2eda3cda4a4d30853b73aff0b0ec9e8aa6388f4571f8c": {
+      "source": "著者の書誌と著者PDFの索引抜粋で書誌・3次TVD法の位置付けを確認。PDFを直接通読したとは記録しません。係数は次の著者レビューのSSPRK(3,3)表示とも照合します。",
+      "en": "The author's bibliography and indexed extracts of the author PDF were used to check bibliographic details and the role of the third-order TVD method. No direct full-PDF reading is recorded. Coefficients are also checked against the SSPRK(3,3) presentation in the author's review below."
+    },
+    "ad8b5666eddd5851fa0d4c2dc5fa5e6ae9e8d91186cdc76d6c1fe5785bf8337a": {
+      "source": "3段3次の更新係数と、前進Eulerの強安定性を前提にするSSPの条件を確認。今回のMiczek流束についてSSP・TVD・非線形安定性を一般保証せず、指定したFourier行列と実際の段状態を別途確認します。",
+      "en": "The three-stage, third-order update coefficients and the SSP condition requiring forward-Euler strong stability were checked. No general SSP, TVD or nonlinear-stability guarantee is asserted for this Miczek flux. The specified Fourier matrices and actual stage states are checked separately."
+    },
+    "22463506da5dc727b333c641dba4c2a912537c109be877909ed868695f3051c7": {
+      "source": "γ=1.4・未衝撃上流ρ=1,u=p=0、r∈[0,.75]、R_s(-1)=.6、t=-1→-.85、128/256/512球殻でHLL＋Heunを比較するr3を公開。33単体検査・3格子55判定と、ZIP独立展開での再実行が合格した。通常追試は元ExactPackの固有値探索・8点照合で資格確認したλを再利用し、相似ODE・Gauss16/32球殻求積・全3格子Euler計算を新たに実行する。固有値探索と元ソース点照合の再生成は別の明示コマンド。旧r2はMacの33検査・55判定に合格したが、公開Linuxでは33検査96.3396秒の後、本計算が残り23.312秒でグループ全体120秒上限へ達した。旧r2と実際の失敗記録を保持し、物理入力・受入基準・有限体積コア・run.py・120秒上限は不変。全体積・活性領域のL1、衝撃位置、境界流束と幾何源収支を並べ、衝撃層の最大差とセル幅単位の位置差が単調減少しない事実も保持する。原点収束や反射後は今回の範囲外。 Macでは同じ120秒枠で検査と本計算を続けて約.9121秒で完了し、ZIP独立展開での本計算は約.4241秒でした。全3格子の初期場・最終場・参照・履歴の保存配列は旧r2とビット一致しました。",
+      "en": "Published r3 comparing HLL plus Heun at γ=1.4, with unshocked upstream ρ=1 and u=p=0, r∈[0,.75], R_s(-1)=.6, t=-1→-.85, and 128/256/512 spherical shells. All 33 unit checks, 55 decisions over three grids and an independent ZIP-extraction rerun passed. Ordinary reruns reuse λ qualified by the original ExactPack eigenvalue search and eight-point comparison, while newly executing the similarity ODE, Gauss16/32 shell quadrature and all three Euler grids. Regenerating the eigenvalue search and original-source point comparison requires a separate explicit command. Earlier r2 passed 33 Mac checks and 55 decisions, but on public Linux its checks took 96.3396 seconds and the production calculation reached the shared 120-second group limit after the remaining 23.312 seconds. r2 and its actual failure record are retained. Physical inputs, acceptance criteria, the finite-volume core, run.py and the 120-second limit are unchanged. Full-volume/active-region L1, shock positions, boundary fluxes and geometric-source budgets are shown together, retaining the fact that maximum shock-layer differences and position errors measured in cell widths do not decrease monotonically. Convergence at the origin and post-reflection behavior are outside scope. On Mac, checks plus the production run completed within the same 120-second budget in about .9121 seconds; the independently extracted ZIP production run took about .4241 seconds. Saved initial, final, reference and history arrays for all three grids matched r2 bit for bit."
+    },
+    "ef1b6e455a80983a32323c8f600c205c5f0a7f3074ae58c4b32a7df473fb79d6": {
+      "source": "Noh/Sedovと区別し、相似指数の固有値問題と半解析的な場の参照を構成する。",
+      "en": "Distinguish this problem from Noh/Sedov; construct the eigenvalue problem for the similarity exponent and a semi-analytic reference field."
+    },
+    "f42921b4c2e03e0562e71062050473361ea60ce980d202e8365ef87f3cd0bf88": {
+      "source": "まず収束前の限定時区間・固定EOSで衝撃軌道と体積平均を照合し、原点反射後の分岐は別段階とする。",
+      "en": "First compare the shock trajectory and volume averages over a limited pre-collapse time interval with a fixed EOS. Treat post-origin-reflection branches as a separate stage."
+    },
+    "14e24f99f7d84913bd4b5acfc2ba4abff5e3c0f6653d32ead1ef4922392678c1": {
+      "source": "対象は球対称・γ=1.4・冷たい一様上流の収束前分岐をt=-1から-.85まで追う短い固定例。初期場は衝撃後の外側を含む相似場で、圧力ゼロは未衝撃の内側上流に限る。相似指数の固有値探索・相似ODE・球殻平均は数値評価を含む半解析参照で、閉形式の厳密セル平均とは区別する。参照は実際の固定ExactPackソースに基づくアダプターであり、独立に実装した相似解や別のPDEエンジンとの比較とは扱わない。圧力は保存量平均から評価し、原始圧力の平均と混同しない。図は1D半径結果の2D子午面表示。原点到達・反射後、円筒対称、一般EOS・非球対称摂動は未検証。冷たい上流の圧力ゼロと、64epsの絶対内部エネルギー許容帯にある丸め負値を記録し、音速平方根だけのガード回数と状態修復を分ける。非線形正値性の一般保証や高次の収束次数は主張しない。 通常追試のλは、固定ExactPackを実際に実行した資格確認記録から再利用します。相似ODEと求積・PDEの再計算、固有値探索の明示再生成、保存された元ソース照合の役割を区別し、キャッシュを固有値探索の再実行と表示しません。",
+      "en": "This is a short fixed spherical example with γ=1.4 and cold uniform upstream gas, following the pre-collapse branch from t=-1 to -.85. The initial field includes the post-shock exterior similarity state; zero pressure applies only to the unshocked interior upstream state. The similarity-exponent eigenvalue search, similarity ODE and shell averaging involve numerical evaluation and form a semi-analytic reference, not closed-form exact cell averages. The reference uses an adapter to the actual pinned ExactPack source, not an independently implemented similarity solution or another PDE engine. Pressure is evaluated from averaged conserved variables and is not an average of primitive pressure. Figures show 1D radial results as 2D meridional views. Origin arrival/reflection, cylindrical symmetry, general EOSs and nonspherical perturbations remain unverified. Zero pressure in the cold upstream gas and negative roundoff within an absolute internal-energy band of 64eps are recorded. Guards applied only to sound-speed square roots are distinguished from state repairs. No general nonlinear-positivity or higher-order convergence claim is made. Ordinary reruns reuse λ from qualification records that actually executed pinned ExactPack. Recomputing the similarity ODE, quadrature and PDE, explicitly regenerating the eigenvalue search, and inspecting saved original-source comparisons have separate roles. Cached values are not described as a rerun of the eigenvalue search."
+    },
+    "c42d7c11d194d23e79b390296c6e857412155f3319a6e04e497fb001407d8d62": {
+      "source": "既存登録。strong-shockやdouble-machも計算済みであり未実装ではない。",
+      "en": "Already registered. strong-shock and double-mach were also computed; they were not unimplemented."
+    },
+    "4c12a8bb3a3c41d3fbcec245ef5cebc10596d9ac3bf2a8a83a1093d4f26b05e0": {
+      "source": "共通固定入力あり。",
+      "en": "Shared fixed inputs were available."
+    },
+    "642ff1ec649ca81a4c9caf084ae92b09abfbe57719aeede47fdc6fb8417524ee": {
+      "source": "独立Athena++参照・格子収束あり。",
+      "en": "Independent Athena++ references and grid convergence were available."
+    },
+    "2608af8d8c303e21cd6b9378c928c788aef2a69cf3d2b1b3385490edcf4903c5": {
+      "source": "原問題の歴史的出典。固定ExactPackの書誌で著者・年・巻・開始頁302を、Lazarus1981の出版社参考文献で題名を確認。原著1942本文は未閲覧で、相似場の式や今回の実測を原著から直接再現したとは主張しません。",
+      "en": "Historical source of the original problem. Authors, year, volume and starting page 302 were checked in the pinned ExactPack bibliography; the title was checked in the publisher's references for Lazarus 1981. The original 1942 text was not inspected. No claim is made of directly reproducing its similarity-field formulas or these measurements from that text."
+    },
+    "4652d5aaaa4056a64b0b4a485a97291922b283d00e0c5f5994db920bc967c263": {
+      "source": "LANLの書誌・抄録で収束側の相似指数と反射後の軌道係数が別の固有値問題であることを確認。原論文の全文通読や原著のPDE計算再現とは扱わず、今回の場は固定ExactPackソースを実際に用いて構成します。",
+      "en": "LANL bibliographic details and the abstract confirmed that the incoming similarity exponent and post-reflection trajectory coefficient are separate eigenvalue problems. This is not a full-paper reading or a reproduction of the original PDE calculations. The present fields are constructed using the actual pinned ExactPack source."
+    },
+    "09924369f6171afbd9aaba3eeaff54546dd460e3746a942d175ec067fc843f83": {
+      "source": "出版社の書誌・抄録と、ExactPackが明示する式2.5/2.8/2.9・球対称表6.5の転記を確認。λ=1.3943607838の表値はコード内の転記値で、元論文を独立に再転記した値とは区別します。",
+      "en": "Publisher bibliographic details and the abstract were checked, along with ExactPack's transcription of equations 2.5/2.8/2.9 and spherical table 6.5. The tabulated λ=1.3943607838 is transcribed in the code; it is not an independent retranscription of the original paper."
+    },
+    "811d634c9fb744b593618f8dcb0db5c4a2c199e95a85004b762fb9deb0caccf8": {
+      "source": "出版社の書誌・抄録と、ExactPack eexpが採用する臨界点の位相差・式3.1の実装を確認。相似指数は寸法解析から固定せず、固定コードの固有値計算で求めます。",
+      "en": "Publisher bibliographic details and the abstract, together with the critical-point phase difference and equation 3.1 implementation used by ExactPack eexp, were checked. The similarity exponent is obtained from the pinned code's eigenvalue calculation, not fixed by dimensional analysis."
+    },
+    "95cb43a44aa92d34e0daa7a27dc5e50ee62d9af3cbafb81d7ab9bd229b1ca876": {
+      "source": "ExactPackのソフトウェア論文とGuderley収録を参照。論文記載版1.7.5と今回用いるソースの固定コミットは区別し、配布物内にソース・SHA・BSDライセンスを保存します。",
+      "en": "References include the ExactPack software paper and its Guderley implementation. Paper version 1.7.5 is distinguished from the pinned source commit used here. Source, SHA and BSD license are retained in the distribution."
+    },
+    "c74f798c7fc39cb7eff59ce0be1e0793319cc1f53504c0585ed6ec95ab4e4cbf": {
+      "source": "固定版のeexp・ramseyの前収束ODEとstate、表の転記、公式回帰値、BSD3条項を確認。全ExactPackテストを実行したとは扱いません。参照の実行成否はqualification.jsonに別記します。",
+      "en": "Checked the pinned eexp/ramsey pre-collapse ODE and state, transcribed table, official regression values and BSD 3-clause license. No claim is made that the entire ExactPack test suite was executed. Reference-execution success or failure is recorded separately in qualification.json."
+    },
+    "45df87f4a05c8aee7d1b92e76fdecd0c4627e5f659fa2a528f933ef40326e38b": {
+      "source": "27単体検査・3格子73判定と独立ZIP再実行、公開URLの517ファイル照合、公開配布物だけのLinux598検査/48ケース/19群が合格。ギャラリーの時空間図とコードへの経路を公開確認しました。",
+      "en": "All 27 unit checks, 73 decisions over three grids and an independent ZIP rerun passed. Public verification covered 517 files and a public-distribution-only Linux run of 598 checks/48 cases/19 groups. Public gallery space–time figures and paths to the code were also checked."
+    },
+    "4f8ac96d913277c688657d0cfbd0b07235a2cbc959a749854742db90085d302f": {
+      "source": "既存mean-preserving scalingの部品検査から、許容数値流束・SSP段階・CFLを含む一つの限定更新へ接続。",
+      "en": "Connect the existing mean-preserving scaling component checks to one scoped update including admissible numerical fluxes, SSP stages and a CFL condition."
+    },
+    "f6d2a3f7c27fe4ce309213590737f18cd8a5a2ba9a568584d62ca5ac366ea3e0": {
+      "source": "密度/圧力最小値とセル平均保存を全段階で測る。",
+      "en": "Measure minimum density/pressure and preservation of cell averages at every stage."
+    },
+    "aee85c8d6a2eb09cd9aeb88d919bd8ee18ae8b7ab0108c7795080697f9b3756c": {
+      "source": "強希薄波/near-vacuumで失敗・retry・floorを記録し、結果を理論の保証条件と対応付ける。",
+      "en": "Record failures, retries and floors in strong rarefactions/near vacuum, and relate results to the assumptions of the theoretical guarantee."
+    },
+    "e51e0256f6cc71da39ff9c596b755b18e2e80ceeeb8b0cd13c7a0bc978b31eaa": {
+      "source": "γ1.4の既存二重希薄波、128/256/512セル、保存量MUSCL・大域LF a4・SSPRK33に限定。CFL .4≤.5と全段波速上限を実測し、密度・圧力・保存収支・制限発動を記録。真空生成・一般のWENO/DG・2D正値性の検証ではありません。 公開内容commit 1c5302913560376997cfd3df06bb684bf71330df、Linux run 45142681101の実測成功を別記録に保持しています。",
+      "en": "Limited to the existing γ1.4 double rarefaction, 128/256/512 cells, conserved-variable MUSCL, global LF a4 and SSPRK33. Measure CFL .4≤.5 and the wave-speed bound at every stage; record density, pressure, conservation budgets and limiter activations. This is not verification of vacuum formation, general WENO/DG methods or 2D positivity. Actual successful publication is retained separately for content commit 1c5302913560376997cfd3df06bb684bf71330df and Linux run 45142681101."
+    },
+    "ba75e883ac0aebaf49ca1c582312dbc063b184e17df88c63ba4c674990aa4c15": {
+      "source": "部品は実装済み。",
+      "en": "The component was already implemented."
+    },
+    "70d1a09d0586b98ef217ed2c96ccea37bb92abc4a24919877ceeed2d5121012a": {
+      "source": "再構築テストあり。",
+      "en": "Reconstruction tests were present."
+    },
+    "2eb4f705fd84259f7a4aee527cacbad2bc53f1d97242a100c3f197ec84a1f785": {
+      "source": "Euler MUSCL/FD WENOへの未接続を明記。",
+      "en": "The lack of integration into Euler MUSCL/FD WENO was explicit."
+    },
+    "db8971f9745f93e912d55933bb374596575c18f5d551b18cfdf840594f682c7c": {
+      "source": "著者公開原稿をopenし題名・著者・密度圧力正値性の対象を確認。全文監査ではない。",
+      "en": "The author-hosted manuscript was opened to check its title, authors and scope of density/pressure positivity. This was not a full-text audit."
+    },
+    "3b3f59cfdfc7a793f1642d5e3083e09ceeafa79790dc15998a64e7241aedc80c": {
+      "source": "26単体検査・8回転計算158判定、独立ZIP再実行、公開URLの図・コード照合と公開配布物のみのLinux全624検査が合格。途中の1/4周、回転中心とスロット角度の診断、ギャラリーからの導線も保存しています。",
+      "en": "All 26 unit checks, 158 decisions across eight rotations, an independent ZIP rerun, public-URL figure/code comparisons and all 624 public-distribution-only Linux checks passed. Quarter-turn results, rotation-center and slot-angle diagnostics, and gallery navigation are also retained."
+    },
+    "ce1ede45c9bffc20878010b14bfa09d4a565a3890e9671aa0248b0b28004289f": {
+      "source": "既存1D矩形波と2D滑らかentropy waveを残し、周期回転後の解析的returnを新たな問題として追加。",
+      "en": "Retain the existing 1D rectangular wave and 2D smooth entropy wave; add analytic return after periodic rotation as a new problem."
+    },
+    "97a787431b3f42cc8712a5171952565450c3efcf7a1aa56807b07558e4f37678": {
+      "source": "総量、min/max、形状誤差と回転中心/格子方向依存を比較。",
+      "en": "Compare total amount, min/max, shape errors and dependence on the rotation center/grid orientation."
+    },
+    "fc9d203c30b4c5209f3cd048d2f739816e6c07783731a8d4e002fce3817c9d1f": {
+      "source": "スロット形状・時刻・境界と点値/セル平均を原著または公式実装から固定する。",
+      "en": "Fix the slot geometry, time, boundaries and point-value/cell-average representation from the original paper or an official implementation."
+    },
+    "3664d6ee789220d11b099cb7ea8f38bc80d06ed5f478cacfeca7d81fd2009605": {
+      "source": "Firedrake公式例で形状・速度・周期を確認した単独0–1円盤の周期有限体積変種。真の2次元回転輸送を一次風上/保存量MUSCL minmod・SSPRK33で比較し、全段の保存・上下限、四分の一周と1周の形状誤差、位置/角度・境界帯の診断を保存。Zalesak FCT・Firedrake DG・LeVeque CTUの再現ではありません。初回32²/64²/128²の156/158判定と不合格を保持し、同一受入基準で細分化しています。 科学内容commit c1398c0eafe5511741cebc44d14ac324a6bf0429とLinux run 45154798151の公開実績を別記録に保存しています。",
+      "en": "A periodic finite-volume variant using a single 0–1 disk, with geometry, velocity and period checked against the official Firedrake example. Compare actual 2D rotational transport using first-order upwind and conservative minmod MUSCL with SSPRK33. Retain all-stage conservation/bounds, quarter-turn and full-turn shape errors, position/angle diagnostics and boundary-band diagnostics. This does not reproduce Zalesak FCT, Firedrake DG or LeVeque CTU. The initial 32²/64²/128² series, its 156/158 decisions and its failure are preserved; refinement uses the same acceptance criteria. Publication evidence for scientific-content commit c1398c0eafe5511741cebc44d14ac324a6bf0429 and Linux run 45154798151 is retained separately."
+    },
+    "7d51c8471229ceb0eec75a7e9ac086ebc699f350b82d1830632510b2999a59a4": {
+      "source": "既存は1D不連続または2D滑らか。Zalesak固有IDなし。",
+      "en": "Existing cases were 1D discontinuous or 2D smooth problems. No dedicated Zalesak ID was present."
+    },
+    "b8048ad190641ce28a64416304faa5a7f87a0f6612490394d5d5f59efc9e0689": {
+      "source": "出版社書誌・抄録を確認。具体的スロット形状等は実装前に原文のテスト定義を照合する。",
+      "en": "Publisher bibliography and abstract were checked. Before implementation, verify the original test definition for the specific slot geometry and other settings."
+    },
+    "e5fccc0f538e05342208e402c1d03922dc4ee5c761e4e1f004b8c3f27c4cf15b": {
+      "source": "配布群weno-criticalの36単体検査と当該例の217判定、独立ZIPの全固定入力追試、公開URLの図・コード・配布物1048ファイル照合、公開配布物のみのLinux全735検査（24群56ケース）が合格。実際の科学内容commit a51543e8の成功を公開記録に保存しました。",
+      "en": "The weno-critical distribution passed 36 unit checks and 217 decisions for this example, independent-ZIP reruns of every fixed input, public-URL comparisons of 1048 figure/code/distribution files, and all 735 public-distribution-only Linux checks across 24 groups and 56 cases. The actual success of scientific-content commit a51543e8 is retained in the publication record."
+    },
+    "de563c6d8e417264c445689a7d04982f63056bcae8ba05a72f1eb78cec5f6b9a": {
+      "source": "既存p=2・epsilon=1e-6版を凍結し、比較版を追加して極値/高階臨界点の空間誤差を測る。",
+      "en": "Freeze the existing p=2, epsilon=1e-6 version. Add comparison variants measuring spatial errors at extrema/higher-order critical points."
+    },
+    "8315e451bb8600f3af8c46442d30cd473eb83e6ee39ae1c9624c895e2a594882": {
+      "source": "時間誤差を小さくした系列と固定格子の刻み系列を分離する。",
+      "en": "Separate series with small time errors from time-step series on a fixed grid."
+    },
+    "ff8eb60ca366edc421d4708cdbcd76edcdacddfc59dcfb831bfe2728d629b12a": {
+      "source": "原著最終版と前稿で異なる重み規約、特性/成分投影、FD点値を明記。",
+      "en": "Specify weight conventions differing between the final paper and earlier draft, characteristic/component projection, and FD point values."
+    },
+    "ccdcb7ab296e784b1a9fcd5b12f842b51555f22a204d73c5d8d63422045d18ee": {
+      "source": "2026-11-23の候補13〜17を一括公開する限定検証。入力・受入基準・保存配列・失敗履歴は各不変配布版に保持。詳細な条件と適用範囲は実行入口を参照。 科学内容commit a51543e8b54129e70670e184290c9b50b5bc0645とLinux run 45167465669の実績を別記録に保持。後続の台帳更新コミットのCI成功は予告しません。",
+      "en": "Scoped verification publishing candidates 13–17 together on 2026-11-23. Inputs, acceptance criteria, saved arrays and failure histories remain in each immutable release. See the execution entries for detailed conditions and applicability. Evidence for scientific-content commit a51543e8b54129e70670e184290c9b50b5bc0645 and Linux run 45167465669 is retained separately. No advance claim is made that CI will pass for subsequent registry-update commits."
+    },
+    "b3273c2b60ce15630a0bcae5bb4664fb601b1fe102292d75d648fc4082a2bb61": {
+      "source": "variantとlimited review scope記録済み。",
+      "en": "The variant and limited review scope were recorded."
+    },
+    "e80d94bd9cc79145ad3a0b47e0250d875f03413f2e09b5eef63250ca0433f126": {
+      "source": "最終版はmetadata/abstract、以前の前稿と区別。",
+      "en": "The final version was reviewed at metadata/abstract level and distinguished from the earlier draft."
+    },
+    "8174a590b43750fd32a45611518e8e46d84cca0bc2df73ada9bbf90d1966a404": {
+      "source": "滑らか関数の既存検査を基準に拡張。",
+      "en": "Extend from the existing smooth-function checks."
+    },
+    "619af08188e68177e5ca1712acb3522bcdfa29dde3065e7511afd63414df49b9": {
+      "source": "配布群shallow-waterの31単体検査と当該例の62判定、独立ZIPの全固定入力追試、公開URLの図・コード・配布物1048ファイル照合、公開配布物のみのLinux全735検査（24群56ケース）が合格。実際の科学内容commit a51543e8の成功を公開記録に保存しました。",
+      "en": "The shallow-water distribution passed 31 unit checks and 62 decisions for this example, independent-ZIP reruns of every fixed input, public-URL comparisons of 1048 figure/code/distribution files, and all 735 public-distribution-only Linux checks across 24 groups and 56 cases. Actual success of scientific-content commit a51543e8 is retained in the publication record."
+    },
+    "a1bdd0ac0c8c72e2e678e7cff9235460823bcaef383bcfac11f87f73fd9fe3de": {
+      "source": "地形圧力ソースとfluxの釣合い、静止水面の保持、質量を測る。",
+      "en": "Measure balance between topographic pressure sources and fluxes, preservation of a lake at rest, and mass."
+    },
+    "e0b1fd9e1192dff8b7a88b2c914e6692829ea129b3f64726b750d79fd9ef49fc": {
+      "source": "一つのsmooth bump定常ケースから始め、境界条件と水頭/流量を固定。",
+      "en": "Start with one steady smooth-bump case, fixing boundary conditions and hydraulic head/discharge."
+    },
+    "ad9af2930e1a55856b7fa5f284718b3c263e456e04a1cdd7a9ce94363b2e3dff": {
+      "source": "平坦底ダム崩壊の成功をwell-balanced性の証拠にしない。",
+      "en": "Do not use a successful flat-bed dam-break calculation as evidence of well-balanced behavior."
+    },
+    "d659be689425b431fbab2e8787169f8ca397f1b60eab2392fe32d7bbe133fc76": {
+      "source": "地形項を含まない基準。",
+      "en": "A baseline without topographic terms."
+    },
+    "13fd7627370a322f909782c34daa796ca1e6b4077612a0bab06865403997e931": {
+      "source": "現行問題との差。",
+      "en": "Difference from the current problem."
+    },
+    "bbc0cd547f3bf439c267fc90910a57c1785722991f8ab57b17eac4a011b79262": {
+      "source": "著者原稿の書誌・抄録を確認。2013出版、2016修正版v7で出版版の誤りを訂正と明示。参照版を固定すべき。",
+      "en": "The author manuscript's bibliography and abstract were checked. It explicitly identifies the 2013 publication and the corrected 2016 version v7 as fixing errors in the publication. The reference edition should be pinned."
+    },
+    "cb81dde38f6664f5f3daf2e645beeedc4afe25e2f810c616cfbe5a71b440f040": {
+      "source": "配布群shallow-waterの31単体検査と当該例の47判定、独立ZIPの全固定入力追試、公開URLの図・コード・配布物1048ファイル照合、公開配布物のみのLinux全735検査（24群56ケース）が合格。実際の科学内容commit a51543e8の成功を公開記録に保存しました。",
+      "en": "The shallow-water distribution passed 31 unit checks and 47 decisions for this example, independent-ZIP reruns of every fixed input, public-URL comparisons of 1048 figure/code/distribution files, and all 735 public-distribution-only Linux checks across 24 groups and 56 cases. Actual success of scientific-content commit a51543e8 is retained in the publication record."
+    },
+    "3ca6a160d508584e95a2aa938b61c39e66f0eab05ea57d0af102142bf71527e2": {
+      "source": "既存解析乾床解とfront位置、乾湿遷移、非負水深、質量を照合。",
+      "en": "Compare with the existing analytic dry-bed solution: front position, wet/dry transitions, nonnegative depth and mass."
+    },
+    "afca51f644f9712bff0a2a5a03df870393649d54defc7c8b72a7f687a44afe15": {
+      "source": "dry toleranceと運動量処理、dry-cell速度の定義を公開。",
+      "en": "Publish the dry tolerance, momentum treatment and definition of dry-cell velocity."
+    },
+    "3824cc0c9aa6fcaaedb36ed3b1e0c3a95d3f646764ef57cfccbb232ccd9c29e3": {
+      "source": "既存の参照カードを実行済みと数えず、solver拡張後に新規固定入力を登録。",
+      "en": "Do not count an existing reference card as an executed calculation. Register new fixed inputs after extending the solver."
+    },
+    "a5eb9f7bd0acd1aa4aa54c3ea1d4f234b31b6bf45d1869b567f971c8abe81f5a": {
+      "source": "参照は収録済み。",
+      "en": "The reference was already included."
+    },
+    "b65196976129727cd51e4dc31303e1cdc6f61e58012724ae3aac8088017ee6e1": {
+      "source": "現solverは非正水深を拒否。",
+      "en": "The current solver rejects nonpositive water depth."
+    },
+    "26c366d160bd93efeb300f1998ad9647a42c7ef6fe24393b1b8ed9ee1808dfd1": {
+      "source": "配布群wall-flowの22単体検査と当該例の35判定、独立ZIPの全固定入力追試、公開URLの図・コード・配布物1048ファイル照合、公開配布物のみのLinux全735検査（24群56ケース）が合格。実際の科学内容commit a51543e8の成功を公開記録に保存しました。",
+      "en": "The wall-flow distribution passed 22 unit checks and 35 decisions for this example, independent-ZIP reruns of every fixed input, public-URL comparisons of 1048 figure/code/distribution files, and all 735 public-distribution-only Linux checks across 24 groups and 56 cases. Actual success of scientific-content commit a51543e8 is retained in the publication record."
+    },
+    "37d2638b8e2eaab017ded35c78f22bf00d3472d17253bbbe94d2fbc952c05489": {
+      "source": "まずRe=100等の固定した少数条件で壁速度・角点処理・圧力基準を定義。",
+      "en": "First define wall velocity, corner treatment and the pressure gauge for a small set of fixed conditions, such as Re=100."
+    },
+    "14af345cc9895abdc33fd72412f741348b918e5f2c283988eaade41ace0a81b9": {
+      "source": "中心線u/v、渦中心、divergenceと定常残差を格子ごとに比較。",
+      "en": "Compare centerline u/v, vortex centers, divergence and steady residuals on each grid."
+    },
+    "2eb1887d560b188c3cb65bfcf53ed3463f86f3cb469dfb69d0f1f1a89132b145": {
+      "source": "Ghia表は高精度数値参照であり厳密解ではない。原表転記・出典ページと独立参照の差も保存。",
+      "en": "The Ghia table is a high-accuracy numerical reference, not an exact solution. Preserve the transcription, source pages and differences from independent references."
+    },
+    "e542ba7e0d5be93f0dcabc16fc3c94b6e24917bd11840f7240c160539134e140": {
+      "source": "周期基準のみ、wall boundary未実装を明記。",
+      "en": "Only periodic baselines were present; the absence of wall-boundary implementation was explicit."
+    },
+    "3c6485db9a94da73c8b9270baa1846d7145221c4a99547907d1e0f3d304f755e": {
+      "source": "周期FFT演算子。",
+      "en": "A periodic FFT operator."
+    },
+    "d587d390b85f1ff5131854e3adefd95c157e47e72f89456ca115a533f69e6be0": {
+      "source": "出版社検索結果の書誌・抄録で正方形cavityと数値参照を確認。直接openは403、表の値や全文は未照合。",
+      "en": "Publisher search-result bibliography and abstract confirmed the square cavity and numerical reference. Direct opening returned 403; table values and full text were not checked."
+    },
+    "8f5d0033306d0199d3b54fc3483382548c2349b78a4933aa53dcf8228b7e7d3f": {
+      "source": "配布群wall-flowの22単体検査と当該例の59判定、独立ZIPの全固定入力追試、公開URLの図・コード・配布物1048ファイル照合、公開配布物のみのLinux全735検査（24群56ケース）が合格。実際の科学内容commit a51543e8の成功を公開記録に保存しました。",
+      "en": "The wall-flow distribution passed 22 unit checks and 59 decisions for this example, independent-ZIP reruns of every fixed input, public-URL comparisons of 1048 figure/code/distribution files, and all 735 public-distribution-only Linux checks across 24 groups and 56 cases. Actual success of scientific-content commit a51543e8 is retained in the publication record."
+    },
+    "16c92aaaad4ab41ea6c0c73fca72e5bfa83fb6f85f9c35ef0f6dbae76f71bc73": {
+      "source": "軽い非周期MMSで速度/圧力の境界と次数を先に検査。",
+      "en": "First check velocity/pressure boundaries and convergence order with a lightweight nonperiodic MMS."
+    },
+    "6f1c472f983228a61fa456cf6dc71ca15743b1253b7d5f472ad1cc77d7dbd4d8": {
+      "source": "Blasius追加時は境界層近似の相似ODE解と、有限Re Navier–Stokes/有限計算領域の差を区別。",
+      "en": "When adding Blasius flow, distinguish the boundary-layer-approximation similarity ODE solution from finite-Re Navier–Stokes flow and a finite computational domain."
+    },
+    "98dd0679c63defa563e11b89961ed52de9ea85ea4271d149a605024b6e64cb97": {
+      "source": "壁面せん断・排除厚さ・領域依存を測り、全NSの厳密解と表示しない。",
+      "en": "Measure wall shear, displacement thickness and domain dependence. Do not describe the result as an exact solution of the full Navier–Stokes equations."
+    },
+    "4519835f6198b053da19f93f465b0e96bd73d871353a0b0b690129f669c4cf93": {
+      "source": "Blasiusは将来項目。",
+      "en": "Blasius was future work."
+    },
+    "a01d927c95e22db95e3ae87a188a0ff0258874feef749dcf626bcd1feb11a61b": {
+      "source": "現有は周期解析場。",
+      "en": "The existing field was periodic and analytic."
+    },
+    "5f0f9fba7f1012c3f39a1121351b71a61a6bc724b9c2114b1dc75bb0db138547": {
+      "source": "Sandia公式報告の書誌・概要・DOI10.2172/759450を確認。製造解の検証方法の出典で、個別の初等解の発見原著として扱わない。",
+      "en": "Bibliography, summary and DOI 10.2172/759450 were checked in the official Sandia report. This is a source for manufactured-solution verification methodology, not the discovery paper for each elementary solution."
+    },
+    "95ba4ba83d3e8abc7081054b45d9b19a13aba3e85ea47604d8b0eceddc3f537f": {
+      "source": "固定した軽量段階をHRで公開。公開ファイル照合と全30補助版・71ケース・893pytestの公開ZIP Linux追試が合格。Saltzman／Williamsonを含む残る適用範囲はscope_noteと実行入口で区別します。",
+      "en": "Published the fixed lightweight stages on HR. Public-file comparisons and public-ZIP Linux reruns of all 30 supplemental editions, 71 cases and 893 pytest checks passed. Remaining applicability, including Saltzman/Williamson, is distinguished in scope_note and the execution entries."
+    },
+    "0b5c88355a8538175fced7f1c9631693969344f16ed5900be229678211c60cf1": {
+      "source": "滑らかなせん断層・明示した摂動・境界・物理散逸を固定し、KHの初期成長率を比較する。",
+      "en": "Fix a smooth shear layer, explicit perturbation, boundaries and physical dissipation, then compare the initial KH growth rate."
+    },
+    "f7371fdca4a18eb2e7cabe1b87b3e9017a3ac0f5772cd542f3749f922e4259e3": {
+      "source": "RTは重力・密度配置・界面厚さと理論の仮定を別に定義する。非線形後期の図を厳密解と扱わず独立数値参照と比較する。",
+      "en": "For RT, separately define gravity, density arrangement, interface thickness and theoretical assumptions. Do not treat late nonlinear images as exact solutions; compare with independent numerical references."
+    },
+    "5279a1bd02012caad9aff0ad515e4ddc2ba172abc66743dd55dd4bbdb6a6c241": {
+      "source": "固定した軽量ケースの実装・検証・保存図を追加。各不変配布版に入力・判定・保存配列・改訂と失敗の履歴を保持し、条件と対象外は各実行入口に明記します。",
+      "en": "Added implementations, verification and saved figures for scoped lightweight cases. Each immutable release retains inputs, decisions, saved arrays, revisions and failure histories; execution entries state the conditions and exclusions."
+    },
+    "ee5acad5e59f4d67dccd2a5ee867bef25df68e4951ddf20f79f142ae9ee93688": {
+      "source": "共通実行あり。",
+      "en": "A shared execution entry existed."
+    },
+    "2ef09bac753e406c372dc12897745bbf708539ee692d0485f8fc427281233617": {
+      "source": "既存2次収束・圧力検査。",
+      "en": "Existing second-order convergence and pressure checks."
+    },
+    "6f81628f06c6a2f43027c62e8857d45f7ee70ff47d0ce8b51101183c21dd0b6a": {
+      "source": "著者稿の書誌・抄録で初期成長と滑らかな設定の検証目的を確認。この論文はKHの出典でありRT原典ではない。",
+      "en": "The author manuscript's bibliography and abstract confirmed the initial-growth and smooth-setup verification objective. This paper is a KH source, not an original RT reference."
+    },
+    "01e258acf0f6b7e7c65504900d755334ae80d58947b3809e6a683bb81cb9234d": {
+      "source": "既存保存結果を基準に空間/時間系列を分離し、Alfvén位相誤差・偏波・保存量を解析波で測る。",
+      "en": "Separate spatial and temporal series against existing saved results. Measure Alfvén phase errors, polarization and conserved quantities against an analytic wave."
+    },
+    "682d9768641df62908442b50bac4b4b53b9286e72e802eeaf2e2246d66949d9c": {
+      "source": "loopは独立コードと比較し、磁気エネルギー・ループ形状・divergence演算子を揃える。",
+      "en": "Compare the loop with independent code, matching magnetic energy, loop shape and the divergence operator."
+    },
+    "f96b80fd61e288b7cf4cd4c5ec63ec37bcd234f1b09437397998486f7ff3aadb": {
+      "source": "他のOT追補の独立照合を旧loopの検証に流用しない。",
+      "en": "Do not use independent comparisons from another OT supplement as verification of the earlier loop case."
+    },
+    "17d26165188961045602f3a28490a91d9d7a03e801db180eaf1aabd5bcc9aadb": {
+      "source": "問題・計算結果は収録済み、固定入力runner結び付けなし。",
+      "en": "The problem and computed results were included, but not connected to a fixed-input runner."
+    },
+    "37da120d3bb88a17372c6b250b4166b0f9ce7b7e1f3910fb54c69600099ec39a": {
+      "source": "旧loopの独立照合、強磁場、UCT-HLLDは未検証と明記。",
+      "en": "The absence of independent verification for the earlier loop, strong fields and UCT-HLLD was explicit."
+    },
+    "d4761bc46b5d7bd8bcb1cc7b0337cdbb4fcefb90693a0a9e460bb7a367cc2df7": {
+      "source": "著者原稿の抄録・書誌で面平均B、共有corner EMF、CTU/PPM結合を確認。現在の算術flux-CTと同一実装とは呼ばない。",
+      "en": "The author manuscript's abstract and bibliography were checked for face-averaged B, shared corner EMFs and CTU/PPM coupling. Do not call this the same implementation as the current arithmetic flux-CT."
+    },
+    "62750b4df0375dc1c32e742f262af0b7200667b625c7a426111f71845c4e4e7b": {
+      "source": "現行short smooth OTを残し、衝撃波を伴う別時刻/別入力を区別して追加。",
+      "en": "Retain the current short smooth OT case; add shock-containing cases at different times/inputs as distinct configurations."
+    },
+    "7154b9ed7003c09ee848ca72566a25c8da99e231729257839b74767baf60663e": {
+      "source": "熱圧正値性・総エネルギー・native face/common cell divB・参照格子増分を測る。",
+      "en": "Measure thermal-pressure positivity, total energy, native-face/common-cell divB and reference-grid increments."
+    },
+    "88e6e6cf600d9cc38ad065b38c7c1a0952a60418929c9bbac046c87d7f6050af": {
+      "source": "rotorを採るなら新規問題として初期回転/磁場/境界を固定し、既存CTU/UCT実装の再現とは呼ばない。",
+      "en": "If adopting a rotor, fix its initial rotation, magnetic field and boundaries as a new problem. Do not describe it as a reproduction of an existing CTU/UCT implementation."
+    },
+    "a538437392e04589c919f2564bddbd6c2c341a359305163688e5bee282b4701b": {
+      "source": "衝撃波後・3D・一般cleaning認証ではないと明記。",
+      "en": "Explicitly state that this does not certify post-shock, 3D or general-cleaning behavior."
+    },
+    "0813aac9b03bf34206a7397a21d38694f136bb7f97c4981a28926df1d9b2995f": {
+      "source": "現行独立実行はある。rotor固有IDは未登録。",
+      "en": "An independent current execution existed. No dedicated rotor ID was registered."
+    },
+    "32d32f800b6dbd141ae867099fe408e0e85cff0fedd26f277439d94d8a6b9f7d": {
+      "source": "r^(2/3)sin(2theta/3)型のreentrant corner解などを境界条件とともに自前定義し、L2/H1誤差を要素積分。",
+      "en": "Define a reentrant-corner solution such as r^(2/3)sin(2theta/3), with boundary conditions, and integrate L2/H1 errors over the elements."
+    },
+    "775412ebc0fbaa63ce8cea5e5c07c6f53f0bd5325fa6eda076f194724919d679": {
+      "source": "一様/局所細分化、要素角度・aspect ratio・条件数の影響を分ける。",
+      "en": "Separate uniform/local refinement from the effects of element angles, aspect ratio and condition number."
+    },
+    "990aba3e683644f568686128f7f57805d918e5dc288c4115ba59f879d6b93095": {
+      "source": "単位正方形の滑らかな2次L2収束を特異解や不規則格子に一般化しない。",
+      "en": "Do not generalize smooth second-order L2 convergence on a unit square to singular solutions or irregular meshes."
+    },
+    "58676aa3e2d1601358be409bcb708e9b93c6c8beea486c4464f963b098097b13": {
+      "source": "現基準は滑らかな正弦。",
+      "en": "The current baseline was a smooth sine solution."
+    },
+    "395c021cd764ebbe0a1080c5f2d2aa0a368ff9b38f95775e1c90a85f6bc438f8": {
+      "source": "Matplotlib三角形分割と幾何展示で、Triangle/一般非構造flow solverではない。",
+      "en": "This was a Matplotlib triangulation and geometry demonstration, not Triangle or a general unstructured-flow solver."
+    },
+    "abefe964fc5565a12ceda60d3a9f8218c90b9191dc67aa436c4284fd61c1a608": {
+      "source": "著者公開原著の書誌と算法/品質/robust predicatesの節構成を確認。現コードはMatplotlib triangulationでありTriangle利用ではない。",
+      "en": "Checked the author-hosted original paper's bibliography and section structure for algorithms, mesh quality and robust predicates. The current code uses Matplotlib triangulation, not Triangle."
+    },
+    "66c0da1e05da9e4d0b2945da9094713b87abe8bceb7cbc2c22da545ab1d89f7f": {
+      "source": "まずr>0のannulusで粘性応力発散・可変粘性・境界fluxを一組の製造解で離散化検査。",
+      "en": "First check discretization on an annulus with r>0, using one manufactured solution covering viscous-stress divergence, variable viscosity and boundary fluxes."
+    },
+    "4f7f9cbb6f023b64dd0337d114512c16eae44f174b441c3a1a65f2c56ae2ad36": {
+      "source": "座標の物理/共変/反変成分と体積/面積重みを固定し、格子収束を測る。",
+      "en": "Fix physical/covariant/contravariant coordinate components and volume/area weights, then measure grid convergence."
+    },
+    "d08a222d125aca2f70833dc1a6fcf823ed52e279c9d4d21b8e94847823cdc9db": {
+      "source": "軸を含む場合は正則性とaxis stencilを別テストにする。平面Poiseuille/Couetteを円筒問題の同一参照にしない。",
+      "en": "If the axis is included, test regularity and the axis stencil separately. Do not reuse planar Poiseuille/Couette flow as the identical reference for a cylindrical problem."
+    },
+    "cbd07c628793bfaac1b34d80682a6e255ecf872d9f3c031771f547db625d7f2a": {
+      "source": "r=0を拒否する点演算子。",
+      "en": "A point operator that rejects r=0."
+    },
+    "7945f543534113aedf5121b9c0822164f80ee6d27c17cd21dd3829657d66fd64": {
+      "source": "現対応はソース/恒等式検査のみ。",
+      "en": "Current coverage consisted only of source/identity checks."
+    },
+    "ab1d36bec4f1306250eddf170189081d8600062cc44eecd93079d64e9fda072c": {
+      "source": "最初は既存GCLと同じ移動に非一様scalarの解析輸送を載せ、幾何誤差と輸送誤差を分離。",
+      "en": "First add analytic transport of a nonuniform scalar to the same motion as the existing GCL case, separating geometry errors from transport errors."
+    },
+    "7553e83f3b84765fc8a1544679f9ea9d3c3e0a12aa0f775d2b7b1067574959b8": {
+      "source": "Lagrange/remapまで拡張する段階でSaltzmanを新規問題として考慮し、格子反転・歪み・保存・衝撃位置を検査。",
+      "en": "When extending to Lagrangian evolution/remapping, consider Saltzman as a new problem and check mesh inversion, distortion, conservation and shock positions."
+    },
+    "3b4e3a0a5d85ab6e7b4491904cae5e10d8a4374e3e05b0735ed043931aa4d69d": {
+      "source": "現在のALE一様状態チェックを完全Euler/remap実装と呼ばない。Saltzman原典/入力は別途照合が必要。",
+      "en": "Do not call the current ALE uniform-state check a complete Euler/remapping implementation. The original Saltzman source and inputs require separate inspection."
+    },
+    "437804dd8e542405ca85158aa9c53db20a9db93005c80d1c046222ed5b809832": {
+      "source": "既存の非一様ALEスカラー輸送・GCL検証に追加。今回の限定範囲：Tan–Lv–Zhu(2023) Example8の有限初期圧力e0=1e-4に対応する所与アフィンALEの2D Eulerピストン。変形セル体積平均のRH参照、GCL、境界仕事と保存を固定2格子で検査。物質追従Lagrange/WENO/remapではありません。",
+      "en": "Added to the existing nonuniform ALE scalar-transport/GCL verification. The present scope is a 2D Euler piston under prescribed affine ALE motion, corresponding to the finite initial pressure e0=1e-4 in Tan–Lv–Zhu (2023), Example 8. Deformed-cell volume-averaged RH references, GCL, boundary work and conservation are checked on two fixed grids. This is not material-following Lagrangian/WENO/remapping evolution."
+    },
+    "e8c9b0a3b92bf0996e5da948edc2eeec727d5fcbd6b5bdd6b64101ffcebd29ea": {
+      "source": "一様状態のみ。",
+      "en": "Uniform states only."
+    },
+    "687ee5e52fca180af6900952a51d0b5936a1861256916748197f1750ac360595": {
+      "source": "Saltzman登録なし。",
+      "en": "Saltzman was not registered."
+    },
+    "444f9f3bbcfda7124b77b6d43d247bdc8982bcef0b44332ba26f1aa3bca2c86d": {
+      "source": "まず既存f-planeの一つの固有modeを実際に時間積分し位相・振幅・geostrophic balanceを解析行列指数と比較。",
+      "en": "First actually time-integrate one existing f-plane eigenmode and compare phase, amplitude and geostrophic balance with an analytic matrix exponential."
+    },
+    "c7d450bc1c4cd4bc99304b3761abe38027c58f14fcc808beacaaee29b62a73f7": {
+      "source": "球面拡張時はWilliamsonの固体回転輸送/定常釣合いから段階的に選び、質量/エネルギー/位相と格子向きを比較。",
+      "en": "For a spherical extension, proceed incrementally from Williamson solid-body transport/steady balance; compare mass, energy, phase and mesh orientation."
+    },
+    "ed35288ff6e8c5858f80ee2b62445c64503544680c222ef4c0e4302f3a68344a": {
+      "source": "A/B/C配置だけで時間精度・PV保存・全球dynamical coreの完成を主張しない。",
+      "en": "A/B/C arrangements alone do not establish temporal accuracy, PV conservation or a complete global dynamical core."
+    },
+    "9513d8663f6bf584a49b0a4afb27a37bdc479765c26e0ef6708141198424baa5": {
+      "source": "既存の平面C格子・線形回転浅水波の検証に追加。今回の限定範囲：単位球の剛体回転スカラー輸送を2傾斜・2格子・各11remapで検査し、別に無次元軸対称SWEの定常釣合いを時間積分。非保存SLの質量ずれを保存し、原W92式の閲読や標準地球条件・全球dynamical core/PV保存を主張しません。",
+      "en": "Added to existing planar C-grid and linear rotating-shallow-water verification. The present scope checks solid-body scalar transport on a unit sphere at two tilts and two grids with 11 remaps each, and separately time-integrates a dimensionless axisymmetric SWE steady balance. Mass drift of nonconservative SL is retained. No claim is made of reading the original W92 equations, reproducing standard Earth conditions, completing a global dynamical core or conserving PV."
+    },
+    "edea286d74e05a19df3fd73e3e6c29a72107f8cd472a3fd105b8fa38569353b1": {
+      "source": "半離散記号。",
+      "en": "A semidiscrete symbol."
+    },
+    "9bf8bb2bbb1e87403730936a9b12ebf5b96a02762648b83d62e847edf9a56e60": {
+      "source": "現有の独立空間演算子照合を保持。",
+      "en": "Retain the existing independent spatial-operator comparisons."
+    },
+    "f7c6170f2f1d5ef70a2902e08eee2eab0b25de0cb35e870e906074239633bf50": {
+      "source": "公式現行ドキュメントのC-grid配置を確認。MITgcm全体の再現ではない。",
+      "en": "The C-grid arrangement was checked in current official documentation. This is not a reproduction of all of MITgcm."
+    },
+    "dfd4528aa6ff7ca702c798923d83a5e24839e27456d84a331e459177538d4315": {
+      "source": "出版社書誌・抄録で七つの段階的テストを確認。全球SWEの実装を現在の球面格子幾何テストから推定しない。",
+      "en": "Publisher bibliography and abstract confirmed seven progressively demanding tests. Do not infer a global SWE implementation from the current spherical-mesh geometry test."
+    },
+    "8a80ce147b3573012ee40cf683efc265496f81694bb95afde6df648116e0c776": {
+      "source": "まずMinkowski・理想気体EOS・法線速度のみの少数固定入力。",
+      "en": "Start with a small set of fixed inputs in Minkowski spacetime, an ideal-gas EOS and normal velocity only."
+    },
+    "9dc94fd7c77f85761a04b50526133ae75c5655c8ca23eec1e389c3fde09238e0": {
+      "source": "原始変数回復の残差、rho/p正値、|v|<1、波位置、中間状態をexact Riemann参照と比較。",
+      "en": "Compare primitive-variable-recovery residuals, positive rho/p, |v|<1, wave positions and intermediate states against an exact Riemann reference."
+    },
+    "1745d00da5bf3a80e3cc11ebd60acde2ec2f76bc047aed0c3e33d262655cdf98": {
+      "source": "物理/保存変数とセル平均/点値を明示し、GR時空や任意EOSの検証へ拡張解釈しない。",
+      "en": "Specify physical/conserved variables and cell averages/point values. Do not extrapolate verification to GR spacetimes or arbitrary EOSs."
+    },
+    "36a6ebf4f54f3683ad13404156282b354ed82e5086b501b1b4e2d9546ffd2261": {
+      "source": "代表式はあるが実行なし。",
+      "en": "Representative equations were present, but no execution."
+    },
+    "c0f920b65c4ad455054a274fa8339652df8cee144204647763b582e1352695d6": {
+      "source": "出版社書誌・抄録でMinkowski時空・polytropic gas・中間圧力の暗黙代数方程式を確認。1994出版と2006電子公開日を区別。",
+      "en": "Publisher bibliography and abstract confirmed Minkowski spacetime, a polytropic gas and an implicit algebraic equation for intermediate pressure. Distinguish the 1994 publication from the 2006 online-publication date."
+    },
+    "3ffde8a9213adaba35f5efcc9607d24e9e702b49a018293b172117c913596b6f": {
+      "source": "SRHDの保存・回復が通った後、固定EOSで簡単な磁場配置から開始。",
+      "en": "After SRHD conservation and primitive recovery pass, start with simple magnetic configurations and a fixed EOS."
+    },
+    "7db3545327a1996fca81067e1d91864ca99f64011f575db05dbba3aafb852d76": {
+      "source": "Bx一定、物理的状態、波位置、磁場/流体相互作用を独立exact RMHD参照と照合。",
+      "en": "Compare constant Bx, physical states, wave positions and field/fluid interaction against an independent exact RMHD reference."
+    },
+    "f980e61efc86c72b175d185226a1d172d53d1e484354b2db227acf42f37911ec": {
+      "source": "B→0極限はSRHDと整合を検査し、非相対論HLLD実装の名前をそのままSRMHD実装扱いしない。",
+      "en": "Check consistency with SRHD as B→0. Do not relabel a nonrelativistic HLLD implementation as SRMHD."
+    },
+    "65895162331d70636688475be4702570b99700f241cf0fe058a60d57231c8139": {
+      "source": "文献説明のみ、SRMHD固有カード/runnerなし。",
+      "en": "Literature explanation only; no dedicated SRMHD card/runner."
+    },
+    "1de2624ef96920f36a7f4c48747de374e4e67b149c63dcd2890314b9b5544fd7": {
+      "source": "既存はideal nonrelativistic MHD。",
+      "en": "The existing implementation was ideal nonrelativistic MHD."
+    },
+    "957bb3691fb84bea5fb7aa8f50b3e7161d1fbb0625943aec427ddc64d88bad45": {
+      "source": "出版社書誌・抄録で三波と一般七波の場合を確認。DOI10.1017/S0022112006001145。著者公式配布ページも確認できるが数値参照は未生成。",
+      "en": "Publisher bibliography and abstract confirmed the three-wave and general seven-wave cases, DOI 10.1017/S0022112006001145. The author's official distribution page was also located, but no numerical reference had been generated."
+    },
+    "807113ea1f4318c40bb15072ee73e40eb75eba8b3a0a805845e419617de5febe": {
+      "source": "既存1D境界実装と区別し、2Dの零空間・不適合右辺の拒否・平均値指定を検査",
+      "en": "Distinguish this from existing 1D boundary implementations. Test the 2D nullspace, rejection of incompatible right-hand sides and prescribed mean values."
+    },
+    "bd3f59153045abb9b00c88278945c70d7db82216814b4e3c9e9696c564689a5b": {
+      "source": "2D CG/MGの現状は零Dirichlet。cos型参照解で境界誤差と残差を分ける",
+      "en": "Current 2D CG/MG uses zero Dirichlet boundaries. Use cosine-type references to separate boundary errors from residuals."
+    },
+    "9cb9385c8d5515fc59def671ce215bf7c32a4de299b934ed0d5edabbb7bba030": {
+      "source": "PETSc公式: Singular systems / Neumann nullspace",
+      "en": "Official PETSc documentation: singular systems / Neumann nullspace."
+    },
+    "6a0d0fe873ac9c5cd243c2bd6ce24e199f486d3116357c42d30639939150a297": {
+      "source": "一次論文の出版社ページまたは公式資料を検索・確認。全文監査や数値再現ではない。",
+      "en": "Publisher pages for primary papers or official materials were searched and checked. This was not a full-text audit or numerical reproduction."
+    },
+    "fa2a8fd661e8bbb7385d432787aa88d6e1027b3677d2dd06804fbfbcef9172a0": {
+      "source": "MFEM公式: Example 27 Laplace boundary conditions",
+      "en": "Official MFEM documentation: Example 27, Laplace boundary conditions."
+    },
+    "10c983b2dbc9f218a96ea736fa8264154b164d27f1d3a685a590944861964afc": {
+      "source": "固定範囲をHRで公開。最終SHAの全38群83ケース1047pytest、サイト543件が合格。初期公開の画面確認と新版HTTP差分確認、Linux失敗2件、DSMC性能修正版を区別して保持。Thomas1949原報は未読の文献整理で数値例なし。",
+      "en": "Published the fixed scope on HR. All 38 groups, 83 cases and 1047 pytest checks, plus 543 site checks, passed at the final SHA. Initial-publication screen checks, newer HTTP-difference checks, two Linux failures and the DSMC performance correction are retained as distinct records. The Thomas 1949 original report remains unread; this is bibliographic organization without a numerical example."
+    },
+    "3b9bcd5f435a5e047d9b562c7e05652044e2d5087c42f67d6698af4740ef79eb": {
+      "source": "既存amg-conditioningの定係数異方性を再追加しない",
+      "en": "Do not re-add the constant-coefficient anisotropy already covered by amg-conditioning."
+    },
+    "a5d135cb0cff87dbab34ba3af82035bf9fe4b9cc3d46e06a3eb8b645670c8791": {
+      "source": "不連続係数の流束整合、真の残差・前進誤差・収束不達を固定ケースで比較",
+      "en": "Compare flux consistency across discontinuous coefficients, true residuals, forward errors and failure to converge using fixed cases."
+    },
+    "4ca1b88df71e453b6677b9aaac3a371aa22560f6a0397ed7d04d2c6094e25235": {
+      "source": "各例の前提・参照の独立範囲と未達版の履歴を、入力・受入基準・契約・検証記録で区別します。一般条件への認証や厳密解でない数値参照の厳密性は主張しません。",
+      "en": "Inputs, acceptance criteria, contracts and verification records distinguish each example's assumptions, the independently checked reference scope and the histories of unsuccessful versions. No certification for general conditions, or exactness of a nonexact numerical reference, is claimed."
+    },
+    "2d5dd5c353f8cba8e9984947c7ac9f39710d6c22eefd65e817ad56a80d25a875": {
+      "source": "台帳のThomasリンクはCrank–Nicolson/多重格子文献が中心",
+      "en": "The registry's Thomas links mainly reference Crank–Nicolson/multigrid literature."
+    },
+    "b0de9d91d4d155d7f892889cbd30bc83c9311ac57528d34a484c0e6e0fd48df9": {
+      "source": "既存実行記録の『Thomas原報は未確認』を維持し、原報確認ができたときだけアクセス深度を更新",
+      "en": "Retain the existing execution record's statement that the original Thomas report is unverified. Update access depth only after actually checking the report."
+    },
+    "fe35621a2621ab86cdeabacafee2c99fb99168b59b5008a6c79debb8d133bb47": {
+      "source": "目録の確認を原報本文の確認と扱わず、不明なDOI・報告番号・頁はnullのまま。原報未読を維持した文献役割の整理です。",
+      "en": "Catalog inspection is not inspection of the original report text. Unknown DOI, report number and pages remain null. This organizes reference roles while retaining the original-report-unread status."
+    },
+    "434bfaee0ed229f23f476a53c4c9bd9ed58f47a02720175df2bbad6527c245d0": {
+      "source": "slab-ewaldはplannedで詳細解説あり、通常の中性立方Ewald実装とは区別",
+      "en": "slab-ewald was planned with a detailed explanation; distinguish it from the ordinary neutral cubic Ewald implementation."
+    },
+    "436d62355a6cf29ea487927b83ebd533ab64b90a86e0007ad2b81c5ccada423a": {
+      "source": "真空層厚依存・双極子補正・力の有限差分・独立2D参照を小ケースで検査",
+      "en": "Use small cases to check vacuum-layer thickness dependence, dipole corrections, force finite differences and an independent 2D reference."
+    },
+    "cfb4d3129f4a0eb96495180db965bacf3b6de7ce83d96f10bb7e5729cebb8d0d": {
+      "source": "DOI 10.1063/1.479595と出版社への解決先を確認。本文取得はツールで失敗。既存原著台帳yeh1999にも書誌情報あり。",
+      "en": "DOI 10.1063/1.479595 and its publisher destination were checked. The tool failed to retrieve the paper text. The existing original-reference registry yeh1999 also contains bibliographic information."
+    },
+    "b3b4a86469ceef26f70885fffa8312797c9761843860ec29178a06c8a25a055d": {
+      "source": "既存FMMは2D自由空間log核で、3D重力用FMMではない",
+      "en": "The existing FMM used a 2D free-space log kernel, not a 3D gravitational FMM."
+    },
+    "e012189becb2185f4cda103ab66c57123992162352d4b17f45185cc01d82f0b6": {
+      "source": "一様球など解析配置・直接和・次数/木深さを分け、必要用途が出た時に範囲拡張",
+      "en": "Separate analytic arrangements such as a uniform sphere, direct summation, expansion order and tree depth. Extend the scope when a concrete application requires it."
+    },
+    "2c505d1597b83f7a2b97d5e9099931ec3891490ced11dbc7d9cc53f3691f9be8": {
+      "source": "現Barnes–Hut固定例は静的力のみ",
+      "en": "The current fixed Barnes–Hut example computed static forces only."
+    },
+    "3b00b80d87b003aee9044e29cab88d45410913132bad5b0c7f398bff29897df7": {
+      "source": "同一軟化核で軌道・エネルギー/運動量の時間誤差と木近似誤差を分ける。長時間・大粒子数走査は後段",
+      "en": "Using the same softened kernel, separate temporal errors in orbits and energy/momentum from tree-approximation errors. Long-time and large-particle-count sweeps belong to a later stage."
+    },
+    "7ec752b79627d39856c60f3ab62cab5ca38d6fb53c6598b9db99f3decbf2ef1c": {
+      "source": "出版社の検索結果・抄録を確認。直接openは認証リダイレクトのため失敗。",
+      "en": "Publisher search results and abstract were checked. Direct opening failed because of an authentication redirect."
+    },
+    "1d0816b78e0b879a601deefe03dac80ac0334fa6a46a29e101a0624ebbb147ff": {
+      "source": "1D1Vの弱い摂動で電場振幅の減衰率・周波数を解析分散関係と照合",
+      "en": "For a weak 1D1V perturbation, compare electric-field damping rate and frequency against the analytic dispersion relation."
+    },
+    "b5dc55dcbae13f22e4a0494edc031ece74e25974a07b02ecca3c2a2b522880d8": {
+      "source": "粒子雑音・速度分布標本化・格子/刻みの誤差を分離",
+      "en": "Separate particle noise, velocity-distribution sampling, and grid/time-step errors."
+    },
+    "e746a01cb8ce3a9e4ded21bd2a068a07896dddecd7520598f3269e16042ede04": {
+      "source": "出版社本文のLandau damping・Weibel検証節を確認。掲載された大規模設定の再現を推奨する意味ではない。",
+      "en": "The Landau-damping and Weibel verification sections in the publisher text were checked. This does not recommend reproducing the large-scale configurations reported there."
+    },
+    "6e62abdf81dbdd60aaff1c7b98b0872aa6e2810b95f94412624501d8b4348558": {
+      "source": "線形成長率と非線形飽和を別指標にし、速度分布・粒子数依存を固定入力化",
+      "en": "Use separate measures for linear growth and nonlinear saturation; freeze velocity-distribution and particle-number dependence as fixed inputs."
+    },
+    "42d891fa8fa591e2002ccbd26f0a72e287f844a7eff7e47b8adf9e2e2545d56e": {
+      "source": "冷たいcos(t)振動への合格を成長問題の検証に流用しない",
+      "en": "Do not reuse a pass for cold cos(t) oscillations as verification of a growing instability."
+    },
+    "0952a0e42a4d6d5c2addecc74825d3f5b44a46a602ddc7aefe2909a5062b9e03": {
+      "source": "現DOP853は時間参照であり、独立PIC空間実装ではない",
+      "en": "The current DOP853 reference was temporal, not an independent PIC spatial implementation."
+    },
+    "3018be93baea7cb5856777836fd36bc4a80a621b0a44d0094fc82647431257cd": {
+      "source": "同じ初期粒子・電荷割当・離散Poisson規約をそろえた小ケースを第三者実装または別実装で照合",
+      "en": "Compare small cases against a third-party or separate implementation using identical initial particles, charge assignment and discrete Poisson conventions."
+    },
+    "c064ddc55079026a7bbca6a29d736cf1eb1a6a75cec86f0233895dea97c4586c": {
+      "source": "既存cold-plasma-picに結び付く空間演算の独立実装検査です。小さい温速度を含む固定入力で、冷たい振動の解析解や連続極限の再検証とは区別します。",
+      "en": "These are independent-implementation checks of spatial operations connected to existing cold-plasma-pic. The fixed inputs include a small thermal velocity; distinguish this from re-verifying the analytic cold-oscillation solution or the continuum limit."
+    },
+    "9886c1962505d7922b45d5bb2a9897307e37e6fcef68b43a39251381a3988b43": {
+      "source": "まず小さい1D空間・3D速度系で壁散乱、Knudsen層、せん断応力/熱流束を確認",
+      "en": "Start with a small 1D-space/3D-velocity system, checking wall scattering, Knudsen layers, shear stress and heat flux."
+    },
+    "85e18d43fb3bc092df0572085e7659bda2eb603b4a876317e17a5041d0e91698": {
+      "source": "セル幅/平均自由行程、刻み/衝突時間、粒子数と独立seed誤差を分ける",
+      "en": "Separate cell-width/mean-free-path, time-step/collision-time, particle-count and independent-seed errors."
+    },
+    "9bbf4040884f75fb2c33a3825a058edc8b5eb273d3d257ae1744e5694b273bb4": {
+      "source": "SPARTA公式: Validation and Verification",
+      "en": "Official SPARTA documentation: Validation and Verification."
+    },
+    "ff702282b5394caefc7f27b008c179903424b9f1824489a3558b97999510e85c": {
+      "source": "Sandia開発者の公式講習資料。Fourier/Couette流による熱流束・せん断応力検証の説明を確認。",
+      "en": "Official training material by Sandia developers. The explanations of heat-flux/shear-stress verification using Fourier/Couette flow were checked."
+    },
+    "78979f6904ac53a86e5ce4b767d96c46711fb93ce2b41c3a6410ab834daa94d7": {
+      "source": "現collision roundsを物理時間と読み替えず、速度依存衝突・streaming・流入出を実装してから検証",
+      "en": "Do not reinterpret the current collision rounds as physical time. Implement velocity-dependent collisions, streaming and inflow/outflow before verification."
+    },
+    "39db2278751d89e87f359cc8c93fef4b4a1afdf3fd7083a37007d11a101bc778": {
+      "source": "密度/温度/応力のプロファイルと外部参照を固定し、Maxwell緩和とは別ケースにする",
+      "en": "Fix density/temperature/stress profiles and external references; make this a separate case from Maxwell relaxation."
+    },
+    "803c1c2b3448dca26437ce88f44c476c896e22be658280448d3336df54604606": {
+      "source": "Re100の実2D LBMを3格子で計算し、Ghiaの丸めた中心線表・主渦・定常性・壁運動量収支を照合。角と有限Machの制約を残します。",
+      "en": "Computed actual 2D Re100 LBM on three grids and compared rounded Ghia centerline data, the primary vortex, stationarity and wall-momentum budgets. Corner and finite-Mach limitations remain explicit."
+    },
+    "5e99a23579e4e402958f02d2f46e194f6d5878e13c365be564596cd056fb7767": {
+      "source": "移動壁条件・中心線速度・主渦位置と格子細分化を追加",
+      "en": "Add moving-wall conditions, centerline velocities, primary-vortex locations and grid refinement."
+    },
+    "1960b9a32325535e7bba1e10ab96116e9f80740de50eaf4412de1c529934054e": {
+      "source": "壁端の特異性やMach数圧縮性誤差を記録し、既存静止壁Poiseuilleと区別",
+      "en": "Record wall-end singularities and Mach-number compressibility errors; distinguish the case from existing stationary-wall Poiseuille flow."
+    },
+    "4cbcb5dad7e0caa5ed97a850fd294337a0bcc3e461f07919977704bcd127dabd": {
+      "source": "固定入力・参照・受入条件・失敗履歴を保持し、独立に展開したZIPの全固定入力を再実行しました。HR上の実配信と公開ZIP Linux追試は、このローカル検証と別の記録で確認します。",
+      "en": "Fixed inputs, references, acceptance conditions and failure histories were retained, and all fixed inputs were rerun from an independently extracted ZIP. Actual delivery on HR and public-ZIP Linux verification are checked in records separate from this local validation."
+    },
+    "31a48a2f62993c69ba7d9cddd9b6f7610aab6e482a7d173627f7ec84fbbc499e": {
+      "source": "step(walls=True)は静止壁",
+      "en": "step(walls=True) uses stationary walls."
+    },
+    "e19ae26595d9e155de76d01043b268b1dd482cd79a512240f59f41ec5dcac581": {
+      "source": "既存3件のLBMテスト",
+      "en": "Three existing LBM tests."
+    },
+    "f331016b22763776450ece762a8d4c6a234f09e5ca386daf317a7033b21bb64c": {
+      "source": "原著出版社の書誌と抄録を確認。cavityベンチマークの原著であり、LBM原著ではない。",
+      "en": "Publisher bibliography and abstract of the original paper were checked. It is the original cavity-benchmark reference, not an original LBM paper."
+    },
+    "31c6565077ae39015a572663145f0cb6a6b0174e23dad597a2e667ec6a3fc290": {
+      "source": "解析Taylor–Green渦で速度・圧力・エネルギーを比較。格子・時間刻み・Mach数の結び付いた細分化と振幅・刻みの比較で、純粋な時間次数やMach次数とは区別します。",
+      "en": "Compare velocity, pressure and energy against an analytic Taylor–Green vortex. Coupled grid/time-step/Mach refinement and separate amplitude/time-step comparisons are distinguished from pure temporal or Mach-number convergence orders."
+    },
+    "5a20e84b3ba67a7b2e2ffc03eca46ded9ae625d44b799f3693881978e02d005b": {
+      "source": "せん断単一モードに加え、非線形移流と粘性を含む低Mach渦で速度/圧力誤差を分離",
+      "en": "Beyond the single shear mode, use a low-Mach vortex with nonlinear advection and viscosity to separate velocity/pressure errors."
+    },
+    "8c3396cf95ce25bce74d3a355f57b28fdf38c1e06f840fd88749975d2dee370b": {
+      "source": "別系統の既存Taylor–Green投影法をLBMの検証とみなさない",
+      "en": "Do not count the existing Taylor–Green projection-method implementation as LBM verification."
+    },
+    "313ab265ee81bc0b9544246cc4371202a16f71fbc6be83564c5e099d6ce8f093": {
+      "source": "taylor-greenはprojection法",
+      "en": "taylor-green uses a projection method."
+    },
+    "f190049f953999fdd3d23d4ca3e632ef8fb386d5ba88dba27e9eafa46e72ed9a": {
+      "source": "二次曲面補間の環状Couette制御と、実際のRe20円柱流を別配布。点ごとの圧力・トルク、抗力・圧力差・後流を比較し、旧未達・流出不安定化の結果も保持。原著の推定区間を厳密解とはしません。",
+      "en": "Distributed separate annular-Couette controls with quadratic curved-wall interpolation and actual Re20 cylinder flow. Compare pointwise pressure, torque, drag, pressure difference and the wake. Earlier unsuccessful and outlet-unstable results are retained. The original paper's estimated intervals are not treated as exact solutions."
+    },
+    "24d6fc1368d5f93f44d32412db6a30e9fa229b6449e67ab3e7da63904e1e45d4": {
+      "source": "まず定常低Reで抗力・圧力差を比較し、曲面壁の配置誤差を検査",
+      "en": "Start with steady low-Re drag and pressure-difference comparisons, checking curved-wall placement errors."
+    },
+    "c3dc581fb269797f4c766958cdb0ad32c1074caf172fcc3844903961d8740d43": {
+      "source": "既存half-way平板壁のみの検査から任意曲面精度を主張しない",
+      "en": "Do not infer arbitrary curved-wall accuracy from existing halfway flat-wall checks alone."
+    },
+    "9c447555e0028cda69973c5bf76f81b6b5000bfc127a3470ae8aa566aeb1d93f": {
+      "source": "光学的厚さと散乱アルベドを固定した定常平板。角度離散法を、連続角度のFredholm積分方程式・異なるスカラー基底の参照と比較。有限な参照差を厳密誤差上界とはしません。",
+      "en": "A steady slab with fixed optical thickness and scattering albedo. Compare discrete ordinates against a continuous-angle Fredholm integral equation and references using a different scalar basis. Finite reference differences are not exact upper error bounds."
+    },
+    "3bf21074b20023a637c7e39dfb1539e82e4e48ee2a5107bbf23ede4d1595b713": {
+      "source": "単一散乱アルベドと光学的厚さを変え、透過・反射・吸収収支を独立輸送解と比較",
+      "en": "Vary single-scattering albedo and optical thickness, comparing transmission, reflection and absorption budgets with an independent transport solution."
+    },
+    "b36ac60fb5840eaab51794bc17ccd1acaec225ddd945d44d1c2657d5da76b061": {
+      "source": "純吸収E3の合格を散乱やDISORT全機能の検証へ広げない",
+      "en": "Do not extrapolate a successful pure-absorption E3 case to scattering or the full functionality of DISORT."
+    },
+    "0c77b2a9004f3d3b2a602398c807fc8a8f966300f6d80fa4103c77b76a647736": {
+      "source": "原著出版社抄録で等方散乱・非平衡輸送の解析ベンチマークを確認。1996拡散問題と1997輸送問題を区別する。",
+      "en": "The original publisher abstract was checked for analytic benchmarks of isotropic scattering and nonequilibrium transport. Distinguish the 1996 diffusion problem from the 1997 transport problem."
+    },
+    "dcd25eacb143d22827af5d1ddee58c0002b306dcf9bd02e8ea36aa4ccd923b84": {
+      "source": "1996拡散と1997輸送の規格化・境界・参照を分離。固定ExactPack版と著者提供の2023輸送表を照合し、物質交換・重み付き収支を確認。追加の同条件Fourierモードで平均自由行程を解像した拡散極限を調べ、固定格子AP・SSPRK2の硬い極限とは区別。1996/1997原著全文は未読です。",
+      "en": "Separate normalization, boundaries and references for 1996 diffusion and 1997 transport. Compare a pinned ExactPack edition and the author-provided 2023 transport table, checking matter exchange and weighted budgets. Additional Fourier modes under matched conditions examine a diffusion limit resolving the mean free path; distinguish this from fixed-grid AP behavior or the stiff limit of SSPRK2. The complete original 1996/1997 papers were not read."
+    },
+    "8a0df12044d17010dc7ff637d7ca1bbe6b1272f7b165d00fb5e74de23b2aba06": {
+      "source": "Su–Olsonの1997輸送解と拡散近似版を区別し、時間依存・物質エネルギー交換を検証",
+      "en": "Distinguish the Su–Olson 1997 transport solution from the diffusion-approximation version; verify time dependence and matter-energy exchange."
+    },
+    "38711fdb0a16b4e3efac998d13f6946fa3ef21dd85df439828e0212e13f67d95": {
+      "source": "熱平衡接近、全エネルギー収支、光学的厚い極限を別指標にする",
+      "en": "Use separate measures for approach to thermal equilibrium, total-energy budgets and the optically thick limit."
+    },
+    "5bfcc6e57f58c5a4dd13f0704a84a14d8d38df1221b7c07ebe8f957d0674689a": {
+      "source": "実2D空間の角度輸送と非線形静止M1で影・対向ビームを比較。x/y交差制御とM1製造解、方向別流束の円錐分割を別に検査。角度輸送の厳密参照をM1全体の厳密解とはしません。",
+      "en": "Compare shadows and opposing beams using actual 2D-space angular transport and nonlinear static M1. Separately check x/y crossing controls, an M1 manufactured solution and directional-flux cone splitting. An exact reference for angular transport is not an exact solution of all of M1."
+    },
+    "5ca5d1cf5b8adc8101cfa7b50b3582f0016400b827629a791796b7132e7fbc4a": {
+      "source": "純吸収平板以外の角度構造を持つ2D固定入力を設ける",
+      "en": "Provide fixed 2D inputs with angular structure beyond a purely absorbing slab."
+    },
+    "344518f54ead250050aa94bace986b1fdf8e687d1e3c537199a1de811cf45e48": {
+      "source": "離散角解とmoment closureを混同せず、影の漏れ・交差後の角度情報を比較",
+      "en": "Do not confuse discrete-angle solutions with moment closures. Compare shadow leakage and angular information after beam crossing."
+    },
+    "6c5508dff72aff321953c71169e30fbc78432b4b877dcaf8a559f339484da5ef": {
+      "source": "GBMとスカラーOUで解析モーメント・離散弱誤差・共有Brown運動・独立seed・MCSEを比較。既存GBM強収束や調和Langevin全体の検証とは区別します。",
+      "en": "Compare analytic moments, discrete weak errors, shared Brownian motion, independent seeds and MCSE for GBM and scalar OU. Distinguish this from existing GBM strong-convergence checks or verification of the entire harmonic Langevin system."
+    },
+    "92762d3cb84cc159b4dfb1c8afa6c8d791528b0b6baf5b82d09e8abb4c4ff0c2": {
+      "source": "GBM strong収束の既存経路比較とは別に、期待値・分散等のweak収束を反復seedで測る",
+      "en": "Separately from existing GBM strong-convergence path comparisons, measure weak convergence of expectations, variances and related quantities across repeated seeds."
+    },
+    "2730123295af15b14c19690919f3919ce9654575ab3387c409764ef0bda63d1b": {
+      "source": "OU/Langevinの別章既存例を未実装扱いせず、一般SDE章のweak次数の主張を独立に検査",
+      "en": "Do not label existing OU/Langevin examples in other chapters as unimplemented. Independently check weak-order claims in the general SDE chapter."
+    },
+    "8010718f7813103b39c37af10e5ddf84325848dbcf315d760b1d85810438cc67": {
+      "source": "SIAMの原論文ページでEM・Milstein・strong/weak convergenceの扱いを確認。",
+      "en": "The SIAM original-paper page was checked for EM, Milstein and the treatment of strong/weak convergence."
+    },
+    "b09ef4ffe4b61a65b6fc15ceba19e885f614f790d9bdf5bcce123a79789909a9": {
+      "source": "正規尾確率a=3,6で通常の重要度重み・既知分散・64独立seedの有限な区間被覆を比較。直接MCのゼロヒットをゼロ確率や幅ゼロ区間とはしません。一般の95%被覆保証ではありません。",
+      "en": "Compare ordinary importance weights, known variance and finite interval coverage over 64 independent seeds for normal-tail thresholds a=3,6. A zero-hit direct-MC sample is not a zero probability or a zero-width confidence interval. This does not guarantee general 95% coverage."
+    },
+    "19a243d51229212e0716283acf089eb3ce16ccf57294ee0ced8993718893bf0e": {
+      "source": "既知erfc参照を持つ稀な事象で、推定量の不偏性と重み・実測分散・区間被覆を確認",
+      "en": "For rare events with a known erfc reference, check estimator unbiasedness, weights, measured variance and interval coverage."
+    },
+    "45b83e6f9a96f71eb24d2517e20db1b1296c46d07a93643669304d8bd64bdc72": {
+      "source": "単なる一様x²積分やMCMC診断と区別",
+      "en": "Distinguish this from a simple uniform x² integral or MCMC diagnostics."
+    },
+    "f869603b8ef0d3c656c8958469b668a1e55f66e4dba65e328e9c643117f5d398": {
+      "source": "monte-carlo.verificationは提案、全て実行済みではない",
+      "en": "monte-carlo.verification describes proposals; not all entries have been executed."
+    },
+    "3b82a87c0ea9b74fe8427d69af7ba28e9fd29fb62ee13dabce63f5cd483bf2c0": {
+      "source": "相関0.95の2D Gaussianを等方・前処理付き提案で比較。解析の同時モーメントと量別MCSE、保存同一データのArviZ診断640照合を分離。有限演算の分位点互換を明記し、banana・funnel・HMC/NUTSや一般の収束保証は未実装です。",
+      "en": "Compare isotropic and preconditioned proposals for a 2D Gaussian with correlation 0.95. Separate analytic joint moments and quantity-specific MCSE from 640 ArviZ diagnostic comparisons on identical saved data. Finite-arithmetic quantile compatibility is explicit. Banana/funnel targets, HMC/NUTS and general convergence guarantees are not implemented."
+    },
+    "6a0a438baa635ad1f1527f6f2f7abb624801934f3e2e6036af07fe9376691703": {
+      "source": "既存1D対称二峰とは異なる相関・次元・局所スケールで診断の限界を示す",
+      "en": "Use correlations, dimensions and local scales differing from the existing 1D symmetric bimodal target to demonstrate diagnostic limitations."
+    },
+    "9602fc0d76a21e8e65f7779476b6aa34442fce012bec86a3c1127d51279bd198": {
+      "source": "標的の既知モーメント/変数変換・量別MCSEを確認。HMC/NUTSの導入そのものを必須にはしない",
+      "en": "Check known target moments/variable transformations and quantity-specific MCSE. Introducing HMC/NUTS is not itself mandatory."
+    },
+    "674d009938977b87b51c8b1e508f6b776d53e6ee0754a1b02a18a8923f2b5c8f": {
+      "source": "JMLR原著ページで高次元・相関のある標的に対する比較の動機を確認。NUTS実装を今回必須とするものではない。",
+      "en": "The JMLR original-paper page was checked for the motivation to compare high-dimensional correlated targets. This does not make a NUTS implementation mandatory here."
+    },
+    "790dc426475cff933ec1d29ac896c0950d04483d9d088330c2db6cb4aa3948ce": {
+      "source": "同じBrown運動でEMとMilsteinのGBM強誤差を比較し、解析RMSと有限標本区間を照合。非Lipschitz系や一般の正値性へは広げません。",
+      "en": "Compare EM and Milstein strong errors for GBM using the same Brownian motion, with analytic RMS errors and finite-sample intervals. Do not generalize to non-Lipschitz systems or general positivity."
+    },
+    "7cfed88f92d4d9dbd70b1be18b037deb9c8c973400dc3df9be8a04eab92869cd": {
+      "source": "既存EMと同じBrown経路でstrong 1/2と1を比較",
+      "en": "Compare strong orders 1/2 and 1 using the same Brownian paths as the existing EM method."
+    },
+    "13bd78aefaf9f539a669ce31f1ff696edb8d0e415d189dbabd49c50a3b3ce610": {
+      "source": "正値性や非Lipschitz系へ一般化せず、まず解析解を持つ小例に限定",
+      "en": "Do not generalize to positivity or non-Lipschitz systems; first restrict the comparison to a small example with an analytic solution."
+    },
+    "5a5ccec65f55480df0937f06fb235317a09815208fe73fc42af37931e5b390f9": {
+      "source": "固定入力のコード・保存図をHRで公開。匿名公開ファイル照合、実HR日英画面、全52群106例1352pytestの公開ZIP Linux/JUnit検査が合格。条件と履歴は各配布記録を参照。",
+      "en": "Published fixed-input code and saved figures on HR. Anonymous public-file comparisons, actual HR Japanese/English screens, and public-ZIP Linux/JUnit checks of all 52 groups, 106 examples and 1352 pytest checks passed. See individual release records for conditions and history."
+    },
+    "848a49d4afb101aa30fcc20b0032eb8cc50a4e6041677a980f69f23921b8acd1": {
+      "source": "既存平面界面とは異なる曲面・散乱断面積を解析級数と比較",
+      "en": "Compare curved boundaries and scattering cross sections, unlike the existing planar interface, against analytic series."
+    },
+    "baeadf701d3ad506791226d1d2415b1631c45ed0f272536d148667c1485ca2d2": {
+      "source": "2D円柱と3D球の参照式を区別し、格子曲面近似・入射場除去・流束積分を検査",
+      "en": "Distinguish reference formulas for a 2D cylinder and a 3D sphere. Check the grid approximation of curved boundaries, incident-field subtraction and flux integration."
+    },
+    "63e15c2d86db804e1321bc8e5e5ce8fb11c2df2960c9f039613ef61fa2dae4fd": {
+      "source": "既存8入力に曲面散乱はない",
+      "en": "The existing eight inputs contain no curved-boundary scattering case."
+    },
+    "d6f5f2afd7ecaf72843bbc1e5e11bfeb23c040d9e37725e2a50f9db6f7f955d3": {
+      "source": "Meep公式: Mie Scattering of a Lossless Dielectric Sphere",
+      "en": "Official Meep documentation: Mie Scattering of a Lossless Dielectric Sphere."
+    },
+    "59d6217b70755cac231cb09a83b7eff1f7cf21167edc55d8bbda4dc0cedb6ec6": {
+      "source": "球の散乱効率を解析Mie解と比較する公式例を確認。2D円柱への縮小は提案で、球の式を円柱へ流用しない。",
+      "en": "Checked the official example comparing sphere scattering efficiency with the analytic Mie solution. Reduction to a 2D cylinder is a proposal; do not reuse sphere formulas for a cylinder."
+    },
+    "62bf42d211992e61e9f626bb7575e3c4923681b897b4cede31bc599fcc47466c": {
+      "source": "既存r5の無損失s/p斜め入射とr6の1D分散垂直入射を単に合体しただけでは検証済みにしない",
+      "en": "Simply combining existing r5 lossless s/p oblique incidence with r6 1D dispersive normal incidence does not establish verification."
+    },
+    "adce1fbc343fe06f3a77663bdc25444dec8a9fbee3e153ff6add8616fbb7d00b": {
+      "source": "複素角/波数、R/T/直接散逸/物質エネルギーを帯域参照で比較",
+      "en": "Compare complex angles/wave numbers, R/T, directly measured dissipation and material energy against spectral references."
+    },
+    "576e62304a72f5ca363a83a71b69a691a5db05f117ae99ee23483167c57e33d3": {
+      "source": "Meep公式: Materials",
+      "en": "Official Meep documentation: Materials."
+    },
+    "e7fc0bda91890b26739d6f13bdffda83a1837e06554baa5d5a20cb0688577e23": {
+      "source": "既存x面・四辺/角PMLは保持し、near-grazingと長時間残留を別固定入力として検査",
+      "en": "Retain existing x-face and four-side/corner PML tests. Check near-grazing incidence and long-time residuals as separate fixed inputs."
+    },
+    "fbb396c3f9735128729bb0fd52e4b5a36bdad99e57930f2d98dfdac1bdc800b0": {
+      "source": "分散媒質との併用で補助変数の安定性・直接仕事/散逸の解釈を確認",
+      "en": "When combining PML with dispersive media, check auxiliary-variable stability and the interpretation of direct work/dissipation."
+    },
+    "2bb4d17cbd9b50d097094f87a3281b4ec0093cf8d7c63c966599ee4f6bc0ef0c": {
+      "source": "小さい SPD、ほぼ特異行列、Hilbert 行列、ピボット成長を示す Wilkinson 型行列を固定入力化",
+      "en": "Fix small SPD, nearly singular and Hilbert matrices, plus Wilkinson-type matrices exhibiting pivot growth, as inputs."
+    },
+    "c95424d9b8ce95bfef855ad45553320592a596567174b66a824d028d94c6432c": {
+      "source": "残差・成分別後退誤差・前進誤差・条件数を分け、LAPACK と比較",
+      "en": "Separate residuals, componentwise backward errors, forward errors and condition numbers; compare with LAPACK."
+    },
+    "1092251c2dce3c10bc291ff2b73551209f4e5ecc590d80296accb0696a88a3c4": {
+      "source": "既存コード内部の numpy/scipy solve 利用はある。独立した手法章・検証例の不足。",
+      "en": "Existing code uses numpy/scipy solve internally. Independent method chapters and verification examples were insufficient."
+    },
+    "d447e5c2dc1aabf9cdd9415a2356b7af95649eea5f3fdaf108aefc8e5f30ef38": {
+      "source": "公式資料の該当機能・適用範囲を確認。全文・全証明の監査ではない。",
+      "en": "Relevant functionality and applicability were checked in official materials. This was not an audit of all text or proofs."
+    },
+    "f5b5f21dc0e3bd5f6f196780961b9a08506577a35b47a8d040396ffda72a02b8": {
+      "source": "小さい混合 Poisson/Stokes 型ブロック系で、CG の適用外を示す",
+      "en": "Use small mixed Poisson/Stokes-type block systems to demonstrate where CG is inapplicable."
+    },
+    "27310799573a48dc31b28bde776256985da9185d458860a6a1520a50f020bab9": {
+      "source": "MINRES/GMRES と Schur 補前処理を同じ収束基準で比較",
+      "en": "Compare MINRES/GMRES and Schur-complement preconditioning under the same convergence criteria."
+    },
+    "f44250f5ce2e2a947b507c2081d17b1cd3513a85ce48073eedc4a0d865ea567c": {
+      "source": "離散 Laplacian の既知スペクトルで端点・内部固有値を比較",
+      "en": "Compare extreme and interior eigenvalues against the known spectrum of a discrete Laplacian."
+    },
+    "9647ccb6065de3d3258bd80f551558b2ad6b26b4bd7d3cdf571e03cb819e0809": {
+      "source": "再始動長、行列作用回数、shift 線形解法の誤差・失敗を記録",
+      "en": "Record restart lengths, matrix-action counts, and errors/failures of shifted linear solves."
+    },
+    "f0806c9a167b15bdeba22b53171dadc011109024e1d86851245960134e4a35d0": {
+      "source": "再始動なしの既存 Arnoldi/Lanczos を未収録扱いしない。",
+      "en": "Do not treat the existing unrestarted Arnoldi/Lanczos methods as absent."
+    },
+    "2a992679135317309b09121926939ed54b8066635a507ca8826f46715987f825": {
+      "source": "1D FEM 弦振動 Kx=λMx で M 直交性・残差と既知固有値への収束を確認",
+      "en": "For 1D FEM string vibration Kx=λMx, check M-orthogonality, residuals and convergence to known eigenvalues."
+    },
+    "c7a5b87aa35e5b82b24fe3d8227b78406f0683653c28dafb779323660c33ba8c": {
+      "source": "小さな dense eigh を参照、一般化 Krylov/LOBPCG を比較",
+      "en": "Use a small dense eigh calculation as a reference; compare generalized Krylov/LOBPCG methods."
+    },
+    "0822bd3efd8126db25d39ff450a669c5eddf83640c8573a11ee61c6eb2752900": {
+      "source": "一般化固有値の利用自体は分子 HF にある。",
+      "en": "Generalized eigenvalue problems were already used in molecular HF."
+    },
+    "6040bb0992804e661476352b5b62a65353f0a159b0f1ac4ad4877f8e7cce6fbf": {
+      "source": "選択した原典の読解範囲を公開。Lanczosの原文選択頁とArnoldiの公開OCR本文を区別し、未確認の原本画像・式記号とAMS403を明示。新しい数値例ではありません。",
+      "en": "Published the scope of selected original-source reading. Selected pages of the original Lanczos text are distinguished from publicly available Arnoldi OCR. Unchecked original page images/equation symbols and AMS 403 access are explicit. This is not a new numerical example."
+    },
+    "2303570c288460c1524f53ff629dbdfa0a233ad051672b2968cebd0069b6de55": {
+      "source": "既存 arnoldi1951/lanczos1950 の metadata レベルを保持し、利用する漸化式・直交化の原文範囲を追加確認",
+      "en": "Retain the existing metadata-level status of arnoldi1951/lanczos1950; additionally check the original passages supporting the recurrences and orthogonalization actually used."
+    },
+    "521ca6ccbf6287ca20b6ac1b8bc1cd6faa1a97678030501ea48acfa95e14de49": {
+      "source": "数値検証の欠落ではなく、引用台帳の本文確認範囲の不足。",
+      "en": "The gap concerns how much original text the citation registry has checked, rather than missing numerical verification."
+    },
+    "c938cb3aaf0d1230e242266f4183df547f22c38f17d476db201b7ac425752da4": {
+      "source": "既存解析解族を用いて λ 最大付近の上下枝と折り返しを照合",
+      "en": "Use the existing analytic solution family to compare the upper/lower branches and fold near the maximum λ."
+    },
+    "5f837a76dbefaba894a1423a63fd0c0417bd4a25b132c81aa9cfb7418b3d195a": {
+      "source": "固定 λ Newton の失敗と、継続ステップ・接線・特異値の変化を保存",
+      "en": "Retain failures of fixed-λ Newton solves and changes in continuation steps, tangents and singular values."
+    },
+    "1547ed5b1a93000d2d0327a0133282e5e3270d1dec1a30280a3d35f7b02ca7c2": {
+      "source": "解析 Jv・有限差分 Jv・AD Jv を既存 Bratu で比較",
+      "en": "Compare analytic Jv, finite-difference Jv and AD Jv on the existing Bratu problem."
+    },
+    "554b9537c63a174d8907c0bea137d00dd41411fdd31f95de759202de8ac904fb": {
+      "source": "線形許容誤差と非線形収束、関数評価回数・停止理由を記録",
+      "en": "Record linear tolerances, nonlinear convergence, function-evaluation counts and stopping reasons."
+    },
+    "256ca7b39d1bc76b783429c8fbe11a87225d80f32b567e306db90eb7608bd0ea": {
+      "source": "既存 newton-krylov は assembled Jacobian。名称だけで JFNK 実装済みと解釈しない。",
+      "en": "Existing newton-krylov uses an assembled Jacobian. Its name alone does not establish a JFNK implementation."
+    },
+    "d22ae9335abd44edd9cee6f808a0a2900785dbfd3b94223eaf3deb6b72e4fc69": {
+      "source": "固定入力のコード・保存図をHRで公開。匿名公開ファイル照合、実HR日英画面、公開ZIP Linux全56群116例1456pytestと全56JUnitの検査が合格。公開時点の条件・参照の読解範囲・失敗履歴は各配布記録を参照。",
+      "en": "Published fixed-input code and saved figures on HR. Anonymous public-file comparisons, actual HR Japanese/English screens, public-ZIP Linux checks of all 56 groups, 116 examples and 1456 pytest checks, and all 56 JUnit records passed. See individual release records for conditions at publication, reference-reading depth and failure histories."
+    },
+    "c7253b48dd3181e77fea19c000edf900d8ceaf6791901c19967bf9491503d5cc": {
+      "source": "Bratu と小さいスケール不良の連立系で同じ初期値集合を使用",
+      "en": "Use the same initial-guess sets for Bratu and a small poorly scaled nonlinear system."
+    },
+    "f6f25b503586299d7f3b049d02ae93f88280692fd1990aa4b5773472549e7044": {
+      "source": "失敗・特異 Jacobian・停滞を区別して保存",
+      "en": "Retain failures, singular Jacobians and stagnation as distinct outcomes."
+    },
+    "6721f960846c99e729af6a539fad3c9ac92df76b62f2c6b085195459b6c65262": {
+      "source": "Bratu 残差で dot(Jv,w)=dot(v,Jᵀw) を解析値・方向差分と比較",
+      "en": "For the Bratu residual, compare dot(Jv,w)=dot(v,Jᵀw) with analytic values and directional differences."
+    },
+    "ef5161f29a242744b364b18c2e0a0ac0aefad98c677e6dd7cc272ae36a9ed240": {
+      "source": "複数出力/多数入力で評価回数とメモリを比較",
+      "en": "Compare evaluation counts and memory for multiple-output/many-input problems."
+    },
+    "11a7013be44c1c8384e4dba27e88dee0502596cda9bca02dd2f799baf2d37d38": {
+      "source": "小さな既知二次関数と Bratu 目的関数で HVP を照合",
+      "en": "Check Hessian-vector products on a small known quadratic and the Bratu objective."
+    },
+    "5a90401fcfa4c25578690ff29b64958966b652eb08ac41125dcc7ab2b2a0e125": {
+      "source": "状態を固定した偏微分と陰関数を通る全微分を区別",
+      "en": "Distinguish partial derivatives with a fixed state from total derivatives through an implicit function."
+    },
+    "16ba72681672d7730bcc9608c89caa7a1d39dcf33ad03135177bc011954a94c4": {
+      "source": "abs/max、箱制約境界、反復停止条件を含む簡単な例で方向依存・失敗を表示",
+      "en": "Use simple examples involving abs/max, box-constraint boundaries and iterative stopping conditions to display directional dependence and failures."
+    },
+    "a809e66fb2a815a1426a1259150bb922ace37d2acb1bd3131e1e09c3c9a5e296": {
+      "source": "離散化された滑らかな残差の微分と、アルゴリズム分岐の微分を区別",
+      "en": "Distinguish derivatives of a smooth discretized residual from derivatives of algorithmic branches."
+    },
+    "7d21ea1ed460a7dfbffad4c2bed5eb9901648c163cf219835a913a7e85462649": {
+      "source": "小さい拡散 ODE 半離散系又は既知線形 ODE の終端目的関数を使用",
+      "en": "Use a terminal objective for a small spatially semidiscretized diffusion ODE or a known linear ODE."
+    },
+    "9c48c954989b792b482cc1b7cfeb325a9b82f1feed5c702d4c2e90eabd9b20f9": {
+      "source": "前進感度・離散随伴・方向差分を照合し、保存全軌道と checkpoint 再計算を比較",
+      "en": "Compare forward sensitivities, discrete adjoints and directional differences, and compare storing the entire trajectory with checkpoint recomputation."
+    },
+    "10220d5c88c843e520cb8b1e745bcbbb7ee26cb6a8bc3770d4206745ca102204": {
+      "source": "Bratu 臨界 λ へ近づく列で最小特異値、感度、差分刻み依存を保存",
+      "en": "As a sequence approaches the critical Bratu λ, retain the smallest singular value, sensitivities and finite-difference-step dependence."
+    },
+    "b31ad5263b32a9f19892d310a86caecb63d8afbbc84146021e02e56dececf946": {
+      "source": "状態/随伴線形残差が勾配誤差へ与える影響を分離",
+      "en": "Separate the effects of state/adjoint linear residuals on gradient errors."
+    },
+    "21b70f1f0859bd01f13b6351d646d5608240707ee49f0a452a44d4a83e3a79dc": {
+      "source": "二つの基底から小さな分布係数へ拡張し、全 Jacobian を作る場合と比較",
+      "en": "Extend from two basis functions to a small distributed coefficient and compare with forming the full Jacobian."
+    },
+    "796ff20451c9dc77ad059cc7d0b6ee55153155915b6489889792200ca022bbe9": {
+      "source": "目的関数数とパラメータ数を区別して作業量を測定",
+      "en": "Measure work while distinguishing the number of objectives from the number of parameters."
+    },
+    "2bac8343da1a65bc072737f5db9b6847e9ddb9947819f0572ce31e374fcb512b": {
+      "source": "既存二パラメータ Bratu で投影勾配と同じ観測・誤差基準で比較",
+      "en": "On the existing two-parameter Bratu problem, compare with projected gradients using identical observations and error criteria."
+    },
+    "30c0a090149dc5ffa3911227511da7a3e5dc89cea06934d170949b83e140fd0a": {
+      "source": "重み・変数スケーリング・悪条件感度の下で停止理由と線形解法を保存",
+      "en": "Retain stopping reasons and linear-solver details under changes in weights, variable scaling and ill-conditioned sensitivities."
+    },
+    "27c19207f766a7ade3f8024635d1cc723b2631a913657c8f0971d832c78ea2ae": {
+      "source": "既知 SPD 二次関数と Rosenbrock の複数初期値で勾配検査・曲率条件を保存",
+      "en": "Retain gradient checks and curvature conditions for known SPD quadratics and multiple initial guesses of the Rosenbrock problem."
+    },
+    "5d35444bdf0afd08dcb9923d39b5c8540b4a9c1279da16baba5440dbaed470f1": {
+      "source": "準 Newton と正則化逆問題の役割を区別。Fletcher1970 は現状 metadata のため利用箇所を補足",
+      "en": "Distinguish quasi-Newton methods from regularized inverse problems. Fletcher 1970 is currently at metadata level; supplement the passages actually used."
+    },
+    "d2a3b4d39736acfe3547f567dfbcdfc6969507257ce47767399f379b3a2ea52a": {
+      "source": "観測を細かい別格子で作り、粗格子で推定して inverse crime を分離",
+      "en": "Generate observations on a separate finer grid and estimate on a coarser grid to separate the inverse crime."
+    },
+    "f6506c2c2163812f4c9e10e8be7d5c879aaa58943fc9f678a3c0716c142427ed": {
+      "source": "固定ノイズの少数反復、discrepancy/L-curve などの γ 選択、推定偏りと安定性を検証",
+      "en": "Verify a small number of fixed-noise repetitions, γ choices such as discrepancy/L-curve methods, estimation bias and stability."
+    },
+    "eebd3725fe02c7b14e65baee6a7bcb7f94f0103b76f815338446e817163feec7": {
+      "source": "局所線形共分散を出すなら仮定を明示し、既存 data-only SVD を統計保証に読み替えない",
+      "en": "If providing local linearized covariance, state its assumptions. Do not reinterpret the existing data-only SVD as a statistical guarantee."
+    },
+    "b3b9c3743b7b0e0a9360ccb5cba958d3666145d8071d1342a8f3340767f9731b": {
+      "source": "固定入力と図をHRで公開。公開Linux全60群127例1572pytest・全60JUnitと同一SHAの公開確認が合格。元の未達精度目標は検証PASSと分けて表示・保持する。",
+      "en": "Published fixed inputs and figures on HR. Public-Linux checks of all 60 groups, 127 examples and 1572 pytest checks, all 60 JUnit records, and publication verification at the same SHA passed. Original unmet accuracy goals are displayed and retained separately from verification PASS."
+    },
+    "f0e71b8b755c95cef5c1962071219b89309fb513814b612326b1462da096c0f8": {
+      "source": "軽い固定 μ・時区間だけを用い、stiffness 遷移、保存量/正値性、許容誤差と実誤差を比較",
+      "en": "Use only lightweight fixed μ values and time intervals; compare stiffness transitions, conservation/positivity, tolerances and actual errors."
+    },
+    "5fe0755fff6809ec6859035289fd1a86287c6a732187b04fabce2aab951296bf": {
+      "source": "BDF2/SDIRK2 と独立 Radau/BDF を比較し、Jacobian 再利用と失敗記録を残す",
+      "en": "Compare BDF2/SDIRK2 against independent Radau/BDF methods; retain Jacobian-reuse details and failure records."
+    },
+    "c3981582a4fdc043b2f41eb9b0e36987f8393d383144fa2831517ec284e0136f": {
+      "source": "既知交差時刻を持つ減衰振動または落下問題で補間誤差とイベント時刻を照合",
+      "en": "Use a damped oscillator or falling-body problem with a known crossing time to check interpolation errors and event times."
+    },
+    "abd1c0e8e603a55248185fcb7731904b8de3935048401a305f54248dca34f22e": {
+      "source": "受理/棄却ステップ、相対/絶対許容誤差、最大刻み依存を保存",
+      "en": "Retain accepted/rejected steps, relative/absolute tolerances and maximum-step dependence."
+    },
+    "7276594753f406c417d0725fdb63f3ee5bb576db6d0fec1bf240dcd2e9d593fe": {
+      "source": "既存周期・固定格子 Schnakenberg の検証を保持し、非同次境界か時間依存係数を一つ追加",
+      "en": "Preserve existing periodic, fixed-grid Schnakenberg verification. Add one nonhomogeneous boundary or time-dependent coefficient."
+    },
+    "6a81b50d8a3c7fa10c70ef15f4e668ffbe4abe84f1bdf6f1fd1f1201e5b75606": {
+      "source": "時間誤差と空間誤差を分離し、理想的な Strang 2次が崩れる条件を記録",
+      "en": "Separate temporal and spatial errors, recording conditions under which ideal second-order Strang behavior is lost."
+    },
+    "1d0d7cba6afcdbd519712239d35d8d5661f85f4f543b3a0d6249a50fa3b0d551": {
+      "source": "Lie/Strang 自体は収録済み。",
+      "en": "Lie/Strang splitting itself was already included."
+    },
+    "f307a81cfeb4b73db32714c68775624abecc576b7f6b977b41941fa6a44f8e62": {
+      "source": "既存steady-runge-kutta章の基準状態型多段式と安定性多項式を、小さい線形問題の残差減衰で照合する。",
+      "en": "Compare the reference-state multistage formula and stability polynomial in the existing steady-runge-kutta chapter against residual decay for a small linear problem."
+    },
+    "a18451417d67744ba569937201f37aafb87fd9a8c3f8ab0449f5194985f206f6": {
+      "source": "古典RK4の非定常4次精度、擬似時間の収束、非線形定常ソルバーの大域収束を区別する。",
+      "en": "Distinguish classical RK4's fourth-order unsteady accuracy, convergence in pseudo-time and global convergence of a nonlinear steady solver."
+    },
+    "110efb1ab358a9fd687fb557c568ac0d9ad3c6f306c68113da10b1449b7fd998": {
+      "source": "解析解が作れる半陽的 index-1 系で微分・代数残差と全体次数を確認",
+      "en": "Use a semi-explicit index-1 system with a constructible analytic solution to check differential/algebraic residuals and overall order."
+    },
+    "5f21831f5d2559da347abc8b9fa762b40e71e91333417f1ad8a349b1fefcf6bb": {
+      "source": "整合/不整合初期値、初期化 Newton の成功/失敗と許容誤差を保存",
+      "en": "Retain consistent/inconsistent initial values, initialization-Newton success/failure and tolerances."
+    },
+    "49b420fd4b074b223f6476092d22d87e8036ce9214e379b8e2875de1d6d33eb9": {
+      "source": "ODE 形式と一つの保存則を代数式にした index-1 形式を同じ入力で比較",
+      "en": "Compare the ODE formulation against an index-1 formulation replacing one conservation law with an algebraic equation, using identical inputs."
+    },
+    "3dee632862983304bcfdafb715f259e9049921f02fc7f990342761d4872b5031": {
+      "source": "IDA を独立参照にし、濃度保存・残差・初期値整合性を別々に確認",
+      "en": "Use IDA as an independent reference. Check concentration conservation, residuals and initial-value consistency separately."
+    },
+    "722960257c629bc5aad7b39f4db1873f7ba72fb83fdefcea1f2df604c3e191b0": {
+      "source": "小さい拘束振り子で元の拘束・速度拘束・エネルギーのドリフトを表示",
+      "en": "Display drift of the original constraint, velocity constraint and energy on a small constrained pendulum."
+    },
+    "e717430d0bd83d3bfdd0e6505e5ce6632aa63db36cc01bc048e601c896f8dd9c": {
+      "source": "直接 index-1 と同じ扱いをしない条件を解説し、幾何積分の RATTLE へ接続",
+      "en": "Explain conditions that preclude direct treatment as an index-1 system, and connect the discussion to geometric integration with RATTLE."
+    },
+    "9d2757dda9b261147b04f9e70a681fb6d0ab0c972e44f5fccca50f12808d9e3f": {
+      "source": "位置・速度拘束残差、時間反転、エネルギー長期挙動を比較",
+      "en": "Compare position/velocity constraint residuals, time reversal and long-time energy behavior."
+    },
+    "094aec6d97f256b939a5ada90a88a8a6b9b1a509d7ae61c3615ddb438dc3bb47": {
+      "source": "拘束解法の許容誤差と時間刻み誤差を区別",
+      "en": "Distinguish constraint-solver tolerances from time-step errors."
+    },
+    "f9a612d8eceb1a1d67494b7a9bdad7575490ca268d8f5aa53efe70df2b93d537": {
+      "source": "著者公開講義の拘束系・幾何積分の対象を確認。",
+      "en": "The scope concerning constrained systems and geometric integration was checked in author-hosted lectures."
+    },
+    "b210a2b3a59433510a5073937d2757f8912a6d0112cccffe841f98152709028a": {
+      "source": "著者公開原稿の構造・長時間挙動・高振動問題の射程を確認。",
+      "en": "The scope concerning structure, long-time behavior and highly oscillatory problems was checked in the author-hosted manuscript."
+    },
+    "c5e7a23c095b75e80133bcc6287e80d60f661e9b68d8ae38c10a1ae41c01900d": {
+      "source": "既知楕円軌道で位相・角運動量・エネルギー誤差を別々に保存",
+      "en": "Retain phase, angular-momentum and energy errors separately for a known elliptic orbit."
+    },
+    "103ff77384996f679445b3f2e5f71d644d7aa21f0fde1e251cebee0d14477490": {
+      "source": "固定刻みと安易な可変刻みで構造がどう変わるかを小規模比較",
+      "en": "Use a small comparison to show how structure changes between fixed steps and naively varying steps."
+    },
+    "ad0183876ab9fe28527b7e148dbf847aaad65b1ac23aafb4624b444c86efb7f9": {
+      "source": "N体重力や軌道積分の既存例を未収録とは呼ばず、幾何積分の体系的比較枠の拡張。",
+      "en": "Existing N-body gravity and orbit-integration examples are not absent. This extends a framework for systematic comparisons of geometric integration."
+    },
+    "d255525a53f28e112aa9bc60552993ac7adb6a9bd74cbd65d5c299dacf24ea4d": {
+      "source": "小さい結合振動子又は短い FPU 鎖で周波数比と刻みを限定走査",
+      "en": "For a small coupled oscillator or short FPU chain, perform a limited sweep of frequency ratios and time steps."
+    },
+    "a592a01ab24bf34faba01751a346514b7c763b4277b80ad8535dec9c177cb737": {
+      "source": "総エネルギーだけでなくモード間エネルギー交換を検査",
+      "en": "Check intermodal energy exchange as well as total energy."
+    },
+    "952b47315cf300637662abc5dd3c46d2f35cdc9f44b65f73365694d239153fb8": {
+      "source": "Gauss–Legendre 生成・多項式モーメント、adaptive Simpson、解析 atan/QUADPACK 参照がある。追加 conditioning で狭い Lorentz、相殺、sqrt 端点、零積分、意図的に見逃す bump、推定誤差の過信まで検証済み。",
+      "en": "Gauss–Legendre construction/polynomial moments, adaptive Simpson and analytic atan/QUADPACK references already exist. Additional conditioning cases have verified narrow Lorentz peaks, cancellation, square-root endpoints, zero integrals, an intentionally missed bump and overconfidence in error estimates."
+    },
+    "7e93379761e63104589b8ab02c7f0bfa25c3e7ecec4992a0d830e9e05f201c59": {
+      "source": "Gaussian 無限区間、sin(ωx) 型、内部特異点分割の小さな固定例を追加",
+      "en": "Add small fixed examples for Gaussian integrals over infinite intervals, sin(ωx)-type integrals and interval splitting at interior singularities."
+    },
+    "7aebd015029d368e8f9c9d5ef973b015bdf3c62e39fa5f901a1a882c3b0664a4": {
+      "source": "汎用 Simpson と適切な QUADPACK 系ルーチンで評価回数・警告・実誤差を比較",
+      "en": "Compare evaluation counts, warnings and actual errors between general-purpose Simpson integration and suitable QUADPACK routines."
+    },
+    "1fad8b58e149a49541c0d242d47fdfa2535522bc9d732b5e2740878a02daa369": {
+      "source": "端点 sqrt や相殺試験は既存。単に特異関数未検証とは書かない。",
+      "en": "Square-root endpoint and cancellation tests already exist. Do not simply state that singular functions are unverified."
+    },
+    "f4e7617729e58af2b1197e3c55b2b1d920ad4da1433f2de09fe3e3526a279702": {
+      "source": "滑らかな関数と可積分端点特異性で、解析積分値・独立参照を照合",
+      "en": "Check analytic integrals and independent references for smooth functions and integrable endpoint singularities."
+    },
+    "8edda1bb0e4704d7747fc284d22b53cb8890d560ca5e74142ca0af1e4877a38b": {
+      "source": "誤差推定は保証上界ではないことを bump 例と接続",
+      "en": "Connect to the bump example to show that an error estimate is not a guaranteed upper bound."
+    },
+    "9be4659fbeb1c41ecb4d60200ce8200c0b909251c095a47f577724a979d8a3d6": {
+      "source": "2〜4次元の分離可能な既知積分値だけで軽量比較",
+      "en": "Make lightweight comparisons using only separable integrals with known values in 2–4 dimensions."
+    },
+    "6fa4ca2b53281606cb49fae276d433b301461d20e73029af5376c6cee2098f0d": {
+      "source": "標本数・次数・実誤差と相互作用項の影響を保存",
+      "en": "Retain sample counts, orders, actual errors and the effects of interaction terms."
+    },
+    "eea55d5d6a404c6a6ef38e84d0b0df7004c42b7406ab5cb9c7252affa71bb784": {
+      "source": "Monte Carlo/QMC 分野と重複する場合は共同入口にする。",
+      "en": "Use a shared entry point if coverage overlaps with Monte Carlo/QMC."
+    },
+    "18edfa37cb3eb62ec97e1a82cd613c9e1da71a5ae75142fc2d7fcae83a2a7f2b": {
+      "source": "splines/chebyshev/wavelets の章・公式・引用は既存だが各 status は planned。Legendre/nodal basis、GLL と等間隔節点、L² 投影、三角形 P1/P2 と質量行列は別に実装済み。",
+      "en": "Chapters, formulas and citations for splines/chebyshev/wavelets already exist, but their statuses are planned. Legendre/nodal bases, GLL versus uniform nodes, L² projection, triangular P1/P2 elements and mass matrices are implemented separately."
+    },
+    "99e4fb9cd17cf7ebef33089fa265aa6980d586f951ace0baf6e08134ed4f196c": {
+      "source": "1/(1+25x²) と非滑らかな |x| の独立細密点誤差を保存",
+      "en": "Retain errors on an independent fine evaluation grid for 1/(1+25x²) and nonsmooth |x|."
+    },
+    "2f1525b549390c19ff7662015c0adc556d28a22870aec5e2cef364056ab6ec00": {
+      "source": "補間・最小二乗/射影・minimax を区別し、節点上の誤差だけで判定しない",
+      "en": "Distinguish interpolation, least squares/projection and minimax approximation. Do not judge accuracy only at the interpolation nodes."
+    },
+    "5d321af7716c0b3d592ea57fedb19efd42a0d64be4a2f3fb3356fd40ef2c24bd": {
+      "source": "自然/端点微分指定 spline の境界条件、連続性と導関数を照合",
+      "en": "Check boundary conditions, continuity and derivatives for natural splines and splines with prescribed endpoint derivatives."
+    },
+    "8fc96ceefb45ac4bd55f90bdd82ed69989a2d423b07e8483ee2a75d8e7fee687": {
+      "source": "単調な段差状データで overshoot・正値性・PCHIP の形状保存を検査",
+      "en": "Use monotone step-like data to check overshoot, positivity and PCHIP shape preservation."
+    },
+    "83373580546ce352cbe7a92292e18f84b8485b4a79495ea957d40a0d1e5c7bdf": {
+      "source": "B-spline/de Boor は章にある。PCHIP は追加手法候補。",
+      "en": "B-splines/de Boor are in the chapter. PCHIP is a candidate additional method."
+    },
+    "8b78e5a3331f91dfe42bdb991f86b4e6e961def7b7756a5bf8512eab824a0465": {
+      "source": "短い既知信号で完全再構成・直交系のエネルギーを確認",
+      "en": "Check perfect reconstruction and energy in an orthogonal system using a short known signal."
+    },
+    "cc1ef9df236253bd572e06178c52b73b6f08225fb76f800d5aacc88743f14c4d": {
+      "source": "不連続信号の閾値化と周期/対称境界で誤差がどう変わるかを保存",
+      "en": "Retain how thresholding a discontinuous signal and choosing periodic/symmetric boundary extensions affect errors."
+    },
+    "976b507e43b88adb64792ea817b161c022087512048421c8eb9f953fb8570819": {
+      "source": "pinn-operators 章は PINN と FNO を区別し、残差・境界・スケーリング・問題単位分割・OOD と複数 seed を説明。status planned で学習コード/保存ベンチマークなし。引用 raissi2019/li2021fno は abstract-and-metadata。",
+      "en": "The pinn-operators chapter distinguishes PINNs from FNOs and explains residuals, boundaries, scaling, problem-wise splits, OOD tests and multiple seeds. Its status is planned, without training code or saved benchmarks. Citations raissi2019/li2021fno are reviewed at abstract-and-metadata level."
+    },
+    "df49be83bde911e935a447c4838c4a8c35d0178d77d5e4cd45521b0b2c5b7ce6": {
+      "source": "小さい固定ネットワークと少数 seed で、独立格子の解誤差・PDE残差・境界誤差を保存",
+      "en": "With a small fixed network and a few seeds, retain solution errors on an independent grid, PDE residuals and boundary errors."
+    },
+    "808a7fff6003362eb0a708497d14e60d2d7c0f1ae26c819275b9096169faf4db": {
+      "source": "学習時間/推論時間と有限差分/FEM 解法の条件を分離し、学習損失だけで合格にしない",
+      "en": "Separate training/inference times from finite-difference/FEM solver conditions. Training loss alone must not determine a pass."
+    },
+    "c35cc72700064a037d96f062a537369b3ad2d02dfc6641e01ff93cd8585052da": {
+      "source": "著者投稿の原著 preprint の要旨・対象範囲を確認。既存2019論文そのものの全文監査とは別。",
+      "en": "The abstract and scope of the author-submitted original preprint were checked. This differs from a full-text audit of the existing 2019 paper itself."
+    },
+    "632501e0d736ec7f4264f984c2ccb30476dd73d3454030cddd92a46f13003213": {
+      "source": "著者投稿の原著 preprint の要旨・改訂履歴・問題族学習の対象範囲を確認。OpenReview はブラウザー検証要求のため本文未取得。",
+      "en": "The abstract, revision history and scope of problem-family learning in the author-submitted original preprint were checked. OpenReview required browser verification, so the paper text was not retrieved there."
+    },
+    "611fbb8cfccbc06c5b5eb7a85053de3779e7898afbf778bafd5d3834287b9aa1": {
+      "source": "小さな周期拡散又は Burgers 族で固定データと計算予算を公開",
+      "en": "Publish fixed data and a computational budget for a small periodic diffusion or Burgers family."
+    },
+    "baca60004d7b442a8ccea83ae7a64b70e6a67ca1ad7c164cea8bef8708dbc817": {
+      "source": "同一軌道の点分割を避け、未学習パラメータ・解像度で誤差を比較",
+      "en": "Avoid splitting points from the same trajectory between datasets. Compare errors for unseen parameters and resolutions."
+    },
+    "e5b48cba386c563ebfe9426847a39d810504656c7c7d4aa7320845de887c6d6c": {
+      "source": "大規模 GPU 学習や原著全ベンチマークの再現は不要。",
+      "en": "Large-scale GPU training and reproduction of every benchmark in the original paper are unnecessary."
+    },
+    "f95f3c8729290a9634ae72a7d05a667ce8070294f1b9c006fec1207556148a83": {
+      "source": "既存の abstract-and-metadata を上書きせず、利用する本文節・式・実験条件を追加確認",
+      "en": "Retain the existing abstract-and-metadata status; additionally check the body sections, equations and experimental conditions actually used."
+    },
+    "2f0f6bfbc546df64adb071c5a7742a63aab8c89c68fc5539fcbfcac2ec719042": {
+      "source": "原著性能値を小規模教材の性能保証へ転用しない",
+      "en": "Do not transfer performance values from the original paper into performance guarantees for a small educational example."
+    },
+    "1a00c7120c2af91d7c36df474658c77826f904279d34c424063c498cedd46d7e": {
+      "source": "ロジスティック増殖、閉鎖SIR、空間なしFitzHugh–Nagumoの限定例は実行済み。生物22モデル族全体の実装ではない。",
+      "en": "Scoped examples of logistic growth, closed SIR and spatially uniform FitzHugh–Nagumo have been executed. This is not an implementation of all 22 biological model families."
+    },
+    "f9efaae00c512751667f391f02cd08746fc7ef70368ffa92df4b4264bc1d0725": {
+      "source": "酵素の保存量と準定常近似の誤差を分離する。",
+      "en": "Separate enzyme conservation laws from errors of the quasi-steady-state approximation."
+    },
+    "20329948e01a9f6a10d417585d6b533bf7f54f1be19b771b44ad0d1f1dc5d18b": {
+      "source": "捕食被食の不変量・正値性、SEIRの総人口保存と早期線形極限を確認する。",
+      "en": "Check predator–prey invariants and positivity, plus total-population conservation and the early linearized limit of SEIR."
+    },
+    "07547aa05789e7ff8b0193717138a16345ded8867bbef3f99228a8ed33b23c6a": {
+      "source": "原著とCellML等の符号・温度・単位・速度定数の規約を固定する。",
+      "en": "Fix sign, temperature, unit and rate-constant conventions from the original paper and sources such as CellML."
+    },
+    "a22402d8983d47b7afaee6878bd0851490a01a0fd26954dd668953c48f7ada84": {
+      "source": "ゲートの範囲、可除特異点、独立解と時間刻み収束を検査する。",
+      "en": "Check gate bounds, removable singularities, independent solutions and time-step convergence."
+    },
+    "21e39aa53eadf1abf7d10729915a44cdd6b7fb5a2490c8a31dae27344e97d12b": {
+      "source": "2026-11-25に追加した限定範囲：固定Hodgkin–Huxley入力の独立ODE参照・段階所有・パルス区間とHermite発火診断。補間多項式の根の資格確認は一般のODEイベント完全性証明ではありません。",
+      "en": "Scoped additions on 2026-11-25: independent ODE references, stage ownership, pulse intervals and Hermite spike diagnostics for fixed Hodgkin–Huxley inputs. Qualification of interpolation-polynomial roots does not prove general completeness of ODE event detection."
+    },
+    "0357ed912508af62f16e85cb00cf51348d66b411c2a61d0db48bb79a887baf56": {
+      "source": "書誌・抄録または公式文書の範囲を確認。新しい数値再現・全式の監査は未実施。",
+      "en": "The scope of bibliographic records, abstracts or official documentation was checked. No new numerical reproduction or audit of every equation was performed."
+    },
+    "529564fd725e9f6f32230e9a44c8e486c4a302b7197ce69801085974b3b2ca93": {
+      "source": "既知のPoisson定常分布、平均・分散と有限時刻の分布を照合する。",
+      "en": "Compare the known stationary Poisson distribution, mean, variance and finite-time distribution."
+    },
+    "8eae1b523fd5ce0bd936ee42fbf13b8e69b8c680cdfc9092ba5890b244b29952": {
+      "source": "単一seedの軌跡とアンサンブルの統計検証を区別する。",
+      "en": "Distinguish a single-seed trajectory from ensemble statistical verification."
+    },
+    "c4bfb2eebad41fa26e686da04853e7c7fe810510d2b1ef0fa927be563c9ac863": {
+      "source": "2026-11-25に追加した限定範囲：移入死亡過程の固定SSAを、区間付きPoisson/binomial法則・実PCG初期状態の識別・独立レプリカの有限標本診断で検査。PRNG一般の被覆保証や任意反応網の保証ではありません。",
+      "en": "Scoped additions on 2026-11-25: fixed SSA inputs for an immigration–death process were checked using interval-based Poisson/binomial laws, identification of actual initial PCG states and finite-sample diagnostics of independent replicas. This does not guarantee general PRNG coverage or arbitrary reaction networks."
+    },
+    "42bc48cf79a82cd85a0e12849193a9838f736b12530d84ea55b60cd41c84e77b": {
+      "source": "1D周期Schnakenbergの線形発現・非線形発展・成長後パターン、反応拡散の分割比較は既存。Fisher–KPPは文献解説のみ。",
+      "en": "Existing cases include linear onset, nonlinear evolution and post-growth patterns in 1D periodic Schnakenberg, plus reaction–diffusion splitting comparisons. Fisher–KPP was literature explanation only."
+    },
+    "9b6f2b3586a5528fd5b5c6da07bae72e956242446a9829593f5a80b1b98e27a5": {
+      "source": "特殊な厳密波速と一般の最小伝播速度を区別する。",
+      "en": "Distinguish the special exact wave speed from the general minimum propagation speed."
+    },
+    "8087218cfefde13aedc7527bb352772f746fbe0c3e6f995f7490977b0d71f51c": {
+      "source": "波形・前線位置・正値性、有限領域境界の影響、空間と時間の収束を分ける。",
+      "en": "Separate waveform, front-position and positivity checks, finite-domain boundary effects, and spatial/temporal convergence."
+    },
+    "d853f6f2656108e7255f62be4cbbee4f0e49572f777ce704c5201f6ba5a78047": {
+      "source": "2026-11-25に追加した限定範囲：Fisher–KPPの特定の閉形式進行波と独立MOL参照に対する固定入力の輸送・反応計算。任意初期値の波速選択や一般的なpositivity定理には拡張しません。",
+      "en": "Scoped additions on 2026-11-25: fixed-input transport/reaction calculations against a particular closed-form Fisher–KPP traveling wave and an independent MOL reference. Do not extend the result to wave-speed selection for arbitrary initial data or general positivity theorems."
+    },
+    "2f938a94c6b7500e63596916a615c9e541e281bebd9d1d0fbf473fb7620f0b3f": {
+      "source": "出版社検索結果の書誌と既存生物台帳の特殊前線条件を確認。全文の導出は今回未精査。",
+      "en": "Publisher search-result bibliography and special-front conditions in the existing biology registry were checked. The full derivation was not examined in detail in this round."
+    },
+    "34b20ee4b86b4961ae8c3061c5fdfd62a89054476353e5cfdb6efe0425b772ee": {
+      "source": "固定対称な1D初期値の結果を一般の模様選択へ拡張しない。",
+      "en": "Do not generalize results for fixed symmetric 1D initial conditions to general pattern selection."
+    },
+    "602b239930b146d3e672daffbb513bce387a08efa949a0053df148de529e2805": {
+      "source": "空間2Dと境界・初期摂動を変え、独立参照の解像度感度を保存する。",
+      "en": "Vary 2D space, boundaries and initial perturbations, retaining the independent reference's resolution sensitivity."
+    },
+    "ad268c525f8258d06bd4d86687a0edf77b7e74d1310d48898e242ef22d50bf50": {
+      "source": "2026-11-25に追加した限定範囲：Schnakenbergの固定Neumann/Dirichlet条件とFV/Galerkin参照。旧D参照行と失敗履歴を保持し、独立参照のK/Q/許容値の資格確認を別に扱います。",
+      "en": "Scoped additions on 2026-11-25: fixed Schnakenberg Neumann/Dirichlet conditions and FV/Galerkin references. The earlier D-reference row and failure histories are retained; qualification of the independent reference's K/Q/tolerances is treated separately."
+    },
+    "f5ca691506319b54a86c7cd0efaa4e076eba9c5451b044c6b38cc26f61a34ec9": {
+      "source": "原著書誌を確認。既存の1D実行と原著反応則を混同しない。",
+      "en": "The original bibliography was checked. Do not conflate the existing 1D execution with the original reaction law."
+    },
+    "7e62c088293460b87aa2ae5a61759e88927537f0626d3e2b743b1661ee7ef6cd": {
+      "source": "まず製造解で保存量・正値性・交差流束を確認する。",
+      "en": "First use a manufactured solution to check conserved quantities, positivity and cross fluxes."
+    },
+    "5fb1c758f6034479647b638263edbb077cd3cd95e1298c96e4ff55dbe52d26e8": {
+      "source": "ピーク形成・真の発散・数値振動を区別し、連成と分割誤差を測る。",
+      "en": "Distinguish peak formation, true blow-up and numerical oscillations; measure coupling and splitting errors."
+    },
+    "b3a3ef0b1c2c020d19a93508fc931ca6ec3dd1127061c27325b16490c5173060": {
+      "source": "2026-11-25に追加した限定範囲：製造したKeller–Segel場の物理面流束・境界予算・SSP段階を独立空間参照と比較する限定例。一般の走化性blow-upや生物学的推定は未検証です。",
+      "en": "Scoped additions on 2026-11-25: a limited example comparing physical face fluxes, boundary budgets and SSP stages of a manufactured Keller–Segel field against an independent spatial reference. General chemotactic blow-up and biological parameter inference remain unverified."
+    },
+    "5e69d943db4a982394b9632601471ce7fa5700f605362341048c161ff7903366": {
+      "source": "LangevinとCSVRは、同じOBABO分割の2自由度調和／quartic系とCSVR核まで検証済み。他10手法は専用実装がない。",
+      "en": "Langevin and CSVR have been verified for two-degree-of-freedom harmonic/quartic systems using the same OBABO splitting, and down to the CSVR kernel. The other ten methods have no dedicated implementations."
+    },
+    "b729f943650d0b5f1650ce3dae449b4ebb27780041848d5390f83a8f91d62a4f": {
+      "source": "平均温度だけでなく正準分布・温度揺らぎ・非エルゴード性を調べる。",
+      "en": "Examine canonical distributions, temperature fluctuations and nonergodicity as well as mean temperature."
+    },
+    "f8d9651fe0b39c83d640f7d381c25b38dce83af2fe76210956330981b8717cf6": {
+      "source": "既存Langevin/CSVRと同じ小さな系・観測量・分割条件で比較する。",
+      "en": "Use the same small systems, observables and splitting conditions as the existing Langevin/CSVR comparisons."
+    },
+    "b2465b4700ec5ae65ab6c1683728b7931b0c10cc2d39081ebc8a21b3ba1baba1": {
+      "source": "2026-11-25に追加した限定範囲：NH/NHCの実サブフロー、物理的反転、eta所有、Berendsen局所逆写像と再スケールの違いを固定例で検査。短い決定論軌道の統計をエルゴード性証明としません。",
+      "en": "Scoped additions on 2026-11-25: fixed examples checking actual NH/NHC subflows, physical reversal, eta ownership, and the distinction between a local inverse Berendsen map and rescaling. Statistics from short deterministic trajectories are not a proof of ergodicity."
+    },
+    "27c76e5c9a1bf5a317fc474944623a23626beeae8e51b3fefa7a3aa1d768fb0e": {
+      "source": "LAMMPS公式: Nosé–Hoover nvt/npt",
+      "en": "Official LAMMPS documentation: Nosé–Hoover nvt/npt."
+    },
+    "d233fe1ccdb0d6f8d694c55be60ab47c7bb687aa19077be7b1e77fe93c3205d4": {
+      "source": "有効自由度と運動エネルギー分布を一致させる。",
+      "en": "Match effective degrees of freedom to the kinetic-energy distribution."
+    },
+    "91a84738726aa7438b0f79a2537f3e5b566b703e92aeb141157810f9b8e6d18c": {
+      "source": "刻み・結合時間・標本誤差と時間相関を別々に評価する。",
+      "en": "Evaluate time steps, coupling times, sampling errors and temporal correlations separately."
+    },
+    "4dc33718d7dfdb374958c8b7d83afc322d916e5608f8ddd0f4a9c1aaa64f4a21": {
+      "source": "2026-11-25に追加した限定範囲：線形拘束の実自由度と質量重み付き射影、Langevin過渡共分散と離散定常共分散、CSVRの符号付き統計と誤DOF負例を区別した限定例。",
+      "en": "Scoped additions on 2026-11-25: a limited example distinguishing actual degrees of freedom and mass-weighted projection for linear constraints, transient and discrete stationary Langevin covariances, signed CSVR statistics and negative examples with incorrect DOF."
+    },
+    "ed5e809015f6bff76fef61ef85e13f0b770160b2bf017b994e056cbab64efdfd": {
+      "source": "既存の短いBOMD局所比較を、長時間のエネルギー保存や連成全体の検証と扱わない。",
+      "en": "Do not treat the existing short local BOMD comparison as verification of long-time energy conservation or of the entire coupled system."
+    },
+    "730d6b251b859e5eb80b2919a58cb7104b05ebf781391c2c6146b73048a46e09": {
+      "source": "用途が具体化したときに、力誤差・SCF誤差・積分誤差と熱浴の寄与を分離する。",
+      "en": "When a concrete application is defined, separate force, SCF and integration errors from thermostat contributions."
+    },
+    "6c55f8bc2b055ae1e4d47f2cc51eb92d79855df19dc3813c48d045905e9aa781": {
+      "source": "2026-11-25に追加した限定範囲：規格化した2準位電子角と1核座標の自作BO/CP型模型、短いNVEと1核OU熱浴。M=20、架空角質量μ=.04/.01で、cp.xのemassや第一原理CPMDではありません。 残る未検証：長時間の第一原理NVE、一般の多軌道直交拘束・SCF/力誤差・断熱分離、電子/核の一般熱浴、正準平衡・エルゴード性、実物質。",
+      "en": "Scoped additions on 2026-11-25: a custom BO/CP-type model with a normalized two-level electronic angle and one nuclear coordinate, short NVE runs and one nuclear OU thermostat. M=20 and fictitious angular masses μ=.04/.01 are not cp.x emass or first-principles CPMD. Remaining unverified scope: long first-principles NVE, general multiorbital orthogonality constraints, SCF/force errors, adiabatic separation, general electronic/nuclear thermostats, canonical equilibrium, ergodicity and real materials."
+    },
+    "74142168da9c4cb567c88e2ec01cafc91499fc69c1ab099a52a40f45816f01b3": {
+      "source": "水素型原子の解析解、球対称Heの閉殻HF／交換のみLDA、半径格子・SCF・独立PySCF参照は既存。",
+      "en": "Existing results include analytic hydrogenic atoms, spherical-He closed-shell HF/exchange-only LDA, radial-grid and SCF checks, and independent PySCF references."
+    },
+    "c42f582ecc3105d4cb72fcbc1ad42c00c1c8d62d8083f9894dc04080c3b61488": {
+      "source": "水素の固有値・動径関数・単位・縮退と境界条件をまとめる。",
+      "en": "Collect hydrogen eigenvalues, radial functions, units, degeneracy and boundary conditions."
+    },
+    "ca2e431a6dc0d3d5d5ed7e29c33bb450529ce15e418332ec60146f87da3f889b": {
+      "source": "Heの有限基底HF／LDA参照を相関を含む物理的厳密値と区別する。",
+      "en": "Distinguish finite-basis He HF/LDA references from physically exact values including correlation."
+    },
+    "71d538640379b20a95564c3c093753176880c02e0ccb345a253e6a044b87effe": {
+      "source": "2026-11-25に追加した限定範囲：既存H/Heの式、u/p/nの測度、単位と保存した3行の有限基底参照を再照合するカード。新しいSCF/電子状態計算・外部参照の再生成は0回です。",
+      "en": "Scoped additions on 2026-11-25: cards rechecking existing H/He equations, the u/p/n measures, units and three saved finite-basis reference rows. There were 0 new SCF/electronic-state calculations or external-reference regenerations."
+    },
+    "5847a158f166216e5935a812ea03a58be1b0db91da69df372dbc5356e6f8c6a3": {
+      "source": "PySCF公式: Self-consistent field methods",
+      "en": "Official PySCF documentation: Self-consistent field methods."
+    },
+    "8215864fa220774dd8b2c0fb12662099a550608351fcdf8c878c6b769a6a4ae1": {
+      "source": "教材と既存コードの詳細照合後に新規登録を確定する。",
+      "en": "Confirm new registration after a detailed comparison with the teaching material and existing code."
+    },
+    "b50c16378ec6eda6a25561f68cd4307d3d442b26f36629842139ab091cc1c2c8": {
+      "source": "固有値だけでなく規格化・直交性・節・固有対残差、領域と格子誤差を確認する。",
+      "en": "Check normalization, orthogonality, nodes, eigenpair residuals, domain errors and grid errors in addition to eigenvalues."
+    },
+    "08088b0c5082ad3ab556d88a092e847317dcab97c7f69b412a48bc5917306ed8": {
+      "source": "台帳・配布Pythonの名称と問題登録を概観した候補。全教材本文の数式との重複まで精査した判定ではない。\n2026-11-25に追加した限定範囲：1D箱型井戸と有限箱HOの固定8行列から得た固有対を、native規格化・残差・閉形式参照と照合。HOの壁と格子の個別誤差保証や節数の厳密証明ではありません。",
+      "en": "A candidate identified from an overview of registry entries, distributed Python names and registered problems; this was not a detailed assessment of overlap with equations throughout all teaching material. Scoped additions on 2026-11-25: eigenpairs from eight fixed 1D box-well/finite-box-HO matrices were checked against native normalization, residuals and closed-form references. This does not separately guarantee HO wall/grid errors or rigorously prove node counts."
+    },
+    "b7c14b5cf91d92052d1925ccf1fb75ec8dc6202d9840dbb12d84dd2a634021b2": {
+      "source": "自作s型Gaussian積分によるH₂ RHFと独立PySCF比較は既存。同一有限基底の比較と、角運動量・完全基底・相関の検証は別。",
+      "en": "H₂ RHF using custom s-Gaussian integrals and independent PySCF comparisons already exists. A comparison in the same finite basis is distinct from verification of angular momentum, the complete-basis limit or correlation."
+    },
+    "59f97074bb8830015af8479cb4deb9c9885b8f21b18ce9df4d0ecc5c87e0acb7": {
+      "source": "小さな固定基底で解離に伴う対称性の破れと相関誤差を示す。",
+      "en": "Use a small fixed basis to demonstrate symmetry breaking and correlation errors during dissociation."
+    },
+    "f308529aa09eff475e838301fbed35d1271e2a5cd4d12b13efdde086361e7411": {
+      "source": "有限基底FCIを連続空間の厳密解と呼ばない。重い基底走査を前提にしない。",
+      "en": "Do not call finite-basis FCI an exact continuum-space solution. Do not require heavy basis sweeps."
+    },
+    "8202eacf7839f215469a9d310c90099f4787298d521be16ae51f2478b35ec49e": {
+      "source": "2026-11-25に追加した限定範囲：同じ明示STO-3G 2AOのH2を2固定距離でRHF/UHF/有限基底FCI比較。αβスピン混入を保存し、FCIを連続空間の厳密化学や一般解離曲線と呼びません。",
+      "en": "Scoped additions on 2026-11-25: RHF/UHF/finite-basis FCI comparisons for H2 in the same explicit STO-3G 2AO basis at two fixed separations. αβ spin contamination is retained. FCI is not presented as exact continuum-space chemistry or a general dissociation curve."
+    },
+    "af6d9c2632bf7e0ff07ae1fda04874036ca58d6fffa7f1b837685849e134fffe": {
+      "source": "用途と計算予算が決まったものを個別に選ぶ。",
+      "en": "Select individual cases once their application and computational budget are defined."
+    },
+    "277365af3fee24f7b8481ea47d78966f46dfabdd191d05aff1a15880c6163161": {
+      "source": "基底・SCFの数値誤差と、汎関数・電子相関の物理近似誤差を分離する。",
+      "en": "Separate numerical basis/SCF errors from physical approximation errors due to functionals and electron correlation."
+    },
+    "991ebc7325528cbd0dc09ab3621832d207fd8173630f69ed3046b85148a0d1eb": {
+      "source": "2026-11-25に追加した限定範囲：1つの非対称3中心H3+・2電子/3s軌道のRHF/MP2/有限基底FCI。独立な演算子組立・2電子RS2恒等式は、外部化学エンジンの独立スカラー参照と区別します。 残る未実装/未検証：一般分子DFT、CC、一般多参照法、大基底・広い分子群、化学精度・精密エネルギー、構造最適化。MP2は変分上界ではありません。",
+      "en": "Scoped additions on 2026-11-25: RHF/MP2/finite-basis FCI for one asymmetric three-center H3+ system with two electrons/three s orbitals. Independent operator assembly and the two-electron RS2 identity are distinguished from independent scalar references provided by an external chemistry engine. Remaining unimplemented/unverified scope: general molecular DFT, CC, general multireference methods, large bases, broad molecular sets, chemical accuracy/precision energies and geometry optimization. MP2 is not a variational upper bound."
+    },
+    "4e636b25a6148433460c91a715a68160586a7fbc62b6c9165135680dc9286626": {
+      "source": "固定Heの静的LDA、非対称He₂の全6座標の力、Gaussian/PW独立比較、短いBOMD局所確認まで既存。",
+      "en": "Existing results cover fixed-He static LDA, forces in all six coordinates of asymmetric He₂, independent Gaussian/plane-wave comparisons and a short local BOMD check."
+    },
+    "0d4486d3134e36d07d17539f90f8aa49c1f54d835746872ac5f0c20f620844ff": {
+      "source": "幾何・GTH版・Libxc指定・単位・電子数・コード版を参照カードに固定する。",
+      "en": "Pin geometry, GTH edition, Libxc specification, units, electron count and code version in reference cards."
+    },
+    "549be60486b9ccacb0176676c0b79b37073e2a47c4da1b0ce6c5b0e8220ca29f": {
+      "source": "解析力、エネルギー差分、独立平面波参照と各残差を対応付ける。",
+      "en": "Connect analytic forces, energy finite differences, independent plane-wave references and each residual."
+    },
+    "75f72c2d2d5a1d109850622b0758f3ce95fca6823e0c38f29aba8b27529f8073": {
+      "source": "2026-11-25に追加した限定範囲：人工2He・4電子・5bohrセル、局所GTH・LDA_X+VWN・旧コード版の保存エネルギー/6座標力を再照合する参照監査。新SCF/DFTK/PySCF計算やk点/基底/cutoff走査は0回です。",
+      "en": "Scoped additions on 2026-11-25: a reference audit rechecking saved energies and six-coordinate forces of an artificial 2He/four-electron/5bohr cell, local GTH, LDA_X+VWN and an earlier code edition. There were 0 new SCF/DFTK/PySCF calculations or k-point/basis/cutoff sweeps."
+    },
+    "768965f4bddc0ade8c5a95d60d482b81695f4da7a53ed0e0e892f77a47137f74": {
+      "source": "DFTK公式: Pseudopotentials",
+      "en": "Official DFTK documentation: Pseudopotentials."
+    },
+    "09e388f530a268a844468a7554a4dccbdbb7d857d147d82e865ac8af9563f2e1": {
+      "source": "固定Heの成功を一般材料・金属・CPMDの成功へ拡張しない。",
+      "en": "Do not extrapolate successful fixed-He calculations to general materials, metals or CPMD."
+    },
+    "1d267e62f3169862b941dda5dd24f107b46837e9768f4d4ed6f81766a9713578": {
+      "source": "現行の軽量保守方針を維持し、必要な用途が示された場合に個別計画にする。",
+      "en": "Retain the current lightweight maintenance policy; make individual plans when a necessary application is identified."
+    },
+    "0c4dd5e427eed976de6b19ef3492a8af3e43037fac768df0949e9c0bb1f2c05e": {
+      "source": "2026-11-25に追加した限定範囲：G=-1,0,1と2固定k点の自作rank-one非局所核・平均Fermi占有N=1.5・固定NのHelmholtz自由エネルギー力。整数粒子の正準多体系や実金属・元素適合ノルム保存PSPではありません。 残る未実装/未検証：実在材料・一般金属、元素適合ノルム保存擬ポテンシャル、自己無撞着Hartree/XC、基底/k点/cutoff収束、長時間第一原理MD。",
+      "en": "Scoped additions on 2026-11-25: a custom rank-one nonlocal kernel with G=-1,0,1 and two fixed k points, mean Fermi occupation N=1.5 and fixed-N Helmholtz-free-energy forces. This is not an integer-particle canonical many-body system, a real metal or an element-fitted norm-conserving PSP. Remaining unimplemented/unverified scope: real materials, general metals, element-fitted norm-conserving pseudopotentials, self-consistent Hartree/XC, basis/k-point/cutoff convergence and long first-principles MD."
+    },
+    "197fb1fb2ffed061b03ad80219f103ab1be6d39300539f83ea653c49e25f1622": {
+      "source": "SPHはカーネル再構成の実装と検査がある。GSPHの原著に沿う解説はあるが、粒子の流体時間発展は専用実装されていない。",
+      "en": "SPH has kernel-reconstruction implementations and checks. An explanation follows the original GSPH paper, but dedicated particle-fluid time evolution was not implemented at the time of the survey."
+    },
+    "ec0893e6c34acfc6f6b766249de575f3d03fe307f0aca9750d8e611c75461a05": {
+      "source": "既存Sodの厳密Riemann参照を粒子位置・体積重みと整合させる。",
+      "en": "Match the existing exact Sod Riemann reference to particle positions and volume weights."
+    },
+    "51ae1cf11745a65f73e3319c2062ef92405058a415ca10b39a4f0b40bb90bb69": {
+      "source": "粒子対の運動量/エネルギー保存、可変平滑化長と時間更新を含めて検証する。",
+      "en": "Verify particle-pair momentum/energy conservation, variable smoothing lengths and time updates together."
+    },
+    "c6c8f19d128b75522aec8a92cca3d3e67a2c261ab66c21da542fb864533bb868": {
+      "source": "2026-11-25に追加した限定範囲：Gaussian線形比体積畳み込み・対称可変h・独立対Riemann解・反対称全エネルギー交換の実GSPHをSodで検査。通常SPHへp*を入れる代用や論文のcubic/MUSCL再現ではありません。",
+      "en": "Scoped additions on 2026-11-25: actual GSPH for Sod using Gaussian linear-specific-volume convolution, symmetric variable h, independent pairwise Riemann solves and antisymmetric total-energy exchange. This is not ordinary SPH with p* substituted, or a reproduction of the paper's cubic/MUSCL method."
+    },
+    "361a0885085e14db94ba568bc9aeffbfebe38f395d56446edd2befd5d79d9dd0": {
+      "source": "出版社抄録と書誌を確認。既存アトラスには著者稿の節2–4の読書記録がある。今回新しい実装・原著数値再現はしていない。",
+      "en": "Publisher abstract and bibliography were checked. The existing Atlas has reading records for sections 2–4 of the author manuscript. No new implementation or numerical reproduction of the original paper was performed in this survey."
+    },
+    "26081ca15d80c2b9de0bedd0aab46347496be11326ac53acbc090947cfe9d7cb": {
+      "source": "カーネル補間誤差と流体更新誤差を区別する。",
+      "en": "Distinguish kernel-interpolation errors from fluid-update errors."
+    },
+    "d53a024187b6379c7e05b6b377f0e0230cb6beff929aaf696191e548affcd9f0": {
+      "source": "規則/摂動粒子配置、平滑化長、境界処理と音速/振幅減衰を小規模比較する。",
+      "en": "Make small comparisons over regular/perturbed particle layouts, smoothing lengths, boundary treatments, sound speeds and amplitude decay."
+    },
+    "c715a81d416bd24db088d76f8071fcdde43a6d5fa21e52aef6c461a92d58b760": {
+      "source": "2026-11-25に追加した限定範囲：規則/摂動粒子の一様圧力と小振幅音波をSPH/GSPHで比較。図の初期kernel誤差0.011834はA=.001より大きく、判定は基本Fourierモードの位相/振幅等の固定条件であり、点ごとの高精度を主張しません。",
+      "en": "Scoped additions on 2026-11-25: SPH/GSPH comparisons of uniform pressure and small-amplitude acoustic waves on regular/perturbed particles. The figure's initial kernel error 0.011834 exceeds A=.001. Acceptance uses fixed conditions such as phase/amplitude of the fundamental Fourier mode, not a claim of high pointwise accuracy."
+    },
+    "9049f53fed2be1603713c449d7a31ee6658eae3c61061826f264f56eb320e62d": {
+      "source": "確認した対象・出典/入力/旧配布版SHAに基づく限定したメタデータ修正。既存Bratu・調和振動子・stiff-cosine・水素型原子の4参照カードを、実固定パラメータ・標本化・旧配布版/入力SHA・図・実行へ結びました。新規数値実行ではありません。",
+      "en": "Scoped metadata corrections based on checked targets, sources/inputs and earlier-release SHAs. Four existing reference cards for Bratu, the harmonic oscillator, stiff-cosine and hydrogenic atoms were linked to actual fixed parameters, sampling, earlier releases/input SHAs, figures and execution. No new numerical calculations were performed."
+    },
+    "ff805a7dd5319114984388d041edb727a6627c04f97f1a800d792c2e97367417": {
+      "source": "確認した対象・出典/入力/旧配布版SHAに基づく限定したメタデータ修正。旧18カードに引用役割と実際の閲読範囲を付記し、旧97カードの引用を保持しました。全原著や原厳密解出典を通読・確定したとは扱いません。",
+      "en": "Scoped metadata corrections based on checked targets, sources/inputs and earlier-release SHAs. Citation roles and the material actually inspected were added to the earlier 18 cards, while citations in the earlier 97 cards were retained. This does not claim that every original paper or original exact-solution source was read in full or definitively established."
+    },
+    "c2bac8877796aa1a4260be25941c5ee22e00a36ed90261f75aea875e5c873a5c": {
+      "source": "確認した対象・出典/入力/旧配布版SHAに基づく限定したメタデータ修正。今回の19ケースを加える前の119カードのうち31を精密な参照種別へ分類し、88は明示的な未分類として残しました。連続厳密解・離散厳密参照・独立数値参照・自己収束を同一視しません。",
+      "en": "Scoped metadata corrections based on checked targets, sources/inputs and earlier-release SHAs. Of the 119 cards preceding the 19 cases added in this round, 31 were assigned precise reference types and 88 remained explicitly unclassified. Continuous exact solutions, discrete exact references, independent numerical references and self-convergence are not treated as equivalent."
+    },
+    "70f9661593d85b175f8e1c8dc868e5a2a27b0326fb08f37d3721e6403f7225c5": {
+      "source": "確認した対象・出典/入力/旧配布版SHAに基づく限定したメタデータ修正。旧63群138ケースのSHA付き契約台帳を作り、保存判定7819件と元のstudy-goal成否を保持しました。52群はacceptance/pre-run資料あり、11群はembedded-only。acceptance.jsonなし13群のうちlevel-set/sem-frにはpre-run資料があります。後付けの事前凍結や新しい収束検証を作りません。",
+      "en": "Scoped metadata corrections based on checked targets, sources/inputs and earlier-release SHAs. A SHA-bound contract registry was created for the earlier 63 groups and 138 cases, retaining 7819 saved decisions and the original study-goal outcomes. There are acceptance/pre-run materials for 52 groups and embedded-only evidence for 11. Of the 13 groups without acceptance.json, level-set/sem-fr have pre-run materials. No retrospective preregistration or new convergence verification is fabricated."
+    },
+    "d5c7567d713f8fafe5866850639cbb75fb58991f1cbe2024caa381028b64d95a": {
+      "source": "確認した対象・出典/入力/旧配布版SHAに基づく限定したメタデータ修正。Greengard–Rokhlin(1987)の現行noteだけを限定した2D log M2L/FMMと3D inverse-r実装の現状に合わせ、原著・旧配布版・その他書誌を保持しました。",
+      "en": "Scoped metadata corrections based on checked targets, sources/inputs and earlier-release SHAs. Only the current note for Greengard–Rokhlin (1987) was aligned with the scoped 2D log M2L/FMM and 3D inverse-r implementations. The original paper, earlier releases and other bibliographic records were retained."
+    },
+    "02a5003e46ed7132d3fc134cff22e220f28d7098f735823959ee1d80cfcc3ec5": {
+      "source": "保存済み参照の再照合であり、新SCF/電子状態計算は0回。既存H/Heの式、u/p/nの測度、単位と保存した3行の有限基底参照を再照合するカード。新しいSCF/電子状態計算・外部参照の再生成は0回です。",
+      "en": "Rechecks of saved references, with 0 new SCF/electronic-state calculations. Cards rechecking existing H/He equations, the u/p/n measures, units and three saved finite-basis reference rows. There were 0 new SCF/electronic-state calculations or external-reference regenerations."
+    },
+    "7c0e0390105a1b8c7fc8147994b9522e89cecc9558417f97bb886701d2c2349e": {
+      "source": "保存済み参照の再照合であり、新SCF/電子状態計算は0回。人工2He・4電子・5bohrセル、局所GTH・LDA_X+VWN・旧コード版の保存エネルギー/6座標力を再照合する参照監査。新SCF/DFTK/PySCF計算やk点/基底/cutoff走査は0回です。",
+      "en": "Rechecks of saved references, with 0 new SCF/electronic-state calculations. A reference audit rechecking saved energies and six-coordinate forces of an artificial 2He/four-electron/5bohr cell, local GTH, LDA_X+VWN and an earlier code edition. There were 0 new SCF/DFTK/PySCF calculations or k-point/basis/cutoff sweeps."
+    }
+  }
+}

@@ -78,7 +78,7 @@ with tempfile.TemporaryDirectory(prefix='atlas-backlog-test-') as raw:
  implementation.update(state='in-progress',completion=None,sequence=1);curation.update(state='planned',completion=None,sequence=2)
  data['items']=[implementation,curation];data['fields']=[row for row in data['fields'] if row['id'] in {implementation['field_id'],curation['field_id']}]
  data['source'].update(proposal_count=1,shared_count=1);data['workflow'].update(max_active=1,active_item=implementation['id']);data['workflow'].pop('active_items',None)
- for asset in ['styles/atlas-benchmark-backlog.css','numerical-methods-atlas/benchmark-backlog.mjs']:
+ for asset in ['styles/atlas-benchmark-backlog.css','numerical-methods-atlas/benchmark-backlog.mjs','catalog/translations/atlas-benchmark-survey.en.json']:
   destination=fixture/asset;destination.parent.mkdir(parents=True,exist_ok=True);shutil.copyfile(root/asset,destination)
  def save():put(module.SOURCE,data)
  def rejected():
@@ -125,6 +125,7 @@ with tempfile.TemporaryDirectory(prefix='atlas-backlog-stage-test-') as raw:
  fixture=Path(raw)
  def put(path,value):
   p=fixture/path;p.parent.mkdir(parents=True,exist_ok=True);p.write_text(json.dumps(value,ensure_ascii=False) if isinstance(value,(dict,list)) else value);return p
+ put(module.TRANSLATION_SOURCE,json.loads((root/module.TRANSLATION_SOURCE).read_text()))
  data=deepcopy(original);data['workflow'].update(max_active=1,active_item=None);data['workflow'].pop('active_items',None);item=deepcopy(next(row for row in data['items'] if row['kind']=='implementation'));tasks=deepcopy(item['tasks'])
  data['items']=[item];data['fields']=[row for row in data['fields'] if row['id']==item['field_id']];data['source'].update(proposal_count=1,shared_count=0)
  item.update(state='in-progress',scope_note='',sequence=1)
@@ -276,4 +277,50 @@ for mutation in ['missing-states','unknown-state','missing-rule','empty-ja','non
 print('four states and bilingual completion criteria retained; five invalid controls rejected')
 `;
  assert.match(execFileSync(process.env.ATLAS_INDEX_PYTHON||'python3',['-B','-c',program,fileURLToPath(root)],{encoding:'utf8',timeout:10000}),/five invalid controls rejected/);
+});
+
+test('all survey translations retain original records, paths and evidence and reject a missing exact-source translation',()=>{
+ const python=process.env.ATLAS_INDEX_PYTHON||'python3';
+ const code=String.raw`
+from pathlib import Path
+from copy import deepcopy
+import hashlib,importlib.util,json,re,sys,tempfile
+root=Path(sys.argv[1]).resolve()
+spec=importlib.util.spec_from_file_location('backlog_translation',root/'scripts/build-atlas-benchmark-backlog.py');m=importlib.util.module_from_spec(spec);spec.loader.exec_module(m)
+source=json.loads((root/m.SOURCE).read_text());before=deepcopy(source)
+m.english_surveys(source,root)
+assert len(source['items'])==103
+for raw,item in zip(before['items'],source['items']):
+ assert {k:v for k,v in item.items()if k!='survey_english'}==raw
+ en=item['survey_english']
+ assert len(en['tasks'])==len(raw['tasks'])
+ assert len(en.get('baseline_evidence',[]))==len(raw.get('baseline_evidence',[]))
+ assert len(en.get('sources',[]))==len(raw.get('sources',[]))
+ assert not re.search(r'[\u3040-\u30ff\u3400-\u9fff]',json.dumps(en,ensure_ascii=False))
+ for a,b in zip(raw.get('sources',[]),en.get('sources',[])):assert a['url']==b['url']
+ for a,b in zip(raw.get('baseline_evidence',[]),en.get('baseline_evidence',[])):assert a['path']==b['path']
+ html=m.item_html(item,source,'en')
+ assert 'data-backlog-translation="en"' in html and 'data-backlog-original' in html
+ assert m.text(raw['current']) in html and m.text(en['current']) in html
+ for task in raw['tasks']:assert m.text(task) in html
+ for task in en['tasks']:assert m.text(task) in html
+ assert '<div class="backlog-item-body" lang="ja">'in html
+ assert m.STATES[item['state']]['en']in html
+assert len(m.english_markdown(source))>40000
+assert not re.search(r'[\u3040-\u30ff\u3400-\u9fff]',m.english_markdown(source))
+with tempfile.TemporaryDirectory(prefix='survey-translation-test-')as name:
+ target=Path(name);path=target/m.TRANSLATION_SOURCE;path.parent.mkdir(parents=True)
+ translations=json.loads((root/m.TRANSLATION_SOURCE).read_text())
+ original=before['items'][0]['current'];ident=hashlib.sha256(original.encode()).hexdigest();del translations['entries'][ident];path.write_text(json.dumps(translations))
+ try:m.english_surveys(deepcopy(before),target)
+ except ValueError as error:assert 'Missing English survey translation'in str(error)
+ else:raise AssertionError('Missing translation silently fell back to Japanese')
+ translations=json.loads((root/m.TRANSLATION_SOURCE).read_text());translations['entries'][ident]['source']='altered original';path.write_text(json.dumps(translations))
+ try:m.english_surveys(deepcopy(before),target)
+ except ValueError as error:assert 'Invalid exact-source'in str(error)
+ else:raise AssertionError('An altered source binding was accepted')
+print('All 103 survey translations preserve originals, links, task counts and states; stale or missing bindings rejected.')
+`;
+ const output=execFileSync(python,['-B','-c',code,fileURLToPath(root)],{encoding:'utf8',maxBuffer:1024*1024});
+ assert.match(output,/All 103 survey translations preserve originals/);
 });

@@ -41,3 +41,27 @@ test('dynamic Atlas pages keep English headings and controls, with Japanese term
   }
  }
 });
+
+test('English survey notes can be read and searched alongside the preserved Japanese original',async({page},info)=>{
+ const language=info.project.metadata.language;
+ await page.goto('/numerical-methods-atlas/backlog/?lang='+language+'#compressible-fluid-1-'+language);
+ const item=page.locator('[data-backlog-root="'+language+'"] [data-backlog-id="compressible-fluid-1"]');
+ await expect(item.locator('details.backlog-item')).toHaveAttribute('open','');
+ if(language==='en'){
+  const translated=item.locator('[data-backlog-translation="en"]');await expect(translated).toBeVisible();
+  await expect(translated).toContainText('zero-initial-pressure');await expect(translated).toContainText('gamma=5/3');
+  expect(await translated.innerText()).not.toMatch(/[ぁ-んァ-ヶ一-龯]/);
+  const original=item.locator('[data-backlog-original]');
+  await expect(original.locator('.backlog-item-body')).toBeHidden();
+  await original.locator(':scope > summary').click();await expect(original.locator('.backlog-item-body')).toBeVisible();
+  await expect(original).toContainText('初期圧力ゼロ');await expect(original).toContainText('gamma=5/3');
+  await item.locator('.backlog-baseline').first().locator(':scope > summary').click();await expect(translated).toContainText('No Noh ID');
+  const markdown=await page.request.get('/numerical-methods-atlas/backlog/index.en.md');expect(markdown.ok()).toBe(true);const markdownText=await markdown.text();expect(markdownText).toContain('Sources and review scope');expect(markdownText).not.toMatch(/[ぁ-んァ-ヶ一-龯]/);
+  const notes=await page.locator('[data-backlog-root="en"] .backlog-completion-note').allTextContents();expect(notes).toHaveLength(39);for(const note of notes)expect(note).not.toMatch(/[ぁ-んァ-ヶ一-龯]/);
+ }else{
+  await expect(item.locator('.backlog-item-body')).toContainText('初期圧力ゼロ');await expect(item.locator('[data-backlog-translation]')).toHaveCount(0);
+ }
+ await page.locator('[data-backlog-root="'+language+'"] [data-backlog-query]').fill('wall heating');
+ await expect(item).toBeVisible();
+ expect(await page.evaluate(()=>document.documentElement.scrollWidth>innerWidth)).toBe(false);
+});
