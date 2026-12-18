@@ -63,7 +63,7 @@ SITE_TOOLS = frozenset("scripts/" + name for name in (
     "fixtures/atlas-flux-fourier-projection.mjs",
     "atlas-batch18-27.test.mjs",
     "atlas_science_scope.py", "atlas_depth_scope.py", "atlas_presentation_scope.py",
-    "plan-atlas-depth-ci.py", "test_atlas_science_scope.py",
+    "plan-atlas-depth-ci.py", "wait-atlas-pages.py", "test_atlas_science_scope.py",
     "test_atlas_depth_scope.py", "test_atlas_presentation_scope.py",
     "atlas-depth-scope.test.mjs", "compact_search.py", "compact-search-locality.test.mjs",
     "summarize-search-performance.mjs", "search-performance.test.mjs",

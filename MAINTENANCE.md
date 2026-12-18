@@ -10,6 +10,10 @@ Public site checksの `atlas` scopeはアトラス・必要な検索資産だけ
 
 旧partition/paged検索の回帰検査は、旧方式の不変資産に対応する凍結corpusを使う。現行genre/native索引とその新規資源は別の現行テストで検証する。旧資産を新corpusで書き換えない。
 
+## Linux追試とPages公開の順序（2026-12-18）
+
+Atlas公開ZIP追試は、同SHAのPublic site checks合格と変更範囲判定の後、必要な計算に限って `wait-atlas-pages.py` が同じコミットのPages build・deploy成功をAPIで確認してから始める。公開処理を固定240秒の配信反映待ちへ押し込まない。Pages未作成・実行中は最大20分待ち、失敗・別SHA・不完全な応答を成功扱いにしない。手動・週次実行も同じ公開確認を通す。科学job本体、ハッシュ確認、依存、固定入力・公差・実行時間枠は保持する。Pagesのrun/attemptとbuild・deployの記録をscope artifactへ保存する。
+
 ## 原調査記録の日英対照（2026-12-18）
 
 拡充候補の原文は `catalog/atlas-benchmark-backlog.json`、英訳は `catalog/translations/atlas-benchmark-survey.en.json`。英訳は原文文字列のSHA256に結び、`build-atlas-benchmark-backlog.py` が欠落・原文不一致を拒否する。原文・状態・受入条件を英訳で上書きしない。英語画面は訳文と開閉できる日本語原文を示し、`index.json` の `survey_english` と `index.en.md` にも出力する。日本語 `index.md` は保持する。修正をまとめて本文生成し、影響するアトラス索引を更新する。

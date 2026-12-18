@@ -66,9 +66,10 @@ ATLAS_TOOLS = frozenset('scripts/'+name for name in (
     'test_atlas_xcards.py','test_site_ci_reuse.py','site_ci_reuse.py',
     'general-query-assertions.mjs','method-query-assertions.mjs','partitioned-search.test.mjs',
     'fixtures/legacy-query-source.mjs','fixtures/legacy-atlas-query-2026-12-18.json.gz',
-    'xcard-browser.spec.mjs','check-atlas-index-receipt.py'))
+    'xcard-browser.spec.mjs','check-atlas-index-receipt.py',
+    'wait-atlas-pages.py','test_atlas_depth_scope.py'))
 ATLAS_COORDINATION = frozenset((
-    '.github/workflows/site-checks.yml','scripts/site_validation_scope.py','scripts/plan-site-validation.py',
+    '.github/workflows/site-checks.yml','.github/workflows/atlas-depth-linux.yml','scripts/site_validation_scope.py','scripts/plan-site-validation.py',
     'scripts/test_site_validation_scope.py','scripts/run-site-logic.mjs',
     'scripts/atlas_science_scope.py','scripts/test_atlas_science_scope.py'))
 ATLAS_OUTPUTS = frozenset((

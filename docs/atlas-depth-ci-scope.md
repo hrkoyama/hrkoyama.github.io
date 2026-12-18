@@ -2,6 +2,7 @@
 
 `Atlas lightweight public Linux verification` は、公開文書の検査と科学計算の追試を分離します。
 mainの `Public site checks` が成功してから変更範囲を判定し、必要な場合だけ科学jobを起動します。
+科学jobが必要な場合は、同じSHAのGitHub Pagesのbuild・deployが実際に成功するまで判定job内で待ち、公開完了後に科学jobを起動します。Pages待ちはAPIで最大20分、判定job全体は25分。Pages失敗・別SHA・fork・不完全なAPI応答では計算を始めません。判定レシートと `atlas-depth-pages-ready.json` を同じ小さなartifactに残します。文書だけで科学jobが不要ならPages待機もしません。公開検証器・registryのSHA一致を確かめる既存240秒の配信ガードと、科学jobの45分・各群240秒の制限は維持します。
 
 <a id="自動実行の基準"></a>
 

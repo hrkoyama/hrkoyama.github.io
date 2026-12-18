@@ -1237,5 +1237,130 @@ class ClientBudgetTests(unittest.TestCase):
                 with self.assertRaises(ScopeError): client.blob('catalog/atlas-home.json', BASE)
 
 
+class PagesDeploymentGateTests(unittest.TestCase):
+    def setUp(self):
+        import runpy
+        self.gate = runpy.run_path(str(Path(__file__).with_name('wait-atlas-pages.py')))
+        self.time = 0
+        self.run = dict(id=80, run_attempt=2, name=self.gate['PAGES_NAME'],
+                        path=self.gate['PAGES_PATH'], event='dynamic',
+                        repository={'full_name': REPO}, head_repository={'full_name': REPO},
+                        head_branch='main', head_sha=TARGET, status='completed', conclusion='success')
+        self.rows = [self.run]
+        self.jobs = [dict(id=i, name=name, run_id=80, head_sha=TARGET,
+                         status='completed', conclusion='success')
+                     for i, name in enumerate(['build', 'deploy'], 1)]
+        self.fresh = self.run
+        self.delay = 0
+        class API:
+            pass
+        self.client = API()
+        self.client.get = self.get
+
+    def get(self, endpoint):
+        if endpoint.startswith('/actions/runs?'):
+            self.assertIn('head_sha='+TARGET+'&event=dynamic&per_page=100', endpoint)
+            rows=copy.deepcopy(self.rows)
+            if self.time < self.delay:
+                rows[0].update(status='in_progress', conclusion=None)
+            return dict(total_count=len(rows), workflow_runs=rows)
+        if endpoint == '/actions/runs/80':
+            return copy.deepcopy(self.fresh)
+        self.assertEqual(endpoint, '/actions/runs/80/attempts/2/jobs?per_page=100')
+        return dict(total_count=len(self.jobs), jobs=copy.deepcopy(self.jobs))
+
+    def sleep(self, seconds):
+        self.time += seconds
+
+    def test_deployment_taking_more_than_four_minutes_blocks_then_releases_same_sha(self):
+        self.delay = 360
+        report = {'ready': False, 'numerical_execution': False}
+        saved = []
+        result = self.gate['wait_for_pages'](self.client, TARGET, report,
+                  lambda value:saved.append(copy.deepcopy(value)),
+                  clock=lambda:self.time, sleep=self.sleep)
+        self.assertTrue(result['ready'])
+        self.assertEqual(self.time, 360)
+        self.assertTrue(all(not value['ready'] for value in saved[:-1]))
+        self.assertTrue(all(not value['numerical_execution'] for value in saved))
+        self.assertEqual(result['run_id'], 80)
+        self.assertEqual([job['name'] for job in result['jobs']], ['build','deploy'])
+
+    def test_wrong_commit_repository_branch_workflow_or_event_never_releases(self):
+        for key,value in [('head_sha',BASE),('head_branch','codex/test'),
+                          ('head_repository',{'full_name':'someone/fork'}),
+                          ('repository',{'full_name':'someone/fork'}),
+                          ('event','push'),('name','Fake Pages'),('path','.github/workflows/fake.yml')]:
+            with self.subTest(key=key):
+                original=copy.deepcopy(self.run);self.run[key]=value
+                with self.assertRaises(ScopeError):self.gate['pages_state'](self.client,TARGET)
+                self.run.clear();self.run.update(original)
+
+    def test_failed_or_newer_failed_deploy_does_not_reuse_older_success(self):
+        for conclusion in ['failure','cancelled','timed_out','skipped']:
+            with self.subTest(conclusion=conclusion):
+                self.run['conclusion']=conclusion
+                with self.assertRaises(ScopeError):self.gate['pages_state'](self.client,TARGET)
+        self.run['conclusion']='success'
+        newer=copy.deepcopy(self.run);newer.update(id=81,conclusion='failure')
+        self.rows.append(newer)
+        with self.assertRaises(ScopeError):self.gate['pages_state'](self.client,TARGET)
+
+    def test_missing_duplicate_skipped_or_wrong_sha_deploy_job_is_rejected(self):
+        original=copy.deepcopy(self.jobs)
+        for damage in ['missing','duplicate','skipped','sha','run','status']:
+            with self.subTest(damage=damage):
+                self.jobs=copy.deepcopy(original)
+                if damage=='missing':self.jobs.pop()
+                elif damage=='duplicate':self.jobs.append(copy.deepcopy(self.jobs[-1]))
+                elif damage=='skipped':self.jobs[-1]['conclusion']='skipped'
+                elif damage=='sha':self.jobs[-1]['head_sha']=BASE
+                elif damage=='run':self.jobs[-1]['run_id']=81
+                else:self.jobs[-1]['status']='in_progress'
+                with self.assertRaises(ScopeError):self.gate['pages_state'](self.client,TARGET)
+
+    def test_new_attempt_or_incomplete_api_response_cannot_release(self):
+        self.fresh=copy.deepcopy(self.run);self.fresh['run_attempt']=3
+        with self.assertRaises(ScopeError):self.gate['pages_state'](self.client,TARGET)
+        self.client.get=lambda endpoint:dict(total_count=100,workflow_runs=[])
+        with self.assertRaises(ScopeError):self.gate['pages_state'](self.client,TARGET)
+
+    def test_missing_pages_run_wait_is_bounded_without_numerical_execution(self):
+        self.rows=[];report={'ready':False,'numerical_execution':False}
+        with self.assertRaisesRegex(ScopeError,'pages-deployment-wait-expired'):
+            self.gate['wait_for_pages'](self.client,TARGET,report,lambda value:None,
+                    seconds=60,clock=lambda:self.time,sleep=self.sleep)
+        self.assertEqual(self.time,60)
+        self.assertFalse(report['ready'])
+        self.assertFalse(report['numerical_execution'])
+
+    def test_cli_failure_writes_a_nonready_receipt_and_returns_nonzero(self):
+        self.run['conclusion']='failure'
+        with tempfile.TemporaryDirectory() as directory:
+            output=Path(directory)/'pages.json'
+            argv=['wait-atlas-pages.py','--target-sha',TARGET,'--output',str(output)]
+            with mock.patch.dict(os.environ,{'GITHUB_REPOSITORY':REPO,'GITHUB_REF':'refs/heads/main'}), \
+                 mock.patch.object(sys,'argv',argv), \
+                 mock.patch.dict(self.gate['main'].__globals__,{'Client':lambda token:self.client}), \
+                 redirect_stdout(io.StringIO()):
+                code=self.gate['main']()
+            result=json.loads(output.read_text())
+            self.assertEqual(code,1)
+            self.assertFalse(result['ready'])
+            self.assertFalse(result['numerical_execution'])
+            self.assertEqual(result['reason'],'pages-deployment-unsuccessful')
+
+    def test_workflow_orders_public_science_after_pages_gate_and_keeps_short_hash_guard(self):
+        text=(Path(__file__).resolve().parents[1]/'.github/workflows/atlas-depth-linux.yml').read_text()
+        gate,science=text.split('\n  public-supplements:',1)
+        self.assertIn('if: steps.plan.outputs.run_full == \'true\'',gate)
+        self.assertIn('scripts/wait-atlas-pages.py',gate)
+        self.assertIn('--target-sha "'+'${{ steps.plan.outputs.target_sha }}'+'"',gate)
+        self.assertIn('atlas-depth-pages-ready.json',gate)
+        self.assertIn('needs: classify-changes',science)
+        self.assertIn('deadline = time.monotonic() + 240',science)
+        self.assertNotIn('scripts/wait-atlas-pages.py',science)
+
+
 if __name__ == '__main__':
     unittest.main()
