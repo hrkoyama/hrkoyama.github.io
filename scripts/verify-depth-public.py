@@ -123,25 +123,45 @@ class NoRedirect(urllib.request.HTTPRedirectHandler):
         raise ValueError('Public downloads must not redirect')
 
 
+def transient_download_error(error):
+    if isinstance(error, urllib.error.HTTPError):
+        return error.code in {408, 429, 500, 502, 503, 504}
+    if isinstance(error, urllib.error.URLError):
+        return isinstance(error.reason, (TimeoutError, ConnectionError))
+    return isinstance(error, (TimeoutError, ConnectionError))
+
+
 def download(url, expected_sha256, acquisitions, kind):
     validate_url(url)
     require(re.fullmatch(SHA_PATTERN, expected_sha256 or '') is not None, 'Invalid expected SHA-256')
-    record = {'kind': kind, 'url': url, 'expected_sha256': expected_sha256, 'passed': False}
+    record = {'kind': kind, 'url': url, 'expected_sha256': expected_sha256,
+              'passed': False, 'attempts': []}
     acquisitions.append(record)
-    try:
-        opener = urllib.request.build_opener(NoRedirect())
-        request = urllib.request.Request(url, headers={'User-Agent': 'Atlas-lightweight-public-verifier/1.0'})
-        with opener.open(request, timeout=60) as response:
-            require(getattr(response, 'status', 200) == 200, 'Public download did not return HTTP 200')
-            data = response.read(MAX_DOWNLOAD_BYTES + 1)
-        require(len(data) <= MAX_DOWNLOAD_BYTES, 'Public download exceeds size limit')
-        record.update(bytes=len(data), sha256=digest(data))
-        require(record['sha256'] == expected_sha256, 'Public SHA-256 mismatch: ' + kind)
-        record['passed'] = True
-        return data
-    except Exception as error:
-        record['error'] = {'type': type(error).__name__, 'message': str(error)}
-        raise
+    opener = urllib.request.build_opener(NoRedirect())
+    for number in range(1, 4):
+        attempt = {'number': number, 'passed': False}
+        record['attempts'].append(attempt)
+        try:
+            request = urllib.request.Request(url, headers={'User-Agent': 'Atlas-lightweight-public-verifier/1.0'})
+            with opener.open(request, timeout=60) as response:
+                require(getattr(response, 'status', 200) == 200, 'Public download did not return HTTP 200')
+                data = response.read(MAX_DOWNLOAD_BYTES + 1)
+            require(len(data) <= MAX_DOWNLOAD_BYTES, 'Public download exceeds size limit')
+            attempt.update(bytes=len(data), sha256=digest(data))
+            record.update(bytes=attempt['bytes'], sha256=attempt['sha256'])
+            require(record['sha256'] == expected_sha256, 'Public SHA-256 mismatch: ' + kind)
+            attempt['passed'] = record['passed'] = True
+            return data
+        except Exception as error:
+            detail = {'type': type(error).__name__, 'message': str(error)}
+            retry = transient_download_error(error) and number < 3
+            attempt.update(error=detail, retrying=retry)
+            if not retry:
+                record['error'] = detail
+                raise
+            # A bounded retry of the same URL and exact expected bytes only.
+            # Redirect, size, integrity and scientific failures never retry.
+            time.sleep(number)
 
 
 def validate_registry(registry):
