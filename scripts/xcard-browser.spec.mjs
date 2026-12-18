@@ -36,7 +36,7 @@ test('Atlas existing search and agent entry remain connected to the xCard demo',
  expect(requests.some(p=>/\/search\/(?:atlas-)?(?:query|route|paged)-index[.]json/.test(p))).toBe(false);
  await page.goto('/numerical-methods-atlas/agent/?lang='+language);
  await page.locator('a[href*="/xcard/"]:visible').click();
- const catalog=page.getByRole('link',{name:'全件xCardカタログを開く →'});
+ const catalog=page.getByRole('link',{name:language==='en'?'Open the complete xCard catalog →':'全件xCardカタログを開く →'});
  await expect(catalog).toBeVisible();await catalog.click();
  await expect(page).toHaveURL(/\/xcard\/catalog\/(?:[?#]|$)/);await expect(page.locator('#status')).toContainText('/ '+index.count+(language==='en'?' cards':'件'));
 });
@@ -66,5 +66,35 @@ test('catalog content follows the language and switching preserves the selected 
  await expect(page.getByRole('heading',{level:1})).toHaveText(headings[other],{useInnerText:true});
  await expect(page.locator('#detail h2')).toHaveText(names[other]);
  await expect(page.locator('#detail a[download]')).toHaveAttribute('href',download);
+ expect(await page.evaluate(()=>document.documentElement.scrollWidth>innerWidth)).toBe(false);
+});
+
+test('single-card demo localizes its content, tabs and save notices without changing the card',async({page},info)=>{
+ const language=info.project.metadata.language,other=language==='en'?'ja':'en';
+ const expected=JSON.parse(readFileSync(new URL('../numerical-methods-atlas/xcard/cards/genesis_datacard_nan_atlas_agent_resource_catalog.json',import.meta.url)));
+ const title={ja:'数値計算アトラスのxCardデモ | NaN',en:'Numerical Methods Atlas xCard Demo | NaN'};
+ const headings={ja:/数値計算アトラスを、\s*機械にも読める資源へ。/,en:/The Numerical Methods Atlas,\s*machine-readable\./};
+ await page.goto('/numerical-methods-atlas/xcard/?lang='+language);
+ await expect(page.locator('html')).toHaveAttribute('lang',language);
+ await expect(page).toHaveTitle(title[language]);
+ await expect(page.getByRole('heading',{level:1})).toHaveText(headings[language],{useInnerText:true});
+ await expect(page.getByRole('heading',{level:3,name:language==='en'?'Validation scope':'何を検証したか',exact:true})).toBeVisible();
+ await expect(page.locator('.site-content-note')).toHaveCount(0);
+ await expect(page.getByRole('tablist',{name:language==='en'?'Card display format':'カードの表示形式',exact:true})).toBeVisible();
+ await expect(page.locator('#tab-key')).toHaveText(language==='en'?'Key fields':'主要フィールド',{useInnerText:true});
+ await page.locator('#tab-json').click();await expect(page.locator('#tab-json')).toHaveAttribute('aria-selected','true');
+ expect(JSON.parse(await page.locator('#code').textContent())).toEqual(expected);
+ for(const [id,extension]of [['yaml','yaml'],['md','md']]){
+  await page.locator('#tab-'+id).click();
+  expect(await page.locator('#code').textContent()).toBe(readFileSync(new URL('../numerical-methods-atlas/xcard/cards/genesis_datacard_nan_atlas_agent_resource_catalog.'+extension,import.meta.url),'utf8'));
+ }
+ await expect(page.locator('#copy-code')).toHaveText(language==='en'?'Copy':'コピー',{useInnerText:true});
+ const pending=page.waitForEvent('download',{timeout:10000});await page.locator('#download-json').click();const download=await pending;
+ expect(JSON.parse(readFileSync(await download.path(),'utf8'))).toEqual(expected);
+ await expect(page.locator('#toast')).toHaveText(language==='en'?'JSON saved':'JSONを保存しました');
+ await page.getByRole('link',{name:other==='en'?'English':'日本語',exact:true}).click();
+ await expect(page).toHaveURL(new RegExp('/xcard/[?]lang='+other+'$'));
+ await expect(page.locator('html')).toHaveAttribute('lang',other);
+ await expect(page.getByRole('heading',{level:1})).toHaveText(headings[other],{useInnerText:true});
  expect(await page.evaluate(()=>document.documentElement.scrollWidth>innerWidth)).toBe(false);
 });
