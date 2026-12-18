@@ -48,6 +48,10 @@ class PublishedText(HTMLParser):
                                    'execution-resource-navigation', 'method-route-navigation', 'problem-routes'}) or
                    'hidden' in attrs or attrs.get('aria-hidden') == 'true' or
                    attrs.get('data-site-language', self.language) != self.language)
+        localized_label = attrs.get('data-ui-' + self.language)
+        if inside and not blocked and localized_label is not None:
+            self.handle_data(localized_label)
+            blocked = True  # The authored bilingual fallback is not this locale.
         if tag not in self.voids:
             self.stack.append((tag, inside, blocked))
         if inside and not blocked:

@@ -80,245 +80,245 @@
       "id": "compressible-fluid",
       "title": {
         "ja": "圧縮性流体・強衝撃波",
-        "en": "圧縮性流体・強衝撃波"
+        "en": "Compressible flow and strong shocks"
       }
     },
     {
       "id": "advection-reconstruction",
       "title": {
         "ja": "移流・再構築・正値性",
-        "en": "移流・再構築・正値性"
+        "en": "Advection, reconstruction and positivity"
       }
     },
     {
       "id": "shallow-water",
       "title": {
         "ja": "浅水・地形・wet/dry",
-        "en": "浅水・地形・wet/dry"
+        "en": "Shallow water, topography and wetting/drying"
       }
     },
     {
       "id": "incompressible",
       "title": {
         "ja": "非圧縮流・壁境界",
-        "en": "非圧縮流・壁境界"
+        "en": "Incompressible flow and wall boundaries"
       }
     },
     {
       "id": "mhd",
       "title": {
         "ja": "非相対論的MHD・CT/GLM/HLLD",
-        "en": "非相対論的MHD・CT/GLM/HLLD"
+        "en": "Nonrelativistic MHD: CT, GLM and HLLD"
       }
     },
     {
       "id": "mesh-coordinate",
       "title": {
         "ja": "格子・座標・非構造FEM",
-        "en": "格子・座標・非構造FEM"
+        "en": "Meshes, coordinates and unstructured FEM"
       }
     },
     {
       "id": "ale-geophysical",
       "title": {
         "ja": "ALE・地球流体・球面格子",
-        "en": "ALE・地球流体・球面格子"
+        "en": "ALE, geophysical flow and spherical meshes"
       }
     },
     {
       "id": "relativistic-fluid",
       "title": {
         "ja": "相対論的流体・SRMHD",
-        "en": "相対論的流体・SRMHD"
+        "en": "Relativistic hydrodynamics and SRMHD"
       }
     },
     {
       "id": "elliptic-poisson",
       "title": {
         "ja": "楕円型・Poisson",
-        "en": "楕円型・Poisson"
+        "en": "Elliptic equations and Poisson problems"
       }
     },
     {
       "id": "gravity-electrostatics-multipole",
       "title": {
         "ja": "重力・周期静電場・多重極",
-        "en": "重力・周期静電場・多重極"
+        "en": "Gravity, periodic electrostatics and multipoles"
       }
     },
     {
       "id": "pic",
       "title": {
         "ja": "PIC・プラズマ",
-        "en": "PIC・プラズマ"
+        "en": "PIC and plasma"
       }
     },
     {
       "id": "dsmc",
       "title": {
         "ja": "DSMC・希薄気体",
-        "en": "DSMC・希薄気体"
+        "en": "DSMC and rarefied gases"
       }
     },
     {
       "id": "lbm",
       "title": {
         "ja": "LBM・格子Boltzmann",
-        "en": "LBM・格子Boltzmann"
+        "en": "LBM and lattice Boltzmann methods"
       }
     },
     {
       "id": "radiation",
       "title": {
         "ja": "輻射輸送",
-        "en": "輻射輸送"
+        "en": "Radiative transfer"
       }
     },
     {
       "id": "stochastic",
       "title": {
         "ja": "確率MC・MCMC・SDE",
-        "en": "確率MC・MCMC・SDE"
+        "en": "Stochastic MC, MCMC and SDEs"
       }
     },
     {
       "id": "maxwell-fdtd",
       "title": {
         "ja": "Maxwell・FDTD",
-        "en": "Maxwell・FDTD"
+        "en": "Maxwell equations and FDTD"
       }
     },
     {
       "id": "linear-algebra",
       "title": {
         "ja": "線形代数・連立一次方程式",
-        "en": "線形代数・連立一次方程式"
+        "en": "Linear algebra and linear systems"
       }
     },
     {
       "id": "eigenvalues",
       "title": {
         "ja": "固有値・特異値問題",
-        "en": "固有値・特異値問題"
+        "en": "Eigenvalue and singular-value problems"
       }
     },
     {
       "id": "nonlinear",
       "title": {
         "ja": "非線形方程式・大域化",
-        "en": "非線形方程式・大域化"
+        "en": "Nonlinear equations and globalization"
       }
     },
     {
       "id": "automatic-differentiation",
       "title": {
         "ja": "自動微分",
-        "en": "自動微分"
+        "en": "Automatic differentiation"
       }
     },
     {
       "id": "sensitivity-adjoint",
       "title": {
         "ja": "陰関数微分・感度・随伴法",
-        "en": "陰関数微分・感度・随伴法"
+        "en": "Implicit differentiation, sensitivities and adjoints"
       }
     },
     {
       "id": "inverse-optimization",
       "title": {
         "ja": "逆問題・最適化・正則化",
-        "en": "逆問題・最適化・正則化"
+        "en": "Inverse problems, optimization and regularization"
       }
     },
     {
       "id": "ode-time",
       "title": {
         "ja": "ODE・時間積分",
-        "en": "ODE・時間積分"
+        "en": "ODEs and time integration"
       }
     },
     {
       "id": "dae",
       "title": {
         "ja": "微分代数方程式 DAE",
-        "en": "微分代数方程式 DAE"
+        "en": "Differential-algebraic equations (DAEs)"
       }
     },
     {
       "id": "geometric",
       "title": {
         "ja": "幾何積分・Hamilton 系",
-        "en": "幾何積分・Hamilton 系"
+        "en": "Geometric integration and Hamiltonian systems"
       }
     },
     {
       "id": "quadrature",
       "title": {
         "ja": "数値求積",
-        "en": "数値求積"
+        "en": "Numerical quadrature"
       }
     },
     {
       "id": "interpolation-approximation",
       "title": {
         "ja": "補間・近似・ウェーブレット",
-        "en": "補間・近似・ウェーブレット"
+        "en": "Interpolation, approximation and wavelets"
       }
     },
     {
       "id": "pinn-neural-operators",
       "title": {
         "ja": "PINN・ニューラル演算子",
-        "en": "PINN・ニューラル演算子"
+        "en": "PINNs and neural operators"
       }
     },
     {
       "id": "biology-ode",
       "title": {
         "ja": "生物・化学反応のODE／確率反応",
-        "en": "生物・化学反応のODE／確率反応"
+        "en": "Biological and chemical ODEs and stochastic reactions"
       }
     },
     {
       "id": "biology-space",
       "title": {
         "ja": "反応拡散・生物の空間モデル",
-        "en": "反応拡散・生物の空間モデル"
+        "en": "Reaction–diffusion and spatial biological models"
       }
     },
     {
       "id": "thermostats-md",
       "title": {
         "ja": "古典分子動力学・温度制御",
-        "en": "古典分子動力学・温度制御"
+        "en": "Classical molecular dynamics and thermostats"
       }
     },
     {
       "id": "quantum-atomic",
       "title": {
         "ja": "Schrödinger・孤立原子",
-        "en": "Schrödinger・孤立原子"
+        "en": "Schrödinger equations and isolated atoms"
       }
     },
     {
       "id": "quantum-molecule",
       "title": {
         "ja": "分子HF・電子相関",
-        "en": "分子HF・電子相関"
+        "en": "Molecular HF and electron correlation"
       }
     },
     {
       "id": "quantum-periodic",
       "title": {
         "ja": "周期DFT・力・第一原理MD",
-        "en": "周期DFT・力・第一原理MD"
+        "en": "Periodic DFT, forces and first-principles MD"
       }
     },
     {
       "id": "sph-gsph",
       "title": {
         "ja": "SPH・Godunov SPH",
-        "en": "SPH・Godunov SPH"
+        "en": "SPH and Godunov SPH"
       }
     }
   ],
@@ -328,7 +328,7 @@
       "field_id": "compressible-fluid",
       "title": {
         "ja": "Noh問題：収束流と外向き強衝撃波",
-        "en": "Noh問題：収束流と外向き強衝撃波"
+        "en": "Noh problem: converging flow and a strong outward shock"
       },
       "detail_language": "ja",
       "priority": "P1",
@@ -409,7 +409,7 @@
       "sequence": 1,
       "survey_title": {
         "ja": "Nohの強い収束衝撃波",
-        "en": "Nohの強い収束衝撃波"
+        "en": "Strong converging Noh shock"
       },
       "completion_evidence": {
         "kind": "scientific",
@@ -457,7 +457,7 @@
       "field_id": "cross-cutting",
       "title": {
         "ja": "既存の検証済み解を参照解カードへ登録",
-        "en": "既存の検証済み解を参照解カードへ登録"
+        "en": "Register existing verified solutions as reference-solution cards"
       },
       "detail_language": "ja",
       "priority": "P0",
@@ -520,7 +520,7 @@
       "field_id": "cross-cutting",
       "title": {
         "ja": "出典を原問題・解の導出・数値手法・参照実装に分ける",
-        "en": "出典を原問題・解の導出・数値手法・参照実装に分ける"
+        "en": "Distinguish sources for the problem, solution derivation, numerical method and reference implementation"
       },
       "detail_language": "ja",
       "priority": "P0",
@@ -577,7 +577,7 @@
       "field_id": "cross-cutting",
       "title": {
         "ja": "連続厳密解・半解析解・製造解・離散厳密解・独立数値参照を区別",
-        "en": "連続厳密解・半解析解・製造解・離散厳密解・独立数値参照を区別"
+        "en": "Distinguish continuous exact, semi-analytic, manufactured, discrete exact and independent numerical references"
       },
       "detail_language": "ja",
       "priority": "P0",
@@ -634,7 +634,7 @@
       "field_id": "cross-cutting",
       "title": {
         "ja": "各テストを入力・誤差・収束・受入条件まで揃える",
-        "en": "各テストを入力・誤差・収束・受入条件まで揃える"
+        "en": "Complete every test with inputs, errors, convergence and acceptance criteria"
       },
       "detail_language": "ja",
       "priority": "P0",
@@ -691,7 +691,7 @@
       "field_id": "cross-cutting",
       "title": {
         "ja": "FMM原著レコードの古い未実装注記を修正候補にする",
-        "en": "FMM原著レコードの古い未実装注記を修正候補にする"
+        "en": "Propose a correction to the obsolete unimplemented-status note in the original FMM record"
       },
       "detail_language": "ja",
       "priority": "P0",
@@ -993,7 +993,7 @@
       "field_id": "compressible-fluid",
       "title": {
         "ja": "低Mach前処理の限定した渦検証",
-        "en": "低Mach前処理の限定した渦検証"
+        "en": "Scoped vortex verification for low-Mach preconditioning"
       },
       "detail_language": "ja",
       "priority": "P2",
@@ -1270,7 +1270,7 @@
       "field_id": "advection-reconstruction",
       "title": {
         "ja": "Eulerの段階ごとの完全離散正値性",
-        "en": "Eulerの段階ごとの完全離散正値性"
+        "en": "Fully discrete positivity at every Euler stage"
       },
       "detail_language": "ja",
       "priority": "P1",
@@ -1375,7 +1375,7 @@
       "field_id": "advection-reconstruction",
       "title": {
         "ja": "Zalesak型2D回転輸送・形状保持",
-        "en": "Zalesak型2D回転輸送・形状保持"
+        "en": "Zalesak-type 2D rotational transport and shape preservation"
       },
       "detail_language": "ja",
       "priority": "P2",
@@ -1476,7 +1476,7 @@
       "field_id": "advection-reconstruction",
       "title": {
         "ja": "WENO-Zの臨界点・epsilon依存の比較",
-        "en": "WENO-Zの臨界点・epsilon依存の比較"
+        "en": "Compare WENO-Z critical-point and epsilon dependence"
       },
       "detail_language": "ja",
       "priority": "P2",
@@ -1567,7 +1567,7 @@
       "field_id": "shallow-water",
       "title": {
         "ja": "SWASHESのlake at rest・地形上の定常解",
-        "en": "SWASHESのlake at rest・地形上の定常解"
+        "en": "SWASHES lake at rest and steady flow over topography"
       },
       "detail_language": "ja",
       "priority": "P1",
@@ -1661,7 +1661,7 @@
       "field_id": "shallow-water",
       "title": {
         "ja": "dry-bed参照を使うwetting/drying実行",
-        "en": "dry-bed参照を使うwetting/drying実行"
+        "en": "Execute wetting/drying cases against a dry-bed reference"
       },
       "detail_language": "ja",
       "priority": "P2",
@@ -1755,7 +1755,7 @@
       "field_id": "incompressible",
       "title": {
         "ja": "Ghiaのlid-driven cavity低Re比較",
-        "en": "Ghiaのlid-driven cavity低Re比較"
+        "en": "Compare a low-Re lid-driven cavity with Ghia data"
       },
       "detail_language": "ja",
       "priority": "P2",
@@ -1849,7 +1849,7 @@
       "field_id": "incompressible",
       "title": {
         "ja": "Blasiusまたは非周期の製造解による壁面検査",
-        "en": "Blasiusまたは非周期の製造解による壁面検査"
+        "en": "Wall checks using Blasius flow or a nonperiodic manufactured solution"
       },
       "detail_language": "ja",
       "priority": "P2",
@@ -1943,7 +1943,7 @@
       "field_id": "incompressible",
       "title": {
         "ja": "Kelvin–Helmholtz／Rayleigh–Taylorの初期成長と独立参照",
-        "en": "Kelvin–Helmholtz／Rayleigh–Taylorの初期成長と独立参照"
+        "en": "Kelvin–Helmholtz / Rayleigh–Taylor early growth and independent references"
       },
       "detail_language": "ja",
       "priority": "P2",
@@ -2037,7 +2037,7 @@
       "field_id": "mhd",
       "title": {
         "ja": "円偏波Alfvén波・磁場ループの独立比較と収束",
-        "en": "円偏波Alfvén波・磁場ループの独立比較と収束"
+        "en": "Independent comparisons and convergence for circularly polarized Alfvén waves and a magnetic loop"
       },
       "detail_language": "ja",
       "priority": "P1",
@@ -2127,7 +2127,7 @@
       "field_id": "mhd",
       "title": {
         "ja": "衝撃波後OTまたは標準rotorの限定検証",
-        "en": "衝撃波後OTまたは標準rotorの限定検証"
+        "en": "Scoped verification of post-shock Orszag–Tang flow or a standard rotor"
       },
       "detail_language": "ja",
       "priority": "P2",
@@ -2215,7 +2215,7 @@
       "field_id": "mesh-coordinate",
       "title": {
         "ja": "L字領域Poisson特異解と歪んだ三角形FEM",
-        "en": "L字領域Poisson特異解と歪んだ三角形FEM"
+        "en": "L-shaped-domain Poisson singularity and distorted triangular FEM"
       },
       "detail_language": "ja",
       "priority": "P2",
@@ -2308,7 +2308,7 @@
       "field_id": "mesh-coordinate",
       "title": {
         "ja": "円筒・曲線座標の環状領域PDE製造解",
-        "en": "円筒・曲線座標の環状領域PDE製造解"
+        "en": "Manufactured annular-domain PDE solutions in cylindrical / curvilinear coordinates"
       },
       "detail_language": "ja",
       "priority": "P2",
@@ -2396,7 +2396,7 @@
       "field_id": "ale-geophysical",
       "title": {
         "ja": "非一様移動格子輸送、その後Saltzman歪み格子ピストン",
-        "en": "非一様移動格子輸送、その後Saltzman歪み格子ピストン"
+        "en": "Nonuniform moving-mesh transport, followed by a Saltzman distorted-mesh piston"
       },
       "detail_language": "ja",
       "priority": "P2",
@@ -2519,7 +2519,7 @@
       "field_id": "ale-geophysical",
       "title": {
         "ja": "回転浅水波の時間積分→Williamsonの限定した球面ケース",
-        "en": "回転浅水波の時間積分→Williamsonの限定した球面ケース"
+        "en": "Rotating shallow-water time integration, followed by a scoped Williamson spherical case"
       },
       "detail_language": "ja",
       "priority": "P2",
@@ -2681,7 +2681,7 @@
       "field_id": "relativistic-fluid",
       "title": {
         "ja": "Martí–Müller型1D相対論衝撃管",
-        "en": "Martí–Müller型1D相対論衝撃管"
+        "en": "Martí–Müller-type 1D relativistic shock tube"
       },
       "detail_language": "ja",
       "priority": "P2",
@@ -2764,7 +2764,7 @@
       "field_id": "relativistic-fluid",
       "title": {
         "ja": "SRMHDの固定Riemann/Alfvénケース",
-        "en": "SRMHDの固定Riemann/Alfvénケース"
+        "en": "Fixed SRMHD Riemann / Alfvén cases"
       },
       "detail_language": "ja",
       "priority": "P3",
@@ -2852,7 +2852,7 @@
       "field_id": "elliptic-poisson",
       "title": {
         "ja": "2Dの純Neumann・混合Robin製造解を、互換条件と平均値ゲージ込みで固定入力化",
-        "en": "2Dの純Neumann・混合Robin製造解を、互換条件と平均値ゲージ込みで固定入力化"
+        "en": "Fix 2D pure-Neumann and mixed-Robin manufactured cases with compatibility and mean-value gauges"
       },
       "detail_language": "ja",
       "priority": "P1",
@@ -2944,7 +2944,7 @@
       "field_id": "elliptic-poisson",
       "title": {
         "ja": "checkerboard係数ジャンプ／回転異方性拡散のMG・AMG比較",
-        "en": "checkerboard係数ジャンプ／回転異方性拡散のMG・AMG比較"
+        "en": "Compare MG and AMG for checkerboard coefficient jumps / rotated anisotropic diffusion"
       },
       "detail_language": "ja",
       "priority": "P2",
@@ -3031,7 +3031,7 @@
       "field_id": "elliptic-poisson",
       "title": {
         "ja": "Thomas法の原報と再録・関連章文献の役割整理",
-        "en": "Thomas法の原報と再録・関連章文献の役割整理"
+        "en": "Clarify the roles of the original Thomas-method report, reprints and related chapter references"
       },
       "detail_language": "ja",
       "priority": "P2",
@@ -3095,7 +3095,7 @@
       "field_id": "gravity-electrostatics-multipole",
       "title": {
         "ja": "中性スラブのYeh–Berkowitz補正／2D周期境界ベンチマーク",
-        "en": "中性スラブのYeh–Berkowitz補正／2D周期境界ベンチマーク"
+        "en": "Neutral-slab Yeh–Berkowitz correction / 2D-periodic-boundary benchmark"
       },
       "detail_language": "ja",
       "priority": "P2",
@@ -3180,7 +3180,7 @@
       "field_id": "gravity-electrostatics-multipole",
       "title": {
         "ja": "3D 1/r核／適応木のFMM",
-        "en": "3D 1/r核／適応木のFMM"
+        "en": "FMM with a 3D 1/r kernel / adaptive tree"
       },
       "detail_language": "ja",
       "priority": "P3",
@@ -3259,7 +3259,7 @@
       "field_id": "gravity-electrostatics-multipole",
       "title": {
         "ja": "Plummer球の短時間力学／2体軌道の重力時間積分",
-        "en": "Plummer球の短時間力学／2体軌道の重力時間積分"
+        "en": "Short-time Plummer-sphere dynamics / gravitational time integration of two-body orbits"
       },
       "detail_language": "ja",
       "priority": "P2",
@@ -3346,7 +3346,7 @@
       "field_id": "pic",
       "title": {
         "ja": "線形Landau減衰",
-        "en": "線形Landau減衰"
+        "en": "Linear Landau damping"
       },
       "detail_language": "ja",
       "priority": "P1",
@@ -3431,7 +3431,7 @@
       "field_id": "pic",
       "title": {
         "ja": "two-stream不安定性",
-        "en": "two-stream不安定性"
+        "en": "Two-stream instability"
       },
       "detail_language": "ja",
       "priority": "P2",
@@ -3512,7 +3512,7 @@
       "field_id": "pic",
       "title": {
         "ja": "PIC空間離散そのものの独立実装照合",
-        "en": "PIC空間離散そのものの独立実装照合"
+        "en": "Compare independent implementations of the PIC spatial discretization"
       },
       "detail_language": "ja",
       "priority": "P2",
@@ -3593,7 +3593,7 @@
       "field_id": "dsmc",
       "title": {
         "ja": "平板Couette流／Fourier熱伝導の希薄気体ベンチマーク",
-        "en": "平板Couette流／Fourier熱伝導の希薄気体ベンチマーク"
+        "en": "Rarefied-gas benchmarks for planar Couette flow / Fourier heat conduction"
       },
       "detail_language": "ja",
       "priority": "P1",
@@ -3680,7 +3680,7 @@
       "field_id": "dsmc",
       "title": {
         "ja": "平面定常衝撃波の構造（hard-sphere/VHS）",
-        "en": "平面定常衝撃波の構造（hard-sphere/VHS）"
+        "en": "Planar steady-shock structure (hard sphere / VHS)"
       },
       "detail_language": "ja",
       "priority": "P2",
@@ -3769,7 +3769,7 @@
       "field_id": "lbm",
       "title": {
         "ja": "Ghia lid-driven cavity（まずRe=100）",
-        "en": "Ghia lid-driven cavity（まずRe=100）"
+        "en": "Ghia lid-driven cavity, starting at Re = 100"
       },
       "detail_language": "ja",
       "priority": "P1",
@@ -3873,7 +3873,7 @@
       "field_id": "lbm",
       "title": {
         "ja": "LBM版2D Taylor–Green渦の時間・空間・Mach数誤差",
-        "en": "LBM版2D Taylor–Green渦の時間・空間・Mach数誤差"
+        "en": "Temporal, spatial and Mach-number errors of a 2D LBM Taylor–Green vortex"
       },
       "detail_language": "ja",
       "priority": "P1",
@@ -3967,7 +3967,7 @@
       "field_id": "lbm",
       "title": {
         "ja": "円柱後流／曲面境界のSchäfer–Turek型基準問題",
-        "en": "円柱後流／曲面境界のSchäfer–Turek型基準問題"
+        "en": "Schäfer–Turek-type cylinder-wake / curved-boundary benchmark"
       },
       "detail_language": "ja",
       "priority": "P2",
@@ -4086,7 +4086,7 @@
       "field_id": "radiation",
       "title": {
         "ja": "等方散乱平板の多重散乱ベンチマーク",
-        "en": "等方散乱平板の多重散乱ベンチマーク"
+        "en": "Multiple-scattering benchmark in an isotropically scattering slab"
       },
       "detail_language": "ja",
       "priority": "P1",
@@ -4176,7 +4176,7 @@
       "field_id": "radiation",
       "title": {
         "ja": "Su–Olson非平衡輻射輸送／Marshak波",
-        "en": "Su–Olson非平衡輻射輸送／Marshak波"
+        "en": "Su–Olson nonequilibrium radiative transfer / Marshak wave"
       },
       "detail_language": "ja",
       "priority": "P2",
@@ -4317,7 +4317,7 @@
       "field_id": "radiation",
       "title": {
         "ja": "影形成・交差ビームの多次元輸送（M1の限界も表示）",
-        "en": "影形成・交差ビームの多次元輸送（M1の限界も表示）"
+        "en": "Multidimensional shadow / crossing-beam transport, including M1 limitations"
       },
       "detail_language": "ja",
       "priority": "P2",
@@ -4413,7 +4413,7 @@
       "field_id": "stochastic",
       "title": {
         "ja": "GBM/OUのweak誤差と信頼区間を分けた固定入力",
-        "en": "GBM/OUのweak誤差と信頼区間を分けた固定入力"
+        "en": "Fixed GBM / OU inputs separating weak errors from confidence intervals"
       },
       "detail_language": "ja",
       "priority": "P1",
@@ -4504,7 +4504,7 @@
       "field_id": "stochastic",
       "title": {
         "ja": "正規尾確率などのimportance sampling／分散削減",
-        "en": "正規尾確率などのimportance sampling／分散削減"
+        "en": "Importance sampling / variance reduction for normal tails and related probabilities"
       },
       "detail_language": "ja",
       "priority": "P1",
@@ -4593,7 +4593,7 @@
       "field_id": "stochastic",
       "title": {
         "ja": "相関多変量Gaussian／banana・funnel型標的",
-        "en": "相関多変量Gaussian／banana・funnel型標的"
+        "en": "Correlated multivariate Gaussian / banana / funnel targets"
       },
       "detail_language": "ja",
       "priority": "P2",
@@ -4692,7 +4692,7 @@
       "field_id": "stochastic",
       "title": {
         "ja": "Milstein法のGBM strong次数比較",
-        "en": "Milstein法のGBM strong次数比較"
+        "en": "Compare GBM strong convergence orders using the Milstein method"
       },
       "detail_language": "ja",
       "priority": "P2",
@@ -4781,7 +4781,7 @@
       "field_id": "maxwell-fdtd",
       "title": {
         "ja": "Mie散乱（まず2D円柱、用途があれば3D球）",
-        "en": "Mie散乱（まず2D円柱、用途があれば3D球）"
+        "en": "Mie scattering: start with a 2D cylinder, with a 3D sphere if needed"
       },
       "detail_language": "ja",
       "priority": "P2",
@@ -4872,7 +4872,7 @@
       "field_id": "maxwell-fdtd",
       "title": {
         "ja": "損失・Lorentz分散板への斜め入射Fresnel",
-        "en": "損失・Lorentz分散板への斜め入射Fresnel"
+        "en": "Oblique-incidence Fresnel checks for lossy / Lorentz-dispersive slabs"
       },
       "detail_language": "ja",
       "priority": "P2",
@@ -4956,7 +4956,7 @@
       "field_id": "maxwell-fdtd",
       "title": {
         "ja": "PMLの浅い入射角・長時間・分散媒質との併用",
-        "en": "PMLの浅い入射角・長時間・分散媒質との併用"
+        "en": "PML at shallow incidence, long times and in dispersive media"
       },
       "detail_language": "ja",
       "priority": "P2",
@@ -5046,7 +5046,7 @@
       "field_id": "linear-algebra",
       "title": {
         "ja": "一般直接法の独立教材：部分ピボット LU・Cholesky と反復改良",
-        "en": "一般直接法の独立教材：部分ピボット LU・Cholesky と反復改良"
+        "en": "Independent direct-solver examples: pivoted LU, Cholesky and iterative refinement"
       },
       "detail_language": "ja",
       "priority": "P1",
@@ -5142,7 +5142,7 @@
       "field_id": "linear-algebra",
       "title": {
         "ja": "鞍点系・対称不定値系：MINRES とブロック前処理",
-        "en": "鞍点系・対称不定値系：MINRES とブロック前処理"
+        "en": "Saddle-point and symmetric-indefinite systems: MINRES and block preconditioning"
       },
       "detail_language": "ja",
       "priority": "P2",
@@ -5243,7 +5243,7 @@
       "field_id": "eigenvalues",
       "title": {
         "ja": "再始動 Krylov と shift-invert による内部固有値",
-        "en": "再始動 Krylov と shift-invert による内部固有値"
+        "en": "Interior eigenvalues using restarted Krylov and shift-invert"
       },
       "detail_language": "ja",
       "priority": "P1",
@@ -5343,7 +5343,7 @@
       "field_id": "eigenvalues",
       "title": {
         "ja": "質量行列付き一般化固有値の独立検証例",
-        "en": "質量行列付き一般化固有値の独立検証例"
+        "en": "Independent generalized-eigenvalue verification with a mass matrix"
       },
       "detail_language": "ja",
       "priority": "P2",
@@ -5453,7 +5453,7 @@
       "field_id": "eigenvalues",
       "title": {
         "ja": "Arnoldi/Lanczos 原著の参照箇所を明示",
-        "en": "Arnoldi/Lanczos 原著の参照箇所を明示"
+        "en": "Identify the cited sections of the original Arnoldi / Lanczos papers"
       },
       "detail_language": "ja",
       "priority": "P3",
@@ -5537,7 +5537,7 @@
       "field_id": "nonlinear",
       "title": {
         "ja": "Bratu の折り返し点・上下枝をたどる擬似弧長継続",
-        "en": "Bratu の折り返し点・上下枝をたどる擬似弧長継続"
+        "en": "Pseudo-arclength continuation through the Bratu fold and both branches"
       },
       "detail_language": "ja",
       "priority": "P1",
@@ -5636,7 +5636,7 @@
       "field_id": "nonlinear",
       "title": {
         "ja": "真の matrix-free JFNK と inexact Newton forcing",
-        "en": "真の matrix-free JFNK と inexact Newton forcing"
+        "en": "Genuinely matrix-free JFNK and inexact-Newton forcing"
       },
       "detail_language": "ja",
       "priority": "P2",
@@ -5740,7 +5740,7 @@
       "field_id": "nonlinear",
       "title": {
         "ja": "信頼領域と線探索の難しい初期値比較",
-        "en": "信頼領域と線探索の難しい初期値比較"
+        "en": "Compare trust regions and line searches from difficult initial guesses"
       },
       "detail_language": "ja",
       "priority": "P2",
@@ -5841,7 +5841,7 @@
       "field_id": "automatic-differentiation",
       "title": {
         "ja": "逆モード VJP の実装と JVP/VJP 双対性検査",
-        "en": "逆モード VJP の実装と JVP/VJP 双対性検査"
+        "en": "Implement reverse-mode VJPs and check JVP / VJP duality"
       },
       "detail_language": "ja",
       "priority": "P1",
@@ -5955,7 +5955,7 @@
       "field_id": "automatic-differentiation",
       "title": {
         "ja": "Hessian-vector 積・二階微分の検証",
-        "en": "Hessian-vector 積・二階微分の検証"
+        "en": "Verify Hessian-vector products and second derivatives"
       },
       "detail_language": "ja",
       "priority": "P2",
@@ -6069,7 +6069,7 @@
       "field_id": "automatic-differentiation",
       "title": {
         "ja": "分岐・非滑らか演算と微分の適用範囲",
-        "en": "分岐・非滑らか演算と微分の適用範囲"
+        "en": "Branches, nonsmooth operations and the scope of differentiation"
       },
       "detail_language": "ja",
       "priority": "P2",
@@ -6183,7 +6183,7 @@
       "field_id": "sensitivity-adjoint",
       "title": {
         "ja": "時間依存問題の離散随伴と checkpointing",
-        "en": "時間依存問題の離散随伴と checkpointing"
+        "en": "Discrete adjoints and checkpointing for time-dependent problems"
       },
       "detail_language": "ja",
       "priority": "P2",
@@ -6334,7 +6334,7 @@
       "field_id": "sensitivity-adjoint",
       "title": {
         "ja": "折り返し・悪条件下での感度と解法許容誤差",
-        "en": "折り返し・悪条件下での感度と解法許容誤差"
+        "en": "Sensitivities and solver tolerances near folds / ill-conditioned states"
       },
       "detail_language": "ja",
       "priority": "P1",
@@ -6502,7 +6502,7 @@
       "field_id": "sensitivity-adjoint",
       "title": {
         "ja": "多数の空間パラメータへの行列非形成 VJP 展開",
-        "en": "多数の空間パラメータへの行列非形成 VJP 展開"
+        "en": "Matrix-free VJPs for many spatial parameters"
       },
       "detail_language": "ja",
       "priority": "P2",
@@ -6670,7 +6670,7 @@
       "field_id": "inverse-optimization",
       "title": {
         "ja": "Gauss–Newton/Levenberg–Marquardt と境界付き最小二乗",
-        "en": "Gauss–Newton/Levenberg–Marquardt と境界付き最小二乗"
+        "en": "Gauss–Newton / Levenberg–Marquardt and bounded least squares"
       },
       "detail_language": "ja",
       "priority": "P1",
@@ -6795,7 +6795,7 @@
       "field_id": "inverse-optimization",
       "title": {
         "ja": "BFGS/L-BFGS と標準 Rosenbrock 問題の固定検証",
-        "en": "BFGS/L-BFGS と標準 Rosenbrock 問題の固定検証"
+        "en": "Fixed BFGS / L-BFGS verification on standard Rosenbrock problems"
       },
       "detail_language": "ja",
       "priority": "P2",
@@ -6941,7 +6941,7 @@
       "field_id": "inverse-optimization",
       "title": {
         "ja": "ノイズ・離散化不一致下の正則化選択と推定不確かさ",
-        "en": "ノイズ・離散化不一致下の正則化選択と推定不確かさ"
+        "en": "Regularization choices and estimation uncertainty under noise / discretization mismatch"
       },
       "detail_language": "ja",
       "priority": "P1",
@@ -7077,7 +7077,7 @@
       "field_id": "ode-time",
       "title": {
         "ja": "標準 stiff ベンチマーク：Robertson 反応系と van der Pol",
-        "en": "標準 stiff ベンチマーク：Robertson 反応系と van der Pol"
+        "en": "Standard stiff benchmarks: Robertson reactions and van der Pol"
       },
       "detail_language": "ja",
       "priority": "P1",
@@ -7229,7 +7229,7 @@
       "field_id": "ode-time",
       "title": {
         "ja": "埋込み RK45・dense output・イベント位置決め",
-        "en": "埋込み RK45・dense output・イベント位置決め"
+        "en": "Embedded RK45, dense output and event location"
       },
       "detail_language": "ja",
       "priority": "P1",
@@ -7355,7 +7355,7 @@
       "field_id": "ode-time",
       "title": {
         "ja": "分割法の境界・時間依存と order reduction",
-        "en": "分割法の境界・時間依存と order reduction"
+        "en": "Boundary / time dependence and order reduction in splitting methods"
       },
       "detail_language": "ja",
       "priority": "P2",
@@ -7479,7 +7479,7 @@
       "field_id": "ode-time",
       "title": {
         "ja": "Jameson系の定常多段RKによる線形モード減衰",
-        "en": "Jameson系の定常多段RKによる線形モード減衰"
+        "en": "Linear-mode damping using Jameson-type steady multistage RK"
       },
       "detail_language": "ja",
       "priority": "P2",
@@ -7578,7 +7578,7 @@
       "field_id": "dae",
       "title": {
         "ja": "index-1 DAE：整合初期化込みの最小実装",
-        "en": "index-1 DAE：整合初期化込みの最小実装"
+        "en": "Minimal index-1 DAE implementation with consistent initialization"
       },
       "detail_language": "ja",
       "priority": "P1",
@@ -7689,7 +7689,7 @@
       "field_id": "dae",
       "title": {
         "ja": "名前付き DAE ベンチマーク：Robertson の保存則 DAE 形式",
-        "en": "名前付き DAE ベンチマーク：Robertson の保存則 DAE 形式"
+        "en": "Named DAE benchmark: the Robertson conservation-law DAE formulation"
       },
       "detail_language": "ja",
       "priority": "P2",
@@ -7806,7 +7806,7 @@
       "field_id": "dae",
       "title": {
         "ja": "高 index 系の index reduction と拘束ドリフト",
-        "en": "高 index 系の index reduction と拘束ドリフト"
+        "en": "Index reduction and constraint drift in higher-index systems"
       },
       "detail_language": "ja",
       "priority": "P2",
@@ -7923,7 +7923,7 @@
       "field_id": "geometric",
       "title": {
         "ja": "SHAKE/RATTLE：拘束付き振り子の固定入力比較",
-        "en": "SHAKE/RATTLE：拘束付き振り子の固定入力比較"
+        "en": "SHAKE / RATTLE: fixed-input comparisons for a constrained pendulum"
       },
       "detail_language": "ja",
       "priority": "P2",
@@ -8055,7 +8055,7 @@
       "field_id": "geometric",
       "title": {
         "ja": "Kepler 問題の離心率依存と近日点誤差",
-        "en": "Kepler 問題の離心率依存と近日点誤差"
+        "en": "Kepler eccentricity dependence and periapsis errors"
       },
       "detail_language": "ja",
       "priority": "P2",
@@ -8181,7 +8181,7 @@
       "field_id": "geometric",
       "title": {
         "ja": "多周波数・高振動系での共鳴と安定性限界",
-        "en": "多周波数・高振動系での共鳴と安定性限界"
+        "en": "Resonance and stability limits in multifrequency / highly oscillatory systems"
       },
       "detail_language": "ja",
       "priority": "P3",
@@ -8301,7 +8301,7 @@
       "field_id": "quadrature",
       "title": {
         "ja": "無限区間・振動重み・既知特異点に応じた求積選択",
-        "en": "無限区間・振動重み・既知特異点に応じた求積選択"
+        "en": "Choose quadrature for infinite intervals, oscillatory weights and known singularities"
       },
       "detail_language": "ja",
       "priority": "P2",
@@ -8419,7 +8419,7 @@
       "field_id": "quadrature",
       "title": {
         "ja": "Gauss–Kronrod と二重指数変換の教材実装比較",
-        "en": "Gauss–Kronrod と二重指数変換の教材実装比較"
+        "en": "Compare educational Gauss–Kronrod and double-exponential-transform implementations"
       },
       "detail_language": "ja",
       "priority": "P2",
@@ -8543,7 +8543,7 @@
       "field_id": "quadrature",
       "title": {
         "ja": "多次元求積の次元依存：テンソル積と疎格子",
-        "en": "多次元求積の次元依存：テンソル積と疎格子"
+        "en": "Dimension dependence of multidimensional quadrature: tensor products and sparse grids"
       },
       "detail_language": "ja",
       "priority": "P3",
@@ -8659,7 +8659,7 @@
       "field_id": "interpolation-approximation",
       "title": {
         "ja": "Runge 関数：等間隔・Chebyshev 節点と barycentric/Clenshaw 評価",
-        "en": "Runge 関数：等間隔・Chebyshev 節点と barycentric/Clenshaw 評価"
+        "en": "Runge function: uniform / Chebyshev nodes and barycentric / Clenshaw evaluation"
       },
       "detail_language": "ja",
       "priority": "P1",
@@ -8785,7 +8785,7 @@
       "field_id": "interpolation-approximation",
       "title": {
         "ja": "de Boor スプラインと PCHIP の単調データ比較",
-        "en": "de Boor スプラインと PCHIP の単調データ比較"
+        "en": "Compare de Boor splines and PCHIP on monotone data"
       },
       "detail_language": "ja",
       "priority": "P1",
@@ -8911,7 +8911,7 @@
       "field_id": "interpolation-approximation",
       "title": {
         "ja": "Mallat 変換・閾値化と境界拡張の実行検証",
-        "en": "Mallat 変換・閾値化と境界拡張の実行検証"
+        "en": "Execute and verify Mallat transforms, thresholding and boundary extension"
       },
       "detail_language": "ja",
       "priority": "P3",
@@ -9037,7 +9037,7 @@
       "field_id": "pinn-neural-operators",
       "title": {
         "ja": "製造解 Poisson PINN と従来法の最小比較",
-        "en": "製造解 Poisson PINN と従来法の最小比較"
+        "en": "Minimal comparison of a manufactured Poisson PINN with a conventional method"
       },
       "detail_language": "ja",
       "priority": "P2",
@@ -9166,7 +9166,7 @@
       "field_id": "pinn-neural-operators",
       "title": {
         "ja": "FNO の問題単位 train/test・解像度/OOD 検証",
-        "en": "FNO の問題単位 train/test・解像度/OOD 検証"
+        "en": "Problem-wise FNO train / test splits, resolution and out-of-distribution verification"
       },
       "detail_language": "ja",
       "priority": "P3",
@@ -9297,7 +9297,7 @@
       "field_id": "pinn-neural-operators",
       "title": {
         "ja": "PINN/FNO の原著本文で損失・分割・適用条件の出典を補足",
-        "en": "PINN/FNO の原著本文で損失・分割・適用条件の出典を補足"
+        "en": "Cite original PINN / FNO passages for losses, splits and applicability"
       },
       "detail_language": "ja",
       "priority": "P3",
@@ -9427,7 +9427,7 @@
       "field_id": "biology-ode",
       "title": {
         "ja": "Michaelis–Menten反応・Lotka–Volterra・SEIRの小規模基準計算",
-        "en": "Michaelis–Menten反応・Lotka–Volterra・SEIRの小規模基準計算"
+        "en": "Small reference calculations for Michaelis–Menten reactions, Lotka–Volterra and SEIR"
       },
       "detail_language": "ja",
       "priority": "P2",
@@ -9570,7 +9570,7 @@
       "field_id": "biology-ode",
       "title": {
         "ja": "Hodgkin–Huxleyの電位固定・静止平衡・発火時刻の検証",
-        "en": "Hodgkin–Huxleyの電位固定・静止平衡・発火時刻の検証"
+        "en": "Verify Hodgkin–Huxley voltage clamp, resting equilibrium and spike times"
       },
       "detail_language": "ja",
       "priority": "P2",
@@ -9688,7 +9688,7 @@
       "field_id": "biology-ode",
       "title": {
         "ja": "Gillespie SSAの移入–死亡反応",
-        "en": "Gillespie SSAの移入–死亡反応"
+        "en": "Gillespie SSA for an immigration–death reaction"
       },
       "detail_language": "ja",
       "priority": "P2",
@@ -9800,7 +9800,7 @@
       "field_id": "biology-space",
       "title": {
         "ja": "Fisher–KPPのAblowitz–Zeppetella厳密進行前線",
-        "en": "Fisher–KPPのAblowitz–Zeppetella厳密進行前線"
+        "en": "Fisher–KPP Ablowitz–Zeppetella exact traveling front"
       },
       "detail_language": "ja",
       "priority": "P1",
@@ -9919,7 +9919,7 @@
       "field_id": "biology-space",
       "title": {
         "ja": "Schnakenberg等の2D・非周期境界と模様選択",
-        "en": "Schnakenberg等の2D・非周期境界と模様選択"
+        "en": "2D / nonperiodic Schnakenberg cases and pattern selection"
       },
       "detail_language": "ja",
       "priority": "P2",
@@ -10038,7 +10038,7 @@
       "field_id": "biology-space",
       "title": {
         "ja": "Keller–Segel／移流反応拡散の滑らかな製造解",
-        "en": "Keller–Segel／移流反応拡散の滑らかな製造解"
+        "en": "Smooth manufactured solutions for Keller–Segel / advection–reaction–diffusion"
       },
       "detail_language": "ja",
       "priority": "P2",
@@ -10151,7 +10151,7 @@
       "field_id": "thermostats-md",
       "title": {
         "ja": "Nosé–Hoover／chainとBerendsen・速度スケーリングの対照",
-        "en": "Nosé–Hoover／chainとBerendsen・速度スケーリングの対照"
+        "en": "Compare Nosé–Hoover / chains with Berendsen and velocity scaling"
       },
       "detail_language": "ja",
       "priority": "P2",
@@ -10275,7 +10275,7 @@
       "field_id": "thermostats-md",
       "title": {
         "ja": "重心除去・拘束・多自由度での正準統計",
-        "en": "重心除去・拘束・多自由度での正準統計"
+        "en": "Canonical statistics with center-of-mass removal, constraints and many degrees of freedom"
       },
       "detail_language": "ja",
       "priority": "P2",
@@ -10394,7 +10394,7 @@
       "field_id": "thermostats-md",
       "title": {
         "ja": "BOMD／CPMDと熱浴の連成・長いNVE",
-        "en": "BOMD／CPMDと熱浴の連成・長いNVE"
+        "en": "BOMD / CPMD coupling to thermostats and long NVE trajectories"
       },
       "detail_language": "ja",
       "priority": "P3",
@@ -10503,7 +10503,7 @@
       "field_id": "quantum-atomic",
       "title": {
         "ja": "既存H/Heの式・規格化・出典を独立参照解カードへ収録",
-        "en": "既存H/Heの式・規格化・出典を独立参照解カードへ収録"
+        "en": "Register existing H / He equations, normalization and sources as independent reference cards"
       },
       "detail_language": "ja",
       "priority": "P1",
@@ -10637,7 +10637,7 @@
       "field_id": "quantum-atomic",
       "title": {
         "ja": "箱型井戸・調和振動子等の軽量固有値ベンチマーク",
-        "en": "箱型井戸・調和振動子等の軽量固有値ベンチマーク"
+        "en": "Lightweight eigenvalue benchmarks, including a box well and harmonic oscillator"
       },
       "detail_language": "ja",
       "priority": "P2",
@@ -10748,7 +10748,7 @@
       "field_id": "quantum-molecule",
       "title": {
         "ja": "最小基底H₂のRHF／UHF／FCI比較",
-        "en": "最小基底H₂のRHF／UHF／FCI比較"
+        "en": "Minimal-basis H₂ RHF / UHF / FCI comparison"
       },
       "detail_language": "ja",
       "priority": "P2",
@@ -10865,7 +10865,7 @@
       "field_id": "quantum-molecule",
       "title": {
         "ja": "一般分子・分子DFT・MP2/CC/多参照の実証",
-        "en": "一般分子・分子DFT・MP2/CC/多参照の実証"
+        "en": "Demonstrate general molecules, molecular DFT, MP2 / CC and multireference methods"
       },
       "detail_language": "ja",
       "priority": "P3",
@@ -10982,7 +10982,7 @@
       "field_id": "quantum-periodic",
       "title": {
         "ja": "既存Heのエネルギー／力の参照値と出典の集約",
-        "en": "既存Heのエネルギー／力の参照値と出典の集約"
+        "en": "Collect existing He reference energies / forces and their sources"
       },
       "detail_language": "ja",
       "priority": "P1",
@@ -11115,7 +11115,7 @@
       "field_id": "quantum-periodic",
       "title": {
         "ja": "一般物質・金属・非局所擬ポテンシャル・長時間MD",
-        "en": "一般物質・金属・非局所擬ポテンシャル・長時間MD"
+        "en": "General materials, metals, nonlocal pseudopotentials and long-time MD"
       },
       "detail_language": "ja",
       "priority": "P3",
@@ -11231,7 +11231,7 @@
       "field_id": "sph-gsph",
       "title": {
         "ja": "GSPHの1D Sod衝撃管",
-        "en": "GSPHの1D Sod衝撃管"
+        "en": "GSPH 1D Sod shock tube"
       },
       "detail_language": "ja",
       "priority": "P2",
@@ -11352,7 +11352,7 @@
       "field_id": "sph-gsph",
       "title": {
         "ja": "静止一様圧力・線形音波の粒子配置依存",
-        "en": "静止一様圧力・線形音波の粒子配置依存"
+        "en": "Particle-layout dependence of uniform pressure and linear acoustic waves"
       },
       "detail_language": "ja",
       "priority": "P2",
@@ -11488,7 +11488,7 @@
     }
   },
   "source_sha256": {
-    "catalog/atlas-benchmark-backlog.json": "118eb6fd76f038af15fc0504b72847100ceac39fd2fc0f1ce53188b6ecf0b314",
+    "catalog/atlas-benchmark-backlog.json": "0808d7afc8ef56f9c9b7f4cbffb68d0e0737852bcb152df3af12ca0d80402750",
     "catalog/atlas-detailed-reading.json": "ee7e6ed0208d5519ec40d42f1b78d023e945770fa9357472b8e8d3668e58d477",
     "catalog/atlas-execution-examples.json": "b67c3635f42660eaa208073af8addf82777b26337e1b7f2792987f4116fb37c2",
     "catalog/atlas-legacy-reference-contracts-2026-11-25.json": "7d4f7625c72e3c29547834d36e34dc24290a1f7f7149cbeaae3698274089684e",
@@ -12158,104 +12158,104 @@
     "code/validated-examples/2026-11-25/thermostat-constraint-controls/source-reading.json": "085d2f542d16d96e8f0c5455d64cb670ddbe60b3ebb51f384b5f46bd7bf8b79b",
     "code/validated-examples/2026-11-25/thermostat-constraint-controls/verification.json": "c3273335cc6619c07d956252d65b00abf58ff3497d0a35776b3fc376ae70134e",
     "numerical-methods-atlas/assets/reference-solutions.json": "c33118198faa7b35b4f66d7aad6353206f6d90c848f12e0a059874b91f897edc",
-    "numerical-methods-atlas/en/read/pinn-operators/index.html": "01cd574b6d01f89feea6cc2d41690b2dd9c88d958688eccc250a579ffcc84d77",
-    "numerical-methods-atlas/gallery/index.html": "ea7f819121a26a61a13f7752c94bf3fab310430e4acc34709ac9691ced6e8bb1",
-    "numerical-methods-atlas/ja/read/pinn-operators/index.html": "2ec13a3a39b85bca461e94c4a415de9d5adc00149ee5ef90bfef182178375d5e",
-    "numerical-methods-atlas/methods/thomas/index.html": "6e013d6a16e9aac3ce327e7b939fa10a5b9cfde8bfbf63b013d9f356277a35b0",
+    "numerical-methods-atlas/en/read/pinn-operators/index.html": "def7c4f2c45586190ea49479caa7b2a95d5afb9f2dcd85fe49df6e007126f92b",
+    "numerical-methods-atlas/gallery/index.html": "60c25630478ecbc428d9006e9f16b992d13c4ddfd11bd7bf844fb390dd66007c",
+    "numerical-methods-atlas/ja/read/pinn-operators/index.html": "366275218eb24f3f39b403a4e993f940cad5346b90a298c080848ff8dd45c762",
+    "numerical-methods-atlas/methods/thomas/index.html": "b52d98d17c67e407eb4b5ef6ab248dae46d2351644d951ae2fbc7fefbe83d69f",
     "numerical-methods-atlas/reading/thomas-provenance.json": "a9eff54993f6f992bcddbb01ddf306adf59a234c8745a7a86557d38a3ab65ee2",
     "numerical-methods-atlas/references.json": "2a14fce8102c3485e86c8cafa1629e4ed9ba1948b499be92851692451549e864",
-    "numerical-methods-atlas/solutions/index.html": "195ef059df87a4ac2b0c1c8d0cf60fc08eaddd6f7629e0eb1b9dce04bee85ba2",
-    "numerical-methods-atlas/validation/annular-viscous-mms/index.html": "a244f315129c838b323b1943bbe5837137748be483ed22f51ced64bd5315205a",
-    "numerical-methods-atlas/validation/bfgs-lbfgs-controls/index.html": "9ec3b79351ffb1e6ee866cc3847c29849da6cf515418b2c01c59ea8258ce2614",
-    "numerical-methods-atlas/validation/bratu-distributed-vjp/index.html": "a1204ccbd4e77ffacebbb7f3fee7304c3aaac0eec4adae9a2223f2c6a8eeb6d9",
-    "numerical-methods-atlas/validation/bratu-fold-continuation/index.html": "e43136dca508a272018d46314f7331c50195d2146e402e7332f4a38f3918d793",
-    "numerical-methods-atlas/validation/bratu-fold-sensitivity/index.html": "bac0900940e34a88382b13fb8721cb480c9e340b652561a84fa7bdca2be3e1da",
-    "numerical-methods-atlas/validation/bratu-gn-lm-bounds/index.html": "b957315768691d80f1ba75da6e1dc753af38ea4f6e1d28afcfd760cbfd961b0e",
-    "numerical-methods-atlas/validation/bratu-matrix-free-jfnk/index.html": "751d322d6430e31befd298af841073da0a463a07afdbb4a53d56fe37adc1d11e",
-    "numerical-methods-atlas/validation/bratu-noise-regularization/index.html": "9f1741f5e2635d9fb54551ac2d865654c4f79d6d87706544b263918ddb7784b8",
-    "numerical-methods-atlas/validation/cavity-ghia-re100/index.html": "a00fac93e6ba5b15c4d08a1bfdd2ccd85a2c7b2ee488a65fde5330d795375914",
-    "numerical-methods-atlas/validation/checkerboard-diffusion/index.html": "be14a77311c73cdd960c9228c3d9e27d0395c0ae92df17a362768bc1079a481a",
-    "numerical-methods-atlas/validation/circular-alfven-refinement/index.html": "8043b7bcee4b478a4f39b21a56283bbb8cafc5a96af5caf5366df39910f395b0",
-    "numerical-methods-atlas/validation/correlated-gaussian-mcmc/index.html": "f6833639b30e96796ee79656bedc460af349a286ee299e75e00ed9883a5c1f22",
-    "numerical-methods-atlas/validation/cylinder-mie2d/index.html": "e9786a597780095e7d223e8729beec0940440d3a1a7836015d8ae65aa05feeca",
-    "numerical-methods-atlas/validation/deterministic-thermostat-contrasts/index.html": "9bd34186674118457e582e3277a7f5cd1f8db34ef8a7caa5fda13e3e13c016a3",
-    "numerical-methods-atlas/validation/diffusion-discrete-adjoint/index.html": "bc42c862573accac171577424a5ea3b46426fb348739df4c7dfe33d3dca0c3d6",
-    "numerical-methods-atlas/validation/dispersive-grazing-pml/index.html": "9c54824c2d9d871166d0882bf3c699e142bd5eca5e322d3c693201e498d1ebfe",
-    "numerical-methods-atlas/validation/double-mach-reflection/index.html": "37d93ace690c40cf563667f2d63505113528b5039cdd9205e3eaf29d1c1b4d44",
-    "numerical-methods-atlas/validation/dry-bed-dam-break/index.html": "e2bb8ccab9311330d3dcfdbfd1715d890898dddd834d979c285de8949634f752",
-    "numerical-methods-atlas/validation/dsmc-couette/index.html": "6b6e1048106dda612c23bc469a187faec6cee734653c1fbc09587d40bd9bf3a1",
-    "numerical-methods-atlas/validation/dsmc-planar-shock/index.html": "7d0632ff85e3c440f0d092a56bf997a93eda1cbf184d764b73ac05d13daa989d",
-    "numerical-methods-atlas/validation/enzyme-qssa/index.html": "a188b3f815d4ccc0d0287a09c690e05b46362e9849e4c2773b88d331551d4681",
-    "numerical-methods-atlas/validation/euler-double-rarefaction-positivity/index.html": "e64fae491415f16dac621b77bc0eb4261db55e4f9f5c1af2174c26764bbac3dc",
-    "numerical-methods-atlas/validation/fem-mass-eigen/index.html": "3d9acdb7e600b68ffbafbd5224a262b4eb85e589b297bf7c7388e0dc0c118349",
-    "numerical-methods-atlas/validation/fisher-kpp-special-front/index.html": "06efca82b1ed30373e00aaeb2db18cf37086b65abbbcfb231b349b881aaf54a9",
-    "numerical-methods-atlas/validation/fmm3d-inverse-r/index.html": "82b29eea8ef64d7d40fddca2744c5dba458dd950ed57e549e3f0662661d773d0",
-    "numerical-methods-atlas/validation/fno-periodic-heat/index.html": "d553fc3de329b7573e5fcf32f0b8f7ad85654fc68b1f150b7dd84200d30fca75",
-    "numerical-methods-atlas/validation/forward-step-m3/index.html": "9a889a9c9c2570f2c7d422a9e1b5efccc86f96522805d1b5d5cd346d43398c4f",
-    "numerical-methods-atlas/validation/gbm-milstein-strong/index.html": "ae0276f5eed186a224d3512fd6da045c908e24dc6f1e61bc889207267bd3b9d3",
-    "numerical-methods-atlas/validation/gbm-weak-moments/index.html": "f6b16a9aba1325e2ffa0fb86695b98637b3fad2ea6ef1ed1774b55f77fe4bd5e",
-    "numerical-methods-atlas/validation/gk15-double-exponential/index.html": "53159d9fab3e8f596b82d65dbb64c9602b59e52baf88b3ef3e6aa3965c80a96c",
-    "numerical-methods-atlas/validation/globalization-difficult-starts/index.html": "7a1fcf0237e4fbd72dbdee00922e2b6516fa18a340d52409cc96462b503f8d86",
-    "numerical-methods-atlas/validation/gravity-kepler/index.html": "de88f89f1b377b7f99e1d138ff366fd4d3a761af44162e3a6f62057f69751d09",
-    "numerical-methods-atlas/validation/gsph-sod/index.html": "fcd20d5bf6e5b7b220648ae0ea9d7b6dd0c62ab39708001ff5f6359061d63494",
-    "numerical-methods-atlas/validation/guderley-implosion/index.html": "a17b65bcb5df1b894bd2556c290e0db67398dc616d31be5eaf5b19f3caf6ab2d",
-    "numerical-methods-atlas/validation/h2-rhf-uhf-fci/index.html": "6ada75c24822047c51aec194d811db8081509c1c969de5e0c9010c70b953077b",
-    "numerical-methods-atlas/validation/h3plus-mp2-fci/index.html": "56d5207d7fdbf5c981848cfc70bbb839164028bb50d2df35f805766ffaea7fd4",
-    "numerical-methods-atlas/validation/haar-mallat-boundary-threshold/index.html": "82b441b8a27cd10aedab181c1239bf8330a6ddce704acd21c3d05d6468104c7c",
-    "numerical-methods-atlas/validation/hessian-vector-products/index.html": "916d0bfcade0513f91ff8fa97c3389179fe01bb74d0b7da3590704522a9cb441",
-    "numerical-methods-atlas/validation/high-index-pendulum/index.html": "2418e35c748fcf19d67de24fd052aec46e5f008063dabe34a8a646a1647987f4",
-    "numerical-methods-atlas/validation/hodgkin-huxley-controls/index.html": "56167ebdcef8929eea196d72f88d21c7385a2ff55c6e812105348dc6e0c6a85d",
-    "numerical-methods-atlas/validation/immigration-death-ssa/index.html": "f40cc6de688ae7401baf2f351b70bb75dfdda3d12dbd597da02b5a2e8794a788",
-    "numerical-methods-atlas/validation/index1-dae-consistent-initialization/index.html": "03f3e748f7cb41ed4973bb725c0e680c6a365c076c36018efca07e5a58f18e64",
-    "numerical-methods-atlas/validation/isotropic-scattering-slab/index.html": "a53f5284c88222a3bf722e458238c65890aab1e676310c8c55a69df2efc33dd2",
-    "numerical-methods-atlas/validation/jameson-steady-linear-modes/index.html": "bcf0b8002d9bb55b099ec1fb68099d151a1b186ed9bbe33582553311d6bb309c",
-    "numerical-methods-atlas/validation/keller-segel-forced-flux/index.html": "c490ff9ec7120df43bfa674d8d00c8d6ff120aad7059d7517194f4b295495f59",
-    "numerical-methods-atlas/validation/kepler-eccentricity/index.html": "2b99087bf50353199142aac55d31a78272346e50cec202f3b12f467df4d5ed24",
-    "numerical-methods-atlas/validation/kh-initial-growth/index.html": "05931faf2f873e5a760555f4a1defdbdc57eae2ba114be8cc26122d015cbbe42",
-    "numerical-methods-atlas/validation/kink-branch-derivatives/index.html": "a959073f93261f0c8143ed9e164931beb1bb350e2b73600dc9db3cf5076ba430",
-    "numerical-methods-atlas/validation/lbm-annular-couette-control/index.html": "f3092afef90a149b71d501af4dd25689c436f8051bb68565643bfa83fa1bd623",
-    "numerical-methods-atlas/validation/lbm-cavity-re100/index.html": "aa670c02cb0076460a533717ddd3a4b6d36e075afa17d53de3e97cdcb38124a3",
-    "numerical-methods-atlas/validation/lbm-taylor-green/index.html": "43f898c26696226f471cd1a07303fc77bb2925b3c7ba2aaff5c8c419b0497a3a",
-    "numerical-methods-atlas/validation/lorentz-oblique-sp/index.html": "67f292f05413052ed53270650442e3fe1de324f585a1a1d962db22c6fd5939b4",
-    "numerical-methods-atlas/validation/low-mach-vortex/index.html": "520b41ea88a3201bffe90b23af52926118f723d5285e84d1f4f2df4c8f81a0d1",
-    "numerical-methods-atlas/validation/lshape-fem/index.html": "efb5910aa9f97ac9804fec86cb7b617c2616cd550f0c066f3cb64bf6b9898e1a",
-    "numerical-methods-atlas/validation/multifrequency-resonance/index.html": "d0de263caceb139299cb85cad882b332d690f1253169744bb3c5c20feef19500",
-    "numerical-methods-atlas/validation/neutral-slab-yb/index.html": "7ee0e651f953b5446e673163ddabdeef0e1f0a212a5bc11e89f1e627ef81a18d",
-    "numerical-methods-atlas/validation/noh-cartesian-2d/index.html": "d9163a742e2f45885806b93b7b54d2265150caa056ac67aea3013f72e3fd1770",
-    "numerical-methods-atlas/validation/normal-tail-importance/index.html": "6aa6e74333937a25ed9a5a2eb4cbb5848a8a94649f1f35ebf5d747a872e6d7f8",
-    "numerical-methods-atlas/validation/periodic-projector-occupations/index.html": "9d1bf8aea31531e15e63ce69d7c0effef053cfa9969c8585aced38697528f3aa",
-    "numerical-methods-atlas/validation/pic-independent-spatial/index.html": "f6cbff418bd767768e6c33d03de6ba6340adb4e8c8d04311499cbb18b6fc1592",
-    "numerical-methods-atlas/validation/pinn-poisson/index.html": "03814e4500b165fbfc972aa887cba2428df4e6bddf19f820db721f4e709818db",
-    "numerical-methods-atlas/validation/pivoted-direct-refinement/index.html": "db231abf6d99e4a1fe76d95f308ea3ef0db4f0af63de5822ca1baac24ce67b36",
-    "numerical-methods-atlas/validation/poisson-neumann/index.html": "f1d24a9d5d32f2276e46721d50c65a58174405e5d22a73927d533680bf7318d3",
-    "numerical-methods-atlas/validation/postshock-orszag-tang/index.html": "2c6da3afc2d199e3e38973fcb9aacc7cdc0fa3b777fc8dde36a5eaa8215d2b7e",
-    "numerical-methods-atlas/validation/projected-canonical-dof/index.html": "7c3ae7449548e0d81a8ff5d1a2fb5bd1502d82727b3529e889cad8093bb8cd83",
-    "numerical-methods-atlas/validation/quadpack-domain-selection/index.html": "e11c1e6b42a662cee3b99e315f3d71f5b26e8f9c1ac7a1e6468cc55c1bed5458",
-    "numerical-methods-atlas/validation/quantum-box-ho/index.html": "7a6d640e649ba4342ac3a210d2d409f74c85b246d90332d47a390fa648cd0116",
+    "numerical-methods-atlas/solutions/index.html": "a3019f4881b6c5ea5a20176fd9e4e50e5fbe55eadf4f5fce2351c47911d2186d",
+    "numerical-methods-atlas/validation/annular-viscous-mms/index.html": "fe9bf4bb278adaea2f638e3d1160970953944ed0ad1c2ab9cf120720c6633821",
+    "numerical-methods-atlas/validation/bfgs-lbfgs-controls/index.html": "142cc70758da688dff29621062a53b620e7401018ddfd5ad8f6605ee1d904420",
+    "numerical-methods-atlas/validation/bratu-distributed-vjp/index.html": "00d0a7191ea05863ccb6f16cf7e557d52b6aa8af3445f90317383a381a338c39",
+    "numerical-methods-atlas/validation/bratu-fold-continuation/index.html": "6899254471cd441259c3cf6d94045d9bebcf34ceac56a71aea67f32cfd79a21c",
+    "numerical-methods-atlas/validation/bratu-fold-sensitivity/index.html": "9bdf3b25f967cbf9e4df2c57fdd89ebe641cee924d488487a8451e1732059414",
+    "numerical-methods-atlas/validation/bratu-gn-lm-bounds/index.html": "2fafd3c1277b9d8444f7d7af4b31a5cf3c751fb0dfd21d2ab809cec3b79ba74d",
+    "numerical-methods-atlas/validation/bratu-matrix-free-jfnk/index.html": "6454441f32ed2034c93a223bfa379d57e75195a8b8adee5d3a214ae2673ad2c5",
+    "numerical-methods-atlas/validation/bratu-noise-regularization/index.html": "3e3e4bdada6ae970bab2d652239147821232f1d4c47f2a3a1355c6dd37ce9d16",
+    "numerical-methods-atlas/validation/cavity-ghia-re100/index.html": "50a25f46d0a21cdd069f9a570097d3c9a655e43d3ed19333a4343a895a42db6a",
+    "numerical-methods-atlas/validation/checkerboard-diffusion/index.html": "f4282a43c28c42e1b84398b3529b51e90a8f7d417cc70f56570712171b9cebea",
+    "numerical-methods-atlas/validation/circular-alfven-refinement/index.html": "9982471844f96ec84d468dfc36632f28473fc6ff097a1b6ca482143b558912ae",
+    "numerical-methods-atlas/validation/correlated-gaussian-mcmc/index.html": "bd7264d06165e43ab21800c8844579e487a0dd92e2b80223a339e038cfc8491a",
+    "numerical-methods-atlas/validation/cylinder-mie2d/index.html": "1e7caad25b355d69a6bc692a4e0b84808b8ed5d58558712fc70374fc8331a90b",
+    "numerical-methods-atlas/validation/deterministic-thermostat-contrasts/index.html": "6ba0269c69e435c0b05b1b1e679c14a2ffae26855922edfa9b62b4c6fdb86b45",
+    "numerical-methods-atlas/validation/diffusion-discrete-adjoint/index.html": "5c8816d9357d65529c24385522fac9b9f5218b9d3c0903906129b9052b809922",
+    "numerical-methods-atlas/validation/dispersive-grazing-pml/index.html": "5ed814aa6a7b7aa4dfbfc3e61abe923dcf0b40cff0ad814d49fcb9cc7e8bd36b",
+    "numerical-methods-atlas/validation/double-mach-reflection/index.html": "2b107e32a1667de8492df515073eae1e56a98bc94e7396346fd3559cdb9329eb",
+    "numerical-methods-atlas/validation/dry-bed-dam-break/index.html": "67a1da17b489c1312c684e89015d07fd2648ede3f462869c52123c8516af5f4a",
+    "numerical-methods-atlas/validation/dsmc-couette/index.html": "81b8d55a7785a5d711b3c98418a2c0e41c2eb84f46b64e9a533c9f62c9cce844",
+    "numerical-methods-atlas/validation/dsmc-planar-shock/index.html": "942e8bdcd932022db72dd6b8d407b7093838a262504d5d64cfef0567f29af01b",
+    "numerical-methods-atlas/validation/enzyme-qssa/index.html": "cdc555e66d83cdeba212adadedbb71d6f2d934ee47a0749c44e69c73ceebda48",
+    "numerical-methods-atlas/validation/euler-double-rarefaction-positivity/index.html": "54042f0ca7489bff6d782597f17cec3cfde46e0ee21f4ada46c30ffb09af15ba",
+    "numerical-methods-atlas/validation/fem-mass-eigen/index.html": "34ef0377e0592b0b7e1e4b9ddef6bd75ce57bcb4a4f9feaf66ed64cc86bceeec",
+    "numerical-methods-atlas/validation/fisher-kpp-special-front/index.html": "48ea2db2bcf8a42c3996ac536bbe000c043a08bb0ca42a279d2f2549f5a60a81",
+    "numerical-methods-atlas/validation/fmm3d-inverse-r/index.html": "c650b9f3865f90bf8bb5d6ae9b10685ba2d26fa885851b8579a9ff3438927df8",
+    "numerical-methods-atlas/validation/fno-periodic-heat/index.html": "3e5534089c6150d2ef991959fc25e701656902e710ac2d6bfb15d34a789388a9",
+    "numerical-methods-atlas/validation/forward-step-m3/index.html": "e58c0779f42c5e8b551d5d764ec3772af2a9b95417698c24c462e4524d2a87ea",
+    "numerical-methods-atlas/validation/gbm-milstein-strong/index.html": "9ec9882b196f3c758291626e923011fa2e70b9de6a59400078f8e8742779fab9",
+    "numerical-methods-atlas/validation/gbm-weak-moments/index.html": "1fd813073aa4d39331e5a7f0a368d1d4ff7b35f9149b0dadfda8eb2e0f41dcec",
+    "numerical-methods-atlas/validation/gk15-double-exponential/index.html": "7f52ea1aab172cbf472e7818acfb25b0e26137a1ddd34137014fd9c712ba99c6",
+    "numerical-methods-atlas/validation/globalization-difficult-starts/index.html": "c553dd50d8636b99a1794799a396f0adff84f62ff9ddcfd566229617fe78428e",
+    "numerical-methods-atlas/validation/gravity-kepler/index.html": "0daf7a8924abeabee6212f47a7b5627d1aa137553a03458e8a3aa81b404693d3",
+    "numerical-methods-atlas/validation/gsph-sod/index.html": "d10a1a0395e5831b75c4c4028cc9c34fc619a8648aeb218c5a935c6e1ca08116",
+    "numerical-methods-atlas/validation/guderley-implosion/index.html": "d5a1d725000687d655c10f4a4609b4e1c3d4cc3ee8508a145ef6ec31716885cb",
+    "numerical-methods-atlas/validation/h2-rhf-uhf-fci/index.html": "45594e0bfe0194985b99be6ca8a4656177f4df15dc541a76c2af80762f362e92",
+    "numerical-methods-atlas/validation/h3plus-mp2-fci/index.html": "34e564018334d541d9c8d0c7ee38c0def3844c5bde3be1faf7e91121db7dc9fb",
+    "numerical-methods-atlas/validation/haar-mallat-boundary-threshold/index.html": "e3d45ff92221d90759572779a2c96a5fc98a99a7b88db0000022e51460a6cdfa",
+    "numerical-methods-atlas/validation/hessian-vector-products/index.html": "90d7cd1edb0a0ff92d69e10e16bbc7024646556d4748de5675a3649f78d02432",
+    "numerical-methods-atlas/validation/high-index-pendulum/index.html": "34f44c0a377a3adfe8be773a7afe00c9a278dbc48a2f861d07e3e49a1009d465",
+    "numerical-methods-atlas/validation/hodgkin-huxley-controls/index.html": "f2a0421f2919dd4b84c0f06f2661eae37ccd2e3723bf9a555584922ce82e5937",
+    "numerical-methods-atlas/validation/immigration-death-ssa/index.html": "76c3fafa1cbe14785b8bc3aa7233e20b59a1651502d8c8a5b15dd4c7554090da",
+    "numerical-methods-atlas/validation/index1-dae-consistent-initialization/index.html": "cc074efb106922d4fa13296f17e58ac4687667fab06ded37d52c456547fc6e9f",
+    "numerical-methods-atlas/validation/isotropic-scattering-slab/index.html": "d2c2feda960e0dbb6c1dba5335dc3a89f205165fb5d169ee8fe95a56af7154d6",
+    "numerical-methods-atlas/validation/jameson-steady-linear-modes/index.html": "d7fbbe9deff58fd395771994b92630407902cb634d34e23ef9648bc67073e92b",
+    "numerical-methods-atlas/validation/keller-segel-forced-flux/index.html": "a26876dc8c656908f677a0fca30b836775c61ffb7c55345a44b3eef8c770875f",
+    "numerical-methods-atlas/validation/kepler-eccentricity/index.html": "0f1e86a138b7e128d2329743763c9976a498d2ce22aa3a2048238abdbc71d551",
+    "numerical-methods-atlas/validation/kh-initial-growth/index.html": "fe419f8dce0ea64a062cfb09491d3686d024b307239701a40c532f2bfabfeb69",
+    "numerical-methods-atlas/validation/kink-branch-derivatives/index.html": "283e0c69c61de76ff570ce3f0feea150cfe19187d5963e1e61dda8f441e0d3b4",
+    "numerical-methods-atlas/validation/lbm-annular-couette-control/index.html": "571b12eca7ac05d2029953b60ba5a26091c8fc29bd621c03a9449b34ba8d0f46",
+    "numerical-methods-atlas/validation/lbm-cavity-re100/index.html": "dc543bbc90ed0ce456c29f0ebbda3bb9e395ab8383ffe6c294bae321c3dbdba1",
+    "numerical-methods-atlas/validation/lbm-taylor-green/index.html": "636e7877ab2aa4f5f214ce61c1b0f4017d940c377cea3518b7d0602050d4fc0c",
+    "numerical-methods-atlas/validation/lorentz-oblique-sp/index.html": "d0c91d349d5d2db324da0e1d5e423213c3f4adc717de2ade4ad7dcdfe5f3a068",
+    "numerical-methods-atlas/validation/low-mach-vortex/index.html": "5e470cc144650ce3ee99faa37de1724b05685fbfdccfd03c7d5a7ff51ac7cb39",
+    "numerical-methods-atlas/validation/lshape-fem/index.html": "bdd3c48199e966b07db23f4611cf75af0bdf0ff3e1d8ee45c030bd660789eb32",
+    "numerical-methods-atlas/validation/multifrequency-resonance/index.html": "b419444a111191d43cfbe2849ffd844a7574c08773f00c36c4749f9b1d8ecce8",
+    "numerical-methods-atlas/validation/neutral-slab-yb/index.html": "f80b2ccbce1a2c4139f84c4624d8594e44b9e7191f3a7555e4edcfb3d6db755a",
+    "numerical-methods-atlas/validation/noh-cartesian-2d/index.html": "bedcaa32bc4382034be2bf480b95428113adfc208a0910a722c2dd612254d3d2",
+    "numerical-methods-atlas/validation/normal-tail-importance/index.html": "0cc3888b2dd53459a1088e78d287ada05013e031b70b916573ed92078036d586",
+    "numerical-methods-atlas/validation/periodic-projector-occupations/index.html": "ebf02511ec0b66e2e34f552ebc029a45a46f78e26a62d91e495ef3f1382351a5",
+    "numerical-methods-atlas/validation/pic-independent-spatial/index.html": "e53183dfc5482e43656b2523a3b04d75d7f86de403ff6ff963303db645d21700",
+    "numerical-methods-atlas/validation/pinn-poisson/index.html": "3a3102c3c414ca07b531feefaf99dac3d7c45874c0ff6ae1c1f0b17fac0e65bd",
+    "numerical-methods-atlas/validation/pivoted-direct-refinement/index.html": "f1e09b0fc0374ea23aa7c9ee9d7735aaedf7403556f69bb522f3fc32736f5ecf",
+    "numerical-methods-atlas/validation/poisson-neumann/index.html": "450cff59f103b4fd73646834153b879c6f57fae2f05372585840f9547f0353db",
+    "numerical-methods-atlas/validation/postshock-orszag-tang/index.html": "cd6b87e788e31a7439d24c933302a276710823658d03514d9c0564bec4758168",
+    "numerical-methods-atlas/validation/projected-canonical-dof/index.html": "7515ba9ea1b73ec62a5de03ce96d13c23588df27dbcdcbb73ae15061020a0646",
+    "numerical-methods-atlas/validation/quadpack-domain-selection/index.html": "66719e1582dca6c8de70c71bc33f1073392c15583e8b747b530d8ba8df2eb1d7",
+    "numerical-methods-atlas/validation/quantum-box-ho/index.html": "2d0b3af97311653436c46bee677b64ed6b3c1074cfbdfb0d9792d6a2c868daac",
     "numerical-methods-atlas/validation/releases.json": "108059ffd2f459ca6f8997feefd37656cf1ee94c89c5e220406c10f2ee90c47e",
-    "numerical-methods-atlas/validation/restarted-shift-invert/index.html": "acef363a7ecffcabc02358c70d7ad9af27002b14ff2858ad74926c2ca97143a3",
-    "numerical-methods-atlas/validation/reverse-vjp-duality/index.html": "f7321e725acb06382f3f8276fa8bf07e7c804797bab86aba3bd058cdcdafeb06",
-    "numerical-methods-atlas/validation/rk45-dense-events/index.html": "86aeeff1d4daf22b8d9b70586898f981fd7921473ece7b8dc6c7766d31c4126e",
-    "numerical-methods-atlas/validation/robertson-conservation-dae/index.html": "a9027f53bef32c7e5c4752da3429be74d9c6cea7efcdaf56d80433afe9b5f6c0",
-    "numerical-methods-atlas/validation/robertson-stiff-kinetics/index.html": "b45670dda488f45ee3daaf9601a8bb42a7864c70327300d76e7e16668e9a7da9",
-    "numerical-methods-atlas/validation/runge-barycentric-clenshaw/index.html": "c4d0eb611301ea95bb8a7555d2a6d29cf38ee7bc6665d4dc049ac8ac8d3f03b6",
-    "numerical-methods-atlas/validation/saltzman-ale-piston/index.html": "ae8c41e37eddfa440fb84e632192266185a99fc82f63f5192d3b0da29294be6e",
-    "numerical-methods-atlas/validation/schnakenberg-2d-boundary-modes/index.html": "c23ddfc2536804008ba3099e87b017efaf448743da2ae354562c00c3791e6018",
-    "numerical-methods-atlas/validation/sedov-blast/index.html": "7a5f4a3f9698be42f94260169d7cbc3a5dc70c60da20a9f7a9182b1773520372",
-    "numerical-methods-atlas/validation/shadow-absorber2d/index.html": "594e6a8a34cf1b79f833c491b9477721cb5c07443d7e9eeeda5135d03b221df1",
-    "numerical-methods-atlas/validation/shake-rattle-pendulum/index.html": "dd38adbad2c908accef0d75aec91141dd2f9195c74448b36e3f92a3d47e22db3",
-    "numerical-methods-atlas/validation/sph-pressure-acoustics/index.html": "3efc4867cfde809bf6907786065af60d38f21ce185dafbf64d79c585f5f77b25",
-    "numerical-methods-atlas/validation/spline-shape-controls/index.html": "4b0fda3a04057175ab3fe2074b160ee03071eb894ea4db8e5ce5eb9f4e49792f",
-    "numerical-methods-atlas/validation/srhd-collision/index.html": "1b07f3a1c4d4f01c19cbf472e72778869b047adfc7cc09eea2275596431ca673",
-    "numerical-methods-atlas/validation/srmhd-alfven/index.html": "bba52a575f6041bea1e01895e311efde66962d6f9ddc9ffcfa9697e27905f1e4",
-    "numerical-methods-atlas/validation/strang-boundary-order-reduction/index.html": "df57c410cf4379ed676b9e8f012dc2ebd0f10c8a678cb20ba096cdc71cac9b95",
-    "numerical-methods-atlas/validation/su-olson-diffusion1996/index.html": "af3b754e65d7787fe0ad2b5c675bd3af81d05d0db501dd5232471eb0ee514760",
-    "numerical-methods-atlas/validation/swashes-topography/index.html": "98f1d7ff9634814322f48ee476de8cb4938932b046efc7014864ab41a4ed2eb1",
-    "numerical-methods-atlas/validation/symmetric-saddle-minres/index.html": "7b1759fa66c1151fd973cd82cf3fdf967834f8ec661c57332dffc740dd206503",
-    "numerical-methods-atlas/validation/tensor-smolyak-dimensions/index.html": "7d4d918135e19c653d983cdb82357fcebb399a0eecb407192ed83b057701e473",
-    "numerical-methods-atlas/validation/thermal-landau-damping/index.html": "ca954fa862985aa179113ab2ed39cdd766b97b0452d8c4197668de83becd74bb",
-    "numerical-methods-atlas/validation/thermal-two-stream/index.html": "ff3728f94eb0613715bbdb4b88a397c27e994756f90a9ce8a4c497ab6a953905",
-    "numerical-methods-atlas/validation/two-state-bo-cp-ou/index.html": "b20f6c1a561041b4f0d420812ab4146333fd25141c7c84d3a49e0d6fc49b028c",
+    "numerical-methods-atlas/validation/restarted-shift-invert/index.html": "5a9bd6b59fe78bf73d8d5923e95a54223916d0d65aca4cb277b072d3da154abd",
+    "numerical-methods-atlas/validation/reverse-vjp-duality/index.html": "3877e4204a0e9c369a739071457598972630fe278eed505671609a8d5bc843ab",
+    "numerical-methods-atlas/validation/rk45-dense-events/index.html": "2d672dc1c84177a39f2db96590afd58bfc235b1948b4263e87f0ce886bc4e71c",
+    "numerical-methods-atlas/validation/robertson-conservation-dae/index.html": "b928824bc3434dccea19005db0aa02a9a74cb30274b7af95cb759887df2047c1",
+    "numerical-methods-atlas/validation/robertson-stiff-kinetics/index.html": "156d2a0db4d9f83483a59c540ca0e6fb6ae656c3ae31d1e4e67c8e566e9b0b52",
+    "numerical-methods-atlas/validation/runge-barycentric-clenshaw/index.html": "9a952195f9ee9f75bddd421c04eb0f08cea41e568d1b1618e70bb3b33ec3f6ed",
+    "numerical-methods-atlas/validation/saltzman-ale-piston/index.html": "ae91aa158aafd84075ed381c7e885567ed866c9c7d4714d0a29d910d3320220f",
+    "numerical-methods-atlas/validation/schnakenberg-2d-boundary-modes/index.html": "fce37c97042d929fed9d7e84bc4bfc4d20ad9fde94e6bd3b52e011d07ad278b7",
+    "numerical-methods-atlas/validation/sedov-blast/index.html": "6c5b6eec454530ab69a367f10faea4495aca9c2d23022dd82a94841c64763255",
+    "numerical-methods-atlas/validation/shadow-absorber2d/index.html": "404c317286de50ac9d3579d57b92d81cb5795e3043a05a4b9c46f280bb477e0c",
+    "numerical-methods-atlas/validation/shake-rattle-pendulum/index.html": "d0ca4e4c0d22cca3c2ccb41528020d252c9f8dabece39e25482f2549b3890727",
+    "numerical-methods-atlas/validation/sph-pressure-acoustics/index.html": "8eac03b93e4f134e4915a8b8bf60b2e641d33359df3c0c3e2d7c1654abad61ba",
+    "numerical-methods-atlas/validation/spline-shape-controls/index.html": "23838e06a288144f3938fd8d72d72cfdf7c0dd63429bb8497a17622b0a8beb7d",
+    "numerical-methods-atlas/validation/srhd-collision/index.html": "237a32a3012916021c94632d08f270d4ac6b3ffb076a036701de188751c72182",
+    "numerical-methods-atlas/validation/srmhd-alfven/index.html": "163be86600505f05b0ef098df3f83dd38549674a4b2d4c6dd8cbee3d072cea0a",
+    "numerical-methods-atlas/validation/strang-boundary-order-reduction/index.html": "9028bea33686a1596bfca983ac10e090c93582f0217e0bf5a3e7542fa53cb28f",
+    "numerical-methods-atlas/validation/su-olson-diffusion1996/index.html": "212baa20d8b4f5fe303b1fcbb28ac7b27b9f36363c2d0abe2789beb764c3b843",
+    "numerical-methods-atlas/validation/swashes-topography/index.html": "83df3d6c851604ea127ba47453161f5eff8d88d706132e07eb0a2a6b03617737",
+    "numerical-methods-atlas/validation/symmetric-saddle-minres/index.html": "68640d0fbc30098e3aa91630b5568d6d380a1de40e9a1c773a5266958426bb92",
+    "numerical-methods-atlas/validation/tensor-smolyak-dimensions/index.html": "aef9331cf1b35f844ade5c4594a888c261412830ba03220eaecee584ec514388",
+    "numerical-methods-atlas/validation/thermal-landau-damping/index.html": "04b17e1a2e4ac072f7da0a6b9cfb493c27b327ad04fcf54ac65180cfcfcf430e",
+    "numerical-methods-atlas/validation/thermal-two-stream/index.html": "9c0452cd09f854e431238e6d55d9bb5b0d458414f226167dd92963b00c9d4839",
+    "numerical-methods-atlas/validation/two-state-bo-cp-ou/index.html": "6b43594eee9885dc9145e0a47bda3201c3e21b4d90b88a53b7cf533f1d1a4afc",
     "numerical-methods-atlas/validation/verification/2026-11-23-batch13-17-public.json": "d84d08cb4d25c00250a273cdf3c200da4c16d1958948701f2cc957ffcf74f48d",
     "numerical-methods-atlas/validation/verification/2026-11-23-batch18-27-public.json": "cc6cdf4f041243e21657d56ead41d8ccf0c78bc13861fa9d20407e1e58ed8b2b",
     "numerical-methods-atlas/validation/verification/2026-11-23-euler-positivity-public.json": "6d219b1fe34353e9a6634d64c8379d3a7dab6b324b538b35ecb695f5a584e757",
@@ -12265,9 +12265,9 @@
     "numerical-methods-atlas/validation/verification/2026-11-24-batch58-67-public.json": "dae69e4ff9553208d0fa497abcc47dea42548ddeb6d9f5ba66e474e5b10580d9",
     "numerical-methods-atlas/validation/verification/2026-11-24-batch68-77-public.json": "bec3f4aa9635daa8f64aabd6c0e572b0adc1d0b43de546d46c287bea826f71f8",
     "numerical-methods-atlas/validation/verification/2026-11-25-batch78-87-public.json": "94d4bd9e3cad2cb176e863e20f021cc4ed4c3f68759589f9a1e30e1654eb4c9e",
-    "numerical-methods-atlas/validation/wall-manufactured/index.html": "4111ce25df9acaf852630f6ef0d2c6e309fa09399905cda2163a74fb6da4efe7",
-    "numerical-methods-atlas/validation/weno-critical-epsilon/index.html": "d49df2f9140d607d55467f069959908533571a179864ff9b205a3f9f76b0c636",
-    "numerical-methods-atlas/validation/williamson-sphere-transport/index.html": "a50952e32e422a94babcaf79fa8cf3586efc792f172b476cd2b2a6624bba2fb3",
-    "numerical-methods-atlas/validation/zalesak-rotation/index.html": "b8f78dcfe17bbf1c58845a16ada63ac1e1eb3fd7785e8d63ca6382618baa09eb"
+    "numerical-methods-atlas/validation/wall-manufactured/index.html": "846850cc770988b01613594f204949930b8901d05b6686625f416278784f228c",
+    "numerical-methods-atlas/validation/weno-critical-epsilon/index.html": "03abd2539ce1ee6cf2bc0fad2a2a74cef2d9fa05c0e1ec1effac9a194377db8f",
+    "numerical-methods-atlas/validation/williamson-sphere-transport/index.html": "abc6badbd8cbd38abdf7df0d14fb15c6566b41169348c1feeb3bfca48b41a273",
+    "numerical-methods-atlas/validation/zalesak-rotation/index.html": "a1f50c4c8bf6ac627c6ac037a2c55186b2facdc85d51e22b2b3fbb4d9693d86b"
   }
 }

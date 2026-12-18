@@ -33,3 +33,20 @@ test('every published Atlas HTML route has an English interface or an English co
  assert.equal(result.status,0,result.stdout+result.stderr);
  const report=JSON.parse(result.stdout);assert.ok(report.html_pages>=946);assert.equal(report.errors.length,0);
 });
+
+test('native search extracts localized interface labels while retaining numerical and original text',()=>{
+ const code=String.raw`
+import runpy,sys
+sys.path.insert(0,'scripts')
+parser=runpy.run_path('scripts/build-atlas-search.py')['PublishedText']
+for language,label in [('en','Metric'),('ja','量')]:
+ p=parser(language);p.feed('<main><h1>Reference</h1><table><th><span data-ui-ja="量" data-ui-en="Metric">量 / metric</span></th><td>0.125</td></table><p>Original alias</p></main>')
+ text=''.join(p.parts)
+ assert label in text and '0.125' in text and 'Original alias' in text
+ assert '量 / metric' not in text
+ if language=='en':assert '量' not in text
+print('localized search extraction passed')
+`;
+ const result=spawnSync(process.env.PYTHON||'python3',['-B','-c',code],{encoding:'utf8'});
+ assert.equal(result.status,0,result.stdout+result.stderr);
+});

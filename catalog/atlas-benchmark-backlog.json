@@ -80,245 +80,245 @@
       "id": "compressible-fluid",
       "title": {
         "ja": "圧縮性流体・強衝撃波",
-        "en": "圧縮性流体・強衝撃波"
+        "en": "Compressible flow and strong shocks"
       }
     },
     {
       "id": "advection-reconstruction",
       "title": {
         "ja": "移流・再構築・正値性",
-        "en": "移流・再構築・正値性"
+        "en": "Advection, reconstruction and positivity"
       }
     },
     {
       "id": "shallow-water",
       "title": {
         "ja": "浅水・地形・wet/dry",
-        "en": "浅水・地形・wet/dry"
+        "en": "Shallow water, topography and wetting/drying"
       }
     },
     {
       "id": "incompressible",
       "title": {
         "ja": "非圧縮流・壁境界",
-        "en": "非圧縮流・壁境界"
+        "en": "Incompressible flow and wall boundaries"
       }
     },
     {
       "id": "mhd",
       "title": {
         "ja": "非相対論的MHD・CT/GLM/HLLD",
-        "en": "非相対論的MHD・CT/GLM/HLLD"
+        "en": "Nonrelativistic MHD: CT, GLM and HLLD"
       }
     },
     {
       "id": "mesh-coordinate",
       "title": {
         "ja": "格子・座標・非構造FEM",
-        "en": "格子・座標・非構造FEM"
+        "en": "Meshes, coordinates and unstructured FEM"
       }
     },
     {
       "id": "ale-geophysical",
       "title": {
         "ja": "ALE・地球流体・球面格子",
-        "en": "ALE・地球流体・球面格子"
+        "en": "ALE, geophysical flow and spherical meshes"
       }
     },
     {
       "id": "relativistic-fluid",
       "title": {
         "ja": "相対論的流体・SRMHD",
-        "en": "相対論的流体・SRMHD"
+        "en": "Relativistic hydrodynamics and SRMHD"
       }
     },
     {
       "id": "elliptic-poisson",
       "title": {
         "ja": "楕円型・Poisson",
-        "en": "楕円型・Poisson"
+        "en": "Elliptic equations and Poisson problems"
       }
     },
     {
       "id": "gravity-electrostatics-multipole",
       "title": {
         "ja": "重力・周期静電場・多重極",
-        "en": "重力・周期静電場・多重極"
+        "en": "Gravity, periodic electrostatics and multipoles"
       }
     },
     {
       "id": "pic",
       "title": {
         "ja": "PIC・プラズマ",
-        "en": "PIC・プラズマ"
+        "en": "PIC and plasma"
       }
     },
     {
       "id": "dsmc",
       "title": {
         "ja": "DSMC・希薄気体",
-        "en": "DSMC・希薄気体"
+        "en": "DSMC and rarefied gases"
       }
     },
     {
       "id": "lbm",
       "title": {
         "ja": "LBM・格子Boltzmann",
-        "en": "LBM・格子Boltzmann"
+        "en": "LBM and lattice Boltzmann methods"
       }
     },
     {
       "id": "radiation",
       "title": {
         "ja": "輻射輸送",
-        "en": "輻射輸送"
+        "en": "Radiative transfer"
       }
     },
     {
       "id": "stochastic",
       "title": {
         "ja": "確率MC・MCMC・SDE",
-        "en": "確率MC・MCMC・SDE"
+        "en": "Stochastic MC, MCMC and SDEs"
       }
     },
     {
       "id": "maxwell-fdtd",
       "title": {
         "ja": "Maxwell・FDTD",
-        "en": "Maxwell・FDTD"
+        "en": "Maxwell equations and FDTD"
       }
     },
     {
       "id": "linear-algebra",
       "title": {
         "ja": "線形代数・連立一次方程式",
-        "en": "線形代数・連立一次方程式"
+        "en": "Linear algebra and linear systems"
       }
     },
     {
       "id": "eigenvalues",
       "title": {
         "ja": "固有値・特異値問題",
-        "en": "固有値・特異値問題"
+        "en": "Eigenvalue and singular-value problems"
       }
     },
     {
       "id": "nonlinear",
       "title": {
         "ja": "非線形方程式・大域化",
-        "en": "非線形方程式・大域化"
+        "en": "Nonlinear equations and globalization"
       }
     },
     {
       "id": "automatic-differentiation",
       "title": {
         "ja": "自動微分",
-        "en": "自動微分"
+        "en": "Automatic differentiation"
       }
     },
     {
       "id": "sensitivity-adjoint",
       "title": {
         "ja": "陰関数微分・感度・随伴法",
-        "en": "陰関数微分・感度・随伴法"
+        "en": "Implicit differentiation, sensitivities and adjoints"
       }
     },
     {
       "id": "inverse-optimization",
       "title": {
         "ja": "逆問題・最適化・正則化",
-        "en": "逆問題・最適化・正則化"
+        "en": "Inverse problems, optimization and regularization"
       }
     },
     {
       "id": "ode-time",
       "title": {
         "ja": "ODE・時間積分",
-        "en": "ODE・時間積分"
+        "en": "ODEs and time integration"
       }
     },
     {
       "id": "dae",
       "title": {
         "ja": "微分代数方程式 DAE",
-        "en": "微分代数方程式 DAE"
+        "en": "Differential-algebraic equations (DAEs)"
       }
     },
     {
       "id": "geometric",
       "title": {
         "ja": "幾何積分・Hamilton 系",
-        "en": "幾何積分・Hamilton 系"
+        "en": "Geometric integration and Hamiltonian systems"
       }
     },
     {
       "id": "quadrature",
       "title": {
         "ja": "数値求積",
-        "en": "数値求積"
+        "en": "Numerical quadrature"
       }
     },
     {
       "id": "interpolation-approximation",
       "title": {
         "ja": "補間・近似・ウェーブレット",
-        "en": "補間・近似・ウェーブレット"
+        "en": "Interpolation, approximation and wavelets"
       }
     },
     {
       "id": "pinn-neural-operators",
       "title": {
         "ja": "PINN・ニューラル演算子",
-        "en": "PINN・ニューラル演算子"
+        "en": "PINNs and neural operators"
       }
     },
     {
       "id": "biology-ode",
       "title": {
         "ja": "生物・化学反応のODE／確率反応",
-        "en": "生物・化学反応のODE／確率反応"
+        "en": "Biological and chemical ODEs and stochastic reactions"
       }
     },
     {
       "id": "biology-space",
       "title": {
         "ja": "反応拡散・生物の空間モデル",
-        "en": "反応拡散・生物の空間モデル"
+        "en": "Reaction–diffusion and spatial biological models"
       }
     },
     {
       "id": "thermostats-md",
       "title": {
         "ja": "古典分子動力学・温度制御",
-        "en": "古典分子動力学・温度制御"
+        "en": "Classical molecular dynamics and thermostats"
       }
     },
     {
       "id": "quantum-atomic",
       "title": {
         "ja": "Schrödinger・孤立原子",
-        "en": "Schrödinger・孤立原子"
+        "en": "Schrödinger equations and isolated atoms"
       }
     },
     {
       "id": "quantum-molecule",
       "title": {
         "ja": "分子HF・電子相関",
-        "en": "分子HF・電子相関"
+        "en": "Molecular HF and electron correlation"
       }
     },
     {
       "id": "quantum-periodic",
       "title": {
         "ja": "周期DFT・力・第一原理MD",
-        "en": "周期DFT・力・第一原理MD"
+        "en": "Periodic DFT, forces and first-principles MD"
       }
     },
     {
       "id": "sph-gsph",
       "title": {
         "ja": "SPH・Godunov SPH",
-        "en": "SPH・Godunov SPH"
+        "en": "SPH and Godunov SPH"
       }
     }
   ],
@@ -328,7 +328,7 @@
       "field_id": "compressible-fluid",
       "title": {
         "ja": "Noh問題：収束流と外向き強衝撃波",
-        "en": "Noh問題：収束流と外向き強衝撃波"
+        "en": "Noh problem: converging flow and a strong outward shock"
       },
       "detail_language": "ja",
       "priority": "P1",
@@ -409,7 +409,7 @@
       "sequence": 1,
       "survey_title": {
         "ja": "Nohの強い収束衝撃波",
-        "en": "Nohの強い収束衝撃波"
+        "en": "Strong converging Noh shock"
       }
     },
     {
@@ -417,7 +417,7 @@
       "field_id": "cross-cutting",
       "title": {
         "ja": "既存の検証済み解を参照解カードへ登録",
-        "en": "既存の検証済み解を参照解カードへ登録"
+        "en": "Register existing verified solutions as reference-solution cards"
       },
       "detail_language": "ja",
       "priority": "P0",
@@ -463,7 +463,7 @@
       "field_id": "cross-cutting",
       "title": {
         "ja": "出典を原問題・解の導出・数値手法・参照実装に分ける",
-        "en": "出典を原問題・解の導出・数値手法・参照実装に分ける"
+        "en": "Distinguish sources for the problem, solution derivation, numerical method and reference implementation"
       },
       "detail_language": "ja",
       "priority": "P0",
@@ -505,7 +505,7 @@
       "field_id": "cross-cutting",
       "title": {
         "ja": "連続厳密解・半解析解・製造解・離散厳密解・独立数値参照を区別",
-        "en": "連続厳密解・半解析解・製造解・離散厳密解・独立数値参照を区別"
+        "en": "Distinguish continuous exact, semi-analytic, manufactured, discrete exact and independent numerical references"
       },
       "detail_language": "ja",
       "priority": "P0",
@@ -548,7 +548,7 @@
       "field_id": "cross-cutting",
       "title": {
         "ja": "各テストを入力・誤差・収束・受入条件まで揃える",
-        "en": "各テストを入力・誤差・収束・受入条件まで揃える"
+        "en": "Complete every test with inputs, errors, convergence and acceptance criteria"
       },
       "detail_language": "ja",
       "priority": "P0",
@@ -591,7 +591,7 @@
       "field_id": "cross-cutting",
       "title": {
         "ja": "FMM原著レコードの古い未実装注記を修正候補にする",
-        "en": "FMM原著レコードの古い未実装注記を修正候補にする"
+        "en": "Propose a correction to the obsolete unimplemented-status note in the original FMM record"
       },
       "detail_language": "ja",
       "priority": "P0",
@@ -794,7 +794,7 @@
       "field_id": "compressible-fluid",
       "title": {
         "ja": "低Mach前処理の限定した渦検証",
-        "en": "低Mach前処理の限定した渦検証"
+        "en": "Scoped vortex verification for low-Mach preconditioning"
       },
       "detail_language": "ja",
       "priority": "P2",
@@ -991,7 +991,7 @@
       "field_id": "advection-reconstruction",
       "title": {
         "ja": "Eulerの段階ごとの完全離散正値性",
-        "en": "Eulerの段階ごとの完全離散正値性"
+        "en": "Fully discrete positivity at every Euler stage"
       },
       "detail_language": "ja",
       "priority": "P1",
@@ -1063,7 +1063,7 @@
       "field_id": "advection-reconstruction",
       "title": {
         "ja": "Zalesak型2D回転輸送・形状保持",
-        "en": "Zalesak型2D回転輸送・形状保持"
+        "en": "Zalesak-type 2D rotational transport and shape preservation"
       },
       "detail_language": "ja",
       "priority": "P2",
@@ -1128,7 +1128,7 @@
       "field_id": "advection-reconstruction",
       "title": {
         "ja": "WENO-Zの臨界点・epsilon依存の比較",
-        "en": "WENO-Zの臨界点・epsilon依存の比較"
+        "en": "Compare WENO-Z critical-point and epsilon dependence"
       },
       "detail_language": "ja",
       "priority": "P2",
@@ -1190,7 +1190,7 @@
       "field_id": "shallow-water",
       "title": {
         "ja": "SWASHESのlake at rest・地形上の定常解",
-        "en": "SWASHESのlake at rest・地形上の定常解"
+        "en": "SWASHES lake at rest and steady flow over topography"
       },
       "detail_language": "ja",
       "priority": "P1",
@@ -1254,7 +1254,7 @@
       "field_id": "shallow-water",
       "title": {
         "ja": "dry-bed参照を使うwetting/drying実行",
-        "en": "dry-bed参照を使うwetting/drying実行"
+        "en": "Execute wetting/drying cases against a dry-bed reference"
       },
       "detail_language": "ja",
       "priority": "P2",
@@ -1318,7 +1318,7 @@
       "field_id": "incompressible",
       "title": {
         "ja": "Ghiaのlid-driven cavity低Re比較",
-        "en": "Ghiaのlid-driven cavity低Re比較"
+        "en": "Compare a low-Re lid-driven cavity with Ghia data"
       },
       "detail_language": "ja",
       "priority": "P2",
@@ -1382,7 +1382,7 @@
       "field_id": "incompressible",
       "title": {
         "ja": "Blasiusまたは非周期の製造解による壁面検査",
-        "en": "Blasiusまたは非周期の製造解による壁面検査"
+        "en": "Wall checks using Blasius flow or a nonperiodic manufactured solution"
       },
       "detail_language": "ja",
       "priority": "P2",
@@ -1446,7 +1446,7 @@
       "field_id": "incompressible",
       "title": {
         "ja": "Kelvin–Helmholtz／Rayleigh–Taylorの初期成長と独立参照",
-        "en": "Kelvin–Helmholtz／Rayleigh–Taylorの初期成長と独立参照"
+        "en": "Kelvin–Helmholtz / Rayleigh–Taylor early growth and independent references"
       },
       "detail_language": "ja",
       "priority": "P2",
@@ -1512,7 +1512,7 @@
       "field_id": "mhd",
       "title": {
         "ja": "円偏波Alfvén波・磁場ループの独立比較と収束",
-        "en": "円偏波Alfvén波・磁場ループの独立比較と収束"
+        "en": "Independent comparisons and convergence for circularly polarized Alfvén waves and a magnetic loop"
       },
       "detail_language": "ja",
       "priority": "P1",
@@ -1574,7 +1574,7 @@
       "field_id": "mhd",
       "title": {
         "ja": "衝撃波後OTまたは標準rotorの限定検証",
-        "en": "衝撃波後OTまたは標準rotorの限定検証"
+        "en": "Scoped verification of post-shock Orszag–Tang flow or a standard rotor"
       },
       "detail_language": "ja",
       "priority": "P2",
@@ -1635,7 +1635,7 @@
       "field_id": "mesh-coordinate",
       "title": {
         "ja": "L字領域Poisson特異解と歪んだ三角形FEM",
-        "en": "L字領域Poisson特異解と歪んだ三角形FEM"
+        "en": "L-shaped-domain Poisson singularity and distorted triangular FEM"
       },
       "detail_language": "ja",
       "priority": "P2",
@@ -1701,7 +1701,7 @@
       "field_id": "mesh-coordinate",
       "title": {
         "ja": "円筒・曲線座標の環状領域PDE製造解",
-        "en": "円筒・曲線座標の環状領域PDE製造解"
+        "en": "Manufactured annular-domain PDE solutions in cylindrical / curvilinear coordinates"
       },
       "detail_language": "ja",
       "priority": "P2",
@@ -1762,7 +1762,7 @@
       "field_id": "ale-geophysical",
       "title": {
         "ja": "非一様移動格子輸送、その後Saltzman歪み格子ピストン",
-        "en": "非一様移動格子輸送、その後Saltzman歪み格子ピストン"
+        "en": "Nonuniform moving-mesh transport, followed by a Saltzman distorted-mesh piston"
       },
       "detail_language": "ja",
       "priority": "P2",
@@ -1844,7 +1844,7 @@
       "field_id": "ale-geophysical",
       "title": {
         "ja": "回転浅水波の時間積分→Williamsonの限定した球面ケース",
-        "en": "回転浅水波の時間積分→Williamsonの限定した球面ケース"
+        "en": "Rotating shallow-water time integration, followed by a scoped Williamson spherical case"
       },
       "detail_language": "ja",
       "priority": "P2",
@@ -1948,7 +1948,7 @@
       "field_id": "relativistic-fluid",
       "title": {
         "ja": "Martí–Müller型1D相対論衝撃管",
-        "en": "Martí–Müller型1D相対論衝撃管"
+        "en": "Martí–Müller-type 1D relativistic shock tube"
       },
       "detail_language": "ja",
       "priority": "P2",
@@ -2004,7 +2004,7 @@
       "field_id": "relativistic-fluid",
       "title": {
         "ja": "SRMHDの固定Riemann/Alfvénケース",
-        "en": "SRMHDの固定Riemann/Alfvénケース"
+        "en": "Fixed SRMHD Riemann / Alfvén cases"
       },
       "detail_language": "ja",
       "priority": "P3",
@@ -2065,7 +2065,7 @@
       "field_id": "elliptic-poisson",
       "title": {
         "ja": "2Dの純Neumann・混合Robin製造解を、互換条件と平均値ゲージ込みで固定入力化",
-        "en": "2Dの純Neumann・混合Robin製造解を、互換条件と平均値ゲージ込みで固定入力化"
+        "en": "Fix 2D pure-Neumann and mixed-Robin manufactured cases with compatibility and mean-value gauges"
       },
       "detail_language": "ja",
       "priority": "P1",
@@ -2129,7 +2129,7 @@
       "field_id": "elliptic-poisson",
       "title": {
         "ja": "checkerboard係数ジャンプ／回転異方性拡散のMG・AMG比較",
-        "en": "checkerboard係数ジャンプ／回転異方性拡散のMG・AMG比較"
+        "en": "Compare MG and AMG for checkerboard coefficient jumps / rotated anisotropic diffusion"
       },
       "detail_language": "ja",
       "priority": "P2",
@@ -2188,7 +2188,7 @@
       "field_id": "elliptic-poisson",
       "title": {
         "ja": "Thomas法の原報と再録・関連章文献の役割整理",
-        "en": "Thomas法の原報と再録・関連章文献の役割整理"
+        "en": "Clarify the roles of the original Thomas-method report, reprints and related chapter references"
       },
       "detail_language": "ja",
       "priority": "P2",
@@ -2233,7 +2233,7 @@
       "field_id": "gravity-electrostatics-multipole",
       "title": {
         "ja": "中性スラブのYeh–Berkowitz補正／2D周期境界ベンチマーク",
-        "en": "中性スラブのYeh–Berkowitz補正／2D周期境界ベンチマーク"
+        "en": "Neutral-slab Yeh–Berkowitz correction / 2D-periodic-boundary benchmark"
       },
       "detail_language": "ja",
       "priority": "P2",
@@ -2291,7 +2291,7 @@
       "field_id": "gravity-electrostatics-multipole",
       "title": {
         "ja": "3D 1/r核／適応木のFMM",
-        "en": "3D 1/r核／適応木のFMM"
+        "en": "FMM with a 3D 1/r kernel / adaptive tree"
       },
       "detail_language": "ja",
       "priority": "P3",
@@ -2343,7 +2343,7 @@
       "field_id": "gravity-electrostatics-multipole",
       "title": {
         "ja": "Plummer球の短時間力学／2体軌道の重力時間積分",
-        "en": "Plummer球の短時間力学／2体軌道の重力時間積分"
+        "en": "Short-time Plummer-sphere dynamics / gravitational time integration of two-body orbits"
       },
       "detail_language": "ja",
       "priority": "P2",
@@ -2402,7 +2402,7 @@
       "field_id": "pic",
       "title": {
         "ja": "線形Landau減衰",
-        "en": "線形Landau減衰"
+        "en": "Linear Landau damping"
       },
       "detail_language": "ja",
       "priority": "P1",
@@ -2460,7 +2460,7 @@
       "field_id": "pic",
       "title": {
         "ja": "two-stream不安定性",
-        "en": "two-stream不安定性"
+        "en": "Two-stream instability"
       },
       "detail_language": "ja",
       "priority": "P2",
@@ -2514,7 +2514,7 @@
       "field_id": "pic",
       "title": {
         "ja": "PIC空間離散そのものの独立実装照合",
-        "en": "PIC空間離散そのものの独立実装照合"
+        "en": "Compare independent implementations of the PIC spatial discretization"
       },
       "detail_language": "ja",
       "priority": "P2",
@@ -2568,7 +2568,7 @@
       "field_id": "dsmc",
       "title": {
         "ja": "平板Couette流／Fourier熱伝導の希薄気体ベンチマーク",
-        "en": "平板Couette流／Fourier熱伝導の希薄気体ベンチマーク"
+        "en": "Rarefied-gas benchmarks for planar Couette flow / Fourier heat conduction"
       },
       "detail_language": "ja",
       "priority": "P1",
@@ -2627,7 +2627,7 @@
       "field_id": "dsmc",
       "title": {
         "ja": "平面定常衝撃波の構造（hard-sphere/VHS）",
-        "en": "平面定常衝撃波の構造（hard-sphere/VHS）"
+        "en": "Planar steady-shock structure (hard sphere / VHS)"
       },
       "detail_language": "ja",
       "priority": "P2",
@@ -2687,7 +2687,7 @@
       "field_id": "lbm",
       "title": {
         "ja": "Ghia lid-driven cavity（まずRe=100）",
-        "en": "Ghia lid-driven cavity（まずRe=100）"
+        "en": "Ghia lid-driven cavity, starting at Re = 100"
       },
       "detail_language": "ja",
       "priority": "P1",
@@ -2765,7 +2765,7 @@
       "field_id": "lbm",
       "title": {
         "ja": "LBM版2D Taylor–Green渦の時間・空間・Mach数誤差",
-        "en": "LBM版2D Taylor–Green渦の時間・空間・Mach数誤差"
+        "en": "Temporal, spatial and Mach-number errors of a 2D LBM Taylor–Green vortex"
       },
       "detail_language": "ja",
       "priority": "P1",
@@ -2833,7 +2833,7 @@
       "field_id": "lbm",
       "title": {
         "ja": "円柱後流／曲面境界のSchäfer–Turek型基準問題",
-        "en": "円柱後流／曲面境界のSchäfer–Turek型基準問題"
+        "en": "Schäfer–Turek-type cylinder-wake / curved-boundary benchmark"
       },
       "detail_language": "ja",
       "priority": "P2",
@@ -2919,7 +2919,7 @@
       "field_id": "radiation",
       "title": {
         "ja": "等方散乱平板の多重散乱ベンチマーク",
-        "en": "等方散乱平板の多重散乱ベンチマーク"
+        "en": "Multiple-scattering benchmark in an isotropically scattering slab"
       },
       "detail_language": "ja",
       "priority": "P1",
@@ -2983,7 +2983,7 @@
       "field_id": "radiation",
       "title": {
         "ja": "Su–Olson非平衡輻射輸送／Marshak波",
-        "en": "Su–Olson非平衡輻射輸送／Marshak波"
+        "en": "Su–Olson nonequilibrium radiative transfer / Marshak wave"
       },
       "detail_language": "ja",
       "priority": "P2",
@@ -3097,7 +3097,7 @@
       "field_id": "radiation",
       "title": {
         "ja": "影形成・交差ビームの多次元輸送（M1の限界も表示）",
-        "en": "影形成・交差ビームの多次元輸送（M1の限界も表示）"
+        "en": "Multidimensional shadow / crossing-beam transport, including M1 limitations"
       },
       "detail_language": "ja",
       "priority": "P2",
@@ -3166,7 +3166,7 @@
       "field_id": "stochastic",
       "title": {
         "ja": "GBM/OUのweak誤差と信頼区間を分けた固定入力",
-        "en": "GBM/OUのweak誤差と信頼区間を分けた固定入力"
+        "en": "Fixed GBM / OU inputs separating weak errors from confidence intervals"
       },
       "detail_language": "ja",
       "priority": "P1",
@@ -3230,7 +3230,7 @@
       "field_id": "stochastic",
       "title": {
         "ja": "正規尾確率などのimportance sampling／分散削減",
-        "en": "正規尾確率などのimportance sampling／分散削減"
+        "en": "Importance sampling / variance reduction for normal tails and related probabilities"
       },
       "detail_language": "ja",
       "priority": "P1",
@@ -3293,7 +3293,7 @@
       "field_id": "stochastic",
       "title": {
         "ja": "相関多変量Gaussian／banana・funnel型標的",
-        "en": "相関多変量Gaussian／banana・funnel型標的"
+        "en": "Correlated multivariate Gaussian / banana / funnel targets"
       },
       "detail_language": "ja",
       "priority": "P2",
@@ -3366,7 +3366,7 @@
       "field_id": "stochastic",
       "title": {
         "ja": "Milstein法のGBM strong次数比較",
-        "en": "Milstein法のGBM strong次数比較"
+        "en": "Compare GBM strong convergence orders using the Milstein method"
       },
       "detail_language": "ja",
       "priority": "P2",
@@ -3429,7 +3429,7 @@
       "field_id": "maxwell-fdtd",
       "title": {
         "ja": "Mie散乱（まず2D円柱、用途があれば3D球）",
-        "en": "Mie散乱（まず2D円柱、用途があれば3D球）"
+        "en": "Mie scattering: start with a 2D cylinder, with a 3D sphere if needed"
       },
       "detail_language": "ja",
       "priority": "P2",
@@ -3493,7 +3493,7 @@
       "field_id": "maxwell-fdtd",
       "title": {
         "ja": "損失・Lorentz分散板への斜め入射Fresnel",
-        "en": "損失・Lorentz分散板への斜め入射Fresnel"
+        "en": "Oblique-incidence Fresnel checks for lossy / Lorentz-dispersive slabs"
       },
       "detail_language": "ja",
       "priority": "P2",
@@ -3550,7 +3550,7 @@
       "field_id": "maxwell-fdtd",
       "title": {
         "ja": "PMLの浅い入射角・長時間・分散媒質との併用",
-        "en": "PMLの浅い入射角・長時間・分散媒質との併用"
+        "en": "PML at shallow incidence, long times and in dispersive media"
       },
       "detail_language": "ja",
       "priority": "P2",
@@ -3613,7 +3613,7 @@
       "field_id": "linear-algebra",
       "title": {
         "ja": "一般直接法の独立教材：部分ピボット LU・Cholesky と反復改良",
-        "en": "一般直接法の独立教材：部分ピボット LU・Cholesky と反復改良"
+        "en": "Independent direct-solver examples: pivoted LU, Cholesky and iterative refinement"
       },
       "detail_language": "ja",
       "priority": "P1",
@@ -3682,7 +3682,7 @@
       "field_id": "linear-algebra",
       "title": {
         "ja": "鞍点系・対称不定値系：MINRES とブロック前処理",
-        "en": "鞍点系・対称不定値系：MINRES とブロック前処理"
+        "en": "Saddle-point and symmetric-indefinite systems: MINRES and block preconditioning"
       },
       "detail_language": "ja",
       "priority": "P2",
@@ -3756,7 +3756,7 @@
       "field_id": "eigenvalues",
       "title": {
         "ja": "再始動 Krylov と shift-invert による内部固有値",
-        "en": "再始動 Krylov と shift-invert による内部固有値"
+        "en": "Interior eigenvalues using restarted Krylov and shift-invert"
       },
       "detail_language": "ja",
       "priority": "P1",
@@ -3829,7 +3829,7 @@
       "field_id": "eigenvalues",
       "title": {
         "ja": "質量行列付き一般化固有値の独立検証例",
-        "en": "質量行列付き一般化固有値の独立検証例"
+        "en": "Independent generalized-eigenvalue verification with a mass matrix"
       },
       "detail_language": "ja",
       "priority": "P2",
@@ -3912,7 +3912,7 @@
       "field_id": "eigenvalues",
       "title": {
         "ja": "Arnoldi/Lanczos 原著の参照箇所を明示",
-        "en": "Arnoldi/Lanczos 原著の参照箇所を明示"
+        "en": "Identify the cited sections of the original Arnoldi / Lanczos papers"
       },
       "detail_language": "ja",
       "priority": "P3",
@@ -3977,7 +3977,7 @@
       "field_id": "nonlinear",
       "title": {
         "ja": "Bratu の折り返し点・上下枝をたどる擬似弧長継続",
-        "en": "Bratu の折り返し点・上下枝をたどる擬似弧長継続"
+        "en": "Pseudo-arclength continuation through the Bratu fold and both branches"
       },
       "detail_language": "ja",
       "priority": "P1",
@@ -4049,7 +4049,7 @@
       "field_id": "nonlinear",
       "title": {
         "ja": "真の matrix-free JFNK と inexact Newton forcing",
-        "en": "真の matrix-free JFNK と inexact Newton forcing"
+        "en": "Genuinely matrix-free JFNK and inexact-Newton forcing"
       },
       "detail_language": "ja",
       "priority": "P2",
@@ -4126,7 +4126,7 @@
       "field_id": "nonlinear",
       "title": {
         "ja": "信頼領域と線探索の難しい初期値比較",
-        "en": "信頼領域と線探索の難しい初期値比較"
+        "en": "Compare trust regions and line searches from difficult initial guesses"
       },
       "detail_language": "ja",
       "priority": "P2",
@@ -4194,7 +4194,7 @@
       "field_id": "automatic-differentiation",
       "title": {
         "ja": "逆モード VJP の実装と JVP/VJP 双対性検査",
-        "en": "逆モード VJP の実装と JVP/VJP 双対性検査"
+        "en": "Implement reverse-mode VJPs and check JVP / VJP duality"
       },
       "detail_language": "ja",
       "priority": "P1",
@@ -4275,7 +4275,7 @@
       "field_id": "automatic-differentiation",
       "title": {
         "ja": "Hessian-vector 積・二階微分の検証",
-        "en": "Hessian-vector 積・二階微分の検証"
+        "en": "Verify Hessian-vector products and second derivatives"
       },
       "detail_language": "ja",
       "priority": "P2",
@@ -4356,7 +4356,7 @@
       "field_id": "automatic-differentiation",
       "title": {
         "ja": "分岐・非滑らか演算と微分の適用範囲",
-        "en": "分岐・非滑らか演算と微分の適用範囲"
+        "en": "Branches, nonsmooth operations and the scope of differentiation"
       },
       "detail_language": "ja",
       "priority": "P2",
@@ -4437,7 +4437,7 @@
       "field_id": "sensitivity-adjoint",
       "title": {
         "ja": "時間依存問題の離散随伴と checkpointing",
-        "en": "時間依存問題の離散随伴と checkpointing"
+        "en": "Discrete adjoints and checkpointing for time-dependent problems"
       },
       "detail_language": "ja",
       "priority": "P2",
@@ -4548,7 +4548,7 @@
       "field_id": "sensitivity-adjoint",
       "title": {
         "ja": "折り返し・悪条件下での感度と解法許容誤差",
-        "en": "折り返し・悪条件下での感度と解法許容誤差"
+        "en": "Sensitivities and solver tolerances near folds / ill-conditioned states"
       },
       "detail_language": "ja",
       "priority": "P1",
@@ -4671,7 +4671,7 @@
       "field_id": "sensitivity-adjoint",
       "title": {
         "ja": "多数の空間パラメータへの行列非形成 VJP 展開",
-        "en": "多数の空間パラメータへの行列非形成 VJP 展開"
+        "en": "Matrix-free VJPs for many spatial parameters"
       },
       "detail_language": "ja",
       "priority": "P2",
@@ -4794,7 +4794,7 @@
       "field_id": "inverse-optimization",
       "title": {
         "ja": "Gauss–Newton/Levenberg–Marquardt と境界付き最小二乗",
-        "en": "Gauss–Newton/Levenberg–Marquardt と境界付き最小二乗"
+        "en": "Gauss–Newton / Levenberg–Marquardt and bounded least squares"
       },
       "detail_language": "ja",
       "priority": "P1",
@@ -4882,7 +4882,7 @@
       "field_id": "inverse-optimization",
       "title": {
         "ja": "BFGS/L-BFGS と標準 Rosenbrock 問題の固定検証",
-        "en": "BFGS/L-BFGS と標準 Rosenbrock 問題の固定検証"
+        "en": "Fixed BFGS / L-BFGS verification on standard Rosenbrock problems"
       },
       "detail_language": "ja",
       "priority": "P2",
@@ -4994,7 +4994,7 @@
       "field_id": "inverse-optimization",
       "title": {
         "ja": "ノイズ・離散化不一致下の正則化選択と推定不確かさ",
-        "en": "ノイズ・離散化不一致下の正則化選択と推定不確かさ"
+        "en": "Regularization choices and estimation uncertainty under noise / discretization mismatch"
       },
       "detail_language": "ja",
       "priority": "P1",
@@ -5095,7 +5095,7 @@
       "field_id": "ode-time",
       "title": {
         "ja": "標準 stiff ベンチマーク：Robertson 反応系と van der Pol",
-        "en": "標準 stiff ベンチマーク：Robertson 反応系と van der Pol"
+        "en": "Standard stiff benchmarks: Robertson reactions and van der Pol"
       },
       "detail_language": "ja",
       "priority": "P1",
@@ -5202,7 +5202,7 @@
       "field_id": "ode-time",
       "title": {
         "ja": "埋込み RK45・dense output・イベント位置決め",
-        "en": "埋込み RK45・dense output・イベント位置決め"
+        "en": "Embedded RK45, dense output and event location"
       },
       "detail_language": "ja",
       "priority": "P1",
@@ -5290,7 +5290,7 @@
       "field_id": "ode-time",
       "title": {
         "ja": "分割法の境界・時間依存と order reduction",
-        "en": "分割法の境界・時間依存と order reduction"
+        "en": "Boundary / time dependence and order reduction in splitting methods"
       },
       "detail_language": "ja",
       "priority": "P2",
@@ -5377,7 +5377,7 @@
       "field_id": "ode-time",
       "title": {
         "ja": "Jameson系の定常多段RKによる線形モード減衰",
-        "en": "Jameson系の定常多段RKによる線形モード減衰"
+        "en": "Linear-mode damping using Jameson-type steady multistage RK"
       },
       "detail_language": "ja",
       "priority": "P2",
@@ -5442,7 +5442,7 @@
       "field_id": "dae",
       "title": {
         "ja": "index-1 DAE：整合初期化込みの最小実装",
-        "en": "index-1 DAE：整合初期化込みの最小実装"
+        "en": "Minimal index-1 DAE implementation with consistent initialization"
       },
       "detail_language": "ja",
       "priority": "P1",
@@ -5518,7 +5518,7 @@
       "field_id": "dae",
       "title": {
         "ja": "名前付き DAE ベンチマーク：Robertson の保存則 DAE 形式",
-        "en": "名前付き DAE ベンチマーク：Robertson の保存則 DAE 形式"
+        "en": "Named DAE benchmark: the Robertson conservation-law DAE formulation"
       },
       "detail_language": "ja",
       "priority": "P2",
@@ -5600,7 +5600,7 @@
       "field_id": "dae",
       "title": {
         "ja": "高 index 系の index reduction と拘束ドリフト",
-        "en": "高 index 系の index reduction と拘束ドリフト"
+        "en": "Index reduction and constraint drift in higher-index systems"
       },
       "detail_language": "ja",
       "priority": "P2",
@@ -5682,7 +5682,7 @@
       "field_id": "geometric",
       "title": {
         "ja": "SHAKE/RATTLE：拘束付き振り子の固定入力比較",
-        "en": "SHAKE/RATTLE：拘束付き振り子の固定入力比較"
+        "en": "SHAKE / RATTLE: fixed-input comparisons for a constrained pendulum"
       },
       "detail_language": "ja",
       "priority": "P2",
@@ -5777,7 +5777,7 @@
       "field_id": "geometric",
       "title": {
         "ja": "Kepler 問題の離心率依存と近日点誤差",
-        "en": "Kepler 問題の離心率依存と近日点誤差"
+        "en": "Kepler eccentricity dependence and periapsis errors"
       },
       "detail_language": "ja",
       "priority": "P2",
@@ -5866,7 +5866,7 @@
       "field_id": "geometric",
       "title": {
         "ja": "多周波数・高振動系での共鳴と安定性限界",
-        "en": "多周波数・高振動系での共鳴と安定性限界"
+        "en": "Resonance and stability limits in multifrequency / highly oscillatory systems"
       },
       "detail_language": "ja",
       "priority": "P3",
@@ -5949,7 +5949,7 @@
       "field_id": "quadrature",
       "title": {
         "ja": "無限区間・振動重み・既知特異点に応じた求積選択",
-        "en": "無限区間・振動重み・既知特異点に応じた求積選択"
+        "en": "Choose quadrature for infinite intervals, oscillatory weights and known singularities"
       },
       "detail_language": "ja",
       "priority": "P2",
@@ -6032,7 +6032,7 @@
       "field_id": "quadrature",
       "title": {
         "ja": "Gauss–Kronrod と二重指数変換の教材実装比較",
-        "en": "Gauss–Kronrod と二重指数変換の教材実装比較"
+        "en": "Compare educational Gauss–Kronrod and double-exponential-transform implementations"
       },
       "detail_language": "ja",
       "priority": "P2",
@@ -6121,7 +6121,7 @@
       "field_id": "quadrature",
       "title": {
         "ja": "多次元求積の次元依存：テンソル積と疎格子",
-        "en": "多次元求積の次元依存：テンソル積と疎格子"
+        "en": "Dimension dependence of multidimensional quadrature: tensor products and sparse grids"
       },
       "detail_language": "ja",
       "priority": "P3",
@@ -6203,7 +6203,7 @@
       "field_id": "interpolation-approximation",
       "title": {
         "ja": "Runge 関数：等間隔・Chebyshev 節点と barycentric/Clenshaw 評価",
-        "en": "Runge 関数：等間隔・Chebyshev 節点と barycentric/Clenshaw 評価"
+        "en": "Runge function: uniform / Chebyshev nodes and barycentric / Clenshaw evaluation"
       },
       "detail_language": "ja",
       "priority": "P1",
@@ -6295,7 +6295,7 @@
       "field_id": "interpolation-approximation",
       "title": {
         "ja": "de Boor スプラインと PCHIP の単調データ比較",
-        "en": "de Boor スプラインと PCHIP の単調データ比較"
+        "en": "Compare de Boor splines and PCHIP on monotone data"
       },
       "detail_language": "ja",
       "priority": "P1",
@@ -6387,7 +6387,7 @@
       "field_id": "interpolation-approximation",
       "title": {
         "ja": "Mallat 変換・閾値化と境界拡張の実行検証",
-        "en": "Mallat 変換・閾値化と境界拡張の実行検証"
+        "en": "Execute and verify Mallat transforms, thresholding and boundary extension"
       },
       "detail_language": "ja",
       "priority": "P3",
@@ -6479,7 +6479,7 @@
       "field_id": "pinn-neural-operators",
       "title": {
         "ja": "製造解 Poisson PINN と従来法の最小比較",
-        "en": "製造解 Poisson PINN と従来法の最小比較"
+        "en": "Minimal comparison of a manufactured Poisson PINN with a conventional method"
       },
       "detail_language": "ja",
       "priority": "P2",
@@ -6567,7 +6567,7 @@
       "field_id": "pinn-neural-operators",
       "title": {
         "ja": "FNO の問題単位 train/test・解像度/OOD 検証",
-        "en": "FNO の問題単位 train/test・解像度/OOD 検証"
+        "en": "Problem-wise FNO train / test splits, resolution and out-of-distribution verification"
       },
       "detail_language": "ja",
       "priority": "P3",
@@ -6656,7 +6656,7 @@
       "field_id": "pinn-neural-operators",
       "title": {
         "ja": "PINN/FNO の原著本文で損失・分割・適用条件の出典を補足",
-        "en": "PINN/FNO の原著本文で損失・分割・適用条件の出典を補足"
+        "en": "Cite original PINN / FNO passages for losses, splits and applicability"
       },
       "detail_language": "ja",
       "priority": "P3",
@@ -6748,7 +6748,7 @@
       "field_id": "biology-ode",
       "title": {
         "ja": "Michaelis–Menten反応・Lotka–Volterra・SEIRの小規模基準計算",
-        "en": "Michaelis–Menten反応・Lotka–Volterra・SEIRの小規模基準計算"
+        "en": "Small reference calculations for Michaelis–Menten reactions, Lotka–Volterra and SEIR"
       },
       "detail_language": "ja",
       "priority": "P2",
@@ -6841,7 +6841,7 @@
       "field_id": "biology-ode",
       "title": {
         "ja": "Hodgkin–Huxleyの電位固定・静止平衡・発火時刻の検証",
-        "en": "Hodgkin–Huxleyの電位固定・静止平衡・発火時刻の検証"
+        "en": "Verify Hodgkin–Huxley voltage clamp, resting equilibrium and spike times"
       },
       "detail_language": "ja",
       "priority": "P2",
@@ -6918,7 +6918,7 @@
       "field_id": "biology-ode",
       "title": {
         "ja": "Gillespie SSAの移入–死亡反応",
-        "en": "Gillespie SSAの移入–死亡反応"
+        "en": "Gillespie SSA for an immigration–death reaction"
       },
       "detail_language": "ja",
       "priority": "P2",
@@ -6989,7 +6989,7 @@
       "field_id": "biology-space",
       "title": {
         "ja": "Fisher–KPPのAblowitz–Zeppetella厳密進行前線",
-        "en": "Fisher–KPPのAblowitz–Zeppetella厳密進行前線"
+        "en": "Fisher–KPP Ablowitz–Zeppetella exact traveling front"
       },
       "detail_language": "ja",
       "priority": "P1",
@@ -7067,7 +7067,7 @@
       "field_id": "biology-space",
       "title": {
         "ja": "Schnakenberg等の2D・非周期境界と模様選択",
-        "en": "Schnakenberg等の2D・非周期境界と模様選択"
+        "en": "2D / nonperiodic Schnakenberg cases and pattern selection"
       },
       "detail_language": "ja",
       "priority": "P2",
@@ -7145,7 +7145,7 @@
       "field_id": "biology-space",
       "title": {
         "ja": "Keller–Segel／移流反応拡散の滑らかな製造解",
-        "en": "Keller–Segel／移流反応拡散の滑らかな製造解"
+        "en": "Smooth manufactured solutions for Keller–Segel / advection–reaction–diffusion"
       },
       "detail_language": "ja",
       "priority": "P2",
@@ -7217,7 +7217,7 @@
       "field_id": "thermostats-md",
       "title": {
         "ja": "Nosé–Hoover／chainとBerendsen・速度スケーリングの対照",
-        "en": "Nosé–Hoover／chainとBerendsen・速度スケーリングの対照"
+        "en": "Compare Nosé–Hoover / chains with Berendsen and velocity scaling"
       },
       "detail_language": "ja",
       "priority": "P2",
@@ -7300,7 +7300,7 @@
       "field_id": "thermostats-md",
       "title": {
         "ja": "重心除去・拘束・多自由度での正準統計",
-        "en": "重心除去・拘束・多自由度での正準統計"
+        "en": "Canonical statistics with center-of-mass removal, constraints and many degrees of freedom"
       },
       "detail_language": "ja",
       "priority": "P2",
@@ -7378,7 +7378,7 @@
       "field_id": "thermostats-md",
       "title": {
         "ja": "BOMD／CPMDと熱浴の連成・長いNVE",
-        "en": "BOMD／CPMDと熱浴の連成・長いNVE"
+        "en": "BOMD / CPMD coupling to thermostats and long NVE trajectories"
       },
       "detail_language": "ja",
       "priority": "P3",
@@ -7448,7 +7448,7 @@
       "field_id": "quantum-atomic",
       "title": {
         "ja": "既存H/Heの式・規格化・出典を独立参照解カードへ収録",
-        "en": "既存H/Heの式・規格化・出典を独立参照解カードへ収録"
+        "en": "Register existing H / He equations, normalization and sources as independent reference cards"
       },
       "detail_language": "ja",
       "priority": "P1",
@@ -7534,7 +7534,7 @@
       "field_id": "quantum-atomic",
       "title": {
         "ja": "箱型井戸・調和振動子等の軽量固有値ベンチマーク",
-        "en": "箱型井戸・調和振動子等の軽量固有値ベンチマーク"
+        "en": "Lightweight eigenvalue benchmarks, including a box well and harmonic oscillator"
       },
       "detail_language": "ja",
       "priority": "P2",
@@ -7605,7 +7605,7 @@
       "field_id": "quantum-molecule",
       "title": {
         "ja": "最小基底H₂のRHF／UHF／FCI比較",
-        "en": "最小基底H₂のRHF／UHF／FCI比較"
+        "en": "Minimal-basis H₂ RHF / UHF / FCI comparison"
       },
       "detail_language": "ja",
       "priority": "P2",
@@ -7682,7 +7682,7 @@
       "field_id": "quantum-molecule",
       "title": {
         "ja": "一般分子・分子DFT・MP2/CC/多参照の実証",
-        "en": "一般分子・分子DFT・MP2/CC/多参照の実証"
+        "en": "Demonstrate general molecules, molecular DFT, MP2 / CC and multireference methods"
       },
       "detail_language": "ja",
       "priority": "P3",
@@ -7759,7 +7759,7 @@
       "field_id": "quantum-periodic",
       "title": {
         "ja": "既存Heのエネルギー／力の参照値と出典の集約",
-        "en": "既存Heのエネルギー／力の参照値と出典の集約"
+        "en": "Collect existing He reference energies / forces and their sources"
       },
       "detail_language": "ja",
       "priority": "P1",
@@ -7844,7 +7844,7 @@
       "field_id": "quantum-periodic",
       "title": {
         "ja": "一般物質・金属・非局所擬ポテンシャル・長時間MD",
-        "en": "一般物質・金属・非局所擬ポテンシャル・長時間MD"
+        "en": "General materials, metals, nonlocal pseudopotentials and long-time MD"
       },
       "detail_language": "ja",
       "priority": "P3",
@@ -7920,7 +7920,7 @@
       "field_id": "sph-gsph",
       "title": {
         "ja": "GSPHの1D Sod衝撃管",
-        "en": "GSPHの1D Sod衝撃管"
+        "en": "GSPH 1D Sod shock tube"
       },
       "detail_language": "ja",
       "priority": "P2",
@@ -7999,7 +7999,7 @@
       "field_id": "sph-gsph",
       "title": {
         "ja": "静止一様圧力・線形音波の粒子配置依存",
-        "en": "静止一様圧力・線形音波の粒子配置依存"
+        "en": "Particle-layout dependence of uniform pressure and linear acoustic waves"
       },
       "detail_language": "ja",
       "priority": "P2",

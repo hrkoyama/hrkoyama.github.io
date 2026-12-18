@@ -341,9 +341,9 @@ def section(data, language):
         out += '</ul><span>' + ('各問題の入力・参照・検査・図を個別に揃え、索引と公開をまとめます。' if ja else 'Keep each item’s inputs, reference, checks and figure independent; refresh indexes and publish together.') + '</span></aside>'
     out += '<details class="backlog-policy"><summary>' + ('進め方・状態と引用の読み方' if ja else 'Workflow, states and citation scope') + '</summary><p>' + text(data['policy'][language]) + '</p><p>' + text(data['workflow']['completion_rule'][language]) + '</p><p>' + text(data['citation_policy'][language]) + '</p><p>' + ('表示の検証済みは保存証拠の確認を指し、ページを開くたびに全計算を走らせるものではありません。' if ja else 'Verified means checked saved evidence; opening this page never starts calculations.') + '</p></details>'
     if not ja:
-        out += '<p class="backlog-language-note">Candidate names and detailed survey notes currently remain in Japanese. English controls and summaries describe their status.</p>'
+        out += '<p class="backlog-language-note">Candidate names, controls and status summaries are available in English. Expanded survey notes preserve the original Japanese research record.</p>'
     out += '<form class="backlog-controls" data-backlog-controls hidden role="search"><div class="backlog-selects">'
-    definitions = [('field', '分野', 'Field (Japanese names)', [(row['id'], localized(row['title'], language)) for row in data['fields']]),
+    definitions = [('field', '分野', 'Field', [(row['id'], localized(row['title'], language)) for row in data['fields']]),
                    ('priority', '優先度', 'Priority', [(key, key + ' · ' + value[language]) for key, value in data['priority_labels'].items()]),
                    ('state', '作業の状態', 'Work state', [(key, value[language]) for key, value in STATES.items()]),
                    ('kind', '追加するもの', 'Work type', [(key, value[language]) for key, value in data['kind_labels'].items()])]

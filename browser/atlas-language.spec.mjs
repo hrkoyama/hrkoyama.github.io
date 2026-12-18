@@ -4,7 +4,7 @@ import {test,expect} from '@playwright/test';
 // application, authored metadata and JavaScript-generated navigation.
 test('Atlas English labels and metadata follow the selected language across resource types',async({page},info)=>{
  const lang=info.project.metadata.language;
- const routes=['','methods/barnes-hut/','methods/ewald/','code-and-data/','code-and-data/examples/sod/','validation/zalesak-rotation/','problems/sod/','explore/','agent/','share/','en/read/chapman-enskog/'];
+ const routes=['','methods/barnes-hut/','methods/ewald/','code-and-data/','code-and-data/examples/sod/','validation/zalesak-rotation/','problems/sod/','explore/','agent/','backlog/','share/','en/read/chapman-enskog/'];
  for(const route of routes){
   await page.goto('/numerical-methods-atlas/'+route+'?lang='+lang);
   await expect(page.locator('main h1:visible').first()).toBeVisible();
@@ -15,6 +15,11 @@ test('Atlas English labels and metadata follow the selected language across reso
   if(await description.count()){
    expect(await description.getAttribute('content')).toBe(await description.getAttribute('data-description-'+lang));
    if(lang==='en')expect(await description.getAttribute('content')).not.toMatch(/[ぁ-んァ-ヶ一-龯]/);
+  }
+  if(route==='backlog/' && lang==='en'){
+   const names=await page.locator('[data-backlog-root="en"] .backlog-item-heading,[data-backlog-root="en"] [data-backlog-filter="field"] option').allTextContents();
+   expect(names.length).toBe(140);
+   for(const name of names)expect(name).not.toMatch(/[ぁ-んァ-ヶ一-龯]/);
   }
   if(route==='validation/zalesak-rotation/'){
    await expect(page.locator('main th:visible').filter({hasText:lang==='en'?/^Metric$/:/^量$/}).first()).toBeVisible();

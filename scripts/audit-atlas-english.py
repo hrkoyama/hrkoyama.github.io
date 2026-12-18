@@ -13,6 +13,7 @@ class English(HTMLParser):
   super().__init__(convert_charrefs=True);self.stack=[];self.hits=[];self.attributes=[];self.fixed='';self.alternate=False;self.metadata=[]
  def handle_starttag(self,tag,attrs):
   a=dict(attrs)
+  if JAPANESE.search(a.get('data-ui-en','')):self.hits.append(a['data-ui-en'])
   if tag=='body':self.fixed=a.get('data-content-language','')
   if tag=='link' and a.get('hreflang')=='en':self.alternate=True
   if tag=='meta' and a.get('name')=='description' and JAPANESE.search(a.get('content','')) and not a.get('data-description-en'):self.metadata.append(a['content'])
@@ -51,6 +52,16 @@ def audit(root):
   if rel not in IMMUTABLE:
    for text in s.metadata:
     if not intentional(text):errors.append({'path':rel,'metadata':text[:240]})
+ # English names in authoritative bilingual records must not be Japanese
+ # placeholders, even when a page explicitly preserves historical Japanese notes.
+ def english_fields(value,path,file):
+  if isinstance(value,dict):
+   for key,child in value.items():
+    if key=='en' and isinstance(child,str) and JAPANESE.search(child):errors.append({'path':file,'english_field':path+'.en','text':child[:240]})
+    english_fields(child,path+'.'+key,file)
+  elif isinstance(value,list):
+   for i,child in enumerate(value):english_fields(child,path+'.'+str(i),file)
+ for source in sorted((root/'catalog').glob('atlas-*.json')):english_fields(json.loads(source.read_text()),'',source.relative_to(root).as_posix())
  return {'passed':not errors,'html_pages':pages,'english_or_bilingual_pages':english,'separate_japanese_pages':separate,'original_term_nodes':original,'immutable_presentations':len(IMMUTABLE),'errors':errors}
 if __name__=='__main__':
  parser=argparse.ArgumentParser();parser.add_argument('--root',type=Path,default=Path(__file__).resolve().parents[1]);parser.add_argument('--output',type=Path);a=parser.parse_args();result=audit(a.root)
