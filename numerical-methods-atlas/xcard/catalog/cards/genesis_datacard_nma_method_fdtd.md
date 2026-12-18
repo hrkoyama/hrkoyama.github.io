@@ -1,0 +1,15 @@
+# Yee finite-difference time-domain method
+
+Metadata record describing an atlas method resource. Fixed-input Yee FDTD checks for vacuum, Fresnel interfaces, PML and 1D lossy/Lorentz slabs. Additional fixed examples: Mie scattering width of a two-dimensional dielectric cylinder. See each release for assumptions and checked scope. Additional fixed examples: Oblique s/p incidence on a Lorentz-dispersive slab. See each release for assumptions and checked scope. Additional fixed examples: Long-time grazing PML in a dispersive medium. See each release for assumptions and checked scope.
+
+Source: https://hrkoyama.github.io/catalog/atlas-methods.json
+
+ID: nma-method-fdtd
+
+Status: educational-example
+
+JSON: nma-method-fdtd.json
+
+Metadata conversion only. Saved results are inherited evidence; no new scientific execution or full-text review.
+
+Original per-resource rights apply. No blanket license or AI-use permission is inferred.

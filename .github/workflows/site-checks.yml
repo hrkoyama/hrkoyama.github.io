@@ -5,6 +5,10 @@ on:
   workflow_dispatch:
 permissions:
   contents: read
+  actions: read
+concurrency:
+  group: public-site-${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: ${{ github.ref != 'refs/heads/main' }}
 env:
   PYTHONDONTWRITEBYTECODE: '1'
 jobs:
@@ -12,6 +16,11 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 5
     outputs:
+      legacy: ${{ steps.scope.outputs.legacy }}
+      logic_checkout: ${{ steps.scope.outputs.logic_checkout }}
+      rebuild: ${{ steps.scope.outputs.rebuild }}
+      reuse: ${{ steps.scope.outputs.reuse }}
+      reuse_url: ${{ steps.scope.outputs.reuse_url }}
       scope: ${{ steps.scope.outputs.scope }}
       base: ${{ steps.scope.outputs.base }}
       checkout: ${{ steps.scope.outputs.checkout }}
@@ -22,11 +31,14 @@ jobs:
           sparse-checkout: |
             /scripts/plan-site-validation.py
             /scripts/site_validation_scope.py
+            /scripts/site_ci_reuse.py
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
       - name: Classify the complete immutable Git diff
         id: scope
+        env:
+          GH_TOKEN: ${{ github.token }}
         run: python3 -B scripts/plan-site-validation.py
   check:
     needs: plan
@@ -39,34 +51,54 @@ jobs:
       - uses: actions/checkout@v4
         with:
           sparse-checkout-cone-mode: false
-          sparse-checkout: ${{ needs.plan.outputs.checkout }}
+          sparse-checkout: ${{ needs.plan.outputs.reuse == 'true' && '/scripts/site_ci_reuse.py' || needs.plan.outputs.checkout }}
       - uses: actions/setup-node@v4
+        if: needs.plan.outputs.reuse != 'true'
         with:
           node-version: '22'
       - uses: actions/setup-python@v5
+        if: needs.plan.outputs.reuse != 'true'
         with:
           python-version: '3.12'
       - name: Check atlas problem, fixed-case and source identity bindings
-        if: needs.plan.outputs.scope == 'full'
+        if: needs.plan.outputs.reuse != 'true' && needs.plan.outputs.scope == 'full'
         run: |
           if ! git cat-file -e "$SITE_VALIDATION_BASE_SHA^{commit}" 2>/dev/null; then
             git fetch --no-tags --depth=1 origin "$SITE_VALIDATION_BASE_SHA"
           fi
           python3 scripts/check-atlas-identities.py --baseline-ref "$SITE_VALIDATION_BASE_SHA"
       - name: Check scoped freshness or rebuild the full site
+        env:
+          GH_TOKEN: ${{ github.token }}
         run: |
+          if [ "${{ needs.plan.outputs.reuse }}" = true ]; then
+            python3 -B scripts/site_ci_reuse.py
+            exit 0
+          fi
           if ! git cat-file -e "$SITE_VALIDATION_BASE_SHA^{commit}" 2>/dev/null; then
             git fetch --no-tags --depth=1 origin "$SITE_VALIDATION_BASE_SHA"
           fi
-          if [ "$SITE_VALIDATION_SCOPE" = full ]; then
+          if [ "$SITE_VALIDATION_SCOPE" = full ] || [ "${{ needs.plan.outputs.rebuild }}" = true ]; then
             python3 scripts/prepare-indexes.py --check --full
+          elif [ "$SITE_VALIDATION_SCOPE" = atlas ]; then
+            python3 -B scripts/check-search-update.py --scope atlas
+            python3 -B scripts/build-atlas-xcards.py --check
+            python3 -B scripts/check-atlas-index-receipt.py
           else
-            python3 -B scripts/check-remote-search.py --scope "$SITE_VALIDATION_SCOPE"
+            python3 -B scripts/check-search-update.py $([ "$SITE_VALIDATION_SCOPE" = policy ] && printf '%s' '--scope hpci')
           fi
+      - name: Validate xCard schemas
+        if: needs.plan.outputs.reuse != 'true' && needs.plan.outputs.scope == 'atlas'
+        run: |
+          python3 -m pip install --disable-pip-version-check jsonschema==4.26.0
+          python3 -B scripts/validate-atlas-xcard-schema.py
       - name: Check active public links and search data
+        if: needs.plan.outputs.reuse != 'true'
         run: |
           if [ "$SITE_VALIDATION_SCOPE" = policy ]; then
             python3 -B scripts/check-search-update.py --scope hpci
+          elif [ "$SITE_VALIDATION_SCOPE" = atlas ]; then
+            python3 -B scripts/build-atlas-xcards.py --regenerate-check
           else
             python3 scripts/check-site.py
           fi
@@ -76,29 +108,46 @@ jobs:
     timeout-minutes: 20
     env:
       SITE_VALIDATION_SCOPE: ${{ needs.plan.outputs.scope }}
+      ATLAS_LEGACY_CHANGED: ${{ needs.plan.outputs.legacy }}
     steps:
       - uses: actions/checkout@v4
         with:
           sparse-checkout-cone-mode: false
-          sparse-checkout: ${{ needs.plan.outputs.checkout }}
+          sparse-checkout: ${{ needs.plan.outputs.reuse == 'true' && '/scripts/site_ci_reuse.py' || needs.plan.outputs.logic_checkout }}
       - uses: actions/setup-node@v4
+        if: needs.plan.outputs.reuse != 'true'
         with:
           node-version: '22'
       - uses: actions/setup-python@v5
+        if: needs.plan.outputs.reuse != 'true'
         with:
           python-version: '3.12'
       - name: Check genre isolation and staged-generation transactions
+        if: needs.plan.outputs.reuse != 'true'
         run: |
-          python3 -B -m unittest discover -s scripts -p test_genre_search.py
+          if [ "$SITE_VALIDATION_SCOPE" != atlas ]; then
+            python3 -B -m unittest discover -s scripts -p test_genre_search.py
+          fi
           python3 -B -m unittest discover -s scripts -p test_site_validation_scope.py
-          python3 -B -m unittest discover -s scripts -p test_site_generation_scope.py
+          python3 -B -m unittest discover -s scripts -p test_site_ci_reuse.py
+          python3 -B -m unittest discover -s scripts -p test_atlas_xcards.py
+          if [ "$SITE_VALIDATION_SCOPE" != atlas ]; then
+            python3 -B -m unittest discover -s scripts -p test_site_generation_scope.py
+          fi
       - name: Check scientific selection invariants
-        if: needs.plan.outputs.scope != 'policy'
+        if: needs.plan.outputs.reuse != 'true' && needs.plan.outputs.scope != 'policy'
         run: |
           python3 -B -m unittest discover -s scripts -p test_atlas_science_scope.py
           python3 -B -m unittest discover -s scripts -p test_atlas_depth_scope.py
       - name: Check browser-local research and search logic
+        if: needs.plan.outputs.reuse != 'true'
         run: node scripts/run-site-logic.mjs
+      - name: Re-verify the trusted exact-commit result
+        if: needs.plan.outputs.reuse == 'true'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python3 -B scripts/site_ci_reuse.py
+
   browser-smoke:
     needs: plan
     runs-on: ubuntu-latest
@@ -110,25 +159,35 @@ jobs:
       - uses: actions/checkout@v4
         with:
           sparse-checkout-cone-mode: false
-          sparse-checkout: ${{ needs.plan.outputs.checkout }}
+          sparse-checkout: ${{ needs.plan.outputs.reuse == 'true' && '/scripts/site_ci_reuse.py' || needs.plan.outputs.checkout }}
       - uses: actions/setup-node@v4
+        if: needs.plan.outputs.reuse != 'true'
         with:
           node-version: '22'
           cache: npm
       - uses: actions/setup-python@v5
+        if: needs.plan.outputs.reuse != 'true'
         with:
           python-version: '3.12'
       - name: Install locked browser test tooling
+        if: needs.plan.outputs.reuse != 'true'
         run: npm ci --ignore-scripts
       - name: Install the pinned Chromium browser
+        if: needs.plan.outputs.reuse != 'true'
         run: npx --no-install playwright install --with-deps chromium
       - name: Check Japanese and English routes at narrow and standard widths
-        if: needs.plan.outputs.scope != 'policy'
+        if: needs.plan.outputs.reuse != 'true' && needs.plan.outputs.scope != 'policy' && needs.plan.outputs.scope != 'atlas'
         run: npm run test:browser
       - name: Check genre search, loading failures and transfer bounds
-        run: npx --no-install playwright test --config=playwright.genre-search.config.mjs
+        if: needs.plan.outputs.reuse != 'true'
+        run: |
+          if [ "$SITE_VALIDATION_SCOPE" = atlas ]; then
+            npx --no-install playwright test --config=playwright.xcard.config.mjs
+          else
+            npx --no-install playwright test --config=playwright.genre-search.config.mjs
+          fi
       - name: Retain browser results and screenshots
-        if: always()
+        if: always() && needs.plan.outputs.reuse != 'true'
         uses: actions/upload-artifact@v4
         with:
           name: atlas-browser-smoke-${{ github.sha }}-${{ github.run_id }}-${{ github.run_attempt }}
@@ -136,3 +195,9 @@ jobs:
             test-results/
             playwright-report/
           if-no-files-found: warn
+
+      - name: Re-verify the trusted exact-commit result
+        if: needs.plan.outputs.reuse == 'true'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python3 -B scripts/site_ci_reuse.py

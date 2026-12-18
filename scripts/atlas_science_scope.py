@@ -346,7 +346,21 @@ AGENT_ROUTING_JSON = frozenset({
 })
 
 
+XCARD_SITE_TOOLS = frozenset({
+    'scripts/atlas_xcards.py','scripts/build-atlas-xcards.py','scripts/validate-atlas-xcard-schema.py',
+    'scripts/test_atlas_xcards.py','scripts/site_ci_reuse.py','scripts/test_site_ci_reuse.py',
+    'scripts/xcard-browser.spec.mjs','scripts/fixtures/legacy-query-source.mjs',
+    'scripts/check-atlas-index-receipt.py','search/atlas-native-receipt.json','playwright.xcard.config.mjs',
+    'scripts/fixtures/legacy-atlas-query-2026-12-18.json.gz',
+    'numerical-methods-atlas/xcard/index.html','numerical-methods-atlas/xcard/catalog/index.html',
+    'numerical-methods-atlas/xcard/catalog/catalog.js',
+    'numerical-methods-atlas/xcard/schema/genesis-datacard.linkml.yaml',
+})
+
 def documentation_kind(path):
+    if path in XCARD_SITE_TOOLS:return 'site-tool'
+    if re.fullmatch(r'numerical-methods-atlas/xcard/(?:cards/[a-zA-Z0-9_.-]+\.(?:json|yaml|md)|schema/[a-zA-Z0-9_.-]+\.json|catalog/(?:cards/[a-zA-Z0-9_.-]+\.(?:json|md)|(?:index|receipt|coverage|files)\.json))',path):return 'generated-document'
+
     if path in GENRE_SEARCH_TOOLS:
         return 'site-tool'
     if path == 'catalog/site-build-pipeline.json':

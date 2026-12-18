@@ -1,5 +1,15 @@
 # 更新と復元の手順
 
+## xCardとCIの効率化（2026-12-18）
+
+xCardは `scripts/build-atlas-xcards.py` で公開台帳からまとめて生成する。通常は `--check` で入力と出力のSHA256、原レコード、恒久IDと関連カードを照合し、生成器変更時には `--regenerate-check` も行う。カードの独自項目は `atlas`、標準Data Card項目は `extension`。`validate-atlas-xcard-schema.py` は双方を検証するが、ModCon Registry全体の適合とはしない。
+
+Public site checksの `atlas` scopeはアトラス・必要な検索資産だけを取得する。科学ZIPを取得せず、atlas分野のreceipt検査・カード全件照合・対象Node検査・日英と画面幅のブラウザー検査を行う。未知のファイルと科学入力は既存のfull判定を維持する。科学追試は既存の専用workflowで独立した判定を続ける。これらを一つの全サイト再生成へ戻さない。
+
+候補とmainの**完全に同じSHA**に対し、このリポジトリの同workflow・信頼するpush元・6時間以内の実チェック成功をAPIで確認できる場合だけ再利用する。失敗・中断・PR/fork・別SHA・再利用しただけのジョブは証拠にしない。API取得失敗時は通常検査へ戻る。mainのPagesと公開HTTPの確認は継続する。
+
+旧partition/paged検索の回帰検査は、旧方式の不変資産に対応する凍結corpusを使う。現行genre/native索引とその新規資源は別の現行テストで検証する。旧資産を新corpusで書き換えない。
+
 ## 2026-12-08以降の検索更新
 
 検索はジャンル別の本文索引と、gzip合計300,000 bytesを上限とする見出し・要約の総合索引へ移行した。
@@ -104,7 +114,7 @@ CIの基準環境は **Python 3.12、Node.js 22**。上の静的検査・Node検
 
 ローカルのブラウザー検査が残す自分のHTML reportは、次の直接のsite検査前に作業コピー外の一時領域へ保存する。Gitでignoreされていても静的walkerに見えるためで、他作業のファイルを消したり検査対象を緩めたりしない。
 
-pre-commitは既定で全索引生成をskipする。`ATLAS_REFRESH_INDEXES_ON_COMMIT=1` は実際にprepareを起動するopt-in。日付で自動skipする機構や私用キューを読むガードはない。通常コミットごとの有効化はしない。CIの `prepare-indexes.py --check` は隔離再生成による鮮度照合で、日次のローカル更新とは別に毎回必要。
+pre-commitは既定で全索引生成をskipする。`ATLAS_REFRESH_INDEXES_ON_COMMIT=1` は実際にprepareを起動するopt-in。日付で自動skipする機構や私用キューを読むガードはない。通常コミットごとの有効化はしない。CIの通常更新はreceiptによる入力・生成物・gzip・参照の照合を使う。生成器・抽出器・スキーマ・未知の変更は必要な範囲の再生成照合へ戻す。日付やcommit数だけを理由に全再生成しない。
 
 容量制約に対応する今回の運用では、このローカル全生成のopt-inも使わず、既定skipを保って次節のGitHub `candidate-build` を使う。既存のopt-in実装は保持する。
 

@@ -5,7 +5,8 @@ import json
 import os
 import re
 import subprocess
-from site_validation_scope import classify,pipeline_metadata_only,regular_diff_row
+from site_validation_scope import classify_ci as classify,pipeline_metadata_only,regular_diff_row
+from site_ci_reuse import find_reusable
 
 POLICY_CHECKOUT = '''/hpci-policy/
 /scripts/*.py
@@ -32,6 +33,44 @@ POLICY_CHECKOUT = '''/hpci-policy/
 /playwright.genre-search.config.mjs'''
 
 
+ATLAS_CHECKOUT = '''/scripts/
+/frontend/
+/catalog/
+/numerical-methods-atlas/*.css
+/numerical-methods-atlas/**/*.css
+/numerical-methods-atlas/*.json
+/numerical-methods-atlas/*.js
+/numerical-methods-atlas/*.mjs
+/numerical-methods-atlas/**/*.json
+/numerical-methods-atlas/**/*.js
+/numerical-methods-atlas/**/*.mjs
+/numerical-methods-atlas/**/*.html
+/numerical-methods-atlas/xcard/
+/search/*.json
+/search/*.mjs
+/search/*.js
+/search/*.css
+/search/index.html
+/search/details/
+/search/genres/atlas/
+/search/genres/manifest.json
+/search/genres/*/overview.*
+/.github/workflows/
+/performance/
+/site.css
+/site.js
+/favicon.svg
+/styles/
+/sitemap.xml
+/index.html
+/using/
+/rights/
+/package.json
+/package-lock.json
+/playwright*.mjs
+/browser/
+/docs/*.md'''
+
 def git(*args):
     return subprocess.check_output(['git',*args],text=True).strip()
 
@@ -52,8 +91,15 @@ def main():
         except subprocess.CalledProcessError:scope='full'
     modes=git('diff','--raw','--no-renames',base,'HEAD','--').splitlines()
     if not all(regular_diff_row(line) for line in modes):scope='full'
-    checkout=POLICY_CHECKOUT if scope=='policy' else '/*'
+    checkout=POLICY_CHECKOUT if scope=='policy' else ATLAS_CHECKOUT if scope=='atlas' else '/*'
+    legacy=scope=='atlas' and any(p in {'scripts/general-query-assertions.mjs','scripts/method-query-assertions.mjs','scripts/partitioned-search.test.mjs','scripts/fixtures/legacy-query-source.mjs','scripts/fixtures/legacy-atlas-query-2026-12-18.json.gz'} for p in paths)
+    logic_checkout=checkout+('\n/search/terms/' if legacy else '')
+    reuse=find_reusable()
+    rebuild=scope=='full' or any(p.startswith('frontend/search/') or p in {'scripts/build-search.py','scripts/genre_search.py','scripts/public_search_documents.py','scripts/export-atlas-genre.mjs','catalog/search-genres.json','package-lock.json'} for p in paths)
     with Path(os.environ['GITHUB_OUTPUT']).open('a') as output:
+        output.write('legacy='+('true' if legacy else 'false')+'\nlogic_checkout<<LOGIC_PATHS\n'+logic_checkout+'\nLOGIC_PATHS\n')
+        output.write('rebuild='+('true' if rebuild else 'false')+'\n')
+        output.write('reuse='+('true' if reuse else 'false')+'\nreuse_url='+reuse+'\n')
         output.write('scope='+scope+'\nbase='+base+'\ncheckout<<CHECKOUT_PATHS\n'+checkout+'\nCHECKOUT_PATHS\n')
     print(json.dumps({'scope':scope,'base':base,'changed_files':len(paths),'complete_git_diff':True}))
 

@@ -1,3 +1,4 @@
+import {legacyQueryBytes} from './fixtures/legacy-query-source.mjs';
 import assert from 'node:assert/strict';
 import {readFileSync} from 'node:fs';
 import {createHash} from 'node:crypto';
@@ -8,7 +9,7 @@ import {loadPartitionedSearch} from '../search/partitioned-index.mjs';
 import {methodQueryNames} from '../search/method-query-names.mjs';
 import {methodSearchQueries,methodResultDigest} from './method-search-queries.mjs';
 import {resultSignature} from './build-method-search.mjs';
-const root=new URL('../',import.meta.url),bytes=path=>readFileSync(new URL(path,root)),json=path=>JSON.parse(bytes(path)),sha=raw=>createHash('sha256').update(raw).digest('hex');
+const root=new URL('../',import.meta.url),bytes=legacyQueryBytes,json=path=>JSON.parse(bytes(path)),sha=raw=>createHash('sha256').update(raw).digest('hex');
 const methods=json('catalog/atlas-methods.json').methods,queries=methodSearchQueries(methods);
 const saved=json('scripts/fixtures/search-engine-before-partitions-2026-12-05.json');assert.equal(sha(saved.source),saved.sha256);
 const legacy=await import('data:text/javascript,'+encodeURIComponent(saved.source.replace(/\?v=\{\{asset:[^}]+\}\}/g,'').replace(/from '\.\//g,"from '"+new URL('search/',root).href)));

@@ -60,6 +60,32 @@ def pipeline_metadata_only(before,after):
     except (ValueError,TypeError,AttributeError):return False
 
 
+
+ATLAS_TOOLS = frozenset('scripts/'+name for name in (
+    'atlas_xcards.py','build-atlas-xcards.py','validate-atlas-xcard-schema.py',
+    'test_atlas_xcards.py','test_site_ci_reuse.py','site_ci_reuse.py',
+    'general-query-assertions.mjs','method-query-assertions.mjs','partitioned-search.test.mjs',
+    'fixtures/legacy-query-source.mjs','fixtures/legacy-atlas-query-2026-12-18.json.gz',
+    'xcard-browser.spec.mjs','check-atlas-index-receipt.py'))
+ATLAS_COORDINATION = frozenset((
+    '.github/workflows/site-checks.yml','scripts/site_validation_scope.py','scripts/plan-site-validation.py',
+    'scripts/test_site_validation_scope.py','scripts/run-site-logic.mjs',
+    'scripts/atlas_science_scope.py','scripts/test_atlas_science_scope.py'))
+ATLAS_OUTPUTS = frozenset((
+    'numerical-methods-atlas/agent/index.html','numerical-methods-atlas/home-search-index.json',
+    'search/atlas-query-index.json','search/atlas-detail-references.json','search/atlas-detail-index.json','search/atlas-detail-index.json.gz',
+    'sitemap.xml','numerical-methods-atlas/sitemap.xml','llms.txt',
+    'numerical-methods-atlas/llms.txt','search/atlas-native-receipt.json','playwright.xcard.config.mjs'))
+
+def atlas_path(path):
+    if path.startswith('/') or '..' in path.split('/'):return False
+    return (path in ATLAS_TOOLS or path in ATLAS_COORDINATION or path in ATLAS_OUTPUTS
+            or bool(re.fullmatch(r'numerical-methods-atlas/xcard/(?:index\.html|cards/[a-zA-Z0-9_.-]+\.(?:json|yaml|md)|schema/[a-zA-Z0-9_.-]+\.(?:json|yaml)|catalog/(?:index\.html|catalog\.js|(?:index|receipt|coverage|files)\.json|cards/[a-zA-Z0-9_.-]+\.(?:json|md)))',path))
+            or bool(re.fullmatch(r'search/details/[a-f0-9]{64}\.json',path))
+            or path in SEARCH_GENERATED or genre_asset(path)
+            or path in {'README.md','MAINTENANCE.md'} or (path.startswith('docs/') and path.endswith('.md')))
+
+
 def classify(paths):
     paths = list(paths)
     if not paths:
@@ -77,3 +103,10 @@ def classify(paths):
             continue
         return 'full'
     return 'search' if core else 'policy'
+
+
+def classify_ci(paths):
+    """CI-only metadata lane; staged build selection retains its existing fallback."""
+    paths=list(paths)
+    if paths and all(atlas_path(p) for p in paths) and any(p not in ATLAS_COORDINATION and not genre_asset(p) and p not in {'README.md','MAINTENANCE.md'} and not p.startswith('docs/') for p in paths):return 'atlas'
+    return classify(paths)

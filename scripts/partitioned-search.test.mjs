@@ -1,3 +1,4 @@
+import {legacyQueryBytes} from './fixtures/legacy-query-source.mjs';
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import {readFileSync} from 'node:fs';
@@ -9,7 +10,7 @@ import {loadPartitionedSearch} from '../search/partitioned-index.mjs';
 import {gramBucket,DIRECTORY_BUCKETS,unicodeQueryTerms} from '../search/partition-routing.mjs';
 import {partitionWords,counter} from './build-query-shards.mjs';
 
-const root=new URL('../',import.meta.url),bytes=path=>readFileSync(new URL(path,root));
+const root=new URL('../',import.meta.url),bytes=legacyQueryBytes;
 const json=path=>JSON.parse(bytes(path));
 const sha=raw=>createHash('sha256').update(raw).digest('hex');
 const legacySource=json('scripts/fixtures/search-engine-before-partitions-2026-12-05.json');
