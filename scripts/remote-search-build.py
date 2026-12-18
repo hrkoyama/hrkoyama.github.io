@@ -25,6 +25,7 @@ def generation_commands(scope, full_requested=False, event=''):
         assert full_requested and event == 'workflow_dispatch', 'Full generation requires explicit manual opt-in'
         return [['python3', 'scripts/check-atlas-identities.py'],
                 ['python3', 'scripts/prepare-indexes.py', '--full'],
+                ['python3', 'scripts/check-atlas-index-receipt.py', '--write'],
                 ['python3', 'scripts/build-atlas-xcards.py']]
     return scoped_commands('python3', scope)
 

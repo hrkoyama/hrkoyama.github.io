@@ -66,3 +66,9 @@ tools, environment and budgets and measures selection, transfer, fresh
 execution and scope errors. The public file describes the protocol and does not
 embed completed trial results. Updating routing instructions alone does not establish model-success
 improvement.
+
+Supplemental facet evidence may point to the same case's immutable `cases.json`
+in its registered public distribution. The manifest must match the case registry's
+source hash, the metadata must match the manifest and the reviewed evidence hash,
+and the pointer must stay within that exact case. This keeps unchanged reviewed
+statements independent of unrelated changes elsewhere in the aggregate index.

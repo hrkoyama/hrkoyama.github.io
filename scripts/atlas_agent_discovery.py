@@ -60,6 +60,38 @@ def pointer(value, path):
     return value
 
 
+
+def immutable_case_facet_source(root, path, row, case_id, proof):
+    """Read only this case's manifest-bound metadata in a frozen distribution."""
+    release = row.get('release', {})
+    base = local_url(release.get('base', ''))
+    manifest_path = local_url(release.get('manifest', ''))
+    if (not re.fullmatch(r'code/validated-examples/\d{4}-\d{2}-\d{2}(?:-r\d+)?/[a-z][a-z0-9-]+/', base)
+            or path != base + 'cases.json' or manifest_path != base + 'source-manifest.json'
+            or row.get('id') != case_id):
+        raise ValueError('Unapproved immutable facet source')
+    root = Path(root).resolve()
+    for candidate in [root/path, root/manifest_path]:
+        if candidate.is_symlink() or root not in candidate.resolve().parents:
+            raise ValueError('Unsafe immutable facet source')
+    manifest_raw = (root/manifest_path).read_bytes()
+    if sha(manifest_raw) != row.get('source_sha256', {}).get(manifest_path):
+        raise ValueError('Immutable facet manifest changed')
+    manifest = json.loads(manifest_raw)
+    raw = (root/path).read_bytes()
+    if (manifest.get('public_base_url') != release['base']
+            or manifest.get('files', {}).get('cases.json') != sha(raw)
+            or case_id not in manifest.get('case_ids', [])):
+        raise ValueError('Immutable facet metadata changed')
+    metadata = json.loads(raw)
+    rows = metadata['cases'] if isinstance(metadata, dict) else metadata
+    selected = [i for i, item in enumerate(rows) if item.get('id') == case_id]
+    prefix = '/cases/' if isinstance(metadata, dict) else '/'
+    if len(selected) != 1 or not proof['pointer'].startswith(prefix + str(selected[0]) + '/'):
+        raise ValueError('Facet pointer is outside its selected case')
+    return raw
+
+
 def reviewed_facets(root, catalog, common, supplemental, equations):
     result = {}
     registries = {'common': common, 'supplemental': supplemental}
@@ -77,9 +109,12 @@ def reviewed_facets(root, catalog, common, supplemental, equations):
             raise ValueError('Reviewed facets need evidence')
         for proof in item['evidence']:
             path = local_url(proof['url'])
-            if path not in SOURCES.values() and path != 'catalog/atlas-test-problems.json':
+            if path in SOURCES.values() or path == 'catalog/atlas-test-problems.json':
+                raw = (root/path).read_bytes()
+            elif kind == 'supplemental':
+                raw = immutable_case_facet_source(root, path, row, case_id, proof)
+            else:
                 raise ValueError('Unapproved facet evidence source')
-            raw = (root/path).read_bytes()
             if sha(raw) != proof['sha256'] or pointer(json.loads(raw), proof['pointer']) != proof['equals']:
                 raise ValueError('Facet evidence changed; review required')
         result[key] = {k: v for k, v in item.items() if k not in ['kind', 'id']}
