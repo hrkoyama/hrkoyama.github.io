@@ -10,7 +10,7 @@ r=Path(__file__).resolve().parents[1];p=r/'search/atlas-native-receipt.json'
 def digest(path):return hashlib.sha256(path.read_bytes()).hexdigest()
 def snapshot():
  inputs={}
- paths=[*r.glob('catalog/atlas-*.json'),*r.glob('numerical-methods-atlas/**/*.html'),r/'scripts/build-atlas-search.py',r/'search/atlas-navigation.json']
+ paths=[*r.glob('catalog/atlas-*.json'),*r.glob('numerical-methods-atlas/**/*.html'),r/'scripts/build-atlas-search.py',r/'scripts/atlas-interface-labels.json',r/'search/atlas-navigation.json']
  for path in paths:
   inputs[path.relative_to(r).as_posix()]=digest(path)
  outputs={path:digest(r/path) for path in ['numerical-methods-atlas/home-search-index.json','search/atlas-query-index.json','search/atlas-detail-references.json'] if (r/path).exists()}

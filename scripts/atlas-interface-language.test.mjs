@@ -45,6 +45,8 @@ for language,label in [('en','Metric'),('ja','量')]:
  assert label in text and '0.125' in text and 'Original alias' in text
  assert '量 / metric' not in text
  if language=='en':assert '量' not in text
+ raw=parser(language);raw.feed('<main><h1>Reference</h1><table><th>量 / metric</th><td>0.125</td></table><p>Original alias</p></main>')
+ assert ''.join(raw.parts)==text, 'Index differs before and after chrome decoration'
 print('localized search extraction passed')
 `;
  const result=spawnSync(process.env.PYTHON||'python3',['-B','-c',code],{encoding:'utf8'});

@@ -11,6 +11,7 @@ from site_ci_reuse import find_reusable
 POLICY_CHECKOUT = '''/hpci-policy/
 /scripts/*.py
 /scripts/*.mjs
+/scripts/atlas-interface-labels.json
 /frontend/search/
 /catalog/search-genres.json
 /catalog/atlas-methods.json

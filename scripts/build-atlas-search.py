@@ -13,6 +13,7 @@ from atlas_search_methods import search_methods
 from atlas_goal_availability import load_supplemental_examples
 
 ROOT=Path(__file__).resolve().parents[1]
+INTERFACE_LABELS = {row[0]: {'ja': row[1], 'en': row[2]} for row in json.loads((ROOT/'scripts/atlas-interface-labels.json').read_text())}
 
 
 def read_json(path, default=None):
@@ -77,6 +78,11 @@ class PublishedText(HTMLParser):
 
     def handle_data(self, text):
         if self.stack and self.stack[-1][1] and not self.stack[-1][2]:
+            # Native search runs before final site chrome in the full pipeline.
+            # Normalize the same authored label both before and after wrapping.
+            label = INTERFACE_LABELS.get(text.strip())
+            if label is not None:
+                text = text.replace(text.strip(), label[self.language])
             self.parts.append(text)
             if self.heading:
                 self.heading['parts'].append(text)

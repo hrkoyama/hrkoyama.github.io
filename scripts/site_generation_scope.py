@@ -39,7 +39,7 @@ def generation_scope(repository, tree, entries, baseline=None):
         parts = PurePosixPath(path).parts
         if (path.startswith(('hpci-policy/', 'frontend/search/'))
                 or (path.startswith('scripts/') and len(parts)==2 and path.endswith(('.py','.mjs')))
-                or path in {'catalog/search-genres.json','catalog/atlas-methods.json','catalog/site-build-pipeline.json',
+                or path in {'scripts/atlas-interface-labels.json','catalog/search-genres.json','catalog/atlas-methods.json','catalog/site-build-pipeline.json',
                             'site.css','site.js','favicon.svg','sitemap.xml',
                             'numerical-methods-atlas/home-overview.js','numerical-methods-atlas/home-search.js',
                             'search/asset-manifest.json','search/index.html','search/genres/manifest.json'}
