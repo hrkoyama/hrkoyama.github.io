@@ -46,6 +46,10 @@ ATLAS_CHECKOUT = '''/scripts/
 /numerical-methods-atlas/**/*.mjs
 /numerical-methods-atlas/**/*.html
 /numerical-methods-atlas/xcard/
+/numerical-methods-atlas/agent/
+/numerical-methods-atlas/skills/
+/numerical-methods-atlas/llms.txt
+/llms.txt
 /search/*.json
 /search/*.mjs
 /search/*.js
