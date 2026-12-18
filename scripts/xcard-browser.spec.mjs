@@ -47,8 +47,10 @@ test('catalog content follows the language and switching preserves the selected 
  const names={en:'Periodic sine-wave advection',ja:'周期正弦波の線形移流'};
  await page.goto('/numerical-methods-atlas/xcard/catalog/?lang='+language+'#NMA-P-000001');
  await expect(page.locator('html')).toHaveAttribute('lang',language);
- await expect(page.getByRole('heading',{level:1})).toHaveText(headings[language]);
+ await expect(page.getByRole('heading',{level:1})).toHaveText(headings[language],{useInnerText:true});
  await expect(page.locator('#detail h2')).toHaveText(names[language]);
+ await expect(page.locator('h1 [data-site-language="'+language+'"]')).toBeVisible();
+ await expect(page.locator('h1 [data-site-language="'+other+'"]')).toBeHidden();
  await expect(page).toHaveTitle(language==='en'?'Complete xCard Catalog | Numerical Methods Atlas':'全件xCardカタログ | 数値計算アトラス');
  await expect(page.locator('.site-content-note')).toHaveCount(0);
  await expect(page.getByRole('button',{name:language==='en'?'Show 50 more':'さらに50件表示',exact:true})).toBeVisible();
@@ -61,7 +63,7 @@ test('catalog content follows the language and switching preserves the selected 
  await page.getByRole('link',{name:other==='en'?'English':'日本語',exact:true}).click();
  await expect(page).toHaveURL(new RegExp('[?]lang='+other+'#NMA-P-000001$'));
  await expect(page.locator('html')).toHaveAttribute('lang',other);
- await expect(page.getByRole('heading',{level:1})).toHaveText(headings[other]);
+ await expect(page.getByRole('heading',{level:1})).toHaveText(headings[other],{useInnerText:true});
  await expect(page.locator('#detail h2')).toHaveText(names[other]);
  await expect(page.locator('#detail a[download]')).toHaveAttribute('href',download);
  expect(await page.evaluate(()=>document.documentElement.scrollWidth>innerWidth)).toBe(false);
