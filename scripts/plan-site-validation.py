@@ -60,6 +60,7 @@ ATLAS_CHECKOUT = '''/scripts/
 /site.css
 /site.js
 /favicon.svg
+/assets/home/owl-engraving.png
 /styles/
 /sitemap.xml
 /index.html
@@ -78,6 +79,10 @@ def git(*args):
 def main():
     event=json.loads(Path(os.environ['GITHUB_EVENT_PATH']).read_text())
     base=event.get('pull_request',{}).get('base',{}).get('sha') or event.get('before','')
+    # An unsuccessful intermediate candidate must not hide earlier unvalidated changes.
+    if os.environ.get('GITHUB_EVENT_NAME')=='push' and os.environ.get('GITHUB_REF','').startswith('refs/heads/codex/'):
+        subprocess.run(['git','fetch','--no-tags','--depth=1','origin','main'],check=True)
+        base=git('rev-parse','FETCH_HEAD')
     if not re.fullmatch('[a-f0-9]{40}',base) or base=='0'*40:
         subprocess.run(['git','fetch','--no-tags','--depth=1','origin','main'],check=True)
         base=git('rev-parse','FETCH_HEAD')

@@ -21,14 +21,21 @@ test('card failure is visible and retryable',async({page})=>{
 });
 
 test('Atlas existing search and agent entry remain connected to the xCard demo',async({page},info)=>{
- const language=info.project.metadata.language;
+ const language=info.project.metadata.language,responses=[],requests=[];
+ page.on('request',r=>requests.push(new URL(r.url()).pathname));
+ page.on('response',r=>{if(new URL(r.url()).pathname.startsWith('/search/genres/'))responses.push(r);});
  await page.goto('/numerical-methods-atlas/?lang='+language);
  await page.locator('#home-search-input').fill('Sod test');
  await page.locator('#home-search-form').evaluate(form=>form.requestSubmit());
  await expect(page.locator('#home-search-form')).toHaveAttribute('data-search-phase','complete');
  await expect(page.locator('#home-search-results > li').first().locator('a').first()).toHaveAttribute('href',new RegExp('/examples/sod/[?]lang='+language));
+ const sizes=await Promise.all(responses.map(async r=>({path:new URL(r.url()).pathname,bytes:(await r.body()).length})));
+ expect(sizes.every(r=>r.path==='/search/genres/manifest.json'||r.path.startsWith('/search/genres/atlas/'))).toBe(true);
+ expect(sizes.every(r=>r.bytes<=24*1024*1024+128)).toBe(true);expect(sizes.reduce((n,r)=>n+r.bytes,0)).toBeLessThanOrEqual(48*1024*1024);
+ expect(requests.some(p=>/\/search\/(?:atlas-)?(?:query|route|paged)-index[.]json/.test(p))).toBe(false);
  await page.goto('/numerical-methods-atlas/agent/?lang='+language);
  await page.locator('a[href*="/xcard/"]:visible').click();
- await expect(page.locator('a[href$="catalog/"]')).toBeVisible();
- await page.locator('a[href$="catalog/"]').click();await expect(page.locator('#status')).toContainText('/ '+index.count+'件');
+ const catalog=page.getByRole('link',{name:'全件xCardカタログを開く →'});
+ await expect(catalog).toBeVisible();await catalog.click();
+ await expect(page).toHaveURL(/\/xcard\/catalog\/(?:[?#]|$)/);await expect(page.locator('#status')).toContainText('/ '+index.count+'件');
 });
