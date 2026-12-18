@@ -25,9 +25,9 @@ Only prescribed scalar solid-body rotation on a unit sphere. Original W92 equati
 
 - Williamson-type spherical rotation: tilted axes and pole crossing: https://hrkoyama.github.io/numerical-methods-atlas/validation/williamson-sphere-transport/
 
-Download: https://hrkoyama.github.io/code/validated-examples/2026-11-25/continuum-particle-controls/atlas-continuum-particle-controls-2026-11-25.zip
-Verification: https://hrkoyama.github.io/code/validated-examples/2026-11-25/continuum-particle-controls/verification.json
-Results: https://hrkoyama.github.io/code/validated-examples/2026-11-25/continuum-particle-controls/results/result.json
+Download: https://hrkoyama.github.io/code/validated-examples/2026-12-18/continuum-particle-controls/atlas-continuum-particle-controls-2026-12-18.zip
+Verification: https://hrkoyama.github.io/code/validated-examples/2026-12-18/continuum-particle-controls/verification.json
+Results: https://hrkoyama.github.io/code/validated-examples/2026-12-18/continuum-particle-controls/results/result.json
 
 Common execution records: [{"id": "williamson-sphere-transport", "registry_url": "https://hrkoyama.github.io/numerical-methods-atlas/validation/releases.json", "guide": {"ja": "https://hrkoyama.github.io/numerical-methods-atlas/validation/williamson-sphere-transport/?lang=ja", "en": "https://hrkoyama.github.io/numerical-methods-atlas/validation/williamson-sphere-transport/?lang=en"}, "kind": "dedicated-supplement"}]
 
@@ -54,7 +54,7 @@ Edition and terms: https://hrkoyama.github.io/numerical-methods-atlas/code-and-d
 
 [この問題の参照・検証資料](https://hrkoyama.github.io/numerical-methods-atlas/problems/williamson-sphere-transport/?lang=ja#references-ja) · [この問題のコード・検証状況](https://hrkoyama.github.io/numerical-methods-atlas/problems/williamson-sphere-transport/?lang=ja#code-ja)
 
-- [Williamson型の球面固体回転輸送：傾いた軸と極通過](https://hrkoyama.github.io/numerical-methods-atlas/validation/williamson-sphere-transport/?lang=ja) (`williamson-sphere-transport`) · [コードZIP](https://hrkoyama.github.io/code/validated-examples/2026-11-25/continuum-particle-controls/atlas-continuum-particle-controls-2026-11-25.zip)
+- [Williamson型の球面固体回転輸送：傾いた軸と極通過](https://hrkoyama.github.io/numerical-methods-atlas/validation/williamson-sphere-transport/?lang=ja) (`williamson-sphere-transport`) · [コードZIP](https://hrkoyama.github.io/code/validated-examples/2026-12-18/continuum-particle-controls/atlas-continuum-particle-controls-2026-12-18.zip)
 
 所与の固体回転速度で球面上のcosine bellを輸送し、傾いた軸・極通過・1周後の誤差を調べる限定例。
 
@@ -74,8 +74,8 @@ Edition and terms: https://hrkoyama.github.io/numerical-methods-atlas/code-and-d
 資料ごとの役割と適用条件・照合方法を確認してください。
 
 - 解説: [手法の解説・条件](https://hrkoyama.github.io/numerical-methods-atlas/ja/read/spatial-assembly-steps/#semi-lagrangian)
-- 保存結果: [この配布版の保存結果](https://hrkoyama.github.io/code/validated-examples/2026-11-25/continuum-particle-controls/results/result.json)
-- 検証記録: [配布版の検証記録](https://hrkoyama.github.io/code/validated-examples/2026-11-25/continuum-particle-controls/verification.json)
+- 保存結果: [この配布版の保存結果](https://hrkoyama.github.io/code/validated-examples/2026-12-18/continuum-particle-controls/results/result.json)
+- 検証記録: [配布版の検証記録](https://hrkoyama.github.io/code/validated-examples/2026-12-18/continuum-particle-controls/verification.json)
 
 
 #### コード・検証 (`method-execution-ja`)
@@ -84,11 +84,11 @@ Edition and terms: https://hrkoyama.github.io/numerical-methods-atlas/code-and-d
 
 ##### Williamson型の球面固体回転輸送：傾いた軸と極通過 (`williamson-sphere-transport`)
 
-[Williamson型の球面固体回転輸送：傾いた軸と極通過](https://hrkoyama.github.io/numerical-methods-atlas/problems/williamson-sphere-transport/?lang=ja) · [実行・検証](https://hrkoyama.github.io/numerical-methods-atlas/validation/williamson-sphere-transport/?lang=ja) · [コードZIP](https://hrkoyama.github.io/code/validated-examples/2026-11-25/continuum-particle-controls/atlas-continuum-particle-controls-2026-11-25.zip)
+[Williamson型の球面固体回転輸送：傾いた軸と極通過](https://hrkoyama.github.io/numerical-methods-atlas/problems/williamson-sphere-transport/?lang=ja) · [実行・検証](https://hrkoyama.github.io/numerical-methods-atlas/validation/williamson-sphere-transport/?lang=ja) · [コードZIP](https://hrkoyama.github.io/code/validated-examples/2026-12-18/continuum-particle-controls/atlas-continuum-particle-controls-2026-12-18.zip)
 
-[固定入力](https://hrkoyama.github.io/code/validated-examples/2026-11-25/continuum-particle-controls/inputs.json)
+[固定入力](https://hrkoyama.github.io/code/validated-examples/2026-12-18/continuum-particle-controls/inputs.json)
 
-[検証記録](https://hrkoyama.github.io/code/validated-examples/2026-11-25/continuum-particle-controls/verification.json)
+[検証記録](https://hrkoyama.github.io/code/validated-examples/2026-12-18/continuum-particle-controls/verification.json)
 
 所与の固体回転速度で球面上のcosine bellを輸送し、傾いた軸・極通過・1周後の誤差を調べる限定例。
 
@@ -100,22 +100,23 @@ Edition and terms: https://hrkoyama.github.io/numerical-methods-atlas/code-and-d
 
 Scoped fixed-input examples; original method variants and earlier releases remain distinct.
 
-[対応する配布版 / ZIP](https://hrkoyama.github.io/code/validated-examples/2026-11-25/continuum-particle-controls/atlas-continuum-particle-controls-2026-11-25.zip)
+[対応する配布版 / ZIP](https://hrkoyama.github.io/code/validated-examples/2026-12-18/continuum-particle-controls/atlas-continuum-particle-controls-2026-12-18.zip)
 
-[配布版の検証記録](https://hrkoyama.github.io/code/validated-examples/2026-11-25/continuum-particle-controls/verification.json)
+[配布版の検証記録](https://hrkoyama.github.io/code/validated-examples/2026-12-18/continuum-particle-controls/verification.json)
 
 ###### 関連ソース
 
-- [/code/validated-examples/2026-11-25/continuum-particle-controls/run.py](https://hrkoyama.github.io/code/validated-examples/2026-11-25/continuum-particle-controls/run.py)
-- [/code/validated-examples/2026-11-25/continuum-particle-controls/ale_piston.py](https://hrkoyama.github.io/code/validated-examples/2026-11-25/continuum-particle-controls/ale_piston.py)
-- [/code/validated-examples/2026-11-25/continuum-particle-controls/failure_support.py](https://hrkoyama.github.io/code/validated-examples/2026-11-25/continuum-particle-controls/failure_support.py)
-- [/code/validated-examples/2026-11-25/continuum-particle-controls/gsph.py](https://hrkoyama.github.io/code/validated-examples/2026-11-25/continuum-particle-controls/gsph.py)
-- [/code/validated-examples/2026-11-25/continuum-particle-controls/sphere.py](https://hrkoyama.github.io/code/validated-examples/2026-11-25/continuum-particle-controls/sphere.py)
-- [/code/validated-examples/2026-11-25/continuum-particle-controls/reference_riemann.py](https://hrkoyama.github.io/code/validated-examples/2026-11-25/continuum-particle-controls/reference_riemann.py)
+- [/code/validated-examples/2026-12-18/continuum-particle-controls/run.py](https://hrkoyama.github.io/code/validated-examples/2026-12-18/continuum-particle-controls/run.py)
+- [/code/validated-examples/2026-12-18/continuum-particle-controls/ale_piston.py](https://hrkoyama.github.io/code/validated-examples/2026-12-18/continuum-particle-controls/ale_piston.py)
+- [/code/validated-examples/2026-12-18/continuum-particle-controls/failure_support.py](https://hrkoyama.github.io/code/validated-examples/2026-12-18/continuum-particle-controls/failure_support.py)
+- [/code/validated-examples/2026-12-18/continuum-particle-controls/gsph.py](https://hrkoyama.github.io/code/validated-examples/2026-12-18/continuum-particle-controls/gsph.py)
+- [/code/validated-examples/2026-12-18/continuum-particle-controls/sphere.py](https://hrkoyama.github.io/code/validated-examples/2026-12-18/continuum-particle-controls/sphere.py)
+- [/code/validated-examples/2026-12-18/continuum-particle-controls/reference_riemann.py](https://hrkoyama.github.io/code/validated-examples/2026-12-18/continuum-particle-controls/reference_riemann.py)
+- [/code/validated-examples/2026-12-18/continuum-particle-controls/history/linux-2026-12-18/gsph.py](https://hrkoyama.github.io/code/validated-examples/2026-12-18/continuum-particle-controls/history/linux-2026-12-18/gsph.py)
 
 ###### 配布版のテスト
 
-- [/code/validated-examples/2026-11-25/continuum-particle-controls/test_components.py](https://hrkoyama.github.io/code/validated-examples/2026-11-25/continuum-particle-controls/test_components.py)
+- [/code/validated-examples/2026-12-18/continuum-particle-controls/test_components.py](https://hrkoyama.github.io/code/validated-examples/2026-12-18/continuum-particle-controls/test_components.py)
 
 配布版の案内で条件と作業フォルダを確認してください。複数例の検査や図生成を含む場合があります。
 
@@ -143,7 +144,7 @@ Only prescribed scalar solid-body rotation on a unit sphere. Original W92 equati
 
 [This problem’s references and checks](https://hrkoyama.github.io/numerical-methods-atlas/problems/williamson-sphere-transport/?lang=en#references-en) · [This problem’s code and validation status](https://hrkoyama.github.io/numerical-methods-atlas/problems/williamson-sphere-transport/?lang=en#code-en)
 
-- [Williamson-type spherical rotation: tilted axes and pole crossing](https://hrkoyama.github.io/numerical-methods-atlas/validation/williamson-sphere-transport/?lang=en) (`williamson-sphere-transport`) · [Code ZIP](https://hrkoyama.github.io/code/validated-examples/2026-11-25/continuum-particle-controls/atlas-continuum-particle-controls-2026-11-25.zip)
+- [Williamson-type spherical rotation: tilted axes and pole crossing](https://hrkoyama.github.io/numerical-methods-atlas/validation/williamson-sphere-transport/?lang=en) (`williamson-sphere-transport`) · [Code ZIP](https://hrkoyama.github.io/code/validated-examples/2026-12-18/continuum-particle-controls/atlas-continuum-particle-controls-2026-12-18.zip)
 
 Limitedprescribedscalartransport, radius1/3 nondimensionalvariant; not nonlinearSWE or exact1992fullpaperreproduction. Nair1999 selectedformulascrosscheck; bilinear method isAtlasoriginal.
 
@@ -163,8 +164,8 @@ Bind the fixed-input formula, reference, figure and executable code. Only prescr
 Check each resource’s role, applicable conditions and comparison procedure.
 
 - Explanation: [Method explanation and conditions](https://hrkoyama.github.io/numerical-methods-atlas/en/read/spatial-assembly-steps/#semi-lagrangian)
-- Saved result: [Saved results from this edition](https://hrkoyama.github.io/code/validated-examples/2026-11-25/continuum-particle-controls/results/result.json)
-- Verification receipt: [Edition verification receipt](https://hrkoyama.github.io/code/validated-examples/2026-11-25/continuum-particle-controls/verification.json)
+- Saved result: [Saved results from this edition](https://hrkoyama.github.io/code/validated-examples/2026-12-18/continuum-particle-controls/results/result.json)
+- Verification receipt: [Edition verification receipt](https://hrkoyama.github.io/code/validated-examples/2026-12-18/continuum-particle-controls/verification.json)
 
 
 #### Code and validation (`method-execution-en`)
@@ -173,11 +174,11 @@ Matched problem executions are separate from existing editions and related sourc
 
 ##### Williamson-type spherical rotation: tilted axes and pole crossing (`williamson-sphere-transport`)
 
-[Williamson-type spherical rotation: tilted axes and pole crossing](https://hrkoyama.github.io/numerical-methods-atlas/problems/williamson-sphere-transport/?lang=en) · [Run and validate](https://hrkoyama.github.io/numerical-methods-atlas/validation/williamson-sphere-transport/?lang=en) · [Code ZIP](https://hrkoyama.github.io/code/validated-examples/2026-11-25/continuum-particle-controls/atlas-continuum-particle-controls-2026-11-25.zip)
+[Williamson-type spherical rotation: tilted axes and pole crossing](https://hrkoyama.github.io/numerical-methods-atlas/problems/williamson-sphere-transport/?lang=en) · [Run and validate](https://hrkoyama.github.io/numerical-methods-atlas/validation/williamson-sphere-transport/?lang=en) · [Code ZIP](https://hrkoyama.github.io/code/validated-examples/2026-12-18/continuum-particle-controls/atlas-continuum-particle-controls-2026-12-18.zip)
 
-[Fixed input](https://hrkoyama.github.io/code/validated-examples/2026-11-25/continuum-particle-controls/inputs.json)
+[Fixed input](https://hrkoyama.github.io/code/validated-examples/2026-12-18/continuum-particle-controls/inputs.json)
 
-[Verification receipt](https://hrkoyama.github.io/code/validated-examples/2026-11-25/continuum-particle-controls/verification.json)
+[Verification receipt](https://hrkoyama.github.io/code/validated-examples/2026-12-18/continuum-particle-controls/verification.json)
 
 Limitedprescribedscalartransport, radius1/3 nondimensionalvariant; not nonlinearSWE or exact1992fullpaperreproduction. Nair1999 selectedformulascrosscheck; bilinear method isAtlasoriginal.
 
@@ -189,22 +190,23 @@ Only prescribed scalar solid-body rotation on a unit sphere. Original W92 equati
 
 Scoped fixed-input examples; original method variants and earlier releases remain distinct.
 
-[Related code edition / ZIP](https://hrkoyama.github.io/code/validated-examples/2026-11-25/continuum-particle-controls/atlas-continuum-particle-controls-2026-11-25.zip)
+[Related code edition / ZIP](https://hrkoyama.github.io/code/validated-examples/2026-12-18/continuum-particle-controls/atlas-continuum-particle-controls-2026-12-18.zip)
 
-[Edition verification receipt](https://hrkoyama.github.io/code/validated-examples/2026-11-25/continuum-particle-controls/verification.json)
+[Edition verification receipt](https://hrkoyama.github.io/code/validated-examples/2026-12-18/continuum-particle-controls/verification.json)
 
 ###### Related source
 
-- [/code/validated-examples/2026-11-25/continuum-particle-controls/run.py](https://hrkoyama.github.io/code/validated-examples/2026-11-25/continuum-particle-controls/run.py)
-- [/code/validated-examples/2026-11-25/continuum-particle-controls/ale_piston.py](https://hrkoyama.github.io/code/validated-examples/2026-11-25/continuum-particle-controls/ale_piston.py)
-- [/code/validated-examples/2026-11-25/continuum-particle-controls/failure_support.py](https://hrkoyama.github.io/code/validated-examples/2026-11-25/continuum-particle-controls/failure_support.py)
-- [/code/validated-examples/2026-11-25/continuum-particle-controls/gsph.py](https://hrkoyama.github.io/code/validated-examples/2026-11-25/continuum-particle-controls/gsph.py)
-- [/code/validated-examples/2026-11-25/continuum-particle-controls/sphere.py](https://hrkoyama.github.io/code/validated-examples/2026-11-25/continuum-particle-controls/sphere.py)
-- [/code/validated-examples/2026-11-25/continuum-particle-controls/reference_riemann.py](https://hrkoyama.github.io/code/validated-examples/2026-11-25/continuum-particle-controls/reference_riemann.py)
+- [/code/validated-examples/2026-12-18/continuum-particle-controls/run.py](https://hrkoyama.github.io/code/validated-examples/2026-12-18/continuum-particle-controls/run.py)
+- [/code/validated-examples/2026-12-18/continuum-particle-controls/ale_piston.py](https://hrkoyama.github.io/code/validated-examples/2026-12-18/continuum-particle-controls/ale_piston.py)
+- [/code/validated-examples/2026-12-18/continuum-particle-controls/failure_support.py](https://hrkoyama.github.io/code/validated-examples/2026-12-18/continuum-particle-controls/failure_support.py)
+- [/code/validated-examples/2026-12-18/continuum-particle-controls/gsph.py](https://hrkoyama.github.io/code/validated-examples/2026-12-18/continuum-particle-controls/gsph.py)
+- [/code/validated-examples/2026-12-18/continuum-particle-controls/sphere.py](https://hrkoyama.github.io/code/validated-examples/2026-12-18/continuum-particle-controls/sphere.py)
+- [/code/validated-examples/2026-12-18/continuum-particle-controls/reference_riemann.py](https://hrkoyama.github.io/code/validated-examples/2026-12-18/continuum-particle-controls/reference_riemann.py)
+- [/code/validated-examples/2026-12-18/continuum-particle-controls/history/linux-2026-12-18/gsph.py](https://hrkoyama.github.io/code/validated-examples/2026-12-18/continuum-particle-controls/history/linux-2026-12-18/gsph.py)
 
 ###### Package tests
 
-- [/code/validated-examples/2026-11-25/continuum-particle-controls/test_components.py](https://hrkoyama.github.io/code/validated-examples/2026-11-25/continuum-particle-controls/test_components.py)
+- [/code/validated-examples/2026-12-18/continuum-particle-controls/test_components.py](https://hrkoyama.github.io/code/validated-examples/2026-12-18/continuum-particle-controls/test_components.py)
 
 Consult the edition’s guide for conditions and working directory; commands may check or generate figures for several cases.
 

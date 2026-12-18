@@ -1587,12 +1587,13 @@
                   "https://hrkoyama.github.io/code/validated-examples/2026-11-24-r2/ode-adaptivity/references/coefficient_exact.py",
                   "https://hrkoyama.github.io/code/validated-examples/2026-11-24-r2/ode-adaptivity/references/qualify.py",
                   "https://hrkoyama.github.io/code/validated-examples/2026-11-24-r2/ode-adaptivity/references/reference_models.py",
-                  "https://hrkoyama.github.io/code/validated-examples/2026-11-25/continuum-particle-controls/run.py",
-                  "https://hrkoyama.github.io/code/validated-examples/2026-11-25/continuum-particle-controls/ale_piston.py",
-                  "https://hrkoyama.github.io/code/validated-examples/2026-11-25/continuum-particle-controls/failure_support.py",
-                  "https://hrkoyama.github.io/code/validated-examples/2026-11-25/continuum-particle-controls/gsph.py",
-                  "https://hrkoyama.github.io/code/validated-examples/2026-11-25/continuum-particle-controls/sphere.py",
-                  "https://hrkoyama.github.io/code/validated-examples/2026-11-25/continuum-particle-controls/reference_riemann.py"
+                  "https://hrkoyama.github.io/code/validated-examples/2026-12-18/continuum-particle-controls/run.py",
+                  "https://hrkoyama.github.io/code/validated-examples/2026-12-18/continuum-particle-controls/ale_piston.py",
+                  "https://hrkoyama.github.io/code/validated-examples/2026-12-18/continuum-particle-controls/failure_support.py",
+                  "https://hrkoyama.github.io/code/validated-examples/2026-12-18/continuum-particle-controls/gsph.py",
+                  "https://hrkoyama.github.io/code/validated-examples/2026-12-18/continuum-particle-controls/sphere.py",
+                  "https://hrkoyama.github.io/code/validated-examples/2026-12-18/continuum-particle-controls/reference_riemann.py",
+                  "https://hrkoyama.github.io/code/validated-examples/2026-12-18/continuum-particle-controls/history/linux-2026-12-18/gsph.py"
                 ],
                 "test_urls": [
                   "https://hrkoyama.github.io/code/numerical-methods-atlas/2026-11-21/tests/test_time_geometry.py",
@@ -1614,7 +1615,7 @@
                   "https://hrkoyama.github.io/code/validated-examples/2026-11-24-r2/ode-adaptivity/test_dopri.py",
                   "https://hrkoyama.github.io/code/validated-examples/2026-11-24-r2/ode-adaptivity/test_reporting.py",
                   "https://hrkoyama.github.io/code/validated-examples/2026-11-24-r2/ode-adaptivity/test_stiff.py",
-                  "https://hrkoyama.github.io/code/validated-examples/2026-11-25/continuum-particle-controls/test_components.py"
+                  "https://hrkoyama.github.io/code/validated-examples/2026-12-18/continuum-particle-controls/test_components.py"
                 ],
                 "code_mapping_scope": "Scoped fixed-input examples; original method variants and earlier releases remain distinct."
               },
@@ -1663,12 +1664,13 @@
                   "https://hrkoyama.github.io/code/validated-examples/2026-11-25/biology-ode-controls/common.py",
                   "https://hrkoyama.github.io/code/validated-examples/2026-11-25/biology-ode-controls/hh.py",
                   "https://hrkoyama.github.io/code/validated-examples/2026-11-25/biology-ode-controls/ssa.py",
-                  "https://hrkoyama.github.io/code/validated-examples/2026-11-25/continuum-particle-controls/run.py",
-                  "https://hrkoyama.github.io/code/validated-examples/2026-11-25/continuum-particle-controls/ale_piston.py",
-                  "https://hrkoyama.github.io/code/validated-examples/2026-11-25/continuum-particle-controls/failure_support.py",
-                  "https://hrkoyama.github.io/code/validated-examples/2026-11-25/continuum-particle-controls/gsph.py",
-                  "https://hrkoyama.github.io/code/validated-examples/2026-11-25/continuum-particle-controls/sphere.py",
-                  "https://hrkoyama.github.io/code/validated-examples/2026-11-25/continuum-particle-controls/reference_riemann.py"
+                  "https://hrkoyama.github.io/code/validated-examples/2026-12-18/continuum-particle-controls/run.py",
+                  "https://hrkoyama.github.io/code/validated-examples/2026-12-18/continuum-particle-controls/ale_piston.py",
+                  "https://hrkoyama.github.io/code/validated-examples/2026-12-18/continuum-particle-controls/failure_support.py",
+                  "https://hrkoyama.github.io/code/validated-examples/2026-12-18/continuum-particle-controls/gsph.py",
+                  "https://hrkoyama.github.io/code/validated-examples/2026-12-18/continuum-particle-controls/sphere.py",
+                  "https://hrkoyama.github.io/code/validated-examples/2026-12-18/continuum-particle-controls/reference_riemann.py",
+                  "https://hrkoyama.github.io/code/validated-examples/2026-12-18/continuum-particle-controls/history/linux-2026-12-18/gsph.py"
                 ],
                 "test_urls": [
                   "https://hrkoyama.github.io/code/numerical-methods-atlas/2026-11-21/tests/test_time_geometry.py",
@@ -1681,7 +1683,7 @@
                   "https://hrkoyama.github.io/code/validated-examples/2026-11-24/dae-controls/test_serialization.py",
                   "https://hrkoyama.github.io/code/validated-examples/2026-11-25/small-models/test_models.py",
                   "https://hrkoyama.github.io/code/validated-examples/2026-11-25/biology-ode-controls/test_models.py",
-                  "https://hrkoyama.github.io/code/validated-examples/2026-11-25/continuum-particle-controls/test_components.py"
+                  "https://hrkoyama.github.io/code/validated-examples/2026-12-18/continuum-particle-controls/test_components.py"
                 ],
                 "code_mapping_scope": "Scoped fixed-input examples; original method variants and earlier releases remain distinct."
               },
@@ -2230,12 +2232,13 @@
                   "https://hrkoyama.github.io/code/validated-examples/2026-11-24-r2/ode-adaptivity/references/coefficient_exact.py",
                   "https://hrkoyama.github.io/code/validated-examples/2026-11-24-r2/ode-adaptivity/references/qualify.py",
                   "https://hrkoyama.github.io/code/validated-examples/2026-11-24-r2/ode-adaptivity/references/reference_models.py",
-                  "https://hrkoyama.github.io/code/validated-examples/2026-11-25/continuum-particle-controls/run.py",
-                  "https://hrkoyama.github.io/code/validated-examples/2026-11-25/continuum-particle-controls/ale_piston.py",
-                  "https://hrkoyama.github.io/code/validated-examples/2026-11-25/continuum-particle-controls/failure_support.py",
-                  "https://hrkoyama.github.io/code/validated-examples/2026-11-25/continuum-particle-controls/gsph.py",
-                  "https://hrkoyama.github.io/code/validated-examples/2026-11-25/continuum-particle-controls/sphere.py",
-                  "https://hrkoyama.github.io/code/validated-examples/2026-11-25/continuum-particle-controls/reference_riemann.py"
+                  "https://hrkoyama.github.io/code/validated-examples/2026-12-18/continuum-particle-controls/run.py",
+                  "https://hrkoyama.github.io/code/validated-examples/2026-12-18/continuum-particle-controls/ale_piston.py",
+                  "https://hrkoyama.github.io/code/validated-examples/2026-12-18/continuum-particle-controls/failure_support.py",
+                  "https://hrkoyama.github.io/code/validated-examples/2026-12-18/continuum-particle-controls/gsph.py",
+                  "https://hrkoyama.github.io/code/validated-examples/2026-12-18/continuum-particle-controls/sphere.py",
+                  "https://hrkoyama.github.io/code/validated-examples/2026-12-18/continuum-particle-controls/reference_riemann.py",
+                  "https://hrkoyama.github.io/code/validated-examples/2026-12-18/continuum-particle-controls/history/linux-2026-12-18/gsph.py"
                 ],
                 "test_urls": [
                   "https://hrkoyama.github.io/code/numerical-methods-atlas/2026-11-21/tests/test_time_geometry.py",
@@ -2257,7 +2260,7 @@
                   "https://hrkoyama.github.io/code/validated-examples/2026-11-24-r2/ode-adaptivity/test_dopri.py",
                   "https://hrkoyama.github.io/code/validated-examples/2026-11-24-r2/ode-adaptivity/test_reporting.py",
                   "https://hrkoyama.github.io/code/validated-examples/2026-11-24-r2/ode-adaptivity/test_stiff.py",
-                  "https://hrkoyama.github.io/code/validated-examples/2026-11-25/continuum-particle-controls/test_components.py"
+                  "https://hrkoyama.github.io/code/validated-examples/2026-12-18/continuum-particle-controls/test_components.py"
                 ],
                 "code_mapping_scope": "Scoped fixed-input examples; original method variants and earlier releases remain distinct."
               },
@@ -2306,12 +2309,13 @@
                   "https://hrkoyama.github.io/code/validated-examples/2026-11-25/biology-ode-controls/common.py",
                   "https://hrkoyama.github.io/code/validated-examples/2026-11-25/biology-ode-controls/hh.py",
                   "https://hrkoyama.github.io/code/validated-examples/2026-11-25/biology-ode-controls/ssa.py",
-                  "https://hrkoyama.github.io/code/validated-examples/2026-11-25/continuum-particle-controls/run.py",
-                  "https://hrkoyama.github.io/code/validated-examples/2026-11-25/continuum-particle-controls/ale_piston.py",
-                  "https://hrkoyama.github.io/code/validated-examples/2026-11-25/continuum-particle-controls/failure_support.py",
-                  "https://hrkoyama.github.io/code/validated-examples/2026-11-25/continuum-particle-controls/gsph.py",
-                  "https://hrkoyama.github.io/code/validated-examples/2026-11-25/continuum-particle-controls/sphere.py",
-                  "https://hrkoyama.github.io/code/validated-examples/2026-11-25/continuum-particle-controls/reference_riemann.py"
+                  "https://hrkoyama.github.io/code/validated-examples/2026-12-18/continuum-particle-controls/run.py",
+                  "https://hrkoyama.github.io/code/validated-examples/2026-12-18/continuum-particle-controls/ale_piston.py",
+                  "https://hrkoyama.github.io/code/validated-examples/2026-12-18/continuum-particle-controls/failure_support.py",
+                  "https://hrkoyama.github.io/code/validated-examples/2026-12-18/continuum-particle-controls/gsph.py",
+                  "https://hrkoyama.github.io/code/validated-examples/2026-12-18/continuum-particle-controls/sphere.py",
+                  "https://hrkoyama.github.io/code/validated-examples/2026-12-18/continuum-particle-controls/reference_riemann.py",
+                  "https://hrkoyama.github.io/code/validated-examples/2026-12-18/continuum-particle-controls/history/linux-2026-12-18/gsph.py"
                 ],
                 "test_urls": [
                   "https://hrkoyama.github.io/code/numerical-methods-atlas/2026-11-21/tests/test_time_geometry.py",
@@ -2324,7 +2328,7 @@
                   "https://hrkoyama.github.io/code/validated-examples/2026-11-24/dae-controls/test_serialization.py",
                   "https://hrkoyama.github.io/code/validated-examples/2026-11-25/small-models/test_models.py",
                   "https://hrkoyama.github.io/code/validated-examples/2026-11-25/biology-ode-controls/test_models.py",
-                  "https://hrkoyama.github.io/code/validated-examples/2026-11-25/continuum-particle-controls/test_components.py"
+                  "https://hrkoyama.github.io/code/validated-examples/2026-12-18/continuum-particle-controls/test_components.py"
                 ],
                 "code_mapping_scope": "Scoped fixed-input examples; original method variants and earlier releases remain distinct."
               },
@@ -2797,12 +2801,13 @@
                   "https://hrkoyama.github.io/code/validated-examples/2026-11-25/biology-ode-controls/common.py",
                   "https://hrkoyama.github.io/code/validated-examples/2026-11-25/biology-ode-controls/hh.py",
                   "https://hrkoyama.github.io/code/validated-examples/2026-11-25/biology-ode-controls/ssa.py",
-                  "https://hrkoyama.github.io/code/validated-examples/2026-11-25/continuum-particle-controls/run.py",
-                  "https://hrkoyama.github.io/code/validated-examples/2026-11-25/continuum-particle-controls/ale_piston.py",
-                  "https://hrkoyama.github.io/code/validated-examples/2026-11-25/continuum-particle-controls/failure_support.py",
-                  "https://hrkoyama.github.io/code/validated-examples/2026-11-25/continuum-particle-controls/gsph.py",
-                  "https://hrkoyama.github.io/code/validated-examples/2026-11-25/continuum-particle-controls/sphere.py",
-                  "https://hrkoyama.github.io/code/validated-examples/2026-11-25/continuum-particle-controls/reference_riemann.py"
+                  "https://hrkoyama.github.io/code/validated-examples/2026-12-18/continuum-particle-controls/run.py",
+                  "https://hrkoyama.github.io/code/validated-examples/2026-12-18/continuum-particle-controls/ale_piston.py",
+                  "https://hrkoyama.github.io/code/validated-examples/2026-12-18/continuum-particle-controls/failure_support.py",
+                  "https://hrkoyama.github.io/code/validated-examples/2026-12-18/continuum-particle-controls/gsph.py",
+                  "https://hrkoyama.github.io/code/validated-examples/2026-12-18/continuum-particle-controls/sphere.py",
+                  "https://hrkoyama.github.io/code/validated-examples/2026-12-18/continuum-particle-controls/reference_riemann.py",
+                  "https://hrkoyama.github.io/code/validated-examples/2026-12-18/continuum-particle-controls/history/linux-2026-12-18/gsph.py"
                 ],
                 "test_urls": [
                   "https://hrkoyama.github.io/code/numerical-methods-atlas/2026-11-21/tests/test_time_geometry.py",
@@ -2815,7 +2820,7 @@
                   "https://hrkoyama.github.io/code/validated-examples/2026-11-24/dae-controls/test_serialization.py",
                   "https://hrkoyama.github.io/code/validated-examples/2026-11-25/small-models/test_models.py",
                   "https://hrkoyama.github.io/code/validated-examples/2026-11-25/biology-ode-controls/test_models.py",
-                  "https://hrkoyama.github.io/code/validated-examples/2026-11-25/continuum-particle-controls/test_components.py"
+                  "https://hrkoyama.github.io/code/validated-examples/2026-12-18/continuum-particle-controls/test_components.py"
                 ],
                 "code_mapping_scope": "Scoped fixed-input examples; original method variants and earlier releases remain distinct."
               }
@@ -4172,14 +4177,14 @@
   "verification_receipt": "https://hrkoyama.github.io/numerical-methods-atlas/code-and-data/verification/2026-11-22-forces.json",
   "source_sha256": {
     "catalog/atlas-crossovers.json": "e9d521da62c793a9d2b2cc8da1f98571a7a1ad2b0353ccda461aff9ba0da62dd",
-    "catalog/atlas-methods.json": "0cc0a7140dd7fbf6563ce88d986f2333a931a6bfc44a6f4da5dae8c6e280292a",
-    "numerical-methods-atlas/methods/index.json": "a145c46a71bc9ae67d09ba0b0bf6b52c45c4920d2d5d379706d8b28a460ddcba",
+    "catalog/atlas-methods.json": "3b71f62708fcc5f48684f417452e9887d74b0e27b46c78b9d6df2b5deca57bf5",
+    "numerical-methods-atlas/methods/index.json": "80aaa092abe4d77e5589565d1694cbbd16c02f12b3a66e1e782f241650abfb69",
     "numerical-methods-atlas/code-and-data/examples.json": "3fd85a15483d2a8abcd06fc9523da0f4cc7e45d4a835f06355ac424fd5af8cb7",
     "numerical-methods-atlas/code-and-data/verification/2026-11-22-forces.json": "f8fb4b768093f44190180933ec248b6d44a263671431803fddc76ecc7b83a30b",
     "numerical-methods-atlas/assets/biological-models.json": "bf5fc19ef07d4c979a55706ff39904b3a7db020b4aa145b4a33bc89e681e40cb"
   },
   "supplemental_source_sha256": {
-    "catalog/atlas-depth-expansion.json": "95872774fa0a0cca0340226eca5f953996e634fcc7674197892e1eae7537ca96",
+    "catalog/atlas-depth-expansion.json": "72e3b371cecc4c61b9daae4b1c70ec0fb0c2d35935b1743b0559e6e00b51a08a",
     "code/validated-examples/2026-11-22/biology/source-manifest.json": "56947a4fb54ae757408ddddfc5de0884bfe35266032ee425a8d96a815f3362ba",
     "code/validated-examples/2026-11-22/biology/verification.json": "5cafaaef809f46e6ab01327107f7367113b8069931621fc92d446fbf142682bd",
     "code/validated-examples/2026-11-22/biology/cases.json": "fe99de593520876bac63a799263a1bbc105ed82d2bf04a63df28b36b2a27e279",

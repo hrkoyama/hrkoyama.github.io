@@ -2,8 +2,8 @@
   "schema_version": 1,
   "sources": {
     "catalog/atlas-sharing.json": "02a601049a95a056a831609a70f09e143b1c5d921697bb925bb71b0a70821fb9",
-    "catalog/atlas-methods.json": "0cc0a7140dd7fbf6563ce88d986f2333a931a6bfc44a6f4da5dae8c6e280292a",
-    "numerical-methods-atlas/coverage.json": "c342ef4f8a09dc11dd685b47ce940a1118078868c5b5165badda42164669c072",
+    "catalog/atlas-methods.json": "3b71f62708fcc5f48684f417452e9887d74b0e27b46c78b9d6df2b5deca57bf5",
+    "numerical-methods-atlas/coverage.json": "20b8d4192051eea2e4ba409e33f1374f25ffec07f94b51f2612be3e71421fa83",
     "catalog/atlas-execution-examples.json": "b67c3635f42660eaa208073af8addf82777b26337e1b7f2792987f4116fb37c2",
     "catalog/atlas-execution-discovery.json": "59d15442970b7141e411d7d9095476afcb49f7407489f8d1fc727cd965f37f2f"
   },

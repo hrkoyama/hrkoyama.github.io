@@ -20,7 +20,7 @@ a=g=1, Ω=2, u0=.5, h0=10 の軸対称な無次元部分問題。運動量中心
 
 **問題の図**
 
-![球面浅水波の軸対称定常釣合いを時間積分：この実行例の保存済み検証図。](https://hrkoyama.github.io/code/validated-examples/2026-11-25/continuum-particle-controls/results/sphere-zonal-balance.png)
+![球面浅水波の軸対称定常釣合いを時間積分：この実行例の保存済み検証図。](https://hrkoyama.github.io/code/validated-examples/2026-12-18/continuum-particle-controls/results/sphere-zonal-balance.png)
 
 この実行例で保存した検証図です。図の条件と判定範囲は、このページの検証資料で確認できます。
 
@@ -101,10 +101,10 @@ $$
 
 ## 取得・実行
 
-ZIP: https://hrkoyama.github.io/code/validated-examples/2026-11-25/continuum-particle-controls/atlas-continuum-particle-controls-2026-11-25.zip
-Input: https://hrkoyama.github.io/code/validated-examples/2026-11-25/continuum-particle-controls/inputs.json
-Results: https://hrkoyama.github.io/code/validated-examples/2026-11-25/continuum-particle-controls/results/result.json
-Receipt: https://hrkoyama.github.io/code/validated-examples/2026-11-25/continuum-particle-controls/verification.json
+ZIP: https://hrkoyama.github.io/code/validated-examples/2026-12-18/continuum-particle-controls/atlas-continuum-particle-controls-2026-12-18.zip
+Input: https://hrkoyama.github.io/code/validated-examples/2026-12-18/continuum-particle-controls/inputs.json
+Results: https://hrkoyama.github.io/code/validated-examples/2026-12-18/continuum-particle-controls/results/result.json
+Receipt: https://hrkoyama.github.io/code/validated-examples/2026-12-18/continuum-particle-controls/verification.json
 
 ```sh
 python -m pip install -r requirements.txt
@@ -146,7 +146,7 @@ Axisymmetric nondimensional subproblem with a=g=1, Omega=2, u0=.5 and h0=10. Act
 
 **Problem figure**
 
-![Time evolution of axisymmetric spherical shallow-water balance: saved validation figure for this execution.](https://hrkoyama.github.io/code/validated-examples/2026-11-25/continuum-particle-controls/results/sphere-zonal-balance.png)
+![Time evolution of axisymmetric spherical shallow-water balance: saved validation figure for this execution.](https://hrkoyama.github.io/code/validated-examples/2026-12-18/continuum-particle-controls/results/sphere-zonal-balance.png)
 
 A saved validation figure for this execution example. Its conditions and acceptance scope are documented by this page’s checks.
 
@@ -227,10 +227,10 @@ Complete records and reference_records: https://hrkoyama.github.io/numerical-met
 
 ## Download and run
 
-ZIP: https://hrkoyama.github.io/code/validated-examples/2026-11-25/continuum-particle-controls/atlas-continuum-particle-controls-2026-11-25.zip
-Input: https://hrkoyama.github.io/code/validated-examples/2026-11-25/continuum-particle-controls/inputs.json
-Results: https://hrkoyama.github.io/code/validated-examples/2026-11-25/continuum-particle-controls/results/result.json
-Receipt: https://hrkoyama.github.io/code/validated-examples/2026-11-25/continuum-particle-controls/verification.json
+ZIP: https://hrkoyama.github.io/code/validated-examples/2026-12-18/continuum-particle-controls/atlas-continuum-particle-controls-2026-12-18.zip
+Input: https://hrkoyama.github.io/code/validated-examples/2026-12-18/continuum-particle-controls/inputs.json
+Results: https://hrkoyama.github.io/code/validated-examples/2026-12-18/continuum-particle-controls/results/result.json
+Receipt: https://hrkoyama.github.io/code/validated-examples/2026-12-18/continuum-particle-controls/verification.json
 
 ```sh
 python -m pip install -r requirements.txt

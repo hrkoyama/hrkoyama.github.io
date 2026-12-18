@@ -98,31 +98,31 @@ https://hrkoyama.github.io/numerical-methods-atlas/ja/read/validation-continuum-
   テスト問題の代表図。条件と出典は問題別ページで確認できます。
 
   https://hrkoyama.github.io/code/validated-examples/2026-11-25/continuum-particle-controls/results/sph-pressure-acoustics.png
-- [Saltzman型の歪み格子ピストン：2次元EulerとALE](<https://hrkoyama.github.io/code/validated-examples/2026-11-25/continuum-particle-controls/results/saltzman-ale-piston.png>)
+- [Saltzman型の歪み格子ピストン：2次元EulerとALE](<https://hrkoyama.github.io/code/validated-examples/2026-12-18/continuum-particle-controls/results/saltzman-ale-piston.png>)
 
   この実行例自身の保存済み検証図です。
 
-  https://hrkoyama.github.io/code/validated-examples/2026-11-25/continuum-particle-controls/results/saltzman-ale-piston.png
-- [Williamson型の球面固体回転輸送：傾いた軸と極通過](<https://hrkoyama.github.io/code/validated-examples/2026-11-25/continuum-particle-controls/results/williamson-sphere-transport.png>)
+  https://hrkoyama.github.io/code/validated-examples/2026-12-18/continuum-particle-controls/results/saltzman-ale-piston.png
+- [Williamson型の球面固体回転輸送：傾いた軸と極通過](<https://hrkoyama.github.io/code/validated-examples/2026-12-18/continuum-particle-controls/results/williamson-sphere-transport.png>)
 
   この実行例自身の保存済み検証図です。
 
-  https://hrkoyama.github.io/code/validated-examples/2026-11-25/continuum-particle-controls/results/williamson-sphere-transport.png
-- [球面浅水波の軸対称定常釣合いを時間積分](<https://hrkoyama.github.io/code/validated-examples/2026-11-25/continuum-particle-controls/results/sphere-zonal-balance.png>)
+  https://hrkoyama.github.io/code/validated-examples/2026-12-18/continuum-particle-controls/results/williamson-sphere-transport.png
+- [球面浅水波の軸対称定常釣合いを時間積分](<https://hrkoyama.github.io/code/validated-examples/2026-12-18/continuum-particle-controls/results/sphere-zonal-balance.png>)
 
   この実行例自身の保存済み検証図です。
 
-  https://hrkoyama.github.io/code/validated-examples/2026-11-25/continuum-particle-controls/results/sphere-zonal-balance.png
-- [Gaussian畳込みGSPHによるSod型粒子衝撃管](<https://hrkoyama.github.io/code/validated-examples/2026-11-25/continuum-particle-controls/results/gsph-sod.png>)
+  https://hrkoyama.github.io/code/validated-examples/2026-12-18/continuum-particle-controls/results/sphere-zonal-balance.png
+- [Gaussian畳込みGSPHによるSod型粒子衝撃管](<https://hrkoyama.github.io/code/validated-examples/2026-12-18/continuum-particle-controls/results/gsph-sod.png>)
 
   この実行例自身の保存済み検証図です。
 
-  https://hrkoyama.github.io/code/validated-examples/2026-11-25/continuum-particle-controls/results/gsph-sod.png
-- [一様圧力と線形音波：SPH/GSPHの粒子配置依存](<https://hrkoyama.github.io/code/validated-examples/2026-11-25/continuum-particle-controls/results/sph-pressure-acoustics.png>)
+  https://hrkoyama.github.io/code/validated-examples/2026-12-18/continuum-particle-controls/results/gsph-sod.png
+- [一様圧力と線形音波：SPH/GSPHの粒子配置依存](<https://hrkoyama.github.io/code/validated-examples/2026-12-18/continuum-particle-controls/results/sph-pressure-acoustics.png>)
 
   この実行例自身の保存済み検証図です。
 
-  https://hrkoyama.github.io/code/validated-examples/2026-11-25/continuum-particle-controls/results/sph-pressure-acoustics.png
+  https://hrkoyama.github.io/code/validated-examples/2026-12-18/continuum-particle-controls/results/sph-pressure-acoustics.png
 - [Sod衝撃波管](<https://hrkoyama.github.io/numerical-methods-atlas/problems/sod/?lang=ja>)
 
   4拡張候補に対応する5ケース。元論文の全設定や一般的な精度の検証には広げません。 テスト問題の代表図。条件と出典は問題別ページで確認できます。

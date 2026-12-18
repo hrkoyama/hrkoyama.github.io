@@ -98,31 +98,31 @@ Resources explicitly registered to the methods, problems and executions of this 
   Representative test-problem figure; the problem page records conditions and provenance.
 
   https://hrkoyama.github.io/code/validated-examples/2026-11-25/continuum-particle-controls/results/sph-pressure-acoustics.png
-- [Saltzman-type skew-grid piston: 2D Euler and ALE](<https://hrkoyama.github.io/code/validated-examples/2026-11-25/continuum-particle-controls/results/saltzman-ale-piston.png>)
+- [Saltzman-type skew-grid piston: 2D Euler and ALE](<https://hrkoyama.github.io/code/validated-examples/2026-12-18/continuum-particle-controls/results/saltzman-ale-piston.png>)
 
   The saved validation figure for this execution itself.
 
-  https://hrkoyama.github.io/code/validated-examples/2026-11-25/continuum-particle-controls/results/saltzman-ale-piston.png
-- [Williamson-type spherical rotation: tilted axes and pole crossing](<https://hrkoyama.github.io/code/validated-examples/2026-11-25/continuum-particle-controls/results/williamson-sphere-transport.png>)
+  https://hrkoyama.github.io/code/validated-examples/2026-12-18/continuum-particle-controls/results/saltzman-ale-piston.png
+- [Williamson-type spherical rotation: tilted axes and pole crossing](<https://hrkoyama.github.io/code/validated-examples/2026-12-18/continuum-particle-controls/results/williamson-sphere-transport.png>)
 
   The saved validation figure for this execution itself.
 
-  https://hrkoyama.github.io/code/validated-examples/2026-11-25/continuum-particle-controls/results/williamson-sphere-transport.png
-- [Time evolution of axisymmetric spherical shallow-water balance](<https://hrkoyama.github.io/code/validated-examples/2026-11-25/continuum-particle-controls/results/sphere-zonal-balance.png>)
+  https://hrkoyama.github.io/code/validated-examples/2026-12-18/continuum-particle-controls/results/williamson-sphere-transport.png
+- [Time evolution of axisymmetric spherical shallow-water balance](<https://hrkoyama.github.io/code/validated-examples/2026-12-18/continuum-particle-controls/results/sphere-zonal-balance.png>)
 
   The saved validation figure for this execution itself.
 
-  https://hrkoyama.github.io/code/validated-examples/2026-11-25/continuum-particle-controls/results/sphere-zonal-balance.png
-- [Sod-type particle shock tube with Gaussian-convolution GSPH](<https://hrkoyama.github.io/code/validated-examples/2026-11-25/continuum-particle-controls/results/gsph-sod.png>)
+  https://hrkoyama.github.io/code/validated-examples/2026-12-18/continuum-particle-controls/results/sphere-zonal-balance.png
+- [Sod-type particle shock tube with Gaussian-convolution GSPH](<https://hrkoyama.github.io/code/validated-examples/2026-12-18/continuum-particle-controls/results/gsph-sod.png>)
 
   The saved validation figure for this execution itself.
 
-  https://hrkoyama.github.io/code/validated-examples/2026-11-25/continuum-particle-controls/results/gsph-sod.png
-- [Uniform pressure and acoustics: particle-layout effects in SPH/GSPH](<https://hrkoyama.github.io/code/validated-examples/2026-11-25/continuum-particle-controls/results/sph-pressure-acoustics.png>)
+  https://hrkoyama.github.io/code/validated-examples/2026-12-18/continuum-particle-controls/results/gsph-sod.png
+- [Uniform pressure and acoustics: particle-layout effects in SPH/GSPH](<https://hrkoyama.github.io/code/validated-examples/2026-12-18/continuum-particle-controls/results/sph-pressure-acoustics.png>)
 
   The saved validation figure for this execution itself.
 
-  https://hrkoyama.github.io/code/validated-examples/2026-11-25/continuum-particle-controls/results/sph-pressure-acoustics.png
+  https://hrkoyama.github.io/code/validated-examples/2026-12-18/continuum-particle-controls/results/sph-pressure-acoustics.png
 - [Sod shock tube](<https://hrkoyama.github.io/numerical-methods-atlas/problems/sod/?lang=en>)
 
   Five cases for four scoped extensions; not every original-paper setting or general accuracy qualification. Representative test-problem figure; the problem page records conditions and provenance.

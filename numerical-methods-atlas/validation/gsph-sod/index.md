@@ -20,7 +20,7 @@ Gaussianの線形比体積畳み込み、対称な可変h、独立な対Riemann�
 
 **問題の図**
 
-![Gaussian畳込みGSPHによるSod型粒子衝撃管：この実行例の保存済み検証図。](https://hrkoyama.github.io/code/validated-examples/2026-11-25/continuum-particle-controls/results/gsph-sod.png)
+![Gaussian畳込みGSPHによるSod型粒子衝撃管：この実行例の保存済み検証図。](https://hrkoyama.github.io/code/validated-examples/2026-12-18/continuum-particle-controls/results/gsph-sod.png)
 
 この実行例で保存した検証図です。図の条件と判定範囲は、このページの検証資料で確認できます。
 
@@ -124,10 +124,10 @@ $$
 
 ## 取得・実行
 
-ZIP: https://hrkoyama.github.io/code/validated-examples/2026-11-25/continuum-particle-controls/atlas-continuum-particle-controls-2026-11-25.zip
-Input: https://hrkoyama.github.io/code/validated-examples/2026-11-25/continuum-particle-controls/inputs.json
-Results: https://hrkoyama.github.io/code/validated-examples/2026-11-25/continuum-particle-controls/results/result.json
-Receipt: https://hrkoyama.github.io/code/validated-examples/2026-11-25/continuum-particle-controls/verification.json
+ZIP: https://hrkoyama.github.io/code/validated-examples/2026-12-18/continuum-particle-controls/atlas-continuum-particle-controls-2026-12-18.zip
+Input: https://hrkoyama.github.io/code/validated-examples/2026-12-18/continuum-particle-controls/inputs.json
+Results: https://hrkoyama.github.io/code/validated-examples/2026-12-18/continuum-particle-controls/results/result.json
+Receipt: https://hrkoyama.github.io/code/validated-examples/2026-12-18/continuum-particle-controls/verification.json
 
 ```sh
 python -m pip install -r requirements.txt
@@ -169,7 +169,7 @@ Actual Gaussian linear-specific-volume GSPH overlap with symmetric variable h, i
 
 **Problem figure**
 
-![Sod-type particle shock tube with Gaussian-convolution GSPH: saved validation figure for this execution.](https://hrkoyama.github.io/code/validated-examples/2026-11-25/continuum-particle-controls/results/gsph-sod.png)
+![Sod-type particle shock tube with Gaussian-convolution GSPH: saved validation figure for this execution.](https://hrkoyama.github.io/code/validated-examples/2026-12-18/continuum-particle-controls/results/gsph-sod.png)
 
 A saved validation figure for this execution example. Its conditions and acceptance scope are documented by this page’s checks.
 
@@ -273,10 +273,10 @@ Complete records and reference_records: https://hrkoyama.github.io/numerical-met
 
 ## Download and run
 
-ZIP: https://hrkoyama.github.io/code/validated-examples/2026-11-25/continuum-particle-controls/atlas-continuum-particle-controls-2026-11-25.zip
-Input: https://hrkoyama.github.io/code/validated-examples/2026-11-25/continuum-particle-controls/inputs.json
-Results: https://hrkoyama.github.io/code/validated-examples/2026-11-25/continuum-particle-controls/results/result.json
-Receipt: https://hrkoyama.github.io/code/validated-examples/2026-11-25/continuum-particle-controls/verification.json
+ZIP: https://hrkoyama.github.io/code/validated-examples/2026-12-18/continuum-particle-controls/atlas-continuum-particle-controls-2026-12-18.zip
+Input: https://hrkoyama.github.io/code/validated-examples/2026-12-18/continuum-particle-controls/inputs.json
+Results: https://hrkoyama.github.io/code/validated-examples/2026-12-18/continuum-particle-controls/results/result.json
+Receipt: https://hrkoyama.github.io/code/validated-examples/2026-12-18/continuum-particle-controls/verification.json
 
 ```sh
 python -m pip install -r requirements.txt

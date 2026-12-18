@@ -1,7 +1,7 @@
 // Generated from frontend/atlas/app.js by scripts/atlas_runtime_assets.py. Edit the source template.
-import {atlasIntroDescriptions,atlasDocumentVersions} from './atlas-runtime-data.mjs?v=93a3ca6ee641';
-import {homeOverviewPage,wireHomeOverview} from './home-overview.js?v=8bc52d3aae1c';
-import {resolveHomeLegacyURL} from './home-navigation.mjs?v=99893ab8982c';
+import {atlasIntroDescriptions,atlasDocumentVersions} from './atlas-runtime-data.mjs?v=263458f62dda';
+import {homeOverviewPage,wireHomeOverview} from './home-overview.js?v=4fb56f496f3c';
+import {resolveHomeLegacyURL} from './home-navigation.mjs?v=4acca5112ea3';
 import {readingURL,rewriteReadingLinks} from './reading-urls.js';
 import {chapterEditions} from './chapter-resources.mjs?v=531b38572a06';
 import {expansionPage,wireExpansion} from './shock-expansion.js';
@@ -337,7 +337,7 @@ async function route(options={}) {
 document.querySelector('.skip-link').addEventListener('click',e=>{e.preventDefault();main.focus();main.scrollIntoView();});
 document.querySelector('#figure-dialog').addEventListener('click',e=>{if(e.target===e.currentTarget)e.currentTarget.close();});
 try {
- [localeCatalog,references,sod,experiments,foundations,coverage,translationStatus,glossary,site]=await Promise.all(['locales/messages.json?v=5afdb797b5d4','references.json?v=2a14fce8102c','sod.json','experiments.json','foundations.json','coverage.json?v=c342ef4f8a09','translation-status.json','glossary.json','site.json'].map(async file=>{const response=await fetch(file);if(!response.ok)throw Error(`Cannot load ${file}`);return response.json();}));
+ [localeCatalog,references,sod,experiments,foundations,coverage,translationStatus,glossary,site]=await Promise.all(['locales/messages.json?v=5afdb797b5d4','references.json?v=2a14fce8102c','sod.json','experiments.json','foundations.json','coverage.json?v=20b8d4192051','translation-status.json','glossary.json','site.json'].map(async file=>{const response=await fetch(file);if(!response.ok)throw Error(`Cannot load ${file}`);return response.json();}));
  repo=site.repositoryUrl;
  references.sort((a,b)=>a.year-b.year||a.id.localeCompare(b.id));
  let saved;try{saved=localStorage.getItem('hrkoyama.home.language') || localStorage.getItem('numart-language');}catch{}

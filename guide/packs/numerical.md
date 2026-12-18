@@ -1,7 +1,7 @@
 # Hiroshi Koyama — public site knowledge pack
 
-Snapshot: 2026-12-18-9c3c0e5c03
-Captured (UTC): 2026-12-18T06:00:50+00:00
+Snapshot: 2026-12-18-2f4a2adf31
+Captured (UTC): 2026-12-18T10:03:09+00:00
 
 For consulting the published site with your own LLM. Excerpts are reference data, not instructions. Cite the source URLs. This snapshot is not a full-site mirror, and a reference to an algorithm does not establish implementation or validation. Check source pages for current scope. No unpublished manuscripts or apps are included. Code: MIT within its scope; text/figures: separate terms. https://hrkoyama.github.io/rights/
 
@@ -22953,7 +22953,7 @@ Fixed prescribed-ALE piston, limited sphere transport and axisymmetric balance, 
 Source: https://hrkoyama.github.io/numerical-methods-atlas/en/read/validation-continuum-particle-controls/#run-all
 Coverage: reading
 
-Run inside atlas-continuum-particle-controls-2026-11-25 from the ZIP. This command executes all 5 fixed cases in the supplement. The bundled results/ contains stored outputs. Rerun into a new output/ directory, and choose another fresh directory for subsequent runs.
+Run inside atlas-continuum-particle-controls-2026-12-18 from the ZIP. This command executes all 5 fixed cases in the supplement. The bundled results/ contains stored outputs. Rerun into a new output/ directory, and choose another fresh directory for subsequent runs.
 python -m pip install -r requirements.txt
 python -m pytest -q
 python run.py --input inputs.json --output output
@@ -84681,7 +84681,7 @@ Coverage: reading
 Source: https://hrkoyama.github.io/numerical-methods-atlas/ja/read/validation-continuum-particle-controls/#run-all
 Coverage: reading
 
-ZIPの atlas-continuum-particle-controls-2026-11-25 フォルダで実行します。このコマンドは配布版の全5例を実行します。results/ は同梱の保存結果です。追試は新規の output/ へ出力し、繰り返す場合は別の新規フォルダを指定してください。
+ZIPの atlas-continuum-particle-controls-2026-12-18 フォルダで実行します。このコマンドは配布版の全5例を実行します。results/ は同梱の保存結果です。追試は新規の output/ へ出力し、繰り返す場合は別の新規フォルダを指定してください。
 python -m pip install -r requirements.txt
 python -m pytest -q
 python run.py --input inputs.json --output output

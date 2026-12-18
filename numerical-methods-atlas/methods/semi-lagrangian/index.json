@@ -54,30 +54,31 @@
     "case_ids": [
       "williamson-sphere-transport"
     ],
-    "code_base": "https://hrkoyama.github.io/code/validated-examples/2026-11-25/continuum-particle-controls/",
-    "code_edition": "2026-11-25",
+    "code_base": "https://hrkoyama.github.io/code/validated-examples/2026-12-18/continuum-particle-controls/",
+    "code_edition": "2026-12-18",
     "code_urls": [
-      "https://hrkoyama.github.io/code/validated-examples/2026-11-25/continuum-particle-controls/run.py",
-      "https://hrkoyama.github.io/code/validated-examples/2026-11-25/continuum-particle-controls/ale_piston.py",
-      "https://hrkoyama.github.io/code/validated-examples/2026-11-25/continuum-particle-controls/failure_support.py",
-      "https://hrkoyama.github.io/code/validated-examples/2026-11-25/continuum-particle-controls/gsph.py",
-      "https://hrkoyama.github.io/code/validated-examples/2026-11-25/continuum-particle-controls/sphere.py",
-      "https://hrkoyama.github.io/code/validated-examples/2026-11-25/continuum-particle-controls/reference_riemann.py"
+      "https://hrkoyama.github.io/code/validated-examples/2026-12-18/continuum-particle-controls/run.py",
+      "https://hrkoyama.github.io/code/validated-examples/2026-12-18/continuum-particle-controls/ale_piston.py",
+      "https://hrkoyama.github.io/code/validated-examples/2026-12-18/continuum-particle-controls/failure_support.py",
+      "https://hrkoyama.github.io/code/validated-examples/2026-12-18/continuum-particle-controls/gsph.py",
+      "https://hrkoyama.github.io/code/validated-examples/2026-12-18/continuum-particle-controls/sphere.py",
+      "https://hrkoyama.github.io/code/validated-examples/2026-12-18/continuum-particle-controls/reference_riemann.py",
+      "https://hrkoyama.github.io/code/validated-examples/2026-12-18/continuum-particle-controls/history/linux-2026-12-18/gsph.py"
     ],
     "test_urls": [
-      "https://hrkoyama.github.io/code/validated-examples/2026-11-25/continuum-particle-controls/test_components.py"
+      "https://hrkoyama.github.io/code/validated-examples/2026-12-18/continuum-particle-controls/test_components.py"
     ],
     "run_commands": [
       "python -m pytest -q",
       "python run.py --input inputs.json --output output"
     ],
-    "run_from": "atlas-continuum-particle-controls-2026-11-25",
-    "code_download": "https://hrkoyama.github.io/code/validated-examples/2026-11-25/continuum-particle-controls/atlas-continuum-particle-controls-2026-11-25.zip",
-    "code_manifest": "https://hrkoyama.github.io/code/validated-examples/2026-11-25/continuum-particle-controls/source-manifest.json",
-    "code_verification": "https://hrkoyama.github.io/code/validated-examples/2026-11-25/continuum-particle-controls/verification.json",
-    "code_archive_sha256": "1d12a6ecd9d87ae95585a984e66411b2314eb7804b064f023aa57addc3142f49",
-    "results": "https://hrkoyama.github.io/code/validated-examples/2026-11-25/continuum-particle-controls/results/result.json",
-    "passed_tests": 17,
+    "run_from": "atlas-continuum-particle-controls-2026-12-18",
+    "code_download": "https://hrkoyama.github.io/code/validated-examples/2026-12-18/continuum-particle-controls/atlas-continuum-particle-controls-2026-12-18.zip",
+    "code_manifest": "https://hrkoyama.github.io/code/validated-examples/2026-12-18/continuum-particle-controls/source-manifest.json",
+    "code_verification": "https://hrkoyama.github.io/code/validated-examples/2026-12-18/continuum-particle-controls/verification.json",
+    "code_archive_sha256": "ee30e4ddf4909e5440bdd19e682bd0d5313c18f3d5f838f296f7079e494180fd",
+    "results": "https://hrkoyama.github.io/code/validated-examples/2026-12-18/continuum-particle-controls/results/result.json",
+    "passed_tests": 18,
     "examples": [
       {
         "id": "williamson-sphere-transport",
@@ -307,23 +308,24 @@
   "json_url": "https://hrkoyama.github.io/numerical-methods-atlas/methods/semi-lagrangian/index.json",
   "markdown_url": "https://hrkoyama.github.io/numerical-methods-atlas/methods/semi-lagrangian/index.md",
   "code_urls": [
-    "https://hrkoyama.github.io/code/validated-examples/2026-11-25/continuum-particle-controls/run.py",
-    "https://hrkoyama.github.io/code/validated-examples/2026-11-25/continuum-particle-controls/ale_piston.py",
-    "https://hrkoyama.github.io/code/validated-examples/2026-11-25/continuum-particle-controls/failure_support.py",
-    "https://hrkoyama.github.io/code/validated-examples/2026-11-25/continuum-particle-controls/gsph.py",
-    "https://hrkoyama.github.io/code/validated-examples/2026-11-25/continuum-particle-controls/sphere.py",
-    "https://hrkoyama.github.io/code/validated-examples/2026-11-25/continuum-particle-controls/reference_riemann.py"
+    "https://hrkoyama.github.io/code/validated-examples/2026-12-18/continuum-particle-controls/run.py",
+    "https://hrkoyama.github.io/code/validated-examples/2026-12-18/continuum-particle-controls/ale_piston.py",
+    "https://hrkoyama.github.io/code/validated-examples/2026-12-18/continuum-particle-controls/failure_support.py",
+    "https://hrkoyama.github.io/code/validated-examples/2026-12-18/continuum-particle-controls/gsph.py",
+    "https://hrkoyama.github.io/code/validated-examples/2026-12-18/continuum-particle-controls/sphere.py",
+    "https://hrkoyama.github.io/code/validated-examples/2026-12-18/continuum-particle-controls/reference_riemann.py",
+    "https://hrkoyama.github.io/code/validated-examples/2026-12-18/continuum-particle-controls/history/linux-2026-12-18/gsph.py"
   ],
   "test_urls": [
-    "https://hrkoyama.github.io/code/validated-examples/2026-11-25/continuum-particle-controls/test_components.py"
+    "https://hrkoyama.github.io/code/validated-examples/2026-12-18/continuum-particle-controls/test_components.py"
   ],
   "run_commands": [
     "python -m pytest -q",
     "python run.py --input inputs.json --output output"
   ],
-  "run_from": "atlas-continuum-particle-controls-2026-11-25",
-  "code_base": "https://hrkoyama.github.io/code/validated-examples/2026-11-25/continuum-particle-controls/",
-  "code_edition": "2026-11-25",
+  "run_from": "atlas-continuum-particle-controls-2026-12-18",
+  "code_base": "https://hrkoyama.github.io/code/validated-examples/2026-12-18/continuum-particle-controls/",
+  "code_edition": "2026-12-18",
   "execution_examples": [
     {
       "id": "williamson-sphere-transport",
@@ -335,11 +337,11 @@
       "kind": "dedicated-supplement"
     }
   ],
-  "code_download": "https://hrkoyama.github.io/code/validated-examples/2026-11-25/continuum-particle-controls/atlas-continuum-particle-controls-2026-11-25.zip",
-  "code_manifest": "https://hrkoyama.github.io/code/validated-examples/2026-11-25/continuum-particle-controls/source-manifest.json",
-  "code_verification": "https://hrkoyama.github.io/code/validated-examples/2026-11-25/continuum-particle-controls/verification.json",
-  "code_archive_sha256": "1d12a6ecd9d87ae95585a984e66411b2314eb7804b064f023aa57addc3142f49",
-  "results": "https://hrkoyama.github.io/code/validated-examples/2026-11-25/continuum-particle-controls/results/result.json",
+  "code_download": "https://hrkoyama.github.io/code/validated-examples/2026-12-18/continuum-particle-controls/atlas-continuum-particle-controls-2026-12-18.zip",
+  "code_manifest": "https://hrkoyama.github.io/code/validated-examples/2026-12-18/continuum-particle-controls/source-manifest.json",
+  "code_verification": "https://hrkoyama.github.io/code/validated-examples/2026-12-18/continuum-particle-controls/verification.json",
+  "code_archive_sha256": "ee30e4ddf4909e5440bdd19e682bd0d5313c18f3d5f838f296f7079e494180fd",
+  "results": "https://hrkoyama.github.io/code/validated-examples/2026-12-18/continuum-particle-controls/results/result.json",
   "problem_navigation": {
     "method_id": "semi-lagrangian",
     "status": "educational-example",
@@ -404,9 +406,9 @@
               "ja": "https://hrkoyama.github.io/numerical-methods-atlas/validation/williamson-sphere-transport/?lang=ja",
               "en": "https://hrkoyama.github.io/numerical-methods-atlas/validation/williamson-sphere-transport/?lang=en"
             },
-            "input": "https://hrkoyama.github.io/code/validated-examples/2026-11-25/continuum-particle-controls/inputs.json",
-            "download": "https://hrkoyama.github.io/code/validated-examples/2026-11-25/continuum-particle-controls/atlas-continuum-particle-controls-2026-11-25.zip",
-            "verification": "https://hrkoyama.github.io/code/validated-examples/2026-11-25/continuum-particle-controls/verification.json"
+            "input": "https://hrkoyama.github.io/code/validated-examples/2026-12-18/continuum-particle-controls/inputs.json",
+            "download": "https://hrkoyama.github.io/code/validated-examples/2026-12-18/continuum-particle-controls/atlas-continuum-particle-controls-2026-12-18.zip",
+            "verification": "https://hrkoyama.github.io/code/validated-examples/2026-12-18/continuum-particle-controls/verification.json"
           }
         ],
         "role": "execution",

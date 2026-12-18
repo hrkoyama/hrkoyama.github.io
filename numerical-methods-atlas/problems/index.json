@@ -1980,10 +1980,10 @@
             "ja": "限定した教育用モデルです。元論文の全条件・全アルゴリズムや一般的な性能の再現ではありません。",
             "en": "ActualInutsuka-linear-overlap variablehGSPH approximation withfirstorderpair states, comparedwithdistinctstandardSPHcontrol. Periodictwointerfaces; centralwindowbeforeouterwaves. Not cubic/MUSCLpaperreproduction or plainSPH-pressure-star surrogate."
           },
-          "input": "https://hrkoyama.github.io/code/validated-examples/2026-11-25/continuum-particle-controls/inputs.json",
-          "download": "https://hrkoyama.github.io/code/validated-examples/2026-11-25/continuum-particle-controls/atlas-continuum-particle-controls-2026-11-25.zip",
-          "verification": "https://hrkoyama.github.io/code/validated-examples/2026-11-25/continuum-particle-controls/verification.json",
-          "manifest": "https://hrkoyama.github.io/code/validated-examples/2026-11-25/continuum-particle-controls/source-manifest.json",
+          "input": "https://hrkoyama.github.io/code/validated-examples/2026-12-18/continuum-particle-controls/inputs.json",
+          "download": "https://hrkoyama.github.io/code/validated-examples/2026-12-18/continuum-particle-controls/atlas-continuum-particle-controls-2026-12-18.zip",
+          "verification": "https://hrkoyama.github.io/code/validated-examples/2026-12-18/continuum-particle-controls/verification.json",
+          "manifest": "https://hrkoyama.github.io/code/validated-examples/2026-12-18/continuum-particle-controls/source-manifest.json",
           "commands": [
             "python -m pip install -r requirements.txt",
             "python -m pytest -q",
@@ -1995,17 +1995,17 @@
           },
           "reference_data": [],
           "results": [
-            "https://hrkoyama.github.io/code/validated-examples/2026-11-25/continuum-particle-controls/results/result.json"
+            "https://hrkoyama.github.io/code/validated-examples/2026-12-18/continuum-particle-controls/results/result.json"
           ],
           "code_urls": [
-            "https://hrkoyama.github.io/code/validated-examples/2026-11-25/continuum-particle-controls/ale_piston.py",
-            "https://hrkoyama.github.io/code/validated-examples/2026-11-25/continuum-particle-controls/failure_support.py",
-            "https://hrkoyama.github.io/code/validated-examples/2026-11-25/continuum-particle-controls/gsph.py",
-            "https://hrkoyama.github.io/code/validated-examples/2026-11-25/continuum-particle-controls/run.py",
-            "https://hrkoyama.github.io/code/validated-examples/2026-11-25/continuum-particle-controls/sphere.py"
+            "https://hrkoyama.github.io/code/validated-examples/2026-12-18/continuum-particle-controls/ale_piston.py",
+            "https://hrkoyama.github.io/code/validated-examples/2026-12-18/continuum-particle-controls/failure_support.py",
+            "https://hrkoyama.github.io/code/validated-examples/2026-12-18/continuum-particle-controls/gsph.py",
+            "https://hrkoyama.github.io/code/validated-examples/2026-12-18/continuum-particle-controls/run.py",
+            "https://hrkoyama.github.io/code/validated-examples/2026-12-18/continuum-particle-controls/sphere.py"
           ],
           "test_urls": [
-            "https://hrkoyama.github.io/code/validated-examples/2026-11-25/continuum-particle-controls/test_components.py"
+            "https://hrkoyama.github.io/code/validated-examples/2026-12-18/continuum-particle-controls/test_components.py"
           ],
           "source_scope": "package"
         }
@@ -35233,10 +35233,10 @@
             "ja": "限定した教育用モデルです。元論文の全条件・全アルゴリズムや一般的な性能の再現ではありません。",
             "en": "Tan–Lv–Zhu2023 Example8 e0=1e-4 initialvariant. PrescribedaffineALEmesh, not theirWENO/materialLagrangian/remap scheme. Finitepressure RH cellaverages."
           },
-          "input": "https://hrkoyama.github.io/code/validated-examples/2026-11-25/continuum-particle-controls/inputs.json",
-          "download": "https://hrkoyama.github.io/code/validated-examples/2026-11-25/continuum-particle-controls/atlas-continuum-particle-controls-2026-11-25.zip",
-          "verification": "https://hrkoyama.github.io/code/validated-examples/2026-11-25/continuum-particle-controls/verification.json",
-          "manifest": "https://hrkoyama.github.io/code/validated-examples/2026-11-25/continuum-particle-controls/source-manifest.json",
+          "input": "https://hrkoyama.github.io/code/validated-examples/2026-12-18/continuum-particle-controls/inputs.json",
+          "download": "https://hrkoyama.github.io/code/validated-examples/2026-12-18/continuum-particle-controls/atlas-continuum-particle-controls-2026-12-18.zip",
+          "verification": "https://hrkoyama.github.io/code/validated-examples/2026-12-18/continuum-particle-controls/verification.json",
+          "manifest": "https://hrkoyama.github.io/code/validated-examples/2026-12-18/continuum-particle-controls/source-manifest.json",
           "commands": [
             "python -m pip install -r requirements.txt",
             "python -m pytest -q",
@@ -35248,17 +35248,17 @@
           },
           "reference_data": [],
           "results": [
-            "https://hrkoyama.github.io/code/validated-examples/2026-11-25/continuum-particle-controls/results/result.json"
+            "https://hrkoyama.github.io/code/validated-examples/2026-12-18/continuum-particle-controls/results/result.json"
           ],
           "code_urls": [
-            "https://hrkoyama.github.io/code/validated-examples/2026-11-25/continuum-particle-controls/ale_piston.py",
-            "https://hrkoyama.github.io/code/validated-examples/2026-11-25/continuum-particle-controls/failure_support.py",
-            "https://hrkoyama.github.io/code/validated-examples/2026-11-25/continuum-particle-controls/gsph.py",
-            "https://hrkoyama.github.io/code/validated-examples/2026-11-25/continuum-particle-controls/run.py",
-            "https://hrkoyama.github.io/code/validated-examples/2026-11-25/continuum-particle-controls/sphere.py"
+            "https://hrkoyama.github.io/code/validated-examples/2026-12-18/continuum-particle-controls/ale_piston.py",
+            "https://hrkoyama.github.io/code/validated-examples/2026-12-18/continuum-particle-controls/failure_support.py",
+            "https://hrkoyama.github.io/code/validated-examples/2026-12-18/continuum-particle-controls/gsph.py",
+            "https://hrkoyama.github.io/code/validated-examples/2026-12-18/continuum-particle-controls/run.py",
+            "https://hrkoyama.github.io/code/validated-examples/2026-12-18/continuum-particle-controls/sphere.py"
           ],
           "test_urls": [
-            "https://hrkoyama.github.io/code/validated-examples/2026-11-25/continuum-particle-controls/test_components.py"
+            "https://hrkoyama.github.io/code/validated-examples/2026-12-18/continuum-particle-controls/test_components.py"
           ],
           "source_scope": "package"
         }
@@ -35400,10 +35400,10 @@
             "ja": "限定した教育用モデルです。元論文の全条件・全アルゴリズムや一般的な性能の再現ではありません。",
             "en": "Limitedprescribedscalartransport, radius1/3 nondimensionalvariant; not nonlinearSWE or exact1992fullpaperreproduction. Nair1999 selectedformulascrosscheck; bilinear method isAtlasoriginal."
           },
-          "input": "https://hrkoyama.github.io/code/validated-examples/2026-11-25/continuum-particle-controls/inputs.json",
-          "download": "https://hrkoyama.github.io/code/validated-examples/2026-11-25/continuum-particle-controls/atlas-continuum-particle-controls-2026-11-25.zip",
-          "verification": "https://hrkoyama.github.io/code/validated-examples/2026-11-25/continuum-particle-controls/verification.json",
-          "manifest": "https://hrkoyama.github.io/code/validated-examples/2026-11-25/continuum-particle-controls/source-manifest.json",
+          "input": "https://hrkoyama.github.io/code/validated-examples/2026-12-18/continuum-particle-controls/inputs.json",
+          "download": "https://hrkoyama.github.io/code/validated-examples/2026-12-18/continuum-particle-controls/atlas-continuum-particle-controls-2026-12-18.zip",
+          "verification": "https://hrkoyama.github.io/code/validated-examples/2026-12-18/continuum-particle-controls/verification.json",
+          "manifest": "https://hrkoyama.github.io/code/validated-examples/2026-12-18/continuum-particle-controls/source-manifest.json",
           "commands": [
             "python -m pip install -r requirements.txt",
             "python -m pytest -q",
@@ -35415,17 +35415,17 @@
           },
           "reference_data": [],
           "results": [
-            "https://hrkoyama.github.io/code/validated-examples/2026-11-25/continuum-particle-controls/results/result.json"
+            "https://hrkoyama.github.io/code/validated-examples/2026-12-18/continuum-particle-controls/results/result.json"
           ],
           "code_urls": [
-            "https://hrkoyama.github.io/code/validated-examples/2026-11-25/continuum-particle-controls/ale_piston.py",
-            "https://hrkoyama.github.io/code/validated-examples/2026-11-25/continuum-particle-controls/failure_support.py",
-            "https://hrkoyama.github.io/code/validated-examples/2026-11-25/continuum-particle-controls/gsph.py",
-            "https://hrkoyama.github.io/code/validated-examples/2026-11-25/continuum-particle-controls/run.py",
-            "https://hrkoyama.github.io/code/validated-examples/2026-11-25/continuum-particle-controls/sphere.py"
+            "https://hrkoyama.github.io/code/validated-examples/2026-12-18/continuum-particle-controls/ale_piston.py",
+            "https://hrkoyama.github.io/code/validated-examples/2026-12-18/continuum-particle-controls/failure_support.py",
+            "https://hrkoyama.github.io/code/validated-examples/2026-12-18/continuum-particle-controls/gsph.py",
+            "https://hrkoyama.github.io/code/validated-examples/2026-12-18/continuum-particle-controls/run.py",
+            "https://hrkoyama.github.io/code/validated-examples/2026-12-18/continuum-particle-controls/sphere.py"
           ],
           "test_urls": [
-            "https://hrkoyama.github.io/code/validated-examples/2026-11-25/continuum-particle-controls/test_components.py"
+            "https://hrkoyama.github.io/code/validated-examples/2026-12-18/continuum-particle-controls/test_components.py"
           ],
           "source_scope": "package"
         }
@@ -35582,10 +35582,10 @@
             "ja": "限定した教育用モデルです。元論文の全条件・全アルゴリズムや一般的な性能の再現ではありません。",
             "en": "NondimensionalWilliamson2-type axisymmetricsubproblem. Analyticstaticstatevsactualtimeintegration; not fullglobaldynamicalcore/PVclaim."
           },
-          "input": "https://hrkoyama.github.io/code/validated-examples/2026-11-25/continuum-particle-controls/inputs.json",
-          "download": "https://hrkoyama.github.io/code/validated-examples/2026-11-25/continuum-particle-controls/atlas-continuum-particle-controls-2026-11-25.zip",
-          "verification": "https://hrkoyama.github.io/code/validated-examples/2026-11-25/continuum-particle-controls/verification.json",
-          "manifest": "https://hrkoyama.github.io/code/validated-examples/2026-11-25/continuum-particle-controls/source-manifest.json",
+          "input": "https://hrkoyama.github.io/code/validated-examples/2026-12-18/continuum-particle-controls/inputs.json",
+          "download": "https://hrkoyama.github.io/code/validated-examples/2026-12-18/continuum-particle-controls/atlas-continuum-particle-controls-2026-12-18.zip",
+          "verification": "https://hrkoyama.github.io/code/validated-examples/2026-12-18/continuum-particle-controls/verification.json",
+          "manifest": "https://hrkoyama.github.io/code/validated-examples/2026-12-18/continuum-particle-controls/source-manifest.json",
           "commands": [
             "python -m pip install -r requirements.txt",
             "python -m pytest -q",
@@ -35597,17 +35597,17 @@
           },
           "reference_data": [],
           "results": [
-            "https://hrkoyama.github.io/code/validated-examples/2026-11-25/continuum-particle-controls/results/result.json"
+            "https://hrkoyama.github.io/code/validated-examples/2026-12-18/continuum-particle-controls/results/result.json"
           ],
           "code_urls": [
-            "https://hrkoyama.github.io/code/validated-examples/2026-11-25/continuum-particle-controls/ale_piston.py",
-            "https://hrkoyama.github.io/code/validated-examples/2026-11-25/continuum-particle-controls/failure_support.py",
-            "https://hrkoyama.github.io/code/validated-examples/2026-11-25/continuum-particle-controls/gsph.py",
-            "https://hrkoyama.github.io/code/validated-examples/2026-11-25/continuum-particle-controls/run.py",
-            "https://hrkoyama.github.io/code/validated-examples/2026-11-25/continuum-particle-controls/sphere.py"
+            "https://hrkoyama.github.io/code/validated-examples/2026-12-18/continuum-particle-controls/ale_piston.py",
+            "https://hrkoyama.github.io/code/validated-examples/2026-12-18/continuum-particle-controls/failure_support.py",
+            "https://hrkoyama.github.io/code/validated-examples/2026-12-18/continuum-particle-controls/gsph.py",
+            "https://hrkoyama.github.io/code/validated-examples/2026-12-18/continuum-particle-controls/run.py",
+            "https://hrkoyama.github.io/code/validated-examples/2026-12-18/continuum-particle-controls/sphere.py"
           ],
           "test_urls": [
-            "https://hrkoyama.github.io/code/validated-examples/2026-11-25/continuum-particle-controls/test_components.py"
+            "https://hrkoyama.github.io/code/validated-examples/2026-12-18/continuum-particle-controls/test_components.py"
           ],
           "source_scope": "package"
         }
@@ -35764,10 +35764,10 @@
             "ja": "限定した教育用モデルです。元論文の全条件・全アルゴリズムや一般的な性能の再現ではありません。",
             "en": "Regular/deterministicallyjitteredperiodicparticles, fixedhSPHcontrol vs adaptivehGSPH. Separateinitialkernelerror and fluidupdate, finiteamplitudeO(A²)linearizedreference remainder. No universalGSPHsuperiorityclaim."
           },
-          "input": "https://hrkoyama.github.io/code/validated-examples/2026-11-25/continuum-particle-controls/inputs.json",
-          "download": "https://hrkoyama.github.io/code/validated-examples/2026-11-25/continuum-particle-controls/atlas-continuum-particle-controls-2026-11-25.zip",
-          "verification": "https://hrkoyama.github.io/code/validated-examples/2026-11-25/continuum-particle-controls/verification.json",
-          "manifest": "https://hrkoyama.github.io/code/validated-examples/2026-11-25/continuum-particle-controls/source-manifest.json",
+          "input": "https://hrkoyama.github.io/code/validated-examples/2026-12-18/continuum-particle-controls/inputs.json",
+          "download": "https://hrkoyama.github.io/code/validated-examples/2026-12-18/continuum-particle-controls/atlas-continuum-particle-controls-2026-12-18.zip",
+          "verification": "https://hrkoyama.github.io/code/validated-examples/2026-12-18/continuum-particle-controls/verification.json",
+          "manifest": "https://hrkoyama.github.io/code/validated-examples/2026-12-18/continuum-particle-controls/source-manifest.json",
           "commands": [
             "python -m pip install -r requirements.txt",
             "python -m pytest -q",
@@ -35779,17 +35779,17 @@
           },
           "reference_data": [],
           "results": [
-            "https://hrkoyama.github.io/code/validated-examples/2026-11-25/continuum-particle-controls/results/result.json"
+            "https://hrkoyama.github.io/code/validated-examples/2026-12-18/continuum-particle-controls/results/result.json"
           ],
           "code_urls": [
-            "https://hrkoyama.github.io/code/validated-examples/2026-11-25/continuum-particle-controls/ale_piston.py",
-            "https://hrkoyama.github.io/code/validated-examples/2026-11-25/continuum-particle-controls/failure_support.py",
-            "https://hrkoyama.github.io/code/validated-examples/2026-11-25/continuum-particle-controls/gsph.py",
-            "https://hrkoyama.github.io/code/validated-examples/2026-11-25/continuum-particle-controls/run.py",
-            "https://hrkoyama.github.io/code/validated-examples/2026-11-25/continuum-particle-controls/sphere.py"
+            "https://hrkoyama.github.io/code/validated-examples/2026-12-18/continuum-particle-controls/ale_piston.py",
+            "https://hrkoyama.github.io/code/validated-examples/2026-12-18/continuum-particle-controls/failure_support.py",
+            "https://hrkoyama.github.io/code/validated-examples/2026-12-18/continuum-particle-controls/gsph.py",
+            "https://hrkoyama.github.io/code/validated-examples/2026-12-18/continuum-particle-controls/run.py",
+            "https://hrkoyama.github.io/code/validated-examples/2026-12-18/continuum-particle-controls/sphere.py"
           ],
           "test_urls": [
-            "https://hrkoyama.github.io/code/validated-examples/2026-11-25/continuum-particle-controls/test_components.py"
+            "https://hrkoyama.github.io/code/validated-examples/2026-12-18/continuum-particle-controls/test_components.py"
           ],
           "source_scope": "package"
         }
@@ -36168,7 +36168,7 @@
     }
   ],
   "source_sha256": {
-    "catalog/atlas-depth-expansion.json": "95872774fa0a0cca0340226eca5f953996e634fcc7674197892e1eae7537ca96",
+    "catalog/atlas-depth-expansion.json": "72e3b371cecc4c61b9daae4b1c70ec0fb0c2d35935b1743b0559e6e00b51a08a",
     "catalog/atlas-equations.json": "ecf174410cb43ef1f584f0c3cb50dd790ecc5a41db7bc0040e63b14ba91716a8",
     "catalog/atlas-execution-discovery.json": "59d15442970b7141e411d7d9095476afcb49f7407489f8d1fc727cd965f37f2f",
     "catalog/atlas-problem-links.json": "aa740ae9edb3fa0f5038cfb8be9acc0c7c1b57f8b8f0b5ff11592b993ed02d7c",
@@ -36496,11 +36496,6 @@
     "code/validated-examples/2026-11-25/biology-space-controls/results/result.json": "090c187f89db9d05a2eb437eaf5e73b2dcf1e7600ef0163efd94bae4119cb6eb",
     "code/validated-examples/2026-11-25/biology-space-controls/source-manifest.json": "b9ebb71638b3f18fde2d5b32b8042016e0f33ac1daa42173937f957c3f65d0ab",
     "code/validated-examples/2026-11-25/biology-space-controls/verification.json": "2e7efea396ecd14287ef8fe8b7326d88c61955a6201431eda4dbaa09c26daed2",
-    "code/validated-examples/2026-11-25/continuum-particle-controls/atlas-continuum-particle-controls-2026-11-25.zip": "1d12a6ecd9d87ae95585a984e66411b2314eb7804b064f023aa57addc3142f49",
-    "code/validated-examples/2026-11-25/continuum-particle-controls/cases.json": "8b4b8db859d0bb29a4c156beb7d02c5270776c460bed9e1796a409f3b1beb712",
-    "code/validated-examples/2026-11-25/continuum-particle-controls/results/result.json": "cab002c93e01d997562f3c145e1aaddd6a2a8ce59a087d44e8bddc4679081bbf",
-    "code/validated-examples/2026-11-25/continuum-particle-controls/source-manifest.json": "2017c5da0e0a6d70ba01242b63d5bc391feb1fbe24795f8ceab2389790bbec00",
-    "code/validated-examples/2026-11-25/continuum-particle-controls/verification.json": "0ce44ce14104c4cdd7e6876b8118d9e6c5635ae40af0f631623418c05264600e",
     "code/validated-examples/2026-11-25/quadrature-controls/atlas-quadrature-controls-2026-11-25.zip": "843f8394607db82a40af99a34785cce4f22e0f26f3b85d2375f121bcc9ebd6f4",
     "code/validated-examples/2026-11-25/quadrature-controls/cases.json": "f900a3245e2b6ae3b446e553a17f93b507444654bce72ffeb1003b95bc97446b",
     "code/validated-examples/2026-11-25/quadrature-controls/results/result.json": "08484664c27e9342f071c78695b31198775561ea8f39f663b6859665190ccede",
@@ -36526,12 +36521,17 @@
     "code/validated-examples/2026-11-26/variable-eddington-controls/results/result.json": "09320fe40bfd9afea94bebd59b881d7a356bc8f4c9e07833e94fd1483974ba4a",
     "code/validated-examples/2026-11-26/variable-eddington-controls/source-manifest.json": "8e35c943abc9fe9e5106e4fe0e2170508dabdacceb18ae97595690295ed3ca54",
     "code/validated-examples/2026-11-26/variable-eddington-controls/verification.json": "03a659dbc41042cf40f75128550eb233b3ffc91146db65ff479121ba626512f3",
+    "code/validated-examples/2026-12-18/continuum-particle-controls/atlas-continuum-particle-controls-2026-12-18.zip": "ee30e4ddf4909e5440bdd19e682bd0d5313c18f3d5f838f296f7079e494180fd",
+    "code/validated-examples/2026-12-18/continuum-particle-controls/cases.json": "8b4b8db859d0bb29a4c156beb7d02c5270776c460bed9e1796a409f3b1beb712",
+    "code/validated-examples/2026-12-18/continuum-particle-controls/results/result.json": "cab002c93e01d997562f3c145e1aaddd6a2a8ce59a087d44e8bddc4679081bbf",
+    "code/validated-examples/2026-12-18/continuum-particle-controls/source-manifest.json": "34fe86bffd6e438f32c8a8b6dcda360285c221b6afb685db0ffd206b46c0379f",
+    "code/validated-examples/2026-12-18/continuum-particle-controls/verification.json": "edc6ecd8961703ac431cc158468da11cc034bc6f7dc61b56dd8f2f03f67b2638",
     "numerical-methods-atlas/assets/reference-solutions.json": "c33118198faa7b35b4f66d7aad6353206f6d90c848f12e0a059874b91f897edc",
     "numerical-methods-atlas/code-and-data/examples.json": "3fd85a15483d2a8abcd06fc9523da0f4cc7e45d4a835f06355ac424fd5af8cb7",
     "numerical-methods-atlas/code-and-data/verification/2026-11-22-forces.json": "f8fb4b768093f44190180933ec248b6d44a263671431803fddc76ecc7b83a30b",
-    "numerical-methods-atlas/gallery/index.json": "d7c2251dc5efaf9e022e0ef872bd7269fc921b04b650e9a2e3072fab2cc53344",
-    "numerical-methods-atlas/methods/index.json": "a145c46a71bc9ae67d09ba0b0bf6b52c45c4920d2d5d379706d8b28a460ddcba",
-    "numerical-methods-atlas/solutions/index.json": "7b6b7cfb86170692d93c3e476bbe0db7a1f2c2908f324ae819cd9c3dde83767b",
+    "numerical-methods-atlas/gallery/index.json": "a8e96638089ef0d3042590b2842c90d8fd4ab3836acb8a23715fb0034e94caea",
+    "numerical-methods-atlas/methods/index.json": "80aaa092abe4d77e5589565d1694cbbd16c02f12b3a66e1e782f241650abfb69",
+    "numerical-methods-atlas/solutions/index.json": "29e5085a4e0a5e3059c30be6a8bdcae18fcaab05253e2c530dd068811ab0515d",
     "numerical-methods-atlas/test-cases/index.json": "b36b77c8c25bbaedeab48a56bf459a1514867584e8badbd44b772fe537a1fab2",
     "scripts/atlas_terminology.py": "3abe65776c82d3f0c3fd01396ad9efb799ebba3515b50fe7844db0f01778779c"
   }

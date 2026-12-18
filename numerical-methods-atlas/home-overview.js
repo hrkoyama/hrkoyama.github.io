@@ -1,4 +1,4 @@
-import {homeLandingCopy,homeCollectionInventory} from './atlas-home-data.js?v=30cbde2d178f';
+import {homeLandingCopy,homeCollectionInventory} from './atlas-home-data.js?v=0628ce49288f';
 import {homeSearchPage,wireHomeSearch} from './home-search.js?v=fbcd1ff36981';
 import {t,currentLanguage} from './i18n.js';
 import {homeAreas,homeCopy,homePaths,homeReadingLanguages} from './home-overview-data.js?v=677dbf33dd43';

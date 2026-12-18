@@ -26,7 +26,7 @@ Tan–Lv–Zhu (2023) Example 8 の e0=10^-4 を明示した有限圧力版。�
 
 **問題の図**
 
-![Saltzman型の歪み格子ピストン：2次元EulerとALE：この実行例の保存済み検証図。](https://hrkoyama.github.io/code/validated-examples/2026-11-25/continuum-particle-controls/results/saltzman-ale-piston.png)
+![Saltzman型の歪み格子ピストン：2次元EulerとALE：この実行例の保存済み検証図。](https://hrkoyama.github.io/code/validated-examples/2026-12-18/continuum-particle-controls/results/saltzman-ale-piston.png)
 
 この実行例で保存した検証図です。図の条件と判定範囲は、このページの検証資料で確認できます。
 
@@ -126,10 +126,10 @@ $$
 
 ### 取得・実行
 
-ZIP: https://hrkoyama.github.io/code/validated-examples/2026-11-25/continuum-particle-controls/atlas-continuum-particle-controls-2026-11-25.zip
-Input: https://hrkoyama.github.io/code/validated-examples/2026-11-25/continuum-particle-controls/inputs.json
-Results: https://hrkoyama.github.io/code/validated-examples/2026-11-25/continuum-particle-controls/results/result.json
-Receipt: https://hrkoyama.github.io/code/validated-examples/2026-11-25/continuum-particle-controls/verification.json
+ZIP: https://hrkoyama.github.io/code/validated-examples/2026-12-18/continuum-particle-controls/atlas-continuum-particle-controls-2026-12-18.zip
+Input: https://hrkoyama.github.io/code/validated-examples/2026-12-18/continuum-particle-controls/inputs.json
+Results: https://hrkoyama.github.io/code/validated-examples/2026-12-18/continuum-particle-controls/results/result.json
+Receipt: https://hrkoyama.github.io/code/validated-examples/2026-12-18/continuum-particle-controls/verification.json
 
 ```sh
 python -m pip install -r requirements.txt
@@ -170,7 +170,7 @@ Original code: MIT. Text/figures/inputs/data/third-party material: separate term
 
 **問題の図**
 
-![Williamson型の球面固体回転輸送：傾いた軸と極通過：この実行例の保存済み検証図。](https://hrkoyama.github.io/code/validated-examples/2026-11-25/continuum-particle-controls/results/williamson-sphere-transport.png)
+![Williamson型の球面固体回転輸送：傾いた軸と極通過：この実行例の保存済み検証図。](https://hrkoyama.github.io/code/validated-examples/2026-12-18/continuum-particle-controls/results/williamson-sphere-transport.png)
 
 この実行例で保存した検証図です。図の条件と判定範囲は、このページの検証資料で確認できます。
 
@@ -241,10 +241,10 @@ $$
 
 ### 取得・実行
 
-ZIP: https://hrkoyama.github.io/code/validated-examples/2026-11-25/continuum-particle-controls/atlas-continuum-particle-controls-2026-11-25.zip
-Input: https://hrkoyama.github.io/code/validated-examples/2026-11-25/continuum-particle-controls/inputs.json
-Results: https://hrkoyama.github.io/code/validated-examples/2026-11-25/continuum-particle-controls/results/result.json
-Receipt: https://hrkoyama.github.io/code/validated-examples/2026-11-25/continuum-particle-controls/verification.json
+ZIP: https://hrkoyama.github.io/code/validated-examples/2026-12-18/continuum-particle-controls/atlas-continuum-particle-controls-2026-12-18.zip
+Input: https://hrkoyama.github.io/code/validated-examples/2026-12-18/continuum-particle-controls/inputs.json
+Results: https://hrkoyama.github.io/code/validated-examples/2026-12-18/continuum-particle-controls/results/result.json
+Receipt: https://hrkoyama.github.io/code/validated-examples/2026-12-18/continuum-particle-controls/verification.json
 
 ```sh
 python -m pip install -r requirements.txt
@@ -286,7 +286,7 @@ a=g=1, Ω=2, u0=.5, h0=10 の軸対称な無次元部分問題。運動量中心
 
 **問題の図**
 
-![球面浅水波の軸対称定常釣合いを時間積分：この実行例の保存済み検証図。](https://hrkoyama.github.io/code/validated-examples/2026-11-25/continuum-particle-controls/results/sphere-zonal-balance.png)
+![球面浅水波の軸対称定常釣合いを時間積分：この実行例の保存済み検証図。](https://hrkoyama.github.io/code/validated-examples/2026-12-18/continuum-particle-controls/results/sphere-zonal-balance.png)
 
 この実行例で保存した検証図です。図の条件と判定範囲は、このページの検証資料で確認できます。
 
@@ -367,10 +367,10 @@ $$
 
 ### 取得・実行
 
-ZIP: https://hrkoyama.github.io/code/validated-examples/2026-11-25/continuum-particle-controls/atlas-continuum-particle-controls-2026-11-25.zip
-Input: https://hrkoyama.github.io/code/validated-examples/2026-11-25/continuum-particle-controls/inputs.json
-Results: https://hrkoyama.github.io/code/validated-examples/2026-11-25/continuum-particle-controls/results/result.json
-Receipt: https://hrkoyama.github.io/code/validated-examples/2026-11-25/continuum-particle-controls/verification.json
+ZIP: https://hrkoyama.github.io/code/validated-examples/2026-12-18/continuum-particle-controls/atlas-continuum-particle-controls-2026-12-18.zip
+Input: https://hrkoyama.github.io/code/validated-examples/2026-12-18/continuum-particle-controls/inputs.json
+Results: https://hrkoyama.github.io/code/validated-examples/2026-12-18/continuum-particle-controls/results/result.json
+Receipt: https://hrkoyama.github.io/code/validated-examples/2026-12-18/continuum-particle-controls/verification.json
 
 ```sh
 python -m pip install -r requirements.txt
@@ -412,7 +412,7 @@ Gaussianの線形比体積畳み込み、対称な可変h、独立な対Riemann�
 
 **問題の図**
 
-![Gaussian畳込みGSPHによるSod型粒子衝撃管：この実行例の保存済み検証図。](https://hrkoyama.github.io/code/validated-examples/2026-11-25/continuum-particle-controls/results/gsph-sod.png)
+![Gaussian畳込みGSPHによるSod型粒子衝撃管：この実行例の保存済み検証図。](https://hrkoyama.github.io/code/validated-examples/2026-12-18/continuum-particle-controls/results/gsph-sod.png)
 
 この実行例で保存した検証図です。図の条件と判定範囲は、このページの検証資料で確認できます。
 
@@ -516,10 +516,10 @@ $$
 
 ### 取得・実行
 
-ZIP: https://hrkoyama.github.io/code/validated-examples/2026-11-25/continuum-particle-controls/atlas-continuum-particle-controls-2026-11-25.zip
-Input: https://hrkoyama.github.io/code/validated-examples/2026-11-25/continuum-particle-controls/inputs.json
-Results: https://hrkoyama.github.io/code/validated-examples/2026-11-25/continuum-particle-controls/results/result.json
-Receipt: https://hrkoyama.github.io/code/validated-examples/2026-11-25/continuum-particle-controls/verification.json
+ZIP: https://hrkoyama.github.io/code/validated-examples/2026-12-18/continuum-particle-controls/atlas-continuum-particle-controls-2026-12-18.zip
+Input: https://hrkoyama.github.io/code/validated-examples/2026-12-18/continuum-particle-controls/inputs.json
+Results: https://hrkoyama.github.io/code/validated-examples/2026-12-18/continuum-particle-controls/results/result.json
+Receipt: https://hrkoyama.github.io/code/validated-examples/2026-12-18/continuum-particle-controls/verification.json
 
 ```sh
 python -m pip install -r requirements.txt
@@ -561,7 +561,7 @@ GSPH、摂動した128粒子、t=0.2。初期カーネル再構成誤差は最�
 
 **問題の図**
 
-![一様圧力と線形音波：SPH/GSPHの粒子配置依存：この実行例の保存済み検証図。](https://hrkoyama.github.io/code/validated-examples/2026-11-25/continuum-particle-controls/results/sph-pressure-acoustics.png)
+![一様圧力と線形音波：SPH/GSPHの粒子配置依存：この実行例の保存済み検証図。](https://hrkoyama.github.io/code/validated-examples/2026-12-18/continuum-particle-controls/results/sph-pressure-acoustics.png)
 
 この実行例で保存した検証図です。図の条件と判定範囲は、このページの検証資料で確認できます。
 
@@ -634,10 +634,10 @@ $$
 
 ### 取得・実行
 
-ZIP: https://hrkoyama.github.io/code/validated-examples/2026-11-25/continuum-particle-controls/atlas-continuum-particle-controls-2026-11-25.zip
-Input: https://hrkoyama.github.io/code/validated-examples/2026-11-25/continuum-particle-controls/inputs.json
-Results: https://hrkoyama.github.io/code/validated-examples/2026-11-25/continuum-particle-controls/results/result.json
-Receipt: https://hrkoyama.github.io/code/validated-examples/2026-11-25/continuum-particle-controls/verification.json
+ZIP: https://hrkoyama.github.io/code/validated-examples/2026-12-18/continuum-particle-controls/atlas-continuum-particle-controls-2026-12-18.zip
+Input: https://hrkoyama.github.io/code/validated-examples/2026-12-18/continuum-particle-controls/inputs.json
+Results: https://hrkoyama.github.io/code/validated-examples/2026-12-18/continuum-particle-controls/results/result.json
+Receipt: https://hrkoyama.github.io/code/validated-examples/2026-12-18/continuum-particle-controls/verification.json
 
 ```sh
 python -m pip install -r requirements.txt

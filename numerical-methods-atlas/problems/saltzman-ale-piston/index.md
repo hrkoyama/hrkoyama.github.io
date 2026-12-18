@@ -46,7 +46,7 @@ Tan–Lv–Zhu（2023）Example 8に対応するe0=10⁻⁴・有限初期圧力
 
 解析参照、保存量、細分化、独立成分検査と意図した誤式の負例を区別して保存します。
 
-- [保存結果](https://hrkoyama.github.io/code/validated-examples/2026-11-25/continuum-particle-controls/results/result.json)
+- [保存結果](https://hrkoyama.github.io/code/validated-examples/2026-12-18/continuum-particle-controls/results/result.json)
 
 [参照・検証条件の詳細](https://hrkoyama.github.io/numerical-methods-atlas/validation/saltzman-ale-piston/?lang=ja)
 
@@ -67,11 +67,11 @@ Tan–Lv–Zhu (2023) Example 8 の e0=10^-4 を明示した有限圧力版。�
 
 2023年版の歪み格子と有限初期圧力を明示した、所与の格子移動による2次元Eulerピストン計算。 固定入力の条件・境界・参照の範囲はinputs.jsonを参照。
 
-[コード / ZIP](https://hrkoyama.github.io/code/validated-examples/2026-11-25/continuum-particle-controls/atlas-continuum-particle-controls-2026-11-25.zip) · [検証記録](https://hrkoyama.github.io/code/validated-examples/2026-11-25/continuum-particle-controls/verification.json)
+[コード / ZIP](https://hrkoyama.github.io/code/validated-examples/2026-12-18/continuum-particle-controls/atlas-continuum-particle-controls-2026-12-18.zip) · [検証記録](https://hrkoyama.github.io/code/validated-examples/2026-12-18/continuum-particle-controls/verification.json)
 
-[固定入力](https://hrkoyama.github.io/code/validated-examples/2026-11-25/continuum-particle-controls/inputs.json)
+[固定入力](https://hrkoyama.github.io/code/validated-examples/2026-12-18/continuum-particle-controls/inputs.json)
 
-[配布ファイルとハッシュ](https://hrkoyama.github.io/code/validated-examples/2026-11-25/continuum-particle-controls/source-manifest.json)
+[配布ファイルとハッシュ](https://hrkoyama.github.io/code/validated-examples/2026-12-18/continuum-particle-controls/source-manifest.json)
 
 ZIPを展開し、実行案内の作業フォルダで実行します。配布版の複数例をまとめて実行する場合があります。
 
@@ -85,12 +85,12 @@ python run.py --input inputs.json --output output
 
 同じ配布版で共有するソースとテストを含みます。すべてがこの問題専用とは限りません。
 
-- [/code/validated-examples/2026-11-25/continuum-particle-controls/ale_piston.py](https://hrkoyama.github.io/code/validated-examples/2026-11-25/continuum-particle-controls/ale_piston.py)
-- [/code/validated-examples/2026-11-25/continuum-particle-controls/failure_support.py](https://hrkoyama.github.io/code/validated-examples/2026-11-25/continuum-particle-controls/failure_support.py)
-- [/code/validated-examples/2026-11-25/continuum-particle-controls/gsph.py](https://hrkoyama.github.io/code/validated-examples/2026-11-25/continuum-particle-controls/gsph.py)
-- [/code/validated-examples/2026-11-25/continuum-particle-controls/run.py](https://hrkoyama.github.io/code/validated-examples/2026-11-25/continuum-particle-controls/run.py)
-- [/code/validated-examples/2026-11-25/continuum-particle-controls/sphere.py](https://hrkoyama.github.io/code/validated-examples/2026-11-25/continuum-particle-controls/sphere.py)
-- [/code/validated-examples/2026-11-25/continuum-particle-controls/test_components.py](https://hrkoyama.github.io/code/validated-examples/2026-11-25/continuum-particle-controls/test_components.py)
+- [/code/validated-examples/2026-12-18/continuum-particle-controls/ale_piston.py](https://hrkoyama.github.io/code/validated-examples/2026-12-18/continuum-particle-controls/ale_piston.py)
+- [/code/validated-examples/2026-12-18/continuum-particle-controls/failure_support.py](https://hrkoyama.github.io/code/validated-examples/2026-12-18/continuum-particle-controls/failure_support.py)
+- [/code/validated-examples/2026-12-18/continuum-particle-controls/gsph.py](https://hrkoyama.github.io/code/validated-examples/2026-12-18/continuum-particle-controls/gsph.py)
+- [/code/validated-examples/2026-12-18/continuum-particle-controls/run.py](https://hrkoyama.github.io/code/validated-examples/2026-12-18/continuum-particle-controls/run.py)
+- [/code/validated-examples/2026-12-18/continuum-particle-controls/sphere.py](https://hrkoyama.github.io/code/validated-examples/2026-12-18/continuum-particle-controls/sphere.py)
+- [/code/validated-examples/2026-12-18/continuum-particle-controls/test_components.py](https://hrkoyama.github.io/code/validated-examples/2026-12-18/continuum-particle-controls/test_components.py)
 
 ## English
 
@@ -136,7 +136,7 @@ Bind the fixed-input formula, reference, figure and executable code. Tan–Lv–
 
 Separate analytic/reference errors, conservation, refinement, independent component qualification and deliberately wrong-formula controls.
 
-- [Saved result](https://hrkoyama.github.io/code/validated-examples/2026-11-25/continuum-particle-controls/results/result.json)
+- [Saved result](https://hrkoyama.github.io/code/validated-examples/2026-12-18/continuum-particle-controls/results/result.json)
 
 [Reference and validation details](https://hrkoyama.github.io/numerical-methods-atlas/validation/saltzman-ale-piston/?lang=en)
 
@@ -157,11 +157,11 @@ Tan–Lv–Zhu2023 Example8 e0=1e-4 initialvariant. PrescribedaffineALEmesh, not
 
 Tan–Lv–Zhu2023 Example8 e0=1e-4 initialvariant. PrescribedaffineALEmesh, not theirWENO/materialLagrangian/remap scheme. Finitepressure RH cellaverages.
 
-[Code / ZIP](https://hrkoyama.github.io/code/validated-examples/2026-11-25/continuum-particle-controls/atlas-continuum-particle-controls-2026-11-25.zip) · [Verification receipt](https://hrkoyama.github.io/code/validated-examples/2026-11-25/continuum-particle-controls/verification.json)
+[Code / ZIP](https://hrkoyama.github.io/code/validated-examples/2026-12-18/continuum-particle-controls/atlas-continuum-particle-controls-2026-12-18.zip) · [Verification receipt](https://hrkoyama.github.io/code/validated-examples/2026-12-18/continuum-particle-controls/verification.json)
 
-[Fixed input](https://hrkoyama.github.io/code/validated-examples/2026-11-25/continuum-particle-controls/inputs.json)
+[Fixed input](https://hrkoyama.github.io/code/validated-examples/2026-12-18/continuum-particle-controls/inputs.json)
 
-[File manifest and hashes](https://hrkoyama.github.io/code/validated-examples/2026-11-25/continuum-particle-controls/source-manifest.json)
+[File manifest and hashes](https://hrkoyama.github.io/code/validated-examples/2026-12-18/continuum-particle-controls/source-manifest.json)
 
 After extracting the ZIP, run these in the working directory specified by the guide. A command may execute several package cases.
 
@@ -175,9 +175,9 @@ Tan–Lv–Zhu2023 Example8 e0=1e-4 initialvariant. PrescribedaffineALEmesh, not
 
 These source and test lists include files shared across the package; they are not all dedicated to this problem.
 
-- [/code/validated-examples/2026-11-25/continuum-particle-controls/ale_piston.py](https://hrkoyama.github.io/code/validated-examples/2026-11-25/continuum-particle-controls/ale_piston.py)
-- [/code/validated-examples/2026-11-25/continuum-particle-controls/failure_support.py](https://hrkoyama.github.io/code/validated-examples/2026-11-25/continuum-particle-controls/failure_support.py)
-- [/code/validated-examples/2026-11-25/continuum-particle-controls/gsph.py](https://hrkoyama.github.io/code/validated-examples/2026-11-25/continuum-particle-controls/gsph.py)
-- [/code/validated-examples/2026-11-25/continuum-particle-controls/run.py](https://hrkoyama.github.io/code/validated-examples/2026-11-25/continuum-particle-controls/run.py)
-- [/code/validated-examples/2026-11-25/continuum-particle-controls/sphere.py](https://hrkoyama.github.io/code/validated-examples/2026-11-25/continuum-particle-controls/sphere.py)
-- [/code/validated-examples/2026-11-25/continuum-particle-controls/test_components.py](https://hrkoyama.github.io/code/validated-examples/2026-11-25/continuum-particle-controls/test_components.py)
+- [/code/validated-examples/2026-12-18/continuum-particle-controls/ale_piston.py](https://hrkoyama.github.io/code/validated-examples/2026-12-18/continuum-particle-controls/ale_piston.py)
+- [/code/validated-examples/2026-12-18/continuum-particle-controls/failure_support.py](https://hrkoyama.github.io/code/validated-examples/2026-12-18/continuum-particle-controls/failure_support.py)
+- [/code/validated-examples/2026-12-18/continuum-particle-controls/gsph.py](https://hrkoyama.github.io/code/validated-examples/2026-12-18/continuum-particle-controls/gsph.py)
+- [/code/validated-examples/2026-12-18/continuum-particle-controls/run.py](https://hrkoyama.github.io/code/validated-examples/2026-12-18/continuum-particle-controls/run.py)
+- [/code/validated-examples/2026-12-18/continuum-particle-controls/sphere.py](https://hrkoyama.github.io/code/validated-examples/2026-12-18/continuum-particle-controls/sphere.py)
+- [/code/validated-examples/2026-12-18/continuum-particle-controls/test_components.py](https://hrkoyama.github.io/code/validated-examples/2026-12-18/continuum-particle-controls/test_components.py)

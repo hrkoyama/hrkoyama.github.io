@@ -26,7 +26,7 @@ Tan–Lv–Zhu (2023) Example 8 variant with e0=1e-4 and finite initial pressure
 
 **Problem figure**
 
-![Saltzman-type skew-grid piston: 2D Euler and ALE: saved validation figure for this execution.](https://hrkoyama.github.io/code/validated-examples/2026-11-25/continuum-particle-controls/results/saltzman-ale-piston.png)
+![Saltzman-type skew-grid piston: 2D Euler and ALE: saved validation figure for this execution.](https://hrkoyama.github.io/code/validated-examples/2026-12-18/continuum-particle-controls/results/saltzman-ale-piston.png)
 
 A saved validation figure for this execution example. Its conditions and acceptance scope are documented by this page’s checks.
 
@@ -126,10 +126,10 @@ Complete records and reference_records: https://hrkoyama.github.io/numerical-met
 
 ### Download and run
 
-ZIP: https://hrkoyama.github.io/code/validated-examples/2026-11-25/continuum-particle-controls/atlas-continuum-particle-controls-2026-11-25.zip
-Input: https://hrkoyama.github.io/code/validated-examples/2026-11-25/continuum-particle-controls/inputs.json
-Results: https://hrkoyama.github.io/code/validated-examples/2026-11-25/continuum-particle-controls/results/result.json
-Receipt: https://hrkoyama.github.io/code/validated-examples/2026-11-25/continuum-particle-controls/verification.json
+ZIP: https://hrkoyama.github.io/code/validated-examples/2026-12-18/continuum-particle-controls/atlas-continuum-particle-controls-2026-12-18.zip
+Input: https://hrkoyama.github.io/code/validated-examples/2026-12-18/continuum-particle-controls/inputs.json
+Results: https://hrkoyama.github.io/code/validated-examples/2026-12-18/continuum-particle-controls/results/result.json
+Receipt: https://hrkoyama.github.io/code/validated-examples/2026-12-18/continuum-particle-controls/verification.json
 
 ```sh
 python -m pip install -r requirements.txt
@@ -170,7 +170,7 @@ Only prescribed scalar solid-body rotation on a unit sphere. Original W92 equati
 
 **Problem figure**
 
-![Williamson-type spherical rotation: tilted axes and pole crossing: saved validation figure for this execution.](https://hrkoyama.github.io/code/validated-examples/2026-11-25/continuum-particle-controls/results/williamson-sphere-transport.png)
+![Williamson-type spherical rotation: tilted axes and pole crossing: saved validation figure for this execution.](https://hrkoyama.github.io/code/validated-examples/2026-12-18/continuum-particle-controls/results/williamson-sphere-transport.png)
 
 A saved validation figure for this execution example. Its conditions and acceptance scope are documented by this page’s checks.
 
@@ -241,10 +241,10 @@ Complete records and reference_records: https://hrkoyama.github.io/numerical-met
 
 ### Download and run
 
-ZIP: https://hrkoyama.github.io/code/validated-examples/2026-11-25/continuum-particle-controls/atlas-continuum-particle-controls-2026-11-25.zip
-Input: https://hrkoyama.github.io/code/validated-examples/2026-11-25/continuum-particle-controls/inputs.json
-Results: https://hrkoyama.github.io/code/validated-examples/2026-11-25/continuum-particle-controls/results/result.json
-Receipt: https://hrkoyama.github.io/code/validated-examples/2026-11-25/continuum-particle-controls/verification.json
+ZIP: https://hrkoyama.github.io/code/validated-examples/2026-12-18/continuum-particle-controls/atlas-continuum-particle-controls-2026-12-18.zip
+Input: https://hrkoyama.github.io/code/validated-examples/2026-12-18/continuum-particle-controls/inputs.json
+Results: https://hrkoyama.github.io/code/validated-examples/2026-12-18/continuum-particle-controls/results/result.json
+Receipt: https://hrkoyama.github.io/code/validated-examples/2026-12-18/continuum-particle-controls/verification.json
 
 ```sh
 python -m pip install -r requirements.txt
@@ -286,7 +286,7 @@ Axisymmetric nondimensional subproblem with a=g=1, Omega=2, u0=.5 and h0=10. Act
 
 **Problem figure**
 
-![Time evolution of axisymmetric spherical shallow-water balance: saved validation figure for this execution.](https://hrkoyama.github.io/code/validated-examples/2026-11-25/continuum-particle-controls/results/sphere-zonal-balance.png)
+![Time evolution of axisymmetric spherical shallow-water balance: saved validation figure for this execution.](https://hrkoyama.github.io/code/validated-examples/2026-12-18/continuum-particle-controls/results/sphere-zonal-balance.png)
 
 A saved validation figure for this execution example. Its conditions and acceptance scope are documented by this page’s checks.
 
@@ -367,10 +367,10 @@ Complete records and reference_records: https://hrkoyama.github.io/numerical-met
 
 ### Download and run
 
-ZIP: https://hrkoyama.github.io/code/validated-examples/2026-11-25/continuum-particle-controls/atlas-continuum-particle-controls-2026-11-25.zip
-Input: https://hrkoyama.github.io/code/validated-examples/2026-11-25/continuum-particle-controls/inputs.json
-Results: https://hrkoyama.github.io/code/validated-examples/2026-11-25/continuum-particle-controls/results/result.json
-Receipt: https://hrkoyama.github.io/code/validated-examples/2026-11-25/continuum-particle-controls/verification.json
+ZIP: https://hrkoyama.github.io/code/validated-examples/2026-12-18/continuum-particle-controls/atlas-continuum-particle-controls-2026-12-18.zip
+Input: https://hrkoyama.github.io/code/validated-examples/2026-12-18/continuum-particle-controls/inputs.json
+Results: https://hrkoyama.github.io/code/validated-examples/2026-12-18/continuum-particle-controls/results/result.json
+Receipt: https://hrkoyama.github.io/code/validated-examples/2026-12-18/continuum-particle-controls/verification.json
 
 ```sh
 python -m pip install -r requirements.txt
@@ -412,7 +412,7 @@ Actual Gaussian linear-specific-volume GSPH overlap with symmetric variable h, i
 
 **Problem figure**
 
-![Sod-type particle shock tube with Gaussian-convolution GSPH: saved validation figure for this execution.](https://hrkoyama.github.io/code/validated-examples/2026-11-25/continuum-particle-controls/results/gsph-sod.png)
+![Sod-type particle shock tube with Gaussian-convolution GSPH: saved validation figure for this execution.](https://hrkoyama.github.io/code/validated-examples/2026-12-18/continuum-particle-controls/results/gsph-sod.png)
 
 A saved validation figure for this execution example. Its conditions and acceptance scope are documented by this page’s checks.
 
@@ -516,10 +516,10 @@ Complete records and reference_records: https://hrkoyama.github.io/numerical-met
 
 ### Download and run
 
-ZIP: https://hrkoyama.github.io/code/validated-examples/2026-11-25/continuum-particle-controls/atlas-continuum-particle-controls-2026-11-25.zip
-Input: https://hrkoyama.github.io/code/validated-examples/2026-11-25/continuum-particle-controls/inputs.json
-Results: https://hrkoyama.github.io/code/validated-examples/2026-11-25/continuum-particle-controls/results/result.json
-Receipt: https://hrkoyama.github.io/code/validated-examples/2026-11-25/continuum-particle-controls/verification.json
+ZIP: https://hrkoyama.github.io/code/validated-examples/2026-12-18/continuum-particle-controls/atlas-continuum-particle-controls-2026-12-18.zip
+Input: https://hrkoyama.github.io/code/validated-examples/2026-12-18/continuum-particle-controls/inputs.json
+Results: https://hrkoyama.github.io/code/validated-examples/2026-12-18/continuum-particle-controls/results/result.json
+Receipt: https://hrkoyama.github.io/code/validated-examples/2026-12-18/continuum-particle-controls/verification.json
 
 ```sh
 python -m pip install -r requirements.txt
@@ -561,7 +561,7 @@ GSPH with 128 jittered particles at t=0.2. The initial kernel reconstruction err
 
 **Problem figure**
 
-![Uniform pressure and acoustics: particle-layout effects in SPH/GSPH: saved validation figure for this execution.](https://hrkoyama.github.io/code/validated-examples/2026-11-25/continuum-particle-controls/results/sph-pressure-acoustics.png)
+![Uniform pressure and acoustics: particle-layout effects in SPH/GSPH: saved validation figure for this execution.](https://hrkoyama.github.io/code/validated-examples/2026-12-18/continuum-particle-controls/results/sph-pressure-acoustics.png)
 
 A saved validation figure for this execution example. Its conditions and acceptance scope are documented by this page’s checks.
 
@@ -634,10 +634,10 @@ Complete records and reference_records: https://hrkoyama.github.io/numerical-met
 
 ### Download and run
 
-ZIP: https://hrkoyama.github.io/code/validated-examples/2026-11-25/continuum-particle-controls/atlas-continuum-particle-controls-2026-11-25.zip
-Input: https://hrkoyama.github.io/code/validated-examples/2026-11-25/continuum-particle-controls/inputs.json
-Results: https://hrkoyama.github.io/code/validated-examples/2026-11-25/continuum-particle-controls/results/result.json
-Receipt: https://hrkoyama.github.io/code/validated-examples/2026-11-25/continuum-particle-controls/verification.json
+ZIP: https://hrkoyama.github.io/code/validated-examples/2026-12-18/continuum-particle-controls/atlas-continuum-particle-controls-2026-12-18.zip
+Input: https://hrkoyama.github.io/code/validated-examples/2026-12-18/continuum-particle-controls/inputs.json
+Results: https://hrkoyama.github.io/code/validated-examples/2026-12-18/continuum-particle-controls/results/result.json
+Receipt: https://hrkoyama.github.io/code/validated-examples/2026-12-18/continuum-particle-controls/verification.json
 
 ```sh
 python -m pip install -r requirements.txt

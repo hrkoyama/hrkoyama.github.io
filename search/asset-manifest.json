@@ -5,7 +5,7 @@
     {
       "source": "catalog/atlas-methods.json",
       "output": "search/method-query-names.mjs",
-      "source_sha256": "0cc0a7140dd7fbf6563ce88d986f2333a931a6bfc44a6f4da5dae8c6e280292a",
+      "source_sha256": "3b71f62708fcc5f48684f417452e9887d74b0e27b46c78b9d6df2b5deca57bf5",
       "sha256": "5fc016ba1814c44e0970c434f90bda2b37066f0ce0a14bcc2f422f80add1d3da"
     }
   ],

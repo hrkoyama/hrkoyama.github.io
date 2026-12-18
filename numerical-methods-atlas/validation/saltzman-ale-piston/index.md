@@ -20,7 +20,7 @@ Tan–Lv–Zhu (2023) Example 8 の e0=10^-4 を明示した有限圧力版。�
 
 **問題の図**
 
-![Saltzman型の歪み格子ピストン：2次元EulerとALE：この実行例の保存済み検証図。](https://hrkoyama.github.io/code/validated-examples/2026-11-25/continuum-particle-controls/results/saltzman-ale-piston.png)
+![Saltzman型の歪み格子ピストン：2次元EulerとALE：この実行例の保存済み検証図。](https://hrkoyama.github.io/code/validated-examples/2026-12-18/continuum-particle-controls/results/saltzman-ale-piston.png)
 
 この実行例で保存した検証図です。図の条件と判定範囲は、このページの検証資料で確認できます。
 
@@ -120,10 +120,10 @@ $$
 
 ## 取得・実行
 
-ZIP: https://hrkoyama.github.io/code/validated-examples/2026-11-25/continuum-particle-controls/atlas-continuum-particle-controls-2026-11-25.zip
-Input: https://hrkoyama.github.io/code/validated-examples/2026-11-25/continuum-particle-controls/inputs.json
-Results: https://hrkoyama.github.io/code/validated-examples/2026-11-25/continuum-particle-controls/results/result.json
-Receipt: https://hrkoyama.github.io/code/validated-examples/2026-11-25/continuum-particle-controls/verification.json
+ZIP: https://hrkoyama.github.io/code/validated-examples/2026-12-18/continuum-particle-controls/atlas-continuum-particle-controls-2026-12-18.zip
+Input: https://hrkoyama.github.io/code/validated-examples/2026-12-18/continuum-particle-controls/inputs.json
+Results: https://hrkoyama.github.io/code/validated-examples/2026-12-18/continuum-particle-controls/results/result.json
+Receipt: https://hrkoyama.github.io/code/validated-examples/2026-12-18/continuum-particle-controls/verification.json
 
 ```sh
 python -m pip install -r requirements.txt
@@ -165,7 +165,7 @@ Tan–Lv–Zhu (2023) Example 8 variant with e0=1e-4 and finite initial pressure
 
 **Problem figure**
 
-![Saltzman-type skew-grid piston: 2D Euler and ALE: saved validation figure for this execution.](https://hrkoyama.github.io/code/validated-examples/2026-11-25/continuum-particle-controls/results/saltzman-ale-piston.png)
+![Saltzman-type skew-grid piston: 2D Euler and ALE: saved validation figure for this execution.](https://hrkoyama.github.io/code/validated-examples/2026-12-18/continuum-particle-controls/results/saltzman-ale-piston.png)
 
 A saved validation figure for this execution example. Its conditions and acceptance scope are documented by this page’s checks.
 
@@ -265,10 +265,10 @@ Complete records and reference_records: https://hrkoyama.github.io/numerical-met
 
 ## Download and run
 
-ZIP: https://hrkoyama.github.io/code/validated-examples/2026-11-25/continuum-particle-controls/atlas-continuum-particle-controls-2026-11-25.zip
-Input: https://hrkoyama.github.io/code/validated-examples/2026-11-25/continuum-particle-controls/inputs.json
-Results: https://hrkoyama.github.io/code/validated-examples/2026-11-25/continuum-particle-controls/results/result.json
-Receipt: https://hrkoyama.github.io/code/validated-examples/2026-11-25/continuum-particle-controls/verification.json
+ZIP: https://hrkoyama.github.io/code/validated-examples/2026-12-18/continuum-particle-controls/atlas-continuum-particle-controls-2026-12-18.zip
+Input: https://hrkoyama.github.io/code/validated-examples/2026-12-18/continuum-particle-controls/inputs.json
+Results: https://hrkoyama.github.io/code/validated-examples/2026-12-18/continuum-particle-controls/results/result.json
+Receipt: https://hrkoyama.github.io/code/validated-examples/2026-12-18/continuum-particle-controls/verification.json
 
 ```sh
 python -m pip install -r requirements.txt

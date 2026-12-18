@@ -16,8 +16,8 @@
 ## cases
 
 - JSON: https://hrkoyama.github.io/numerical-methods-atlas/agent/discovery/cases.json
-- JSON SHA-256: 4dfa657222fb244f53c5375717ac6ff3518d24fee099ecb562f31c74e5864811
+- JSON SHA-256: 9b64ea7c32379a09ad471a4309778d8fa5debb7a99d210331ed0308cdd8701dc
 - Markdown: https://hrkoyama.github.io/numerical-methods-atlas/agent/discovery/cases.md
-- Markdown SHA-256: 53b2c467785501ab631e7d829b46fd82db0302cc4f1c2b74719c5298ab487e68
+- Markdown SHA-256: 9e5c5d6eaf99d0156af95d88757d1300d72c573ceb76532ece7fdbe9e39346c3
 
 Case Markdown lists contract hashes. A Markdown contract wraps the exact JSON payload; extract its fenced payload with the trailing newline before checking its hash.
