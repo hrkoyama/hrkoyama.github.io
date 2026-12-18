@@ -133,6 +133,15 @@ function fixtureImageRoutes(baseURL){
  for(const image of images.values())routes.set(new URL(image.path,base).href,image);
  return routes;
 }
+// Problem-gallery representative figures retain their original immutable source;
+// current execution figures independently use the runtime-qualified successor.
+const oldContinuumManifest=read(oldContinuumBase+'source-manifest.json');
+for(const [name,hash]of Object.entries(oldContinuumManifest.files)){
+ if(!/^results\/[A-Za-z0-9][A-Za-z0-9_.-]*\.png$/.test(name))continue;
+ const path='/'+oldContinuumBase+name,bytes=readFileSync(new URL('.'+path,root));
+ assert.equal(digest(bytes),hash);assert(bytes.subarray(0,8).equals(pngSignature));
+ images.set(new URL(path,origin).href,{path,sha256:hash});
+}
 for(const [group,fixed] of Object.entries(policy.groups)){
  const matches=registry.releases.filter(row=>row.group===group);assert.equal(matches.length,1,group);
  const release=matches[0],base=new URL(release.base);
@@ -153,7 +162,8 @@ for(const [group,fixed] of Object.entries(policy.groups)){
   const meta=metadata.filter(row=>row.id===id);assert.equal(meta.length,1);
   assert.equal(expansion.case_problem_ids[id],policy.problemByCase[id]);
   const png=new URL(`results/${id}.png`,base);assert(images.has(png.href),id+'/primary');
-  cases.push({id,group,release,title:meta[0].title,png:png.href});
+  cases.push({id,group,release,title:meta[0].title,png:png.href,
+   gallery_png:group==='continuum-particle-controls'?origin+'/'+oldContinuumBase+'results/'+id+'.png':png.href});
  }
  if(['biology-space-controls','thermostat-constraint-controls'].includes(group)){
   const stored=read(`.${base.pathname}results/result.json`);
@@ -172,7 +182,7 @@ assert.equal(cases.length,19);assert.equal(new Set(cases.map(row=>row.id)).size,
 assert.equal(policy.newProblems.length,14);assert.equal(policy.reusedProblems.length,5);
 assert.equal(new Set(Object.values(policy.problemByCase)).size,19);
 for(const item of cases){
- if(policy.newProblems.includes(policy.problemByCase[item.id]))assert.equal(gallerySources.get(policy.problemByCase[item.id]).source,new URL(item.png).pathname);
+ if(policy.newProblems.includes(policy.problemByCase[item.id]))assert.equal(gallerySources.get(policy.problemByCase[item.id]).source,new URL(item.gallery_png).pathname);
 }
 const skillBase='/numerical-methods-atlas/skills/0.1.0/';
 const skillManifest=read(skillBase.slice(1)+'manifest.json');
@@ -262,7 +272,7 @@ test('final23 execution figures, typed study outcomes, gallery bindings and skil
    const problem=policy.problemByCase[item.id],tile=gallery.locator(`[data-problem-id="${problem}"]`);await expect(tile).toHaveCount(1);await expect(tile).toBeVisible();
    const entry=tile.locator(`[data-supplemental-execution="${item.id}"] a`);await expect(entry).toHaveCount(1);await expect(entry).toBeVisible();
    const destination=new URL(await entry.getAttribute('href'),page.url());expect(destination.origin).toBe(origin);expect(destination.pathname).toBe(`/numerical-methods-atlas/validation/${item.id}/`);expect(destination.searchParams.get('lang')).toBe(language);
-   if(policy.newProblems.includes(problem))expect(new URL(await tile.locator('.gallery-image-link img').getAttribute('src'),page.url()).pathname).toBe(new URL(item.png).pathname);
+   if(policy.newProblems.includes(problem))expect(new URL(await tile.locator('.gallery-image-link img').getAttribute('src'),page.url()).pathname).toBe(new URL(item.gallery_png).pathname);
   }
   response=await page.goto(`/numerical-methods-atlas/skills/?lang=${language}`,{waitUntil:'domcontentloaded'});expect(response.status()).toBe(200);
   const skill=page.locator(`[data-site-language="${language}"]`);await expect(skill).toBeVisible();await expect(page.locator('h1:visible')).toHaveCount(1);
