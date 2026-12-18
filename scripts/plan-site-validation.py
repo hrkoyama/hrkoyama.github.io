@@ -5,7 +5,7 @@ import json
 import os
 import re
 import subprocess
-from site_validation_scope import classify_ci as classify,pipeline_metadata_only,regular_diff_row
+from site_validation_scope import classify_ci as classify,pipeline_metadata_only,regular_diff_row,atlas_workflow_coordination_only
 from site_ci_reuse import find_reusable
 
 POLICY_CHECKOUT = '''/hpci-policy/
@@ -95,6 +95,11 @@ def main():
         subprocess.run(['git','fetch','--no-tags','--depth=1','origin',base],check=True)
     paths=git('diff','--name-only','--no-renames',base,'HEAD','--').splitlines()
     scope=classify(paths)
+    workflow='.github/workflows/atlas-depth-linux.yml'
+    if workflow in paths:
+        try:
+            if not atlas_workflow_coordination_only(git('show',base+':'+workflow),git('show','HEAD:'+workflow)):scope='full'
+        except subprocess.CalledProcessError:scope='full'
     if 'catalog/site-build-pipeline.json' in paths:
         try:
             if not pipeline_metadata_only(git('show',base+':catalog/site-build-pipeline.json'),git('show','HEAD:catalog/site-build-pipeline.json')):scope='full'

@@ -1,5 +1,5 @@
 import unittest
-from site_validation_scope import classify,pipeline_metadata_only,regular_diff_row
+from site_validation_scope import classify,pipeline_metadata_only,regular_diff_row,atlas_workflow_coordination_only
 import json
 
 
@@ -40,6 +40,44 @@ class SiteValidationScopeTests(unittest.TestCase):
         after['stages'][0]['script']='code/solver.py'
         self.assertFalse(pipeline_metadata_only(json.dumps(before),json.dumps(after)))
         self.assertFalse(pipeline_metadata_only('{}','{}'))
+
+
+    def test_only_coordination_changes_preserve_the_scientific_workflow_envelope(self):
+        from pathlib import Path
+        source=(Path(__file__).resolve().parents[1]/'.github/workflows/atlas-depth-linux.yml').read_text()
+        self.assertTrue(atlas_workflow_coordination_only(source,source.replace('timeout-minutes: 25','timeout-minutes: 24',1)))
+        for changed in [source.replace('timeout-minutes: 45','timeout-minutes: 46'),
+                        source.replace('numpy==2.0.2','numpy==2.1.0'),
+                        source.replace("cron: '37 3 * * 1'","cron: '38 3 * * 1'"),
+                        source.replace("ATLAS_DEPTH_REGISTRY_SHA256:","OTHER_REGISTRY_SHA256:"),
+                        source+'\n  public-supplements:\n', 'unknown']:
+            self.assertFalse(atlas_workflow_coordination_only(source,changed))
+
+    def test_real_ci_planner_promotes_scientific_workflow_edits_to_full(self):
+        import runpy,os,io,tempfile,subprocess
+        from contextlib import redirect_stdout
+        from pathlib import Path
+        from unittest import mock
+        root=Path(__file__).resolve().parents[1]
+        scope=runpy.run_path(str(root/'scripts/plan-site-validation.py'))
+        before=(root/'.github/workflows/atlas-depth-linux.yml').read_text()
+        for change,expected in [(before.replace('timeout-minutes: 25','timeout-minutes: 24',1),'atlas'),
+                                (before.replace('timeout-minutes: 45','timeout-minutes: 46'),'full')]:
+            with self.subTest(expected=expected),tempfile.TemporaryDirectory() as directory:
+                event=Path(directory)/'event.json';event.write_text(json.dumps({'before':'a'*40}))
+                output=Path(directory)/'output'
+                def git(*args):
+                    if args[:2]==('diff','--name-only'):return '.github/workflows/atlas-depth-linux.yml\nscripts/wait-atlas-pages.py'
+                    if args[:2]==('diff','--raw'):return ':100644 100644 aaaa bbbb M\t.github/workflows/atlas-depth-linux.yml\n:100644 100644 aaaa bbbb M\tscripts/wait-atlas-pages.py'
+                    if args[0]=='show':return change if args[1].startswith('HEAD:') else before
+                    raise AssertionError(args)
+                with mock.patch.dict(os.environ,{'GITHUB_EVENT_PATH':str(event),'GITHUB_OUTPUT':str(output),
+                                      'GITHUB_EVENT_NAME':'push','GITHUB_REF':'refs/heads/main'}), \
+                     mock.patch.dict(scope['main'].__globals__,{'git':git,'find_reusable':lambda:''}), \
+                     mock.patch.object(subprocess,'run',return_value=subprocess.CompletedProcess([],0)), \
+                     redirect_stdout(io.StringIO()):
+                    scope['main']()
+                self.assertIn('scope='+expected+'\n',output.read_text())
 
 
 if __name__=='__main__':unittest.main()

@@ -60,6 +60,17 @@ def pipeline_metadata_only(before,after):
     except (ValueError,TypeError,AttributeError):return False
 
 
+def atlas_workflow_coordination_only(before, after):
+    """Only planner/wait changes may use Atlas-only website checks."""
+    def protected(raw):
+        text=raw.decode('utf-8') if isinstance(raw,bytes) else raw
+        if text.count('\njobs:')!=1 or text.count('\n  public-supplements:')!=1:
+            raise ValueError('Unknown Atlas workflow shape')
+        return text.split('\njobs:',1)[0],text[text.index('\n  public-supplements:'):]
+    try:return protected(before)==protected(after)
+    except (ValueError,TypeError,AttributeError,UnicodeError):return False
+
+
 
 ATLAS_TOOLS = frozenset('scripts/'+name for name in (
     'atlas_xcards.py','build-atlas-xcards.py','validate-atlas-xcard-schema.py',
