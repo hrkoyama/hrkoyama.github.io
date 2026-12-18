@@ -346,7 +346,7 @@
         },
         {
           "group": "continuum-particle-controls",
-          "edition": "2026-11-25",
+          "edition": "2026-12-18",
           "case_ids": [
             "sphere-zonal-balance"
           ]
@@ -423,7 +423,7 @@
         {
           "release": {
             "group": "continuum-particle-controls",
-            "edition": "2026-11-25",
+            "edition": "2026-12-18",
             "case_ids": [
               "sphere-zonal-balance"
             ]
@@ -1840,7 +1840,7 @@
         },
         {
           "group": "continuum-particle-controls",
-          "edition": "2026-11-25",
+          "edition": "2026-12-18",
           "case_ids": [
             "saltzman-ale-piston"
           ]
@@ -1874,7 +1874,7 @@
         {
           "release": {
             "group": "continuum-particle-controls",
-            "edition": "2026-11-25",
+            "edition": "2026-12-18",
             "case_ids": [
               "saltzman-ale-piston"
             ]
@@ -3998,7 +3998,7 @@
         },
         {
           "group": "continuum-particle-controls",
-          "edition": "2026-11-25",
+          "edition": "2026-12-18",
           "case_ids": [
             "sphere-zonal-balance"
           ]
@@ -4075,7 +4075,7 @@
         {
           "release": {
             "group": "continuum-particle-controls",
-            "edition": "2026-11-25",
+            "edition": "2026-12-18",
             "case_ids": [
               "sphere-zonal-balance"
             ]
@@ -8169,7 +8169,7 @@
       "depth_additional_releases": [
         {
           "group": "continuum-particle-controls",
-          "edition": "2026-11-25",
+          "edition": "2026-12-18",
           "case_ids": [
             "gsph-sod",
             "sph-pressure-acoustics"
@@ -8180,7 +8180,7 @@
         {
           "release": {
             "group": "continuum-particle-controls",
-            "edition": "2026-11-25",
+            "edition": "2026-12-18",
             "case_ids": [
               "gsph-sod",
               "sph-pressure-acoustics"
@@ -8270,7 +8270,7 @@
       "depth_additional_releases": [
         {
           "group": "continuum-particle-controls",
-          "edition": "2026-11-25",
+          "edition": "2026-12-18",
           "case_ids": [
             "saltzman-ale-piston"
           ]
@@ -8280,7 +8280,7 @@
         {
           "release": {
             "group": "continuum-particle-controls",
-            "edition": "2026-11-25",
+            "edition": "2026-12-18",
             "case_ids": [
               "saltzman-ale-piston"
             ]
@@ -8371,7 +8371,7 @@
         {
           "release": {
             "group": "continuum-particle-controls",
-            "edition": "2026-11-25",
+            "edition": "2026-12-18",
             "case_ids": [
               "gsph-sod",
               "sph-pressure-acoustics"
@@ -8395,7 +8395,7 @@
       ],
       "depth_release": {
         "group": "continuum-particle-controls",
-        "edition": "2026-11-25",
+        "edition": "2026-12-18",
         "case_ids": [
           "gsph-sod",
           "sph-pressure-acoustics"
@@ -20037,7 +20037,7 @@
       ],
       "depth_release": {
         "group": "continuum-particle-controls",
-        "edition": "2026-11-25",
+        "edition": "2026-12-18",
         "case_ids": [
           "williamson-sphere-transport"
         ]
