@@ -308,6 +308,14 @@ for raw,item in zip(before['items'],source['items']):
  assert m.STATES[item['state']]['en']in html
 assert len(m.english_markdown(source))>40000
 assert not re.search(r'[\u3040-\u30ff\u3400-\u9fff]',m.english_markdown(source))
+# Exercise enriched completion evidence too: raw source records have no
+# completion_evidence, so they alone cannot catch nested diagnostic records.
+normalized=json.loads((root/'numerical-methods-atlas/backlog/index.json').read_text())
+english_markdown=m.english_markdown(normalized).rstrip()+'\n'
+assert not re.search(r'[\u3040-\u30ff\u3400-\u9fff]',english_markdown)
+assert (root/'numerical-methods-atlas/backlog/index.en.md').read_text()==english_markdown
+assert english_markdown.count('Completion note: ')==39
+assert 'Full structured completion evidence:'in english_markdown
 with tempfile.TemporaryDirectory(prefix='survey-translation-test-')as name:
  target=Path(name);path=target/m.TRANSLATION_SOURCE;path.parent.mkdir(parents=True)
  translations=json.loads((root/m.TRANSLATION_SOURCE).read_text())

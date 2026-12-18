@@ -43,20 +43,15 @@ Completion criteria:
 
 Checked completion evidence:
 
-```json
-{
-  "targets": [
-    "/catalog/atlas-reference-supplements.json",
-    "/catalog/atlas-problem-links.json"
-  ],
-  "proof": [
-    "/catalog/atlas-reference-metadata.json",
-    "/code/numerical-methods-atlas/2026-11-22/verification.json",
-    "/code/quantum-atoms/2026-11-21/verification.json"
-  ],
-  "note": "確認した対象・出典/入力/旧配布版SHAに基づく限定したメタデータ修正。既存Bratu・調和振動子・stiff-cosine・水素型原子の4参照カードを、実固定パラメータ・標本化・旧配布版/入力SHA・図・実行へ結びました。新規数値実行ではありません。"
-}
-```
+- targets: /catalog/atlas-reference-supplements.json
+- targets: /catalog/atlas-problem-links.json
+- proof: /catalog/atlas-reference-metadata.json
+- proof: /code/numerical-methods-atlas/2026-11-22/verification.json
+- proof: /code/quantum-atoms/2026-11-21/verification.json
+
+Full structured completion evidence: https://hrkoyama.github.io/numerical-methods-atlas/backlog/index.json (record ID: common-reference-cards).
+
+Completion note: Scoped metadata corrections based on checked targets, sources/inputs and earlier-release SHAs. Four existing reference cards for Bratu, the harmonic oscillator, stiff-cosine and hydrogenic atoms were linked to actual fixed parameters, sampling, earlier releases/input SHAs, figures and execution. No new numerical calculations were performed.
 
 Japanese original and bilingual page: https://hrkoyama.github.io/numerical-methods-atlas/backlog/?lang=en#common-reference-cards-en
 
@@ -93,18 +88,13 @@ Completion criteria:
 
 Checked completion evidence:
 
-```json
-{
-  "targets": [
-    "/catalog/atlas-reference-metadata.json"
-  ],
-  "proof": [
-    "/numerical-methods-atlas/assets/reference-solutions.json",
-    "/numerical-methods-atlas/references.json"
-  ],
-  "note": "確認した対象・出典/入力/旧配布版SHAに基づく限定したメタデータ修正。旧18カードに引用役割と実際の閲読範囲を付記し、旧97カードの引用を保持しました。全原著や原厳密解出典を通読・確定したとは扱いません。"
-}
-```
+- targets: /catalog/atlas-reference-metadata.json
+- proof: /numerical-methods-atlas/assets/reference-solutions.json
+- proof: /numerical-methods-atlas/references.json
+
+Full structured completion evidence: https://hrkoyama.github.io/numerical-methods-atlas/backlog/index.json (record ID: common-citation-roles).
+
+Completion note: Scoped metadata corrections based on checked targets, sources/inputs and earlier-release SHAs. Citation roles and the material actually inspected were added to the earlier 18 cards, while citations in the earlier 97 cards were retained. This does not claim that every original paper or original exact-solution source was read in full or definitively established.
 
 Japanese original and bilingual page: https://hrkoyama.github.io/numerical-methods-atlas/backlog/?lang=en#common-citation-roles-en
 
@@ -142,17 +132,12 @@ Completion criteria:
 
 Checked completion evidence:
 
-```json
-{
-  "targets": [
-    "/catalog/atlas-reference-metadata.json"
-  ],
-  "proof": [
-    "/catalog/atlas-reference-supplements.json"
-  ],
-  "note": "確認した対象・出典/入力/旧配布版SHAに基づく限定したメタデータ修正。今回の19ケースを加える前の119カードのうち31を精密な参照種別へ分類し、88は明示的な未分類として残しました。連続厳密解・離散厳密参照・独立数値参照・自己収束を同一視しません。"
-}
-```
+- targets: /catalog/atlas-reference-metadata.json
+- proof: /catalog/atlas-reference-supplements.json
+
+Full structured completion evidence: https://hrkoyama.github.io/numerical-methods-atlas/backlog/index.json (record ID: common-reference-kinds).
+
+Completion note: Scoped metadata corrections based on checked targets, sources/inputs and earlier-release SHAs. Of the 119 cards preceding the 19 cases added in this round, 31 were assigned precise reference types and 88 remained explicitly unclassified. Continuous exact solutions, discrete exact references, independent numerical references and self-convergence are not treated as equivalent.
 
 Japanese original and bilingual page: https://hrkoyama.github.io/numerical-methods-atlas/backlog/?lang=en#common-reference-kinds-en
 
@@ -190,17 +175,12 @@ Completion criteria:
 
 Checked completion evidence:
 
-```json
-{
-  "targets": [
-    "/catalog/atlas-legacy-reference-contracts-2026-11-25.json"
-  ],
-  "proof": [
-    "/catalog/atlas-legacy-reference-registry-2026-11-25.json"
-  ],
-  "note": "確認した対象・出典/入力/旧配布版SHAに基づく限定したメタデータ修正。旧63群138ケースのSHA付き契約台帳を作り、保存判定7819件と元のstudy-goal成否を保持しました。52群はacceptance/pre-run資料あり、11群はembedded-only。acceptance.jsonなし13群のうちlevel-set/sem-frにはpre-run資料があります。後付けの事前凍結や新しい収束検証を作りません。"
-}
-```
+- targets: /catalog/atlas-legacy-reference-contracts-2026-11-25.json
+- proof: /catalog/atlas-legacy-reference-registry-2026-11-25.json
+
+Full structured completion evidence: https://hrkoyama.github.io/numerical-methods-atlas/backlog/index.json (record ID: common-reproducible-package).
+
+Completion note: Scoped metadata corrections based on checked targets, sources/inputs and earlier-release SHAs. A SHA-bound contract registry was created for the earlier 63 groups and 138 cases, retaining 7819 saved decisions and the original study-goal outcomes. There are acceptance/pre-run materials for 52 groups and embedded-only evidence for 11. Of the 13 groups without acceptance.json, level-set/sem-fr have pre-run materials. No retrospective preregistration or new convergence verification is fabricated.
 
 Japanese original and bilingual page: https://hrkoyama.github.io/numerical-methods-atlas/backlog/?lang=en#common-reproducible-package-en
 
@@ -238,18 +218,13 @@ Completion criteria:
 
 Checked completion evidence:
 
-```json
-{
-  "targets": [
-    "/numerical-methods-atlas/references.json"
-  ],
-  "proof": [
-    "/catalog/atlas-execution-examples.json",
-    "/numerical-methods-atlas/validation/releases.json"
-  ],
-  "note": "確認した対象・出典/入力/旧配布版SHAに基づく限定したメタデータ修正。Greengard–Rokhlin(1987)の現行noteだけを限定した2D log M2L/FMMと3D inverse-r実装の現状に合わせ、原著・旧配布版・その他書誌を保持しました。"
-}
-```
+- targets: /numerical-methods-atlas/references.json
+- proof: /catalog/atlas-execution-examples.json
+- proof: /numerical-methods-atlas/validation/releases.json
+
+Full structured completion evidence: https://hrkoyama.github.io/numerical-methods-atlas/backlog/index.json (record ID: common-stale-reference-note).
+
+Completion note: Scoped metadata corrections based on checked targets, sources/inputs and earlier-release SHAs. Only the current note for Greengard–Rokhlin (1987) was aligned with the scoped 2D log M2L/FMM and 3D inverse-r implementations. The original paper, earlier releases and other bibliographic records were retained.
 
 Japanese original and bilingual page: https://hrkoyama.github.io/numerical-methods-atlas/backlog/?lang=en#common-stale-reference-note-en
 
@@ -301,42 +276,32 @@ Completion criteria:
 
 Checked completion evidence:
 
-```json
-{
-  "verification": "/code/validated-examples/2026-11-23-r5/noh/verification.json",
-  "inputs": [
-    "/code/validated-examples/2026-11-23-r5/noh/inputs.json",
-    "/code/validated-examples/2026-11-23-r5/noh/acceptance.json",
-    "/code/validated-examples/2026-11-23-r5/noh/spherical-acceptance.json",
-    "/code/validated-examples/2026-11-23-r5/noh/pre-run-contract-spherical.json",
-    "/code/validated-examples/2026-11-23-r5/noh/pre-run-contract-spherical-revision03.json",
-    "/code/validated-examples/2026-11-23-r2/noh-cartesian/inputs.json",
-    "/code/validated-examples/2026-11-23-r2/noh-cartesian/acceptance.json",
-    "/code/validated-examples/2026-11-23-r2/noh-cartesian/pre-run-contract.json"
-  ],
-  "plots": [
-    "/code/validated-examples/2026-11-23-r5/noh/results/noh-shock-preview.png",
-    "/code/validated-examples/2026-11-23-r5/noh/results/noh-shock.png",
-    "/code/validated-examples/2026-11-23-r5/noh/results/noh-shock-errors.png",
-    "/code/validated-examples/2026-11-23-r5/noh/results/noh-spherical-budget.png",
-    "/code/validated-examples/2026-11-23-r2/noh-cartesian/results/noh-cartesian-2d-preview.png",
-    "/code/validated-examples/2026-11-23-r2/noh-cartesian/results/noh-cartesian-2d.png"
-  ],
-  "gallery": "/numerical-methods-atlas/gallery/?lang=ja#noh-ja",
-  "execution": "/numerical-methods-atlas/validation/noh-cartesian-2d/?lang=ja",
-  "code": [
-    "/code/validated-examples/2026-11-23-r5/noh/noh_solver.py",
-    "/code/validated-examples/2026-11-23-r5/noh/noh_reference.py",
-    "/code/validated-examples/2026-11-23-r2/noh-cartesian/cartesian_solver.py",
-    "/code/validated-examples/2026-11-23-r2/noh-cartesian/cartesian_reference.py"
-  ],
-  "references": [
-    "/numerical-methods-atlas/solutions/?lang=ja#solution-noh-ja",
-    "/code/validated-examples/2026-11-23-r5/noh/exactpack-reference.json",
-    "/code/validated-examples/2026-11-23-r5/noh/exactpack-reference-receipt.json"
-  ]
-}
-```
+- verification: /code/validated-examples/2026-11-23-r5/noh/verification.json
+- inputs: /code/validated-examples/2026-11-23-r5/noh/inputs.json
+- inputs: /code/validated-examples/2026-11-23-r5/noh/acceptance.json
+- inputs: /code/validated-examples/2026-11-23-r5/noh/spherical-acceptance.json
+- inputs: /code/validated-examples/2026-11-23-r5/noh/pre-run-contract-spherical.json
+- inputs: /code/validated-examples/2026-11-23-r5/noh/pre-run-contract-spherical-revision03.json
+- inputs: /code/validated-examples/2026-11-23-r2/noh-cartesian/inputs.json
+- inputs: /code/validated-examples/2026-11-23-r2/noh-cartesian/acceptance.json
+- inputs: /code/validated-examples/2026-11-23-r2/noh-cartesian/pre-run-contract.json
+- plots: /code/validated-examples/2026-11-23-r5/noh/results/noh-shock-preview.png
+- plots: /code/validated-examples/2026-11-23-r5/noh/results/noh-shock.png
+- plots: /code/validated-examples/2026-11-23-r5/noh/results/noh-shock-errors.png
+- plots: /code/validated-examples/2026-11-23-r5/noh/results/noh-spherical-budget.png
+- plots: /code/validated-examples/2026-11-23-r2/noh-cartesian/results/noh-cartesian-2d-preview.png
+- plots: /code/validated-examples/2026-11-23-r2/noh-cartesian/results/noh-cartesian-2d.png
+- gallery: /numerical-methods-atlas/gallery/?lang=ja#noh-ja
+- execution: /numerical-methods-atlas/validation/noh-cartesian-2d/?lang=ja
+- code: /code/validated-examples/2026-11-23-r5/noh/noh_solver.py
+- code: /code/validated-examples/2026-11-23-r5/noh/noh_reference.py
+- code: /code/validated-examples/2026-11-23-r2/noh-cartesian/cartesian_solver.py
+- code: /code/validated-examples/2026-11-23-r2/noh-cartesian/cartesian_reference.py
+- references: /numerical-methods-atlas/solutions/?lang=ja#solution-noh-ja
+- references: /code/validated-examples/2026-11-23-r5/noh/exactpack-reference.json
+- references: /code/validated-examples/2026-11-23-r5/noh/exactpack-reference-receipt.json
+
+Full structured completion evidence: https://hrkoyama.github.io/numerical-methods-atlas/backlog/index.json (record ID: compressible-fluid-1).
 
 Japanese original and bilingual page: https://hrkoyama.github.io/numerical-methods-atlas/backlog/?lang=en#compressible-fluid-1-en
 
@@ -381,36 +346,26 @@ Completion criteria:
 
 Checked completion evidence:
 
-```json
-{
-  "verification": "/code/validated-examples/2026-11-23-r2/sedov/verification.json",
-  "inputs": [
-    "/code/validated-examples/2026-11-23-r2/sedov/inputs.json",
-    "/code/validated-examples/2026-11-23-r2/sedov/acceptance.json",
-    "/code/validated-examples/2026-11-23-r2/sedov/pre-run-contract.json",
-    "/code/validated-examples/2026-11-23-r2/sedov/reference-contract.json",
-    "/code/validated-examples/2026-11-23-r2/sedov/contract-r1.json"
-  ],
-  "plots": [
-    "/code/validated-examples/2026-11-23-r2/sedov/results/sedov-blast-preview.png",
-    "/code/validated-examples/2026-11-23-r2/sedov/results/sedov-blast.png"
-  ],
-  "gallery": "/numerical-methods-atlas/gallery/?lang=ja#sedov-ja",
-  "execution": "/numerical-methods-atlas/validation/sedov-blast/?lang=ja",
-  "code": [
-    "/code/validated-examples/2026-11-23-r2/sedov/run.py",
-    "/code/validated-examples/2026-11-23-r2/sedov/sedov_solver.py",
-    "/code/validated-examples/2026-11-23-r2/sedov/reference_sedov.py"
-  ],
-  "references": [
-    "/numerical-methods-atlas/solutions/?lang=ja#solution-sedov-ja",
-    "/code/validated-examples/2026-11-23-r2/sedov/exactpack-receipt.json",
-    "/code/validated-examples/2026-11-23-r2/sedov/exactpack-snapshot.json",
-    "https://github.com/hrkoyama/hrkoyama.github.io/actions/runs/45109504662",
-    "https://github.com/hrkoyama/hrkoyama.github.io/actions/runs/45111190625"
-  ]
-}
-```
+- verification: /code/validated-examples/2026-11-23-r2/sedov/verification.json
+- inputs: /code/validated-examples/2026-11-23-r2/sedov/inputs.json
+- inputs: /code/validated-examples/2026-11-23-r2/sedov/acceptance.json
+- inputs: /code/validated-examples/2026-11-23-r2/sedov/pre-run-contract.json
+- inputs: /code/validated-examples/2026-11-23-r2/sedov/reference-contract.json
+- inputs: /code/validated-examples/2026-11-23-r2/sedov/contract-r1.json
+- plots: /code/validated-examples/2026-11-23-r2/sedov/results/sedov-blast-preview.png
+- plots: /code/validated-examples/2026-11-23-r2/sedov/results/sedov-blast.png
+- gallery: /numerical-methods-atlas/gallery/?lang=ja#sedov-ja
+- execution: /numerical-methods-atlas/validation/sedov-blast/?lang=ja
+- code: /code/validated-examples/2026-11-23-r2/sedov/run.py
+- code: /code/validated-examples/2026-11-23-r2/sedov/sedov_solver.py
+- code: /code/validated-examples/2026-11-23-r2/sedov/reference_sedov.py
+- references: /numerical-methods-atlas/solutions/?lang=ja#solution-sedov-ja
+- references: /code/validated-examples/2026-11-23-r2/sedov/exactpack-receipt.json
+- references: /code/validated-examples/2026-11-23-r2/sedov/exactpack-snapshot.json
+- references: https://github.com/hrkoyama/hrkoyama.github.io/actions/runs/45109504662
+- references: https://github.com/hrkoyama/hrkoyama.github.io/actions/runs/45111190625
+
+Full structured completion evidence: https://hrkoyama.github.io/numerical-methods-atlas/backlog/index.json (record ID: compressible-fluid-2).
 
 Japanese original and bilingual page: https://hrkoyama.github.io/numerical-methods-atlas/backlog/?lang=en#compressible-fluid-2-en
 
@@ -457,52 +412,42 @@ Completion criteria:
 
 Checked completion evidence:
 
-```json
-{
-  "verification": "/code/validated-examples/2026-11-23/forward-step/verification.json",
-  "inputs": [
-    "/code/validated-examples/2026-11-23/double-mach/inputs.json",
-    "/code/validated-examples/2026-11-23/double-mach/acceptance.json",
-    "/code/validated-examples/2026-11-23/double-mach/pre-run-contract.json",
-    "/code/validated-examples/2026-11-23/double-mach/references/independent-reuse.json",
-    "/code/validated-examples/2026-11-23/forward-step/inputs.json",
-    "/code/validated-examples/2026-11-23/forward-step/acceptance.json",
-    "/code/validated-examples/2026-11-23/forward-step/pre-run-contract.json",
-    "/code/validated-examples/2026-11-23/forward-step/references/independent-execution.json",
-    "/code/validated-examples/2026-11-23/forward-step/contract-before-reference-performance.json",
-    "/code/validated-examples/2026-11-23/forward-step/reference-data-qualification.json"
-  ],
-  "plots": [
-    "/code/validated-examples/2026-11-23/double-mach/results/double-mach-reflection-preview.png",
-    "/code/validated-examples/2026-11-23/double-mach/results/double-mach-reflection.png",
-    "/code/validated-examples/2026-11-23/forward-step/results/forward-step-m3-preview.png",
-    "/code/validated-examples/2026-11-23/forward-step/results/forward-step-m3.png"
-  ],
-  "gallery": "/numerical-methods-atlas/gallery/?lang=ja#forward-step-ja",
-  "execution": "/numerical-methods-atlas/validation/forward-step-m3/?lang=ja",
-  "code": [
-    "/code/validated-examples/2026-11-23/double-mach/run.py",
-    "/code/validated-examples/2026-11-23/double-mach/dm_solver.py",
-    "/code/validated-examples/2026-11-23/forward-step/run.py",
-    "/code/validated-examples/2026-11-23/forward-step/fs_solver.py"
-  ],
-  "references": [
-    "/numerical-methods-atlas/solutions/?lang=ja#solution-double-mach-ja",
-    "/code/validated-examples/2026-11-23/double-mach/references/independent-reuse.json",
-    "/code/validated-examples/2026-11-23/double-mach/references/quality.json",
-    "https://doi.org/10.1016/0021-9991(84)90142-6",
-    "/code/validated-examples/2026-11-23/double-mach/verification.json",
-    "/numerical-methods-atlas/validation/double-mach-reflection/?lang=ja",
-    "/numerical-methods-atlas/solutions/?lang=ja#solution-forward-step-ja",
-    "/code/validated-examples/2026-11-23/forward-step/references/independent-execution.json",
-    "/code/validated-examples/2026-11-23/forward-step/references/quality.json",
-    "/code/validated-examples/2026-11-23/forward-step/references/reference.cpp",
-    "https://ntrs.nasa.gov/api/citations/19910015505/downloads/19910015505.pdf",
-    "/code/validated-examples/2026-11-23/forward-step/references/attempts/01/independent-execution.json",
-    "/code/validated-examples/2026-11-23/forward-step/references/performance-revision-comparison.json"
-  ]
-}
-```
+- verification: /code/validated-examples/2026-11-23/forward-step/verification.json
+- inputs: /code/validated-examples/2026-11-23/double-mach/inputs.json
+- inputs: /code/validated-examples/2026-11-23/double-mach/acceptance.json
+- inputs: /code/validated-examples/2026-11-23/double-mach/pre-run-contract.json
+- inputs: /code/validated-examples/2026-11-23/double-mach/references/independent-reuse.json
+- inputs: /code/validated-examples/2026-11-23/forward-step/inputs.json
+- inputs: /code/validated-examples/2026-11-23/forward-step/acceptance.json
+- inputs: /code/validated-examples/2026-11-23/forward-step/pre-run-contract.json
+- inputs: /code/validated-examples/2026-11-23/forward-step/references/independent-execution.json
+- inputs: /code/validated-examples/2026-11-23/forward-step/contract-before-reference-performance.json
+- inputs: /code/validated-examples/2026-11-23/forward-step/reference-data-qualification.json
+- plots: /code/validated-examples/2026-11-23/double-mach/results/double-mach-reflection-preview.png
+- plots: /code/validated-examples/2026-11-23/double-mach/results/double-mach-reflection.png
+- plots: /code/validated-examples/2026-11-23/forward-step/results/forward-step-m3-preview.png
+- plots: /code/validated-examples/2026-11-23/forward-step/results/forward-step-m3.png
+- gallery: /numerical-methods-atlas/gallery/?lang=ja#forward-step-ja
+- execution: /numerical-methods-atlas/validation/forward-step-m3/?lang=ja
+- code: /code/validated-examples/2026-11-23/double-mach/run.py
+- code: /code/validated-examples/2026-11-23/double-mach/dm_solver.py
+- code: /code/validated-examples/2026-11-23/forward-step/run.py
+- code: /code/validated-examples/2026-11-23/forward-step/fs_solver.py
+- references: /numerical-methods-atlas/solutions/?lang=ja#solution-double-mach-ja
+- references: /code/validated-examples/2026-11-23/double-mach/references/independent-reuse.json
+- references: /code/validated-examples/2026-11-23/double-mach/references/quality.json
+- references: https://doi.org/10.1016/0021-9991(84)90142-6
+- references: /code/validated-examples/2026-11-23/double-mach/verification.json
+- references: /numerical-methods-atlas/validation/double-mach-reflection/?lang=ja
+- references: /numerical-methods-atlas/solutions/?lang=ja#solution-forward-step-ja
+- references: /code/validated-examples/2026-11-23/forward-step/references/independent-execution.json
+- references: /code/validated-examples/2026-11-23/forward-step/references/quality.json
+- references: /code/validated-examples/2026-11-23/forward-step/references/reference.cpp
+- references: https://ntrs.nasa.gov/api/citations/19910015505/downloads/19910015505.pdf
+- references: /code/validated-examples/2026-11-23/forward-step/references/attempts/01/independent-execution.json
+- references: /code/validated-examples/2026-11-23/forward-step/references/performance-revision-comparison.json
+
+Full structured completion evidence: https://hrkoyama.github.io/numerical-methods-atlas/backlog/index.json (record ID: compressible-fluid-3).
 
 Japanese original and bilingual page: https://hrkoyama.github.io/numerical-methods-atlas/backlog/?lang=en#compressible-fluid-3-en
 
@@ -555,38 +500,28 @@ Completion criteria:
 
 Checked completion evidence:
 
-```json
-{
-  "verification": "/code/validated-examples/2026-11-23/low-mach/verification.json",
-  "inputs": [
-    "/code/validated-examples/2026-11-23/low-mach/inputs.json",
-    "/code/validated-examples/2026-11-23/low-mach/acceptance.json",
-    "/code/validated-examples/2026-11-23/low-mach/pre-run-contract.json",
-    "/code/validated-examples/2026-11-23/low-mach/references/definition.json",
-    "/code/validated-examples/2026-11-23/low-mach/contract-first-order.json",
-    "/code/validated-examples/2026-11-23/low-mach/attempts/01/acceptance.json"
-  ],
-  "plots": [
-    "/code/validated-examples/2026-11-23/low-mach/results/low-mach-vortex-preview.png",
-    "/code/validated-examples/2026-11-23/low-mach/results/low-mach-vortex.png"
-  ],
-  "gallery": "/numerical-methods-atlas/gallery/?lang=ja#isentropic-vortex-ja",
-  "execution": "/numerical-methods-atlas/validation/low-mach-vortex/?lang=ja",
-  "code": [
-    "/code/validated-examples/2026-11-23/low-mach/run.py",
-    "/code/validated-examples/2026-11-23/low-mach/lm_solver.py",
-    "/code/validated-examples/2026-11-23/low-mach/linear_stability.py",
-    "/code/validated-examples/2026-11-23/low-mach/references/analytic_vortex.py"
-  ],
-  "references": [
-    "/numerical-methods-atlas/solutions/?lang=ja#solution-isentropic-vortex-ja",
-    "/code/validated-examples/2026-11-23/low-mach/references/citations.json",
-    "/code/validated-examples/2026-11-23/low-mach/references/README.md",
-    "/code/validated-examples/2026-11-23/low-mach/attempts/01/results/result.json",
-    "/code/validated-examples/2026-11-23/low-mach/results/low-mach-vortex-first-order.png"
-  ]
-}
-```
+- verification: /code/validated-examples/2026-11-23/low-mach/verification.json
+- inputs: /code/validated-examples/2026-11-23/low-mach/inputs.json
+- inputs: /code/validated-examples/2026-11-23/low-mach/acceptance.json
+- inputs: /code/validated-examples/2026-11-23/low-mach/pre-run-contract.json
+- inputs: /code/validated-examples/2026-11-23/low-mach/references/definition.json
+- inputs: /code/validated-examples/2026-11-23/low-mach/contract-first-order.json
+- inputs: /code/validated-examples/2026-11-23/low-mach/attempts/01/acceptance.json
+- plots: /code/validated-examples/2026-11-23/low-mach/results/low-mach-vortex-preview.png
+- plots: /code/validated-examples/2026-11-23/low-mach/results/low-mach-vortex.png
+- gallery: /numerical-methods-atlas/gallery/?lang=ja#isentropic-vortex-ja
+- execution: /numerical-methods-atlas/validation/low-mach-vortex/?lang=ja
+- code: /code/validated-examples/2026-11-23/low-mach/run.py
+- code: /code/validated-examples/2026-11-23/low-mach/lm_solver.py
+- code: /code/validated-examples/2026-11-23/low-mach/linear_stability.py
+- code: /code/validated-examples/2026-11-23/low-mach/references/analytic_vortex.py
+- references: /numerical-methods-atlas/solutions/?lang=ja#solution-isentropic-vortex-ja
+- references: /code/validated-examples/2026-11-23/low-mach/references/citations.json
+- references: /code/validated-examples/2026-11-23/low-mach/references/README.md
+- references: /code/validated-examples/2026-11-23/low-mach/attempts/01/results/result.json
+- references: /code/validated-examples/2026-11-23/low-mach/results/low-mach-vortex-first-order.png
+
+Full structured completion evidence: https://hrkoyama.github.io/numerical-methods-atlas/backlog/index.json (record ID: compressible-fluid-4).
 
 Japanese original and bilingual page: https://hrkoyama.github.io/numerical-methods-atlas/backlog/?lang=en#compressible-fluid-4-en
 
@@ -642,46 +577,36 @@ Completion criteria:
 
 Checked completion evidence:
 
-```json
-{
-  "verification": "/code/validated-examples/2026-11-23-r3/guderley/verification.json",
-  "inputs": [
-    "/code/validated-examples/2026-11-23-r3/guderley/inputs.json",
-    "/code/validated-examples/2026-11-23-r3/guderley/acceptance.json",
-    "/code/validated-examples/2026-11-23-r3/guderley/pre-run-contract.json",
-    "/code/validated-examples/2026-11-23-r3/guderley/references/definition.json",
-    "/code/validated-examples/2026-11-23-r3/guderley/references/pre-reference-contract.json",
-    "/code/validated-examples/2026-11-23-r3/guderley/references/cache-contract.json"
-  ],
-  "plots": [
-    "/code/validated-examples/2026-11-23-r3/guderley/results/guderley-implosion-preview.png",
-    "/code/validated-examples/2026-11-23-r3/guderley/results/guderley-implosion.png"
-  ],
-  "gallery": "/numerical-methods-atlas/gallery/?lang=ja#guderley-ja",
-  "execution": "/numerical-methods-atlas/validation/guderley-implosion/?lang=ja",
-  "code": [
-    "/code/validated-examples/2026-11-23-r3/guderley/run.py",
-    "/code/validated-examples/2026-11-23-r3/guderley/guderley_solver.py",
-    "/code/validated-examples/2026-11-23-r3/guderley/references/precollapse.py"
-  ],
-  "references": [
-    "/numerical-methods-atlas/solutions/?lang=ja#solution-guderley-ja",
-    "/code/validated-examples/2026-11-23-r3/guderley/references/citations.json",
-    "/code/validated-examples/2026-11-23-r3/guderley/references/README.md",
-    "/code/validated-examples/2026-11-23-r3/guderley/references/qualification.json",
-    "/code/validated-examples/2026-11-23-r3/guderley/references/exactpack-source.json",
-    "/code/validated-examples/2026-11-23-r3/guderley/references/eigenvalue-cache.json",
-    "/code/validated-examples/2026-11-23-r3/guderley/references/cache-contract.json",
-    "/code/validated-examples/2026-11-23-r3/guderley/references/cache-qualification.json",
-    "/code/validated-examples/2026-11-23-r3/guderley/references/attempts/01-eigenvalue-recompute/qualification.json",
-    "/code/validated-examples/2026-11-23-r3/guderley/attempts/02/failed-linux-report.json",
-    "/code/validated-examples/2026-11-23-r3/guderley/attempts/02/failed-linux-workflow-context.json",
-    "/code/validated-examples/2026-11-23-r3/guderley/attempts/02/published-release.json",
-    "/code/validated-examples/2026-11-23-r3/guderley/attempts/02/pre-run-contract.json",
-    "/code/validated-examples/2026-11-23-r3/guderley/attempts/02/cases.json"
-  ]
-}
-```
+- verification: /code/validated-examples/2026-11-23-r3/guderley/verification.json
+- inputs: /code/validated-examples/2026-11-23-r3/guderley/inputs.json
+- inputs: /code/validated-examples/2026-11-23-r3/guderley/acceptance.json
+- inputs: /code/validated-examples/2026-11-23-r3/guderley/pre-run-contract.json
+- inputs: /code/validated-examples/2026-11-23-r3/guderley/references/definition.json
+- inputs: /code/validated-examples/2026-11-23-r3/guderley/references/pre-reference-contract.json
+- inputs: /code/validated-examples/2026-11-23-r3/guderley/references/cache-contract.json
+- plots: /code/validated-examples/2026-11-23-r3/guderley/results/guderley-implosion-preview.png
+- plots: /code/validated-examples/2026-11-23-r3/guderley/results/guderley-implosion.png
+- gallery: /numerical-methods-atlas/gallery/?lang=ja#guderley-ja
+- execution: /numerical-methods-atlas/validation/guderley-implosion/?lang=ja
+- code: /code/validated-examples/2026-11-23-r3/guderley/run.py
+- code: /code/validated-examples/2026-11-23-r3/guderley/guderley_solver.py
+- code: /code/validated-examples/2026-11-23-r3/guderley/references/precollapse.py
+- references: /numerical-methods-atlas/solutions/?lang=ja#solution-guderley-ja
+- references: /code/validated-examples/2026-11-23-r3/guderley/references/citations.json
+- references: /code/validated-examples/2026-11-23-r3/guderley/references/README.md
+- references: /code/validated-examples/2026-11-23-r3/guderley/references/qualification.json
+- references: /code/validated-examples/2026-11-23-r3/guderley/references/exactpack-source.json
+- references: /code/validated-examples/2026-11-23-r3/guderley/references/eigenvalue-cache.json
+- references: /code/validated-examples/2026-11-23-r3/guderley/references/cache-contract.json
+- references: /code/validated-examples/2026-11-23-r3/guderley/references/cache-qualification.json
+- references: /code/validated-examples/2026-11-23-r3/guderley/references/attempts/01-eigenvalue-recompute/qualification.json
+- references: /code/validated-examples/2026-11-23-r3/guderley/attempts/02/failed-linux-report.json
+- references: /code/validated-examples/2026-11-23-r3/guderley/attempts/02/failed-linux-workflow-context.json
+- references: /code/validated-examples/2026-11-23-r3/guderley/attempts/02/published-release.json
+- references: /code/validated-examples/2026-11-23-r3/guderley/attempts/02/pre-run-contract.json
+- references: /code/validated-examples/2026-11-23-r3/guderley/attempts/02/cases.json
+
+Full structured completion evidence: https://hrkoyama.github.io/numerical-methods-atlas/backlog/index.json (record ID: compressible-fluid-additional).
 
 Japanese original and bilingual page: https://hrkoyama.github.io/numerical-methods-atlas/backlog/?lang=en#compressible-fluid-additional-en
 
@@ -730,35 +655,25 @@ Completion criteria:
 
 Checked completion evidence:
 
-```json
-{
-  "verification": "/numerical-methods-atlas/validation/verification/2026-11-23-euler-positivity-public.json",
-  "inputs": [
-    "/code/validated-examples/2026-11-23-r2/euler-positivity/inputs.json",
-    "/code/validated-examples/2026-11-23-r2/euler-positivity/acceptance.json",
-    "/code/validated-examples/2026-11-23-r2/euler-positivity/pre-run-contract.json"
-  ],
-  "plots": [
-    "/code/validated-examples/2026-11-23-r2/euler-positivity/results/euler-double-rarefaction-positivity-preview.png",
-    "/code/validated-examples/2026-11-23-r2/euler-positivity/results/euler-double-rarefaction-positivity.png"
-  ],
-  "gallery": "/numerical-methods-atlas/gallery/?lang=ja#double-rarefaction-ja",
-  "execution": "/numerical-methods-atlas/validation/euler-double-rarefaction-positivity/?lang=ja",
-  "code": [
-    "/code/validated-examples/2026-11-23-r2/euler-positivity/run.py",
-    "/code/validated-examples/2026-11-23-r2/euler-positivity/euler_positivity.py",
-    "/code/validated-examples/2026-11-23-r2/euler-positivity/references/double_rarefaction.py"
-  ],
-  "references": [
-    "/code/validated-examples/2026-11-23-r2/euler-positivity/references/citations.json",
-    "/code/validated-examples/2026-11-23-r2/euler-positivity/references/README.md",
-    "/code/validated-examples/2026-11-23-r2/euler-positivity/references/source-review.json",
-    "/code/validated-examples/2026-11-23-r2/euler-positivity/source-provenance.json",
-    "/code/validated-examples/2026-11-23-r2/euler-positivity/pre-run-review.json",
-    "/code/validated-examples/2026-11-23-r2/euler-positivity/verification.json"
-  ]
-}
-```
+- verification: /numerical-methods-atlas/validation/verification/2026-11-23-euler-positivity-public.json
+- inputs: /code/validated-examples/2026-11-23-r2/euler-positivity/inputs.json
+- inputs: /code/validated-examples/2026-11-23-r2/euler-positivity/acceptance.json
+- inputs: /code/validated-examples/2026-11-23-r2/euler-positivity/pre-run-contract.json
+- plots: /code/validated-examples/2026-11-23-r2/euler-positivity/results/euler-double-rarefaction-positivity-preview.png
+- plots: /code/validated-examples/2026-11-23-r2/euler-positivity/results/euler-double-rarefaction-positivity.png
+- gallery: /numerical-methods-atlas/gallery/?lang=ja#double-rarefaction-ja
+- execution: /numerical-methods-atlas/validation/euler-double-rarefaction-positivity/?lang=ja
+- code: /code/validated-examples/2026-11-23-r2/euler-positivity/run.py
+- code: /code/validated-examples/2026-11-23-r2/euler-positivity/euler_positivity.py
+- code: /code/validated-examples/2026-11-23-r2/euler-positivity/references/double_rarefaction.py
+- references: /code/validated-examples/2026-11-23-r2/euler-positivity/references/citations.json
+- references: /code/validated-examples/2026-11-23-r2/euler-positivity/references/README.md
+- references: /code/validated-examples/2026-11-23-r2/euler-positivity/references/source-review.json
+- references: /code/validated-examples/2026-11-23-r2/euler-positivity/source-provenance.json
+- references: /code/validated-examples/2026-11-23-r2/euler-positivity/pre-run-review.json
+- references: /code/validated-examples/2026-11-23-r2/euler-positivity/verification.json
+
+Full structured completion evidence: https://hrkoyama.github.io/numerical-methods-atlas/backlog/index.json (record ID: advection-reconstruction-1).
 
 Japanese original and bilingual page: https://hrkoyama.github.io/numerical-methods-atlas/backlog/?lang=en#advection-reconstruction-1-en
 
@@ -801,38 +716,28 @@ Completion criteria:
 
 Checked completion evidence:
 
-```json
-{
-  "verification": "/numerical-methods-atlas/validation/verification/2026-11-23-zalesak-public.json",
-  "inputs": [
-    "/code/validated-examples/2026-11-23/zalesak/inputs.json",
-    "/code/validated-examples/2026-11-23/zalesak/acceptance.json",
-    "/code/validated-examples/2026-11-23/zalesak/pre-run-contract.json"
-  ],
-  "plots": [
-    "/code/validated-examples/2026-11-23/zalesak/results/zalesak-rotation-preview.png",
-    "/code/validated-examples/2026-11-23/zalesak/results/zalesak-rotation.png"
-  ],
-  "gallery": "/numerical-methods-atlas/gallery/?lang=ja#zalesak-ja",
-  "execution": "/numerical-methods-atlas/validation/zalesak-rotation/?lang=ja",
-  "code": [
-    "/code/validated-examples/2026-11-23/zalesak/run.py",
-    "/code/validated-examples/2026-11-23/zalesak/rotation.py",
-    "/code/validated-examples/2026-11-23/zalesak/references/geometry.py"
-  ],
-  "references": [
-    "/code/validated-examples/2026-11-23/zalesak/references/citations.json",
-    "/code/validated-examples/2026-11-23/zalesak/references/README.md",
-    "/code/validated-examples/2026-11-23/zalesak/references/source-review.json",
-    "/code/validated-examples/2026-11-23/zalesak/source-provenance.json",
-    "/code/validated-examples/2026-11-23/zalesak/pre-run-review.json",
-    "/code/validated-examples/2026-11-23/zalesak/attempts/01/attempt-summary.json",
-    "/code/validated-examples/2026-11-23/zalesak/attempts/01/results/result.json",
-    "/code/validated-examples/2026-11-23/zalesak/attempts/01/source/pre-run-contract.json",
-    "/code/validated-examples/2026-11-23/zalesak/verification.json"
-  ]
-}
-```
+- verification: /numerical-methods-atlas/validation/verification/2026-11-23-zalesak-public.json
+- inputs: /code/validated-examples/2026-11-23/zalesak/inputs.json
+- inputs: /code/validated-examples/2026-11-23/zalesak/acceptance.json
+- inputs: /code/validated-examples/2026-11-23/zalesak/pre-run-contract.json
+- plots: /code/validated-examples/2026-11-23/zalesak/results/zalesak-rotation-preview.png
+- plots: /code/validated-examples/2026-11-23/zalesak/results/zalesak-rotation.png
+- gallery: /numerical-methods-atlas/gallery/?lang=ja#zalesak-ja
+- execution: /numerical-methods-atlas/validation/zalesak-rotation/?lang=ja
+- code: /code/validated-examples/2026-11-23/zalesak/run.py
+- code: /code/validated-examples/2026-11-23/zalesak/rotation.py
+- code: /code/validated-examples/2026-11-23/zalesak/references/geometry.py
+- references: /code/validated-examples/2026-11-23/zalesak/references/citations.json
+- references: /code/validated-examples/2026-11-23/zalesak/references/README.md
+- references: /code/validated-examples/2026-11-23/zalesak/references/source-review.json
+- references: /code/validated-examples/2026-11-23/zalesak/source-provenance.json
+- references: /code/validated-examples/2026-11-23/zalesak/pre-run-review.json
+- references: /code/validated-examples/2026-11-23/zalesak/attempts/01/attempt-summary.json
+- references: /code/validated-examples/2026-11-23/zalesak/attempts/01/results/result.json
+- references: /code/validated-examples/2026-11-23/zalesak/attempts/01/source/pre-run-contract.json
+- references: /code/validated-examples/2026-11-23/zalesak/verification.json
+
+Full structured completion evidence: https://hrkoyama.github.io/numerical-methods-atlas/backlog/index.json (record ID: advection-reconstruction-2).
 
 Japanese original and bilingual page: https://hrkoyama.github.io/numerical-methods-atlas/backlog/?lang=en#advection-reconstruction-2-en
 
@@ -877,31 +782,21 @@ Completion criteria:
 
 Checked completion evidence:
 
-```json
-{
-  "verification": "/numerical-methods-atlas/validation/verification/2026-11-23-batch13-17-public.json",
-  "inputs": [
-    "/code/validated-examples/2026-11-23/weno-critical/inputs.json",
-    "/code/validated-examples/2026-11-23/weno-critical/acceptance.json",
-    "/code/validated-examples/2026-11-23/weno-critical/pre-run-contract.json"
-  ],
-  "plots": [
-    "/code/validated-examples/2026-11-23/weno-critical/results/weno-critical-epsilon.png",
-    "/code/validated-examples/2026-11-23/weno-critical/results/weno-critical-epsilon-preview.png"
-  ],
-  "code": [
-    "/code/validated-examples/2026-11-23/weno-critical/run.py"
-  ],
-  "references": [
-    "/code/validated-examples/2026-11-23/weno-critical/references/citations.json",
-    "/code/validated-examples/2026-11-23/weno-critical/references/source-review.json",
-    "/code/validated-examples/2026-11-23/weno-critical/README.md",
-    "/code/validated-examples/2026-11-23/weno-critical/verification.json"
-  ],
-  "gallery": "/numerical-methods-atlas/gallery/?lang=ja#advection-sine-ja",
-  "execution": "/numerical-methods-atlas/validation/weno-critical-epsilon/?lang=ja"
-}
-```
+- verification: /numerical-methods-atlas/validation/verification/2026-11-23-batch13-17-public.json
+- inputs: /code/validated-examples/2026-11-23/weno-critical/inputs.json
+- inputs: /code/validated-examples/2026-11-23/weno-critical/acceptance.json
+- inputs: /code/validated-examples/2026-11-23/weno-critical/pre-run-contract.json
+- plots: /code/validated-examples/2026-11-23/weno-critical/results/weno-critical-epsilon.png
+- plots: /code/validated-examples/2026-11-23/weno-critical/results/weno-critical-epsilon-preview.png
+- code: /code/validated-examples/2026-11-23/weno-critical/run.py
+- references: /code/validated-examples/2026-11-23/weno-critical/references/citations.json
+- references: /code/validated-examples/2026-11-23/weno-critical/references/source-review.json
+- references: /code/validated-examples/2026-11-23/weno-critical/README.md
+- references: /code/validated-examples/2026-11-23/weno-critical/verification.json
+- gallery: /numerical-methods-atlas/gallery/?lang=ja#advection-sine-ja
+- execution: /numerical-methods-atlas/validation/weno-critical-epsilon/?lang=ja
+
+Full structured completion evidence: https://hrkoyama.github.io/numerical-methods-atlas/backlog/index.json (record ID: advection-reconstruction-3).
 
 Japanese original and bilingual page: https://hrkoyama.github.io/numerical-methods-atlas/backlog/?lang=en#advection-reconstruction-3-en
 
@@ -948,32 +843,22 @@ Completion criteria:
 
 Checked completion evidence:
 
-```json
-{
-  "verification": "/numerical-methods-atlas/validation/verification/2026-11-23-batch13-17-public.json",
-  "inputs": [
-    "/code/validated-examples/2026-11-23/shallow-water/inputs.json",
-    "/code/validated-examples/2026-11-23/shallow-water/acceptance.json",
-    "/code/validated-examples/2026-11-23/shallow-water/pre-run-contract.json"
-  ],
-  "plots": [
-    "/code/validated-examples/2026-11-23/shallow-water/results/swashes-topography.png",
-    "/code/validated-examples/2026-11-23/shallow-water/results/swashes-topography-preview.png"
-  ],
-  "code": [
-    "/code/validated-examples/2026-11-23/shallow-water/run.py"
-  ],
-  "references": [
-    "/code/validated-examples/2026-11-23/shallow-water/references/citations.json",
-    "/code/validated-examples/2026-11-23/shallow-water/references/source-review.json",
-    "/code/validated-examples/2026-11-23/shallow-water/README.md",
-    "/code/validated-examples/2026-11-23/shallow-water/protocol-history.json",
-    "/code/validated-examples/2026-11-23/shallow-water/verification.json"
-  ],
-  "gallery": "/numerical-methods-atlas/gallery/?lang=ja#swashes-topography-ja",
-  "execution": "/numerical-methods-atlas/validation/swashes-topography/?lang=ja"
-}
-```
+- verification: /numerical-methods-atlas/validation/verification/2026-11-23-batch13-17-public.json
+- inputs: /code/validated-examples/2026-11-23/shallow-water/inputs.json
+- inputs: /code/validated-examples/2026-11-23/shallow-water/acceptance.json
+- inputs: /code/validated-examples/2026-11-23/shallow-water/pre-run-contract.json
+- plots: /code/validated-examples/2026-11-23/shallow-water/results/swashes-topography.png
+- plots: /code/validated-examples/2026-11-23/shallow-water/results/swashes-topography-preview.png
+- code: /code/validated-examples/2026-11-23/shallow-water/run.py
+- references: /code/validated-examples/2026-11-23/shallow-water/references/citations.json
+- references: /code/validated-examples/2026-11-23/shallow-water/references/source-review.json
+- references: /code/validated-examples/2026-11-23/shallow-water/README.md
+- references: /code/validated-examples/2026-11-23/shallow-water/protocol-history.json
+- references: /code/validated-examples/2026-11-23/shallow-water/verification.json
+- gallery: /numerical-methods-atlas/gallery/?lang=ja#swashes-topography-ja
+- execution: /numerical-methods-atlas/validation/swashes-topography/?lang=ja
+
+Full structured completion evidence: https://hrkoyama.github.io/numerical-methods-atlas/backlog/index.json (record ID: shallow-water-1).
 
 Japanese original and bilingual page: https://hrkoyama.github.io/numerical-methods-atlas/backlog/?lang=en#shallow-water-1-en
 
@@ -1018,32 +903,22 @@ Completion criteria:
 
 Checked completion evidence:
 
-```json
-{
-  "verification": "/numerical-methods-atlas/validation/verification/2026-11-23-batch13-17-public.json",
-  "inputs": [
-    "/code/validated-examples/2026-11-23/shallow-water/inputs.json",
-    "/code/validated-examples/2026-11-23/shallow-water/acceptance.json",
-    "/code/validated-examples/2026-11-23/shallow-water/pre-run-contract.json"
-  ],
-  "plots": [
-    "/code/validated-examples/2026-11-23/shallow-water/results/dry-bed-dam-break.png",
-    "/code/validated-examples/2026-11-23/shallow-water/results/dry-bed-dam-break-preview.png"
-  ],
-  "code": [
-    "/code/validated-examples/2026-11-23/shallow-water/run.py"
-  ],
-  "references": [
-    "/code/validated-examples/2026-11-23/shallow-water/references/citations.json",
-    "/code/validated-examples/2026-11-23/shallow-water/references/source-review.json",
-    "/code/validated-examples/2026-11-23/shallow-water/README.md",
-    "/code/validated-examples/2026-11-23/shallow-water/protocol-history.json",
-    "/code/validated-examples/2026-11-23/shallow-water/verification.json"
-  ],
-  "gallery": "/numerical-methods-atlas/gallery/?lang=ja#dry-bed-dam-break-ja",
-  "execution": "/numerical-methods-atlas/validation/dry-bed-dam-break/?lang=ja"
-}
-```
+- verification: /numerical-methods-atlas/validation/verification/2026-11-23-batch13-17-public.json
+- inputs: /code/validated-examples/2026-11-23/shallow-water/inputs.json
+- inputs: /code/validated-examples/2026-11-23/shallow-water/acceptance.json
+- inputs: /code/validated-examples/2026-11-23/shallow-water/pre-run-contract.json
+- plots: /code/validated-examples/2026-11-23/shallow-water/results/dry-bed-dam-break.png
+- plots: /code/validated-examples/2026-11-23/shallow-water/results/dry-bed-dam-break-preview.png
+- code: /code/validated-examples/2026-11-23/shallow-water/run.py
+- references: /code/validated-examples/2026-11-23/shallow-water/references/citations.json
+- references: /code/validated-examples/2026-11-23/shallow-water/references/source-review.json
+- references: /code/validated-examples/2026-11-23/shallow-water/README.md
+- references: /code/validated-examples/2026-11-23/shallow-water/protocol-history.json
+- references: /code/validated-examples/2026-11-23/shallow-water/verification.json
+- gallery: /numerical-methods-atlas/gallery/?lang=ja#dry-bed-dam-break-ja
+- execution: /numerical-methods-atlas/validation/dry-bed-dam-break/?lang=ja
+
+Full structured completion evidence: https://hrkoyama.github.io/numerical-methods-atlas/backlog/index.json (record ID: shallow-water-2).
 
 Japanese original and bilingual page: https://hrkoyama.github.io/numerical-methods-atlas/backlog/?lang=en#shallow-water-2-en
 
@@ -1090,32 +965,22 @@ Completion criteria:
 
 Checked completion evidence:
 
-```json
-{
-  "verification": "/numerical-methods-atlas/validation/verification/2026-11-23-batch13-17-public.json",
-  "inputs": [
-    "/code/validated-examples/2026-11-23-r2/wall-flow/inputs.json",
-    "/code/validated-examples/2026-11-23-r2/wall-flow/acceptance.json",
-    "/code/validated-examples/2026-11-23-r2/wall-flow/pre-run-contract.json"
-  ],
-  "plots": [
-    "/code/validated-examples/2026-11-23-r2/wall-flow/results/cavity-ghia-re100.png",
-    "/code/validated-examples/2026-11-23-r2/wall-flow/results/cavity-ghia-re100-preview.png"
-  ],
-  "code": [
-    "/code/validated-examples/2026-11-23-r2/wall-flow/run.py"
-  ],
-  "references": [
-    "/code/validated-examples/2026-11-23-r2/wall-flow/references/citations.json",
-    "/code/validated-examples/2026-11-23-r2/wall-flow/references/source-review.json",
-    "/code/validated-examples/2026-11-23-r2/wall-flow/README.md",
-    "/code/validated-examples/2026-11-23-r2/wall-flow/protocol-history.json",
-    "/code/validated-examples/2026-11-23-r2/wall-flow/verification.json"
-  ],
-  "gallery": "/numerical-methods-atlas/gallery/?lang=ja#lid-driven-cavity-ja",
-  "execution": "/numerical-methods-atlas/validation/cavity-ghia-re100/?lang=ja"
-}
-```
+- verification: /numerical-methods-atlas/validation/verification/2026-11-23-batch13-17-public.json
+- inputs: /code/validated-examples/2026-11-23-r2/wall-flow/inputs.json
+- inputs: /code/validated-examples/2026-11-23-r2/wall-flow/acceptance.json
+- inputs: /code/validated-examples/2026-11-23-r2/wall-flow/pre-run-contract.json
+- plots: /code/validated-examples/2026-11-23-r2/wall-flow/results/cavity-ghia-re100.png
+- plots: /code/validated-examples/2026-11-23-r2/wall-flow/results/cavity-ghia-re100-preview.png
+- code: /code/validated-examples/2026-11-23-r2/wall-flow/run.py
+- references: /code/validated-examples/2026-11-23-r2/wall-flow/references/citations.json
+- references: /code/validated-examples/2026-11-23-r2/wall-flow/references/source-review.json
+- references: /code/validated-examples/2026-11-23-r2/wall-flow/README.md
+- references: /code/validated-examples/2026-11-23-r2/wall-flow/protocol-history.json
+- references: /code/validated-examples/2026-11-23-r2/wall-flow/verification.json
+- gallery: /numerical-methods-atlas/gallery/?lang=ja#lid-driven-cavity-ja
+- execution: /numerical-methods-atlas/validation/cavity-ghia-re100/?lang=ja
+
+Full structured completion evidence: https://hrkoyama.github.io/numerical-methods-atlas/backlog/index.json (record ID: incompressible-1).
 
 Japanese original and bilingual page: https://hrkoyama.github.io/numerical-methods-atlas/backlog/?lang=en#incompressible-1-en
 
@@ -1160,32 +1025,22 @@ Completion criteria:
 
 Checked completion evidence:
 
-```json
-{
-  "verification": "/numerical-methods-atlas/validation/verification/2026-11-23-batch13-17-public.json",
-  "inputs": [
-    "/code/validated-examples/2026-11-23-r2/wall-flow/inputs.json",
-    "/code/validated-examples/2026-11-23-r2/wall-flow/acceptance.json",
-    "/code/validated-examples/2026-11-23-r2/wall-flow/pre-run-contract.json"
-  ],
-  "plots": [
-    "/code/validated-examples/2026-11-23-r2/wall-flow/results/wall-manufactured.png",
-    "/code/validated-examples/2026-11-23-r2/wall-flow/results/wall-manufactured-preview.png"
-  ],
-  "code": [
-    "/code/validated-examples/2026-11-23-r2/wall-flow/run.py"
-  ],
-  "references": [
-    "/code/validated-examples/2026-11-23-r2/wall-flow/references/citations.json",
-    "/code/validated-examples/2026-11-23-r2/wall-flow/references/source-review.json",
-    "/code/validated-examples/2026-11-23-r2/wall-flow/README.md",
-    "/code/validated-examples/2026-11-23-r2/wall-flow/protocol-history.json",
-    "/code/validated-examples/2026-11-23-r2/wall-flow/verification.json"
-  ],
-  "gallery": "/numerical-methods-atlas/gallery/?lang=ja#wall-manufactured-ja",
-  "execution": "/numerical-methods-atlas/validation/wall-manufactured/?lang=ja"
-}
-```
+- verification: /numerical-methods-atlas/validation/verification/2026-11-23-batch13-17-public.json
+- inputs: /code/validated-examples/2026-11-23-r2/wall-flow/inputs.json
+- inputs: /code/validated-examples/2026-11-23-r2/wall-flow/acceptance.json
+- inputs: /code/validated-examples/2026-11-23-r2/wall-flow/pre-run-contract.json
+- plots: /code/validated-examples/2026-11-23-r2/wall-flow/results/wall-manufactured.png
+- plots: /code/validated-examples/2026-11-23-r2/wall-flow/results/wall-manufactured-preview.png
+- code: /code/validated-examples/2026-11-23-r2/wall-flow/run.py
+- references: /code/validated-examples/2026-11-23-r2/wall-flow/references/citations.json
+- references: /code/validated-examples/2026-11-23-r2/wall-flow/references/source-review.json
+- references: /code/validated-examples/2026-11-23-r2/wall-flow/README.md
+- references: /code/validated-examples/2026-11-23-r2/wall-flow/protocol-history.json
+- references: /code/validated-examples/2026-11-23-r2/wall-flow/verification.json
+- gallery: /numerical-methods-atlas/gallery/?lang=ja#wall-manufactured-ja
+- execution: /numerical-methods-atlas/validation/wall-manufactured/?lang=ja
+
+Full structured completion evidence: https://hrkoyama.github.io/numerical-methods-atlas/backlog/index.json (record ID: incompressible-2).
 
 Japanese original and bilingual page: https://hrkoyama.github.io/numerical-methods-atlas/backlog/?lang=en#incompressible-2-en
 
@@ -1231,30 +1086,20 @@ Completion criteria:
 
 Checked completion evidence:
 
-```json
-{
-  "verification": "/code/validated-examples/2026-11-23-r2/instability-growth/verification.json",
-  "inputs": [
-    "/code/validated-examples/2026-11-23-r2/instability-growth/inputs.json",
-    "/code/validated-examples/2026-11-23-r2/instability-growth/acceptance.json",
-    "/code/validated-examples/2026-11-23-r2/instability-growth/pre-run-contract.json"
-  ],
-  "plots": [
-    "/code/validated-examples/2026-11-23-r2/instability-growth/results/kh-initial-growth-preview.png",
-    "/code/validated-examples/2026-11-23-r2/instability-growth/results/rt-initial-growth-preview.png"
-  ],
-  "code": [
-    "/code/validated-examples/2026-11-23-r2/instability-growth/run.py"
-  ],
-  "references": [
-    "/code/validated-examples/2026-11-23-r2/instability-growth/README.md",
-    "/code/validated-examples/2026-11-23-r2/instability-growth/references/citations.json",
-    "/numerical-methods-atlas/validation/verification/2026-11-23-batch18-27-public.json"
-  ],
-  "gallery": "/numerical-methods-atlas/gallery/?lang=ja#kh-initial-growth-ja",
-  "execution": "/numerical-methods-atlas/validation/kh-initial-growth/?lang=ja"
-}
-```
+- verification: /code/validated-examples/2026-11-23-r2/instability-growth/verification.json
+- inputs: /code/validated-examples/2026-11-23-r2/instability-growth/inputs.json
+- inputs: /code/validated-examples/2026-11-23-r2/instability-growth/acceptance.json
+- inputs: /code/validated-examples/2026-11-23-r2/instability-growth/pre-run-contract.json
+- plots: /code/validated-examples/2026-11-23-r2/instability-growth/results/kh-initial-growth-preview.png
+- plots: /code/validated-examples/2026-11-23-r2/instability-growth/results/rt-initial-growth-preview.png
+- code: /code/validated-examples/2026-11-23-r2/instability-growth/run.py
+- references: /code/validated-examples/2026-11-23-r2/instability-growth/README.md
+- references: /code/validated-examples/2026-11-23-r2/instability-growth/references/citations.json
+- references: /numerical-methods-atlas/validation/verification/2026-11-23-batch18-27-public.json
+- gallery: /numerical-methods-atlas/gallery/?lang=ja#kh-initial-growth-ja
+- execution: /numerical-methods-atlas/validation/kh-initial-growth/?lang=ja
+
+Full structured completion evidence: https://hrkoyama.github.io/numerical-methods-atlas/backlog/index.json (record ID: incompressible-additional).
 
 Japanese original and bilingual page: https://hrkoyama.github.io/numerical-methods-atlas/backlog/?lang=en#incompressible-additional-en
 
@@ -1301,30 +1146,20 @@ Completion criteria:
 
 Checked completion evidence:
 
-```json
-{
-  "verification": "/code/validated-examples/2026-11-23/mhd-transport/verification.json",
-  "inputs": [
-    "/code/validated-examples/2026-11-23/mhd-transport/inputs.json",
-    "/code/validated-examples/2026-11-23/mhd-transport/acceptance.json",
-    "/code/validated-examples/2026-11-23/mhd-transport/pre-run-contract.json"
-  ],
-  "plots": [
-    "/code/validated-examples/2026-11-23/mhd-transport/results/circular-alfven-refinement-preview.png",
-    "/code/validated-examples/2026-11-23/mhd-transport/results/magnetic-loop-independent-preview.png"
-  ],
-  "code": [
-    "/code/validated-examples/2026-11-23/mhd-transport/run.py"
-  ],
-  "references": [
-    "/code/validated-examples/2026-11-23/mhd-transport/README.md",
-    "/code/validated-examples/2026-11-23/mhd-transport/references/citations.json",
-    "/numerical-methods-atlas/validation/verification/2026-11-23-batch18-27-public.json"
-  ],
-  "gallery": "/numerical-methods-atlas/gallery/?lang=ja#circular-alfven-ja",
-  "execution": "/numerical-methods-atlas/validation/circular-alfven-refinement/?lang=ja"
-}
-```
+- verification: /code/validated-examples/2026-11-23/mhd-transport/verification.json
+- inputs: /code/validated-examples/2026-11-23/mhd-transport/inputs.json
+- inputs: /code/validated-examples/2026-11-23/mhd-transport/acceptance.json
+- inputs: /code/validated-examples/2026-11-23/mhd-transport/pre-run-contract.json
+- plots: /code/validated-examples/2026-11-23/mhd-transport/results/circular-alfven-refinement-preview.png
+- plots: /code/validated-examples/2026-11-23/mhd-transport/results/magnetic-loop-independent-preview.png
+- code: /code/validated-examples/2026-11-23/mhd-transport/run.py
+- references: /code/validated-examples/2026-11-23/mhd-transport/README.md
+- references: /code/validated-examples/2026-11-23/mhd-transport/references/citations.json
+- references: /numerical-methods-atlas/validation/verification/2026-11-23-batch18-27-public.json
+- gallery: /numerical-methods-atlas/gallery/?lang=ja#circular-alfven-ja
+- execution: /numerical-methods-atlas/validation/circular-alfven-refinement/?lang=ja
+
+Full structured completion evidence: https://hrkoyama.github.io/numerical-methods-atlas/backlog/index.json (record ID: mhd-1).
 
 Japanese original and bilingual page: https://hrkoyama.github.io/numerical-methods-atlas/backlog/?lang=en#mhd-1-en
 
@@ -1369,29 +1204,19 @@ Completion criteria:
 
 Checked completion evidence:
 
-```json
-{
-  "verification": "/code/validated-examples/2026-11-23/mhd-transport/verification.json",
-  "inputs": [
-    "/code/validated-examples/2026-11-23/mhd-transport/inputs.json",
-    "/code/validated-examples/2026-11-23/mhd-transport/acceptance.json",
-    "/code/validated-examples/2026-11-23/mhd-transport/pre-run-contract.json"
-  ],
-  "plots": [
-    "/code/validated-examples/2026-11-23/mhd-transport/results/postshock-orszag-tang-preview.png"
-  ],
-  "code": [
-    "/code/validated-examples/2026-11-23/mhd-transport/run.py"
-  ],
-  "references": [
-    "/code/validated-examples/2026-11-23/mhd-transport/README.md",
-    "/code/validated-examples/2026-11-23/mhd-transport/references/citations.json",
-    "/numerical-methods-atlas/validation/verification/2026-11-23-batch18-27-public.json"
-  ],
-  "gallery": "/numerical-methods-atlas/gallery/?lang=ja#orszag-tang-ja",
-  "execution": "/numerical-methods-atlas/validation/postshock-orszag-tang/?lang=ja"
-}
-```
+- verification: /code/validated-examples/2026-11-23/mhd-transport/verification.json
+- inputs: /code/validated-examples/2026-11-23/mhd-transport/inputs.json
+- inputs: /code/validated-examples/2026-11-23/mhd-transport/acceptance.json
+- inputs: /code/validated-examples/2026-11-23/mhd-transport/pre-run-contract.json
+- plots: /code/validated-examples/2026-11-23/mhd-transport/results/postshock-orszag-tang-preview.png
+- code: /code/validated-examples/2026-11-23/mhd-transport/run.py
+- references: /code/validated-examples/2026-11-23/mhd-transport/README.md
+- references: /code/validated-examples/2026-11-23/mhd-transport/references/citations.json
+- references: /numerical-methods-atlas/validation/verification/2026-11-23-batch18-27-public.json
+- gallery: /numerical-methods-atlas/gallery/?lang=ja#orszag-tang-ja
+- execution: /numerical-methods-atlas/validation/postshock-orszag-tang/?lang=ja
+
+Full structured completion evidence: https://hrkoyama.github.io/numerical-methods-atlas/backlog/index.json (record ID: mhd-2).
 
 Japanese original and bilingual page: https://hrkoyama.github.io/numerical-methods-atlas/backlog/?lang=en#mhd-2-en
 
@@ -1440,29 +1265,19 @@ Completion criteria:
 
 Checked completion evidence:
 
-```json
-{
-  "verification": "/code/validated-examples/2026-11-23/mesh-boundary/verification.json",
-  "inputs": [
-    "/code/validated-examples/2026-11-23/mesh-boundary/inputs.json",
-    "/code/validated-examples/2026-11-23/mesh-boundary/acceptance.json",
-    "/code/validated-examples/2026-11-23/mesh-boundary/pre-run-contract.json"
-  ],
-  "plots": [
-    "/code/validated-examples/2026-11-23/mesh-boundary/results/lshape-fem-preview.png"
-  ],
-  "code": [
-    "/code/validated-examples/2026-11-23/mesh-boundary/run.py"
-  ],
-  "references": [
-    "/code/validated-examples/2026-11-23/mesh-boundary/README.md",
-    "/code/validated-examples/2026-11-23/mesh-boundary/references/citations.json",
-    "/numerical-methods-atlas/validation/verification/2026-11-23-batch18-27-public.json"
-  ],
-  "gallery": "/numerical-methods-atlas/gallery/?lang=ja#lshape-fem-ja",
-  "execution": "/numerical-methods-atlas/validation/lshape-fem/?lang=ja"
-}
-```
+- verification: /code/validated-examples/2026-11-23/mesh-boundary/verification.json
+- inputs: /code/validated-examples/2026-11-23/mesh-boundary/inputs.json
+- inputs: /code/validated-examples/2026-11-23/mesh-boundary/acceptance.json
+- inputs: /code/validated-examples/2026-11-23/mesh-boundary/pre-run-contract.json
+- plots: /code/validated-examples/2026-11-23/mesh-boundary/results/lshape-fem-preview.png
+- code: /code/validated-examples/2026-11-23/mesh-boundary/run.py
+- references: /code/validated-examples/2026-11-23/mesh-boundary/README.md
+- references: /code/validated-examples/2026-11-23/mesh-boundary/references/citations.json
+- references: /numerical-methods-atlas/validation/verification/2026-11-23-batch18-27-public.json
+- gallery: /numerical-methods-atlas/gallery/?lang=ja#lshape-fem-ja
+- execution: /numerical-methods-atlas/validation/lshape-fem/?lang=ja
+
+Full structured completion evidence: https://hrkoyama.github.io/numerical-methods-atlas/backlog/index.json (record ID: mesh-coordinate-1).
 
 Japanese original and bilingual page: https://hrkoyama.github.io/numerical-methods-atlas/backlog/?lang=en#mesh-coordinate-1-en
 
@@ -1507,29 +1322,19 @@ Completion criteria:
 
 Checked completion evidence:
 
-```json
-{
-  "verification": "/code/validated-examples/2026-11-23/mesh-boundary/verification.json",
-  "inputs": [
-    "/code/validated-examples/2026-11-23/mesh-boundary/inputs.json",
-    "/code/validated-examples/2026-11-23/mesh-boundary/acceptance.json",
-    "/code/validated-examples/2026-11-23/mesh-boundary/pre-run-contract.json"
-  ],
-  "plots": [
-    "/code/validated-examples/2026-11-23/mesh-boundary/results/annular-viscous-mms-preview.png"
-  ],
-  "code": [
-    "/code/validated-examples/2026-11-23/mesh-boundary/run.py"
-  ],
-  "references": [
-    "/code/validated-examples/2026-11-23/mesh-boundary/README.md",
-    "/code/validated-examples/2026-11-23/mesh-boundary/references/citations.json",
-    "/numerical-methods-atlas/validation/verification/2026-11-23-batch18-27-public.json"
-  ],
-  "gallery": "/numerical-methods-atlas/gallery/?lang=ja#annular-viscous-mms-ja",
-  "execution": "/numerical-methods-atlas/validation/annular-viscous-mms/?lang=ja"
-}
-```
+- verification: /code/validated-examples/2026-11-23/mesh-boundary/verification.json
+- inputs: /code/validated-examples/2026-11-23/mesh-boundary/inputs.json
+- inputs: /code/validated-examples/2026-11-23/mesh-boundary/acceptance.json
+- inputs: /code/validated-examples/2026-11-23/mesh-boundary/pre-run-contract.json
+- plots: /code/validated-examples/2026-11-23/mesh-boundary/results/annular-viscous-mms-preview.png
+- code: /code/validated-examples/2026-11-23/mesh-boundary/run.py
+- references: /code/validated-examples/2026-11-23/mesh-boundary/README.md
+- references: /code/validated-examples/2026-11-23/mesh-boundary/references/citations.json
+- references: /numerical-methods-atlas/validation/verification/2026-11-23-batch18-27-public.json
+- gallery: /numerical-methods-atlas/gallery/?lang=ja#annular-viscous-mms-ja
+- execution: /numerical-methods-atlas/validation/annular-viscous-mms/?lang=ja
+
+Full structured completion evidence: https://hrkoyama.github.io/numerical-methods-atlas/backlog/index.json (record ID: mesh-coordinate-2).
 
 Japanese original and bilingual page: https://hrkoyama.github.io/numerical-methods-atlas/backlog/?lang=en#mesh-coordinate-2-en
 
@@ -1576,43 +1381,21 @@ Completion criteria:
 
 Checked completion evidence:
 
-```json
-{
-  "verification": "/code/validated-examples/2026-11-25/continuum-particle-controls/verification.json",
-  "inputs": [
-    "/code/validated-examples/2026-11-25/continuum-particle-controls/inputs.json",
-    "/code/validated-examples/2026-11-25/continuum-particle-controls/acceptance.json",
-    "/code/validated-examples/2026-11-25/continuum-particle-controls/freeze.json"
-  ],
-  "plots": [
-    "/code/validated-examples/2026-11-25/continuum-particle-controls/results/saltzman-ale-piston-preview.png",
-    "/code/validated-examples/2026-11-25/continuum-particle-controls/results/saltzman-ale-piston.png"
-  ],
-  "code": [
-    "/code/validated-examples/2026-11-25/continuum-particle-controls/run.py",
-    "/code/validated-examples/2026-11-25/continuum-particle-controls/ale_piston.py",
-    "/code/validated-examples/2026-11-25/continuum-particle-controls/failure_support.py"
-  ],
-  "references": [
-    "/code/validated-examples/2026-11-25/continuum-particle-controls/source-reading.json",
-    "/numerical-methods-atlas/solutions/?lang=ja#solution-saltzman-ale-piston-ja"
-  ],
-  "gallery": "/numerical-methods-atlas/gallery/?lang=ja#saltzman-ale-piston-ja",
-  "execution": "/numerical-methods-atlas/validation/saltzman-ale-piston/?lang=ja",
-  "case_ids": [
-    "saltzman-ale-piston"
-  ],
-  "primary_diagnostics": [
-    {
-      "path": "/code/validated-examples/2026-11-25/continuum-particle-controls/results/result.json",
-      "case_id": "saltzman-ale-piston",
-      "json_pointer": "/cases/0",
-      "source_sha256": "cab002c93e01d997562f3c145e1aaddd6a2a8ce59a087d44e8bddc4679081bbf",
-      "input_sha256": "5f49881f37b07c47f674979a4886e6da0421be06ddb6bb213ab7dfea6bf6e0f5"
-    }
-  ]
-}
-```
+- verification: /code/validated-examples/2026-11-25/continuum-particle-controls/verification.json
+- inputs: /code/validated-examples/2026-11-25/continuum-particle-controls/inputs.json
+- inputs: /code/validated-examples/2026-11-25/continuum-particle-controls/acceptance.json
+- inputs: /code/validated-examples/2026-11-25/continuum-particle-controls/freeze.json
+- plots: /code/validated-examples/2026-11-25/continuum-particle-controls/results/saltzman-ale-piston-preview.png
+- plots: /code/validated-examples/2026-11-25/continuum-particle-controls/results/saltzman-ale-piston.png
+- code: /code/validated-examples/2026-11-25/continuum-particle-controls/run.py
+- code: /code/validated-examples/2026-11-25/continuum-particle-controls/ale_piston.py
+- code: /code/validated-examples/2026-11-25/continuum-particle-controls/failure_support.py
+- references: /code/validated-examples/2026-11-25/continuum-particle-controls/source-reading.json
+- references: /numerical-methods-atlas/solutions/?lang=ja#solution-saltzman-ale-piston-ja
+- gallery: /numerical-methods-atlas/gallery/?lang=ja#saltzman-ale-piston-ja
+- execution: /numerical-methods-atlas/validation/saltzman-ale-piston/?lang=ja
+
+Full structured completion evidence: https://hrkoyama.github.io/numerical-methods-atlas/backlog/index.json (record ID: ale-geophysical-1).
 
 Japanese original and bilingual page: https://hrkoyama.github.io/numerical-methods-atlas/backlog/?lang=en#ale-geophysical-1-en
 
@@ -1659,60 +1442,26 @@ Completion criteria:
 
 Checked completion evidence:
 
-```json
-{
-  "verification": "/code/validated-examples/2026-11-25/continuum-particle-controls/verification.json",
-  "inputs": [
-    "/code/validated-examples/2026-11-25/continuum-particle-controls/inputs.json",
-    "/code/validated-examples/2026-11-25/continuum-particle-controls/acceptance.json",
-    "/code/validated-examples/2026-11-25/continuum-particle-controls/freeze.json"
-  ],
-  "plots": [
-    "/code/validated-examples/2026-11-25/continuum-particle-controls/results/williamson-sphere-transport-preview.png",
-    "/code/validated-examples/2026-11-25/continuum-particle-controls/results/williamson-sphere-transport.png",
-    "/code/validated-examples/2026-11-25/continuum-particle-controls/results/sphere-zonal-balance-preview.png",
-    "/code/validated-examples/2026-11-25/continuum-particle-controls/results/sphere-zonal-balance.png"
-  ],
-  "code": [
-    "/code/validated-examples/2026-11-25/continuum-particle-controls/run.py",
-    "/code/validated-examples/2026-11-25/continuum-particle-controls/sphere.py",
-    "/code/validated-examples/2026-11-25/continuum-particle-controls/failure_support.py"
-  ],
-  "references": [
-    "/code/validated-examples/2026-11-25/continuum-particle-controls/source-reading.json",
-    "/numerical-methods-atlas/solutions/?lang=ja#solution-williamson-sphere-transport-ja",
-    "/numerical-methods-atlas/solutions/?lang=ja#solution-sphere-zonal-balance-ja"
-  ],
-  "gallery": "/numerical-methods-atlas/gallery/?lang=ja#williamson-sphere-transport-ja",
-  "execution": "/numerical-methods-atlas/validation/williamson-sphere-transport/?lang=ja",
-  "case_ids": [
-    "williamson-sphere-transport",
-    "sphere-zonal-balance"
-  ],
-  "primary_diagnostics": [
-    {
-      "path": "/code/validated-examples/2026-11-25/continuum-particle-controls/results/result.json",
-      "case_id": "williamson-sphere-transport",
-      "json_pointer": "/cases/1",
-      "source_sha256": "cab002c93e01d997562f3c145e1aaddd6a2a8ce59a087d44e8bddc4679081bbf",
-      "input_sha256": "5f49881f37b07c47f674979a4886e6da0421be06ddb6bb213ab7dfea6bf6e0f5"
-    },
-    {
-      "path": "/code/validated-examples/2026-11-25/continuum-particle-controls/results/result.json",
-      "case_id": "sphere-zonal-balance",
-      "json_pointer": "/cases/2",
-      "source_sha256": "cab002c93e01d997562f3c145e1aaddd6a2a8ce59a087d44e8bddc4679081bbf",
-      "input_sha256": "5f49881f37b07c47f674979a4886e6da0421be06ddb6bb213ab7dfea6bf6e0f5"
-    }
-  ],
-  "additional_executions": [
-    "/numerical-methods-atlas/validation/sphere-zonal-balance/?lang=ja"
-  ],
-  "additional_galleries": [
-    "/numerical-methods-atlas/gallery/?lang=ja#sphere-zonal-balance-ja"
-  ]
-}
-```
+- verification: /code/validated-examples/2026-11-25/continuum-particle-controls/verification.json
+- inputs: /code/validated-examples/2026-11-25/continuum-particle-controls/inputs.json
+- inputs: /code/validated-examples/2026-11-25/continuum-particle-controls/acceptance.json
+- inputs: /code/validated-examples/2026-11-25/continuum-particle-controls/freeze.json
+- plots: /code/validated-examples/2026-11-25/continuum-particle-controls/results/williamson-sphere-transport-preview.png
+- plots: /code/validated-examples/2026-11-25/continuum-particle-controls/results/williamson-sphere-transport.png
+- plots: /code/validated-examples/2026-11-25/continuum-particle-controls/results/sphere-zonal-balance-preview.png
+- plots: /code/validated-examples/2026-11-25/continuum-particle-controls/results/sphere-zonal-balance.png
+- code: /code/validated-examples/2026-11-25/continuum-particle-controls/run.py
+- code: /code/validated-examples/2026-11-25/continuum-particle-controls/sphere.py
+- code: /code/validated-examples/2026-11-25/continuum-particle-controls/failure_support.py
+- references: /code/validated-examples/2026-11-25/continuum-particle-controls/source-reading.json
+- references: /numerical-methods-atlas/solutions/?lang=ja#solution-williamson-sphere-transport-ja
+- references: /numerical-methods-atlas/solutions/?lang=ja#solution-sphere-zonal-balance-ja
+- gallery: /numerical-methods-atlas/gallery/?lang=ja#williamson-sphere-transport-ja
+- execution: /numerical-methods-atlas/validation/williamson-sphere-transport/?lang=ja
+- additional executions: /numerical-methods-atlas/validation/sphere-zonal-balance/?lang=ja
+- additional galleries: /numerical-methods-atlas/gallery/?lang=ja#sphere-zonal-balance-ja
+
+Full structured completion evidence: https://hrkoyama.github.io/numerical-methods-atlas/backlog/index.json (record ID: ale-geophysical-2).
 
 Japanese original and bilingual page: https://hrkoyama.github.io/numerical-methods-atlas/backlog/?lang=en#ale-geophysical-2-en
 
@@ -1757,29 +1506,19 @@ Completion criteria:
 
 Checked completion evidence:
 
-```json
-{
-  "verification": "/code/validated-examples/2026-11-23/relativistic/verification.json",
-  "inputs": [
-    "/code/validated-examples/2026-11-23/relativistic/inputs.json",
-    "/code/validated-examples/2026-11-23/relativistic/acceptance.json",
-    "/code/validated-examples/2026-11-23/relativistic/pre-run-contract.json"
-  ],
-  "plots": [
-    "/code/validated-examples/2026-11-23/relativistic/results/srhd-collision-preview.png"
-  ],
-  "code": [
-    "/code/validated-examples/2026-11-23/relativistic/run.py"
-  ],
-  "references": [
-    "/code/validated-examples/2026-11-23/relativistic/README.md",
-    "/code/validated-examples/2026-11-23/relativistic/references/citations.json",
-    "/numerical-methods-atlas/validation/verification/2026-11-23-batch18-27-public.json"
-  ],
-  "gallery": "/numerical-methods-atlas/gallery/?lang=ja#srhd-collision-ja",
-  "execution": "/numerical-methods-atlas/validation/srhd-collision/?lang=ja"
-}
-```
+- verification: /code/validated-examples/2026-11-23/relativistic/verification.json
+- inputs: /code/validated-examples/2026-11-23/relativistic/inputs.json
+- inputs: /code/validated-examples/2026-11-23/relativistic/acceptance.json
+- inputs: /code/validated-examples/2026-11-23/relativistic/pre-run-contract.json
+- plots: /code/validated-examples/2026-11-23/relativistic/results/srhd-collision-preview.png
+- code: /code/validated-examples/2026-11-23/relativistic/run.py
+- references: /code/validated-examples/2026-11-23/relativistic/README.md
+- references: /code/validated-examples/2026-11-23/relativistic/references/citations.json
+- references: /numerical-methods-atlas/validation/verification/2026-11-23-batch18-27-public.json
+- gallery: /numerical-methods-atlas/gallery/?lang=ja#srhd-collision-ja
+- execution: /numerical-methods-atlas/validation/srhd-collision/?lang=ja
+
+Full structured completion evidence: https://hrkoyama.github.io/numerical-methods-atlas/backlog/index.json (record ID: relativistic-fluid-1).
 
 Japanese original and bilingual page: https://hrkoyama.github.io/numerical-methods-atlas/backlog/?lang=en#relativistic-fluid-1-en
 
@@ -1824,29 +1563,19 @@ Completion criteria:
 
 Checked completion evidence:
 
-```json
-{
-  "verification": "/code/validated-examples/2026-11-23/relativistic/verification.json",
-  "inputs": [
-    "/code/validated-examples/2026-11-23/relativistic/inputs.json",
-    "/code/validated-examples/2026-11-23/relativistic/acceptance.json",
-    "/code/validated-examples/2026-11-23/relativistic/pre-run-contract.json"
-  ],
-  "plots": [
-    "/code/validated-examples/2026-11-23/relativistic/results/srmhd-alfven-preview.png"
-  ],
-  "code": [
-    "/code/validated-examples/2026-11-23/relativistic/run.py"
-  ],
-  "references": [
-    "/code/validated-examples/2026-11-23/relativistic/README.md",
-    "/code/validated-examples/2026-11-23/relativistic/references/citations.json",
-    "/numerical-methods-atlas/validation/verification/2026-11-23-batch18-27-public.json"
-  ],
-  "gallery": "/numerical-methods-atlas/gallery/?lang=ja#srmhd-alfven-ja",
-  "execution": "/numerical-methods-atlas/validation/srmhd-alfven/?lang=ja"
-}
-```
+- verification: /code/validated-examples/2026-11-23/relativistic/verification.json
+- inputs: /code/validated-examples/2026-11-23/relativistic/inputs.json
+- inputs: /code/validated-examples/2026-11-23/relativistic/acceptance.json
+- inputs: /code/validated-examples/2026-11-23/relativistic/pre-run-contract.json
+- plots: /code/validated-examples/2026-11-23/relativistic/results/srmhd-alfven-preview.png
+- code: /code/validated-examples/2026-11-23/relativistic/run.py
+- references: /code/validated-examples/2026-11-23/relativistic/README.md
+- references: /code/validated-examples/2026-11-23/relativistic/references/citations.json
+- references: /numerical-methods-atlas/validation/verification/2026-11-23-batch18-27-public.json
+- gallery: /numerical-methods-atlas/gallery/?lang=ja#srmhd-alfven-ja
+- execution: /numerical-methods-atlas/validation/srmhd-alfven/?lang=ja
+
+Full structured completion evidence: https://hrkoyama.github.io/numerical-methods-atlas/backlog/index.json (record ID: relativistic-fluid-2).
 
 Japanese original and bilingual page: https://hrkoyama.github.io/numerical-methods-atlas/backlog/?lang=en#relativistic-fluid-2-en
 
@@ -1892,30 +1621,20 @@ Completion criteria:
 
 Checked completion evidence:
 
-```json
-{
-  "verification": "/code/validated-examples/2026-11-23/mesh-boundary/verification.json",
-  "inputs": [
-    "/code/validated-examples/2026-11-23/mesh-boundary/inputs.json",
-    "/code/validated-examples/2026-11-23/mesh-boundary/acceptance.json",
-    "/code/validated-examples/2026-11-23/mesh-boundary/pre-run-contract.json"
-  ],
-  "plots": [
-    "/code/validated-examples/2026-11-23/mesh-boundary/results/poisson-neumann-preview.png",
-    "/code/validated-examples/2026-11-23/mesh-boundary/results/poisson-robin-preview.png"
-  ],
-  "code": [
-    "/code/validated-examples/2026-11-23/mesh-boundary/run.py"
-  ],
-  "references": [
-    "/code/validated-examples/2026-11-23/mesh-boundary/README.md",
-    "/code/validated-examples/2026-11-23/mesh-boundary/references/citations.json",
-    "/numerical-methods-atlas/validation/verification/2026-11-23-batch18-27-public.json"
-  ],
-  "gallery": "/numerical-methods-atlas/gallery/?lang=ja#poisson-neumann-ja",
-  "execution": "/numerical-methods-atlas/validation/poisson-neumann/?lang=ja"
-}
-```
+- verification: /code/validated-examples/2026-11-23/mesh-boundary/verification.json
+- inputs: /code/validated-examples/2026-11-23/mesh-boundary/inputs.json
+- inputs: /code/validated-examples/2026-11-23/mesh-boundary/acceptance.json
+- inputs: /code/validated-examples/2026-11-23/mesh-boundary/pre-run-contract.json
+- plots: /code/validated-examples/2026-11-23/mesh-boundary/results/poisson-neumann-preview.png
+- plots: /code/validated-examples/2026-11-23/mesh-boundary/results/poisson-robin-preview.png
+- code: /code/validated-examples/2026-11-23/mesh-boundary/run.py
+- references: /code/validated-examples/2026-11-23/mesh-boundary/README.md
+- references: /code/validated-examples/2026-11-23/mesh-boundary/references/citations.json
+- references: /numerical-methods-atlas/validation/verification/2026-11-23-batch18-27-public.json
+- gallery: /numerical-methods-atlas/gallery/?lang=ja#poisson-neumann-ja
+- execution: /numerical-methods-atlas/validation/poisson-neumann/?lang=ja
+
+Full structured completion evidence: https://hrkoyama.github.io/numerical-methods-atlas/backlog/index.json (record ID: elliptic-poisson-1).
 
 Japanese original and bilingual page: https://hrkoyama.github.io/numerical-methods-atlas/backlog/?lang=en#elliptic-poisson-1-en
 
@@ -1957,30 +1676,20 @@ Completion criteria:
 
 Checked completion evidence:
 
-```json
-{
-  "verification": "/numerical-methods-atlas/validation/verification/2026-11-24-batch28-37-public.json",
-  "inputs": [
-    "/code/validated-examples/2026-11-23/coefficient-diffusion/inputs.json",
-    "/code/validated-examples/2026-11-23/coefficient-diffusion/acceptance.json",
-    "/code/validated-examples/2026-11-23/coefficient-diffusion/pre-run-contract.json"
-  ],
-  "plots": [
-    "/code/validated-examples/2026-11-23/coefficient-diffusion/results/checkerboard-diffusion-preview.png",
-    "/code/validated-examples/2026-11-23/coefficient-diffusion/results/rotated-anisotropic-diffusion-preview.png"
-  ],
-  "code": [
-    "/code/validated-examples/2026-11-23/coefficient-diffusion/run.py"
-  ],
-  "references": [
-    "/code/validated-examples/2026-11-23/coefficient-diffusion/README.md",
-    "/code/validated-examples/2026-11-23/coefficient-diffusion/verification.json",
-    "/numerical-methods-atlas/validation/verification/2026-11-24-batch28-37-public.json"
-  ],
-  "gallery": "/numerical-methods-atlas/gallery/?lang=ja#checkerboard-diffusion-ja",
-  "execution": "/numerical-methods-atlas/validation/checkerboard-diffusion/?lang=ja"
-}
-```
+- verification: /numerical-methods-atlas/validation/verification/2026-11-24-batch28-37-public.json
+- inputs: /code/validated-examples/2026-11-23/coefficient-diffusion/inputs.json
+- inputs: /code/validated-examples/2026-11-23/coefficient-diffusion/acceptance.json
+- inputs: /code/validated-examples/2026-11-23/coefficient-diffusion/pre-run-contract.json
+- plots: /code/validated-examples/2026-11-23/coefficient-diffusion/results/checkerboard-diffusion-preview.png
+- plots: /code/validated-examples/2026-11-23/coefficient-diffusion/results/rotated-anisotropic-diffusion-preview.png
+- code: /code/validated-examples/2026-11-23/coefficient-diffusion/run.py
+- references: /code/validated-examples/2026-11-23/coefficient-diffusion/README.md
+- references: /code/validated-examples/2026-11-23/coefficient-diffusion/verification.json
+- references: /numerical-methods-atlas/validation/verification/2026-11-24-batch28-37-public.json
+- gallery: /numerical-methods-atlas/gallery/?lang=ja#checkerboard-diffusion-ja
+- execution: /numerical-methods-atlas/validation/checkerboard-diffusion/?lang=ja
+
+Full structured completion evidence: https://hrkoyama.github.io/numerical-methods-atlas/backlog/index.json (record ID: elliptic-poisson-3).
 
 Japanese original and bilingual page: https://hrkoyama.github.io/numerical-methods-atlas/backlog/?lang=en#elliptic-poisson-3-en
 
@@ -2019,22 +1728,14 @@ Completion criteria:
 
 Checked completion evidence:
 
-```json
-{
-  "targets": [
-    "/numerical-methods-atlas/methods/thomas/?lang=ja",
-    "/catalog/atlas-methods.json"
-  ],
-  "proof": [
-    "/numerical-methods-atlas/reading/thomas-provenance.json"
-  ],
-  "note": {
-    "ja": "目録の確認を原報本文の確認と扱わず、不明なDOI・報告番号・頁はnullのまま。原報未読を維持した文献役割の整理です。",
-    "en": "Curation of bibliographic roles only; original1949 full text unread,unknown DOI/report/pages remain null. No new scientific case."
-  },
-  "publication_verification": "/numerical-methods-atlas/validation/verification/2026-11-24-batch28-37-public.json"
-}
-```
+- targets: /numerical-methods-atlas/methods/thomas/?lang=ja
+- targets: /catalog/atlas-methods.json
+- proof: /numerical-methods-atlas/reading/thomas-provenance.json
+- publication verification: /numerical-methods-atlas/validation/verification/2026-11-24-batch28-37-public.json
+
+Full structured completion evidence: https://hrkoyama.github.io/numerical-methods-atlas/backlog/index.json (record ID: elliptic-poisson-4).
+
+Completion note: Curation of bibliographic roles only; original1949 full text unread,unknown DOI/report/pages remain null. No new scientific case.
 
 Japanese original and bilingual page: https://hrkoyama.github.io/numerical-methods-atlas/backlog/?lang=en#elliptic-poisson-4-en
 
@@ -2078,29 +1779,19 @@ Completion criteria:
 
 Checked completion evidence:
 
-```json
-{
-  "verification": "/numerical-methods-atlas/validation/verification/2026-11-24-batch28-37-public.json",
-  "inputs": [
-    "/code/validated-examples/2026-11-23/slab-ewald/inputs.json",
-    "/code/validated-examples/2026-11-23/slab-ewald/acceptance.json",
-    "/code/validated-examples/2026-11-23/slab-ewald/pre-run-contract.json"
-  ],
-  "plots": [
-    "/code/validated-examples/2026-11-23/slab-ewald/results/neutral-slab-yb-preview.png"
-  ],
-  "code": [
-    "/code/validated-examples/2026-11-23/slab-ewald/run.py"
-  ],
-  "references": [
-    "/code/validated-examples/2026-11-23/slab-ewald/README.md",
-    "/code/validated-examples/2026-11-23/slab-ewald/verification.json",
-    "/numerical-methods-atlas/validation/verification/2026-11-24-batch28-37-public.json"
-  ],
-  "gallery": "/numerical-methods-atlas/gallery/?lang=ja#neutral-slab-yb-ja",
-  "execution": "/numerical-methods-atlas/validation/neutral-slab-yb/?lang=ja"
-}
-```
+- verification: /numerical-methods-atlas/validation/verification/2026-11-24-batch28-37-public.json
+- inputs: /code/validated-examples/2026-11-23/slab-ewald/inputs.json
+- inputs: /code/validated-examples/2026-11-23/slab-ewald/acceptance.json
+- inputs: /code/validated-examples/2026-11-23/slab-ewald/pre-run-contract.json
+- plots: /code/validated-examples/2026-11-23/slab-ewald/results/neutral-slab-yb-preview.png
+- code: /code/validated-examples/2026-11-23/slab-ewald/run.py
+- references: /code/validated-examples/2026-11-23/slab-ewald/README.md
+- references: /code/validated-examples/2026-11-23/slab-ewald/verification.json
+- references: /numerical-methods-atlas/validation/verification/2026-11-24-batch28-37-public.json
+- gallery: /numerical-methods-atlas/gallery/?lang=ja#neutral-slab-yb-ja
+- execution: /numerical-methods-atlas/validation/neutral-slab-yb/?lang=ja
+
+Full structured completion evidence: https://hrkoyama.github.io/numerical-methods-atlas/backlog/index.json (record ID: gravity-electrostatics-multipole-1).
 
 Japanese original and bilingual page: https://hrkoyama.github.io/numerical-methods-atlas/backlog/?lang=en#gravity-electrostatics-multipole-1-en
 
@@ -2140,29 +1831,19 @@ Completion criteria:
 
 Checked completion evidence:
 
-```json
-{
-  "verification": "/numerical-methods-atlas/validation/verification/2026-11-24-batch28-37-public.json",
-  "inputs": [
-    "/code/validated-examples/2026-11-23/fmm3d/inputs.json",
-    "/code/validated-examples/2026-11-23/fmm3d/acceptance.json",
-    "/code/validated-examples/2026-11-23/fmm3d/pre-run-contract.json"
-  ],
-  "plots": [
-    "/code/validated-examples/2026-11-23/fmm3d/results/fmm3d-inverse-r-preview.png"
-  ],
-  "code": [
-    "/code/validated-examples/2026-11-23/fmm3d/run.py"
-  ],
-  "references": [
-    "/code/validated-examples/2026-11-23/fmm3d/README.md",
-    "/code/validated-examples/2026-11-23/fmm3d/verification.json",
-    "/numerical-methods-atlas/validation/verification/2026-11-24-batch28-37-public.json"
-  ],
-  "gallery": "/numerical-methods-atlas/gallery/?lang=ja#fmm3d-inverse-r-ja",
-  "execution": "/numerical-methods-atlas/validation/fmm3d-inverse-r/?lang=ja"
-}
-```
+- verification: /numerical-methods-atlas/validation/verification/2026-11-24-batch28-37-public.json
+- inputs: /code/validated-examples/2026-11-23/fmm3d/inputs.json
+- inputs: /code/validated-examples/2026-11-23/fmm3d/acceptance.json
+- inputs: /code/validated-examples/2026-11-23/fmm3d/pre-run-contract.json
+- plots: /code/validated-examples/2026-11-23/fmm3d/results/fmm3d-inverse-r-preview.png
+- code: /code/validated-examples/2026-11-23/fmm3d/run.py
+- references: /code/validated-examples/2026-11-23/fmm3d/README.md
+- references: /code/validated-examples/2026-11-23/fmm3d/verification.json
+- references: /numerical-methods-atlas/validation/verification/2026-11-24-batch28-37-public.json
+- gallery: /numerical-methods-atlas/gallery/?lang=ja#fmm3d-inverse-r-ja
+- execution: /numerical-methods-atlas/validation/fmm3d-inverse-r/?lang=ja
+
+Full structured completion evidence: https://hrkoyama.github.io/numerical-methods-atlas/backlog/index.json (record ID: gravity-electrostatics-multipole-2).
 
 Japanese original and bilingual page: https://hrkoyama.github.io/numerical-methods-atlas/backlog/?lang=en#gravity-electrostatics-multipole-2-en
 
@@ -2204,30 +1885,20 @@ Completion criteria:
 
 Checked completion evidence:
 
-```json
-{
-  "verification": "/numerical-methods-atlas/validation/verification/2026-11-24-batch28-37-public.json",
-  "inputs": [
-    "/code/validated-examples/2026-11-23/gravity-dynamics/inputs.json",
-    "/code/validated-examples/2026-11-23/gravity-dynamics/acceptance.json",
-    "/code/validated-examples/2026-11-23/gravity-dynamics/pre-run-contract.json"
-  ],
-  "plots": [
-    "/code/validated-examples/2026-11-23/gravity-dynamics/results/gravity-kepler-preview.png",
-    "/code/validated-examples/2026-11-23/gravity-dynamics/results/gravity-plummer-short-preview.png"
-  ],
-  "code": [
-    "/code/validated-examples/2026-11-23/gravity-dynamics/run.py"
-  ],
-  "references": [
-    "/code/validated-examples/2026-11-23/gravity-dynamics/README.md",
-    "/code/validated-examples/2026-11-23/gravity-dynamics/verification.json",
-    "/numerical-methods-atlas/validation/verification/2026-11-24-batch28-37-public.json"
-  ],
-  "gallery": "/numerical-methods-atlas/gallery/?lang=ja#gravity-kepler-ja",
-  "execution": "/numerical-methods-atlas/validation/gravity-kepler/?lang=ja"
-}
-```
+- verification: /numerical-methods-atlas/validation/verification/2026-11-24-batch28-37-public.json
+- inputs: /code/validated-examples/2026-11-23/gravity-dynamics/inputs.json
+- inputs: /code/validated-examples/2026-11-23/gravity-dynamics/acceptance.json
+- inputs: /code/validated-examples/2026-11-23/gravity-dynamics/pre-run-contract.json
+- plots: /code/validated-examples/2026-11-23/gravity-dynamics/results/gravity-kepler-preview.png
+- plots: /code/validated-examples/2026-11-23/gravity-dynamics/results/gravity-plummer-short-preview.png
+- code: /code/validated-examples/2026-11-23/gravity-dynamics/run.py
+- references: /code/validated-examples/2026-11-23/gravity-dynamics/README.md
+- references: /code/validated-examples/2026-11-23/gravity-dynamics/verification.json
+- references: /numerical-methods-atlas/validation/verification/2026-11-24-batch28-37-public.json
+- gallery: /numerical-methods-atlas/gallery/?lang=ja#gravity-kepler-ja
+- execution: /numerical-methods-atlas/validation/gravity-kepler/?lang=ja
+
+Full structured completion evidence: https://hrkoyama.github.io/numerical-methods-atlas/backlog/index.json (record ID: gravity-electrostatics-multipole-3).
 
 Japanese original and bilingual page: https://hrkoyama.github.io/numerical-methods-atlas/backlog/?lang=en#gravity-electrostatics-multipole-3-en
 
@@ -2271,29 +1942,19 @@ Completion criteria:
 
 Checked completion evidence:
 
-```json
-{
-  "verification": "/numerical-methods-atlas/validation/verification/2026-11-24-batch28-37-public.json",
-  "inputs": [
-    "/code/validated-examples/2026-11-23/warm-pic/inputs.json",
-    "/code/validated-examples/2026-11-23/warm-pic/acceptance.json",
-    "/code/validated-examples/2026-11-23/warm-pic/pre-run-contract.json"
-  ],
-  "plots": [
-    "/code/validated-examples/2026-11-23/warm-pic/results/thermal-landau-damping-preview.png"
-  ],
-  "code": [
-    "/code/validated-examples/2026-11-23/warm-pic/run.py"
-  ],
-  "references": [
-    "/code/validated-examples/2026-11-23/warm-pic/README.md",
-    "/code/validated-examples/2026-11-23/warm-pic/verification.json",
-    "/numerical-methods-atlas/validation/verification/2026-11-24-batch28-37-public.json"
-  ],
-  "gallery": "/numerical-methods-atlas/gallery/?lang=ja#thermal-landau-damping-ja",
-  "execution": "/numerical-methods-atlas/validation/thermal-landau-damping/?lang=ja"
-}
-```
+- verification: /numerical-methods-atlas/validation/verification/2026-11-24-batch28-37-public.json
+- inputs: /code/validated-examples/2026-11-23/warm-pic/inputs.json
+- inputs: /code/validated-examples/2026-11-23/warm-pic/acceptance.json
+- inputs: /code/validated-examples/2026-11-23/warm-pic/pre-run-contract.json
+- plots: /code/validated-examples/2026-11-23/warm-pic/results/thermal-landau-damping-preview.png
+- code: /code/validated-examples/2026-11-23/warm-pic/run.py
+- references: /code/validated-examples/2026-11-23/warm-pic/README.md
+- references: /code/validated-examples/2026-11-23/warm-pic/verification.json
+- references: /numerical-methods-atlas/validation/verification/2026-11-24-batch28-37-public.json
+- gallery: /numerical-methods-atlas/gallery/?lang=ja#thermal-landau-damping-ja
+- execution: /numerical-methods-atlas/validation/thermal-landau-damping/?lang=ja
+
+Full structured completion evidence: https://hrkoyama.github.io/numerical-methods-atlas/backlog/index.json (record ID: pic-1).
 
 Japanese original and bilingual page: https://hrkoyama.github.io/numerical-methods-atlas/backlog/?lang=en#pic-1-en
 
@@ -2334,29 +1995,19 @@ Completion criteria:
 
 Checked completion evidence:
 
-```json
-{
-  "verification": "/numerical-methods-atlas/validation/verification/2026-11-24-batch28-37-public.json",
-  "inputs": [
-    "/code/validated-examples/2026-11-23/warm-pic/inputs.json",
-    "/code/validated-examples/2026-11-23/warm-pic/acceptance.json",
-    "/code/validated-examples/2026-11-23/warm-pic/pre-run-contract.json"
-  ],
-  "plots": [
-    "/code/validated-examples/2026-11-23/warm-pic/results/thermal-two-stream-preview.png"
-  ],
-  "code": [
-    "/code/validated-examples/2026-11-23/warm-pic/run.py"
-  ],
-  "references": [
-    "/code/validated-examples/2026-11-23/warm-pic/README.md",
-    "/code/validated-examples/2026-11-23/warm-pic/verification.json",
-    "/numerical-methods-atlas/validation/verification/2026-11-24-batch28-37-public.json"
-  ],
-  "gallery": "/numerical-methods-atlas/gallery/?lang=ja#thermal-two-stream-ja",
-  "execution": "/numerical-methods-atlas/validation/thermal-two-stream/?lang=ja"
-}
-```
+- verification: /numerical-methods-atlas/validation/verification/2026-11-24-batch28-37-public.json
+- inputs: /code/validated-examples/2026-11-23/warm-pic/inputs.json
+- inputs: /code/validated-examples/2026-11-23/warm-pic/acceptance.json
+- inputs: /code/validated-examples/2026-11-23/warm-pic/pre-run-contract.json
+- plots: /code/validated-examples/2026-11-23/warm-pic/results/thermal-two-stream-preview.png
+- code: /code/validated-examples/2026-11-23/warm-pic/run.py
+- references: /code/validated-examples/2026-11-23/warm-pic/README.md
+- references: /code/validated-examples/2026-11-23/warm-pic/verification.json
+- references: /numerical-methods-atlas/validation/verification/2026-11-24-batch28-37-public.json
+- gallery: /numerical-methods-atlas/gallery/?lang=ja#thermal-two-stream-ja
+- execution: /numerical-methods-atlas/validation/thermal-two-stream/?lang=ja
+
+Full structured completion evidence: https://hrkoyama.github.io/numerical-methods-atlas/backlog/index.json (record ID: pic-2).
 
 Japanese original and bilingual page: https://hrkoyama.github.io/numerical-methods-atlas/backlog/?lang=en#pic-2-en
 
@@ -2397,29 +2048,19 @@ Completion criteria:
 
 Checked completion evidence:
 
-```json
-{
-  "verification": "/numerical-methods-atlas/validation/verification/2026-11-24-batch28-37-public.json",
-  "inputs": [
-    "/code/validated-examples/2026-11-23/pic-spatial/inputs.json",
-    "/code/validated-examples/2026-11-23/pic-spatial/acceptance.json",
-    "/code/validated-examples/2026-11-23/pic-spatial/pre-run-contract.json"
-  ],
-  "plots": [
-    "/code/validated-examples/2026-11-23/pic-spatial/results/pic-independent-spatial-preview.png"
-  ],
-  "code": [
-    "/code/validated-examples/2026-11-23/pic-spatial/run.py"
-  ],
-  "references": [
-    "/code/validated-examples/2026-11-23/pic-spatial/README.md",
-    "/code/validated-examples/2026-11-23/pic-spatial/verification.json",
-    "/numerical-methods-atlas/validation/verification/2026-11-24-batch28-37-public.json"
-  ],
-  "gallery": "/numerical-methods-atlas/gallery/?lang=ja#cold-plasma-pic-ja",
-  "execution": "/numerical-methods-atlas/validation/pic-independent-spatial/?lang=ja"
-}
-```
+- verification: /numerical-methods-atlas/validation/verification/2026-11-24-batch28-37-public.json
+- inputs: /code/validated-examples/2026-11-23/pic-spatial/inputs.json
+- inputs: /code/validated-examples/2026-11-23/pic-spatial/acceptance.json
+- inputs: /code/validated-examples/2026-11-23/pic-spatial/pre-run-contract.json
+- plots: /code/validated-examples/2026-11-23/pic-spatial/results/pic-independent-spatial-preview.png
+- code: /code/validated-examples/2026-11-23/pic-spatial/run.py
+- references: /code/validated-examples/2026-11-23/pic-spatial/README.md
+- references: /code/validated-examples/2026-11-23/pic-spatial/verification.json
+- references: /numerical-methods-atlas/validation/verification/2026-11-24-batch28-37-public.json
+- gallery: /numerical-methods-atlas/gallery/?lang=ja#cold-plasma-pic-ja
+- execution: /numerical-methods-atlas/validation/pic-independent-spatial/?lang=ja
+
+Full structured completion evidence: https://hrkoyama.github.io/numerical-methods-atlas/backlog/index.json (record ID: pic-3).
 
 Japanese original and bilingual page: https://hrkoyama.github.io/numerical-methods-atlas/backlog/?lang=en#pic-3-en
 
@@ -2463,30 +2104,20 @@ Completion criteria:
 
 Checked completion evidence:
 
-```json
-{
-  "verification": "/numerical-methods-atlas/validation/verification/2026-11-24-batch28-37-public.json",
-  "inputs": [
-    "/code/validated-examples/2026-11-23/dsmc-wall/inputs.json",
-    "/code/validated-examples/2026-11-23/dsmc-wall/acceptance.json",
-    "/code/validated-examples/2026-11-23/dsmc-wall/pre-run-contract.json"
-  ],
-  "plots": [
-    "/code/validated-examples/2026-11-23/dsmc-wall/results/dsmc-couette-preview.png",
-    "/code/validated-examples/2026-11-23/dsmc-wall/results/dsmc-fourier-preview.png"
-  ],
-  "code": [
-    "/code/validated-examples/2026-11-23/dsmc-wall/run.py"
-  ],
-  "references": [
-    "/code/validated-examples/2026-11-23/dsmc-wall/README.md",
-    "/code/validated-examples/2026-11-23/dsmc-wall/verification.json",
-    "/numerical-methods-atlas/validation/verification/2026-11-24-batch28-37-public.json"
-  ],
-  "gallery": "/numerical-methods-atlas/gallery/?lang=ja#dsmc-couette-ja",
-  "execution": "/numerical-methods-atlas/validation/dsmc-couette/?lang=ja"
-}
-```
+- verification: /numerical-methods-atlas/validation/verification/2026-11-24-batch28-37-public.json
+- inputs: /code/validated-examples/2026-11-23/dsmc-wall/inputs.json
+- inputs: /code/validated-examples/2026-11-23/dsmc-wall/acceptance.json
+- inputs: /code/validated-examples/2026-11-23/dsmc-wall/pre-run-contract.json
+- plots: /code/validated-examples/2026-11-23/dsmc-wall/results/dsmc-couette-preview.png
+- plots: /code/validated-examples/2026-11-23/dsmc-wall/results/dsmc-fourier-preview.png
+- code: /code/validated-examples/2026-11-23/dsmc-wall/run.py
+- references: /code/validated-examples/2026-11-23/dsmc-wall/README.md
+- references: /code/validated-examples/2026-11-23/dsmc-wall/verification.json
+- references: /numerical-methods-atlas/validation/verification/2026-11-24-batch28-37-public.json
+- gallery: /numerical-methods-atlas/gallery/?lang=ja#dsmc-couette-ja
+- execution: /numerical-methods-atlas/validation/dsmc-couette/?lang=ja
+
+Full structured completion evidence: https://hrkoyama.github.io/numerical-methods-atlas/backlog/index.json (record ID: dsmc-1).
 
 Japanese original and bilingual page: https://hrkoyama.github.io/numerical-methods-atlas/backlog/?lang=en#dsmc-1-en
 
@@ -2528,31 +2159,21 @@ Completion criteria:
 
 Checked completion evidence:
 
-```json
-{
-  "verification": "/numerical-methods-atlas/validation/verification/2026-11-24-batch28-37-public.json",
-  "inputs": [
-    "/code/validated-examples/2026-11-24/dsmc-shock/inputs.json",
-    "/code/validated-examples/2026-11-24/dsmc-shock/acceptance.json",
-    "/code/validated-examples/2026-11-24/dsmc-shock/pre-run-contract.json"
-  ],
-  "plots": [
-    "/code/validated-examples/2026-11-24/dsmc-shock/results/dsmc-planar-shock-preview.png"
-  ],
-  "code": [
-    "/code/validated-examples/2026-11-24/dsmc-shock/run.py"
-  ],
-  "references": [
-    "/code/validated-examples/2026-11-24/dsmc-shock/README.md",
-    "/code/validated-examples/2026-11-23/dsmc-shock/README.md",
-    "/code/validated-examples/2026-11-23/dsmc-shock/verification.json",
-    "/code/validated-examples/2026-11-24/dsmc-shock/verification.json",
-    "/numerical-methods-atlas/validation/verification/2026-11-24-batch28-37-public.json"
-  ],
-  "gallery": "/numerical-methods-atlas/gallery/?lang=ja#dsmc-planar-shock-ja",
-  "execution": "/numerical-methods-atlas/validation/dsmc-planar-shock/?lang=ja"
-}
-```
+- verification: /numerical-methods-atlas/validation/verification/2026-11-24-batch28-37-public.json
+- inputs: /code/validated-examples/2026-11-24/dsmc-shock/inputs.json
+- inputs: /code/validated-examples/2026-11-24/dsmc-shock/acceptance.json
+- inputs: /code/validated-examples/2026-11-24/dsmc-shock/pre-run-contract.json
+- plots: /code/validated-examples/2026-11-24/dsmc-shock/results/dsmc-planar-shock-preview.png
+- code: /code/validated-examples/2026-11-24/dsmc-shock/run.py
+- references: /code/validated-examples/2026-11-24/dsmc-shock/README.md
+- references: /code/validated-examples/2026-11-23/dsmc-shock/README.md
+- references: /code/validated-examples/2026-11-23/dsmc-shock/verification.json
+- references: /code/validated-examples/2026-11-24/dsmc-shock/verification.json
+- references: /numerical-methods-atlas/validation/verification/2026-11-24-batch28-37-public.json
+- gallery: /numerical-methods-atlas/gallery/?lang=ja#dsmc-planar-shock-ja
+- execution: /numerical-methods-atlas/validation/dsmc-planar-shock/?lang=ja
+
+Full structured completion evidence: https://hrkoyama.github.io/numerical-methods-atlas/backlog/index.json (record ID: dsmc-2).
 
 Japanese original and bilingual page: https://hrkoyama.github.io/numerical-methods-atlas/backlog/?lang=en#dsmc-2-en
 
@@ -2602,28 +2223,18 @@ Completion criteria:
 
 Checked completion evidence:
 
-```json
-{
-  "verification": "/code/validated-examples/2026-11-24/lbm-cavity/verification.json",
-  "inputs": [
-    "/code/validated-examples/2026-11-24/lbm-cavity/inputs.json",
-    "/code/validated-examples/2026-11-24/lbm-cavity/acceptance.json",
-    "/code/validated-examples/2026-11-24/lbm-cavity/pre-run-contract.json"
-  ],
-  "plots": [
-    "/code/validated-examples/2026-11-24/lbm-cavity/results/lbm-cavity-re100-preview.png"
-  ],
-  "code": [
-    "/code/validated-examples/2026-11-24/lbm-cavity/run.py"
-  ],
-  "references": [
-    "/code/validated-examples/2026-11-24/lbm-cavity/README.md",
-    "/code/validated-examples/2026-11-24/lbm-cavity/verification.json"
-  ],
-  "gallery": "/numerical-methods-atlas/gallery/?lang=ja#lid-driven-cavity-ja",
-  "execution": "/numerical-methods-atlas/validation/lbm-cavity-re100/?lang=ja"
-}
-```
+- verification: /code/validated-examples/2026-11-24/lbm-cavity/verification.json
+- inputs: /code/validated-examples/2026-11-24/lbm-cavity/inputs.json
+- inputs: /code/validated-examples/2026-11-24/lbm-cavity/acceptance.json
+- inputs: /code/validated-examples/2026-11-24/lbm-cavity/pre-run-contract.json
+- plots: /code/validated-examples/2026-11-24/lbm-cavity/results/lbm-cavity-re100-preview.png
+- code: /code/validated-examples/2026-11-24/lbm-cavity/run.py
+- references: /code/validated-examples/2026-11-24/lbm-cavity/README.md
+- references: /code/validated-examples/2026-11-24/lbm-cavity/verification.json
+- gallery: /numerical-methods-atlas/gallery/?lang=ja#lid-driven-cavity-ja
+- execution: /numerical-methods-atlas/validation/lbm-cavity-re100/?lang=ja
+
+Full structured completion evidence: https://hrkoyama.github.io/numerical-methods-atlas/backlog/index.json (record ID: lbm-1).
 
 Japanese original and bilingual page: https://hrkoyama.github.io/numerical-methods-atlas/backlog/?lang=en#lbm-1-en
 
@@ -2667,28 +2278,18 @@ Completion criteria:
 
 Checked completion evidence:
 
-```json
-{
-  "verification": "/code/validated-examples/2026-11-24/lbm-taylor-green/verification.json",
-  "inputs": [
-    "/code/validated-examples/2026-11-24/lbm-taylor-green/inputs.json",
-    "/code/validated-examples/2026-11-24/lbm-taylor-green/acceptance.json",
-    "/code/validated-examples/2026-11-24/lbm-taylor-green/pre-run-contract.json"
-  ],
-  "plots": [
-    "/code/validated-examples/2026-11-24/lbm-taylor-green/results/lbm-taylor-green-preview.png"
-  ],
-  "code": [
-    "/code/validated-examples/2026-11-24/lbm-taylor-green/run.py"
-  ],
-  "references": [
-    "/code/validated-examples/2026-11-24/lbm-taylor-green/README.md",
-    "/code/validated-examples/2026-11-24/lbm-taylor-green/verification.json"
-  ],
-  "gallery": "/numerical-methods-atlas/gallery/?lang=ja#taylor-green-ja",
-  "execution": "/numerical-methods-atlas/validation/lbm-taylor-green/?lang=ja"
-}
-```
+- verification: /code/validated-examples/2026-11-24/lbm-taylor-green/verification.json
+- inputs: /code/validated-examples/2026-11-24/lbm-taylor-green/inputs.json
+- inputs: /code/validated-examples/2026-11-24/lbm-taylor-green/acceptance.json
+- inputs: /code/validated-examples/2026-11-24/lbm-taylor-green/pre-run-contract.json
+- plots: /code/validated-examples/2026-11-24/lbm-taylor-green/results/lbm-taylor-green-preview.png
+- code: /code/validated-examples/2026-11-24/lbm-taylor-green/run.py
+- references: /code/validated-examples/2026-11-24/lbm-taylor-green/README.md
+- references: /code/validated-examples/2026-11-24/lbm-taylor-green/verification.json
+- gallery: /numerical-methods-atlas/gallery/?lang=ja#taylor-green-ja
+- execution: /numerical-methods-atlas/validation/lbm-taylor-green/?lang=ja
+
+Full structured completion evidence: https://hrkoyama.github.io/numerical-methods-atlas/backlog/index.json (record ID: lbm-2).
 
 Japanese original and bilingual page: https://hrkoyama.github.io/numerical-methods-atlas/backlog/?lang=en#lbm-2-en
 
@@ -2737,35 +2338,25 @@ Completion criteria:
 
 Checked completion evidence:
 
-```json
-{
-  "verification": "/code/validated-examples/2026-11-24/lbm-annulus/verification.json",
-  "inputs": [
-    "/code/validated-examples/2026-11-24/lbm-annulus/inputs.json",
-    "/code/validated-examples/2026-11-24/lbm-annulus/acceptance.json",
-    "/code/validated-examples/2026-11-24/lbm-annulus/pre-run-contract.json",
-    "/code/validated-examples/2026-11-24/lbm-curved-boundary/inputs.json",
-    "/code/validated-examples/2026-11-24/lbm-curved-boundary/acceptance.json",
-    "/code/validated-examples/2026-11-24/lbm-curved-boundary/pre-run-contract.json"
-  ],
-  "plots": [
-    "/code/validated-examples/2026-11-24/lbm-annulus/results/lbm-annular-couette-control-preview.png",
-    "/code/validated-examples/2026-11-24/lbm-curved-boundary/results/lbm-cylinder-re20-preview.png"
-  ],
-  "code": [
-    "/code/validated-examples/2026-11-24/lbm-annulus/run.py",
-    "/code/validated-examples/2026-11-24/lbm-curved-boundary/run.py"
-  ],
-  "references": [
-    "/code/validated-examples/2026-11-24/lbm-annulus/README.md",
-    "/code/validated-examples/2026-11-24/lbm-annulus/verification.json",
-    "/code/validated-examples/2026-11-24/lbm-curved-boundary/README.md",
-    "/code/validated-examples/2026-11-24/lbm-curved-boundary/verification.json"
-  ],
-  "gallery": "/numerical-methods-atlas/gallery/?lang=ja#lbm-annular-couette-control-ja",
-  "execution": "/numerical-methods-atlas/validation/lbm-annular-couette-control/?lang=ja"
-}
-```
+- verification: /code/validated-examples/2026-11-24/lbm-annulus/verification.json
+- inputs: /code/validated-examples/2026-11-24/lbm-annulus/inputs.json
+- inputs: /code/validated-examples/2026-11-24/lbm-annulus/acceptance.json
+- inputs: /code/validated-examples/2026-11-24/lbm-annulus/pre-run-contract.json
+- inputs: /code/validated-examples/2026-11-24/lbm-curved-boundary/inputs.json
+- inputs: /code/validated-examples/2026-11-24/lbm-curved-boundary/acceptance.json
+- inputs: /code/validated-examples/2026-11-24/lbm-curved-boundary/pre-run-contract.json
+- plots: /code/validated-examples/2026-11-24/lbm-annulus/results/lbm-annular-couette-control-preview.png
+- plots: /code/validated-examples/2026-11-24/lbm-curved-boundary/results/lbm-cylinder-re20-preview.png
+- code: /code/validated-examples/2026-11-24/lbm-annulus/run.py
+- code: /code/validated-examples/2026-11-24/lbm-curved-boundary/run.py
+- references: /code/validated-examples/2026-11-24/lbm-annulus/README.md
+- references: /code/validated-examples/2026-11-24/lbm-annulus/verification.json
+- references: /code/validated-examples/2026-11-24/lbm-curved-boundary/README.md
+- references: /code/validated-examples/2026-11-24/lbm-curved-boundary/verification.json
+- gallery: /numerical-methods-atlas/gallery/?lang=ja#lbm-annular-couette-control-ja
+- execution: /numerical-methods-atlas/validation/lbm-annular-couette-control/?lang=ja
+
+Full structured completion evidence: https://hrkoyama.github.io/numerical-methods-atlas/backlog/index.json (record ID: lbm-3).
 
 Japanese original and bilingual page: https://hrkoyama.github.io/numerical-methods-atlas/backlog/?lang=en#lbm-3-en
 
@@ -2810,28 +2401,18 @@ Completion criteria:
 
 Checked completion evidence:
 
-```json
-{
-  "verification": "/code/validated-examples/2026-11-24/radiation-scattering/verification.json",
-  "inputs": [
-    "/code/validated-examples/2026-11-24/radiation-scattering/inputs.json",
-    "/code/validated-examples/2026-11-24/radiation-scattering/acceptance.json",
-    "/code/validated-examples/2026-11-24/radiation-scattering/pre-run-contract.json"
-  ],
-  "plots": [
-    "/code/validated-examples/2026-11-24/radiation-scattering/results/isotropic-scattering-slab-preview.png"
-  ],
-  "code": [
-    "/code/validated-examples/2026-11-24/radiation-scattering/run.py"
-  ],
-  "references": [
-    "/code/validated-examples/2026-11-24/radiation-scattering/README.md",
-    "/code/validated-examples/2026-11-24/radiation-scattering/verification.json"
-  ],
-  "gallery": "/numerical-methods-atlas/gallery/?lang=ja#isotropic-scattering-slab-ja",
-  "execution": "/numerical-methods-atlas/validation/isotropic-scattering-slab/?lang=ja"
-}
-```
+- verification: /code/validated-examples/2026-11-24/radiation-scattering/verification.json
+- inputs: /code/validated-examples/2026-11-24/radiation-scattering/inputs.json
+- inputs: /code/validated-examples/2026-11-24/radiation-scattering/acceptance.json
+- inputs: /code/validated-examples/2026-11-24/radiation-scattering/pre-run-contract.json
+- plots: /code/validated-examples/2026-11-24/radiation-scattering/results/isotropic-scattering-slab-preview.png
+- code: /code/validated-examples/2026-11-24/radiation-scattering/run.py
+- references: /code/validated-examples/2026-11-24/radiation-scattering/README.md
+- references: /code/validated-examples/2026-11-24/radiation-scattering/verification.json
+- gallery: /numerical-methods-atlas/gallery/?lang=ja#isotropic-scattering-slab-ja
+- execution: /numerical-methods-atlas/validation/isotropic-scattering-slab/?lang=ja
+
+Full structured completion evidence: https://hrkoyama.github.io/numerical-methods-atlas/backlog/index.json (record ID: radiation-1).
 
 Japanese original and bilingual page: https://hrkoyama.github.io/numerical-methods-atlas/backlog/?lang=en#radiation-1-en
 
@@ -2893,29 +2474,19 @@ Completion criteria:
 
 Checked completion evidence:
 
-```json
-{
-  "verification": "/code/validated-examples/2026-11-24-r2/radiation-matter/verification.json",
-  "inputs": [
-    "/code/validated-examples/2026-11-24-r2/radiation-matter/inputs.json",
-    "/code/validated-examples/2026-11-24-r2/radiation-matter/acceptance.json",
-    "/code/validated-examples/2026-11-24-r2/radiation-matter/pre-run-contract.json"
-  ],
-  "plots": [
-    "/code/validated-examples/2026-11-24-r2/radiation-matter/results/su-olson-diffusion1996-preview.png",
-    "/code/validated-examples/2026-11-24-r2/radiation-matter/results/su-olson-transport1997-preview.png"
-  ],
-  "code": [
-    "/code/validated-examples/2026-11-24-r2/radiation-matter/run.py"
-  ],
-  "references": [
-    "/code/validated-examples/2026-11-24-r2/radiation-matter/README.md",
-    "/code/validated-examples/2026-11-24-r2/radiation-matter/verification.json"
-  ],
-  "gallery": "/numerical-methods-atlas/gallery/?lang=ja#su-olson-diffusion1996-ja",
-  "execution": "/numerical-methods-atlas/validation/su-olson-diffusion1996/?lang=ja"
-}
-```
+- verification: /code/validated-examples/2026-11-24-r2/radiation-matter/verification.json
+- inputs: /code/validated-examples/2026-11-24-r2/radiation-matter/inputs.json
+- inputs: /code/validated-examples/2026-11-24-r2/radiation-matter/acceptance.json
+- inputs: /code/validated-examples/2026-11-24-r2/radiation-matter/pre-run-contract.json
+- plots: /code/validated-examples/2026-11-24-r2/radiation-matter/results/su-olson-diffusion1996-preview.png
+- plots: /code/validated-examples/2026-11-24-r2/radiation-matter/results/su-olson-transport1997-preview.png
+- code: /code/validated-examples/2026-11-24-r2/radiation-matter/run.py
+- references: /code/validated-examples/2026-11-24-r2/radiation-matter/README.md
+- references: /code/validated-examples/2026-11-24-r2/radiation-matter/verification.json
+- gallery: /numerical-methods-atlas/gallery/?lang=ja#su-olson-diffusion1996-ja
+- execution: /numerical-methods-atlas/validation/su-olson-diffusion1996/?lang=ja
+
+Full structured completion evidence: https://hrkoyama.github.io/numerical-methods-atlas/backlog/index.json (record ID: radiation-2).
 
 Japanese original and bilingual page: https://hrkoyama.github.io/numerical-methods-atlas/backlog/?lang=en#radiation-2-en
 
@@ -2959,29 +2530,19 @@ Completion criteria:
 
 Checked completion evidence:
 
-```json
-{
-  "verification": "/code/validated-examples/2026-11-24/radiation-geometry/verification.json",
-  "inputs": [
-    "/code/validated-examples/2026-11-24/radiation-geometry/inputs.json",
-    "/code/validated-examples/2026-11-24/radiation-geometry/acceptance.json",
-    "/code/validated-examples/2026-11-24/radiation-geometry/pre-run-contract.json"
-  ],
-  "plots": [
-    "/code/validated-examples/2026-11-24/radiation-geometry/results/shadow-absorber2d-preview.png",
-    "/code/validated-examples/2026-11-24/radiation-geometry/results/opposing-beams2d-preview.png"
-  ],
-  "code": [
-    "/code/validated-examples/2026-11-24/radiation-geometry/run.py"
-  ],
-  "references": [
-    "/code/validated-examples/2026-11-24/radiation-geometry/README.md",
-    "/code/validated-examples/2026-11-24/radiation-geometry/verification.json"
-  ],
-  "gallery": "/numerical-methods-atlas/gallery/?lang=ja#shadow-absorber2d-ja",
-  "execution": "/numerical-methods-atlas/validation/shadow-absorber2d/?lang=ja"
-}
-```
+- verification: /code/validated-examples/2026-11-24/radiation-geometry/verification.json
+- inputs: /code/validated-examples/2026-11-24/radiation-geometry/inputs.json
+- inputs: /code/validated-examples/2026-11-24/radiation-geometry/acceptance.json
+- inputs: /code/validated-examples/2026-11-24/radiation-geometry/pre-run-contract.json
+- plots: /code/validated-examples/2026-11-24/radiation-geometry/results/shadow-absorber2d-preview.png
+- plots: /code/validated-examples/2026-11-24/radiation-geometry/results/opposing-beams2d-preview.png
+- code: /code/validated-examples/2026-11-24/radiation-geometry/run.py
+- references: /code/validated-examples/2026-11-24/radiation-geometry/README.md
+- references: /code/validated-examples/2026-11-24/radiation-geometry/verification.json
+- gallery: /numerical-methods-atlas/gallery/?lang=ja#shadow-absorber2d-ja
+- execution: /numerical-methods-atlas/validation/shadow-absorber2d/?lang=ja
+
+Full structured completion evidence: https://hrkoyama.github.io/numerical-methods-atlas/backlog/index.json (record ID: radiation-3).
 
 Japanese original and bilingual page: https://hrkoyama.github.io/numerical-methods-atlas/backlog/?lang=en#radiation-3-en
 
@@ -3025,29 +2586,19 @@ Completion criteria:
 
 Checked completion evidence:
 
-```json
-{
-  "verification": "/code/validated-examples/2026-11-24/stochastic-accuracy/verification.json",
-  "inputs": [
-    "/code/validated-examples/2026-11-24/stochastic-accuracy/inputs.json",
-    "/code/validated-examples/2026-11-24/stochastic-accuracy/acceptance.json",
-    "/code/validated-examples/2026-11-24/stochastic-accuracy/pre-run-contract.json"
-  ],
-  "plots": [
-    "/code/validated-examples/2026-11-24/stochastic-accuracy/results/gbm-weak-moments-preview.png",
-    "/code/validated-examples/2026-11-24/stochastic-accuracy/results/ou-weak-moments-preview.png"
-  ],
-  "code": [
-    "/code/validated-examples/2026-11-24/stochastic-accuracy/run.py"
-  ],
-  "references": [
-    "/code/validated-examples/2026-11-24/stochastic-accuracy/README.md",
-    "/code/validated-examples/2026-11-24/stochastic-accuracy/verification.json"
-  ],
-  "gallery": "/numerical-methods-atlas/gallery/?lang=ja#gbm-sde-ja",
-  "execution": "/numerical-methods-atlas/validation/gbm-weak-moments/?lang=ja"
-}
-```
+- verification: /code/validated-examples/2026-11-24/stochastic-accuracy/verification.json
+- inputs: /code/validated-examples/2026-11-24/stochastic-accuracy/inputs.json
+- inputs: /code/validated-examples/2026-11-24/stochastic-accuracy/acceptance.json
+- inputs: /code/validated-examples/2026-11-24/stochastic-accuracy/pre-run-contract.json
+- plots: /code/validated-examples/2026-11-24/stochastic-accuracy/results/gbm-weak-moments-preview.png
+- plots: /code/validated-examples/2026-11-24/stochastic-accuracy/results/ou-weak-moments-preview.png
+- code: /code/validated-examples/2026-11-24/stochastic-accuracy/run.py
+- references: /code/validated-examples/2026-11-24/stochastic-accuracy/README.md
+- references: /code/validated-examples/2026-11-24/stochastic-accuracy/verification.json
+- gallery: /numerical-methods-atlas/gallery/?lang=ja#gbm-sde-ja
+- execution: /numerical-methods-atlas/validation/gbm-weak-moments/?lang=ja
+
+Full structured completion evidence: https://hrkoyama.github.io/numerical-methods-atlas/backlog/index.json (record ID: stochastic-1).
 
 Japanese original and bilingual page: https://hrkoyama.github.io/numerical-methods-atlas/backlog/?lang=en#stochastic-1-en
 
@@ -3089,28 +2640,18 @@ Completion criteria:
 
 Checked completion evidence:
 
-```json
-{
-  "verification": "/code/validated-examples/2026-11-24/stochastic-estimation/verification.json",
-  "inputs": [
-    "/code/validated-examples/2026-11-24/stochastic-estimation/inputs.json",
-    "/code/validated-examples/2026-11-24/stochastic-estimation/acceptance.json",
-    "/code/validated-examples/2026-11-24/stochastic-estimation/pre-run-contract.json"
-  ],
-  "plots": [
-    "/code/validated-examples/2026-11-24/stochastic-estimation/results/normal-tail-importance-preview.png"
-  ],
-  "code": [
-    "/code/validated-examples/2026-11-24/stochastic-estimation/run.py"
-  ],
-  "references": [
-    "/code/validated-examples/2026-11-24/stochastic-estimation/README.md",
-    "/code/validated-examples/2026-11-24/stochastic-estimation/verification.json"
-  ],
-  "gallery": "/numerical-methods-atlas/gallery/?lang=ja#normal-tail-importance-ja",
-  "execution": "/numerical-methods-atlas/validation/normal-tail-importance/?lang=ja"
-}
-```
+- verification: /code/validated-examples/2026-11-24/stochastic-estimation/verification.json
+- inputs: /code/validated-examples/2026-11-24/stochastic-estimation/inputs.json
+- inputs: /code/validated-examples/2026-11-24/stochastic-estimation/acceptance.json
+- inputs: /code/validated-examples/2026-11-24/stochastic-estimation/pre-run-contract.json
+- plots: /code/validated-examples/2026-11-24/stochastic-estimation/results/normal-tail-importance-preview.png
+- code: /code/validated-examples/2026-11-24/stochastic-estimation/run.py
+- references: /code/validated-examples/2026-11-24/stochastic-estimation/README.md
+- references: /code/validated-examples/2026-11-24/stochastic-estimation/verification.json
+- gallery: /numerical-methods-atlas/gallery/?lang=ja#normal-tail-importance-ja
+- execution: /numerical-methods-atlas/validation/normal-tail-importance/?lang=ja
+
+Full structured completion evidence: https://hrkoyama.github.io/numerical-methods-atlas/backlog/index.json (record ID: stochastic-2).
 
 Japanese original and bilingual page: https://hrkoyama.github.io/numerical-methods-atlas/backlog/?lang=en#stochastic-2-en
 
@@ -3156,28 +2697,18 @@ Completion criteria:
 
 Checked completion evidence:
 
-```json
-{
-  "verification": "/code/validated-examples/2026-11-24/stochastic-estimation/verification.json",
-  "inputs": [
-    "/code/validated-examples/2026-11-24/stochastic-estimation/inputs.json",
-    "/code/validated-examples/2026-11-24/stochastic-estimation/acceptance.json",
-    "/code/validated-examples/2026-11-24/stochastic-estimation/pre-run-contract.json"
-  ],
-  "plots": [
-    "/code/validated-examples/2026-11-24/stochastic-estimation/results/correlated-gaussian-mcmc-preview.png"
-  ],
-  "code": [
-    "/code/validated-examples/2026-11-24/stochastic-estimation/run.py"
-  ],
-  "references": [
-    "/code/validated-examples/2026-11-24/stochastic-estimation/README.md",
-    "/code/validated-examples/2026-11-24/stochastic-estimation/verification.json"
-  ],
-  "gallery": "/numerical-methods-atlas/gallery/?lang=ja#correlated-gaussian-mcmc-ja",
-  "execution": "/numerical-methods-atlas/validation/correlated-gaussian-mcmc/?lang=ja"
-}
-```
+- verification: /code/validated-examples/2026-11-24/stochastic-estimation/verification.json
+- inputs: /code/validated-examples/2026-11-24/stochastic-estimation/inputs.json
+- inputs: /code/validated-examples/2026-11-24/stochastic-estimation/acceptance.json
+- inputs: /code/validated-examples/2026-11-24/stochastic-estimation/pre-run-contract.json
+- plots: /code/validated-examples/2026-11-24/stochastic-estimation/results/correlated-gaussian-mcmc-preview.png
+- code: /code/validated-examples/2026-11-24/stochastic-estimation/run.py
+- references: /code/validated-examples/2026-11-24/stochastic-estimation/README.md
+- references: /code/validated-examples/2026-11-24/stochastic-estimation/verification.json
+- gallery: /numerical-methods-atlas/gallery/?lang=ja#correlated-gaussian-mcmc-ja
+- execution: /numerical-methods-atlas/validation/correlated-gaussian-mcmc/?lang=ja
+
+Full structured completion evidence: https://hrkoyama.github.io/numerical-methods-atlas/backlog/index.json (record ID: stochastic-3).
 
 Japanese original and bilingual page: https://hrkoyama.github.io/numerical-methods-atlas/backlog/?lang=en#stochastic-3-en
 
@@ -3219,28 +2750,18 @@ Completion criteria:
 
 Checked completion evidence:
 
-```json
-{
-  "verification": "/code/validated-examples/2026-11-24/stochastic-accuracy/verification.json",
-  "inputs": [
-    "/code/validated-examples/2026-11-24/stochastic-accuracy/inputs.json",
-    "/code/validated-examples/2026-11-24/stochastic-accuracy/acceptance.json",
-    "/code/validated-examples/2026-11-24/stochastic-accuracy/pre-run-contract.json"
-  ],
-  "plots": [
-    "/code/validated-examples/2026-11-24/stochastic-accuracy/results/gbm-milstein-strong-preview.png"
-  ],
-  "code": [
-    "/code/validated-examples/2026-11-24/stochastic-accuracy/run.py"
-  ],
-  "references": [
-    "/code/validated-examples/2026-11-24/stochastic-accuracy/README.md",
-    "/code/validated-examples/2026-11-24/stochastic-accuracy/verification.json"
-  ],
-  "gallery": "/numerical-methods-atlas/gallery/?lang=ja#gbm-sde-ja",
-  "execution": "/numerical-methods-atlas/validation/gbm-milstein-strong/?lang=ja"
-}
-```
+- verification: /code/validated-examples/2026-11-24/stochastic-accuracy/verification.json
+- inputs: /code/validated-examples/2026-11-24/stochastic-accuracy/inputs.json
+- inputs: /code/validated-examples/2026-11-24/stochastic-accuracy/acceptance.json
+- inputs: /code/validated-examples/2026-11-24/stochastic-accuracy/pre-run-contract.json
+- plots: /code/validated-examples/2026-11-24/stochastic-accuracy/results/gbm-milstein-strong-preview.png
+- code: /code/validated-examples/2026-11-24/stochastic-accuracy/run.py
+- references: /code/validated-examples/2026-11-24/stochastic-accuracy/README.md
+- references: /code/validated-examples/2026-11-24/stochastic-accuracy/verification.json
+- gallery: /numerical-methods-atlas/gallery/?lang=ja#gbm-sde-ja
+- execution: /numerical-methods-atlas/validation/gbm-milstein-strong/?lang=ja
+
+Full structured completion evidence: https://hrkoyama.github.io/numerical-methods-atlas/backlog/index.json (record ID: stochastic-4).
 
 Japanese original and bilingual page: https://hrkoyama.github.io/numerical-methods-atlas/backlog/?lang=en#stochastic-4-en
 
@@ -3283,29 +2804,19 @@ Completion criteria:
 
 Checked completion evidence:
 
-```json
-{
-  "verification": "/code/validated-examples/2026-11-24-r2/maxwell-cylinder/verification.json",
-  "inputs": [
-    "/code/validated-examples/2026-11-24-r2/maxwell-cylinder/inputs.json",
-    "/code/validated-examples/2026-11-24-r2/maxwell-cylinder/acceptance.json",
-    "/code/validated-examples/2026-11-24-r2/maxwell-cylinder/pre-run-contract.json"
-  ],
-  "plots": [
-    "/code/validated-examples/2026-11-24-r2/maxwell-cylinder/results/cylinder-mie2d-preview.png"
-  ],
-  "code": [
-    "/code/validated-examples/2026-11-24-r2/maxwell-cylinder/run.py"
-  ],
-  "references": [
-    "/code/validated-examples/2026-11-24-r2/maxwell-cylinder/README.md",
-    "/code/validated-examples/2026-11-24-r2/maxwell-cylinder/cases.json",
-    "/numerical-methods-atlas/validation/verification/2026-11-24-batch48-57-public.json"
-  ],
-  "gallery": "/numerical-methods-atlas/gallery/?lang=ja#cylinder-mie2d-ja",
-  "execution": "/numerical-methods-atlas/validation/cylinder-mie2d/?lang=ja"
-}
-```
+- verification: /code/validated-examples/2026-11-24-r2/maxwell-cylinder/verification.json
+- inputs: /code/validated-examples/2026-11-24-r2/maxwell-cylinder/inputs.json
+- inputs: /code/validated-examples/2026-11-24-r2/maxwell-cylinder/acceptance.json
+- inputs: /code/validated-examples/2026-11-24-r2/maxwell-cylinder/pre-run-contract.json
+- plots: /code/validated-examples/2026-11-24-r2/maxwell-cylinder/results/cylinder-mie2d-preview.png
+- code: /code/validated-examples/2026-11-24-r2/maxwell-cylinder/run.py
+- references: /code/validated-examples/2026-11-24-r2/maxwell-cylinder/README.md
+- references: /code/validated-examples/2026-11-24-r2/maxwell-cylinder/cases.json
+- references: /numerical-methods-atlas/validation/verification/2026-11-24-batch48-57-public.json
+- gallery: /numerical-methods-atlas/gallery/?lang=ja#cylinder-mie2d-ja
+- execution: /numerical-methods-atlas/validation/cylinder-mie2d/?lang=ja
+
+Full structured completion evidence: https://hrkoyama.github.io/numerical-methods-atlas/backlog/index.json (record ID: maxwell-fdtd-1).
 
 Japanese original and bilingual page: https://hrkoyama.github.io/numerical-methods-atlas/backlog/?lang=en#maxwell-fdtd-1-en
 
@@ -3343,29 +2854,19 @@ Completion criteria:
 
 Checked completion evidence:
 
-```json
-{
-  "verification": "/code/validated-examples/2026-11-24-r2/maxwell-lorentz/verification.json",
-  "inputs": [
-    "/code/validated-examples/2026-11-24-r2/maxwell-lorentz/inputs.json",
-    "/code/validated-examples/2026-11-24-r2/maxwell-lorentz/acceptance.json",
-    "/code/validated-examples/2026-11-24-r2/maxwell-lorentz/pre-run-contract.json"
-  ],
-  "plots": [
-    "/code/validated-examples/2026-11-24-r2/maxwell-lorentz/results/lorentz-oblique-sp-preview.png"
-  ],
-  "code": [
-    "/code/validated-examples/2026-11-24-r2/maxwell-lorentz/run.py"
-  ],
-  "references": [
-    "/code/validated-examples/2026-11-24-r2/maxwell-lorentz/README.md",
-    "/code/validated-examples/2026-11-24-r2/maxwell-lorentz/cases.json",
-    "/numerical-methods-atlas/validation/verification/2026-11-24-batch48-57-public.json"
-  ],
-  "gallery": "/numerical-methods-atlas/gallery/?lang=ja#lorentz-oblique-sp-ja",
-  "execution": "/numerical-methods-atlas/validation/lorentz-oblique-sp/?lang=ja"
-}
-```
+- verification: /code/validated-examples/2026-11-24-r2/maxwell-lorentz/verification.json
+- inputs: /code/validated-examples/2026-11-24-r2/maxwell-lorentz/inputs.json
+- inputs: /code/validated-examples/2026-11-24-r2/maxwell-lorentz/acceptance.json
+- inputs: /code/validated-examples/2026-11-24-r2/maxwell-lorentz/pre-run-contract.json
+- plots: /code/validated-examples/2026-11-24-r2/maxwell-lorentz/results/lorentz-oblique-sp-preview.png
+- code: /code/validated-examples/2026-11-24-r2/maxwell-lorentz/run.py
+- references: /code/validated-examples/2026-11-24-r2/maxwell-lorentz/README.md
+- references: /code/validated-examples/2026-11-24-r2/maxwell-lorentz/cases.json
+- references: /numerical-methods-atlas/validation/verification/2026-11-24-batch48-57-public.json
+- gallery: /numerical-methods-atlas/gallery/?lang=ja#lorentz-oblique-sp-ja
+- execution: /numerical-methods-atlas/validation/lorentz-oblique-sp/?lang=ja
+
+Full structured completion evidence: https://hrkoyama.github.io/numerical-methods-atlas/backlog/index.json (record ID: maxwell-fdtd-2).
 
 Japanese original and bilingual page: https://hrkoyama.github.io/numerical-methods-atlas/backlog/?lang=en#maxwell-fdtd-2-en
 
@@ -3405,29 +2906,19 @@ Completion criteria:
 
 Checked completion evidence:
 
-```json
-{
-  "verification": "/code/validated-examples/2026-11-24-r2/maxwell-grazing/verification.json",
-  "inputs": [
-    "/code/validated-examples/2026-11-24-r2/maxwell-grazing/inputs.json",
-    "/code/validated-examples/2026-11-24-r2/maxwell-grazing/acceptance.json",
-    "/code/validated-examples/2026-11-24-r2/maxwell-grazing/pre-run-contract.json"
-  ],
-  "plots": [
-    "/code/validated-examples/2026-11-24-r2/maxwell-grazing/results/dispersive-grazing-pml-preview.png"
-  ],
-  "code": [
-    "/code/validated-examples/2026-11-24-r2/maxwell-grazing/run.py"
-  ],
-  "references": [
-    "/code/validated-examples/2026-11-24-r2/maxwell-grazing/README.md",
-    "/code/validated-examples/2026-11-24-r2/maxwell-grazing/cases.json",
-    "/numerical-methods-atlas/validation/verification/2026-11-24-batch48-57-public.json"
-  ],
-  "gallery": "/numerical-methods-atlas/gallery/?lang=ja#dispersive-grazing-pml-ja",
-  "execution": "/numerical-methods-atlas/validation/dispersive-grazing-pml/?lang=ja"
-}
-```
+- verification: /code/validated-examples/2026-11-24-r2/maxwell-grazing/verification.json
+- inputs: /code/validated-examples/2026-11-24-r2/maxwell-grazing/inputs.json
+- inputs: /code/validated-examples/2026-11-24-r2/maxwell-grazing/acceptance.json
+- inputs: /code/validated-examples/2026-11-24-r2/maxwell-grazing/pre-run-contract.json
+- plots: /code/validated-examples/2026-11-24-r2/maxwell-grazing/results/dispersive-grazing-pml-preview.png
+- code: /code/validated-examples/2026-11-24-r2/maxwell-grazing/run.py
+- references: /code/validated-examples/2026-11-24-r2/maxwell-grazing/README.md
+- references: /code/validated-examples/2026-11-24-r2/maxwell-grazing/cases.json
+- references: /numerical-methods-atlas/validation/verification/2026-11-24-batch48-57-public.json
+- gallery: /numerical-methods-atlas/gallery/?lang=ja#dispersive-grazing-pml-ja
+- execution: /numerical-methods-atlas/validation/dispersive-grazing-pml/?lang=ja
+
+Full structured completion evidence: https://hrkoyama.github.io/numerical-methods-atlas/backlog/index.json (record ID: maxwell-fdtd-3).
 
 Japanese original and bilingual page: https://hrkoyama.github.io/numerical-methods-atlas/backlog/?lang=en#maxwell-fdtd-3-en
 
@@ -3474,29 +2965,19 @@ Completion criteria:
 
 Checked completion evidence:
 
-```json
-{
-  "verification": "/code/validated-examples/2026-11-24-r3/linear-algebra-spectral/verification.json",
-  "inputs": [
-    "/code/validated-examples/2026-11-24-r3/linear-algebra-spectral/inputs.json",
-    "/code/validated-examples/2026-11-24-r3/linear-algebra-spectral/acceptance.json",
-    "/code/validated-examples/2026-11-24-r3/linear-algebra-spectral/pre-run-contract.json"
-  ],
-  "plots": [
-    "/code/validated-examples/2026-11-24-r3/linear-algebra-spectral/results/pivoted-direct-refinement-preview.png"
-  ],
-  "code": [
-    "/code/validated-examples/2026-11-24-r3/linear-algebra-spectral/run.py"
-  ],
-  "references": [
-    "/code/validated-examples/2026-11-24-r3/linear-algebra-spectral/README.md",
-    "/code/validated-examples/2026-11-24-r3/linear-algebra-spectral/cases.json",
-    "/numerical-methods-atlas/validation/verification/2026-11-24-batch48-57-public.json"
-  ],
-  "gallery": "/numerical-methods-atlas/gallery/?lang=ja#pivoted-direct-refinement-ja",
-  "execution": "/numerical-methods-atlas/validation/pivoted-direct-refinement/?lang=ja"
-}
-```
+- verification: /code/validated-examples/2026-11-24-r3/linear-algebra-spectral/verification.json
+- inputs: /code/validated-examples/2026-11-24-r3/linear-algebra-spectral/inputs.json
+- inputs: /code/validated-examples/2026-11-24-r3/linear-algebra-spectral/acceptance.json
+- inputs: /code/validated-examples/2026-11-24-r3/linear-algebra-spectral/pre-run-contract.json
+- plots: /code/validated-examples/2026-11-24-r3/linear-algebra-spectral/results/pivoted-direct-refinement-preview.png
+- code: /code/validated-examples/2026-11-24-r3/linear-algebra-spectral/run.py
+- references: /code/validated-examples/2026-11-24-r3/linear-algebra-spectral/README.md
+- references: /code/validated-examples/2026-11-24-r3/linear-algebra-spectral/cases.json
+- references: /numerical-methods-atlas/validation/verification/2026-11-24-batch48-57-public.json
+- gallery: /numerical-methods-atlas/gallery/?lang=ja#pivoted-direct-refinement-ja
+- execution: /numerical-methods-atlas/validation/pivoted-direct-refinement/?lang=ja
+
+Full structured completion evidence: https://hrkoyama.github.io/numerical-methods-atlas/backlog/index.json (record ID: linear-algebra-1).
 
 Japanese original and bilingual page: https://hrkoyama.github.io/numerical-methods-atlas/backlog/?lang=en#linear-algebra-1-en
 
@@ -3539,29 +3020,19 @@ Completion criteria:
 
 Checked completion evidence:
 
-```json
-{
-  "verification": "/code/validated-examples/2026-11-24-r3/linear-algebra-spectral/verification.json",
-  "inputs": [
-    "/code/validated-examples/2026-11-24-r3/linear-algebra-spectral/inputs.json",
-    "/code/validated-examples/2026-11-24-r3/linear-algebra-spectral/acceptance.json",
-    "/code/validated-examples/2026-11-24-r3/linear-algebra-spectral/pre-run-contract.json"
-  ],
-  "plots": [
-    "/code/validated-examples/2026-11-24-r3/linear-algebra-spectral/results/symmetric-saddle-minres-preview.png"
-  ],
-  "code": [
-    "/code/validated-examples/2026-11-24-r3/linear-algebra-spectral/run.py"
-  ],
-  "references": [
-    "/code/validated-examples/2026-11-24-r3/linear-algebra-spectral/README.md",
-    "/code/validated-examples/2026-11-24-r3/linear-algebra-spectral/cases.json",
-    "/numerical-methods-atlas/validation/verification/2026-11-24-batch48-57-public.json"
-  ],
-  "gallery": "/numerical-methods-atlas/gallery/?lang=ja#symmetric-saddle-minres-ja",
-  "execution": "/numerical-methods-atlas/validation/symmetric-saddle-minres/?lang=ja"
-}
-```
+- verification: /code/validated-examples/2026-11-24-r3/linear-algebra-spectral/verification.json
+- inputs: /code/validated-examples/2026-11-24-r3/linear-algebra-spectral/inputs.json
+- inputs: /code/validated-examples/2026-11-24-r3/linear-algebra-spectral/acceptance.json
+- inputs: /code/validated-examples/2026-11-24-r3/linear-algebra-spectral/pre-run-contract.json
+- plots: /code/validated-examples/2026-11-24-r3/linear-algebra-spectral/results/symmetric-saddle-minres-preview.png
+- code: /code/validated-examples/2026-11-24-r3/linear-algebra-spectral/run.py
+- references: /code/validated-examples/2026-11-24-r3/linear-algebra-spectral/README.md
+- references: /code/validated-examples/2026-11-24-r3/linear-algebra-spectral/cases.json
+- references: /numerical-methods-atlas/validation/verification/2026-11-24-batch48-57-public.json
+- gallery: /numerical-methods-atlas/gallery/?lang=ja#symmetric-saddle-minres-ja
+- execution: /numerical-methods-atlas/validation/symmetric-saddle-minres/?lang=ja
+
+Full structured completion evidence: https://hrkoyama.github.io/numerical-methods-atlas/backlog/index.json (record ID: linear-algebra-2).
 
 Japanese original and bilingual page: https://hrkoyama.github.io/numerical-methods-atlas/backlog/?lang=en#linear-algebra-2-en
 
@@ -3609,29 +3080,19 @@ Completion criteria:
 
 Checked completion evidence:
 
-```json
-{
-  "verification": "/code/validated-examples/2026-11-24-r3/linear-algebra-spectral/verification.json",
-  "inputs": [
-    "/code/validated-examples/2026-11-24-r3/linear-algebra-spectral/inputs.json",
-    "/code/validated-examples/2026-11-24-r3/linear-algebra-spectral/acceptance.json",
-    "/code/validated-examples/2026-11-24-r3/linear-algebra-spectral/pre-run-contract.json"
-  ],
-  "plots": [
-    "/code/validated-examples/2026-11-24-r3/linear-algebra-spectral/results/restarted-shift-invert-preview.png"
-  ],
-  "code": [
-    "/code/validated-examples/2026-11-24-r3/linear-algebra-spectral/run.py"
-  ],
-  "references": [
-    "/code/validated-examples/2026-11-24-r3/linear-algebra-spectral/README.md",
-    "/code/validated-examples/2026-11-24-r3/linear-algebra-spectral/cases.json",
-    "/numerical-methods-atlas/validation/verification/2026-11-24-batch48-57-public.json"
-  ],
-  "gallery": "/numerical-methods-atlas/gallery/?lang=ja#restarted-shift-invert-ja",
-  "execution": "/numerical-methods-atlas/validation/restarted-shift-invert/?lang=ja"
-}
-```
+- verification: /code/validated-examples/2026-11-24-r3/linear-algebra-spectral/verification.json
+- inputs: /code/validated-examples/2026-11-24-r3/linear-algebra-spectral/inputs.json
+- inputs: /code/validated-examples/2026-11-24-r3/linear-algebra-spectral/acceptance.json
+- inputs: /code/validated-examples/2026-11-24-r3/linear-algebra-spectral/pre-run-contract.json
+- plots: /code/validated-examples/2026-11-24-r3/linear-algebra-spectral/results/restarted-shift-invert-preview.png
+- code: /code/validated-examples/2026-11-24-r3/linear-algebra-spectral/run.py
+- references: /code/validated-examples/2026-11-24-r3/linear-algebra-spectral/README.md
+- references: /code/validated-examples/2026-11-24-r3/linear-algebra-spectral/cases.json
+- references: /numerical-methods-atlas/validation/verification/2026-11-24-batch48-57-public.json
+- gallery: /numerical-methods-atlas/gallery/?lang=ja#restarted-shift-invert-ja
+- execution: /numerical-methods-atlas/validation/restarted-shift-invert/?lang=ja
+
+Full structured completion evidence: https://hrkoyama.github.io/numerical-methods-atlas/backlog/index.json (record ID: eigenvalues-1).
 
 Japanese original and bilingual page: https://hrkoyama.github.io/numerical-methods-atlas/backlog/?lang=en#eigenvalues-1-en
 
@@ -3681,29 +3142,19 @@ Completion criteria:
 
 Checked completion evidence:
 
-```json
-{
-  "verification": "/code/validated-examples/2026-11-24-r3/linear-algebra-spectral/verification.json",
-  "inputs": [
-    "/code/validated-examples/2026-11-24-r3/linear-algebra-spectral/inputs.json",
-    "/code/validated-examples/2026-11-24-r3/linear-algebra-spectral/acceptance.json",
-    "/code/validated-examples/2026-11-24-r3/linear-algebra-spectral/pre-run-contract.json"
-  ],
-  "plots": [
-    "/code/validated-examples/2026-11-24-r3/linear-algebra-spectral/results/fem-mass-eigen-preview.png"
-  ],
-  "code": [
-    "/code/validated-examples/2026-11-24-r3/linear-algebra-spectral/run.py"
-  ],
-  "references": [
-    "/code/validated-examples/2026-11-24-r3/linear-algebra-spectral/README.md",
-    "/code/validated-examples/2026-11-24-r3/linear-algebra-spectral/cases.json",
-    "/numerical-methods-atlas/validation/verification/2026-11-24-batch48-57-public.json"
-  ],
-  "gallery": "/numerical-methods-atlas/gallery/?lang=ja#fem-mass-eigen-ja",
-  "execution": "/numerical-methods-atlas/validation/fem-mass-eigen/?lang=ja"
-}
-```
+- verification: /code/validated-examples/2026-11-24-r3/linear-algebra-spectral/verification.json
+- inputs: /code/validated-examples/2026-11-24-r3/linear-algebra-spectral/inputs.json
+- inputs: /code/validated-examples/2026-11-24-r3/linear-algebra-spectral/acceptance.json
+- inputs: /code/validated-examples/2026-11-24-r3/linear-algebra-spectral/pre-run-contract.json
+- plots: /code/validated-examples/2026-11-24-r3/linear-algebra-spectral/results/fem-mass-eigen-preview.png
+- code: /code/validated-examples/2026-11-24-r3/linear-algebra-spectral/run.py
+- references: /code/validated-examples/2026-11-24-r3/linear-algebra-spectral/README.md
+- references: /code/validated-examples/2026-11-24-r3/linear-algebra-spectral/cases.json
+- references: /numerical-methods-atlas/validation/verification/2026-11-24-batch48-57-public.json
+- gallery: /numerical-methods-atlas/gallery/?lang=ja#fem-mass-eigen-ja
+- execution: /numerical-methods-atlas/validation/fem-mass-eigen/?lang=ja
+
+Full structured completion evidence: https://hrkoyama.github.io/numerical-methods-atlas/backlog/index.json (record ID: eigenvalues-2).
 
 Japanese original and bilingual page: https://hrkoyama.github.io/numerical-methods-atlas/backlog/?lang=en#eigenvalues-2-en
 
@@ -3747,22 +3198,15 @@ Completion criteria:
 
 Checked completion evidence:
 
-```json
-{
-  "targets": [
-    "/catalog/atlas-method-primary-references.json",
-    "/catalog/atlas-detailed-reading.json"
-  ],
-  "proof": [
-    "/catalog/atlas-method-primary-references.json",
-    "/catalog/atlas-detailed-reading.json"
-  ],
-  "note": "Selected Lanczos original NIST pages266–267/271 were visually checked. Selected Arnoldi original-paper prose was read from a disclosed public OCR copy; the original scan/equation symbols remain unverified and AMS requests returned403. This is source curation, not another numerical implementation.",
-  "references": [
-    "/numerical-methods-atlas/validation/verification/2026-11-24-batch48-57-public.json"
-  ]
-}
-```
+- targets: /catalog/atlas-method-primary-references.json
+- targets: /catalog/atlas-detailed-reading.json
+- proof: /catalog/atlas-method-primary-references.json
+- proof: /catalog/atlas-detailed-reading.json
+- references: /numerical-methods-atlas/validation/verification/2026-11-24-batch48-57-public.json
+
+Full structured completion evidence: https://hrkoyama.github.io/numerical-methods-atlas/backlog/index.json (record ID: eigenvalues-3).
+
+Completion note: Selected Lanczos original NIST pages266–267/271 were visually checked. Selected Arnoldi original-paper prose was read from a disclosed public OCR copy; the original scan/equation symbols remain unverified and AMS requests returned403. This is source curation, not another numerical implementation.
 
 Japanese original and bilingual page: https://hrkoyama.github.io/numerical-methods-atlas/backlog/?lang=en#eigenvalues-3-en
 
@@ -3807,29 +3251,19 @@ Completion criteria:
 
 Checked completion evidence:
 
-```json
-{
-  "verification": "/code/validated-examples/2026-11-24-r2/bratu-continuation-jfnk/verification.json",
-  "inputs": [
-    "/code/validated-examples/2026-11-24-r2/bratu-continuation-jfnk/inputs.json",
-    "/code/validated-examples/2026-11-24-r2/bratu-continuation-jfnk/acceptance.json",
-    "/code/validated-examples/2026-11-24-r2/bratu-continuation-jfnk/pre-run-contract.json"
-  ],
-  "plots": [
-    "/code/validated-examples/2026-11-24-r2/bratu-continuation-jfnk/results/bratu-fold-continuation-preview.png"
-  ],
-  "code": [
-    "/code/validated-examples/2026-11-24-r2/bratu-continuation-jfnk/run.py"
-  ],
-  "references": [
-    "/code/validated-examples/2026-11-24-r2/bratu-continuation-jfnk/README.md",
-    "/code/validated-examples/2026-11-24-r2/bratu-continuation-jfnk/cases.json",
-    "/numerical-methods-atlas/validation/verification/2026-11-24-batch48-57-public.json"
-  ],
-  "gallery": "/numerical-methods-atlas/gallery/?lang=ja#bratu-fold-continuation-ja",
-  "execution": "/numerical-methods-atlas/validation/bratu-fold-continuation/?lang=ja"
-}
-```
+- verification: /code/validated-examples/2026-11-24-r2/bratu-continuation-jfnk/verification.json
+- inputs: /code/validated-examples/2026-11-24-r2/bratu-continuation-jfnk/inputs.json
+- inputs: /code/validated-examples/2026-11-24-r2/bratu-continuation-jfnk/acceptance.json
+- inputs: /code/validated-examples/2026-11-24-r2/bratu-continuation-jfnk/pre-run-contract.json
+- plots: /code/validated-examples/2026-11-24-r2/bratu-continuation-jfnk/results/bratu-fold-continuation-preview.png
+- code: /code/validated-examples/2026-11-24-r2/bratu-continuation-jfnk/run.py
+- references: /code/validated-examples/2026-11-24-r2/bratu-continuation-jfnk/README.md
+- references: /code/validated-examples/2026-11-24-r2/bratu-continuation-jfnk/cases.json
+- references: /numerical-methods-atlas/validation/verification/2026-11-24-batch48-57-public.json
+- gallery: /numerical-methods-atlas/gallery/?lang=ja#bratu-fold-continuation-ja
+- execution: /numerical-methods-atlas/validation/bratu-fold-continuation/?lang=ja
+
+Full structured completion evidence: https://hrkoyama.github.io/numerical-methods-atlas/backlog/index.json (record ID: nonlinear-1).
 
 Japanese original and bilingual page: https://hrkoyama.github.io/numerical-methods-atlas/backlog/?lang=en#nonlinear-1-en
 
@@ -3878,29 +3312,19 @@ Completion criteria:
 
 Checked completion evidence:
 
-```json
-{
-  "verification": "/code/validated-examples/2026-11-24-r2/bratu-continuation-jfnk/verification.json",
-  "inputs": [
-    "/code/validated-examples/2026-11-24-r2/bratu-continuation-jfnk/inputs.json",
-    "/code/validated-examples/2026-11-24-r2/bratu-continuation-jfnk/acceptance.json",
-    "/code/validated-examples/2026-11-24-r2/bratu-continuation-jfnk/pre-run-contract.json"
-  ],
-  "plots": [
-    "/code/validated-examples/2026-11-24-r2/bratu-continuation-jfnk/results/bratu-matrix-free-jfnk-preview.png"
-  ],
-  "code": [
-    "/code/validated-examples/2026-11-24-r2/bratu-continuation-jfnk/run.py"
-  ],
-  "references": [
-    "/code/validated-examples/2026-11-24-r2/bratu-continuation-jfnk/README.md",
-    "/code/validated-examples/2026-11-24-r2/bratu-continuation-jfnk/cases.json",
-    "/numerical-methods-atlas/validation/verification/2026-11-24-batch48-57-public.json"
-  ],
-  "gallery": "/numerical-methods-atlas/gallery/?lang=ja#bratu-matrix-free-jfnk-ja",
-  "execution": "/numerical-methods-atlas/validation/bratu-matrix-free-jfnk/?lang=ja"
-}
-```
+- verification: /code/validated-examples/2026-11-24-r2/bratu-continuation-jfnk/verification.json
+- inputs: /code/validated-examples/2026-11-24-r2/bratu-continuation-jfnk/inputs.json
+- inputs: /code/validated-examples/2026-11-24-r2/bratu-continuation-jfnk/acceptance.json
+- inputs: /code/validated-examples/2026-11-24-r2/bratu-continuation-jfnk/pre-run-contract.json
+- plots: /code/validated-examples/2026-11-24-r2/bratu-continuation-jfnk/results/bratu-matrix-free-jfnk-preview.png
+- code: /code/validated-examples/2026-11-24-r2/bratu-continuation-jfnk/run.py
+- references: /code/validated-examples/2026-11-24-r2/bratu-continuation-jfnk/README.md
+- references: /code/validated-examples/2026-11-24-r2/bratu-continuation-jfnk/cases.json
+- references: /numerical-methods-atlas/validation/verification/2026-11-24-batch48-57-public.json
+- gallery: /numerical-methods-atlas/gallery/?lang=ja#bratu-matrix-free-jfnk-ja
+- execution: /numerical-methods-atlas/validation/bratu-matrix-free-jfnk/?lang=ja
+
+Full structured completion evidence: https://hrkoyama.github.io/numerical-methods-atlas/backlog/index.json (record ID: nonlinear-2).
 
 Japanese original and bilingual page: https://hrkoyama.github.io/numerical-methods-atlas/backlog/?lang=en#nonlinear-2-en
 
@@ -3939,35 +3363,23 @@ Completion criteria:
 
 Checked completion evidence:
 
-```json
-{
-  "verification": "/numerical-methods-atlas/validation/verification/2026-11-24-batch58-67-public.json",
-  "inputs": [
-    "/code/validated-examples/2026-11-24/globalization-controls/inputs.json",
-    "/code/validated-examples/2026-11-24/globalization-controls/acceptance.json",
-    "/code/validated-examples/2026-11-24/globalization-controls/pre-run-contract.json"
-  ],
-  "plots": [
-    "/code/validated-examples/2026-11-24/globalization-controls/results/globalization-difficult-starts.png",
-    "/code/validated-examples/2026-11-24/globalization-controls/results/globalization-difficult-starts-preview.png"
-  ],
-  "code": [
-    "/code/validated-examples/2026-11-24/globalization-controls/run.py"
-  ],
-  "references": [
-    "/code/validated-examples/2026-11-24/globalization-controls/README.md",
-    "/code/validated-examples/2026-11-24/globalization-controls/cases.json",
-    "/numerical-methods-atlas/validation/verification/2026-11-24-batch58-67-public.json",
-    "/code/validated-examples/2026-11-24/globalization-controls/verification.json"
-  ],
-  "gallery": "/numerical-methods-atlas/gallery/?lang=ja#globalization-difficult-starts-ja",
-  "execution": "/numerical-methods-atlas/validation/globalization-difficult-starts/?lang=ja#globalization-difficult-starts-ja-measurements",
-  "note": {
-    "ja": "固定入力の正規source実行と独立展開ZIPのpytest/全入力再実行が合格。これは保存した局所科学検証で、同一SHAのHR公開後HTTP/UI/外部Linux確認の完了を意味しません。",
-    "en": "Canonical source execution and independently extracted ZIP pytest/all-input reruns passed. This is saved local scientific verification, not a claim that same-SHA post-publication HR HTTP/UI/external Linux checks are complete."
-  }
-}
-```
+- verification: /numerical-methods-atlas/validation/verification/2026-11-24-batch58-67-public.json
+- inputs: /code/validated-examples/2026-11-24/globalization-controls/inputs.json
+- inputs: /code/validated-examples/2026-11-24/globalization-controls/acceptance.json
+- inputs: /code/validated-examples/2026-11-24/globalization-controls/pre-run-contract.json
+- plots: /code/validated-examples/2026-11-24/globalization-controls/results/globalization-difficult-starts.png
+- plots: /code/validated-examples/2026-11-24/globalization-controls/results/globalization-difficult-starts-preview.png
+- code: /code/validated-examples/2026-11-24/globalization-controls/run.py
+- references: /code/validated-examples/2026-11-24/globalization-controls/README.md
+- references: /code/validated-examples/2026-11-24/globalization-controls/cases.json
+- references: /numerical-methods-atlas/validation/verification/2026-11-24-batch58-67-public.json
+- references: /code/validated-examples/2026-11-24/globalization-controls/verification.json
+- gallery: /numerical-methods-atlas/gallery/?lang=ja#globalization-difficult-starts-ja
+- execution: /numerical-methods-atlas/validation/globalization-difficult-starts/?lang=ja#globalization-difficult-starts-ja-measurements
+
+Full structured completion evidence: https://hrkoyama.github.io/numerical-methods-atlas/backlog/index.json (record ID: nonlinear-3).
+
+Completion note: Canonical source execution and independently extracted ZIP pytest/all-input reruns passed. This is saved local scientific verification, not a claim that same-SHA post-publication HR HTTP/UI/external Linux checks are complete.
 
 Japanese original and bilingual page: https://hrkoyama.github.io/numerical-methods-atlas/backlog/?lang=en#nonlinear-3-en
 
@@ -4012,35 +3424,23 @@ Completion criteria:
 
 Checked completion evidence:
 
-```json
-{
-  "verification": "/numerical-methods-atlas/validation/verification/2026-11-24-batch58-67-public.json",
-  "inputs": [
-    "/code/validated-examples/2026-11-24/reverse-higher-ad/inputs.json",
-    "/code/validated-examples/2026-11-24/reverse-higher-ad/acceptance.json",
-    "/code/validated-examples/2026-11-24/reverse-higher-ad/pre-run-contract.json"
-  ],
-  "plots": [
-    "/code/validated-examples/2026-11-24/reverse-higher-ad/results/reverse-vjp-duality.png",
-    "/code/validated-examples/2026-11-24/reverse-higher-ad/results/reverse-vjp-duality-preview.png"
-  ],
-  "code": [
-    "/code/validated-examples/2026-11-24/reverse-higher-ad/run.py"
-  ],
-  "references": [
-    "/code/validated-examples/2026-11-24/reverse-higher-ad/README.md",
-    "/code/validated-examples/2026-11-24/reverse-higher-ad/cases.json",
-    "/numerical-methods-atlas/validation/verification/2026-11-24-batch58-67-public.json",
-    "/code/validated-examples/2026-11-24/reverse-higher-ad/verification.json"
-  ],
-  "gallery": "/numerical-methods-atlas/gallery/?lang=ja#reverse-vjp-duality-ja",
-  "execution": "/numerical-methods-atlas/validation/reverse-vjp-duality/?lang=ja#reverse-vjp-duality-ja-measurements",
-  "note": {
-    "ja": "固定入力の正規source実行と独立展開ZIPのpytest/全入力再実行が合格。これは保存した局所科学検証で、同一SHAのHR公開後HTTP/UI/外部Linux確認の完了を意味しません。",
-    "en": "Canonical source execution and independently extracted ZIP pytest/all-input reruns passed. This is saved local scientific verification, not a claim that same-SHA post-publication HR HTTP/UI/external Linux checks are complete."
-  }
-}
-```
+- verification: /numerical-methods-atlas/validation/verification/2026-11-24-batch58-67-public.json
+- inputs: /code/validated-examples/2026-11-24/reverse-higher-ad/inputs.json
+- inputs: /code/validated-examples/2026-11-24/reverse-higher-ad/acceptance.json
+- inputs: /code/validated-examples/2026-11-24/reverse-higher-ad/pre-run-contract.json
+- plots: /code/validated-examples/2026-11-24/reverse-higher-ad/results/reverse-vjp-duality.png
+- plots: /code/validated-examples/2026-11-24/reverse-higher-ad/results/reverse-vjp-duality-preview.png
+- code: /code/validated-examples/2026-11-24/reverse-higher-ad/run.py
+- references: /code/validated-examples/2026-11-24/reverse-higher-ad/README.md
+- references: /code/validated-examples/2026-11-24/reverse-higher-ad/cases.json
+- references: /numerical-methods-atlas/validation/verification/2026-11-24-batch58-67-public.json
+- references: /code/validated-examples/2026-11-24/reverse-higher-ad/verification.json
+- gallery: /numerical-methods-atlas/gallery/?lang=ja#reverse-vjp-duality-ja
+- execution: /numerical-methods-atlas/validation/reverse-vjp-duality/?lang=ja#reverse-vjp-duality-ja-measurements
+
+Full structured completion evidence: https://hrkoyama.github.io/numerical-methods-atlas/backlog/index.json (record ID: automatic-differentiation-1).
+
+Completion note: Canonical source execution and independently extracted ZIP pytest/all-input reruns passed. This is saved local scientific verification, not a claim that same-SHA post-publication HR HTTP/UI/external Linux checks are complete.
 
 Japanese original and bilingual page: https://hrkoyama.github.io/numerical-methods-atlas/backlog/?lang=en#automatic-differentiation-1-en
 
@@ -4083,35 +3483,23 @@ Completion criteria:
 
 Checked completion evidence:
 
-```json
-{
-  "verification": "/numerical-methods-atlas/validation/verification/2026-11-24-batch58-67-public.json",
-  "inputs": [
-    "/code/validated-examples/2026-11-24/reverse-higher-ad/inputs.json",
-    "/code/validated-examples/2026-11-24/reverse-higher-ad/acceptance.json",
-    "/code/validated-examples/2026-11-24/reverse-higher-ad/pre-run-contract.json"
-  ],
-  "plots": [
-    "/code/validated-examples/2026-11-24/reverse-higher-ad/results/hessian-vector-products.png",
-    "/code/validated-examples/2026-11-24/reverse-higher-ad/results/hessian-vector-products-preview.png"
-  ],
-  "code": [
-    "/code/validated-examples/2026-11-24/reverse-higher-ad/run.py"
-  ],
-  "references": [
-    "/code/validated-examples/2026-11-24/reverse-higher-ad/README.md",
-    "/code/validated-examples/2026-11-24/reverse-higher-ad/cases.json",
-    "/numerical-methods-atlas/validation/verification/2026-11-24-batch58-67-public.json",
-    "/code/validated-examples/2026-11-24/reverse-higher-ad/verification.json"
-  ],
-  "gallery": "/numerical-methods-atlas/gallery/?lang=ja#hessian-vector-products-ja",
-  "execution": "/numerical-methods-atlas/validation/hessian-vector-products/?lang=ja#hessian-vector-products-ja-measurements",
-  "note": {
-    "ja": "固定入力の正規source実行と独立展開ZIPのpytest/全入力再実行が合格。これは保存した局所科学検証で、同一SHAのHR公開後HTTP/UI/外部Linux確認の完了を意味しません。",
-    "en": "Canonical source execution and independently extracted ZIP pytest/all-input reruns passed. This is saved local scientific verification, not a claim that same-SHA post-publication HR HTTP/UI/external Linux checks are complete."
-  }
-}
-```
+- verification: /numerical-methods-atlas/validation/verification/2026-11-24-batch58-67-public.json
+- inputs: /code/validated-examples/2026-11-24/reverse-higher-ad/inputs.json
+- inputs: /code/validated-examples/2026-11-24/reverse-higher-ad/acceptance.json
+- inputs: /code/validated-examples/2026-11-24/reverse-higher-ad/pre-run-contract.json
+- plots: /code/validated-examples/2026-11-24/reverse-higher-ad/results/hessian-vector-products.png
+- plots: /code/validated-examples/2026-11-24/reverse-higher-ad/results/hessian-vector-products-preview.png
+- code: /code/validated-examples/2026-11-24/reverse-higher-ad/run.py
+- references: /code/validated-examples/2026-11-24/reverse-higher-ad/README.md
+- references: /code/validated-examples/2026-11-24/reverse-higher-ad/cases.json
+- references: /numerical-methods-atlas/validation/verification/2026-11-24-batch58-67-public.json
+- references: /code/validated-examples/2026-11-24/reverse-higher-ad/verification.json
+- gallery: /numerical-methods-atlas/gallery/?lang=ja#hessian-vector-products-ja
+- execution: /numerical-methods-atlas/validation/hessian-vector-products/?lang=ja#hessian-vector-products-ja-measurements
+
+Full structured completion evidence: https://hrkoyama.github.io/numerical-methods-atlas/backlog/index.json (record ID: automatic-differentiation-2).
+
+Completion note: Canonical source execution and independently extracted ZIP pytest/all-input reruns passed. This is saved local scientific verification, not a claim that same-SHA post-publication HR HTTP/UI/external Linux checks are complete.
 
 Japanese original and bilingual page: https://hrkoyama.github.io/numerical-methods-atlas/backlog/?lang=en#automatic-differentiation-2-en
 
@@ -4154,35 +3542,23 @@ Completion criteria:
 
 Checked completion evidence:
 
-```json
-{
-  "verification": "/numerical-methods-atlas/validation/verification/2026-11-24-batch58-67-public.json",
-  "inputs": [
-    "/code/validated-examples/2026-11-24/reverse-higher-ad/inputs.json",
-    "/code/validated-examples/2026-11-24/reverse-higher-ad/acceptance.json",
-    "/code/validated-examples/2026-11-24/reverse-higher-ad/pre-run-contract.json"
-  ],
-  "plots": [
-    "/code/validated-examples/2026-11-24/reverse-higher-ad/results/kink-branch-derivatives.png",
-    "/code/validated-examples/2026-11-24/reverse-higher-ad/results/kink-branch-derivatives-preview.png"
-  ],
-  "code": [
-    "/code/validated-examples/2026-11-24/reverse-higher-ad/run.py"
-  ],
-  "references": [
-    "/code/validated-examples/2026-11-24/reverse-higher-ad/README.md",
-    "/code/validated-examples/2026-11-24/reverse-higher-ad/cases.json",
-    "/numerical-methods-atlas/validation/verification/2026-11-24-batch58-67-public.json",
-    "/code/validated-examples/2026-11-24/reverse-higher-ad/verification.json"
-  ],
-  "gallery": "/numerical-methods-atlas/gallery/?lang=ja#kink-branch-derivatives-ja",
-  "execution": "/numerical-methods-atlas/validation/kink-branch-derivatives/?lang=ja#kink-branch-derivatives-ja-measurements",
-  "note": {
-    "ja": "固定入力の正規source実行と独立展開ZIPのpytest/全入力再実行が合格。これは保存した局所科学検証で、同一SHAのHR公開後HTTP/UI/外部Linux確認の完了を意味しません。",
-    "en": "Canonical source execution and independently extracted ZIP pytest/all-input reruns passed. This is saved local scientific verification, not a claim that same-SHA post-publication HR HTTP/UI/external Linux checks are complete."
-  }
-}
-```
+- verification: /numerical-methods-atlas/validation/verification/2026-11-24-batch58-67-public.json
+- inputs: /code/validated-examples/2026-11-24/reverse-higher-ad/inputs.json
+- inputs: /code/validated-examples/2026-11-24/reverse-higher-ad/acceptance.json
+- inputs: /code/validated-examples/2026-11-24/reverse-higher-ad/pre-run-contract.json
+- plots: /code/validated-examples/2026-11-24/reverse-higher-ad/results/kink-branch-derivatives.png
+- plots: /code/validated-examples/2026-11-24/reverse-higher-ad/results/kink-branch-derivatives-preview.png
+- code: /code/validated-examples/2026-11-24/reverse-higher-ad/run.py
+- references: /code/validated-examples/2026-11-24/reverse-higher-ad/README.md
+- references: /code/validated-examples/2026-11-24/reverse-higher-ad/cases.json
+- references: /numerical-methods-atlas/validation/verification/2026-11-24-batch58-67-public.json
+- references: /code/validated-examples/2026-11-24/reverse-higher-ad/verification.json
+- gallery: /numerical-methods-atlas/gallery/?lang=ja#kink-branch-derivatives-ja
+- execution: /numerical-methods-atlas/validation/kink-branch-derivatives/?lang=ja#kink-branch-derivatives-ja-measurements
+
+Full structured completion evidence: https://hrkoyama.github.io/numerical-methods-atlas/backlog/index.json (record ID: automatic-differentiation-3).
+
+Completion note: Canonical source execution and independently extracted ZIP pytest/all-input reruns passed. This is saved local scientific verification, not a claim that same-SHA post-publication HR HTTP/UI/external Linux checks are complete.
 
 Japanese original and bilingual page: https://hrkoyama.github.io/numerical-methods-atlas/backlog/?lang=en#automatic-differentiation-3-en
 
@@ -4234,42 +3610,30 @@ Completion criteria:
 
 Checked completion evidence:
 
-```json
-{
-  "verification": "/numerical-methods-atlas/validation/verification/2026-11-24-batch58-67-public.json",
-  "inputs": [
-    "/code/validated-examples/2026-11-24/adjoint/inputs.json",
-    "/code/validated-examples/2026-11-24/adjoint/acceptance.json",
-    "/code/validated-examples/2026-11-24/adjoint/pre-run-contract.json"
-  ],
-  "plots": [
-    "/code/validated-examples/2026-11-24/adjoint/results/diffusion-discrete-adjoint.png",
-    "/code/validated-examples/2026-11-24/adjoint/results/diffusion-discrete-adjoint-preview.png"
-  ],
-  "code": [
-    "/code/validated-examples/2026-11-24/adjoint/run.py",
-    "/code/validated-examples/2026-11-24/adjoint/operators.py",
-    "/code/validated-examples/2026-11-24/adjoint/krylov.py",
-    "/code/validated-examples/2026-11-24/adjoint/newton.py",
-    "/code/validated-examples/2026-11-24/adjoint/time_adjoint.py",
-    "/code/validated-examples/2026-11-24/adjoint/references/modal_decimal.py",
-    "/code/validated-examples/2026-11-24/adjoint/references/shooting_decimal.py",
-    "/code/validated-examples/2026-11-24/adjoint/references/linear_oracle.py"
-  ],
-  "references": [
-    "/code/validated-examples/2026-11-24/adjoint/README.md",
-    "/code/validated-examples/2026-11-24/adjoint/cases.json",
-    "/numerical-methods-atlas/validation/verification/2026-11-24-batch58-67-public.json",
-    "/code/validated-examples/2026-11-24/adjoint/verification.json"
-  ],
-  "gallery": "/numerical-methods-atlas/gallery/?lang=ja#diffusion-discrete-adjoint-ja",
-  "execution": "/numerical-methods-atlas/validation/diffusion-discrete-adjoint/?lang=ja#diffusion-discrete-adjoint-ja-measurements",
-  "note": {
-    "ja": "固定入力の正規source実行と独立展開ZIPのpytest/全入力再実行が合格。これは保存した局所科学検証で、同一SHAのHR公開後HTTP/UI/外部Linux確認の完了を意味しません。",
-    "en": "Canonical source execution and independently extracted ZIP pytest/all-input reruns passed. This is saved local scientific verification, not a claim that same-SHA post-publication HR HTTP/UI/external Linux checks are complete."
-  }
-}
-```
+- verification: /numerical-methods-atlas/validation/verification/2026-11-24-batch58-67-public.json
+- inputs: /code/validated-examples/2026-11-24/adjoint/inputs.json
+- inputs: /code/validated-examples/2026-11-24/adjoint/acceptance.json
+- inputs: /code/validated-examples/2026-11-24/adjoint/pre-run-contract.json
+- plots: /code/validated-examples/2026-11-24/adjoint/results/diffusion-discrete-adjoint.png
+- plots: /code/validated-examples/2026-11-24/adjoint/results/diffusion-discrete-adjoint-preview.png
+- code: /code/validated-examples/2026-11-24/adjoint/run.py
+- code: /code/validated-examples/2026-11-24/adjoint/operators.py
+- code: /code/validated-examples/2026-11-24/adjoint/krylov.py
+- code: /code/validated-examples/2026-11-24/adjoint/newton.py
+- code: /code/validated-examples/2026-11-24/adjoint/time_adjoint.py
+- code: /code/validated-examples/2026-11-24/adjoint/references/modal_decimal.py
+- code: /code/validated-examples/2026-11-24/adjoint/references/shooting_decimal.py
+- code: /code/validated-examples/2026-11-24/adjoint/references/linear_oracle.py
+- references: /code/validated-examples/2026-11-24/adjoint/README.md
+- references: /code/validated-examples/2026-11-24/adjoint/cases.json
+- references: /numerical-methods-atlas/validation/verification/2026-11-24-batch58-67-public.json
+- references: /code/validated-examples/2026-11-24/adjoint/verification.json
+- gallery: /numerical-methods-atlas/gallery/?lang=ja#diffusion-discrete-adjoint-ja
+- execution: /numerical-methods-atlas/validation/diffusion-discrete-adjoint/?lang=ja#diffusion-discrete-adjoint-ja-measurements
+
+Full structured completion evidence: https://hrkoyama.github.io/numerical-methods-atlas/backlog/index.json (record ID: sensitivity-adjoint-1).
+
+Completion note: Canonical source execution and independently extracted ZIP pytest/all-input reruns passed. This is saved local scientific verification, not a claim that same-SHA post-publication HR HTTP/UI/external Linux checks are complete.
 
 Japanese original and bilingual page: https://hrkoyama.github.io/numerical-methods-atlas/backlog/?lang=en#sensitivity-adjoint-1-en
 
@@ -4321,47 +3685,35 @@ Completion criteria:
 
 Checked completion evidence:
 
-```json
-{
-  "verification": "/numerical-methods-atlas/validation/verification/2026-11-24-batch58-67-public.json",
-  "inputs": [
-    "/code/validated-examples/2026-11-24/adjoint/inputs.json",
-    "/code/validated-examples/2026-11-24/adjoint/acceptance.json",
-    "/code/validated-examples/2026-11-24/adjoint/pre-run-contract.json"
-  ],
-  "plots": [
-    "/code/validated-examples/2026-11-24/adjoint/results/bratu-fold-sensitivity.png",
-    "/code/validated-examples/2026-11-24/adjoint/results/bratu-fold-sensitivity-preview.png"
-  ],
-  "code": [
-    "/code/validated-examples/2026-11-24/adjoint/run.py",
-    "/code/validated-examples/2026-11-24/adjoint/operators.py",
-    "/code/validated-examples/2026-11-24/adjoint/krylov.py",
-    "/code/validated-examples/2026-11-24/adjoint/newton.py",
-    "/code/validated-examples/2026-11-24/adjoint/fold_study.py",
-    "/code/validated-examples/2026-11-24/adjoint/references/modal_decimal.py",
-    "/code/validated-examples/2026-11-24/adjoint/references/shooting_decimal.py",
-    "/code/validated-examples/2026-11-24/adjoint/references/linear_oracle.py",
-    "/code/validated-examples/2026-11-24/adjoint/balanced_operator.py",
-    "/code/validated-examples/2026-11-24/adjoint/state_linear.py",
-    "/code/validated-examples/2026-11-24/adjoint/state_expansion.py",
-    "/code/validated-examples/2026-11-24/adjoint/state_krylov.py",
-    "/code/validated-examples/2026-11-24/adjoint/state_jacobian.py"
-  ],
-  "references": [
-    "/code/validated-examples/2026-11-24/adjoint/README.md",
-    "/code/validated-examples/2026-11-24/adjoint/cases.json",
-    "/numerical-methods-atlas/validation/verification/2026-11-24-batch58-67-public.json",
-    "/code/validated-examples/2026-11-24/adjoint/verification.json"
-  ],
-  "gallery": "/numerical-methods-atlas/gallery/?lang=ja#bratu-fold-sensitivity-ja",
-  "execution": "/numerical-methods-atlas/validation/bratu-fold-sensitivity/?lang=ja#bratu-fold-sensitivity-ja-measurements",
-  "note": {
-    "ja": "固定入力の正規source実行と独立展開ZIPのpytest/全入力再実行が合格。これは保存した局所科学検証で、同一SHAのHR公開後HTTP/UI/外部Linux確認の完了を意味しません。",
-    "en": "Canonical source execution and independently extracted ZIP pytest/all-input reruns passed. This is saved local scientific verification, not a claim that same-SHA post-publication HR HTTP/UI/external Linux checks are complete."
-  }
-}
-```
+- verification: /numerical-methods-atlas/validation/verification/2026-11-24-batch58-67-public.json
+- inputs: /code/validated-examples/2026-11-24/adjoint/inputs.json
+- inputs: /code/validated-examples/2026-11-24/adjoint/acceptance.json
+- inputs: /code/validated-examples/2026-11-24/adjoint/pre-run-contract.json
+- plots: /code/validated-examples/2026-11-24/adjoint/results/bratu-fold-sensitivity.png
+- plots: /code/validated-examples/2026-11-24/adjoint/results/bratu-fold-sensitivity-preview.png
+- code: /code/validated-examples/2026-11-24/adjoint/run.py
+- code: /code/validated-examples/2026-11-24/adjoint/operators.py
+- code: /code/validated-examples/2026-11-24/adjoint/krylov.py
+- code: /code/validated-examples/2026-11-24/adjoint/newton.py
+- code: /code/validated-examples/2026-11-24/adjoint/fold_study.py
+- code: /code/validated-examples/2026-11-24/adjoint/references/modal_decimal.py
+- code: /code/validated-examples/2026-11-24/adjoint/references/shooting_decimal.py
+- code: /code/validated-examples/2026-11-24/adjoint/references/linear_oracle.py
+- code: /code/validated-examples/2026-11-24/adjoint/balanced_operator.py
+- code: /code/validated-examples/2026-11-24/adjoint/state_linear.py
+- code: /code/validated-examples/2026-11-24/adjoint/state_expansion.py
+- code: /code/validated-examples/2026-11-24/adjoint/state_krylov.py
+- code: /code/validated-examples/2026-11-24/adjoint/state_jacobian.py
+- references: /code/validated-examples/2026-11-24/adjoint/README.md
+- references: /code/validated-examples/2026-11-24/adjoint/cases.json
+- references: /numerical-methods-atlas/validation/verification/2026-11-24-batch58-67-public.json
+- references: /code/validated-examples/2026-11-24/adjoint/verification.json
+- gallery: /numerical-methods-atlas/gallery/?lang=ja#bratu-fold-sensitivity-ja
+- execution: /numerical-methods-atlas/validation/bratu-fold-sensitivity/?lang=ja#bratu-fold-sensitivity-ja-measurements
+
+Full structured completion evidence: https://hrkoyama.github.io/numerical-methods-atlas/backlog/index.json (record ID: sensitivity-adjoint-2).
+
+Completion note: Canonical source execution and independently extracted ZIP pytest/all-input reruns passed. This is saved local scientific verification, not a claim that same-SHA post-publication HR HTTP/UI/external Linux checks are complete.
 
 Japanese original and bilingual page: https://hrkoyama.github.io/numerical-methods-atlas/backlog/?lang=en#sensitivity-adjoint-2-en
 
@@ -4413,47 +3765,35 @@ Completion criteria:
 
 Checked completion evidence:
 
-```json
-{
-  "verification": "/numerical-methods-atlas/validation/verification/2026-11-24-batch58-67-public.json",
-  "inputs": [
-    "/code/validated-examples/2026-11-24/adjoint/inputs.json",
-    "/code/validated-examples/2026-11-24/adjoint/acceptance.json",
-    "/code/validated-examples/2026-11-24/adjoint/pre-run-contract.json"
-  ],
-  "plots": [
-    "/code/validated-examples/2026-11-24/adjoint/results/bratu-distributed-vjp.png",
-    "/code/validated-examples/2026-11-24/adjoint/results/bratu-distributed-vjp-preview.png"
-  ],
-  "code": [
-    "/code/validated-examples/2026-11-24/adjoint/run.py",
-    "/code/validated-examples/2026-11-24/adjoint/operators.py",
-    "/code/validated-examples/2026-11-24/adjoint/krylov.py",
-    "/code/validated-examples/2026-11-24/adjoint/newton.py",
-    "/code/validated-examples/2026-11-24/adjoint/distributed.py",
-    "/code/validated-examples/2026-11-24/adjoint/references/modal_decimal.py",
-    "/code/validated-examples/2026-11-24/adjoint/references/shooting_decimal.py",
-    "/code/validated-examples/2026-11-24/adjoint/references/linear_oracle.py",
-    "/code/validated-examples/2026-11-24/adjoint/balanced_operator.py",
-    "/code/validated-examples/2026-11-24/adjoint/state_linear.py",
-    "/code/validated-examples/2026-11-24/adjoint/state_expansion.py",
-    "/code/validated-examples/2026-11-24/adjoint/state_krylov.py",
-    "/code/validated-examples/2026-11-24/adjoint/state_jacobian.py"
-  ],
-  "references": [
-    "/code/validated-examples/2026-11-24/adjoint/README.md",
-    "/code/validated-examples/2026-11-24/adjoint/cases.json",
-    "/numerical-methods-atlas/validation/verification/2026-11-24-batch58-67-public.json",
-    "/code/validated-examples/2026-11-24/adjoint/verification.json"
-  ],
-  "gallery": "/numerical-methods-atlas/gallery/?lang=ja#bratu-distributed-vjp-ja",
-  "execution": "/numerical-methods-atlas/validation/bratu-distributed-vjp/?lang=ja#bratu-distributed-vjp-ja-measurements",
-  "note": {
-    "ja": "固定入力の正規source実行と独立展開ZIPのpytest/全入力再実行が合格。これは保存した局所科学検証で、同一SHAのHR公開後HTTP/UI/外部Linux確認の完了を意味しません。",
-    "en": "Canonical source execution and independently extracted ZIP pytest/all-input reruns passed. This is saved local scientific verification, not a claim that same-SHA post-publication HR HTTP/UI/external Linux checks are complete."
-  }
-}
-```
+- verification: /numerical-methods-atlas/validation/verification/2026-11-24-batch58-67-public.json
+- inputs: /code/validated-examples/2026-11-24/adjoint/inputs.json
+- inputs: /code/validated-examples/2026-11-24/adjoint/acceptance.json
+- inputs: /code/validated-examples/2026-11-24/adjoint/pre-run-contract.json
+- plots: /code/validated-examples/2026-11-24/adjoint/results/bratu-distributed-vjp.png
+- plots: /code/validated-examples/2026-11-24/adjoint/results/bratu-distributed-vjp-preview.png
+- code: /code/validated-examples/2026-11-24/adjoint/run.py
+- code: /code/validated-examples/2026-11-24/adjoint/operators.py
+- code: /code/validated-examples/2026-11-24/adjoint/krylov.py
+- code: /code/validated-examples/2026-11-24/adjoint/newton.py
+- code: /code/validated-examples/2026-11-24/adjoint/distributed.py
+- code: /code/validated-examples/2026-11-24/adjoint/references/modal_decimal.py
+- code: /code/validated-examples/2026-11-24/adjoint/references/shooting_decimal.py
+- code: /code/validated-examples/2026-11-24/adjoint/references/linear_oracle.py
+- code: /code/validated-examples/2026-11-24/adjoint/balanced_operator.py
+- code: /code/validated-examples/2026-11-24/adjoint/state_linear.py
+- code: /code/validated-examples/2026-11-24/adjoint/state_expansion.py
+- code: /code/validated-examples/2026-11-24/adjoint/state_krylov.py
+- code: /code/validated-examples/2026-11-24/adjoint/state_jacobian.py
+- references: /code/validated-examples/2026-11-24/adjoint/README.md
+- references: /code/validated-examples/2026-11-24/adjoint/cases.json
+- references: /numerical-methods-atlas/validation/verification/2026-11-24-batch58-67-public.json
+- references: /code/validated-examples/2026-11-24/adjoint/verification.json
+- gallery: /numerical-methods-atlas/gallery/?lang=ja#bratu-distributed-vjp-ja
+- execution: /numerical-methods-atlas/validation/bratu-distributed-vjp/?lang=ja#bratu-distributed-vjp-ja-measurements
+
+Full structured completion evidence: https://hrkoyama.github.io/numerical-methods-atlas/backlog/index.json (record ID: sensitivity-adjoint-3).
+
+Completion note: Canonical source execution and independently extracted ZIP pytest/all-input reruns passed. This is saved local scientific verification, not a claim that same-SHA post-publication HR HTTP/UI/external Linux checks are complete.
 
 Japanese original and bilingual page: https://hrkoyama.github.io/numerical-methods-atlas/backlog/?lang=en#sensitivity-adjoint-3-en
 
@@ -4499,39 +3839,27 @@ Completion criteria:
 
 Checked completion evidence:
 
-```json
-{
-  "verification": "/numerical-methods-atlas/validation/verification/2026-11-24-batch58-67-public.json",
-  "inputs": [
-    "/code/validated-examples/2026-11-24/inverse-optimization/inputs.json",
-    "/code/validated-examples/2026-11-24/inverse-optimization/acceptance.json",
-    "/code/validated-examples/2026-11-24/inverse-optimization/pre-run-contract.json"
-  ],
-  "plots": [
-    "/code/validated-examples/2026-11-24/inverse-optimization/results/bratu-gn-lm-bounds.png",
-    "/code/validated-examples/2026-11-24/inverse-optimization/results/bratu-gn-lm-bounds-preview.png"
-  ],
-  "code": [
-    "/code/validated-examples/2026-11-24/inverse-optimization/run.py",
-    "/code/validated-examples/2026-11-24/inverse-optimization/least_squares.py",
-    "/code/validated-examples/2026-11-24/inverse-optimization/model.py",
-    "/code/validated-examples/2026-11-24/inverse-optimization/references/thomas.py",
-    "/code/validated-examples/2026-11-24/inverse-optimization/references/oracles.py"
-  ],
-  "references": [
-    "/code/validated-examples/2026-11-24/inverse-optimization/README.md",
-    "/code/validated-examples/2026-11-24/inverse-optimization/cases.json",
-    "/numerical-methods-atlas/validation/verification/2026-11-24-batch58-67-public.json",
-    "/code/validated-examples/2026-11-24/inverse-optimization/verification.json"
-  ],
-  "gallery": "/numerical-methods-atlas/gallery/?lang=ja#bratu-gn-lm-bounds-ja",
-  "execution": "/numerical-methods-atlas/validation/bratu-gn-lm-bounds/?lang=ja#bratu-gn-lm-bounds-ja-measurements",
-  "note": {
-    "ja": "固定入力の正規source実行と独立展開ZIPのpytest/全入力再実行が合格。これは保存した局所科学検証で、同一SHAのHR公開後HTTP/UI/外部Linux確認の完了を意味しません。",
-    "en": "Canonical source execution and independently extracted ZIP pytest/all-input reruns passed. This is saved local scientific verification, not a claim that same-SHA post-publication HR HTTP/UI/external Linux checks are complete."
-  }
-}
-```
+- verification: /numerical-methods-atlas/validation/verification/2026-11-24-batch58-67-public.json
+- inputs: /code/validated-examples/2026-11-24/inverse-optimization/inputs.json
+- inputs: /code/validated-examples/2026-11-24/inverse-optimization/acceptance.json
+- inputs: /code/validated-examples/2026-11-24/inverse-optimization/pre-run-contract.json
+- plots: /code/validated-examples/2026-11-24/inverse-optimization/results/bratu-gn-lm-bounds.png
+- plots: /code/validated-examples/2026-11-24/inverse-optimization/results/bratu-gn-lm-bounds-preview.png
+- code: /code/validated-examples/2026-11-24/inverse-optimization/run.py
+- code: /code/validated-examples/2026-11-24/inverse-optimization/least_squares.py
+- code: /code/validated-examples/2026-11-24/inverse-optimization/model.py
+- code: /code/validated-examples/2026-11-24/inverse-optimization/references/thomas.py
+- code: /code/validated-examples/2026-11-24/inverse-optimization/references/oracles.py
+- references: /code/validated-examples/2026-11-24/inverse-optimization/README.md
+- references: /code/validated-examples/2026-11-24/inverse-optimization/cases.json
+- references: /numerical-methods-atlas/validation/verification/2026-11-24-batch58-67-public.json
+- references: /code/validated-examples/2026-11-24/inverse-optimization/verification.json
+- gallery: /numerical-methods-atlas/gallery/?lang=ja#bratu-gn-lm-bounds-ja
+- execution: /numerical-methods-atlas/validation/bratu-gn-lm-bounds/?lang=ja#bratu-gn-lm-bounds-ja-measurements
+
+Full structured completion evidence: https://hrkoyama.github.io/numerical-methods-atlas/backlog/index.json (record ID: inverse-optimization-1).
+
+Completion note: Canonical source execution and independently extracted ZIP pytest/all-input reruns passed. This is saved local scientific verification, not a claim that same-SHA post-publication HR HTTP/UI/external Linux checks are complete.
 
 Japanese original and bilingual page: https://hrkoyama.github.io/numerical-methods-atlas/backlog/?lang=en#inverse-optimization-1-en
 
@@ -4583,36 +3911,24 @@ Completion criteria:
 
 Checked completion evidence:
 
-```json
-{
-  "verification": "/numerical-methods-atlas/validation/verification/2026-11-24-batch58-67-public.json",
-  "inputs": [
-    "/code/validated-examples/2026-11-24/inverse-optimization/inputs.json",
-    "/code/validated-examples/2026-11-24/inverse-optimization/acceptance.json",
-    "/code/validated-examples/2026-11-24/inverse-optimization/pre-run-contract.json"
-  ],
-  "plots": [
-    "/code/validated-examples/2026-11-24/inverse-optimization/results/bfgs-lbfgs-controls.png",
-    "/code/validated-examples/2026-11-24/inverse-optimization/results/bfgs-lbfgs-controls-preview.png"
-  ],
-  "code": [
-    "/code/validated-examples/2026-11-24/inverse-optimization/run.py",
-    "/code/validated-examples/2026-11-24/inverse-optimization/quasi_newton.py"
-  ],
-  "references": [
-    "/code/validated-examples/2026-11-24/inverse-optimization/README.md",
-    "/code/validated-examples/2026-11-24/inverse-optimization/cases.json",
-    "/numerical-methods-atlas/validation/verification/2026-11-24-batch58-67-public.json",
-    "/code/validated-examples/2026-11-24/inverse-optimization/verification.json"
-  ],
-  "gallery": "/numerical-methods-atlas/gallery/?lang=ja#bfgs-lbfgs-controls-ja",
-  "execution": "/numerical-methods-atlas/validation/bfgs-lbfgs-controls/?lang=ja#bfgs-lbfgs-controls-ja-measurements",
-  "note": {
-    "ja": "固定入力の正規source実行と独立展開ZIPのpytest/全入力再実行が合格。これは保存した局所科学検証で、同一SHAのHR公開後HTTP/UI/外部Linux確認の完了を意味しません。",
-    "en": "Canonical source execution and independently extracted ZIP pytest/all-input reruns passed. This is saved local scientific verification, not a claim that same-SHA post-publication HR HTTP/UI/external Linux checks are complete."
-  }
-}
-```
+- verification: /numerical-methods-atlas/validation/verification/2026-11-24-batch58-67-public.json
+- inputs: /code/validated-examples/2026-11-24/inverse-optimization/inputs.json
+- inputs: /code/validated-examples/2026-11-24/inverse-optimization/acceptance.json
+- inputs: /code/validated-examples/2026-11-24/inverse-optimization/pre-run-contract.json
+- plots: /code/validated-examples/2026-11-24/inverse-optimization/results/bfgs-lbfgs-controls.png
+- plots: /code/validated-examples/2026-11-24/inverse-optimization/results/bfgs-lbfgs-controls-preview.png
+- code: /code/validated-examples/2026-11-24/inverse-optimization/run.py
+- code: /code/validated-examples/2026-11-24/inverse-optimization/quasi_newton.py
+- references: /code/validated-examples/2026-11-24/inverse-optimization/README.md
+- references: /code/validated-examples/2026-11-24/inverse-optimization/cases.json
+- references: /numerical-methods-atlas/validation/verification/2026-11-24-batch58-67-public.json
+- references: /code/validated-examples/2026-11-24/inverse-optimization/verification.json
+- gallery: /numerical-methods-atlas/gallery/?lang=ja#bfgs-lbfgs-controls-ja
+- execution: /numerical-methods-atlas/validation/bfgs-lbfgs-controls/?lang=ja#bfgs-lbfgs-controls-ja-measurements
+
+Full structured completion evidence: https://hrkoyama.github.io/numerical-methods-atlas/backlog/index.json (record ID: inverse-optimization-2).
+
+Completion note: Canonical source execution and independently extracted ZIP pytest/all-input reruns passed. This is saved local scientific verification, not a claim that same-SHA post-publication HR HTTP/UI/external Linux checks are complete.
 
 Japanese original and bilingual page: https://hrkoyama.github.io/numerical-methods-atlas/backlog/?lang=en#inverse-optimization-2-en
 
@@ -4661,37 +3977,25 @@ Completion criteria:
 
 Checked completion evidence:
 
-```json
-{
-  "verification": "/numerical-methods-atlas/validation/verification/2026-11-24-batch58-67-public.json",
-  "inputs": [
-    "/code/validated-examples/2026-11-24/inverse-optimization/inputs.json",
-    "/code/validated-examples/2026-11-24/inverse-optimization/acceptance.json",
-    "/code/validated-examples/2026-11-24/inverse-optimization/pre-run-contract.json"
-  ],
-  "plots": [
-    "/code/validated-examples/2026-11-24/inverse-optimization/results/bratu-noise-regularization.png",
-    "/code/validated-examples/2026-11-24/inverse-optimization/results/bratu-noise-regularization-preview.png"
-  ],
-  "code": [
-    "/code/validated-examples/2026-11-24/inverse-optimization/run.py",
-    "/code/validated-examples/2026-11-24/inverse-optimization/regularization.py",
-    "/code/validated-examples/2026-11-24/inverse-optimization/least_squares.py"
-  ],
-  "references": [
-    "/code/validated-examples/2026-11-24/inverse-optimization/README.md",
-    "/code/validated-examples/2026-11-24/inverse-optimization/cases.json",
-    "/numerical-methods-atlas/validation/verification/2026-11-24-batch58-67-public.json",
-    "/code/validated-examples/2026-11-24/inverse-optimization/verification.json"
-  ],
-  "gallery": "/numerical-methods-atlas/gallery/?lang=ja#bratu-noise-regularization-ja",
-  "execution": "/numerical-methods-atlas/validation/bratu-noise-regularization/?lang=ja#bratu-noise-regularization-ja-measurements",
-  "note": {
-    "ja": "固定入力の正規source実行と独立展開ZIPのpytest/全入力再実行が合格。これは保存した局所科学検証で、同一SHAのHR公開後HTTP/UI/外部Linux確認の完了を意味しません。",
-    "en": "Canonical source execution and independently extracted ZIP pytest/all-input reruns passed. This is saved local scientific verification, not a claim that same-SHA post-publication HR HTTP/UI/external Linux checks are complete."
-  }
-}
-```
+- verification: /numerical-methods-atlas/validation/verification/2026-11-24-batch58-67-public.json
+- inputs: /code/validated-examples/2026-11-24/inverse-optimization/inputs.json
+- inputs: /code/validated-examples/2026-11-24/inverse-optimization/acceptance.json
+- inputs: /code/validated-examples/2026-11-24/inverse-optimization/pre-run-contract.json
+- plots: /code/validated-examples/2026-11-24/inverse-optimization/results/bratu-noise-regularization.png
+- plots: /code/validated-examples/2026-11-24/inverse-optimization/results/bratu-noise-regularization-preview.png
+- code: /code/validated-examples/2026-11-24/inverse-optimization/run.py
+- code: /code/validated-examples/2026-11-24/inverse-optimization/regularization.py
+- code: /code/validated-examples/2026-11-24/inverse-optimization/least_squares.py
+- references: /code/validated-examples/2026-11-24/inverse-optimization/README.md
+- references: /code/validated-examples/2026-11-24/inverse-optimization/cases.json
+- references: /numerical-methods-atlas/validation/verification/2026-11-24-batch58-67-public.json
+- references: /code/validated-examples/2026-11-24/inverse-optimization/verification.json
+- gallery: /numerical-methods-atlas/gallery/?lang=ja#bratu-noise-regularization-ja
+- execution: /numerical-methods-atlas/validation/bratu-noise-regularization/?lang=ja#bratu-noise-regularization-ja-measurements
+
+Full structured completion evidence: https://hrkoyama.github.io/numerical-methods-atlas/backlog/index.json (record ID: inverse-optimization-3).
+
+Completion note: Canonical source execution and independently extracted ZIP pytest/all-input reruns passed. This is saved local scientific verification, not a claim that same-SHA post-publication HR HTTP/UI/external Linux checks are complete.
 
 Japanese original and bilingual page: https://hrkoyama.github.io/numerical-methods-atlas/backlog/?lang=en#inverse-optimization-3-en
 
@@ -4741,47 +4045,31 @@ Completion criteria:
 
 Checked completion evidence:
 
-```json
-{
-  "verification": "/numerical-methods-atlas/validation/verification/2026-11-24-batch68-77-public.json",
-  "inputs": [
-    "/code/validated-examples/2026-11-24-r2/ode-adaptivity/inputs.json",
-    "/code/validated-examples/2026-11-24-r2/ode-adaptivity/acceptance.json",
-    "/code/validated-examples/2026-11-24-r2/ode-adaptivity/pre-run-contract.json"
-  ],
-  "plots": [
-    "/code/validated-examples/2026-11-24-r2/ode-adaptivity/results/robertson-stiff-kinetics.png",
-    "/code/validated-examples/2026-11-24-r2/ode-adaptivity/results/robertson-stiff-kinetics-preview.png",
-    "/code/validated-examples/2026-11-24-r2/ode-adaptivity/results/van-der-pol-stiff-transition.png",
-    "/code/validated-examples/2026-11-24-r2/ode-adaptivity/results/van-der-pol-stiff-transition-preview.png"
-  ],
-  "code": [
-    "/code/validated-examples/2026-11-24-r2/ode-adaptivity/run.py",
-    "/code/validated-examples/2026-11-24-r2/ode-adaptivity/experiments.py",
-    "/code/validated-examples/2026-11-24-r2/ode-adaptivity/io_contract.py",
-    "/code/validated-examples/2026-11-24-r2/ode-adaptivity/reference_eval.py",
-    "/code/validated-examples/2026-11-24-r2/ode-adaptivity/models.py",
-    "/code/validated-examples/2026-11-24-r2/ode-adaptivity/stiff.py",
-    "/code/validated-examples/2026-11-24-r2/ode-adaptivity/reporting_policy.py"
-  ],
-  "references": [
-    "/code/validated-examples/2026-11-24-r2/ode-adaptivity/README.md",
-    "/code/validated-examples/2026-11-24-r2/ode-adaptivity/cases.json",
-    "/code/validated-examples/2026-11-24-r2/ode-adaptivity/verification.json",
-    "/numerical-methods-atlas/validation/verification/2026-11-24-batch68-77-public.json"
-  ],
-  "gallery": "/numerical-methods-atlas/gallery/?lang=ja#robertson-stiff-kinetics-ja",
-  "execution": "/numerical-methods-atlas/validation/robertson-stiff-kinetics/?lang=ja#robertson-stiff-kinetics-ja-measurements",
-  "note": {
-    "ja": "固定入力の正規実行と独立展開ZIPのpytest・全入力再実行が合格しました。公開後の同一SHAによるHTTP・UI・Linuxの確認は別に記録します。",
-    "en": "Canonical execution and independently extracted ZIP pytest/all-input reruns passed. Same-SHA post-publication HTTP, UI and Linux checks are recorded separately."
-  },
-  "case_ids": [
-    "robertson-stiff-kinetics",
-    "van-der-pol-stiff-transition"
-  ]
-}
-```
+- verification: /numerical-methods-atlas/validation/verification/2026-11-24-batch68-77-public.json
+- inputs: /code/validated-examples/2026-11-24-r2/ode-adaptivity/inputs.json
+- inputs: /code/validated-examples/2026-11-24-r2/ode-adaptivity/acceptance.json
+- inputs: /code/validated-examples/2026-11-24-r2/ode-adaptivity/pre-run-contract.json
+- plots: /code/validated-examples/2026-11-24-r2/ode-adaptivity/results/robertson-stiff-kinetics.png
+- plots: /code/validated-examples/2026-11-24-r2/ode-adaptivity/results/robertson-stiff-kinetics-preview.png
+- plots: /code/validated-examples/2026-11-24-r2/ode-adaptivity/results/van-der-pol-stiff-transition.png
+- plots: /code/validated-examples/2026-11-24-r2/ode-adaptivity/results/van-der-pol-stiff-transition-preview.png
+- code: /code/validated-examples/2026-11-24-r2/ode-adaptivity/run.py
+- code: /code/validated-examples/2026-11-24-r2/ode-adaptivity/experiments.py
+- code: /code/validated-examples/2026-11-24-r2/ode-adaptivity/io_contract.py
+- code: /code/validated-examples/2026-11-24-r2/ode-adaptivity/reference_eval.py
+- code: /code/validated-examples/2026-11-24-r2/ode-adaptivity/models.py
+- code: /code/validated-examples/2026-11-24-r2/ode-adaptivity/stiff.py
+- code: /code/validated-examples/2026-11-24-r2/ode-adaptivity/reporting_policy.py
+- references: /code/validated-examples/2026-11-24-r2/ode-adaptivity/README.md
+- references: /code/validated-examples/2026-11-24-r2/ode-adaptivity/cases.json
+- references: /code/validated-examples/2026-11-24-r2/ode-adaptivity/verification.json
+- references: /numerical-methods-atlas/validation/verification/2026-11-24-batch68-77-public.json
+- gallery: /numerical-methods-atlas/gallery/?lang=ja#robertson-stiff-kinetics-ja
+- execution: /numerical-methods-atlas/validation/robertson-stiff-kinetics/?lang=ja#robertson-stiff-kinetics-ja-measurements
+
+Full structured completion evidence: https://hrkoyama.github.io/numerical-methods-atlas/backlog/index.json (record ID: ode-time-1).
+
+Completion note: Canonical execution and independently extracted ZIP pytest/all-input reruns passed. Same-SHA post-publication HTTP, UI and Linux checks are recorded separately.
 
 Japanese original and bilingual page: https://hrkoyama.github.io/numerical-methods-atlas/backlog/?lang=en#ode-time-1-en
 
@@ -4825,40 +4113,28 @@ Completion criteria:
 
 Checked completion evidence:
 
-```json
-{
-  "verification": "/numerical-methods-atlas/validation/verification/2026-11-24-batch68-77-public.json",
-  "inputs": [
-    "/code/validated-examples/2026-11-24-r2/ode-adaptivity/inputs.json",
-    "/code/validated-examples/2026-11-24-r2/ode-adaptivity/acceptance.json",
-    "/code/validated-examples/2026-11-24-r2/ode-adaptivity/pre-run-contract.json"
-  ],
-  "plots": [
-    "/code/validated-examples/2026-11-24-r2/ode-adaptivity/results/rk45-dense-events.png",
-    "/code/validated-examples/2026-11-24-r2/ode-adaptivity/results/rk45-dense-events-preview.png"
-  ],
-  "code": [
-    "/code/validated-examples/2026-11-24-r2/ode-adaptivity/run.py",
-    "/code/validated-examples/2026-11-24-r2/ode-adaptivity/experiments.py",
-    "/code/validated-examples/2026-11-24-r2/ode-adaptivity/io_contract.py",
-    "/code/validated-examples/2026-11-24-r2/ode-adaptivity/reference_eval.py",
-    "/code/validated-examples/2026-11-24-r2/ode-adaptivity/dopri.py",
-    "/code/validated-examples/2026-11-24-r2/ode-adaptivity/tableau.py"
-  ],
-  "references": [
-    "/code/validated-examples/2026-11-24-r2/ode-adaptivity/README.md",
-    "/code/validated-examples/2026-11-24-r2/ode-adaptivity/cases.json",
-    "/code/validated-examples/2026-11-24-r2/ode-adaptivity/verification.json",
-    "/numerical-methods-atlas/validation/verification/2026-11-24-batch68-77-public.json"
-  ],
-  "gallery": "/numerical-methods-atlas/gallery/?lang=ja#rk45-dense-events-ja",
-  "execution": "/numerical-methods-atlas/validation/rk45-dense-events/?lang=ja#rk45-dense-events-ja-measurements",
-  "note": {
-    "ja": "固定入力の正規実行と独立展開ZIPのpytest・全入力再実行が合格しました。公開後の同一SHAによるHTTP・UI・Linuxの確認は別に記録します。",
-    "en": "Canonical execution and independently extracted ZIP pytest/all-input reruns passed. Same-SHA post-publication HTTP, UI and Linux checks are recorded separately."
-  }
-}
-```
+- verification: /numerical-methods-atlas/validation/verification/2026-11-24-batch68-77-public.json
+- inputs: /code/validated-examples/2026-11-24-r2/ode-adaptivity/inputs.json
+- inputs: /code/validated-examples/2026-11-24-r2/ode-adaptivity/acceptance.json
+- inputs: /code/validated-examples/2026-11-24-r2/ode-adaptivity/pre-run-contract.json
+- plots: /code/validated-examples/2026-11-24-r2/ode-adaptivity/results/rk45-dense-events.png
+- plots: /code/validated-examples/2026-11-24-r2/ode-adaptivity/results/rk45-dense-events-preview.png
+- code: /code/validated-examples/2026-11-24-r2/ode-adaptivity/run.py
+- code: /code/validated-examples/2026-11-24-r2/ode-adaptivity/experiments.py
+- code: /code/validated-examples/2026-11-24-r2/ode-adaptivity/io_contract.py
+- code: /code/validated-examples/2026-11-24-r2/ode-adaptivity/reference_eval.py
+- code: /code/validated-examples/2026-11-24-r2/ode-adaptivity/dopri.py
+- code: /code/validated-examples/2026-11-24-r2/ode-adaptivity/tableau.py
+- references: /code/validated-examples/2026-11-24-r2/ode-adaptivity/README.md
+- references: /code/validated-examples/2026-11-24-r2/ode-adaptivity/cases.json
+- references: /code/validated-examples/2026-11-24-r2/ode-adaptivity/verification.json
+- references: /numerical-methods-atlas/validation/verification/2026-11-24-batch68-77-public.json
+- gallery: /numerical-methods-atlas/gallery/?lang=ja#rk45-dense-events-ja
+- execution: /numerical-methods-atlas/validation/rk45-dense-events/?lang=ja#rk45-dense-events-ja-measurements
+
+Full structured completion evidence: https://hrkoyama.github.io/numerical-methods-atlas/backlog/index.json (record ID: ode-time-2).
+
+Completion note: Canonical execution and independently extracted ZIP pytest/all-input reruns passed. Same-SHA post-publication HTTP, UI and Linux checks are recorded separately.
 
 Japanese original and bilingual page: https://hrkoyama.github.io/numerical-methods-atlas/backlog/?lang=en#ode-time-2-en
 
@@ -4906,39 +4182,27 @@ Completion criteria:
 
 Checked completion evidence:
 
-```json
-{
-  "verification": "/numerical-methods-atlas/validation/verification/2026-11-24-batch68-77-public.json",
-  "inputs": [
-    "/code/validated-examples/2026-11-24-r2/ode-adaptivity/inputs.json",
-    "/code/validated-examples/2026-11-24-r2/ode-adaptivity/acceptance.json",
-    "/code/validated-examples/2026-11-24-r2/ode-adaptivity/pre-run-contract.json"
-  ],
-  "plots": [
-    "/code/validated-examples/2026-11-24-r2/ode-adaptivity/results/strang-boundary-order-reduction.png",
-    "/code/validated-examples/2026-11-24-r2/ode-adaptivity/results/strang-boundary-order-reduction-preview.png"
-  ],
-  "code": [
-    "/code/validated-examples/2026-11-24-r2/ode-adaptivity/run.py",
-    "/code/validated-examples/2026-11-24-r2/ode-adaptivity/experiments.py",
-    "/code/validated-examples/2026-11-24-r2/ode-adaptivity/io_contract.py",
-    "/code/validated-examples/2026-11-24-r2/ode-adaptivity/reference_eval.py",
-    "/code/validated-examples/2026-11-24-r2/ode-adaptivity/boundary.py"
-  ],
-  "references": [
-    "/code/validated-examples/2026-11-24-r2/ode-adaptivity/README.md",
-    "/code/validated-examples/2026-11-24-r2/ode-adaptivity/cases.json",
-    "/code/validated-examples/2026-11-24-r2/ode-adaptivity/verification.json",
-    "/numerical-methods-atlas/validation/verification/2026-11-24-batch68-77-public.json"
-  ],
-  "gallery": "/numerical-methods-atlas/gallery/?lang=ja#strang-boundary-order-reduction-ja",
-  "execution": "/numerical-methods-atlas/validation/strang-boundary-order-reduction/?lang=ja#strang-boundary-order-reduction-ja-measurements",
-  "note": {
-    "ja": "固定入力の正規実行と独立展開ZIPのpytest・全入力再実行が合格しました。公開後の同一SHAによるHTTP・UI・Linuxの確認は別に記録します。",
-    "en": "Canonical execution and independently extracted ZIP pytest/all-input reruns passed. Same-SHA post-publication HTTP, UI and Linux checks are recorded separately."
-  }
-}
-```
+- verification: /numerical-methods-atlas/validation/verification/2026-11-24-batch68-77-public.json
+- inputs: /code/validated-examples/2026-11-24-r2/ode-adaptivity/inputs.json
+- inputs: /code/validated-examples/2026-11-24-r2/ode-adaptivity/acceptance.json
+- inputs: /code/validated-examples/2026-11-24-r2/ode-adaptivity/pre-run-contract.json
+- plots: /code/validated-examples/2026-11-24-r2/ode-adaptivity/results/strang-boundary-order-reduction.png
+- plots: /code/validated-examples/2026-11-24-r2/ode-adaptivity/results/strang-boundary-order-reduction-preview.png
+- code: /code/validated-examples/2026-11-24-r2/ode-adaptivity/run.py
+- code: /code/validated-examples/2026-11-24-r2/ode-adaptivity/experiments.py
+- code: /code/validated-examples/2026-11-24-r2/ode-adaptivity/io_contract.py
+- code: /code/validated-examples/2026-11-24-r2/ode-adaptivity/reference_eval.py
+- code: /code/validated-examples/2026-11-24-r2/ode-adaptivity/boundary.py
+- references: /code/validated-examples/2026-11-24-r2/ode-adaptivity/README.md
+- references: /code/validated-examples/2026-11-24-r2/ode-adaptivity/cases.json
+- references: /code/validated-examples/2026-11-24-r2/ode-adaptivity/verification.json
+- references: /numerical-methods-atlas/validation/verification/2026-11-24-batch68-77-public.json
+- gallery: /numerical-methods-atlas/gallery/?lang=ja#strang-boundary-order-reduction-ja
+- execution: /numerical-methods-atlas/validation/strang-boundary-order-reduction/?lang=ja#strang-boundary-order-reduction-ja-measurements
+
+Full structured completion evidence: https://hrkoyama.github.io/numerical-methods-atlas/backlog/index.json (record ID: ode-time-3).
+
+Completion note: Canonical execution and independently extracted ZIP pytest/all-input reruns passed. Same-SHA post-publication HTTP, UI and Linux checks are recorded separately.
 
 Japanese original and bilingual page: https://hrkoyama.github.io/numerical-methods-atlas/backlog/?lang=en#ode-time-3-en
 
@@ -4976,36 +4240,24 @@ Completion criteria:
 
 Checked completion evidence:
 
-```json
-{
-  "verification": "/numerical-methods-atlas/validation/verification/2026-11-24-batch68-77-public.json",
-  "inputs": [
-    "/code/validated-examples/2026-11-24/steady-rk/inputs.json",
-    "/code/validated-examples/2026-11-24/steady-rk/acceptance.json",
-    "/code/validated-examples/2026-11-24/steady-rk/pre-run-contract.json"
-  ],
-  "plots": [
-    "/code/validated-examples/2026-11-24/steady-rk/results/jameson-steady-linear-modes.png",
-    "/code/validated-examples/2026-11-24/steady-rk/results/jameson-steady-linear-modes-preview.png"
-  ],
-  "code": [
-    "/code/validated-examples/2026-11-24/steady-rk/run.py",
-    "/code/validated-examples/2026-11-24/steady-rk/steady.py"
-  ],
-  "references": [
-    "/code/validated-examples/2026-11-24/steady-rk/README.md",
-    "/code/validated-examples/2026-11-24/steady-rk/cases.json",
-    "/code/validated-examples/2026-11-24/steady-rk/verification.json",
-    "/numerical-methods-atlas/validation/verification/2026-11-24-batch68-77-public.json"
-  ],
-  "gallery": "/numerical-methods-atlas/gallery/?lang=ja#jameson-steady-linear-modes-ja",
-  "execution": "/numerical-methods-atlas/validation/jameson-steady-linear-modes/?lang=ja#jameson-steady-linear-modes-ja-measurements",
-  "note": {
-    "ja": "固定入力の正規実行と独立展開ZIPのpytest・全入力再実行が合格しました。公開後の同一SHAによるHTTP・UI・Linuxの確認は別に記録します。",
-    "en": "Canonical execution and independently extracted ZIP pytest/all-input reruns passed. Same-SHA post-publication HTTP, UI and Linux checks are recorded separately."
-  }
-}
-```
+- verification: /numerical-methods-atlas/validation/verification/2026-11-24-batch68-77-public.json
+- inputs: /code/validated-examples/2026-11-24/steady-rk/inputs.json
+- inputs: /code/validated-examples/2026-11-24/steady-rk/acceptance.json
+- inputs: /code/validated-examples/2026-11-24/steady-rk/pre-run-contract.json
+- plots: /code/validated-examples/2026-11-24/steady-rk/results/jameson-steady-linear-modes.png
+- plots: /code/validated-examples/2026-11-24/steady-rk/results/jameson-steady-linear-modes-preview.png
+- code: /code/validated-examples/2026-11-24/steady-rk/run.py
+- code: /code/validated-examples/2026-11-24/steady-rk/steady.py
+- references: /code/validated-examples/2026-11-24/steady-rk/README.md
+- references: /code/validated-examples/2026-11-24/steady-rk/cases.json
+- references: /code/validated-examples/2026-11-24/steady-rk/verification.json
+- references: /numerical-methods-atlas/validation/verification/2026-11-24-batch68-77-public.json
+- gallery: /numerical-methods-atlas/gallery/?lang=ja#jameson-steady-linear-modes-ja
+- execution: /numerical-methods-atlas/validation/jameson-steady-linear-modes/?lang=ja#jameson-steady-linear-modes-ja-measurements
+
+Full structured completion evidence: https://hrkoyama.github.io/numerical-methods-atlas/backlog/index.json (record ID: ode-time-additional).
+
+Completion note: Canonical execution and independently extracted ZIP pytest/all-input reruns passed. Same-SHA post-publication HTTP, UI and Linux checks are recorded separately.
 
 Japanese original and bilingual page: https://hrkoyama.github.io/numerical-methods-atlas/backlog/?lang=en#ode-time-additional-en
 
@@ -5048,37 +4300,25 @@ Completion criteria:
 
 Checked completion evidence:
 
-```json
-{
-  "verification": "/numerical-methods-atlas/validation/verification/2026-11-24-batch68-77-public.json",
-  "inputs": [
-    "/code/validated-examples/2026-11-24/dae-controls/inputs.json",
-    "/code/validated-examples/2026-11-24/dae-controls/acceptance.json",
-    "/code/validated-examples/2026-11-24/dae-controls/pre-run-contract.json"
-  ],
-  "plots": [
-    "/code/validated-examples/2026-11-24/dae-controls/results/index1-dae-consistent-initialization.png",
-    "/code/validated-examples/2026-11-24/dae-controls/results/index1-dae-consistent-initialization-preview.png"
-  ],
-  "code": [
-    "/code/validated-examples/2026-11-24/dae-controls/run.py",
-    "/code/validated-examples/2026-11-24/dae-controls/models.py",
-    "/code/validated-examples/2026-11-24/dae-controls/newton.py"
-  ],
-  "references": [
-    "/code/validated-examples/2026-11-24/dae-controls/README.md",
-    "/code/validated-examples/2026-11-24/dae-controls/cases.json",
-    "/code/validated-examples/2026-11-24/dae-controls/verification.json",
-    "/numerical-methods-atlas/validation/verification/2026-11-24-batch68-77-public.json"
-  ],
-  "gallery": "/numerical-methods-atlas/gallery/?lang=ja#index1-dae-consistent-initialization-ja",
-  "execution": "/numerical-methods-atlas/validation/index1-dae-consistent-initialization/?lang=ja#index1-dae-consistent-initialization-ja-measurements",
-  "note": {
-    "ja": "固定入力の正規実行と独立展開ZIPのpytest・全入力再実行が合格しました。公開後の同一SHAによるHTTP・UI・Linuxの確認は別に記録します。",
-    "en": "Canonical execution and independently extracted ZIP pytest/all-input reruns passed. Same-SHA post-publication HTTP, UI and Linux checks are recorded separately."
-  }
-}
-```
+- verification: /numerical-methods-atlas/validation/verification/2026-11-24-batch68-77-public.json
+- inputs: /code/validated-examples/2026-11-24/dae-controls/inputs.json
+- inputs: /code/validated-examples/2026-11-24/dae-controls/acceptance.json
+- inputs: /code/validated-examples/2026-11-24/dae-controls/pre-run-contract.json
+- plots: /code/validated-examples/2026-11-24/dae-controls/results/index1-dae-consistent-initialization.png
+- plots: /code/validated-examples/2026-11-24/dae-controls/results/index1-dae-consistent-initialization-preview.png
+- code: /code/validated-examples/2026-11-24/dae-controls/run.py
+- code: /code/validated-examples/2026-11-24/dae-controls/models.py
+- code: /code/validated-examples/2026-11-24/dae-controls/newton.py
+- references: /code/validated-examples/2026-11-24/dae-controls/README.md
+- references: /code/validated-examples/2026-11-24/dae-controls/cases.json
+- references: /code/validated-examples/2026-11-24/dae-controls/verification.json
+- references: /numerical-methods-atlas/validation/verification/2026-11-24-batch68-77-public.json
+- gallery: /numerical-methods-atlas/gallery/?lang=ja#index1-dae-consistent-initialization-ja
+- execution: /numerical-methods-atlas/validation/index1-dae-consistent-initialization/?lang=ja#index1-dae-consistent-initialization-ja-measurements
+
+Full structured completion evidence: https://hrkoyama.github.io/numerical-methods-atlas/backlog/index.json (record ID: dae-1).
+
+Completion note: Canonical execution and independently extracted ZIP pytest/all-input reruns passed. Same-SHA post-publication HTTP, UI and Linux checks are recorded separately.
 
 Japanese original and bilingual page: https://hrkoyama.github.io/numerical-methods-atlas/backlog/?lang=en#dae-1-en
 
@@ -5121,37 +4361,25 @@ Completion criteria:
 
 Checked completion evidence:
 
-```json
-{
-  "verification": "/numerical-methods-atlas/validation/verification/2026-11-24-batch68-77-public.json",
-  "inputs": [
-    "/code/validated-examples/2026-11-24/dae-controls/inputs.json",
-    "/code/validated-examples/2026-11-24/dae-controls/acceptance.json",
-    "/code/validated-examples/2026-11-24/dae-controls/pre-run-contract.json"
-  ],
-  "plots": [
-    "/code/validated-examples/2026-11-24/dae-controls/results/robertson-conservation-dae.png",
-    "/code/validated-examples/2026-11-24/dae-controls/results/robertson-conservation-dae-preview.png"
-  ],
-  "code": [
-    "/code/validated-examples/2026-11-24/dae-controls/run.py",
-    "/code/validated-examples/2026-11-24/dae-controls/models.py",
-    "/code/validated-examples/2026-11-24/dae-controls/newton.py"
-  ],
-  "references": [
-    "/code/validated-examples/2026-11-24/dae-controls/README.md",
-    "/code/validated-examples/2026-11-24/dae-controls/cases.json",
-    "/code/validated-examples/2026-11-24/dae-controls/verification.json",
-    "/numerical-methods-atlas/validation/verification/2026-11-24-batch68-77-public.json"
-  ],
-  "gallery": "/numerical-methods-atlas/gallery/?lang=ja#robertson-stiff-kinetics-ja",
-  "execution": "/numerical-methods-atlas/validation/robertson-conservation-dae/?lang=ja#robertson-conservation-dae-ja-measurements",
-  "note": {
-    "ja": "固定入力の正規実行と独立展開ZIPのpytest・全入力再実行が合格しました。公開後の同一SHAによるHTTP・UI・Linuxの確認は別に記録します。",
-    "en": "Canonical execution and independently extracted ZIP pytest/all-input reruns passed. Same-SHA post-publication HTTP, UI and Linux checks are recorded separately."
-  }
-}
-```
+- verification: /numerical-methods-atlas/validation/verification/2026-11-24-batch68-77-public.json
+- inputs: /code/validated-examples/2026-11-24/dae-controls/inputs.json
+- inputs: /code/validated-examples/2026-11-24/dae-controls/acceptance.json
+- inputs: /code/validated-examples/2026-11-24/dae-controls/pre-run-contract.json
+- plots: /code/validated-examples/2026-11-24/dae-controls/results/robertson-conservation-dae.png
+- plots: /code/validated-examples/2026-11-24/dae-controls/results/robertson-conservation-dae-preview.png
+- code: /code/validated-examples/2026-11-24/dae-controls/run.py
+- code: /code/validated-examples/2026-11-24/dae-controls/models.py
+- code: /code/validated-examples/2026-11-24/dae-controls/newton.py
+- references: /code/validated-examples/2026-11-24/dae-controls/README.md
+- references: /code/validated-examples/2026-11-24/dae-controls/cases.json
+- references: /code/validated-examples/2026-11-24/dae-controls/verification.json
+- references: /numerical-methods-atlas/validation/verification/2026-11-24-batch68-77-public.json
+- gallery: /numerical-methods-atlas/gallery/?lang=ja#robertson-stiff-kinetics-ja
+- execution: /numerical-methods-atlas/validation/robertson-conservation-dae/?lang=ja#robertson-conservation-dae-ja-measurements
+
+Full structured completion evidence: https://hrkoyama.github.io/numerical-methods-atlas/backlog/index.json (record ID: dae-2).
+
+Completion note: Canonical execution and independently extracted ZIP pytest/all-input reruns passed. Same-SHA post-publication HTTP, UI and Linux checks are recorded separately.
 
 Japanese original and bilingual page: https://hrkoyama.github.io/numerical-methods-atlas/backlog/?lang=en#dae-2-en
 
@@ -5194,37 +4422,25 @@ Completion criteria:
 
 Checked completion evidence:
 
-```json
-{
-  "verification": "/numerical-methods-atlas/validation/verification/2026-11-24-batch68-77-public.json",
-  "inputs": [
-    "/code/validated-examples/2026-11-24/dae-controls/inputs.json",
-    "/code/validated-examples/2026-11-24/dae-controls/acceptance.json",
-    "/code/validated-examples/2026-11-24/dae-controls/pre-run-contract.json"
-  ],
-  "plots": [
-    "/code/validated-examples/2026-11-24/dae-controls/results/high-index-pendulum.png",
-    "/code/validated-examples/2026-11-24/dae-controls/results/high-index-pendulum-preview.png"
-  ],
-  "code": [
-    "/code/validated-examples/2026-11-24/dae-controls/run.py",
-    "/code/validated-examples/2026-11-24/dae-controls/models.py",
-    "/code/validated-examples/2026-11-24/dae-controls/newton.py"
-  ],
-  "references": [
-    "/code/validated-examples/2026-11-24/dae-controls/README.md",
-    "/code/validated-examples/2026-11-24/dae-controls/cases.json",
-    "/code/validated-examples/2026-11-24/dae-controls/verification.json",
-    "/numerical-methods-atlas/validation/verification/2026-11-24-batch68-77-public.json"
-  ],
-  "gallery": "/numerical-methods-atlas/gallery/?lang=ja#high-index-pendulum-ja",
-  "execution": "/numerical-methods-atlas/validation/high-index-pendulum/?lang=ja#high-index-pendulum-ja-measurements",
-  "note": {
-    "ja": "固定入力の正規実行と独立展開ZIPのpytest・全入力再実行が合格しました。公開後の同一SHAによるHTTP・UI・Linuxの確認は別に記録します。",
-    "en": "Canonical execution and independently extracted ZIP pytest/all-input reruns passed. Same-SHA post-publication HTTP, UI and Linux checks are recorded separately."
-  }
-}
-```
+- verification: /numerical-methods-atlas/validation/verification/2026-11-24-batch68-77-public.json
+- inputs: /code/validated-examples/2026-11-24/dae-controls/inputs.json
+- inputs: /code/validated-examples/2026-11-24/dae-controls/acceptance.json
+- inputs: /code/validated-examples/2026-11-24/dae-controls/pre-run-contract.json
+- plots: /code/validated-examples/2026-11-24/dae-controls/results/high-index-pendulum.png
+- plots: /code/validated-examples/2026-11-24/dae-controls/results/high-index-pendulum-preview.png
+- code: /code/validated-examples/2026-11-24/dae-controls/run.py
+- code: /code/validated-examples/2026-11-24/dae-controls/models.py
+- code: /code/validated-examples/2026-11-24/dae-controls/newton.py
+- references: /code/validated-examples/2026-11-24/dae-controls/README.md
+- references: /code/validated-examples/2026-11-24/dae-controls/cases.json
+- references: /code/validated-examples/2026-11-24/dae-controls/verification.json
+- references: /numerical-methods-atlas/validation/verification/2026-11-24-batch68-77-public.json
+- gallery: /numerical-methods-atlas/gallery/?lang=ja#high-index-pendulum-ja
+- execution: /numerical-methods-atlas/validation/high-index-pendulum/?lang=ja#high-index-pendulum-ja-measurements
+
+Full structured completion evidence: https://hrkoyama.github.io/numerical-methods-atlas/backlog/index.json (record ID: dae-3).
+
+Completion note: Canonical execution and independently extracted ZIP pytest/all-input reruns passed. Same-SHA post-publication HTTP, UI and Linux checks are recorded separately.
 
 Japanese original and bilingual page: https://hrkoyama.github.io/numerical-methods-atlas/backlog/?lang=en#dae-3-en
 
@@ -5273,39 +4489,27 @@ Completion criteria:
 
 Checked completion evidence:
 
-```json
-{
-  "verification": "/numerical-methods-atlas/validation/verification/2026-11-24-batch68-77-public.json",
-  "inputs": [
-    "/code/validated-examples/2026-11-24/geometric-controls/inputs.json",
-    "/code/validated-examples/2026-11-24/geometric-controls/acceptance.json",
-    "/code/validated-examples/2026-11-24/geometric-controls/pre-run-contract.json"
-  ],
-  "plots": [
-    "/code/validated-examples/2026-11-24/geometric-controls/results/shake-rattle-pendulum.png",
-    "/code/validated-examples/2026-11-24/geometric-controls/results/shake-rattle-pendulum-preview.png"
-  ],
-  "code": [
-    "/code/validated-examples/2026-11-24/geometric-controls/run.py",
-    "/code/validated-examples/2026-11-24/geometric-controls/physics.py",
-    "/code/validated-examples/2026-11-24/geometric-controls/diagnostics.py",
-    "/code/validated-examples/2026-11-24/geometric-controls/references/analytic.py",
-    "/code/validated-examples/2026-11-24/geometric-controls/references/discrete.py"
-  ],
-  "references": [
-    "/code/validated-examples/2026-11-24/geometric-controls/README.md",
-    "/code/validated-examples/2026-11-24/geometric-controls/cases.json",
-    "/code/validated-examples/2026-11-24/geometric-controls/verification.json",
-    "/numerical-methods-atlas/validation/verification/2026-11-24-batch68-77-public.json"
-  ],
-  "gallery": "/numerical-methods-atlas/gallery/?lang=ja#high-index-pendulum-ja",
-  "execution": "/numerical-methods-atlas/validation/shake-rattle-pendulum/?lang=ja#shake-rattle-pendulum-ja-measurements",
-  "note": {
-    "ja": "固定入力の正規実行と独立展開ZIPのpytest・全入力再実行が合格しました。公開後の同一SHAによるHTTP・UI・Linuxの確認は別に記録します。",
-    "en": "Canonical execution and independently extracted ZIP pytest/all-input reruns passed. Same-SHA post-publication HTTP, UI and Linux checks are recorded separately."
-  }
-}
-```
+- verification: /numerical-methods-atlas/validation/verification/2026-11-24-batch68-77-public.json
+- inputs: /code/validated-examples/2026-11-24/geometric-controls/inputs.json
+- inputs: /code/validated-examples/2026-11-24/geometric-controls/acceptance.json
+- inputs: /code/validated-examples/2026-11-24/geometric-controls/pre-run-contract.json
+- plots: /code/validated-examples/2026-11-24/geometric-controls/results/shake-rattle-pendulum.png
+- plots: /code/validated-examples/2026-11-24/geometric-controls/results/shake-rattle-pendulum-preview.png
+- code: /code/validated-examples/2026-11-24/geometric-controls/run.py
+- code: /code/validated-examples/2026-11-24/geometric-controls/physics.py
+- code: /code/validated-examples/2026-11-24/geometric-controls/diagnostics.py
+- code: /code/validated-examples/2026-11-24/geometric-controls/references/analytic.py
+- code: /code/validated-examples/2026-11-24/geometric-controls/references/discrete.py
+- references: /code/validated-examples/2026-11-24/geometric-controls/README.md
+- references: /code/validated-examples/2026-11-24/geometric-controls/cases.json
+- references: /code/validated-examples/2026-11-24/geometric-controls/verification.json
+- references: /numerical-methods-atlas/validation/verification/2026-11-24-batch68-77-public.json
+- gallery: /numerical-methods-atlas/gallery/?lang=ja#high-index-pendulum-ja
+- execution: /numerical-methods-atlas/validation/shake-rattle-pendulum/?lang=ja#shake-rattle-pendulum-ja-measurements
+
+Full structured completion evidence: https://hrkoyama.github.io/numerical-methods-atlas/backlog/index.json (record ID: geometric-1).
+
+Completion note: Canonical execution and independently extracted ZIP pytest/all-input reruns passed. Same-SHA post-publication HTTP, UI and Linux checks are recorded separately.
 
 Japanese original and bilingual page: https://hrkoyama.github.io/numerical-methods-atlas/backlog/?lang=en#geometric-1-en
 
@@ -5354,39 +4558,27 @@ Completion criteria:
 
 Checked completion evidence:
 
-```json
-{
-  "verification": "/numerical-methods-atlas/validation/verification/2026-11-24-batch68-77-public.json",
-  "inputs": [
-    "/code/validated-examples/2026-11-24/geometric-controls/inputs.json",
-    "/code/validated-examples/2026-11-24/geometric-controls/acceptance.json",
-    "/code/validated-examples/2026-11-24/geometric-controls/pre-run-contract.json"
-  ],
-  "plots": [
-    "/code/validated-examples/2026-11-24/geometric-controls/results/kepler-eccentricity.png",
-    "/code/validated-examples/2026-11-24/geometric-controls/results/kepler-eccentricity-preview.png"
-  ],
-  "code": [
-    "/code/validated-examples/2026-11-24/geometric-controls/run.py",
-    "/code/validated-examples/2026-11-24/geometric-controls/physics.py",
-    "/code/validated-examples/2026-11-24/geometric-controls/diagnostics.py",
-    "/code/validated-examples/2026-11-24/geometric-controls/references/analytic.py",
-    "/code/validated-examples/2026-11-24/geometric-controls/references/discrete.py"
-  ],
-  "references": [
-    "/code/validated-examples/2026-11-24/geometric-controls/README.md",
-    "/code/validated-examples/2026-11-24/geometric-controls/cases.json",
-    "/code/validated-examples/2026-11-24/geometric-controls/verification.json",
-    "/numerical-methods-atlas/validation/verification/2026-11-24-batch68-77-public.json"
-  ],
-  "gallery": "/numerical-methods-atlas/gallery/?lang=ja#gravity-kepler-ja",
-  "execution": "/numerical-methods-atlas/validation/kepler-eccentricity/?lang=ja#kepler-eccentricity-ja-measurements",
-  "note": {
-    "ja": "固定入力の正規実行と独立展開ZIPのpytest・全入力再実行が合格しました。公開後の同一SHAによるHTTP・UI・Linuxの確認は別に記録します。",
-    "en": "Canonical execution and independently extracted ZIP pytest/all-input reruns passed. Same-SHA post-publication HTTP, UI and Linux checks are recorded separately."
-  }
-}
-```
+- verification: /numerical-methods-atlas/validation/verification/2026-11-24-batch68-77-public.json
+- inputs: /code/validated-examples/2026-11-24/geometric-controls/inputs.json
+- inputs: /code/validated-examples/2026-11-24/geometric-controls/acceptance.json
+- inputs: /code/validated-examples/2026-11-24/geometric-controls/pre-run-contract.json
+- plots: /code/validated-examples/2026-11-24/geometric-controls/results/kepler-eccentricity.png
+- plots: /code/validated-examples/2026-11-24/geometric-controls/results/kepler-eccentricity-preview.png
+- code: /code/validated-examples/2026-11-24/geometric-controls/run.py
+- code: /code/validated-examples/2026-11-24/geometric-controls/physics.py
+- code: /code/validated-examples/2026-11-24/geometric-controls/diagnostics.py
+- code: /code/validated-examples/2026-11-24/geometric-controls/references/analytic.py
+- code: /code/validated-examples/2026-11-24/geometric-controls/references/discrete.py
+- references: /code/validated-examples/2026-11-24/geometric-controls/README.md
+- references: /code/validated-examples/2026-11-24/geometric-controls/cases.json
+- references: /code/validated-examples/2026-11-24/geometric-controls/verification.json
+- references: /numerical-methods-atlas/validation/verification/2026-11-24-batch68-77-public.json
+- gallery: /numerical-methods-atlas/gallery/?lang=ja#gravity-kepler-ja
+- execution: /numerical-methods-atlas/validation/kepler-eccentricity/?lang=ja#kepler-eccentricity-ja-measurements
+
+Full structured completion evidence: https://hrkoyama.github.io/numerical-methods-atlas/backlog/index.json (record ID: geometric-2).
+
+Completion note: Canonical execution and independently extracted ZIP pytest/all-input reruns passed. Same-SHA post-publication HTTP, UI and Linux checks are recorded separately.
 
 Japanese original and bilingual page: https://hrkoyama.github.io/numerical-methods-atlas/backlog/?lang=en#geometric-2-en
 
@@ -5429,39 +4621,27 @@ Completion criteria:
 
 Checked completion evidence:
 
-```json
-{
-  "verification": "/numerical-methods-atlas/validation/verification/2026-11-24-batch68-77-public.json",
-  "inputs": [
-    "/code/validated-examples/2026-11-24/geometric-controls/inputs.json",
-    "/code/validated-examples/2026-11-24/geometric-controls/acceptance.json",
-    "/code/validated-examples/2026-11-24/geometric-controls/pre-run-contract.json"
-  ],
-  "plots": [
-    "/code/validated-examples/2026-11-24/geometric-controls/results/multifrequency-resonance.png",
-    "/code/validated-examples/2026-11-24/geometric-controls/results/multifrequency-resonance-preview.png"
-  ],
-  "code": [
-    "/code/validated-examples/2026-11-24/geometric-controls/run.py",
-    "/code/validated-examples/2026-11-24/geometric-controls/physics.py",
-    "/code/validated-examples/2026-11-24/geometric-controls/diagnostics.py",
-    "/code/validated-examples/2026-11-24/geometric-controls/references/analytic.py",
-    "/code/validated-examples/2026-11-24/geometric-controls/references/discrete.py"
-  ],
-  "references": [
-    "/code/validated-examples/2026-11-24/geometric-controls/README.md",
-    "/code/validated-examples/2026-11-24/geometric-controls/cases.json",
-    "/code/validated-examples/2026-11-24/geometric-controls/verification.json",
-    "/numerical-methods-atlas/validation/verification/2026-11-24-batch68-77-public.json"
-  ],
-  "gallery": "/numerical-methods-atlas/gallery/?lang=ja#multifrequency-resonance-ja",
-  "execution": "/numerical-methods-atlas/validation/multifrequency-resonance/?lang=ja#multifrequency-resonance-ja-measurements",
-  "note": {
-    "ja": "固定入力の正規実行と独立展開ZIPのpytest・全入力再実行が合格しました。公開後の同一SHAによるHTTP・UI・Linuxの確認は別に記録します。",
-    "en": "Canonical execution and independently extracted ZIP pytest/all-input reruns passed. Same-SHA post-publication HTTP, UI and Linux checks are recorded separately."
-  }
-}
-```
+- verification: /numerical-methods-atlas/validation/verification/2026-11-24-batch68-77-public.json
+- inputs: /code/validated-examples/2026-11-24/geometric-controls/inputs.json
+- inputs: /code/validated-examples/2026-11-24/geometric-controls/acceptance.json
+- inputs: /code/validated-examples/2026-11-24/geometric-controls/pre-run-contract.json
+- plots: /code/validated-examples/2026-11-24/geometric-controls/results/multifrequency-resonance.png
+- plots: /code/validated-examples/2026-11-24/geometric-controls/results/multifrequency-resonance-preview.png
+- code: /code/validated-examples/2026-11-24/geometric-controls/run.py
+- code: /code/validated-examples/2026-11-24/geometric-controls/physics.py
+- code: /code/validated-examples/2026-11-24/geometric-controls/diagnostics.py
+- code: /code/validated-examples/2026-11-24/geometric-controls/references/analytic.py
+- code: /code/validated-examples/2026-11-24/geometric-controls/references/discrete.py
+- references: /code/validated-examples/2026-11-24/geometric-controls/README.md
+- references: /code/validated-examples/2026-11-24/geometric-controls/cases.json
+- references: /code/validated-examples/2026-11-24/geometric-controls/verification.json
+- references: /numerical-methods-atlas/validation/verification/2026-11-24-batch68-77-public.json
+- gallery: /numerical-methods-atlas/gallery/?lang=ja#multifrequency-resonance-ja
+- execution: /numerical-methods-atlas/validation/multifrequency-resonance/?lang=ja#multifrequency-resonance-ja-measurements
+
+Full structured completion evidence: https://hrkoyama.github.io/numerical-methods-atlas/backlog/index.json (record ID: geometric-3).
+
+Completion note: Canonical execution and independently extracted ZIP pytest/all-input reruns passed. Same-SHA post-publication HTTP, UI and Linux checks are recorded separately.
 
 Japanese original and bilingual page: https://hrkoyama.github.io/numerical-methods-atlas/backlog/?lang=en#geometric-3-en
 
@@ -5510,37 +4690,25 @@ Completion criteria:
 
 Checked completion evidence:
 
-```json
-{
-  "verification": "/numerical-methods-atlas/validation/verification/2026-11-25-batch78-87-public.json",
-  "inputs": [
-    "/code/validated-examples/2026-11-25/quadrature-controls/inputs.json",
-    "/code/validated-examples/2026-11-25/quadrature-controls/acceptance.json",
-    "/code/validated-examples/2026-11-25/quadrature-controls/pre-run-contract.json"
-  ],
-  "plots": [
-    "/code/validated-examples/2026-11-25/quadrature-controls/results/quadpack-domain-selection.png",
-    "/code/validated-examples/2026-11-25/quadrature-controls/results/quadpack-domain-selection-preview.png"
-  ],
-  "code": [
-    "/code/validated-examples/2026-11-25/quadrature-controls/run.py",
-    "/code/validated-examples/2026-11-25/quadrature-controls/quadpack_adapter.py",
-    "/code/validated-examples/2026-11-25/quadrature-controls/simpson_baseline.py"
-  ],
-  "references": [
-    "/code/validated-examples/2026-11-25/quadrature-controls/README.md",
-    "/code/validated-examples/2026-11-25/quadrature-controls/cases.json",
-    "/code/validated-examples/2026-11-25/quadrature-controls/source-reading.json",
-    "/code/validated-examples/2026-11-25/quadrature-controls/verification.json"
-  ],
-  "gallery": "/numerical-methods-atlas/gallery/?lang=ja#quadpack-domain-selection-ja",
-  "execution": "/numerical-methods-atlas/validation/quadpack-domain-selection/?lang=ja#quadpack-domain-selection-ja-measurements",
-  "note": {
-    "ja": "正規sourceと独立展開ZIPの固定再現検査を確認しました。元の精度/学習目標は別に保持し、全達成とはみなしません。公開後の同一SHAのCI・Linux・HTTP・画面確認は別です。",
-    "en": "Canonical source and independently extracted ZIP reproduction checks passed. Original accuracy and learning goals remain separate; this does not mean every goal was met. Same-SHA post-publication CI, Linux, HTTP and browser checks are separate."
-  }
-}
-```
+- verification: /numerical-methods-atlas/validation/verification/2026-11-25-batch78-87-public.json
+- inputs: /code/validated-examples/2026-11-25/quadrature-controls/inputs.json
+- inputs: /code/validated-examples/2026-11-25/quadrature-controls/acceptance.json
+- inputs: /code/validated-examples/2026-11-25/quadrature-controls/pre-run-contract.json
+- plots: /code/validated-examples/2026-11-25/quadrature-controls/results/quadpack-domain-selection.png
+- plots: /code/validated-examples/2026-11-25/quadrature-controls/results/quadpack-domain-selection-preview.png
+- code: /code/validated-examples/2026-11-25/quadrature-controls/run.py
+- code: /code/validated-examples/2026-11-25/quadrature-controls/quadpack_adapter.py
+- code: /code/validated-examples/2026-11-25/quadrature-controls/simpson_baseline.py
+- references: /code/validated-examples/2026-11-25/quadrature-controls/README.md
+- references: /code/validated-examples/2026-11-25/quadrature-controls/cases.json
+- references: /code/validated-examples/2026-11-25/quadrature-controls/source-reading.json
+- references: /code/validated-examples/2026-11-25/quadrature-controls/verification.json
+- gallery: /numerical-methods-atlas/gallery/?lang=ja#quadpack-domain-selection-ja
+- execution: /numerical-methods-atlas/validation/quadpack-domain-selection/?lang=ja#quadpack-domain-selection-ja-measurements
+
+Full structured completion evidence: https://hrkoyama.github.io/numerical-methods-atlas/backlog/index.json (record ID: quadrature-1).
+
+Completion note: Canonical source and independently extracted ZIP reproduction checks passed. Original accuracy and learning goals remain separate; this does not mean every goal was met. Same-SHA post-publication CI, Linux, HTTP and browser checks are separate.
 
 Japanese original and bilingual page: https://hrkoyama.github.io/numerical-methods-atlas/backlog/?lang=en#quadrature-1-en
 
@@ -5585,37 +4753,25 @@ Completion criteria:
 
 Checked completion evidence:
 
-```json
-{
-  "verification": "/numerical-methods-atlas/validation/verification/2026-11-25-batch78-87-public.json",
-  "inputs": [
-    "/code/validated-examples/2026-11-25/quadrature-controls/inputs.json",
-    "/code/validated-examples/2026-11-25/quadrature-controls/acceptance.json",
-    "/code/validated-examples/2026-11-25/quadrature-controls/pre-run-contract.json"
-  ],
-  "plots": [
-    "/code/validated-examples/2026-11-25/quadrature-controls/results/gk15-double-exponential.png",
-    "/code/validated-examples/2026-11-25/quadrature-controls/results/gk15-double-exponential-preview.png"
-  ],
-  "code": [
-    "/code/validated-examples/2026-11-25/quadrature-controls/run.py",
-    "/code/validated-examples/2026-11-25/quadrature-controls/gk15.py",
-    "/code/validated-examples/2026-11-25/quadrature-controls/double_exponential.py"
-  ],
-  "references": [
-    "/code/validated-examples/2026-11-25/quadrature-controls/README.md",
-    "/code/validated-examples/2026-11-25/quadrature-controls/cases.json",
-    "/code/validated-examples/2026-11-25/quadrature-controls/source-reading.json",
-    "/code/validated-examples/2026-11-25/quadrature-controls/verification.json"
-  ],
-  "gallery": "/numerical-methods-atlas/gallery/?lang=ja#gk15-double-exponential-ja",
-  "execution": "/numerical-methods-atlas/validation/gk15-double-exponential/?lang=ja#gk15-double-exponential-ja-measurements",
-  "note": {
-    "ja": "正規sourceと独立展開ZIPの固定再現検査を確認しました。元の精度/学習目標は別に保持し、全達成とはみなしません。公開後の同一SHAのCI・Linux・HTTP・画面確認は別です。",
-    "en": "Canonical source and independently extracted ZIP reproduction checks passed. Original accuracy and learning goals remain separate; this does not mean every goal was met. Same-SHA post-publication CI, Linux, HTTP and browser checks are separate."
-  }
-}
-```
+- verification: /numerical-methods-atlas/validation/verification/2026-11-25-batch78-87-public.json
+- inputs: /code/validated-examples/2026-11-25/quadrature-controls/inputs.json
+- inputs: /code/validated-examples/2026-11-25/quadrature-controls/acceptance.json
+- inputs: /code/validated-examples/2026-11-25/quadrature-controls/pre-run-contract.json
+- plots: /code/validated-examples/2026-11-25/quadrature-controls/results/gk15-double-exponential.png
+- plots: /code/validated-examples/2026-11-25/quadrature-controls/results/gk15-double-exponential-preview.png
+- code: /code/validated-examples/2026-11-25/quadrature-controls/run.py
+- code: /code/validated-examples/2026-11-25/quadrature-controls/gk15.py
+- code: /code/validated-examples/2026-11-25/quadrature-controls/double_exponential.py
+- references: /code/validated-examples/2026-11-25/quadrature-controls/README.md
+- references: /code/validated-examples/2026-11-25/quadrature-controls/cases.json
+- references: /code/validated-examples/2026-11-25/quadrature-controls/source-reading.json
+- references: /code/validated-examples/2026-11-25/quadrature-controls/verification.json
+- gallery: /numerical-methods-atlas/gallery/?lang=ja#gk15-double-exponential-ja
+- execution: /numerical-methods-atlas/validation/gk15-double-exponential/?lang=ja#gk15-double-exponential-ja-measurements
+
+Full structured completion evidence: https://hrkoyama.github.io/numerical-methods-atlas/backlog/index.json (record ID: quadrature-2).
+
+Completion note: Canonical source and independently extracted ZIP reproduction checks passed. Original accuracy and learning goals remain separate; this does not mean every goal was met. Same-SHA post-publication CI, Linux, HTTP and browser checks are separate.
 
 Japanese original and bilingual page: https://hrkoyama.github.io/numerical-methods-atlas/backlog/?lang=en#quadrature-2-en
 
@@ -5662,36 +4818,24 @@ Completion criteria:
 
 Checked completion evidence:
 
-```json
-{
-  "verification": "/numerical-methods-atlas/validation/verification/2026-11-25-batch78-87-public.json",
-  "inputs": [
-    "/code/validated-examples/2026-11-25/quadrature-controls/inputs.json",
-    "/code/validated-examples/2026-11-25/quadrature-controls/acceptance.json",
-    "/code/validated-examples/2026-11-25/quadrature-controls/pre-run-contract.json"
-  ],
-  "plots": [
-    "/code/validated-examples/2026-11-25/quadrature-controls/results/tensor-smolyak-dimensions.png",
-    "/code/validated-examples/2026-11-25/quadrature-controls/results/tensor-smolyak-dimensions-preview.png"
-  ],
-  "code": [
-    "/code/validated-examples/2026-11-25/quadrature-controls/run.py",
-    "/code/validated-examples/2026-11-25/quadrature-controls/cubature.py"
-  ],
-  "references": [
-    "/code/validated-examples/2026-11-25/quadrature-controls/README.md",
-    "/code/validated-examples/2026-11-25/quadrature-controls/cases.json",
-    "/code/validated-examples/2026-11-25/quadrature-controls/source-reading.json",
-    "/code/validated-examples/2026-11-25/quadrature-controls/verification.json"
-  ],
-  "gallery": "/numerical-methods-atlas/gallery/?lang=ja#tensor-smolyak-dimensions-ja",
-  "execution": "/numerical-methods-atlas/validation/tensor-smolyak-dimensions/?lang=ja#tensor-smolyak-dimensions-ja-measurements",
-  "note": {
-    "ja": "正規sourceと独立展開ZIPの固定再現検査を確認しました。元の精度/学習目標は別に保持し、全達成とはみなしません。公開後の同一SHAのCI・Linux・HTTP・画面確認は別です。",
-    "en": "Canonical source and independently extracted ZIP reproduction checks passed. Original accuracy and learning goals remain separate; this does not mean every goal was met. Same-SHA post-publication CI, Linux, HTTP and browser checks are separate."
-  }
-}
-```
+- verification: /numerical-methods-atlas/validation/verification/2026-11-25-batch78-87-public.json
+- inputs: /code/validated-examples/2026-11-25/quadrature-controls/inputs.json
+- inputs: /code/validated-examples/2026-11-25/quadrature-controls/acceptance.json
+- inputs: /code/validated-examples/2026-11-25/quadrature-controls/pre-run-contract.json
+- plots: /code/validated-examples/2026-11-25/quadrature-controls/results/tensor-smolyak-dimensions.png
+- plots: /code/validated-examples/2026-11-25/quadrature-controls/results/tensor-smolyak-dimensions-preview.png
+- code: /code/validated-examples/2026-11-25/quadrature-controls/run.py
+- code: /code/validated-examples/2026-11-25/quadrature-controls/cubature.py
+- references: /code/validated-examples/2026-11-25/quadrature-controls/README.md
+- references: /code/validated-examples/2026-11-25/quadrature-controls/cases.json
+- references: /code/validated-examples/2026-11-25/quadrature-controls/source-reading.json
+- references: /code/validated-examples/2026-11-25/quadrature-controls/verification.json
+- gallery: /numerical-methods-atlas/gallery/?lang=ja#tensor-smolyak-dimensions-ja
+- execution: /numerical-methods-atlas/validation/tensor-smolyak-dimensions/?lang=ja#tensor-smolyak-dimensions-ja-measurements
+
+Full structured completion evidence: https://hrkoyama.github.io/numerical-methods-atlas/backlog/index.json (record ID: quadrature-3).
+
+Completion note: Canonical source and independently extracted ZIP reproduction checks passed. Original accuracy and learning goals remain separate; this does not mean every goal was met. Same-SHA post-publication CI, Linux, HTTP and browser checks are separate.
 
 Japanese original and bilingual page: https://hrkoyama.github.io/numerical-methods-atlas/backlog/?lang=en#quadrature-3-en
 
@@ -5740,36 +4884,24 @@ Completion criteria:
 
 Checked completion evidence:
 
-```json
-{
-  "verification": "/numerical-methods-atlas/validation/verification/2026-11-25-batch78-87-public.json",
-  "inputs": [
-    "/code/validated-examples/2026-11-25/approximation-controls/inputs.json",
-    "/code/validated-examples/2026-11-25/approximation-controls/acceptance.json",
-    "/code/validated-examples/2026-11-25/approximation-controls/pre-run-contract.json"
-  ],
-  "plots": [
-    "/code/validated-examples/2026-11-25/approximation-controls/results/runge-barycentric-clenshaw.png",
-    "/code/validated-examples/2026-11-25/approximation-controls/results/runge-barycentric-clenshaw-preview.png"
-  ],
-  "code": [
-    "/code/validated-examples/2026-11-25/approximation-controls/run.py",
-    "/code/validated-examples/2026-11-25/approximation-controls/interpolation.py"
-  ],
-  "references": [
-    "/code/validated-examples/2026-11-25/approximation-controls/README.md",
-    "/code/validated-examples/2026-11-25/approximation-controls/cases.json",
-    "/code/validated-examples/2026-11-25/approximation-controls/source-reading.json",
-    "/code/validated-examples/2026-11-25/approximation-controls/verification.json"
-  ],
-  "gallery": "/numerical-methods-atlas/gallery/?lang=ja#runge-barycentric-clenshaw-ja",
-  "execution": "/numerical-methods-atlas/validation/runge-barycentric-clenshaw/?lang=ja#runge-barycentric-clenshaw-ja-measurements",
-  "note": {
-    "ja": "正規sourceと独立展開ZIPの固定再現検査を確認しました。元の精度/学習目標は別に保持し、全達成とはみなしません。公開後の同一SHAのCI・Linux・HTTP・画面確認は別です。",
-    "en": "Canonical source and independently extracted ZIP reproduction checks passed. Original accuracy and learning goals remain separate; this does not mean every goal was met. Same-SHA post-publication CI, Linux, HTTP and browser checks are separate."
-  }
-}
-```
+- verification: /numerical-methods-atlas/validation/verification/2026-11-25-batch78-87-public.json
+- inputs: /code/validated-examples/2026-11-25/approximation-controls/inputs.json
+- inputs: /code/validated-examples/2026-11-25/approximation-controls/acceptance.json
+- inputs: /code/validated-examples/2026-11-25/approximation-controls/pre-run-contract.json
+- plots: /code/validated-examples/2026-11-25/approximation-controls/results/runge-barycentric-clenshaw.png
+- plots: /code/validated-examples/2026-11-25/approximation-controls/results/runge-barycentric-clenshaw-preview.png
+- code: /code/validated-examples/2026-11-25/approximation-controls/run.py
+- code: /code/validated-examples/2026-11-25/approximation-controls/interpolation.py
+- references: /code/validated-examples/2026-11-25/approximation-controls/README.md
+- references: /code/validated-examples/2026-11-25/approximation-controls/cases.json
+- references: /code/validated-examples/2026-11-25/approximation-controls/source-reading.json
+- references: /code/validated-examples/2026-11-25/approximation-controls/verification.json
+- gallery: /numerical-methods-atlas/gallery/?lang=ja#runge-barycentric-clenshaw-ja
+- execution: /numerical-methods-atlas/validation/runge-barycentric-clenshaw/?lang=ja#runge-barycentric-clenshaw-ja-measurements
+
+Full structured completion evidence: https://hrkoyama.github.io/numerical-methods-atlas/backlog/index.json (record ID: interpolation-approximation-1).
+
+Completion note: Canonical source and independently extracted ZIP reproduction checks passed. Original accuracy and learning goals remain separate; this does not mean every goal was met. Same-SHA post-publication CI, Linux, HTTP and browser checks are separate.
 
 Japanese original and bilingual page: https://hrkoyama.github.io/numerical-methods-atlas/backlog/?lang=en#interpolation-approximation-1-en
 
@@ -5820,36 +4952,24 @@ Completion criteria:
 
 Checked completion evidence:
 
-```json
-{
-  "verification": "/numerical-methods-atlas/validation/verification/2026-11-25-batch78-87-public.json",
-  "inputs": [
-    "/code/validated-examples/2026-11-25/approximation-controls/inputs.json",
-    "/code/validated-examples/2026-11-25/approximation-controls/acceptance.json",
-    "/code/validated-examples/2026-11-25/approximation-controls/pre-run-contract.json"
-  ],
-  "plots": [
-    "/code/validated-examples/2026-11-25/approximation-controls/results/spline-shape-controls.png",
-    "/code/validated-examples/2026-11-25/approximation-controls/results/spline-shape-controls-preview.png"
-  ],
-  "code": [
-    "/code/validated-examples/2026-11-25/approximation-controls/run.py",
-    "/code/validated-examples/2026-11-25/approximation-controls/splines.py"
-  ],
-  "references": [
-    "/code/validated-examples/2026-11-25/approximation-controls/README.md",
-    "/code/validated-examples/2026-11-25/approximation-controls/cases.json",
-    "/code/validated-examples/2026-11-25/approximation-controls/source-reading.json",
-    "/code/validated-examples/2026-11-25/approximation-controls/verification.json"
-  ],
-  "gallery": "/numerical-methods-atlas/gallery/?lang=ja#spline-shape-controls-ja",
-  "execution": "/numerical-methods-atlas/validation/spline-shape-controls/?lang=ja#spline-shape-controls-ja-measurements",
-  "note": {
-    "ja": "正規sourceと独立展開ZIPの固定再現検査を確認しました。元の精度/学習目標は別に保持し、全達成とはみなしません。公開後の同一SHAのCI・Linux・HTTP・画面確認は別です。",
-    "en": "Canonical source and independently extracted ZIP reproduction checks passed. Original accuracy and learning goals remain separate; this does not mean every goal was met. Same-SHA post-publication CI, Linux, HTTP and browser checks are separate."
-  }
-}
-```
+- verification: /numerical-methods-atlas/validation/verification/2026-11-25-batch78-87-public.json
+- inputs: /code/validated-examples/2026-11-25/approximation-controls/inputs.json
+- inputs: /code/validated-examples/2026-11-25/approximation-controls/acceptance.json
+- inputs: /code/validated-examples/2026-11-25/approximation-controls/pre-run-contract.json
+- plots: /code/validated-examples/2026-11-25/approximation-controls/results/spline-shape-controls.png
+- plots: /code/validated-examples/2026-11-25/approximation-controls/results/spline-shape-controls-preview.png
+- code: /code/validated-examples/2026-11-25/approximation-controls/run.py
+- code: /code/validated-examples/2026-11-25/approximation-controls/splines.py
+- references: /code/validated-examples/2026-11-25/approximation-controls/README.md
+- references: /code/validated-examples/2026-11-25/approximation-controls/cases.json
+- references: /code/validated-examples/2026-11-25/approximation-controls/source-reading.json
+- references: /code/validated-examples/2026-11-25/approximation-controls/verification.json
+- gallery: /numerical-methods-atlas/gallery/?lang=ja#spline-shape-controls-ja
+- execution: /numerical-methods-atlas/validation/spline-shape-controls/?lang=ja#spline-shape-controls-ja-measurements
+
+Full structured completion evidence: https://hrkoyama.github.io/numerical-methods-atlas/backlog/index.json (record ID: interpolation-approximation-2).
+
+Completion note: Canonical source and independently extracted ZIP reproduction checks passed. Original accuracy and learning goals remain separate; this does not mean every goal was met. Same-SHA post-publication CI, Linux, HTTP and browser checks are separate.
 
 Japanese original and bilingual page: https://hrkoyama.github.io/numerical-methods-atlas/backlog/?lang=en#interpolation-approximation-2-en
 
@@ -5896,36 +5016,24 @@ Completion criteria:
 
 Checked completion evidence:
 
-```json
-{
-  "verification": "/numerical-methods-atlas/validation/verification/2026-11-25-batch78-87-public.json",
-  "inputs": [
-    "/code/validated-examples/2026-11-25/approximation-controls/inputs.json",
-    "/code/validated-examples/2026-11-25/approximation-controls/acceptance.json",
-    "/code/validated-examples/2026-11-25/approximation-controls/pre-run-contract.json"
-  ],
-  "plots": [
-    "/code/validated-examples/2026-11-25/approximation-controls/results/haar-mallat-boundary-threshold.png",
-    "/code/validated-examples/2026-11-25/approximation-controls/results/haar-mallat-boundary-threshold-preview.png"
-  ],
-  "code": [
-    "/code/validated-examples/2026-11-25/approximation-controls/run.py",
-    "/code/validated-examples/2026-11-25/approximation-controls/haar.py"
-  ],
-  "references": [
-    "/code/validated-examples/2026-11-25/approximation-controls/README.md",
-    "/code/validated-examples/2026-11-25/approximation-controls/cases.json",
-    "/code/validated-examples/2026-11-25/approximation-controls/source-reading.json",
-    "/code/validated-examples/2026-11-25/approximation-controls/verification.json"
-  ],
-  "gallery": "/numerical-methods-atlas/gallery/?lang=ja#haar-mallat-boundary-threshold-ja",
-  "execution": "/numerical-methods-atlas/validation/haar-mallat-boundary-threshold/?lang=ja#haar-mallat-boundary-threshold-ja-measurements",
-  "note": {
-    "ja": "正規sourceと独立展開ZIPの固定再現検査を確認しました。元の精度/学習目標は別に保持し、全達成とはみなしません。公開後の同一SHAのCI・Linux・HTTP・画面確認は別です。",
-    "en": "Canonical source and independently extracted ZIP reproduction checks passed. Original accuracy and learning goals remain separate; this does not mean every goal was met. Same-SHA post-publication CI, Linux, HTTP and browser checks are separate."
-  }
-}
-```
+- verification: /numerical-methods-atlas/validation/verification/2026-11-25-batch78-87-public.json
+- inputs: /code/validated-examples/2026-11-25/approximation-controls/inputs.json
+- inputs: /code/validated-examples/2026-11-25/approximation-controls/acceptance.json
+- inputs: /code/validated-examples/2026-11-25/approximation-controls/pre-run-contract.json
+- plots: /code/validated-examples/2026-11-25/approximation-controls/results/haar-mallat-boundary-threshold.png
+- plots: /code/validated-examples/2026-11-25/approximation-controls/results/haar-mallat-boundary-threshold-preview.png
+- code: /code/validated-examples/2026-11-25/approximation-controls/run.py
+- code: /code/validated-examples/2026-11-25/approximation-controls/haar.py
+- references: /code/validated-examples/2026-11-25/approximation-controls/README.md
+- references: /code/validated-examples/2026-11-25/approximation-controls/cases.json
+- references: /code/validated-examples/2026-11-25/approximation-controls/source-reading.json
+- references: /code/validated-examples/2026-11-25/approximation-controls/verification.json
+- gallery: /numerical-methods-atlas/gallery/?lang=ja#haar-mallat-boundary-threshold-ja
+- execution: /numerical-methods-atlas/validation/haar-mallat-boundary-threshold/?lang=ja#haar-mallat-boundary-threshold-ja-measurements
+
+Full structured completion evidence: https://hrkoyama.github.io/numerical-methods-atlas/backlog/index.json (record ID: interpolation-approximation-3).
+
+Completion note: Canonical source and independently extracted ZIP reproduction checks passed. Original accuracy and learning goals remain separate; this does not mean every goal was met. Same-SHA post-publication CI, Linux, HTTP and browser checks are separate.
 
 Japanese original and bilingual page: https://hrkoyama.github.io/numerical-methods-atlas/backlog/?lang=en#interpolation-approximation-3-en
 
@@ -5970,43 +5078,26 @@ Completion criteria:
 
 Checked completion evidence:
 
-```json
-{
-  "verification": "/numerical-methods-atlas/validation/verification/2026-11-25-batch78-87-public.json",
-  "inputs": [
-    "/code/validated-examples/2026-11-25/small-models/inputs.json",
-    "/code/validated-examples/2026-11-25/small-models/acceptance.json",
-    "/code/validated-examples/2026-11-25/small-models/pre-run-contract.json"
-  ],
-  "plots": [
-    "/code/validated-examples/2026-11-25/small-models/results/pinn-poisson.png",
-    "/code/validated-examples/2026-11-25/small-models/results/pinn-poisson-preview.png"
-  ],
-  "code": [
-    "/code/validated-examples/2026-11-25/small-models/run.py",
-    "/code/validated-examples/2026-11-25/small-models/experiments.py",
-    "/code/validated-examples/2026-11-25/small-models/io_utils.py",
-    "/code/validated-examples/2026-11-25/small-models/pinn.py"
-  ],
-  "references": [
-    "/code/validated-examples/2026-11-25/small-models/README.md",
-    "/code/validated-examples/2026-11-25/small-models/cases.json",
-    "/code/validated-examples/2026-11-25/small-models/source-reading.json",
-    "/code/validated-examples/2026-11-25/small-models/verification.json"
-  ],
-  "gallery": "/numerical-methods-atlas/gallery/?lang=ja#poisson-1d-dirichlet-ja",
-  "execution": "/numerical-methods-atlas/validation/pinn-poisson/?lang=ja#pinn-poisson-ja-measurements",
-  "note": {
-    "ja": "正規sourceと独立展開ZIPの固定再現検査を確認しました。元の精度/学習目標は別に保持し、全達成とはみなしません。公開後の同一SHAのCI・Linux・HTTP・画面確認は別です。",
-    "en": "Canonical source and independently extracted ZIP reproduction checks passed. Original accuracy and learning goals remain separate; this does not mean every goal was met. Same-SHA post-publication CI, Linux, HTTP and browser checks are separate."
-  },
-  "original_goal_summary": {
-    "met": 12,
-    "total": 15,
-    "all_met": false
-  }
-}
-```
+- verification: /numerical-methods-atlas/validation/verification/2026-11-25-batch78-87-public.json
+- inputs: /code/validated-examples/2026-11-25/small-models/inputs.json
+- inputs: /code/validated-examples/2026-11-25/small-models/acceptance.json
+- inputs: /code/validated-examples/2026-11-25/small-models/pre-run-contract.json
+- plots: /code/validated-examples/2026-11-25/small-models/results/pinn-poisson.png
+- plots: /code/validated-examples/2026-11-25/small-models/results/pinn-poisson-preview.png
+- code: /code/validated-examples/2026-11-25/small-models/run.py
+- code: /code/validated-examples/2026-11-25/small-models/experiments.py
+- code: /code/validated-examples/2026-11-25/small-models/io_utils.py
+- code: /code/validated-examples/2026-11-25/small-models/pinn.py
+- references: /code/validated-examples/2026-11-25/small-models/README.md
+- references: /code/validated-examples/2026-11-25/small-models/cases.json
+- references: /code/validated-examples/2026-11-25/small-models/source-reading.json
+- references: /code/validated-examples/2026-11-25/small-models/verification.json
+- gallery: /numerical-methods-atlas/gallery/?lang=ja#poisson-1d-dirichlet-ja
+- execution: /numerical-methods-atlas/validation/pinn-poisson/?lang=ja#pinn-poisson-ja-measurements
+
+Full structured completion evidence: https://hrkoyama.github.io/numerical-methods-atlas/backlog/index.json (record ID: pinn-neural-operators-1).
+
+Completion note: Canonical source and independently extracted ZIP reproduction checks passed. Original accuracy and learning goals remain separate; this does not mean every goal was met. Same-SHA post-publication CI, Linux, HTTP and browser checks are separate.
 
 Japanese original and bilingual page: https://hrkoyama.github.io/numerical-methods-atlas/backlog/?lang=en#pinn-neural-operators-1-en
 
@@ -6053,44 +5144,27 @@ Completion criteria:
 
 Checked completion evidence:
 
-```json
-{
-  "verification": "/numerical-methods-atlas/validation/verification/2026-11-25-batch78-87-public.json",
-  "inputs": [
-    "/code/validated-examples/2026-11-25/small-models/inputs.json",
-    "/code/validated-examples/2026-11-25/small-models/acceptance.json",
-    "/code/validated-examples/2026-11-25/small-models/pre-run-contract.json"
-  ],
-  "plots": [
-    "/code/validated-examples/2026-11-25/small-models/results/fno-periodic-heat.png",
-    "/code/validated-examples/2026-11-25/small-models/results/fno-periodic-heat-preview.png"
-  ],
-  "code": [
-    "/code/validated-examples/2026-11-25/small-models/run.py",
-    "/code/validated-examples/2026-11-25/small-models/experiments.py",
-    "/code/validated-examples/2026-11-25/small-models/io_utils.py",
-    "/code/validated-examples/2026-11-25/small-models/fno.py",
-    "/code/validated-examples/2026-11-25/small-models/data_family.py"
-  ],
-  "references": [
-    "/code/validated-examples/2026-11-25/small-models/README.md",
-    "/code/validated-examples/2026-11-25/small-models/cases.json",
-    "/code/validated-examples/2026-11-25/small-models/source-reading.json",
-    "/code/validated-examples/2026-11-25/small-models/verification.json"
-  ],
-  "gallery": "/numerical-methods-atlas/gallery/?lang=ja#heat-periodic-ja",
-  "execution": "/numerical-methods-atlas/validation/fno-periodic-heat/?lang=ja#fno-periodic-heat-ja-measurements",
-  "note": {
-    "ja": "正規sourceと独立展開ZIPの固定再現検査を確認しました。元の精度/学習目標は別に保持し、全達成とはみなしません。公開後の同一SHAのCI・Linux・HTTP・画面確認は別です。",
-    "en": "Canonical source and independently extracted ZIP reproduction checks passed. Original accuracy and learning goals remain separate; this does not mean every goal was met. Same-SHA post-publication CI, Linux, HTTP and browser checks are separate."
-  },
-  "original_goal_summary": {
-    "met": 6,
-    "total": 8,
-    "all_met": false
-  }
-}
-```
+- verification: /numerical-methods-atlas/validation/verification/2026-11-25-batch78-87-public.json
+- inputs: /code/validated-examples/2026-11-25/small-models/inputs.json
+- inputs: /code/validated-examples/2026-11-25/small-models/acceptance.json
+- inputs: /code/validated-examples/2026-11-25/small-models/pre-run-contract.json
+- plots: /code/validated-examples/2026-11-25/small-models/results/fno-periodic-heat.png
+- plots: /code/validated-examples/2026-11-25/small-models/results/fno-periodic-heat-preview.png
+- code: /code/validated-examples/2026-11-25/small-models/run.py
+- code: /code/validated-examples/2026-11-25/small-models/experiments.py
+- code: /code/validated-examples/2026-11-25/small-models/io_utils.py
+- code: /code/validated-examples/2026-11-25/small-models/fno.py
+- code: /code/validated-examples/2026-11-25/small-models/data_family.py
+- references: /code/validated-examples/2026-11-25/small-models/README.md
+- references: /code/validated-examples/2026-11-25/small-models/cases.json
+- references: /code/validated-examples/2026-11-25/small-models/source-reading.json
+- references: /code/validated-examples/2026-11-25/small-models/verification.json
+- gallery: /numerical-methods-atlas/gallery/?lang=ja#heat-periodic-ja
+- execution: /numerical-methods-atlas/validation/fno-periodic-heat/?lang=ja#fno-periodic-heat-ja-measurements
+
+Full structured completion evidence: https://hrkoyama.github.io/numerical-methods-atlas/backlog/index.json (record ID: pinn-neural-operators-2).
+
+Completion note: Canonical source and independently extracted ZIP reproduction checks passed. Original accuracy and learning goals remain separate; this does not mean every goal was met. Same-SHA post-publication CI, Linux, HTTP and browser checks are separate.
 
 Japanese original and bilingual page: https://hrkoyama.github.io/numerical-methods-atlas/backlog/?lang=en#pinn-neural-operators-2-en
 
@@ -6134,41 +5208,19 @@ Completion criteria:
 
 Checked completion evidence:
 
-```json
-{
-  "kind": "reference-curation",
-  "numerical_case_delta": 0,
-  "shared_case_ids": [
-    "pinn-poisson",
-    "fno-periodic-heat"
-  ],
-  "verification": "/numerical-methods-atlas/validation/verification/2026-11-25-batch78-87-public.json",
-  "inputs": [
-    "/code/validated-examples/2026-11-25/small-models/source-reading.json"
-  ],
-  "references": [
-    "https://arxiv.org/pdf/1711.10561",
-    "https://arxiv.org/html/2010.08895v3",
-    "/code/validated-examples/2026-11-25/small-models/verification.json"
-  ],
-  "reading": {
-    "ja": "/numerical-methods-atlas/ja/read/pinn-operators/#selected-original-source-roles",
-    "en": "/numerical-methods-atlas/en/read/pinn-operators/#selected-original-source-roles"
-  },
-  "note": {
-    "ja": "選択閲読の役割を追記します。既存2019論文の抄録/書誌記録を保持し、別の数値例を加算しません。",
-    "en": "Append the roles of selected original passages. Preserve the existing 2019 abstract/bibliographic record and add no numerical case."
-  },
-  "targets": [
-    "/numerical-methods-atlas/ja/read/pinn-operators/#selected-original-source-roles",
-    "/numerical-methods-atlas/en/read/pinn-operators/#selected-original-source-roles"
-  ],
-  "proof": [
-    "/code/validated-examples/2026-11-25/small-models/source-reading.json",
-    "/catalog/atlas-detailed-reading.json"
-  ]
-}
-```
+- verification: /numerical-methods-atlas/validation/verification/2026-11-25-batch78-87-public.json
+- inputs: /code/validated-examples/2026-11-25/small-models/source-reading.json
+- references: https://arxiv.org/pdf/1711.10561
+- references: https://arxiv.org/html/2010.08895v3
+- references: /code/validated-examples/2026-11-25/small-models/verification.json
+- targets: /numerical-methods-atlas/ja/read/pinn-operators/#selected-original-source-roles
+- targets: /numerical-methods-atlas/en/read/pinn-operators/#selected-original-source-roles
+- proof: /code/validated-examples/2026-11-25/small-models/source-reading.json
+- proof: /catalog/atlas-detailed-reading.json
+
+Full structured completion evidence: https://hrkoyama.github.io/numerical-methods-atlas/backlog/index.json (record ID: pinn-neural-operators-3).
+
+Completion note: Append the roles of selected original passages. Preserve the existing 2019 abstract/bibliographic record and add no numerical case.
 
 Japanese original and bilingual page: https://hrkoyama.github.io/numerical-methods-atlas/backlog/?lang=en#pinn-neural-operators-3-en
 
@@ -6212,52 +5264,30 @@ Completion criteria:
 
 Checked completion evidence:
 
-```json
-{
-  "verification": "/numerical-methods-atlas/validation/verification/2026-11-25-batch78-87-public.json",
-  "inputs": [
-    "/code/validated-examples/2026-11-25/small-models/inputs.json",
-    "/code/validated-examples/2026-11-25/small-models/acceptance.json",
-    "/code/validated-examples/2026-11-25/small-models/pre-run-contract.json"
-  ],
-  "plots": [
-    "/code/validated-examples/2026-11-25/small-models/results/enzyme-qssa.png",
-    "/code/validated-examples/2026-11-25/small-models/results/enzyme-qssa-preview.png",
-    "/code/validated-examples/2026-11-25/small-models/results/lotka-volterra.png",
-    "/code/validated-examples/2026-11-25/small-models/results/lotka-volterra-preview.png",
-    "/code/validated-examples/2026-11-25/small-models/results/seir-linearization.png",
-    "/code/validated-examples/2026-11-25/small-models/results/seir-linearization-preview.png"
-  ],
-  "code": [
-    "/code/validated-examples/2026-11-25/small-models/run.py",
-    "/code/validated-examples/2026-11-25/small-models/experiments.py",
-    "/code/validated-examples/2026-11-25/small-models/io_utils.py",
-    "/code/validated-examples/2026-11-25/small-models/biology.py"
-  ],
-  "references": [
-    "/code/validated-examples/2026-11-25/small-models/README.md",
-    "/code/validated-examples/2026-11-25/small-models/cases.json",
-    "/code/validated-examples/2026-11-25/small-models/source-reading.json",
-    "/code/validated-examples/2026-11-25/small-models/verification.json"
-  ],
-  "gallery": "/numerical-methods-atlas/gallery/?lang=ja#enzyme-qssa-ja",
-  "execution": "/numerical-methods-atlas/validation/enzyme-qssa/?lang=ja#enzyme-qssa-ja-measurements",
-  "note": {
-    "ja": "正規sourceと独立展開ZIPの固定再現検査を確認しました。元の精度/学習目標は別に保持し、全達成とはみなしません。公開後の同一SHAのCI・Linux・HTTP・画面確認は別です。",
-    "en": "Canonical source and independently extracted ZIP reproduction checks passed. Original accuracy and learning goals remain separate; this does not mean every goal was met. Same-SHA post-publication CI, Linux, HTTP and browser checks are separate."
-  },
-  "case_ids": [
-    "enzyme-qssa",
-    "lotka-volterra",
-    "seir-linearization"
-  ],
-  "original_goal_summary": {
-    "met": 42,
-    "total": 42,
-    "all_met": true
-  }
-}
-```
+- verification: /numerical-methods-atlas/validation/verification/2026-11-25-batch78-87-public.json
+- inputs: /code/validated-examples/2026-11-25/small-models/inputs.json
+- inputs: /code/validated-examples/2026-11-25/small-models/acceptance.json
+- inputs: /code/validated-examples/2026-11-25/small-models/pre-run-contract.json
+- plots: /code/validated-examples/2026-11-25/small-models/results/enzyme-qssa.png
+- plots: /code/validated-examples/2026-11-25/small-models/results/enzyme-qssa-preview.png
+- plots: /code/validated-examples/2026-11-25/small-models/results/lotka-volterra.png
+- plots: /code/validated-examples/2026-11-25/small-models/results/lotka-volterra-preview.png
+- plots: /code/validated-examples/2026-11-25/small-models/results/seir-linearization.png
+- plots: /code/validated-examples/2026-11-25/small-models/results/seir-linearization-preview.png
+- code: /code/validated-examples/2026-11-25/small-models/run.py
+- code: /code/validated-examples/2026-11-25/small-models/experiments.py
+- code: /code/validated-examples/2026-11-25/small-models/io_utils.py
+- code: /code/validated-examples/2026-11-25/small-models/biology.py
+- references: /code/validated-examples/2026-11-25/small-models/README.md
+- references: /code/validated-examples/2026-11-25/small-models/cases.json
+- references: /code/validated-examples/2026-11-25/small-models/source-reading.json
+- references: /code/validated-examples/2026-11-25/small-models/verification.json
+- gallery: /numerical-methods-atlas/gallery/?lang=ja#enzyme-qssa-ja
+- execution: /numerical-methods-atlas/validation/enzyme-qssa/?lang=ja#enzyme-qssa-ja-measurements
+
+Full structured completion evidence: https://hrkoyama.github.io/numerical-methods-atlas/backlog/index.json (record ID: biology-ode-1).
+
+Completion note: Canonical source and independently extracted ZIP reproduction checks passed. Original accuracy and learning goals remain separate; this does not mean every goal was met. Same-SHA post-publication CI, Linux, HTTP and browser checks are separate.
 
 Japanese original and bilingual page: https://hrkoyama.github.io/numerical-methods-atlas/backlog/?lang=en#biology-ode-1-en
 
@@ -6299,43 +5329,21 @@ Completion criteria:
 
 Checked completion evidence:
 
-```json
-{
-  "verification": "/code/validated-examples/2026-11-25/biology-ode-controls/verification.json",
-  "inputs": [
-    "/code/validated-examples/2026-11-25/biology-ode-controls/inputs.json",
-    "/code/validated-examples/2026-11-25/biology-ode-controls/acceptance.json",
-    "/code/validated-examples/2026-11-25/biology-ode-controls/freeze.json"
-  ],
-  "plots": [
-    "/code/validated-examples/2026-11-25/biology-ode-controls/results/hodgkin-huxley-controls-diagnostics.png",
-    "/code/validated-examples/2026-11-25/biology-ode-controls/results/hodgkin-huxley-controls.png"
-  ],
-  "code": [
-    "/code/validated-examples/2026-11-25/biology-ode-controls/run.py",
-    "/code/validated-examples/2026-11-25/biology-ode-controls/hh.py",
-    "/code/validated-examples/2026-11-25/biology-ode-controls/common.py"
-  ],
-  "references": [
-    "/code/validated-examples/2026-11-25/biology-ode-controls/source-reading.json",
-    "/numerical-methods-atlas/solutions/?lang=ja#solution-hodgkin-huxley-controls-ja"
-  ],
-  "gallery": "/numerical-methods-atlas/gallery/?lang=ja#hodgkin-huxley-controls-ja",
-  "execution": "/numerical-methods-atlas/validation/hodgkin-huxley-controls/?lang=ja",
-  "case_ids": [
-    "hodgkin-huxley-controls"
-  ],
-  "primary_diagnostics": [
-    {
-      "path": "/code/validated-examples/2026-11-25/biology-ode-controls/results/result.json",
-      "case_id": "hodgkin-huxley-controls",
-      "json_pointer": "/cases/0",
-      "source_sha256": "104875b041a43542ec5d1500003da8f5986983816e27ce3b88971d11d7b63149",
-      "input_sha256": "f15bd046bb65798a49c2e1f5ef75e7aedfb23a7aec0c09f2d11cec5a3a6b58a8"
-    }
-  ]
-}
-```
+- verification: /code/validated-examples/2026-11-25/biology-ode-controls/verification.json
+- inputs: /code/validated-examples/2026-11-25/biology-ode-controls/inputs.json
+- inputs: /code/validated-examples/2026-11-25/biology-ode-controls/acceptance.json
+- inputs: /code/validated-examples/2026-11-25/biology-ode-controls/freeze.json
+- plots: /code/validated-examples/2026-11-25/biology-ode-controls/results/hodgkin-huxley-controls-diagnostics.png
+- plots: /code/validated-examples/2026-11-25/biology-ode-controls/results/hodgkin-huxley-controls.png
+- code: /code/validated-examples/2026-11-25/biology-ode-controls/run.py
+- code: /code/validated-examples/2026-11-25/biology-ode-controls/hh.py
+- code: /code/validated-examples/2026-11-25/biology-ode-controls/common.py
+- references: /code/validated-examples/2026-11-25/biology-ode-controls/source-reading.json
+- references: /numerical-methods-atlas/solutions/?lang=ja#solution-hodgkin-huxley-controls-ja
+- gallery: /numerical-methods-atlas/gallery/?lang=ja#hodgkin-huxley-controls-ja
+- execution: /numerical-methods-atlas/validation/hodgkin-huxley-controls/?lang=ja
+
+Full structured completion evidence: https://hrkoyama.github.io/numerical-methods-atlas/backlog/index.json (record ID: biology-ode-2).
 
 Japanese original and bilingual page: https://hrkoyama.github.io/numerical-methods-atlas/backlog/?lang=en#biology-ode-2-en
 
@@ -6375,43 +5383,21 @@ Completion criteria:
 
 Checked completion evidence:
 
-```json
-{
-  "verification": "/code/validated-examples/2026-11-25/biology-ode-controls/verification.json",
-  "inputs": [
-    "/code/validated-examples/2026-11-25/biology-ode-controls/inputs.json",
-    "/code/validated-examples/2026-11-25/biology-ode-controls/acceptance.json",
-    "/code/validated-examples/2026-11-25/biology-ode-controls/freeze.json"
-  ],
-  "plots": [
-    "/code/validated-examples/2026-11-25/biology-ode-controls/results/immigration-death-ssa-diagnostics.png",
-    "/code/validated-examples/2026-11-25/biology-ode-controls/results/immigration-death-ssa.png"
-  ],
-  "code": [
-    "/code/validated-examples/2026-11-25/biology-ode-controls/run.py",
-    "/code/validated-examples/2026-11-25/biology-ode-controls/ssa.py",
-    "/code/validated-examples/2026-11-25/biology-ode-controls/common.py"
-  ],
-  "references": [
-    "/code/validated-examples/2026-11-25/biology-ode-controls/source-reading.json",
-    "/numerical-methods-atlas/solutions/?lang=ja#solution-immigration-death-ssa-ja"
-  ],
-  "gallery": "/numerical-methods-atlas/gallery/?lang=ja#immigration-death-ssa-ja",
-  "execution": "/numerical-methods-atlas/validation/immigration-death-ssa/?lang=ja",
-  "case_ids": [
-    "immigration-death-ssa"
-  ],
-  "primary_diagnostics": [
-    {
-      "path": "/code/validated-examples/2026-11-25/biology-ode-controls/results/result.json",
-      "case_id": "immigration-death-ssa",
-      "json_pointer": "/cases/1",
-      "source_sha256": "104875b041a43542ec5d1500003da8f5986983816e27ce3b88971d11d7b63149",
-      "input_sha256": "f15bd046bb65798a49c2e1f5ef75e7aedfb23a7aec0c09f2d11cec5a3a6b58a8"
-    }
-  ]
-}
-```
+- verification: /code/validated-examples/2026-11-25/biology-ode-controls/verification.json
+- inputs: /code/validated-examples/2026-11-25/biology-ode-controls/inputs.json
+- inputs: /code/validated-examples/2026-11-25/biology-ode-controls/acceptance.json
+- inputs: /code/validated-examples/2026-11-25/biology-ode-controls/freeze.json
+- plots: /code/validated-examples/2026-11-25/biology-ode-controls/results/immigration-death-ssa-diagnostics.png
+- plots: /code/validated-examples/2026-11-25/biology-ode-controls/results/immigration-death-ssa.png
+- code: /code/validated-examples/2026-11-25/biology-ode-controls/run.py
+- code: /code/validated-examples/2026-11-25/biology-ode-controls/ssa.py
+- code: /code/validated-examples/2026-11-25/biology-ode-controls/common.py
+- references: /code/validated-examples/2026-11-25/biology-ode-controls/source-reading.json
+- references: /numerical-methods-atlas/solutions/?lang=ja#solution-immigration-death-ssa-ja
+- gallery: /numerical-methods-atlas/gallery/?lang=ja#immigration-death-ssa-ja
+- execution: /numerical-methods-atlas/validation/immigration-death-ssa/?lang=ja
+
+Full structured completion evidence: https://hrkoyama.github.io/numerical-methods-atlas/backlog/index.json (record ID: biology-ode-3).
 
 Japanese original and bilingual page: https://hrkoyama.github.io/numerical-methods-atlas/backlog/?lang=en#biology-ode-3-en
 
@@ -6455,43 +5441,21 @@ Completion criteria:
 
 Checked completion evidence:
 
-```json
-{
-  "verification": "/code/validated-examples/2026-11-25/biology-space-controls/verification.json",
-  "inputs": [
-    "/code/validated-examples/2026-11-25/biology-space-controls/inputs.json",
-    "/code/validated-examples/2026-11-25/biology-space-controls/acceptance.json",
-    "/code/validated-examples/2026-11-25/biology-space-controls/freeze.json"
-  ],
-  "plots": [
-    "/code/validated-examples/2026-11-25/biology-space-controls/results/fisher-kpp-special-front-diagnostics.png",
-    "/code/validated-examples/2026-11-25/biology-space-controls/results/fisher-kpp-special-front.png"
-  ],
-  "code": [
-    "/code/validated-examples/2026-11-25/biology-space-controls/run.py",
-    "/code/validated-examples/2026-11-25/biology-space-controls/fisher.py",
-    "/code/validated-examples/2026-11-25/biology-space-controls/common.py"
-  ],
-  "references": [
-    "/code/validated-examples/2026-11-25/biology-space-controls/source-reading.json",
-    "/numerical-methods-atlas/solutions/?lang=ja#solution-fisher-kpp-special-front-ja"
-  ],
-  "gallery": "/numerical-methods-atlas/gallery/?lang=ja#fisher-kpp-special-front-ja",
-  "execution": "/numerical-methods-atlas/validation/fisher-kpp-special-front/?lang=ja",
-  "case_ids": [
-    "fisher-kpp-special-front"
-  ],
-  "primary_diagnostics": [
-    {
-      "path": "/code/validated-examples/2026-11-25/biology-space-controls/results/result.json",
-      "case_id": "fisher-kpp-special-front",
-      "json_pointer": "/cases/0",
-      "source_sha256": "090c187f89db9d05a2eb437eaf5e73b2dcf1e7600ef0163efd94bae4119cb6eb",
-      "input_sha256": "96095517a632f1706713360c82ce01c6d4b68682faa96fecae11e46cb87a1b80"
-    }
-  ]
-}
-```
+- verification: /code/validated-examples/2026-11-25/biology-space-controls/verification.json
+- inputs: /code/validated-examples/2026-11-25/biology-space-controls/inputs.json
+- inputs: /code/validated-examples/2026-11-25/biology-space-controls/acceptance.json
+- inputs: /code/validated-examples/2026-11-25/biology-space-controls/freeze.json
+- plots: /code/validated-examples/2026-11-25/biology-space-controls/results/fisher-kpp-special-front-diagnostics.png
+- plots: /code/validated-examples/2026-11-25/biology-space-controls/results/fisher-kpp-special-front.png
+- code: /code/validated-examples/2026-11-25/biology-space-controls/run.py
+- code: /code/validated-examples/2026-11-25/biology-space-controls/fisher.py
+- code: /code/validated-examples/2026-11-25/biology-space-controls/common.py
+- references: /code/validated-examples/2026-11-25/biology-space-controls/source-reading.json
+- references: /numerical-methods-atlas/solutions/?lang=ja#solution-fisher-kpp-special-front-ja
+- gallery: /numerical-methods-atlas/gallery/?lang=ja#fisher-kpp-special-front-ja
+- execution: /numerical-methods-atlas/validation/fisher-kpp-special-front/?lang=ja
+
+Full structured completion evidence: https://hrkoyama.github.io/numerical-methods-atlas/backlog/index.json (record ID: biology-space-1).
 
 Japanese original and bilingual page: https://hrkoyama.github.io/numerical-methods-atlas/backlog/?lang=en#biology-space-1-en
 
@@ -6533,43 +5497,21 @@ Completion criteria:
 
 Checked completion evidence:
 
-```json
-{
-  "verification": "/code/validated-examples/2026-11-25/biology-space-controls/verification.json",
-  "inputs": [
-    "/code/validated-examples/2026-11-25/biology-space-controls/inputs.json",
-    "/code/validated-examples/2026-11-25/biology-space-controls/acceptance.json",
-    "/code/validated-examples/2026-11-25/biology-space-controls/freeze.json"
-  ],
-  "plots": [
-    "/code/validated-examples/2026-11-25/biology-space-controls/results/schnakenberg-2d-boundary-modes-diagnostics.png",
-    "/code/validated-examples/2026-11-25/biology-space-controls/results/schnakenberg-2d-boundary-modes.png"
-  ],
-  "code": [
-    "/code/validated-examples/2026-11-25/biology-space-controls/run.py",
-    "/code/validated-examples/2026-11-25/biology-space-controls/schnakenberg.py",
-    "/code/validated-examples/2026-11-25/biology-space-controls/common.py"
-  ],
-  "references": [
-    "/code/validated-examples/2026-11-25/biology-space-controls/source-reading.json",
-    "/numerical-methods-atlas/solutions/?lang=ja#solution-schnakenberg-2d-boundary-modes-ja"
-  ],
-  "gallery": "/numerical-methods-atlas/gallery/?lang=ja#schnakenberg-2d-boundary-modes-ja",
-  "execution": "/numerical-methods-atlas/validation/schnakenberg-2d-boundary-modes/?lang=ja",
-  "case_ids": [
-    "schnakenberg-2d-boundary-modes"
-  ],
-  "primary_diagnostics": [
-    {
-      "path": "/code/validated-examples/2026-11-25/biology-space-controls/results/result.json",
-      "case_id": "schnakenberg-2d-boundary-modes",
-      "json_pointer": "/cases/1",
-      "source_sha256": "090c187f89db9d05a2eb437eaf5e73b2dcf1e7600ef0163efd94bae4119cb6eb",
-      "input_sha256": "96095517a632f1706713360c82ce01c6d4b68682faa96fecae11e46cb87a1b80"
-    }
-  ]
-}
-```
+- verification: /code/validated-examples/2026-11-25/biology-space-controls/verification.json
+- inputs: /code/validated-examples/2026-11-25/biology-space-controls/inputs.json
+- inputs: /code/validated-examples/2026-11-25/biology-space-controls/acceptance.json
+- inputs: /code/validated-examples/2026-11-25/biology-space-controls/freeze.json
+- plots: /code/validated-examples/2026-11-25/biology-space-controls/results/schnakenberg-2d-boundary-modes-diagnostics.png
+- plots: /code/validated-examples/2026-11-25/biology-space-controls/results/schnakenberg-2d-boundary-modes.png
+- code: /code/validated-examples/2026-11-25/biology-space-controls/run.py
+- code: /code/validated-examples/2026-11-25/biology-space-controls/schnakenberg.py
+- code: /code/validated-examples/2026-11-25/biology-space-controls/common.py
+- references: /code/validated-examples/2026-11-25/biology-space-controls/source-reading.json
+- references: /numerical-methods-atlas/solutions/?lang=ja#solution-schnakenberg-2d-boundary-modes-ja
+- gallery: /numerical-methods-atlas/gallery/?lang=ja#schnakenberg-2d-boundary-modes-ja
+- execution: /numerical-methods-atlas/validation/schnakenberg-2d-boundary-modes/?lang=ja
+
+Full structured completion evidence: https://hrkoyama.github.io/numerical-methods-atlas/backlog/index.json (record ID: biology-space-2).
 
 Japanese original and bilingual page: https://hrkoyama.github.io/numerical-methods-atlas/backlog/?lang=en#biology-space-2-en
 
@@ -6609,43 +5551,21 @@ Completion criteria:
 
 Checked completion evidence:
 
-```json
-{
-  "verification": "/code/validated-examples/2026-11-25/biology-space-controls/verification.json",
-  "inputs": [
-    "/code/validated-examples/2026-11-25/biology-space-controls/inputs.json",
-    "/code/validated-examples/2026-11-25/biology-space-controls/acceptance.json",
-    "/code/validated-examples/2026-11-25/biology-space-controls/freeze.json"
-  ],
-  "plots": [
-    "/code/validated-examples/2026-11-25/biology-space-controls/results/keller-segel-forced-flux-diagnostics.png",
-    "/code/validated-examples/2026-11-25/biology-space-controls/results/keller-segel-forced-flux.png"
-  ],
-  "code": [
-    "/code/validated-examples/2026-11-25/biology-space-controls/run.py",
-    "/code/validated-examples/2026-11-25/biology-space-controls/keller_segel.py",
-    "/code/validated-examples/2026-11-25/biology-space-controls/common.py"
-  ],
-  "references": [
-    "/code/validated-examples/2026-11-25/biology-space-controls/source-reading.json",
-    "/numerical-methods-atlas/solutions/?lang=ja#solution-keller-segel-forced-flux-ja"
-  ],
-  "gallery": "/numerical-methods-atlas/gallery/?lang=ja#keller-segel-forced-flux-ja",
-  "execution": "/numerical-methods-atlas/validation/keller-segel-forced-flux/?lang=ja",
-  "case_ids": [
-    "keller-segel-forced-flux"
-  ],
-  "primary_diagnostics": [
-    {
-      "path": "/code/validated-examples/2026-11-25/biology-space-controls/results/result.json",
-      "case_id": "keller-segel-forced-flux",
-      "json_pointer": "/cases/2",
-      "source_sha256": "090c187f89db9d05a2eb437eaf5e73b2dcf1e7600ef0163efd94bae4119cb6eb",
-      "input_sha256": "96095517a632f1706713360c82ce01c6d4b68682faa96fecae11e46cb87a1b80"
-    }
-  ]
-}
-```
+- verification: /code/validated-examples/2026-11-25/biology-space-controls/verification.json
+- inputs: /code/validated-examples/2026-11-25/biology-space-controls/inputs.json
+- inputs: /code/validated-examples/2026-11-25/biology-space-controls/acceptance.json
+- inputs: /code/validated-examples/2026-11-25/biology-space-controls/freeze.json
+- plots: /code/validated-examples/2026-11-25/biology-space-controls/results/keller-segel-forced-flux-diagnostics.png
+- plots: /code/validated-examples/2026-11-25/biology-space-controls/results/keller-segel-forced-flux.png
+- code: /code/validated-examples/2026-11-25/biology-space-controls/run.py
+- code: /code/validated-examples/2026-11-25/biology-space-controls/keller_segel.py
+- code: /code/validated-examples/2026-11-25/biology-space-controls/common.py
+- references: /code/validated-examples/2026-11-25/biology-space-controls/source-reading.json
+- references: /numerical-methods-atlas/solutions/?lang=ja#solution-keller-segel-forced-flux-ja
+- gallery: /numerical-methods-atlas/gallery/?lang=ja#keller-segel-forced-flux-ja
+- execution: /numerical-methods-atlas/validation/keller-segel-forced-flux/?lang=ja
+
+Full structured completion evidence: https://hrkoyama.github.io/numerical-methods-atlas/backlog/index.json (record ID: biology-space-3).
 
 Japanese original and bilingual page: https://hrkoyama.github.io/numerical-methods-atlas/backlog/?lang=en#biology-space-3-en
 
@@ -6691,43 +5611,21 @@ Completion criteria:
 
 Checked completion evidence:
 
-```json
-{
-  "verification": "/code/validated-examples/2026-11-25/thermostat-constraint-controls/verification.json",
-  "inputs": [
-    "/code/validated-examples/2026-11-25/thermostat-constraint-controls/inputs.json",
-    "/code/validated-examples/2026-11-25/thermostat-constraint-controls/acceptance.json",
-    "/code/validated-examples/2026-11-25/thermostat-constraint-controls/freeze.json"
-  ],
-  "plots": [
-    "/code/validated-examples/2026-11-25/thermostat-constraint-controls/results/deterministic-thermostat-contrasts-diagnostics.png",
-    "/code/validated-examples/2026-11-25/thermostat-constraint-controls/results/deterministic-thermostat-contrasts.png"
-  ],
-  "code": [
-    "/code/validated-examples/2026-11-25/thermostat-constraint-controls/run.py",
-    "/code/validated-examples/2026-11-25/thermostat-constraint-controls/deterministic.py",
-    "/code/validated-examples/2026-11-25/thermostat-constraint-controls/common.py"
-  ],
-  "references": [
-    "/code/validated-examples/2026-11-25/thermostat-constraint-controls/source-reading.json",
-    "/numerical-methods-atlas/solutions/?lang=ja#solution-deterministic-thermostat-contrasts-ja"
-  ],
-  "gallery": "/numerical-methods-atlas/gallery/?lang=ja#thermostatted-quartic-ja",
-  "execution": "/numerical-methods-atlas/validation/deterministic-thermostat-contrasts/?lang=ja",
-  "case_ids": [
-    "deterministic-thermostat-contrasts"
-  ],
-  "primary_diagnostics": [
-    {
-      "path": "/code/validated-examples/2026-11-25/thermostat-constraint-controls/results/result.json",
-      "case_id": "deterministic-thermostat-contrasts",
-      "json_pointer": "/cases/0",
-      "source_sha256": "45e4101f6676b2b971b144f5df45c1b28d3bff564d3896eeb309ee6c667d9351",
-      "input_sha256": "31c649cecb7a69704ac44dbabeb86ef2fa4f79f941b9902fbe602f402571247d"
-    }
-  ]
-}
-```
+- verification: /code/validated-examples/2026-11-25/thermostat-constraint-controls/verification.json
+- inputs: /code/validated-examples/2026-11-25/thermostat-constraint-controls/inputs.json
+- inputs: /code/validated-examples/2026-11-25/thermostat-constraint-controls/acceptance.json
+- inputs: /code/validated-examples/2026-11-25/thermostat-constraint-controls/freeze.json
+- plots: /code/validated-examples/2026-11-25/thermostat-constraint-controls/results/deterministic-thermostat-contrasts-diagnostics.png
+- plots: /code/validated-examples/2026-11-25/thermostat-constraint-controls/results/deterministic-thermostat-contrasts.png
+- code: /code/validated-examples/2026-11-25/thermostat-constraint-controls/run.py
+- code: /code/validated-examples/2026-11-25/thermostat-constraint-controls/deterministic.py
+- code: /code/validated-examples/2026-11-25/thermostat-constraint-controls/common.py
+- references: /code/validated-examples/2026-11-25/thermostat-constraint-controls/source-reading.json
+- references: /numerical-methods-atlas/solutions/?lang=ja#solution-deterministic-thermostat-contrasts-ja
+- gallery: /numerical-methods-atlas/gallery/?lang=ja#thermostatted-quartic-ja
+- execution: /numerical-methods-atlas/validation/deterministic-thermostat-contrasts/?lang=ja
+
+Full structured completion evidence: https://hrkoyama.github.io/numerical-methods-atlas/backlog/index.json (record ID: thermostats-md-1).
 
 Japanese original and bilingual page: https://hrkoyama.github.io/numerical-methods-atlas/backlog/?lang=en#thermostats-md-1-en
 
@@ -6769,43 +5667,21 @@ Completion criteria:
 
 Checked completion evidence:
 
-```json
-{
-  "verification": "/code/validated-examples/2026-11-25/thermostat-constraint-controls/verification.json",
-  "inputs": [
-    "/code/validated-examples/2026-11-25/thermostat-constraint-controls/inputs.json",
-    "/code/validated-examples/2026-11-25/thermostat-constraint-controls/acceptance.json",
-    "/code/validated-examples/2026-11-25/thermostat-constraint-controls/freeze.json"
-  ],
-  "plots": [
-    "/code/validated-examples/2026-11-25/thermostat-constraint-controls/results/projected-canonical-dof-diagnostics.png",
-    "/code/validated-examples/2026-11-25/thermostat-constraint-controls/results/projected-canonical-dof.png"
-  ],
-  "code": [
-    "/code/validated-examples/2026-11-25/thermostat-constraint-controls/run.py",
-    "/code/validated-examples/2026-11-25/thermostat-constraint-controls/constrained.py",
-    "/code/validated-examples/2026-11-25/thermostat-constraint-controls/common.py"
-  ],
-  "references": [
-    "/code/validated-examples/2026-11-25/thermostat-constraint-controls/source-reading.json",
-    "/numerical-methods-atlas/solutions/?lang=ja#solution-projected-canonical-dof-ja"
-  ],
-  "gallery": "/numerical-methods-atlas/gallery/?lang=ja#projected-canonical-dof-ja",
-  "execution": "/numerical-methods-atlas/validation/projected-canonical-dof/?lang=ja",
-  "case_ids": [
-    "projected-canonical-dof"
-  ],
-  "primary_diagnostics": [
-    {
-      "path": "/code/validated-examples/2026-11-25/thermostat-constraint-controls/results/result.json",
-      "case_id": "projected-canonical-dof",
-      "json_pointer": "/cases/1",
-      "source_sha256": "45e4101f6676b2b971b144f5df45c1b28d3bff564d3896eeb309ee6c667d9351",
-      "input_sha256": "31c649cecb7a69704ac44dbabeb86ef2fa4f79f941b9902fbe602f402571247d"
-    }
-  ]
-}
-```
+- verification: /code/validated-examples/2026-11-25/thermostat-constraint-controls/verification.json
+- inputs: /code/validated-examples/2026-11-25/thermostat-constraint-controls/inputs.json
+- inputs: /code/validated-examples/2026-11-25/thermostat-constraint-controls/acceptance.json
+- inputs: /code/validated-examples/2026-11-25/thermostat-constraint-controls/freeze.json
+- plots: /code/validated-examples/2026-11-25/thermostat-constraint-controls/results/projected-canonical-dof-diagnostics.png
+- plots: /code/validated-examples/2026-11-25/thermostat-constraint-controls/results/projected-canonical-dof.png
+- code: /code/validated-examples/2026-11-25/thermostat-constraint-controls/run.py
+- code: /code/validated-examples/2026-11-25/thermostat-constraint-controls/constrained.py
+- code: /code/validated-examples/2026-11-25/thermostat-constraint-controls/common.py
+- references: /code/validated-examples/2026-11-25/thermostat-constraint-controls/source-reading.json
+- references: /numerical-methods-atlas/solutions/?lang=ja#solution-projected-canonical-dof-ja
+- gallery: /numerical-methods-atlas/gallery/?lang=ja#projected-canonical-dof-ja
+- execution: /numerical-methods-atlas/validation/projected-canonical-dof/?lang=ja
+
+Full structured completion evidence: https://hrkoyama.github.io/numerical-methods-atlas/backlog/index.json (record ID: thermostats-md-2).
 
 Japanese original and bilingual page: https://hrkoyama.github.io/numerical-methods-atlas/backlog/?lang=en#thermostats-md-2-en
 
@@ -6845,41 +5721,19 @@ Completion criteria:
 
 Checked completion evidence:
 
-```json
-{
-  "verification": "/code/validated-examples/2026-11-25/quantum-small/verification.json",
-  "inputs": [
-    "/code/validated-examples/2026-11-25/quantum-small/inputs.json",
-    "/code/validated-examples/2026-11-25/quantum-small/acceptance.json",
-    "/code/validated-examples/2026-11-25/quantum-small/freeze.json"
-  ],
-  "plots": [
-    "/code/validated-examples/2026-11-25/quantum-small/results/two-state-bo-cp-ou.png"
-  ],
-  "code": [
-    "/code/validated-examples/2026-11-25/quantum-small/run.py",
-    "/code/validated-examples/2026-11-25/quantum-small/coupled_md.py"
-  ],
-  "references": [
-    "/code/validated-examples/2026-11-25/quantum-small/provenance.json",
-    "/numerical-methods-atlas/solutions/?lang=ja#solution-two-state-bo-cp-ou-ja"
-  ],
-  "gallery": "/numerical-methods-atlas/gallery/?lang=ja#two-state-bo-cp-model-ja",
-  "execution": "/numerical-methods-atlas/validation/two-state-bo-cp-ou/?lang=ja",
-  "case_ids": [
-    "two-state-bo-cp-ou"
-  ],
-  "primary_diagnostics": [
-    {
-      "path": "/code/validated-examples/2026-11-25/quantum-small/results/result.json",
-      "case_id": "two-state-bo-cp-ou",
-      "json_pointer": "/cases/0",
-      "source_sha256": "750fa3e7f3fe79a96aaacd46039bf00f18b7623d7c4b09035b3c850bfd5d2c20",
-      "input_sha256": "36f9b4b9293e5b34d554014134fbce6c31ec11a09a50d1bb5179e9dcb1cee21a"
-    }
-  ]
-}
-```
+- verification: /code/validated-examples/2026-11-25/quantum-small/verification.json
+- inputs: /code/validated-examples/2026-11-25/quantum-small/inputs.json
+- inputs: /code/validated-examples/2026-11-25/quantum-small/acceptance.json
+- inputs: /code/validated-examples/2026-11-25/quantum-small/freeze.json
+- plots: /code/validated-examples/2026-11-25/quantum-small/results/two-state-bo-cp-ou.png
+- code: /code/validated-examples/2026-11-25/quantum-small/run.py
+- code: /code/validated-examples/2026-11-25/quantum-small/coupled_md.py
+- references: /code/validated-examples/2026-11-25/quantum-small/provenance.json
+- references: /numerical-methods-atlas/solutions/?lang=ja#solution-two-state-bo-cp-ou-ja
+- gallery: /numerical-methods-atlas/gallery/?lang=ja#two-state-bo-cp-model-ja
+- execution: /numerical-methods-atlas/validation/two-state-bo-cp-ou/?lang=ja
+
+Full structured completion evidence: https://hrkoyama.github.io/numerical-methods-atlas/backlog/index.json (record ID: thermostats-md-3).
 
 Japanese original and bilingual page: https://hrkoyama.github.io/numerical-methods-atlas/backlog/?lang=en#thermostats-md-3-en
 
@@ -6922,51 +5776,26 @@ Completion criteria:
 
 Checked completion evidence:
 
-```json
-{
-  "targets": [
-    "/code/validated-examples/2026-11-25/quantum-small/saved-data/atom-reference.json",
-    "/code/validated-examples/2026-11-25/quantum-small/provenance.json",
-    "/numerical-methods-atlas/solutions/?lang=ja#solution-atomic-reference-cards-ja"
-  ],
-  "proof": [
-    "/code/validated-examples/2026-11-25/quantum-small/verification.json",
-    "/code/validated-examples/2026-11-25/quantum-small/source-manifest.json",
-    "/code/validated-examples/2026-11-25/quantum-small/results/result.json"
-  ],
-  "note": "保存済み参照の再照合であり、新SCF/電子状態計算は0回。既存H/Heの式、u/p/nの測度、単位と保存した3行の有限基底参照を再照合するカード。新しいSCF/電子状態計算・外部参照の再生成は0回です。",
-  "verification": "/code/validated-examples/2026-11-25/quantum-small/verification.json",
-  "inputs": [
-    "/code/validated-examples/2026-11-25/quantum-small/inputs.json",
-    "/code/validated-examples/2026-11-25/quantum-small/acceptance.json",
-    "/code/validated-examples/2026-11-25/quantum-small/freeze.json"
-  ],
-  "plots": [
-    "/code/validated-examples/2026-11-25/quantum-small/results/atomic-reference-cards.png"
-  ],
-  "code": [
-    "/code/validated-examples/2026-11-25/quantum-small/run.py"
-  ],
-  "references": [
-    "/code/validated-examples/2026-11-25/quantum-small/provenance.json",
-    "/numerical-methods-atlas/solutions/?lang=ja#solution-atomic-reference-cards-ja"
-  ],
-  "case_ids": [
-    "atomic-reference-cards"
-  ],
-  "gallery": "/numerical-methods-atlas/gallery/?lang=ja#helium-ground-state-ja",
-  "execution": "/numerical-methods-atlas/validation/atomic-reference-cards/?lang=ja",
-  "primary_diagnostics": [
-    {
-      "path": "/code/validated-examples/2026-11-25/quantum-small/results/result.json",
-      "case_id": "atomic-reference-cards",
-      "json_pointer": "/cases/1",
-      "source_sha256": "750fa3e7f3fe79a96aaacd46039bf00f18b7623d7c4b09035b3c850bfd5d2c20",
-      "input_sha256": "36f9b4b9293e5b34d554014134fbce6c31ec11a09a50d1bb5179e9dcb1cee21a"
-    }
-  ]
-}
-```
+- targets: /code/validated-examples/2026-11-25/quantum-small/saved-data/atom-reference.json
+- targets: /code/validated-examples/2026-11-25/quantum-small/provenance.json
+- targets: /numerical-methods-atlas/solutions/?lang=ja#solution-atomic-reference-cards-ja
+- proof: /code/validated-examples/2026-11-25/quantum-small/verification.json
+- proof: /code/validated-examples/2026-11-25/quantum-small/source-manifest.json
+- proof: /code/validated-examples/2026-11-25/quantum-small/results/result.json
+- verification: /code/validated-examples/2026-11-25/quantum-small/verification.json
+- inputs: /code/validated-examples/2026-11-25/quantum-small/inputs.json
+- inputs: /code/validated-examples/2026-11-25/quantum-small/acceptance.json
+- inputs: /code/validated-examples/2026-11-25/quantum-small/freeze.json
+- plots: /code/validated-examples/2026-11-25/quantum-small/results/atomic-reference-cards.png
+- code: /code/validated-examples/2026-11-25/quantum-small/run.py
+- references: /code/validated-examples/2026-11-25/quantum-small/provenance.json
+- references: /numerical-methods-atlas/solutions/?lang=ja#solution-atomic-reference-cards-ja
+- gallery: /numerical-methods-atlas/gallery/?lang=ja#helium-ground-state-ja
+- execution: /numerical-methods-atlas/validation/atomic-reference-cards/?lang=ja
+
+Full structured completion evidence: https://hrkoyama.github.io/numerical-methods-atlas/backlog/index.json (record ID: quantum-atomic-1).
+
+Completion note: Rechecks of saved references, with 0 new SCF/electronic-state calculations. Cards rechecking existing H/He equations, the u/p/n measures, units and three saved finite-basis reference rows. There were 0 new SCF/electronic-state calculations or external-reference regenerations.
 
 Japanese original and bilingual page: https://hrkoyama.github.io/numerical-methods-atlas/backlog/?lang=en#quantum-atomic-1-en
 
@@ -7006,42 +5835,20 @@ Completion criteria:
 
 Checked completion evidence:
 
-```json
-{
-  "verification": "/code/validated-examples/2026-11-25/quantum-small/verification.json",
-  "inputs": [
-    "/code/validated-examples/2026-11-25/quantum-small/inputs.json",
-    "/code/validated-examples/2026-11-25/quantum-small/acceptance.json",
-    "/code/validated-examples/2026-11-25/quantum-small/freeze.json"
-  ],
-  "plots": [
-    "/code/validated-examples/2026-11-25/quantum-small/results/quantum-box-ho.png"
-  ],
-  "code": [
-    "/code/validated-examples/2026-11-25/quantum-small/run.py",
-    "/code/validated-examples/2026-11-25/quantum-small/eigenpairs.py",
-    "/code/validated-examples/2026-11-25/quantum-small/io_utils.py"
-  ],
-  "references": [
-    "/code/validated-examples/2026-11-25/quantum-small/provenance.json",
-    "/numerical-methods-atlas/solutions/?lang=ja#solution-quantum-box-ho-ja"
-  ],
-  "gallery": "/numerical-methods-atlas/gallery/?lang=ja#quantum-box-ho-ja",
-  "execution": "/numerical-methods-atlas/validation/quantum-box-ho/?lang=ja",
-  "case_ids": [
-    "quantum-box-ho"
-  ],
-  "primary_diagnostics": [
-    {
-      "path": "/code/validated-examples/2026-11-25/quantum-small/results/result.json",
-      "case_id": "quantum-box-ho",
-      "json_pointer": "/cases/2",
-      "source_sha256": "750fa3e7f3fe79a96aaacd46039bf00f18b7623d7c4b09035b3c850bfd5d2c20",
-      "input_sha256": "36f9b4b9293e5b34d554014134fbce6c31ec11a09a50d1bb5179e9dcb1cee21a"
-    }
-  ]
-}
-```
+- verification: /code/validated-examples/2026-11-25/quantum-small/verification.json
+- inputs: /code/validated-examples/2026-11-25/quantum-small/inputs.json
+- inputs: /code/validated-examples/2026-11-25/quantum-small/acceptance.json
+- inputs: /code/validated-examples/2026-11-25/quantum-small/freeze.json
+- plots: /code/validated-examples/2026-11-25/quantum-small/results/quantum-box-ho.png
+- code: /code/validated-examples/2026-11-25/quantum-small/run.py
+- code: /code/validated-examples/2026-11-25/quantum-small/eigenpairs.py
+- code: /code/validated-examples/2026-11-25/quantum-small/io_utils.py
+- references: /code/validated-examples/2026-11-25/quantum-small/provenance.json
+- references: /numerical-methods-atlas/solutions/?lang=ja#solution-quantum-box-ho-ja
+- gallery: /numerical-methods-atlas/gallery/?lang=ja#quantum-box-ho-ja
+- execution: /numerical-methods-atlas/validation/quantum-box-ho/?lang=ja
+
+Full structured completion evidence: https://hrkoyama.github.io/numerical-methods-atlas/backlog/index.json (record ID: quantum-atomic-2).
 
 Japanese original and bilingual page: https://hrkoyama.github.io/numerical-methods-atlas/backlog/?lang=en#quantum-atomic-2-en
 
@@ -7085,42 +5892,20 @@ Completion criteria:
 
 Checked completion evidence:
 
-```json
-{
-  "verification": "/code/validated-examples/2026-11-25/quantum-small/verification.json",
-  "inputs": [
-    "/code/validated-examples/2026-11-25/quantum-small/inputs.json",
-    "/code/validated-examples/2026-11-25/quantum-small/acceptance.json",
-    "/code/validated-examples/2026-11-25/quantum-small/freeze.json"
-  ],
-  "plots": [
-    "/code/validated-examples/2026-11-25/quantum-small/results/h2-rhf-uhf-fci.png"
-  ],
-  "code": [
-    "/code/validated-examples/2026-11-25/quantum-small/run.py",
-    "/code/validated-examples/2026-11-25/quantum-small/molecules.py",
-    "/code/validated-examples/2026-11-25/quantum-small/io_utils.py"
-  ],
-  "references": [
-    "/code/validated-examples/2026-11-25/quantum-small/provenance.json",
-    "/numerical-methods-atlas/solutions/?lang=ja#solution-h2-rhf-uhf-fci-ja"
-  ],
-  "gallery": "/numerical-methods-atlas/gallery/?lang=ja#h2-rhf-ja",
-  "execution": "/numerical-methods-atlas/validation/h2-rhf-uhf-fci/?lang=ja",
-  "case_ids": [
-    "h2-rhf-uhf-fci"
-  ],
-  "primary_diagnostics": [
-    {
-      "path": "/code/validated-examples/2026-11-25/quantum-small/results/result.json",
-      "case_id": "h2-rhf-uhf-fci",
-      "json_pointer": "/cases/3",
-      "source_sha256": "750fa3e7f3fe79a96aaacd46039bf00f18b7623d7c4b09035b3c850bfd5d2c20",
-      "input_sha256": "36f9b4b9293e5b34d554014134fbce6c31ec11a09a50d1bb5179e9dcb1cee21a"
-    }
-  ]
-}
-```
+- verification: /code/validated-examples/2026-11-25/quantum-small/verification.json
+- inputs: /code/validated-examples/2026-11-25/quantum-small/inputs.json
+- inputs: /code/validated-examples/2026-11-25/quantum-small/acceptance.json
+- inputs: /code/validated-examples/2026-11-25/quantum-small/freeze.json
+- plots: /code/validated-examples/2026-11-25/quantum-small/results/h2-rhf-uhf-fci.png
+- code: /code/validated-examples/2026-11-25/quantum-small/run.py
+- code: /code/validated-examples/2026-11-25/quantum-small/molecules.py
+- code: /code/validated-examples/2026-11-25/quantum-small/io_utils.py
+- references: /code/validated-examples/2026-11-25/quantum-small/provenance.json
+- references: /numerical-methods-atlas/solutions/?lang=ja#solution-h2-rhf-uhf-fci-ja
+- gallery: /numerical-methods-atlas/gallery/?lang=ja#h2-rhf-ja
+- execution: /numerical-methods-atlas/validation/h2-rhf-uhf-fci/?lang=ja
+
+Full structured completion evidence: https://hrkoyama.github.io/numerical-methods-atlas/backlog/index.json (record ID: quantum-molecule-1).
 
 Japanese original and bilingual page: https://hrkoyama.github.io/numerical-methods-atlas/backlog/?lang=en#quantum-molecule-1-en
 
@@ -7162,42 +5947,20 @@ Completion criteria:
 
 Checked completion evidence:
 
-```json
-{
-  "verification": "/code/validated-examples/2026-11-25/quantum-small/verification.json",
-  "inputs": [
-    "/code/validated-examples/2026-11-25/quantum-small/inputs.json",
-    "/code/validated-examples/2026-11-25/quantum-small/acceptance.json",
-    "/code/validated-examples/2026-11-25/quantum-small/freeze.json"
-  ],
-  "plots": [
-    "/code/validated-examples/2026-11-25/quantum-small/results/h3plus-mp2-fci.png"
-  ],
-  "code": [
-    "/code/validated-examples/2026-11-25/quantum-small/run.py",
-    "/code/validated-examples/2026-11-25/quantum-small/molecules.py",
-    "/code/validated-examples/2026-11-25/quantum-small/io_utils.py"
-  ],
-  "references": [
-    "/code/validated-examples/2026-11-25/quantum-small/provenance.json",
-    "/numerical-methods-atlas/solutions/?lang=ja#solution-h3plus-mp2-fci-ja"
-  ],
-  "gallery": "/numerical-methods-atlas/gallery/?lang=ja#h3plus-minimal-ja",
-  "execution": "/numerical-methods-atlas/validation/h3plus-mp2-fci/?lang=ja",
-  "case_ids": [
-    "h3plus-mp2-fci"
-  ],
-  "primary_diagnostics": [
-    {
-      "path": "/code/validated-examples/2026-11-25/quantum-small/results/result.json",
-      "case_id": "h3plus-mp2-fci",
-      "json_pointer": "/cases/4",
-      "source_sha256": "750fa3e7f3fe79a96aaacd46039bf00f18b7623d7c4b09035b3c850bfd5d2c20",
-      "input_sha256": "36f9b4b9293e5b34d554014134fbce6c31ec11a09a50d1bb5179e9dcb1cee21a"
-    }
-  ]
-}
-```
+- verification: /code/validated-examples/2026-11-25/quantum-small/verification.json
+- inputs: /code/validated-examples/2026-11-25/quantum-small/inputs.json
+- inputs: /code/validated-examples/2026-11-25/quantum-small/acceptance.json
+- inputs: /code/validated-examples/2026-11-25/quantum-small/freeze.json
+- plots: /code/validated-examples/2026-11-25/quantum-small/results/h3plus-mp2-fci.png
+- code: /code/validated-examples/2026-11-25/quantum-small/run.py
+- code: /code/validated-examples/2026-11-25/quantum-small/molecules.py
+- code: /code/validated-examples/2026-11-25/quantum-small/io_utils.py
+- references: /code/validated-examples/2026-11-25/quantum-small/provenance.json
+- references: /numerical-methods-atlas/solutions/?lang=ja#solution-h3plus-mp2-fci-ja
+- gallery: /numerical-methods-atlas/gallery/?lang=ja#h3plus-minimal-ja
+- execution: /numerical-methods-atlas/validation/h3plus-mp2-fci/?lang=ja
+
+Full structured completion evidence: https://hrkoyama.github.io/numerical-methods-atlas/backlog/index.json (record ID: quantum-molecule-2).
 
 Japanese original and bilingual page: https://hrkoyama.github.io/numerical-methods-atlas/backlog/?lang=en#quantum-molecule-2-en
 
@@ -7240,51 +6003,26 @@ Completion criteria:
 
 Checked completion evidence:
 
-```json
-{
-  "targets": [
-    "/code/validated-examples/2026-11-25/quantum-small/saved-data/periodic-he-reference.json",
-    "/code/validated-examples/2026-11-25/quantum-small/provenance.json",
-    "/numerical-methods-atlas/solutions/?lang=ja#solution-periodic-he-reference-cards-ja"
-  ],
-  "proof": [
-    "/code/validated-examples/2026-11-25/quantum-small/verification.json",
-    "/code/validated-examples/2026-11-25/quantum-small/source-manifest.json",
-    "/code/validated-examples/2026-11-25/quantum-small/results/result.json"
-  ],
-  "note": "保存済み参照の再照合であり、新SCF/電子状態計算は0回。人工2He・4電子・5bohrセル、局所GTH・LDA_X+VWN・旧コード版の保存エネルギー/6座標力を再照合する参照監査。新SCF/DFTK/PySCF計算やk点/基底/cutoff走査は0回です。",
-  "verification": "/code/validated-examples/2026-11-25/quantum-small/verification.json",
-  "inputs": [
-    "/code/validated-examples/2026-11-25/quantum-small/inputs.json",
-    "/code/validated-examples/2026-11-25/quantum-small/acceptance.json",
-    "/code/validated-examples/2026-11-25/quantum-small/freeze.json"
-  ],
-  "plots": [
-    "/code/validated-examples/2026-11-25/quantum-small/results/periodic-he-reference-cards.png"
-  ],
-  "code": [
-    "/code/validated-examples/2026-11-25/quantum-small/run.py"
-  ],
-  "references": [
-    "/code/validated-examples/2026-11-25/quantum-small/provenance.json",
-    "/numerical-methods-atlas/solutions/?lang=ja#solution-periodic-he-reference-cards-ja"
-  ],
-  "case_ids": [
-    "periodic-he-reference-cards"
-  ],
-  "gallery": "/numerical-methods-atlas/gallery/?lang=ja#periodic-he-forces-ja",
-  "execution": "/numerical-methods-atlas/validation/periodic-he-reference-cards/?lang=ja",
-  "primary_diagnostics": [
-    {
-      "path": "/code/validated-examples/2026-11-25/quantum-small/results/result.json",
-      "case_id": "periodic-he-reference-cards",
-      "json_pointer": "/cases/5",
-      "source_sha256": "750fa3e7f3fe79a96aaacd46039bf00f18b7623d7c4b09035b3c850bfd5d2c20",
-      "input_sha256": "36f9b4b9293e5b34d554014134fbce6c31ec11a09a50d1bb5179e9dcb1cee21a"
-    }
-  ]
-}
-```
+- targets: /code/validated-examples/2026-11-25/quantum-small/saved-data/periodic-he-reference.json
+- targets: /code/validated-examples/2026-11-25/quantum-small/provenance.json
+- targets: /numerical-methods-atlas/solutions/?lang=ja#solution-periodic-he-reference-cards-ja
+- proof: /code/validated-examples/2026-11-25/quantum-small/verification.json
+- proof: /code/validated-examples/2026-11-25/quantum-small/source-manifest.json
+- proof: /code/validated-examples/2026-11-25/quantum-small/results/result.json
+- verification: /code/validated-examples/2026-11-25/quantum-small/verification.json
+- inputs: /code/validated-examples/2026-11-25/quantum-small/inputs.json
+- inputs: /code/validated-examples/2026-11-25/quantum-small/acceptance.json
+- inputs: /code/validated-examples/2026-11-25/quantum-small/freeze.json
+- plots: /code/validated-examples/2026-11-25/quantum-small/results/periodic-he-reference-cards.png
+- code: /code/validated-examples/2026-11-25/quantum-small/run.py
+- references: /code/validated-examples/2026-11-25/quantum-small/provenance.json
+- references: /numerical-methods-atlas/solutions/?lang=ja#solution-periodic-he-reference-cards-ja
+- gallery: /numerical-methods-atlas/gallery/?lang=ja#periodic-he-forces-ja
+- execution: /numerical-methods-atlas/validation/periodic-he-reference-cards/?lang=ja
+
+Full structured completion evidence: https://hrkoyama.github.io/numerical-methods-atlas/backlog/index.json (record ID: quantum-periodic-1).
+
+Completion note: Rechecks of saved references, with 0 new SCF/electronic-state calculations. A reference audit rechecking saved energies and six-coordinate forces of an artificial 2He/four-electron/5bohr cell, local GTH, LDA_X+VWN and an earlier code edition. There were 0 new SCF/DFTK/PySCF calculations or k-point/basis/cutoff sweeps.
 
 Japanese original and bilingual page: https://hrkoyama.github.io/numerical-methods-atlas/backlog/?lang=en#quantum-periodic-1-en
 
@@ -7326,42 +6064,20 @@ Completion criteria:
 
 Checked completion evidence:
 
-```json
-{
-  "verification": "/code/validated-examples/2026-11-25/quantum-small/verification.json",
-  "inputs": [
-    "/code/validated-examples/2026-11-25/quantum-small/inputs.json",
-    "/code/validated-examples/2026-11-25/quantum-small/acceptance.json",
-    "/code/validated-examples/2026-11-25/quantum-small/freeze.json"
-  ],
-  "plots": [
-    "/code/validated-examples/2026-11-25/quantum-small/results/periodic-projector-occupations.png"
-  ],
-  "code": [
-    "/code/validated-examples/2026-11-25/quantum-small/run.py",
-    "/code/validated-examples/2026-11-25/quantum-small/periodic_projector.py",
-    "/code/validated-examples/2026-11-25/quantum-small/io_utils.py"
-  ],
-  "references": [
-    "/code/validated-examples/2026-11-25/quantum-small/provenance.json",
-    "/numerical-methods-atlas/solutions/?lang=ja#solution-periodic-projector-occupations-ja"
-  ],
-  "gallery": "/numerical-methods-atlas/gallery/?lang=ja#finite-projector-fermi-ja",
-  "execution": "/numerical-methods-atlas/validation/periodic-projector-occupations/?lang=ja",
-  "case_ids": [
-    "periodic-projector-occupations"
-  ],
-  "primary_diagnostics": [
-    {
-      "path": "/code/validated-examples/2026-11-25/quantum-small/results/result.json",
-      "case_id": "periodic-projector-occupations",
-      "json_pointer": "/cases/6",
-      "source_sha256": "750fa3e7f3fe79a96aaacd46039bf00f18b7623d7c4b09035b3c850bfd5d2c20",
-      "input_sha256": "36f9b4b9293e5b34d554014134fbce6c31ec11a09a50d1bb5179e9dcb1cee21a"
-    }
-  ]
-}
-```
+- verification: /code/validated-examples/2026-11-25/quantum-small/verification.json
+- inputs: /code/validated-examples/2026-11-25/quantum-small/inputs.json
+- inputs: /code/validated-examples/2026-11-25/quantum-small/acceptance.json
+- inputs: /code/validated-examples/2026-11-25/quantum-small/freeze.json
+- plots: /code/validated-examples/2026-11-25/quantum-small/results/periodic-projector-occupations.png
+- code: /code/validated-examples/2026-11-25/quantum-small/run.py
+- code: /code/validated-examples/2026-11-25/quantum-small/periodic_projector.py
+- code: /code/validated-examples/2026-11-25/quantum-small/io_utils.py
+- references: /code/validated-examples/2026-11-25/quantum-small/provenance.json
+- references: /numerical-methods-atlas/solutions/?lang=ja#solution-periodic-projector-occupations-ja
+- gallery: /numerical-methods-atlas/gallery/?lang=ja#finite-projector-fermi-ja
+- execution: /numerical-methods-atlas/validation/periodic-projector-occupations/?lang=ja
+
+Full structured completion evidence: https://hrkoyama.github.io/numerical-methods-atlas/backlog/index.json (record ID: quantum-periodic-2).
 
 Japanese original and bilingual page: https://hrkoyama.github.io/numerical-methods-atlas/backlog/?lang=en#quantum-periodic-2-en
 
@@ -7405,44 +6121,22 @@ Completion criteria:
 
 Checked completion evidence:
 
-```json
-{
-  "verification": "/code/validated-examples/2026-11-25/continuum-particle-controls/verification.json",
-  "inputs": [
-    "/code/validated-examples/2026-11-25/continuum-particle-controls/inputs.json",
-    "/code/validated-examples/2026-11-25/continuum-particle-controls/acceptance.json",
-    "/code/validated-examples/2026-11-25/continuum-particle-controls/freeze.json"
-  ],
-  "plots": [
-    "/code/validated-examples/2026-11-25/continuum-particle-controls/results/gsph-sod-preview.png",
-    "/code/validated-examples/2026-11-25/continuum-particle-controls/results/gsph-sod.png"
-  ],
-  "code": [
-    "/code/validated-examples/2026-11-25/continuum-particle-controls/run.py",
-    "/code/validated-examples/2026-11-25/continuum-particle-controls/gsph.py",
-    "/code/validated-examples/2026-11-25/continuum-particle-controls/reference_riemann.py",
-    "/code/validated-examples/2026-11-25/continuum-particle-controls/failure_support.py"
-  ],
-  "references": [
-    "/code/validated-examples/2026-11-25/continuum-particle-controls/source-reading.json",
-    "/numerical-methods-atlas/solutions/?lang=ja#solution-gsph-sod-ja"
-  ],
-  "gallery": "/numerical-methods-atlas/gallery/?lang=ja#sod-ja",
-  "execution": "/numerical-methods-atlas/validation/gsph-sod/?lang=ja",
-  "case_ids": [
-    "gsph-sod"
-  ],
-  "primary_diagnostics": [
-    {
-      "path": "/code/validated-examples/2026-11-25/continuum-particle-controls/results/result.json",
-      "case_id": "gsph-sod",
-      "json_pointer": "/cases/3",
-      "source_sha256": "cab002c93e01d997562f3c145e1aaddd6a2a8ce59a087d44e8bddc4679081bbf",
-      "input_sha256": "5f49881f37b07c47f674979a4886e6da0421be06ddb6bb213ab7dfea6bf6e0f5"
-    }
-  ]
-}
-```
+- verification: /code/validated-examples/2026-11-25/continuum-particle-controls/verification.json
+- inputs: /code/validated-examples/2026-11-25/continuum-particle-controls/inputs.json
+- inputs: /code/validated-examples/2026-11-25/continuum-particle-controls/acceptance.json
+- inputs: /code/validated-examples/2026-11-25/continuum-particle-controls/freeze.json
+- plots: /code/validated-examples/2026-11-25/continuum-particle-controls/results/gsph-sod-preview.png
+- plots: /code/validated-examples/2026-11-25/continuum-particle-controls/results/gsph-sod.png
+- code: /code/validated-examples/2026-11-25/continuum-particle-controls/run.py
+- code: /code/validated-examples/2026-11-25/continuum-particle-controls/gsph.py
+- code: /code/validated-examples/2026-11-25/continuum-particle-controls/reference_riemann.py
+- code: /code/validated-examples/2026-11-25/continuum-particle-controls/failure_support.py
+- references: /code/validated-examples/2026-11-25/continuum-particle-controls/source-reading.json
+- references: /numerical-methods-atlas/solutions/?lang=ja#solution-gsph-sod-ja
+- gallery: /numerical-methods-atlas/gallery/?lang=ja#sod-ja
+- execution: /numerical-methods-atlas/validation/gsph-sod/?lang=ja
+
+Full structured completion evidence: https://hrkoyama.github.io/numerical-methods-atlas/backlog/index.json (record ID: sph-gsph-1).
 
 Japanese original and bilingual page: https://hrkoyama.github.io/numerical-methods-atlas/backlog/?lang=en#sph-gsph-1-en
 
@@ -7482,42 +6176,20 @@ Completion criteria:
 
 Checked completion evidence:
 
-```json
-{
-  "verification": "/code/validated-examples/2026-11-25/continuum-particle-controls/verification.json",
-  "inputs": [
-    "/code/validated-examples/2026-11-25/continuum-particle-controls/inputs.json",
-    "/code/validated-examples/2026-11-25/continuum-particle-controls/acceptance.json",
-    "/code/validated-examples/2026-11-25/continuum-particle-controls/freeze.json"
-  ],
-  "plots": [
-    "/code/validated-examples/2026-11-25/continuum-particle-controls/results/sph-pressure-acoustics-preview.png",
-    "/code/validated-examples/2026-11-25/continuum-particle-controls/results/sph-pressure-acoustics.png"
-  ],
-  "code": [
-    "/code/validated-examples/2026-11-25/continuum-particle-controls/run.py",
-    "/code/validated-examples/2026-11-25/continuum-particle-controls/gsph.py",
-    "/code/validated-examples/2026-11-25/continuum-particle-controls/failure_support.py"
-  ],
-  "references": [
-    "/code/validated-examples/2026-11-25/continuum-particle-controls/source-reading.json",
-    "/numerical-methods-atlas/solutions/?lang=ja#solution-sph-pressure-acoustics-ja"
-  ],
-  "gallery": "/numerical-methods-atlas/gallery/?lang=ja#sph-pressure-acoustics-ja",
-  "execution": "/numerical-methods-atlas/validation/sph-pressure-acoustics/?lang=ja",
-  "case_ids": [
-    "sph-pressure-acoustics"
-  ],
-  "primary_diagnostics": [
-    {
-      "path": "/code/validated-examples/2026-11-25/continuum-particle-controls/results/result.json",
-      "case_id": "sph-pressure-acoustics",
-      "json_pointer": "/cases/4",
-      "source_sha256": "cab002c93e01d997562f3c145e1aaddd6a2a8ce59a087d44e8bddc4679081bbf",
-      "input_sha256": "5f49881f37b07c47f674979a4886e6da0421be06ddb6bb213ab7dfea6bf6e0f5"
-    }
-  ]
-}
-```
+- verification: /code/validated-examples/2026-11-25/continuum-particle-controls/verification.json
+- inputs: /code/validated-examples/2026-11-25/continuum-particle-controls/inputs.json
+- inputs: /code/validated-examples/2026-11-25/continuum-particle-controls/acceptance.json
+- inputs: /code/validated-examples/2026-11-25/continuum-particle-controls/freeze.json
+- plots: /code/validated-examples/2026-11-25/continuum-particle-controls/results/sph-pressure-acoustics-preview.png
+- plots: /code/validated-examples/2026-11-25/continuum-particle-controls/results/sph-pressure-acoustics.png
+- code: /code/validated-examples/2026-11-25/continuum-particle-controls/run.py
+- code: /code/validated-examples/2026-11-25/continuum-particle-controls/gsph.py
+- code: /code/validated-examples/2026-11-25/continuum-particle-controls/failure_support.py
+- references: /code/validated-examples/2026-11-25/continuum-particle-controls/source-reading.json
+- references: /numerical-methods-atlas/solutions/?lang=ja#solution-sph-pressure-acoustics-ja
+- gallery: /numerical-methods-atlas/gallery/?lang=ja#sph-pressure-acoustics-ja
+- execution: /numerical-methods-atlas/validation/sph-pressure-acoustics/?lang=ja
+
+Full structured completion evidence: https://hrkoyama.github.io/numerical-methods-atlas/backlog/index.json (record ID: sph-gsph-2).
 
 Japanese original and bilingual page: https://hrkoyama.github.io/numerical-methods-atlas/backlog/?lang=en#sph-gsph-2-en

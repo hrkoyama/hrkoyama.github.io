@@ -479,7 +479,11 @@ def english_markdown(data):
                 for role, urls in item['completion_evidence']['links'].items():
                     if role == 'note': continue
                     if isinstance(urls, str): urls = [urls]
-                    for url in urls: out += '- ' + role + ': ' + url + '\n'
+                    if not isinstance(urls, list): continue
+                    for url in urls:
+                        if isinstance(url, str) and url.startswith(('https://', '/')):
+                            out += '- ' + role.replace('_', ' ') + ': ' + url + '\n'
+                out += '\nFull structured completion evidence: ' + ORIGIN + ROUTE + 'index.json (record ID: ' + item['id'] + ').\n'
                 if record.get('completion_note'): out += '\nCompletion note: ' + record['completion_note'] + '\n'
             out += '\nJapanese original and bilingual page: ' + ORIGIN + ROUTE + '?lang=en#' + item['id'] + '-en\n\n'
     return out
