@@ -4,19 +4,20 @@ const index=JSON.parse(readFileSync(new URL('../numerical-methods-atlas/xcard/ca
 test('all-card catalog filters, follows identities, downloads and fits the viewport',async({page},info)=>{
  const errors=[];page.on('pageerror',e=>errors.push(e.message));
  await page.goto('/numerical-methods-atlas/xcard/catalog/?lang='+info.project.metadata.language);
- await expect(page.locator('#status')).toContainText('/ '+index.count+'件');
+ await expect(page.locator('#status')).toContainText('/ '+index.count+(info.project.metadata.language==='en'?' cards':'件'));
  await page.locator('#query').fill('NMA-P-000001');await expect(page.locator('#cards .item')).toHaveCount(1);
  await page.locator('#cards .item').click();await expect(page.locator('#detail')).toContainText('NMA-P-000001');
- await expect(page.locator('#detail')).toContainText('saved-output');
+ await expect(page.locator('#detail h2')).toHaveText(info.project.metadata.language==='en'?'Periodic sine-wave advection':'周期正弦波の線形移流');
+ await expect(page.locator('#detail dd').nth(2)).toHaveText(info.project.metadata.language==='en'?'Saved output':'保存出力');
  const pending=page.waitForEvent('download');await page.locator('#detail a[download]').click();const download=await pending;expect(download.suggestedFilename()).toBe('NMA-P-000001.json');
  await page.locator('#query').fill('');await page.locator('#kind').selectOption('method');
  await expect(page.locator('#status')).toContainText(index.counts.method+' /');
- await page.locator('#query').fill('存在しないカードを探す');await expect(page.locator('#cards')).toContainText('該当するカードがありません');
+ await page.locator('#query').fill('存在しないカードを探す');await expect(page.locator('#cards')).toContainText(info.project.metadata.language==='en'?'No cards match your search.':'該当するカードがありません');
  expect(await page.evaluate(()=>document.documentElement.scrollWidth>innerWidth)).toBe(false);expect(errors).toEqual([]);
 });
-test('card failure is visible and retryable',async({page})=>{
+test('card failure is visible and retryable',async({page},info)=>{
  let fail=true;await page.route('**/catalog/cards/*.json',route=>fail?route.fulfill({status:503,body:'temporarily unavailable'}):route.continue());
- await page.goto('/numerical-methods-atlas/xcard/catalog/#NMA-P-000001');await expect(page.locator('#message')).toContainText('503');
+ await page.goto('/numerical-methods-atlas/xcard/catalog/?lang='+info.project.metadata.language+'#NMA-P-000001');await expect(page.locator('#message')).toHaveText((info.project.metadata.language==='en'?'Could not load the resource: ':'読み込みに失敗しました: ')+'503');
  fail=false;await page.reload();await expect(page.locator('#detail')).toContainText('NMA-P-000001');
 });
 
@@ -37,5 +38,31 @@ test('Atlas existing search and agent entry remain connected to the xCard demo',
  await page.locator('a[href*="/xcard/"]:visible').click();
  const catalog=page.getByRole('link',{name:'全件xCardカタログを開く →'});
  await expect(catalog).toBeVisible();await catalog.click();
- await expect(page).toHaveURL(/\/xcard\/catalog\/(?:[?#]|$)/);await expect(page.locator('#status')).toContainText('/ '+index.count+'件');
+ await expect(page).toHaveURL(/\/xcard\/catalog\/(?:[?#]|$)/);await expect(page.locator('#status')).toContainText('/ '+index.count+(language==='en'?' cards':'件'));
+});
+
+test('catalog content follows the language and switching preserves the selected ID and download',async({page},info)=>{
+ const language=info.project.metadata.language,other=language==='en'?'ja':'en';
+ const headings={en:'Explore the Atlas through resource cards.',ja:'アトラスを、カードからたどる。'};
+ const names={en:'Periodic sine-wave advection',ja:'周期正弦波の線形移流'};
+ await page.goto('/numerical-methods-atlas/xcard/catalog/?lang='+language+'#NMA-P-000001');
+ await expect(page.locator('html')).toHaveAttribute('lang',language);
+ await expect(page.getByRole('heading',{level:1})).toHaveText(headings[language]);
+ await expect(page.locator('#detail h2')).toHaveText(names[language]);
+ await expect(page).toHaveTitle(language==='en'?'Complete xCard Catalog | Numerical Methods Atlas':'全件xCardカタログ | 数値計算アトラス');
+ await expect(page.locator('.site-content-note')).toHaveCount(0);
+ await expect(page.getByRole('button',{name:language==='en'?'Show 50 more':'さらに50件表示',exact:true})).toBeVisible();
+ await expect(page.getByRole('searchbox',{name:language==='en'?'Name, ID or description':'名称・ID・説明',exact:true})).toBeVisible();
+ await expect(page.locator('#kind option[value="method"]')).toHaveText((language==='en'?'Method':'手法')+' ('+index.counts.method+')');
+ await expect(page.locator('#detail h3').first()).toHaveText(language==='en'?'Sources and public pages':'原資料・公開ページ');
+ await expect(page.locator('#detail .related a').first()).toHaveText(index.cards.find(row=>row.id==='NMA-C-000001').name[language]);
+ await expect(page.locator('#detail button')).toHaveText(language==='en'?'Copy JSON':'JSONをコピー');
+ const download=await page.locator('#detail a[download]').getAttribute('href');
+ await page.getByRole('link',{name:other==='en'?'English':'日本語',exact:true}).click();
+ await expect(page).toHaveURL(new RegExp('[?]lang='+other+'#NMA-P-000001$'));
+ await expect(page.locator('html')).toHaveAttribute('lang',other);
+ await expect(page.getByRole('heading',{level:1})).toHaveText(headings[other]);
+ await expect(page.locator('#detail h2')).toHaveText(names[other]);
+ await expect(page.locator('#detail a[download]')).toHaveAttribute('href',download);
+ expect(await page.evaluate(()=>document.documentElement.scrollWidth>innerWidth)).toBe(false);
 });
