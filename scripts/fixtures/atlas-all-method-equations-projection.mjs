@@ -1,3 +1,4 @@
+import {projectRuntimeEditionMethod} from './atlas-runtime-edition-projection.mjs';
 // Exact inverse of the reviewed all-method documentation cohort. No science delta.
 import {readFileSync} from 'node:fs';
 import {createHash} from 'node:crypto';
@@ -15,6 +16,7 @@ export function equationReadingRoute(id,lang,historicalRoute){
  assert.ok(current,id+'/reviewed current equation-section route');return current;
 }
 export function projectAllMethodsMethod(row){
+ row=projectRuntimeEditionMethod(row);
  const change=fixture.methods[row?.id];if(!change)return structuredClone(row);
  if(hash(row)===change.before_hash)return structuredClone(row);
  assert.equal(hash(row),change.after_hash,row.id+'/only the reviewed equation-section route may change');

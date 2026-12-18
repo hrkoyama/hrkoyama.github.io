@@ -1,3 +1,4 @@
+import {projectRuntimeEditionCatalog} from './atlas-runtime-edition-projection.mjs';
 // Exact inverse of the reviewed editorial correction, before older cohort guards.
 import assert from 'node:assert/strict';
 import {createHash} from 'node:crypto';
@@ -8,6 +9,7 @@ assert.equal(sha(bytes),'9d27ec680eec83dd73d07a0b48c76d981231582d5fe5ff94b7408cf
 export const explanationFixture=JSON.parse(bytes);
 const encode=x=>JSON.stringify(x,null,2)+'\n';
 export function projectExplanationCatalog(path,value){
+ value=projectRuntimeEditionCatalog(path,value);
  path=String(path).replace(/^https:\/\/hrkoyama\.github\.io\//,'').replace(/^\//,'');
  const record=explanationFixture.catalogs[path];if(!record)return value;
  const actual=sha(encode(value));

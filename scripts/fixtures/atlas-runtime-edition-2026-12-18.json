@@ -1,0 +1,338 @@
+{
+  "scope": "Dated metadata tests only: exact reviewed current-edition selectors revert to preceding metadata. No scientific packet, values, tolerances or historical fixtures change.",
+  "catalogs": {
+    "catalog/atlas-methods.json": {
+      "before_sha256": "747fb023fb5a45efc62d3c86f4c1f1920f6836c64a5ef2024b9ecacf7555e6cd",
+      "after_sha256": "f3bf09ffe9cb5f8ecaee5645418a021a265faf15e7bcfd0a2d3e5fc84271f64c",
+      "operations": [
+        {
+          "parts": [
+            "methods",
+            2,
+            "depth_additional_releases",
+            8,
+            "edition"
+          ],
+          "before": "2026-11-25",
+          "after": "2026-12-18"
+        },
+        {
+          "parts": [
+            "methods",
+            2,
+            "supplemental_scope_profiles",
+            3,
+            "release",
+            "edition"
+          ],
+          "before": "2026-11-25",
+          "after": "2026-12-18"
+        },
+        {
+          "parts": [
+            "methods",
+            13,
+            "depth_additional_releases",
+            3,
+            "edition"
+          ],
+          "before": "2026-11-25",
+          "after": "2026-12-18"
+        },
+        {
+          "parts": [
+            "methods",
+            13,
+            "supplemental_scope_profiles",
+            1,
+            "release",
+            "edition"
+          ],
+          "before": "2026-11-25",
+          "after": "2026-12-18"
+        },
+        {
+          "parts": [
+            "methods",
+            35,
+            "depth_additional_releases",
+            5,
+            "edition"
+          ],
+          "before": "2026-11-25",
+          "after": "2026-12-18"
+        },
+        {
+          "parts": [
+            "methods",
+            35,
+            "supplemental_scope_profiles",
+            3,
+            "release",
+            "edition"
+          ],
+          "before": "2026-11-25",
+          "after": "2026-12-18"
+        },
+        {
+          "parts": [
+            "methods",
+            70,
+            "depth_additional_releases",
+            0,
+            "edition"
+          ],
+          "before": "2026-11-25",
+          "after": "2026-12-18"
+        },
+        {
+          "parts": [
+            "methods",
+            70,
+            "supplemental_scope_profiles",
+            0,
+            "release",
+            "edition"
+          ],
+          "before": "2026-11-25",
+          "after": "2026-12-18"
+        },
+        {
+          "parts": [
+            "methods",
+            71,
+            "depth_additional_releases",
+            0,
+            "edition"
+          ],
+          "before": "2026-11-25",
+          "after": "2026-12-18"
+        },
+        {
+          "parts": [
+            "methods",
+            71,
+            "supplemental_scope_profiles",
+            0,
+            "release",
+            "edition"
+          ],
+          "before": "2026-11-25",
+          "after": "2026-12-18"
+        },
+        {
+          "parts": [
+            "methods",
+            72,
+            "supplemental_scope_profiles",
+            0,
+            "release",
+            "edition"
+          ],
+          "before": "2026-11-25",
+          "after": "2026-12-18"
+        },
+        {
+          "parts": [
+            "methods",
+            72,
+            "depth_release",
+            "edition"
+          ],
+          "before": "2026-11-25",
+          "after": "2026-12-18"
+        },
+        {
+          "parts": [
+            "methods",
+            168,
+            "depth_release",
+            "edition"
+          ],
+          "before": "2026-11-25",
+          "after": "2026-12-18"
+        }
+      ]
+    },
+    "catalog/atlas-depth-expansion.json": {
+      "before_sha256": "1025b246ba6ff76c3a96e8cd7f1260dc5d316266f88abb0aec44a80d9dcc8c40",
+      "after_sha256": "1ab2ea2fdf58887ced1b9c386e9802ed19c6b46f41494418ef36f6ff702eed8c",
+      "operations": [
+        {
+          "parts": [
+            "groups",
+            67,
+            "edition"
+          ],
+          "before": "2026-11-25",
+          "after": "2026-12-18"
+        }
+      ]
+    }
+  },
+  "methods": {
+    "centered-difference": {
+      "before_sha256": "904c8feaeb806aa76d1d775db00c51284c0c23cd794d0e8c1871da84d36f203b",
+      "after_sha256": "7dcdc802010bd999c192f17baacadf13d64a19d0c6a4fc743f22b08455cba2d2",
+      "operations": [
+        {
+          "parts": [
+            "depth_additional_releases",
+            8,
+            "edition"
+          ],
+          "before": "2026-11-25",
+          "after": "2026-12-18"
+        },
+        {
+          "parts": [
+            "supplemental_scope_profiles",
+            3,
+            "release",
+            "edition"
+          ],
+          "before": "2026-11-25",
+          "after": "2026-12-18"
+        }
+      ]
+    },
+    "rusanov": {
+      "before_sha256": "bee777eb1347720e660718b57b780e6db5bcd488929728422231bec55ae58116",
+      "after_sha256": "95054c74757908fcf0f5450f21b2ab4774ef649e9a8f3bfa5f42bc12ef97985b",
+      "operations": [
+        {
+          "parts": [
+            "depth_additional_releases",
+            3,
+            "edition"
+          ],
+          "before": "2026-11-25",
+          "after": "2026-12-18"
+        },
+        {
+          "parts": [
+            "supplemental_scope_profiles",
+            1,
+            "release",
+            "edition"
+          ],
+          "before": "2026-11-25",
+          "after": "2026-12-18"
+        }
+      ]
+    },
+    "rk4": {
+      "before_sha256": "80e5fc43b12f330d90f4a04fa2104157ec1e5cf0fd6a73d6ddc91c5343e15861",
+      "after_sha256": "28c3077e07c1ed7ffd9fca1b6a5b0cc93b921e6829c005ddd690a82889c4d0c1",
+      "operations": [
+        {
+          "parts": [
+            "depth_additional_releases",
+            5,
+            "edition"
+          ],
+          "before": "2026-11-25",
+          "after": "2026-12-18"
+        },
+        {
+          "parts": [
+            "supplemental_scope_profiles",
+            3,
+            "release",
+            "edition"
+          ],
+          "before": "2026-11-25",
+          "after": "2026-12-18"
+        }
+      ]
+    },
+    "sph": {
+      "before_sha256": "eab347bf402a7e8709a546d7c48503f14da29a44ba208fd09aeeadeff939c70d",
+      "after_sha256": "f90678299b4218d483c69d07e849c4034cb5b5800c4b1bbd705c27654592dbe2",
+      "operations": [
+        {
+          "parts": [
+            "depth_additional_releases",
+            0,
+            "edition"
+          ],
+          "before": "2026-11-25",
+          "after": "2026-12-18"
+        },
+        {
+          "parts": [
+            "supplemental_scope_profiles",
+            0,
+            "release",
+            "edition"
+          ],
+          "before": "2026-11-25",
+          "after": "2026-12-18"
+        }
+      ]
+    },
+    "ale": {
+      "before_sha256": "08d758f6eed460dc9d407483ab9d89de3f2b0e097b7d63bb559f53b25023fdde",
+      "after_sha256": "8cb8afa1a9214cfa8f24d7eb7b475e240919f3828ab3192f5392c4998e0c62a6",
+      "operations": [
+        {
+          "parts": [
+            "depth_additional_releases",
+            0,
+            "edition"
+          ],
+          "before": "2026-11-25",
+          "after": "2026-12-18"
+        },
+        {
+          "parts": [
+            "supplemental_scope_profiles",
+            0,
+            "release",
+            "edition"
+          ],
+          "before": "2026-11-25",
+          "after": "2026-12-18"
+        }
+      ]
+    },
+    "gsph": {
+      "before_sha256": "e2909298dcdfb664ccaf2ffc9329aeecfd8ba14e140245222608b1d0491e764a",
+      "after_sha256": "dbaf48ee864c96bc63d238eb78cf74380c94ea9dbecaf131f32ec6557e20a48a",
+      "operations": [
+        {
+          "parts": [
+            "supplemental_scope_profiles",
+            0,
+            "release",
+            "edition"
+          ],
+          "before": "2026-11-25",
+          "after": "2026-12-18"
+        },
+        {
+          "parts": [
+            "depth_release",
+            "edition"
+          ],
+          "before": "2026-11-25",
+          "after": "2026-12-18"
+        }
+      ]
+    },
+    "semi-lagrangian": {
+      "before_sha256": "d29e2b2cf1e8a7fb29ef09a682dd82548ba9fbad2b79d518ee6faa81b817b178",
+      "after_sha256": "76cad514f0e3cfaa1bab5279faded013610185799c186a0cc186a9bc013b024f",
+      "operations": [
+        {
+          "parts": [
+            "depth_release",
+            "edition"
+          ],
+          "before": "2026-11-25",
+          "after": "2026-12-18"
+        }
+      ]
+    }
+  }
+}
