@@ -1,5 +1,6 @@
 import { readFileSync } from 'node:fs';
 import { createHash } from 'node:crypto';
+import { decorateAtlasInterface } from './atlas-interface-language.mjs';
 const version = createHash('sha256')
   .update(readFileSync(new URL('../site.css', import.meta.url)))
   .update(readFileSync(new URL('../site.js', import.meta.url)))
@@ -29,6 +30,7 @@ export function decorateSite(html, { contentLanguage = '', pagePath = '' } = {})
     'https://hrkoyama.github.io/hpci-policy/history.html': 'Committee relationships, computing systems and FY2006–2025 major-program budget observations, with public primary sources.'
   };
   if (policyDescriptions[canonical]) html = html.replace(/<meta name="description" content="([^"]*)"[^>]*>/, (_, ja) => `<meta name="description" content="${ja}" data-description-ja="${ja}" data-description-en="${policyDescriptions[canonical]}">`);
+  if (!immutablePresentations.has(pagePath) && (pagePath.startsWith('numerical-methods-atlas/') || canonical?.startsWith('https://hrkoyama.github.io/numerical-methods-atlas/'))) html = decorateAtlasInterface(html);
   const alternates = canonical && !contentLanguage && !/rel="alternate"[^>]*hreflang=/.test(html) ? ['ja','en','x-default'].map(lang => `<link rel="alternate" hreflang="${lang}" href="${canonical}${lang === 'x-default' ? '' : '?lang=' + lang}">`).join('\n') + '\n' : '';
   const head = `<!-- site-head -->\n${alternates}<link rel="icon" href="/favicon.svg?v=${iconVersion}" type="image/svg+xml">\n<link rel="stylesheet" href="/site.css?v=${sharedVersion}">\n<script src="/site.js?v=${sharedVersion}" defer></script>\n<link rel="describedby" href="/llms.txt">\n<meta name="robots" content="index,follow,max-snippet:-1,max-image-preview:large,max-video-preview:-1">\n<!-- /site-head -->\n`;
   const fixedNote = contentLanguage ? `<p class="site-content-note">${text(contentLanguage === 'ja' ? 'このコンテンツの本文は日本語です。' : 'このコンテンツの本文は英語です。', contentLanguage === 'ja' ? 'This content is in Japanese.' : 'This content is in English.')}</p>` : '';
