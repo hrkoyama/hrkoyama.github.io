@@ -1,3 +1,4 @@
+import {projectRuntimeEditionCatalog} from './atlas-runtime-edition-projection.mjs';
 // Exact, dated reading-link changes only. Historical science goldens stay fixed.
 import {readFileSync} from 'node:fs';
 import {createHash} from 'node:crypto';
@@ -72,6 +73,10 @@ export function projectReadingCatalog(path, value) {
 }
 
 export function projectReadingSourceBytes(path, raw) {
+  if (['catalog/atlas-methods.json','catalog/atlas-depth-expansion.json','numerical-methods-atlas/validation/releases.json'].includes(local(path))) {
+    const current=JSON.parse(raw),previous=projectRuntimeEditionCatalog(path,current);
+    if (JSON.stringify(previous)!==JSON.stringify(current)) raw=Buffer.from(JSON.stringify(previous,null,2)+'\n');
+  }
   if (![contents.path,chapter.path,'catalog/atlas-methods.json'].includes(local(path))) return raw;
   const copy = projectReadingCatalog(path, JSON.parse(raw));
   const bytes = Buffer.from(JSON.stringify(copy,null,2)+'\n');

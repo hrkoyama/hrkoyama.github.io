@@ -1,3 +1,4 @@
+import {projectRuntimeEditionMethod} from './fixtures/atlas-runtime-edition-projection.mjs';
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import {readFileSync} from 'node:fs';
@@ -14,7 +15,7 @@ test('all-method source audit covers every registry entry with direct bilingual 
  assert.equal(methods.length,171);assert.equal(fixture.supplemented_methods.length,98);assert.equal(fixture.reviewed_existing_methods.length,59);assert.equal(fixture.previously_reviewed_methods.length,14);
  const reviewed=[...fixture.supplemented_methods,...fixture.reviewed_existing_methods,...fixture.previously_reviewed_methods];
  assert.deepEqual(reviewed.toSorted(),methods.map(m=>m.id).toSorted());assert.equal(new Set(reviewed).size,methods.length);
- for(const method of methods){assert.equal(hash(method),fixture.all_method_hashes[method.id]);assert.deepEqual(method.reading,fixture.all_routes[method.id]);for(const lang of ['ja','en'])assert.match(method.reading[lang],new RegExp(`^/numerical-methods-atlas/${lang}/read/[a-z0-9-]+/#[a-z0-9-]+$`));}
+ for(const method of methods){assert.equal(hash(projectRuntimeEditionMethod(method)),fixture.all_method_hashes[method.id]);assert.deepEqual(method.reading,fixture.all_routes[method.id]);for(const lang of ['ja','en'])assert.match(method.reading[lang],new RegExp(`^/numerical-methods-atlas/${lang}/read/[a-z0-9-]+/#[a-z0-9-]+$`));}
  const used=[];
  for(const id of fixture.added_chapters){
   const c=source.chapters.find(c=>c.id===id);assert.ok(c.references.length);

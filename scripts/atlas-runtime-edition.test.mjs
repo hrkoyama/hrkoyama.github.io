@@ -12,7 +12,12 @@ test('dated checks restore exactly the reviewed edition selectors and reject unr
   const current=read(path),previous=projectRuntimeEditionCatalog(path,current);
   assert.equal(hash(current),record.after_sha256);assert.equal(hash(previous),record.before_sha256);
   assert.deepEqual(projectRuntimeEditionCatalog(path,previous),previous);
-  for(const op of record.operations){assert.equal(op.parts.at(-1),'edition');assert.equal(op.before,'2026-11-25');assert.equal(op.after,'2026-12-18');changes++;}
+  for(const op of record.operations){
+   if(path==='numerical-methods-atlas/validation/releases.json'){
+    assert.equal(record.operations.length,1);assert.equal(op.after.group,'continuum-particle-controls');
+    assert.deepEqual(op.before.case_ids,op.after.case_ids);assert.equal(op.before.tests,17);assert.equal(op.after.tests,18);
+   }else{assert.equal(op.parts.at(-1),'edition');assert.equal(op.before,'2026-11-25');assert.equal(op.after,'2026-12-18');changes++;}
+  }
   assert.doesNotThrow(()=>projectCatalogBeforeFinal23(path,current));
   const damaged=structuredClone(current);damaged.unreviewed=true;
   assert.throws(()=>projectCatalogBeforeFinal23(path,damaged));
