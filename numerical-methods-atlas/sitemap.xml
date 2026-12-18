@@ -2835,5 +2835,7 @@
   <url>
     <loc>https://hrkoyama.github.io/numerical-methods-atlas/xcard/</loc>
   </url>
-<url><loc>https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/</loc></url>
+  <url>
+    <loc>https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/</loc>
+  </url>
 </urlset>

@@ -3217,6 +3217,9 @@
     <loc>https://hrkoyama.github.io/numerical-methods-atlas/xcard/</loc>
   </url>
   <url>
+    <loc>https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/</loc>
+  </url>
+  <url>
     <loc>https://hrkoyama.github.io/rights/</loc>
   </url>
   <url>
@@ -3426,5 +3429,4 @@
   <url>
     <loc>https://hrkoyama.github.io/using/</loc>
   </url>
-<url><loc>https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/</loc></url>
 </urlset>

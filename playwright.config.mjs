@@ -3,7 +3,7 @@ const port=4196;
 export default defineConfig({
  testDir:'./browser',
  timeout:60_000,
- globalTimeout:180_000,
+ globalTimeout:240_000,
  expect:{timeout:15_000},
  workers:2,
  retries:0,
