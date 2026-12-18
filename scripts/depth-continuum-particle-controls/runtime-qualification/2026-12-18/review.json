@@ -1,0 +1,16 @@
+{
+  "reviewed_at": "2026-12-18T09:03:22.205469+00:00",
+  "original_source_sha256": "aa9d35837e97a772a46e9aa358f56f1ca9bc7b69e98e34d8626fc3e742bbf5e2",
+  "proposed_source_sha256": "afe176935eee9e8123f27124f4ef0203d09e8157b25f602c71b9bde92f105d2e",
+  "fixed_inputs_sha256": "5f49881f37b07c47f674979a4886e6da0421be06ddb6bb213ab7dfea6bf6e0f5",
+  "acceptance_sha256": "cacf2ca243acff9310d0ebf1c529ef87a54b94bc4de8dac1edc2d5375bb30a82",
+  "review": "Pre-execution review: preserve floating-point operation order for invariant curve coefficients. Reuse a final-stage RHS only for the identical accepted state, mass, length, gamma, mode and the same midpoint h seed. Keep midpoint/final validation and all 64 pressure bisections. Keep shared 90-second budget and all failure controls.",
+  "required_qualification": [
+    "All original component controls",
+    "All five fixed cases",
+    "Bitwise equality of every saved numerical array and equivalent metrics vs unmodified source",
+    "Independent ZIP extraction and rerun",
+    "Public Linux full verification under the same limits"
+  ],
+  "qualification_scope": "Local same-environment equivalence and timing; public Linux validation remains separate."
+}

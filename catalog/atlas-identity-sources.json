@@ -5,6 +5,10 @@
     "shared:numerical-methods-atlas": {
       "2026-11-21": "00",
       "2026-11-22": "01"
+    },
+    "supplement:continuum-particle-controls": {
+      "2026-11-25": "00",
+      "2026-12-18": "01"
     }
   },
   "extra_sources": [
@@ -800,9 +804,9 @@
     {
       "path": "code/validated-examples/2026-11-25/continuum-particle-controls/atlas-continuum-particle-controls-2026-11-25.zip",
       "sha256": "1d12a6ecd9d87ae95585a984e66411b2314eb7804b064f023aa57addc3142f49",
-      "classification": "current",
+      "classification": "retained-history",
       "unit_key": "supplement:continuum-particle-controls",
-      "reason": "Selected by the current public scientific release, example, method or course authority."
+      "reason": "Preserved original distribution and fixed conditions before the 2026-12-18 runtime-only repair."
     },
     {
       "path": "code/validated-examples/2026-11-25/quadrature-controls/atlas-quadrature-controls-2026-11-25.zip",
@@ -838,6 +842,13 @@
       "classification": "current",
       "unit_key": "supplement:variable-eddington-controls",
       "reason": "Selected by the current public scientific release, example, method or course authority."
+    },
+    {
+      "path": "code/validated-examples/2026-12-18/continuum-particle-controls/atlas-continuum-particle-controls-2026-12-18.zip",
+      "sha256": "ee30e4ddf4909e5440bdd19e682bd0d5313c18f3d5f838f296f7079e494180fd",
+      "classification": "current",
+      "unit_key": "supplement:continuum-particle-controls",
+      "reason": "Reviewed runtime-only repair; inputs, criteria and 90-second budget retained; all five cases and independent ZIP rerun verified locally."
     },
     {
       "path": "numerical-methods-atlas/skills/0.1.0/nan-numerics-0.1.0.zip",

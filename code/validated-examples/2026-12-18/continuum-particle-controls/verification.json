@@ -1,0 +1,37 @@
+{
+  "schema_version": 1,
+  "group": "continuum-particle-controls",
+  "edition": "2026-12-18",
+  "verified_on": "2026-12-18",
+  "source_manifest_sha256": "34fe86bffd6e438f32c8a8b6dcda360285c221b6afb685db0ffd206b46c0379f",
+  "archive": {
+    "file": "atlas-continuum-particle-controls-2026-12-18.zip",
+    "sha256": "ee30e4ddf4909e5440bdd19e682bd0d5313c18f3d5f838f296f7079e494180fd",
+    "bytes": 1304237,
+    "archive_directory": "atlas-continuum-particle-controls-2026-12-18"
+  },
+  "archive_sha256": "ee30e4ddf4909e5440bdd19e682bd0d5313c18f3d5f838f296f7079e494180fd",
+  "returncode": 0,
+  "passed_tests": 18,
+  "tests": 18,
+  "failures": 0,
+  "errors": 0,
+  "skipped": 0,
+  "passed": true,
+  "case_ids": [
+    "gsph-sod",
+    "saltzman-ale-piston",
+    "sph-pressure-acoustics",
+    "sphere-zonal-balance",
+    "williamson-sphere-transport"
+  ],
+  "all_cases_rerun": true,
+  "first_run_seconds": 16.224566959004733,
+  "independent_rerun_seconds": 16.49222012500104,
+  "environment": {
+    "numpy": "2.0.2",
+    "scipy": "1.14.1",
+    "pytest": "8.3.5"
+  },
+  "execution": "ZIP independently extracted; meaningful pytest checks and every fixed input actually rerun. Scientific code needs no private checkout or network. Stored independent reference regeneration is a separate operation."
+}

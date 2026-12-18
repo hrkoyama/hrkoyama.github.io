@@ -43,6 +43,10 @@ on:
         type: choice
         options: [candidate, candidate-build, published]
         default: candidate
+      full_generation:
+        description: 'Explicit full metadata/site generation for reviewed frozen-release changes; no scientific execution'
+        type: boolean
+        default: false
       general_audit:
         description: 'Explicit general-word and multiword audit in eight bounded batches; no generation'
         type: boolean
@@ -89,6 +93,8 @@ jobs:
           python-version: '3.12'
       - name: Generate and checkpoint only the explicit remote candidate
         if: inputs.target == 'candidate-build' && startsWith(github.ref, 'refs/heads/codex/')
+        env:
+          ATLAS_FULL_GENERATION: ${{ inputs.full_generation }}
         run: python3 -B scripts/remote-search-build.py
       - name: Retain the small generation receipt immediately
         if: always()

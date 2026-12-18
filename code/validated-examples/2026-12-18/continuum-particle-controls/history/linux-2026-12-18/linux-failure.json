@@ -1,0 +1,99 @@
+{
+  "run_id": 50247827475,
+  "attempt": 2,
+  "source_commit": "5476c7dd7944c5a6090cebad5f13a392fbbb9997",
+  "workflow_url": "https://github.com/hrkoyama/hrkoyama.github.io/actions/runs/50247827475",
+  "error": {
+    "phase": "execution",
+    "type": "ValueError",
+    "message": "Fixed-input runner did not complete successfully"
+  },
+  "environment": {
+    "python": "3.12.16",
+    "operating_system": "Linux",
+    "machine": "x86_64",
+    "dependencies": {
+      "numpy": "2.0.2",
+      "scipy": "1.14.1",
+      "pytest": "8.3.5"
+    },
+    "cpu_count": 4,
+    "cpu_affinity_count": 4,
+    "source_checkout_required": false,
+    "plot_regeneration": false
+  },
+  "execution_limits": {
+    "group_wall_seconds": 240,
+    "scope": "outer_orchestration_only"
+  },
+  "group": {
+    "group": "continuum-particle-controls",
+    "passed": false,
+    "status": "failed",
+    "case_ids": [
+      "gsph-sod",
+      "saltzman-ale-piston",
+      "sph-pressure-acoustics",
+      "sphere-zonal-balance",
+      "williamson-sphere-transport"
+    ],
+    "expected_tests": 17,
+    "archive_sha256": "1d12a6ecd9d87ae95585a984e66411b2314eb7804b064f023aa57addc3142f49",
+    "manifest_sha256": "2017c5da0e0a6d70ba01242b63d5bc391feb1fbe24795f8ceab2389790bbec00",
+    "pytest_process": {
+      "command": [
+        "/home/runner/work/_temp/atlas-depth-public-env/bin/python",
+        "-W",
+        "error",
+        "-m",
+        "pytest",
+        "-q",
+        "-p",
+        "no:cacheprovider",
+        "--junitxml=/home/runner/work/_temp/atlas-depth-public-report/verification/groups/continuum-particle-controls/pytest.xml"
+      ],
+      "started": true,
+      "completed": true,
+      "timed_out": false,
+      "exit_code": 0,
+      "stdout": "pytest.stdout.log",
+      "stderr": "pytest.stderr.log",
+      "started_at_utc": "2026-12-18T07:58:57.673123+00:00",
+      "timeout_seconds": 239.6676026790003,
+      "duration_seconds": 0.46491433599999255,
+      "child_cpu_seconds": 0.42000000000008697,
+      "finished_at_utc": "2026-12-18T07:58:58.138045+00:00",
+      "termination": "process_exit"
+    },
+    "pytest": {
+      "tests": 17,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    "run_process": {
+      "command": [
+        "/home/runner/work/_temp/atlas-depth-public-env/bin/python",
+        "-W",
+        "error",
+        "run.py",
+        "--input",
+        "inputs.json",
+        "--output",
+        "/home/runner/work/_temp/atlas-depth-public-report/verification/groups/continuum-particle-controls/generated"
+      ],
+      "started": true,
+      "completed": true,
+      "timed_out": false,
+      "exit_code": 1,
+      "stdout": "run.stdout.log",
+      "stderr": "run.stderr.log",
+      "started_at_utc": "2026-12-18T07:58:59.477326+00:00",
+      "timeout_seconds": 237.86339915400026,
+      "duration_seconds": 90.16001295799992,
+      "child_cpu_seconds": 90.11999999999986,
+      "finished_at_utc": "2026-12-18T08:00:29.637346+00:00",
+      "termination": "process_exit"
+    }
+  }
+}

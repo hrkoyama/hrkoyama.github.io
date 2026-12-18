@@ -1028,12 +1028,12 @@
     },
     {
       "group": "continuum-particle-controls",
-      "edition": "2026-11-25",
-      "base": "https://hrkoyama.github.io/code/validated-examples/2026-11-25/continuum-particle-controls/",
-      "archive": "atlas-continuum-particle-controls-2026-11-25.zip",
-      "archive_sha256": "1d12a6ecd9d87ae95585a984e66411b2314eb7804b064f023aa57addc3142f49",
-      "manifest_sha256": "2017c5da0e0a6d70ba01242b63d5bc391feb1fbe24795f8ceab2389790bbec00",
-      "verification_sha256": "0ce44ce14104c4cdd7e6876b8118d9e6c5635ae40af0f631623418c05264600e",
+      "edition": "2026-12-18",
+      "base": "https://hrkoyama.github.io/code/validated-examples/2026-12-18/continuum-particle-controls/",
+      "archive": "atlas-continuum-particle-controls-2026-12-18.zip",
+      "archive_sha256": "ee30e4ddf4909e5440bdd19e682bd0d5313c18f3d5f838f296f7079e494180fd",
+      "manifest_sha256": "34fe86bffd6e438f32c8a8b6dcda360285c221b6afb685db0ffd206b46c0379f",
+      "verification_sha256": "edc6ecd8961703ac431cc158468da11cc034bc6f7dc61b56dd8f2f03f67b2638",
       "requirements_sha256": "d7c56e9b9d430dc6304958cf5d1e009e067c16e23944379a9e31f7b5193ece75",
       "case_ids": [
         "gsph-sod",
@@ -1042,7 +1042,7 @@
         "sphere-zonal-balance",
         "williamson-sphere-transport"
       ],
-      "tests": 17
+      "tests": 18
     },
     {
       "group": "variable-eddington-controls",

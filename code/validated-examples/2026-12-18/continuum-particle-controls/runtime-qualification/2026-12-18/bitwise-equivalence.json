@@ -1,0 +1,154 @@
+{
+  "passed": true,
+  "cases": 5,
+  "npz_files": 28,
+  "arrays": 238,
+  "all_arrays_bitwise_equal": true,
+  "result_json_equal": true,
+  "records_csv_equal": true,
+  "original_profiled_seconds": 26.522033949999983,
+  "optimized_profiled_seconds": 16.904740711,
+  "speedup": 1.5689110175314291,
+  "rows": [
+    {
+      "file": "piston-40-4.npz",
+      "arrays": 6,
+      "all_bitwise_equal": true
+    },
+    {
+      "file": "piston-80-8.npz",
+      "arrays": 6,
+      "all_bitwise_equal": true
+    },
+    {
+      "file": "smooth-gsph-pressure-jitter-128.npz",
+      "arrays": 9,
+      "all_bitwise_equal": true
+    },
+    {
+      "file": "smooth-gsph-pressure-jitter-64.npz",
+      "arrays": 9,
+      "all_bitwise_equal": true
+    },
+    {
+      "file": "smooth-gsph-pressure-regular-128.npz",
+      "arrays": 9,
+      "all_bitwise_equal": true
+    },
+    {
+      "file": "smooth-gsph-pressure-regular-64.npz",
+      "arrays": 9,
+      "all_bitwise_equal": true
+    },
+    {
+      "file": "smooth-gsph-wave-jitter-128.npz",
+      "arrays": 9,
+      "all_bitwise_equal": true
+    },
+    {
+      "file": "smooth-gsph-wave-jitter-64.npz",
+      "arrays": 9,
+      "all_bitwise_equal": true
+    },
+    {
+      "file": "smooth-gsph-wave-regular-128.npz",
+      "arrays": 9,
+      "all_bitwise_equal": true
+    },
+    {
+      "file": "smooth-gsph-wave-regular-64.npz",
+      "arrays": 9,
+      "all_bitwise_equal": true
+    },
+    {
+      "file": "smooth-sph-pressure-jitter-128.npz",
+      "arrays": 9,
+      "all_bitwise_equal": true
+    },
+    {
+      "file": "smooth-sph-pressure-jitter-64.npz",
+      "arrays": 9,
+      "all_bitwise_equal": true
+    },
+    {
+      "file": "smooth-sph-pressure-regular-128.npz",
+      "arrays": 9,
+      "all_bitwise_equal": true
+    },
+    {
+      "file": "smooth-sph-pressure-regular-64.npz",
+      "arrays": 9,
+      "all_bitwise_equal": true
+    },
+    {
+      "file": "smooth-sph-wave-jitter-128.npz",
+      "arrays": 9,
+      "all_bitwise_equal": true
+    },
+    {
+      "file": "smooth-sph-wave-jitter-64.npz",
+      "arrays": 9,
+      "all_bitwise_equal": true
+    },
+    {
+      "file": "smooth-sph-wave-regular-128.npz",
+      "arrays": 9,
+      "all_bitwise_equal": true
+    },
+    {
+      "file": "smooth-sph-wave-regular-64.npz",
+      "arrays": 9,
+      "all_bitwise_equal": true
+    },
+    {
+      "file": "sod-gsph-16.npz",
+      "arrays": 11,
+      "all_bitwise_equal": true
+    },
+    {
+      "file": "sod-gsph-32.npz",
+      "arrays": 11,
+      "all_bitwise_equal": true
+    },
+    {
+      "file": "sod-sph-16.npz",
+      "arrays": 11,
+      "all_bitwise_equal": true
+    },
+    {
+      "file": "sod-sph-32.npz",
+      "arrays": 11,
+      "all_bitwise_equal": true
+    },
+    {
+      "file": "sphere-128-64-0.000000.npz",
+      "arrays": 7,
+      "all_bitwise_equal": true
+    },
+    {
+      "file": "sphere-128-64-1.570796.npz",
+      "arrays": 7,
+      "all_bitwise_equal": true
+    },
+    {
+      "file": "sphere-64-32-0.000000.npz",
+      "arrays": 7,
+      "all_bitwise_equal": true
+    },
+    {
+      "file": "sphere-64-32-1.570796.npz",
+      "arrays": 7,
+      "all_bitwise_equal": true
+    },
+    {
+      "file": "zonal-32.npz",
+      "arrays": 5,
+      "all_bitwise_equal": true
+    },
+    {
+      "file": "zonal-64.npz",
+      "arrays": 5,
+      "all_bitwise_equal": true
+    }
+  ]
+}

@@ -152,6 +152,10 @@ pre-commitは既定で全索引生成をskipする。`ATLAS_REFRESH_INDEXES_ON_C
 
 量子化学の追加開発は小さな教育用モデルと少数の固定入力を基本にする。大規模な基底/k点走査、重い独立参照の再生成、長時間の第一原理MD、実物質の精密計算は利用者の改めての指定範囲で扱う。保存結果の照合・代表固定caseの再実行・詳細収束検証を区別し、既存の成功履歴・配布版・公差を保持する。
 
+## 科学配布の修正時の明示した遠隔生成
+
+科学入力・条件・旧版は維持し、新版ZIPをローカルで独立検証してから、版・ID改訂・registry/pinを候補へ保存する。大きな派生サイトの生成には、既存 `atlas-search-quality.yml` の `target=candidate-build` と `full_generation=true` を同時に明示する。非mainの `codex/` 候補でだけ動作し、ID照合、標準の全体生成、xCard生成を一括で行う。科学ソース・ZIP・正本catalogへの生成差分を拒否し、入力SHAと出力treeを記録する。通常の検索生成は従来の限定範囲を保つ。生成コミットの同SHAで通常CIを別途通してから公開する。
+
 ## 他資料の保護と復元の入口
 
 大学ノートの公開済み画像・PDF・ページ選択・マスクを保持する。非公開原本・全文OCR・マスク前画像・個人情報・アカウント情報を取り込まない。公開書誌と対応は `notebooks/bibliography.json`・`notebooks/material-links.json` を使い、未確認の講義・担当・年を補わない。変更時は既存の個別確認と `scripts/check-notebook-material-links.py` を用いる。詳細な既往判断は保存原文を参照する。

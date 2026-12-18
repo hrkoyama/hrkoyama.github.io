@@ -18,6 +18,30 @@ def git(*args):
     return subprocess.check_output(['git', *args], text=True).strip()
 
 
+
+def generation_commands(scope, full_requested=False, event=''):
+    """Full metadata generation requires an explicit manual candidate request."""
+    if scope == 'full':
+        assert full_requested and event == 'workflow_dispatch', 'Full generation requires explicit manual opt-in'
+        return [['python3', 'scripts/check-atlas-identities.py'],
+                ['python3', 'scripts/prepare-indexes.py', '--full'],
+                ['python3', 'scripts/build-atlas-xcards.py']]
+    return scoped_commands('python3', scope)
+
+
+def full_generated_path(path):
+    # Scientific distributions and authored generator/catalog sources are inputs.
+    # Only derived public pages, indexes and the generated release registry leave
+    # the full pipeline. All changed paths, including staged outputs, are checked.
+    parts = Path(path).parts
+    if not parts or Path(path).is_absolute() or any(p.startswith('.') or p == '..' for p in parts):
+        return False
+    if path in {'llms.txt', 'sitemap.xml', 'index.html'}:
+        return True
+    return (path.startswith(('numerical-methods-atlas/', 'search/', 'hpci-policy/'))
+            and Path(path).suffix in {'.html','.json','.md','.js','.mjs','.txt','.xml','.gz'})
+
+
 def main():
     assert os.environ.get('GITHUB_ACTIONS') == 'true', 'Remote execution only'
     assert os.environ.get('GITHUB_REPOSITORY') == 'hrkoyama/hrkoyama.github.io'
@@ -42,11 +66,12 @@ def main():
     if abnormal:scope='full'
     print(json.dumps({'scope':scope,'changed_paths':len(paths),'pipeline_metadata_only':pipeline_safe,
                       'nonregular_changes':abnormal[:3]}),flush=True)
-    assert scope != 'full', ('Unrelated/scientific changes require the full-site generation workflow: '+
-                            ', '.join(p for p in paths if classify([p])=='full')[:1000])
+    full_requested = os.environ.get('ATLAS_FULL_GENERATION') == 'true'
+    assert not abnormal, 'Full generation does not authorize nonregular input changes'
+    if full_requested: scope='full'
     if not Path('search/genres/manifest.json').exists():scope='search'
     record.update(baseline=baseline,scope=scope)
-    commands = scoped_commands('python3',scope)
+    commands = generation_commands(scope, full_requested, os.environ.get('GITHUB_EVENT_NAME',''))
     try:
         with (output/'prepare.log').open('w') as log:
             for command in commands:
@@ -59,15 +84,20 @@ def main():
                    'numerical-methods-atlas/home-search.js', 'numerical-methods-atlas/home-overview.js',
                    'numerical-methods-atlas/app.js', 'numerical-methods-atlas/index.html',
                    'numerical-methods-atlas/runtime-asset-manifest.json']
-        changed = git('diff', '--name-only').splitlines()
-        assert all(p in allowed or p.startswith('search/genres/') for p in changed), changed
+        changed = git('diff', 'HEAD', '--name-only').splitlines()
+        if scope == 'full':
+            assert all(full_generated_path(p) for p in changed), changed
+            allowed = changed
+        else:
+            assert all(p in allowed or p.startswith('search/genres/') for p in changed), changed
         for path in allowed:
             if Path(path).exists(): subprocess.run(['git', 'add', '--', path], check=True)
         record.update(output_tree=git('write-tree'), changed_paths=git('diff', '--cached', '--name-only').splitlines())
         assert all(not p.startswith('code/') and not p.endswith('.zip') for p in record['changed_paths'])
         subprocess.run(['git', 'config', 'user.name', 'github-actions[bot]'], check=True)
         subprocess.run(['git', 'config', 'user.email', '41898282+github-actions[bot]@users.noreply.github.com'], check=True)
-        subprocess.run(['git', 'commit', '-m', 'Build isolated genre search indexes from reviewed sources [skip ci]'], check=True)
+        message = ('Build complete public metadata from reviewed frozen releases' if scope == 'full' else 'Build isolated genre search indexes from reviewed sources') + ' [skip ci]'
+        subprocess.run(['git', 'commit', '-m', message], check=True)
         record['generated_commit'] = git('rev-parse', 'HEAD')
         subprocess.run(['git', 'push', 'origin', 'HEAD:refs/heads/'+branch], check=True)
         record['passed'] = True

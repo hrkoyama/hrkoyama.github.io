@@ -93,13 +93,20 @@ def riemann_star(rL, vL, pL, rR, vR, pR, gamma=1.4, max_bracket=32, iterations=6
     if np.any(vR-vL >= 2*(cL+cR)/(gamma-1)):
         raise ContractFailure('Vacuum pair outside fixed contract', {})
 
-    def curve(p, r, pk, c):
-        shock = (p-pk)*np.sqrt((2/((gamma+1)*r))/(p+(gamma-1)*pk/(gamma+1)))
-        rare = 2*c/(gamma-1)*((p/pk)**((gamma-1)/(2*gamma))-1)
+    # Hoist pressure-independent coefficients without changing arithmetic order.
+    # All 64 bisections and the original bracket/residual gates are retained.
+    aL, aR = 2/((gamma+1)*rL), 2/((gamma+1)*rR)
+    bL, bR = (gamma-1)*pL/(gamma+1), (gamma-1)*pR/(gamma+1)
+    rareL, rareR = 2*cL/(gamma-1), 2*cR/(gamma-1)
+    exponent = (gamma-1)/(2*gamma)
+
+    def curve(p, pk, a, b, rare_scale):
+        shock = (p-pk)*np.sqrt(a/(p+b))
+        rare = rare_scale*((p/pk)**exponent-1)
         return np.where(p > pk, shock, rare)
 
     def f(p):
-        return curve(p,rL,pL,cL)+curve(p,rR,pR,cR)+vR-vL
+        return curve(p,pL,aL,bL,rareL)+curve(p,pR,aR,bR,rareR)+vR-vL
 
     lo, hi = np.zeros_like(pL), np.maximum(pL,pR).copy()
     for bracket in range(max_bracket):
@@ -114,7 +121,7 @@ def riemann_star(rL, vL, pL, rR, vR, pR, gamma=1.4, max_bracket=32, iterations=6
         mask = f(mid) < 0
         lo, hi = np.where(mask,mid,lo), np.where(mask,hi,mid)
     pressure = .5*(lo+hi)
-    velocity = .5*(vL+vR+curve(pressure,rR,pR,cR)-curve(pressure,rL,pL,cL))
+    velocity = .5*(vL+vR+curve(pressure,pR,aR,bR,rareR)-curve(pressure,pL,aL,bL,rareL))
     residual = float(np.max(np.abs(f(pressure)))) if len(pressure) else 0.
     if residual > 1e-9 or not np.isfinite(pressure).all():
         raise ContractFailure('Pair Riemann residual failed', {'max_wave_residual':residual})
@@ -165,12 +172,16 @@ def evolve(state, mass, h_initial, length, final_time, mode='gsph', gamma=1.4, c
     initial_invariants = np.array([np.sum(mass),np.sum(mass*state[1]),np.sum(mass*state[2])])
     history = []
     time, steps = 0.,0
+    accepted_rhs = None
     while time < final_time:
         step_start_state=state.copy();step_h_seed=h_seed.copy()
         stage,stage_time,stage_state,stage_h='step-start',time,step_start_state,step_h_seed
         try:
             if deadline is not None and walltime.monotonic()>deadline:raise ContractFailure('Shared numerical wall budget exceeded',{'limit_seconds':90})
-            k1,d1 = particle_rhs(state,mass,h_seed,length,gamma,mode)
+            # The preceding final check used exactly this accepted state and
+            # h seed. Reuse its RHS; midpoint/final evaluations still run.
+            k1,d1 = (particle_rhs(state,mass,h_seed,length,gamma,mode)
+                     if accepted_rhs is None else accepted_rhs)
             sound = np.sqrt(gamma*d1['pressure']/d1['rho'])
             dt = min(final_time-time,cfl*float(np.min(d1['h']/(sound+2*np.max(np.abs(state[1]))))))
             middle = state+.5*dt*k1
@@ -179,9 +190,10 @@ def evolve(state, mass, h_initial, length, final_time, mode='gsph', gamma=1.4, c
             k2,d2 = particle_rhs(stage_state,mass,stage_h,length,gamma,mode)
             candidate=step_start_state+dt*k2;candidate[0]%=length
             stage,stage_time,stage_state,stage_h='final',time+dt,candidate,d2['h'] if mode=='gsph' else h_initial
-            _,final=particle_rhs(stage_state,mass,stage_h,length,gamma,mode)
+            final_k,final=particle_rhs(stage_state,mass,stage_h,length,gamma,mode)
             state=candidate
             if mode=='gsph':h_seed=d2['h']
+            accepted_rhs = final_k,final
         except Exception as error:
             failure=own_failure(error,stage,stage_time,steps,{'step_start_state':step_start_state,'step_start_h_seed':step_h_seed},{'failed_state':stage_state,'failed_stage_h_seed':stage_h,'mass':mass})
             failure.diagnostics['mode']=mode

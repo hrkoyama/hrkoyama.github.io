@@ -1,0 +1,33 @@
+{
+  "result_sha256": "cab002c93e01d997562f3c145e1aaddd6a2a8ce59a087d44e8bddc4679081bbf",
+  "data_sources": {
+    "piston-80-8.npz": "96aaf60989b4f16e95d8edfdd17cd43b1b9b25e36e9332e70bb9697ff1b06d61",
+    "sphere-128-64-1.570796.npz": "4350715debcd2c75d0c50b73f713b2c3d29554985bf8c2078cd47260863f6957",
+    "zonal-64.npz": "b15a91ce8bc5f6a3c969fbfc8c2aee5ec7f0263fbbfbba2e476f29608938d5b2",
+    "sod-gsph-32.npz": "014c3494eaf7d2dd797b024e9b4aea7b5c716ca0fabb857c54acea321199136c",
+    "smooth-gsph-wave-jitter-128.npz": "3b7eef0512c02f2ab09770f88c472bca8eba2e71833f286759f23f0a453a24fa"
+  },
+  "plots": {
+    "saltzman-ale-piston": {
+      "saltzman-ale-piston.png": "0556a8dc0d7e640f72a09084e59006581c97b2b25cf8e34eb722d8c54967c67b",
+      "saltzman-ale-piston-preview.png": "31b026c3d8cd8685d60b62f9ca1cc08abec4bfff446e9ab6af25766373d73ad7"
+    },
+    "williamson-sphere-transport": {
+      "williamson-sphere-transport.png": "4cae679d964da945d9df03a57c269b8318ada9df361d0c9a502ce53486e202c8",
+      "williamson-sphere-transport-preview.png": "41f8a2d1c38ccf6c68019ce02ebcbb4c729a37f17e439bca86e41af725161529"
+    },
+    "sphere-zonal-balance": {
+      "sphere-zonal-balance.png": "ba2f7b0ecc5739b3461700026043806349712d6a354962b3933158a2988c9525",
+      "sphere-zonal-balance-preview.png": "60d2131767b6459ee71c52ba085e5abf38c074139cda0387d30c7b136f9d2d1b"
+    },
+    "gsph-sod": {
+      "gsph-sod.png": "a241f52ad25a0448e579a4a93409cb3b985b51bd66786e7f3803dd6b31ae0074",
+      "gsph-sod-preview.png": "43c9f314aa07342a311ebb12be4ece12e13ef4955c60ffb85c0fc474e2617baa"
+    },
+    "sph-pressure-acoustics": {
+      "sph-pressure-acoustics.png": "9e9fc0015e4620abdb5f61ab0cd0ba30dd0883e78742b3b95dcacb77f5a7b37a",
+      "sph-pressure-acoustics-preview.png": "df8086e5f42a96a14666ddf495dfe993ae1d8bb18fb95c9746694eccba363449"
+    }
+  },
+  "scope": "Plots and CSV are derived only from saved arrays. No numerical solver executes here."
+}

@@ -1001,7 +1001,7 @@
     },
     {
       "id": "continuum-particle-controls",
-      "edition": "2026-11-25",
+      "edition": "2026-12-18",
       "title": {
         "ja": "ALEピストン・球面輸送・SPH/GSPHの限定検証",
         "en": "Scoped ALE piston, sphere transport and SPH/GSPH controls"

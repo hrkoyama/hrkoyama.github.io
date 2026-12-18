@@ -183,3 +183,25 @@ def test_Gaussian_density_contraction_matches_scalar_fsum_roundoff_bound(width_s
     gamma=2*len(mass)*np.finfo(float).eps/(1-2*len(mass)*np.finfo(float).eps)
     assert np.isfinite(matrix).all() and np.isfinite(actual).all() and np.isfinite(oracle).all()
     assert np.all(np.abs(actual-oracle)<=gamma*absolute_product_sum)
+
+
+def test_runtime_optimization_matches_frozen_multistep_particle_dynamics():
+    """Retained implementation is an equivalence control, not a new oracle."""
+    import importlib.util
+    from pathlib import Path
+    import gsph
+    spec=importlib.util.spec_from_file_location('frozen_gsph',Path(__file__).parent/'history/linux-2026-12-18/gsph.py')
+    frozen=importlib.util.module_from_spec(spec);spec.loader.exec_module(frozen)
+    for mode in ['gsph','sph']:
+        for acoustic in [False,True]:
+            for jitter in [False,True]:
+                state,mass,h,_=gsph.smooth_initial(24,acoustic,jitter)
+                original=frozen.evolve(state,mass,h,1.,.02,mode=mode)
+                revised=gsph.evolve(state,mass,h,1.,.02,mode=mode)
+                assert original['steps']>1 and original.keys()==revised.keys()
+                for key,old in original.items():
+                    new=revised[key]
+                    if isinstance(old,np.ndarray):
+                        assert old.dtype==new.dtype and old.shape==new.shape
+                        assert old.tobytes()==new.tobytes(),(mode,acoustic,jitter,key)
+                    else:assert old==new,(mode,acoustic,jitter,key)
