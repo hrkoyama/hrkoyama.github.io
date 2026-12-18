@@ -110,6 +110,15 @@ const policy={
   "thermostatted-quartic"
  ]
 };
+// Retain the original five-case packet pins and verify its manifest before
+// selecting the independently qualified runtime-only successor for current UI.
+const oldContinuum=policy.groups['continuum-particle-controls'];
+const oldContinuumBase='code/validated-examples/'+oldContinuum.edition+'/continuum-particle-controls/';
+assert.equal(digest(readFileSync(new URL(oldContinuumBase+'source-manifest.json',root))),oldContinuum.manifest);
+assert.equal(digest(readFileSync(new URL(oldContinuumBase+'verification.json',root))),oldContinuum.verification);
+policy.groups['continuum-particle-controls']={...oldContinuum,edition:'2026-12-18',
+ manifest:'34fe86bffd6e438f32c8a8b6dcda360285c221b6afb685db0ffd206b46c0379f',
+ verification:'edc6ecd8961703ac431cc158468da11cc034bc6f7dc61b56dd8f2f03f67b2638'};
 const origin='https://hrkoyama.github.io',pngSignature=Buffer.from('89504e470d0a1a0a','hex');
 const registry=read('numerical-methods-atlas/validation/releases.json');
 const expansion=read('catalog/atlas-depth-expansion.json');

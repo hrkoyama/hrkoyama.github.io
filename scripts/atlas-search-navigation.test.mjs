@@ -14,7 +14,18 @@ const read=path=>readFileSync(new URL(path,root),'utf8'),json=path=>JSON.parse(r
 const sha=path=>createHash('sha256').update(readFileSync(new URL(path,root))).digest('hex');
 const sorted=values=>[...values].sort(),ids=rows=>rows.map(row=>row.id),byId=rows=>new Map(rows.map(row=>[row.id,row]));
 const groups=['methods','equations','figures','references','code'];
-const home=json('numerical-methods-atlas/home-search-index.json'),site=json('search/index.json');
+// Follow the exact active site-view assets used by the public genre runtime.
+// Legacy monolithic indexes remain historical compatibility fixtures.
+const verified=asset=>{
+ const bytes=readFileSync(new URL(asset.url.slice(1),root));
+ assert.equal(bytes.length,asset.bytes);assert.equal(createHash('sha256').update(bytes).digest('hex'),asset.sha256);
+ return JSON.parse(bytes);
+};
+const genre=json('search/genres/manifest.json').genres.find(row=>row.id==='atlas');
+const activeSite=verified(genre.manifest).views.site;
+const site={documents:Object.values(activeSite.documents).flatMap(asset=>verified(asset).documents)};
+assert.equal(site.documents.length,activeSite.records);
+const home=json('numerical-methods-atlas/home-search-index.json');
 const publicMethods=json('numerical-methods-atlas/methods/index.json').methods;
 const common=json('catalog/atlas-execution-examples.json').examples,discovery=json('catalog/atlas-execution-discovery.json').examples;
 const expansion=json('catalog/atlas-depth-expansion.json'),problems=json('numerical-methods-atlas/problems/index.json').problems;

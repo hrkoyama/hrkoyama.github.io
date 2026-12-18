@@ -15,7 +15,13 @@ export const browserFaultExtension={
 // Project only the exact new transport/UI revision back to its whole retained
 // predecessor. Earlier revisions and unknown edits still face the existing
 // strict preservation chain; numerical sources and expectations are untouched.
+export const linuxRepairSearchExtension=JSON.parse(readFileSync(new URL('./linux-repair-search-preservation-2026-12-18.json',import.meta.url)));
 export function projectGenreSearchSource(path,current){
+ const repair=linuxRepairSearchExtension.files[path];
+ if(repair){
+  if(sha(repair.before)!==repair.before_sha256)throw Error('Invalid Linux-repair preservation source');
+  if(sha(current)===repair.reviewed_after_sha256)current=repair.before;
+ }
  const fault=browserFaultExtension.files[path];
  if(fault){
   if(sha(fault.before)!==fault.before_sha256)throw Error('Invalid browser-fault preservation source');
