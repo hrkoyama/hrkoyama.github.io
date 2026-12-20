@@ -3,7 +3,7 @@
 NaN の全1376資源と概要1件を、公式Registryが受け付ける **YAML前付け付きMarkdown** で配布します。JSONはYAMLの部分集合なので、前付けには曖昧さのないJSON表記を使います。同名JSONと構造化情報は完全に一致します。1376 resource cards plus one overview are distributed as native Markdown xCards. JSON front matter is valid YAML and matches the companion JSON exactly.
 
 - [全件カタログ / Browse all resources](https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/)
-- [Native xCard ZIP / 全1377文書](https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/nan-modcon-xcards.zip)
+- [Native xCard tar.gz / 全1377文書](https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/nan-modcon-xcards.tar.gz)
 - [Manifest, MIME, paths and SHA-256](https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/native-manifest.json)
 - [Pinned contract / 固定した仕様](../numerical-methods-atlas/xcard/schema/modcon-contract.json)
 
@@ -21,16 +21,16 @@ The route is `/api/current/registry/data_card` and the content type is `text/vnd
 
 Start the pinned discovery-local stack following its README. The complete Docker stack requires more disk/RAM than the small compatibility test; this website does not host that stack. Default UI: `http://localhost:15173`, Engine: `http://localhost:18000`, Registry: `http://localhost:18100`.
 
-Download the ZIP and [import helper](../scripts/import-modcon-xcards.py). Python 3.12 standard library is sufficient. Default execution only verifies all member hashes, paths, identities and transport metadata and performs zero writes:
+Download the tar.gz and [import helper](../scripts/import-modcon-xcards.py). Python 3.12 standard library is sufficient. Default execution only verifies all member hashes, paths, identities and transport metadata and performs zero writes:
 
 ```sh
-python3 import-modcon-xcards.py nan-modcon-xcards.zip
+python3 import-modcon-xcards.py nan-modcon-xcards.tar.gz
 ```
 
 To import into your own running **local** Registry, explicitly use `--apply`. The helper is restricted to loopback HTTP origins. It preserves stable card IDs, writes a JSONL receipt of Registry UUIDs and verifies the original bytes with GET. Use a new receipt filename for each run; interrupted runs can be retried with the same content keys.
 
 ```sh
-python3 import-modcon-xcards.py nan-modcon-xcards.zip \
+python3 import-modcon-xcards.py nan-modcon-xcards.tar.gz \
   --registry-url http://localhost:18100 --apply --receipt nan-registry-identities.jsonl
 curl -X POST http://localhost:18000/api/v1/admin/resync
 ```
@@ -39,7 +39,7 @@ Resync once after the batch, then search for `NMA-P-000001`, `Periodic sine-wave
 
 ## Validation / 検証範囲
 
-CI verifies every resource and overview against the pinned official xCard schema and full LinkML-derived Data Card schema. It checks JSON/Markdown parity, ZIP member hashes, preserved source records/identities, and relationship closure. It then fetches only digest-verified source layers (under 2 MB compressed) of the pinned official OCI images and runs their unchanged code:
+CI verifies every resource and overview against the pinned official xCard schema and full LinkML-derived Data Card schema. It checks JSON/Markdown parity, tar.gz member hashes, preserved source records/identities, and relationship closure. It then fetches only digest-verified source layers (under 2 MB compressed) of the pinned official OCI images and runs their unchanged code:
 
 1. Official Registry FastAPI controller/validator: POST each of 1377 documents, GET the original bytes, retry idempotently, and reject missing attribution, wrong card type and missing front matter. Storage is the official **in-memory test repository**; no external Registry, S3 or network service receives cards.
 2. Official Discovery Engine parser/schema: preserve stable IDs, type, attribution, sensitivity, I/O, indexable text and typed relationship targets.
@@ -48,6 +48,6 @@ Reports are retained in the `modcon-xcard-validation` CI artifact for the exact 
 
 ## Maintain / 保守
 
-Generate once per source batch with `python3 -B scripts/build-atlas-xcards.py`. Routine `--check` verifies source/output receipts without rebuilding the whole website. Generator changes also require `--regenerate-check`. The existing Atlas-only CI lane and exact-commit result reuse are preserved. The sole xCard metadata ZIP is explicitly classified; unknown/scientific archives still require full scientific selection.
+Generate once per source batch with `python3 -B scripts/build-atlas-xcards.py`. Routine `--check` verifies source/output receipts without rebuilding the whole website. Generator changes also require `--regenerate-check`. The existing Atlas-only CI lane and exact-commit result reuse are preserved. The xCard metadata archive uses tar.gz so the complete reviewed scientific ZIP inventory is unchanged. Unknown/scientific archives still require full scientific selection.
 
 The vendored spine schema is distributed with its upstream [Apache-2.0 LICENSE](licenses/genesis-xcard-LICENSE.txt) and [NOTICE](licenses/genesis-xcard-NOTICE.txt). Each scientific source retains its own rights; this does not relicense the Atlas contents as a whole.

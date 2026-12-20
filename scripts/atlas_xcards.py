@@ -8,7 +8,9 @@ import json
 import re
 import subprocess
 import io
-import zipfile
+import tarfile
+import gzip
+import calendar
 from atlas_xcard_contract import markdown_document, parse_document, keywords as card_keywords
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -194,16 +196,18 @@ def generate(root=ROOT):
                         'registry_type':contract['registry_type'],'content_type':contract['media_type']})
     outputs['native-manifest.json']=raw({'schema_version':1,'contract':contract,'count':len(native_rows),'resource_cards':len(index),'overview_cards':1,'cards':native_rows})
     bundle=io.BytesIO()
-    with zipfile.ZipFile(bundle,'w',compression=zipfile.ZIP_DEFLATED,compresslevel=9)as archive:
-        for name in ['native-manifest.json',*[row['path']for row in native_rows]]:
-            info=zipfile.ZipInfo(name,tuple(int(x)for x in DATE.split('-'))+(0,0,0));info.compress_type=zipfile.ZIP_DEFLATED;info.external_attr=0o100644<<16
-            archive.writestr(info,outputs[name],compresslevel=9)
-    outputs['nan-modcon-xcards.zip']=bundle.getvalue()
+    with gzip.GzipFile(fileobj=bundle,mode='wb',compresslevel=9,mtime=0)as compressed:
+        with tarfile.open(fileobj=compressed,mode='w',format=tarfile.USTAR_FORMAT)as archive:
+            for name in ['native-manifest.json',*[row['path']for row in native_rows]]:
+                info=tarfile.TarInfo(name);info.size=len(outputs[name]);info.mode=0o644
+                info.mtime=calendar.timegm(tuple(int(x)for x in DATE.split('-'))+(0,0,0))
+                archive.addfile(info,io.BytesIO(outputs[name]))
+    outputs['nan-modcon-xcards.tar.gz']=bundle.getvalue()
 
     receipt={'schema_version':1,'inputs':inputs,'generator_sha256':sha((root/'scripts/atlas_xcards.py').read_bytes()),
              'outputs':{k:sha(v) for k,v in outputs.items()},'summary':report,
              'contract_generator_sha256':sha((root/'scripts/atlas_xcard_contract.py').read_bytes()),
-             'primary_outputs':{k:sha(v)for k,v in primary.items()},'native_cards':len(native_rows),'native_relationships':sum(len(c['relationships'])for c in cards.values()),'native_bundle_sha256':sha(outputs['nan-modcon-xcards.zip'])}
+             'primary_outputs':{k:sha(v)for k,v in primary.items()},'native_cards':len(native_rows),'native_relationships':sum(len(c['relationships'])for c in cards.values()),'native_bundle_sha256':sha(outputs['nan-modcon-xcards.tar.gz'])}
     outputs['receipt.json']=raw(receipt)
     return outputs
 

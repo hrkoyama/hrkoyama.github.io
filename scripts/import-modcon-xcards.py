@@ -1,10 +1,10 @@
 #!/usr/bin/env python3
 """Verify the native bundle; --apply imports it to an explicitly local Registry.
 
-Default is read-only. The scientific payloads are links, not part of this ZIP.
+Default is read-only. The scientific payloads are links, not part of this archive.
 The output receipt distinguishes stable card IDs from Registry-assigned UUIDs.
 """
-import argparse, hashlib, json, re, zipfile
+import argparse, hashlib, json, re, tarfile
 from pathlib import Path, PurePosixPath
 from urllib.parse import urlsplit, urljoin
 from urllib.request import Request, urlopen
@@ -16,17 +16,18 @@ def local_url(value):
     return value.rstrip('/')
 
 def documents(bundle):
-    with zipfile.ZipFile(bundle)as archive:
-        names=archive.namelist()
+    with tarfile.open(bundle,'r:gz')as archive:
+        names=archive.getnames()
         if len(names)!=len(set(names))or len(names)>2000:raise ValueError('Invalid bundle members')
-        if sum(row.file_size for row in archive.infolist())>128*1024*1024:raise ValueError('Bundle exceeds metadata budget')
-        manifest=json.loads(archive.read('native-manifest.json'));rows=manifest['cards']
+        if sum(row.size for row in archive.getmembers())>128*1024*1024:raise ValueError('Bundle exceeds metadata budget')
+        if any(not row.isfile()for row in archive.getmembers()):raise ValueError('Non-regular archive member')
+        manifest=json.loads(archive.extractfile('native-manifest.json').read());rows=manifest['cards']
         if manifest['count']!=len(rows)or set(names)!={'native-manifest.json',*[row['path']for row in rows]}:raise ValueError('Bundle inventory differs')
         result=[];ids=set()
         for row in rows:
             path=PurePosixPath(row['path'])
             if path.is_absolute()or '..'in path.parts or path.suffix!='.md':raise ValueError('Unsafe card path')
-            raw=archive.read(row['path'])
+            raw=archive.extractfile(row['path']).read()
             if len(raw)!=row['bytes']or hashlib.sha256(raw).hexdigest()!=row['sha256']:raise ValueError('Card digest differs')
             match=re.fullmatch(rb'---\n(.*?)\n---\n\n(.*)',raw,re.S)
             if not match:raise ValueError('Missing native front matter')

@@ -39,8 +39,7 @@ def full_generated_path(path):
     parts = Path(path).parts
     if not parts or Path(path).is_absolute() or any(p.startswith('.') or p == '..' for p in parts):
         return False
-    if path in {'numerical-methods-atlas/xcard/catalog/nan-modcon-xcards.zip',
-                'numerical-methods-atlas/xcard/cards/genesis_datacard_nan_atlas_agent_resource_catalog.yaml', 'llms.txt', 'sitemap.xml', 'index.html', 'guide/index.json',
+    if path in {'numerical-methods-atlas/xcard/cards/genesis_datacard_nan_atlas_agent_resource_catalog.yaml', 'llms.txt', 'sitemap.xml', 'index.html', 'guide/index.json',
                 'guide/packs/all.md', 'guide/packs/numerical.md', 'guide/packs/thermal.md'}:
         return True
     return (path.startswith(('numerical-methods-atlas/', 'search/', 'hpci-policy/'))
@@ -121,7 +120,7 @@ def main():
                                      'raw_sha256':patch_hash.hexdigest(),
                                      'gzip_bytes':patch_path.stat().st_size,
                                      'gzip_sha256':hashlib.sha256(patch_path.read_bytes()).hexdigest()}
-        assert all(not p.startswith('code/') and (not p.endswith('.zip') or p == 'numerical-methods-atlas/xcard/catalog/nan-modcon-xcards.zip') for p in record['changed_paths'])
+        assert all(not p.startswith('code/') and not p.endswith('.zip') for p in record['changed_paths'])
         subprocess.run(['git', 'config', 'user.name', 'github-actions[bot]'], check=True)
         subprocess.run(['git', 'config', 'user.email', '41898282+github-actions[bot]@users.noreply.github.com'], check=True)
         message = ('Build complete public metadata from reviewed frozen releases' if scope == 'full' else 'Build isolated genre search indexes from reviewed sources') + ' [skip ci]'

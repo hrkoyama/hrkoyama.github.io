@@ -5,7 +5,7 @@ import copy
 import hashlib
 import json
 from pathlib import Path
-import zipfile
+import tarfile
 import jsonschema
 from referencing import Registry, Resource
 from atlas_xcard_contract import parse_document, MEDIA_TYPE
@@ -36,11 +36,11 @@ def validate(root):
     native.validate(overview);extension.validate(overview['extension'])
     assert parse_document((folder/'cards/genesis_datacard_nan_atlas_agent_resource_catalog.md').read_bytes())[0]==overview
     manifest=json.loads((folder/'catalog/native-manifest.json').read_bytes());assert manifest['count']==len(ids)+1==len(manifest['cards'])
-    with zipfile.ZipFile(folder/'catalog/nan-modcon-xcards.zip')as bundle:
-        assert len(bundle.namelist())==len(manifest['cards'])+1 and len(set(bundle.namelist()))==len(bundle.namelist())
-        assert json.loads(bundle.read('native-manifest.json'))==manifest
+    with tarfile.open(folder/'catalog/nan-modcon-xcards.tar.gz')as bundle:
+        assert len(bundle.getnames())==len(manifest['cards'])+1 and len(set(bundle.getnames()))==len(bundle.getnames())
+        assert json.loads(bundle.extractfile('native-manifest.json').read())==manifest
         for row in manifest['cards']:
-            content=bundle.read(row['path']);assert len(content)==row['bytes']and hashlib.sha256(content).hexdigest()==row['sha256'];assert parse_document(content)[0]['id']==row['id']
+            content=bundle.extractfile(row['path']).read();assert len(content)==row['bytes']and hashlib.sha256(content).hexdigest()==row['sha256'];assert parse_document(content)[0]['id']==row['id']
     bad=copy.deepcopy(card);bad.pop('developed_by')
     assert list(native.iter_errors(bad))
     bad=copy.deepcopy(card);bad['relationships'][0:]=[{'type':'invented','target':next(iter(ids))}]

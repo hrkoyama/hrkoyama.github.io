@@ -58,7 +58,7 @@ test('catalog content follows the language and switching preserves the selected 
  await expect(page.locator('#kind option[value="method"]')).toHaveText((language==='en'?'Method':'手法')+' ('+index.counts.method+')');
  await expect(page.locator('#detail h3').first()).toHaveText(language==='en'?'Sources and public pages':'原資料・公開ページ');
  await expect(page.locator('#detail .related a').first()).toHaveText(index.cards.find(row=>row.id==='NMA-C-000001').name[language]);
- await expect(page.locator('#detail a[download$=".md"]')).toHaveAttribute('href',/cards\/NMA-P-000001[.]md$/);
+ await expect(page.locator('#detail a[download$=".md"]')).toHaveAttribute('href',index.cards.find(row=>row.id==='NMA-P-000001').markdown_url);
  await expect(page.locator('#detail button')).toHaveText(language==='en'?'Copy JSON':'JSONをコピー');
  const download=await page.locator('#detail a[download$=".json"]').getAttribute('href');
  await page.getByRole('link',{name:other==='en'?'English':'日本語',exact:true}).click();

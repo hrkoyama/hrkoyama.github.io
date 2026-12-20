@@ -86,7 +86,7 @@ ATLAS_COORDINATION = frozenset((
 ATLAS_OUTPUTS = frozenset((
     'docs/licenses/genesis-xcard-LICENSE.txt','docs/licenses/genesis-xcard-NOTICE.txt',
     'numerical-methods-atlas/xcard/demo.js','numerical-methods-atlas/xcard/catalog/native-manifest.json',
-    'numerical-methods-atlas/xcard/catalog/nan-modcon-xcards.zip','numerical-methods-atlas/xcard/catalog/overview/genesis_datacard_nan_atlas_agent_resource_catalog.md',
+    'numerical-methods-atlas/xcard/catalog/nan-modcon-xcards.tar.gz','numerical-methods-atlas/xcard/catalog/overview/genesis_datacard_nan_atlas_agent_resource_catalog.md',
     'numerical-methods-atlas/agent/index.html','numerical-methods-atlas/home-search-index.json',
     'search/atlas-query-index.json','search/atlas-detail-references.json','search/atlas-detail-index.json','search/atlas-detail-index.json.gz',
     'sitemap.xml','numerical-methods-atlas/sitemap.xml','llms.txt',
