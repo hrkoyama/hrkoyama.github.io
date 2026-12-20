@@ -73,7 +73,7 @@ def atlas_workflow_coordination_only(before, after):
 
 
 ATLAS_TOOLS = frozenset('scripts/'+name for name in (
-    'atlas_xcards.py','build-atlas-xcards.py','validate-atlas-xcard-schema.py',
+    'remote-search-build.py','atlas_xcard_contract.py','fetch-modcon-sources.py','verify-modcon-xcards.py','import-modcon-xcards.py','atlas_xcards.py','build-atlas-xcards.py','validate-atlas-xcard-schema.py',
     'test_atlas_xcards.py','test_site_ci_reuse.py','site_ci_reuse.py',
     'general-query-assertions.mjs','method-query-assertions.mjs','partitioned-search.test.mjs',
     'fixtures/legacy-query-source.mjs','fixtures/legacy-atlas-query-2026-12-18.json.gz',
@@ -84,6 +84,9 @@ ATLAS_COORDINATION = frozenset((
     'scripts/test_site_validation_scope.py','scripts/run-site-logic.mjs',
     'scripts/atlas_science_scope.py','scripts/test_atlas_science_scope.py'))
 ATLAS_OUTPUTS = frozenset((
+    'docs/licenses/genesis-xcard-LICENSE.txt','docs/licenses/genesis-xcard-NOTICE.txt',
+    'numerical-methods-atlas/xcard/demo.js','numerical-methods-atlas/xcard/catalog/native-manifest.json',
+    'numerical-methods-atlas/xcard/catalog/nan-modcon-xcards.zip','numerical-methods-atlas/xcard/catalog/overview/genesis_datacard_nan_atlas_agent_resource_catalog.md',
     'numerical-methods-atlas/agent/index.html','numerical-methods-atlas/home-search-index.json',
     'search/atlas-query-index.json','search/atlas-detail-references.json','search/atlas-detail-index.json','search/atlas-detail-index.json.gz',
     'sitemap.xml','numerical-methods-atlas/sitemap.xml','llms.txt',

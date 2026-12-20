@@ -7,11 +7,14 @@ import hashlib
 import json
 import re
 import subprocess
+import io
+import zipfile
+from atlas_xcard_contract import markdown_document, parse_document, keywords as card_keywords
 
 ROOT = Path(__file__).resolve().parents[1]
 BASE = 'https://hrkoyama.github.io/'
 OUT = 'numerical-methods-atlas/xcard/catalog/'
-DATE = '2026-12-18'
+DATE = '2026-12-21'
 
 def raw(value):
     return (json.dumps(value, ensure_ascii=False, sort_keys=True, separators=(',', ':'))+'\n').encode()
@@ -32,10 +35,24 @@ def tree_files(root):
         if path in result and target.is_file():result[path]=hashlib.sha1(b'blob '+str(target.stat().st_size).encode()+b'\0'+target.read_bytes()).hexdigest()
     return result
 
+def primary_outputs(root=ROOT):
+    card=json.loads((Path(root)/'numerical-methods-atlas/xcard/schema/card-template.json').read_bytes())
+    card['last_updated']=DATE
+    card['persistent_id']=card['extension']['discoverability']['identification']['primary_id']['value']
+    card['relationships']=[{'type':'references','target':'nma-collection-published-files','target_label':'Published NaN files and attachments'}]
+    dc=card['extension']['discoverability']['datacard'];dc['updated_date']=DATE;dc['datacard_version']='1.1.0'
+    dc['change_log'].append({'change_date':DATE,'datacard_version':'1.1.0','summary':'Registry-native NaN overview; linked to the complete native resource-card collection.'})
+    stem='cards/genesis_datacard_nan_atlas_agent_resource_catalog'
+    return {stem+'.json':raw(card),stem+'.yaml':raw(card),stem+'.md':markdown_document(card)}
+
+
 def generate(root=ROOT):
     root=Path(root); inputs={}; cards={}; coverage=[]; trees=tree_files(root)
     def load(path):
         data=(root/path).read_bytes();inputs[path]=sha(data);return json.loads(data)
+    contract=load('numerical-methods-atlas/xcard/schema/modcon-contract.json')
+    load('numerical-methods-atlas/xcard/schema/genesis-xcard.schema.json')
+    load('numerical-methods-atlas/xcard/schema/card-template.json')
     identities=load('catalog/atlas-identities.json')['entities']
     identity={(x['kind'],alias):x for x in identities for alias in x['legacy_ids']}
     def ident(kind,key):
@@ -50,9 +67,11 @@ def generate(root=ROOT):
         source={'path':path,'url':BASE+path,'pointer':pointer,'sha256':inputs[path], 'record_sha256':sha(raw(record))}
         card={'xCard':{'card_type':'data','version':'0.1'},'id':cid,'name':names.get('en',next(iter(names.values()))),
               'description':'Metadata record describing an atlas '+kind+' resource. '+description.get('en',next(iter(description.values()))),
-              'science':['applied-mathematics','computational-science'],'keywords':[kind,key], 'sensitivity':'general',
-              'version':'1.0.0','last_updated':DATE,
-              'io_contract':{'input_modes':[],'output_modes':['application/json'],'modalities':['text'],'task_tags':['resource-discovery'],'dataset_role':'final'},
+              'science':['applied-mathematics','computational-science'],'keywords':card_keywords(kind,key,names,record), 'sensitivity':'general',
+              'developed_by':['Hiroshi Koyama (NaN metadata)'],
+              'persistent_id':BASE+OUT+'?lang=en#'+cid,
+              'version':'1.1.0','last_updated':DATE,
+              'io_contract':{'input_modes':[],'output_modes':['application/json','text/markdown'],'modalities':['text'],'task_tags':['resource-discovery'],'dataset_role':'final'},
               'relationships':[],
               'extension':{'supports_discoverability':'Yes','supports_accessibility':'Yes','supports_interoperability':'No',
                            'supports_reusability':'No','supports_governed_use':'No','supports_ai_usability':'No',
@@ -60,7 +79,7 @@ def generate(root=ROOT):
                            'dataset_description':{'dataset_summary':'Metadata record for '+kind+' '+key+'. Original scientific scope and rights are retained.','keywords':[kind,key]},'product_type':'Collection',
                            'sensitivity':{'overall_sensitivity':'Public','source_marking_string':'not_applicable','source_marking_scheme':'None','classified_status':'No','cui_status':'No','ucni_status':'No'}},
                            'accessibility':{'access_policy':{'access_level':'Open'},'access':{'current_location':BASE+path}}},
-              'atlas':{'schema_version':'1.0.0','resource_kind':kind,'legacy_id':key,'name':names,'description':description,
+              'atlas':{'schema_version':'2.0.0','resource_kind':kind,'legacy_id':key,'name':names,'description':description,
                        'status':status or record.get('status') or record.get('availability') or 'documented',
                        'urls':urls or {},'sources':[source], 'records':[record],
                        'verification_scope':'Metadata conversion only. Saved results are inherited evidence; no new scientific execution or full-text review.',
@@ -123,6 +142,9 @@ def generate(root=ROOT):
             key=x if isinstance(x,str) else x['id']
             if ident('case',key) in cards:related.add(ident('case',key))
         a['related_cards']=sorted(related-{card['id']})
+        card['relationships']=[{'type':'references','target':target,'target_label':cards[target]['name']} for target in a['related_cards']]
+        card['atlas']['modcon']={'registry_type':contract['registry_type'],'content_type':contract['media_type'],'schema_sha256':contract['spine_schema_sha256'],'upstream_commit':contract['upstream_commit']}
+        card['extension']['discoverability']['dataset_description']['keywords']=card['keywords']
     bindings=defaultdict(set)
     for card in cards.values():
         for source in card['atlas']['sources']:bindings[source['path']].add(card['id'])
@@ -145,13 +167,15 @@ def generate(root=ROOT):
             d[key]=copy.deepcopy(template[key])
         d['datacard']['filename']='genesis_datacard_'+re.sub('[^a-z0-9]+','_',cid.lower()).strip('_')+'.md'
         d['datacard']['id']['value']=cid+'-metadata'
-        d['datacard']['datacard_version']='1.0.0'
-        d['datacard']['change_log']=[{'change_date':DATE,'datacard_version':'1.0.0','summary':'Deterministic metadata conversion from the public Atlas. No new scientific run or Registry registration.'}]
+        d['datacard']['datacard_version']='1.1.0'
+        d['datacard']['updated_date']=DATE
+        d['datacard']['change_log']=[{'change_date':DATE,'datacard_version':'1.1.0','summary':'Registry-native Markdown and standard relationship conversion from the public Atlas. No new scientific run or external Registry registration.'}]
         a['metadata_author_scope']='Authors/contact describe the atlas metadata, not authorship of third-party publications or software.'
         body=raw(card);path='cards/'+cid+'.json';outputs[path]=body
-        outputs['cards/'+d['datacard']['filename']]=('# '+card['name']+'\n\n'+card['description']+'\n\nSource: '+a['sources'][0]['url']+'\n\nID: '+cid+'\n\nStatus: '+a['status']+'\n\nJSON: '+cid+'.json\n\n'+a['verification_scope']+'\n\n'+a['rights_scope']+'\n').encode()
+        mdpath='cards/'+d['datacard']['filename'];md=markdown_document(card);outputs[mdpath]=md
         index.append({'id':cid,'kind':a['resource_kind'],'name':a['name'],'status':a['status'],'legacy_id':a['legacy_id'],
-                      'summary':{k:v[:300] for k,v in a['description'].items()},'url':path,'sha256':sha(body),'bytes':len(body)})
+                      'summary':{k:v[:300] for k,v in a['description'].items()},'url':path,'sha256':sha(body),'bytes':len(body),
+                      'markdown_url':mdpath,'markdown_sha256':sha(md),'markdown_bytes':len(md),'registry_type':contract['registry_type'],'media_type':contract['media_type']})
     counts=dict(sorted(Counter(row['kind'] for row in index).items()))
     report={'schema_version':'1.0.0','source_records':len(coverage),'mapped_records':len(coverage),'unmapped_records':0,
             'identity_entities':len(identities),'identity_entities_mapped':sum(x['id'] in cards for x in identities),
@@ -162,8 +186,24 @@ def generate(root=ROOT):
     outputs['index.json']=raw({'schema_version':'1.0.0','count':len(index),'counts':counts,'cards':index})
     outputs['coverage.json']=raw({'summary':report,'records':coverage})
     outputs['files.json']=raw({'files':files})
+    primary=primary_outputs(root);overview=primary['cards/genesis_datacard_nan_atlas_agent_resource_catalog.md']
+    native_rows=[{'id':row['id'],'path':row['markdown_url'],'sha256':row['markdown_sha256'],'bytes':row['markdown_bytes'],
+                  'registry_type':row['registry_type'],'content_type':row['media_type']}for row in index]
+    overview_path='overview/genesis_datacard_nan_atlas_agent_resource_catalog.md';outputs[overview_path]=overview
+    native_rows.append({'id':'nan-atlas-agent-resource-catalog','path':overview_path,'sha256':sha(overview),'bytes':len(overview),
+                        'registry_type':contract['registry_type'],'content_type':contract['media_type']})
+    outputs['native-manifest.json']=raw({'schema_version':1,'contract':contract,'count':len(native_rows),'resource_cards':len(index),'overview_cards':1,'cards':native_rows})
+    bundle=io.BytesIO()
+    with zipfile.ZipFile(bundle,'w',compression=zipfile.ZIP_DEFLATED,compresslevel=9)as archive:
+        for name in ['native-manifest.json',*[row['path']for row in native_rows]]:
+            info=zipfile.ZipInfo(name,tuple(int(x)for x in DATE.split('-'))+(0,0,0));info.compress_type=zipfile.ZIP_DEFLATED;info.external_attr=0o100644<<16
+            archive.writestr(info,outputs[name],compresslevel=9)
+    outputs['nan-modcon-xcards.zip']=bundle.getvalue()
+
     receipt={'schema_version':1,'inputs':inputs,'generator_sha256':sha((root/'scripts/atlas_xcards.py').read_bytes()),
-             'outputs':{k:sha(v) for k,v in outputs.items()},'summary':report}
+             'outputs':{k:sha(v) for k,v in outputs.items()},'summary':report,
+             'contract_generator_sha256':sha((root/'scripts/atlas_xcard_contract.py').read_bytes()),
+             'primary_outputs':{k:sha(v)for k,v in primary.items()},'native_cards':len(native_rows),'native_relationships':sum(len(c['relationships'])for c in cards.values()),'native_bundle_sha256':sha(outputs['nan-modcon-xcards.zip'])}
     outputs['receipt.json']=raw(receipt)
     return outputs
 
@@ -172,12 +212,11 @@ def check(root=ROOT, regenerate=False):
     for path,expected in receipt['inputs'].items():
         if sha((root/path).read_bytes())!=expected:raise ValueError('Stale xCard input: '+path)
     if sha((root/'scripts/atlas_xcards.py').read_bytes())!=receipt['generator_sha256']:raise ValueError('Changed xCard generator')
+    if sha((root/'scripts/atlas_xcard_contract.py').read_bytes())!=receipt['contract_generator_sha256']:raise ValueError('Changed native card transport generator')
     for path,expected in receipt['outputs'].items():
         if sha((folder/path).read_bytes())!=expected:raise ValueError('Changed xCard output: '+path)
-    cache={}
-    def original_json(path):
-        if path not in cache:cache[path]=json.loads((root/path).read_bytes())
-        return cache[path]
+    for path,expected in receipt['primary_outputs'].items():
+        if sha((root/'numerical-methods-atlas/xcard'/path).read_bytes())!=expected:raise ValueError('Changed overview card transport')
     cache={}
     def original_json(path):
         if path not in cache:cache[path]=json.loads((root/path).read_bytes())
@@ -188,6 +227,11 @@ def check(root=ROOT, regenerate=False):
         card=json.loads((folder/entry['url']).read_bytes());a=card['atlas']
         if entry['id']!=card['id'] or card['xCard']!={'card_type':'data','version':'0.1'}:raise ValueError('Card identity mismatch')
         if set(a['related_cards'])-ids:raise ValueError('Broken card edge')
+        if not card.get('developed_by'):raise ValueError('Missing standard metadata attribution')
+        if [r['target']for r in card['relationships']]!=a['related_cards']or any(r['type']!='references'for r in card['relationships']):raise ValueError('Lost native relationship')
+        md=(folder/entry['markdown_url']).read_bytes()
+        if sha(md)!=entry['markdown_sha256']or parse_document(md)[0]!=card:raise ValueError('Native Markdown differs from JSON')
+
         for source,record in zip(a['sources'],a['records']):
             original=original_json(source['path'])
             for part in source['pointer'].split('/')[1:]:

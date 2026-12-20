@@ -13,3 +13,41 @@ class CardTests(unittest.TestCase):
   for entity in entities:
    card=json.loads((ROOT/OUT/'cards'/(entity['id']+'.json')).read_text())
    self.assertEqual(card['atlas']['identity'],entity)
+
+ def test_native_bundle_import_is_read_only_by_default_and_bounded(self):
+  import importlib.util,io,tempfile,zipfile
+  from contextlib import redirect_stdout
+  from unittest.mock import patch
+  spec=importlib.util.spec_from_file_location('native_import',ROOT/'scripts/import-modcon-xcards.py');module=importlib.util.module_from_spec(spec);spec.loader.exec_module(module)
+  bundle=ROOT/OUT/'nan-modcon-xcards.zip';cards=module.documents(bundle)
+  self.assertEqual(len(cards),1377);self.assertEqual(len({row['id']for row,body in cards}),1377)
+  for value in ['https://example.com','http://localhost.evil.test','http://user@localhost','http://localhost/path','file:///tmp/local']:
+   with self.assertRaises(ValueError):module.local_url(value)
+  with patch('sys.argv',['import-modcon-xcards.py',str(bundle)]),patch.object(module,'urlopen',side_effect=AssertionError('dry run must not access the network')),redirect_stdout(io.StringIO())as output:module.main()
+  self.assertEqual(json.loads(output.getvalue())['writes'],0)
+  with tempfile.TemporaryDirectory()as folder:
+   broken=__import__('pathlib').Path(folder)/'broken.zip'
+   with zipfile.ZipFile(bundle)as source,zipfile.ZipFile(broken,'w')as target:
+    for name in source.namelist():target.writestr(name,source.read(name)+(b'changed'if name==cards[0][0]['path']else b''))
+   with self.assertRaises(ValueError):module.documents(broken)
+ def test_native_transport_and_scientific_scope_are_distinct(self):
+  from atlas_xcard_contract import parse_document
+  row=json.loads((ROOT/OUT/'index.json').read_bytes())['cards'][0]
+  card,body=parse_document((ROOT/OUT/row['markdown_url']).read_bytes())
+  self.assertEqual(card,json.loads((ROOT/OUT/row['url']).read_bytes()));self.assertTrue(card['developed_by']);self.assertIn('Sources and evidence',body)
+  for invalid in [b'# Old prose only',b'---\n[]\n---\n\ntext']:
+   with self.assertRaises(ValueError):parse_document(invalid)
+  self.assertEqual(classify(['numerical-methods-atlas/xcard/catalog/nan-modcon-xcards.zip','scripts/import-modcon-xcards.py']),'atlas')
+  self.assertEqual(classify(['numerical-methods-atlas/xcard/catalog/unknown.zip']),'full')
+
+ def test_metadata_bundle_is_the_only_new_archive_exemption(self):
+  import importlib.util
+  from atlas_science_scope import documentation_kind
+  exact='numerical-methods-atlas/xcard/catalog/nan-modcon-xcards.zip'
+  self.assertEqual(documentation_kind(exact),'site-tool')
+  for path in ['code/release.zip','numerical-methods-atlas/xcard/catalog/unreviewed.zip']:
+   self.assertIsNone(documentation_kind(path))
+  spec=importlib.util.spec_from_file_location('remote_generation',ROOT/'scripts/remote-search-build.py');module=importlib.util.module_from_spec(spec);spec.loader.exec_module(module)
+  self.assertTrue(module.full_generated_path(exact))
+  for path in ['code/release.zip','numerical-methods-atlas/other.zip','catalog/atlas-identities.json']:
+   self.assertFalse(module.full_generated_path(path))

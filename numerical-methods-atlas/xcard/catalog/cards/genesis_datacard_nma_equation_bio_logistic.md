@@ -1,15 +1,251 @@
+---
+{
+  "atlas": {
+    "description": {
+      "en": "Density-limited growth with carrying capacity K. It is the simplest biological ODE baseline. The linked original is the later 1847 memoir; the 1838 note itself was not audited. The differential equation is not the discrete logistic map. Scoped executed example: One dimensionless population. Compare RK4 with the analytic solution at every output time; check nonnegativity and time refinement. Excludes reaction–diffusion and multispecies models.",
+      "ja": "収容力Kを持つ密度依存の連続時間増殖モデル。離散ロジスティック写像とは区別します。 限定した実行例：無次元の単一個体群。RK4を全出力時刻で解析解と比較し、非負性と刻み幅の収束を確認。反応拡散・複数種は対象外。"
+    },
+    "legacy_id": "bio-logistic",
+    "metadata_author_scope": "Authors/contact describe the atlas metadata, not authorship of third-party publications or software.",
+    "missing_metadata": [
+      "Resource-specific rights must be read at the original source."
+    ],
+    "modcon": {
+      "content_type": "text/vnd.genesis.data-card+markdown",
+      "registry_type": "data_card",
+      "schema_sha256": "a211d3f94d8999654a54f876c1d43accb47d3dce7836f2066b193ccc1fb3ced0",
+      "upstream_commit": "162659aa0aec6e6926d75c85e2621aecd1153767"
+    },
+    "name": {
+      "en": "Logistic population growth",
+      "ja": "ロジスティック個体群増殖"
+    },
+    "records": [
+      {
+        "chapter": "biological-models",
+        "coverage_scope": "One dimensionless population. Compare RK4 with the analytic solution at every output time; check nonnegativity and time refinement. Excludes reaction–diffusion and multispecies models.",
+        "execution_scope": {
+          "en": "One dimensionless population. Compare RK4 with the analytic solution at every output time; check nonnegativity and time refinement. Excludes reaction–diffusion and multispecies models.",
+          "ja": "無次元の単一個体群。RK4を全出力時刻で解析解と比較し、非負性と刻み幅の収束を確認。反応拡散・複数種は対象外。"
+        },
+        "formula": [
+          "\\dot N=rN(1-N/K)"
+        ],
+        "formula_source": {
+          "model_id": "logistic",
+          "path": "numerical-methods-atlas/assets/biological-models.json"
+        },
+        "group": "biology",
+        "id": "bio-logistic",
+        "name": {
+          "en": "Logistic population growth",
+          "ja": "ロジスティック個体群増殖"
+        },
+        "note": {
+          "en": "Density-limited growth with carrying capacity K. It is the simplest biological ODE baseline. The linked original is the later 1847 memoir; the 1838 note itself was not audited. The differential equation is not the discrete logistic map. Scoped executed example: One dimensionless population. Compare RK4 with the analytic solution at every output time; check nonnegativity and time refinement. Excludes reaction–diffusion and multispecies models.",
+          "ja": "収容力Kを持つ密度依存の連続時間増殖モデル。離散ロジスティック写像とは区別します。 限定した実行例：無次元の単一個体群。RK4を全出力時刻で解析解と比較し、非負性と刻み幅の収束を確認。反応拡散・複数種は対象外。"
+        },
+        "section": "01-1838-logistic-population-growth",
+        "status": "local-example"
+      }
+    ],
+    "related_cards": [],
+    "resource_kind": "equation",
+    "rights_scope": "Original per-resource rights apply. No blanket license or AI-use permission is inferred.",
+    "schema_version": "2.0.0",
+    "sources": [
+      {
+        "path": "catalog/atlas-equations.json",
+        "pointer": "/equations/20",
+        "record_sha256": "3a5e9339afceefe6be4a0c1cdc3752af655ef27191a4c3cc4f6bfcb4cc81795a",
+        "sha256": "ecf174410cb43ef1f584f0c3cb50dd790ecc5a41db7bc0040e63b14ba91716a8",
+        "url": "https://hrkoyama.github.io/catalog/atlas-equations.json"
+      }
+    ],
+    "status": "local-example",
+    "urls": {},
+    "verification_scope": "Metadata conversion only. Saved results are inherited evidence; no new scientific execution or full-text review."
+  },
+  "description": "Metadata record describing an atlas equation resource. Density-limited growth with carrying capacity K. It is the simplest biological ODE baseline. The linked original is the later 1847 memoir; the 1838 note itself was not audited. The differential equation is not the discrete logistic map. Scoped executed example: One dimensionless population. Compare RK4 with the analytic solution at every output time; check nonnegativity and time refinement. Excludes reaction–diffusion and multispecies models.",
+  "developed_by": [
+    "Hiroshi Koyama (NaN metadata)"
+  ],
+  "extension": {
+    "accessibility": {
+      "access": {
+        "current_location": "https://hrkoyama.github.io/catalog/atlas-equations.json"
+      },
+      "access_policy": {
+        "access_level": "Open"
+      }
+    },
+    "discoverability": {
+      "authors": [
+        {
+          "person": {
+            "email": "hrkoyamacontact@gmail.com",
+            "family_name": "Koyama",
+            "given_name": "Hiroshi"
+          }
+        }
+      ],
+      "contact": {
+        "person": {
+          "email": "hrkoyamacontact@gmail.com",
+          "family_name": "Koyama",
+          "given_name": "Hiroshi"
+        }
+      },
+      "datacard": {
+        "change_log": [
+          {
+            "change_date": "2026-12-21",
+            "datacard_version": "1.1.0",
+            "summary": "Registry-native Markdown and standard relationship conversion from the public Atlas. No new scientific run or external Registry registration."
+          }
+        ],
+        "created_by": [
+          {
+            "contribution_date": "2026-12-18",
+            "creator": {
+              "software": {
+                "identifier": {
+                  "type": "local",
+                  "value": "openai-codex"
+                },
+                "name": "OpenAI Codex",
+                "relationship": "used_to_create"
+              }
+            },
+            "description": "AI-assisted metadata preparation from the public resource; no human review asserted."
+          }
+        ],
+        "created_date": "2026-12-18",
+        "creation_method": "Automated",
+        "datacard_version": "1.1.0",
+        "filename": "genesis_datacard_nma_equation_bio_logistic.md",
+        "id": {
+          "type": "local",
+          "value": "nma-equation-bio-logistic-metadata"
+        },
+        "language": "en",
+        "sensitivity": {
+          "classified_status": "No",
+          "cui_status": "No",
+          "overall_sensitivity": "Public",
+          "source_marking_scheme": "None",
+          "source_marking_string": "not_applicable",
+          "ucni_status": "No"
+        },
+        "template_version": "2.0.0",
+        "updated_date": "2026-12-21"
+      },
+      "dataset_description": {
+        "dataset_summary": "Metadata record for equation bio-logistic. Original scientific scope and rights are retained.",
+        "keywords": [
+          "equation",
+          "bio-logistic",
+          "ロジスティック個体群増殖",
+          "Logistic population growth"
+        ]
+      },
+      "dataset_publisher": {
+        "name": "Hiroshi Koyama"
+      },
+      "identification": {
+        "name": "Logistic population growth",
+        "primary_id": {
+          "type": "url",
+          "value": "https://hrkoyama.github.io/catalog/atlas-equations.json"
+        },
+        "version": "1.0.0"
+      },
+      "product_type": "Collection",
+      "release_status": "Published",
+      "research_organizations": [],
+      "sensitivity": {
+        "classified_status": "No",
+        "cui_status": "No",
+        "overall_sensitivity": "Public",
+        "source_marking_scheme": "None",
+        "source_marking_string": "not_applicable",
+        "ucni_status": "No"
+      },
+      "sponsor_organizations": [],
+      "workflow": {
+        "state": "Published"
+      }
+    },
+    "supports_accessibility": "Yes",
+    "supports_ai_usability": "No",
+    "supports_discoverability": "Yes",
+    "supports_governed_use": "No",
+    "supports_interoperability": "No",
+    "supports_reusability": "No"
+  },
+  "id": "nma-equation-bio-logistic",
+  "io_contract": {
+    "dataset_role": "final",
+    "input_modes": [],
+    "modalities": [
+      "text"
+    ],
+    "output_modes": [
+      "application/json",
+      "text/markdown"
+    ],
+    "task_tags": [
+      "resource-discovery"
+    ]
+  },
+  "keywords": [
+    "equation",
+    "bio-logistic",
+    "ロジスティック個体群増殖",
+    "Logistic population growth"
+  ],
+  "last_updated": "2026-12-21",
+  "name": "Logistic population growth",
+  "persistent_id": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#nma-equation-bio-logistic",
+  "relationships": [],
+  "science": [
+    "applied-mathematics",
+    "computational-science"
+  ],
+  "sensitivity": "general",
+  "version": "1.1.0",
+  "xCard": {
+    "card_type": "data",
+    "version": "0.1"
+  }
+}
+---
+
 # Logistic population growth
 
 Metadata record describing an atlas equation resource. Density-limited growth with carrying capacity K. It is the simplest biological ODE baseline. The linked original is the later 1847 memoir; the 1838 note itself was not audited. The differential equation is not the discrete logistic map. Scoped executed example: One dimensionless population. Compare RK4 with the analytic solution at every output time; check nonnegativity and time refinement. Excludes reaction–diffusion and multispecies models.
 
-Source: https://hrkoyama.github.io/catalog/atlas-equations.json
+## Identity and scope
 
-ID: nma-equation-bio-logistic
-
-Status: local-example
-
-JSON: nma-equation-bio-logistic.json
+- Card ID: nma-equation-bio-logistic
+- Record type: equation
+- Status: local-example
 
 Metadata conversion only. Saved results are inherited evidence; no new scientific execution or full-text review.
 
 Original per-resource rights apply. No blanket license or AI-use permission is inferred.
+
+## Sources and evidence
+
+https://hrkoyama.github.io/catalog/atlas-equations.json
+
+- JSON pointer: /equations/20
+- Source SHA256: ecf174410cb43ef1f584f0c3cb50dd790ecc5a41db7bc0040e63b14ba91716a8
+
+## 日本語
+
+ロジスティック個体群増殖
+
+収容力Kを持つ密度依存の連続時間増殖モデル。離散ロジスティック写像とは区別します。 限定した実行例：無次元の単一個体群。RK4を全出力時刻で解析解と比較し、非負性と刻み幅の収束を確認。反応拡散・複数種は対象外。
+
+原資料・恒久ID・改訂・科学的な確認範囲は構造化データとリンク先に保持しています。

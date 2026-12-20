@@ -1,0 +1,58 @@
+Genesis Discovery Engine xCard Schema Redistribution Notice
+===========================================================
+
+hpdf-xcard-registry packages and redistributes the canonical xCard JSON Schema
+from the upstream Genesis Mission Discovery Engine repository:
+
+- Upstream project:
+  https://gitlab.com/amsc2/infrastructure-and-services/data-services/genesis-discovery-engine
+- Bundled upstream path:
+  src/genesis/card_schema/xcard.schema.json
+- Packaged registry resource path:
+  hpdf_xcard_registry/schemas/xcard.schema.json
+- Pinned submodule commit:
+  7fe6d044c523e3ae2b7f64bac4675bfc7a0b942c
+- Schema Git blob:
+  c1df0a148a3768dd4a27904df163047f7d1c5ec2
+- Schema SHA-256:
+  a211d3f94d8999654a54f876c1d43accb47d3dce7836f2066b193ccc1fb3ced0
+
+Upstream Project License Declaration and Contacts
+-------------------------------------------------
+
+Upstream commit c3050e077b3781f03f54cd712f25357e74e106e8 (authored 2026-10-05
+and merged in 144028474e38d2991c5322c0bc7a156593b542f5 / MR !33) adds the
+standard Apache License, Version 2.0 text at LICENSE (Git blob
+d645695673349e3947e8e5ae42332d0ac3164cd7, SHA-256
+cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30) and declares
+in pyproject.toml:
+
+- license = "Apache-2.0"
+- license-files = ["LICENSE"]
+- authors and maintainers:
+  - Rafael Ferreira da Silva <silvarf@ornl.gov>
+  - Anna Giannakou <agiannakou@lbl.gov>
+
+At both 7fe6d044c523e3ae2b7f64bac4675bfc7a0b942c and
+c3050e077b3781f03f54cd712f25357e74e106e8, src/genesis/card_schema/xcard.schema.json
+has identical bytes (Git blob c1df0a148a3768dd4a27904df163047f7d1c5ec2, SHA-256
+a211d3f94d8999654a54f876c1d43accb47d3dce7836f2066b193ccc1fb3ced0). The
+companion upstream LICENSE text is packaged alongside this notice at
+hpdf_xcard_registry/licenses/genesis/LICENSE.
+
+Upstream Acknowledgment (commit e9080ae967bb6dc2c03d02b40035ffb22b49aefd)
+-------------------------------------------------------------------------
+
+From upstream README.md:
+"This project acknowledges support from the U.S. Department of Energy's
+Genesis Mission."
+
+Scope and Authority Note
+------------------------
+
+Upstream genesis-discovery-engine does not include a root NOTICE file at
+c3050e077b3781f03f54cd712f25357e74e106e8. This provenance notice is provided by
+hpdf-xcard-registry to preserve source attribution alongside the bundled schema
+and Apache-2.0 license text while GitLab issue #65 tracks upstream confirmation
+of schema-specific redistribution approval authority, revision coverage beyond
+7fe6d044c523e3ae2b7f64bac4675bfc7a0b942c, and any additional notice requirements.

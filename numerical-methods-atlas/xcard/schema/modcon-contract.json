@@ -1,0 +1,69 @@
+{
+  "schema_version": 1,
+  "upstream_repository": "https://github.com/AI-ModCon/discovery-local",
+  "upstream_commit": "162659aa0aec6e6926d75c85e2621aecd1153767",
+  "registry_image": "ghcr.io/ai-modcon/xcard-registry@sha256:6b05b4bb0f4a14131521a348495444223c5065b11a9cadf8f07a737716bf48e1",
+  "engine_image": "ghcr.io/ai-modcon/genesis-discovery-api@sha256:259d00b0711604280a0a91cfbc3244b4a6f3852e1a96055f3944975dbd8648dc",
+  "genesis_schema_revision": "7fe6d044c523e3ae2b7f64bac4675bfc7a0b942c",
+  "linkml_schema_revision": "7226c2cfe85672c3d01151cfd0fb870d14c19398",
+  "spine_schema_sha256": "a211d3f94d8999654a54f876c1d43accb47d3dce7836f2066b193ccc1fb3ced0",
+  "card_type": "data",
+  "registry_type": "data_card",
+  "media_type": "text/vnd.genesis.data-card+markdown",
+  "representation": "Markdown with JSON-compatible YAML front matter; structured payload equals the JSON card",
+  "scope": "NaN resource metadata records; not executable agents, trained AI models, or newly verified numerical results.",
+  "source_layers": {
+    "registry": [
+      {
+        "digest": "sha256:1fdf42353467c27b80ad5a28befd4603b049d09c2dda0e80e5c09c51ff7d54b0",
+        "size": 148447
+      },
+      {
+        "digest": "sha256:d89e96d881bd67fbdd4d6e947656e9bf3447024b106b9d9f041e52f9e1fa0f0b",
+        "size": 94019
+      },
+      {
+        "digest": "sha256:6d8ba7e05c9ed5b1891c356f50e4f83a1f5fd89b2d270bd3f4f6cc801e06ff3b",
+        "size": 45358
+      },
+      {
+        "digest": "sha256:d636fd346c18a93ea7ce38bf3ce9f01dfcf1bbeeae49db948afa895e73b218a5",
+        "size": 2021
+      }
+    ],
+    "engine": [
+      {
+        "digest": "sha256:b6e54db01f4487aa75e0a62ecaa85d7545dfa9c688ec7719f45d5a2fd75f1c73",
+        "size": 157494
+      },
+      {
+        "digest": "sha256:2b5cc2e6470d272de2aa6084a857481e7d7dd5cf1d31d0265cb0cf10b160a6e3",
+        "size": 184832
+      },
+      {
+        "digest": "sha256:26d4968f92ac72a9923f4c5ab42fa8e8a87f3544a634f38ea707a04e4a75b200",
+        "size": 9128
+      },
+      {
+        "digest": "sha256:6720f987150a3be2f0c656e58936c81e1d9a23981ac608388d82f11d3fddc0d8",
+        "size": 5540
+      },
+      {
+        "digest": "sha256:a81f50797a6a9fdacea90098d8b24137ec382fd37eb480a680cd41ed70acf7aa",
+        "size": 5091
+      },
+      {
+        "digest": "sha256:391697c1ec4b245d57e82a692cb51ef6fd6ac3ed701951acdd5da55ad5f58b4a",
+        "size": 1015188
+      },
+      {
+        "digest": "sha256:328f85041ea80a8661ae4fad3276faa09bfb3032841ebbf0ce74b9a5eb6a1738",
+        "size": 91679
+      },
+      {
+        "digest": "sha256:2fa3275845b908d253f0c40b1ed02b6d059bc0197678bc8fe34acb62aa40f643",
+        "size": 9829
+      }
+    ]
+  }
+}

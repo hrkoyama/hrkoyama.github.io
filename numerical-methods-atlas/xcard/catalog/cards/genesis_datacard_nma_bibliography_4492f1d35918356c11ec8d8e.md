@@ -1,15 +1,277 @@
+---
+{
+  "atlas": {
+    "bibliographic_key": "10.1103/physrevb.54.1703",
+    "description": {
+      "en": "Source-preserving metadata for bibliography 4492f1d35918356c11ec8d8e. See the original record for evidence and limitations."
+    },
+    "legacy_id": "4492f1d35918356c11ec8d8e",
+    "metadata_author_scope": "Authors/contact describe the atlas metadata, not authorship of third-party publications or software.",
+    "missing_metadata": [
+      "Resource-specific rights must be read at the original source."
+    ],
+    "modcon": {
+      "content_type": "text/vnd.genesis.data-card+markdown",
+      "registry_type": "data_card",
+      "schema_sha256": "a211d3f94d8999654a54f876c1d43accb47d3dce7836f2066b193ccc1fb3ced0",
+      "upstream_commit": "162659aa0aec6e6926d75c85e2621aecd1153767"
+    },
+    "name": {
+      "en": "Separable dual-space Gaussian pseudopotentials"
+    },
+    "records": [
+      {
+        "author": "S. Goedecker, M. Teter and J. Hutter",
+        "doi": "10.1103/PhysRevB.54.1703",
+        "id": "gth1996",
+        "journal": "Physical Review B 54, 1703–1710",
+        "review": {
+          "en": "Publisher bibliography and abstract consulted. Actual He coefficients are aligned through the packaged data and libraries, not presented as a full-precision transcription from the paper’s tables.",
+          "ja": "出版社の書誌・抄録を確認。実際のHe係数は同梱データと両ライブラリで照合し、原論文の表からの全桁の直接転記とは扱いません。"
+        },
+        "review_level": "abstract-and-metadata",
+        "source": "https://journals.aps.org/prb/abstract/10.1103/PhysRevB.54.1703",
+        "title": "Separable dual-space Gaussian pseudopotentials",
+        "year": 1996
+      },
+      {
+        "author": "S. Goedecker, M. Teter and J. Hutter",
+        "doi": "10.1103/PhysRevB.54.1703",
+        "id": "gth1996",
+        "journal": "Physical Review B 54, 1703–1710",
+        "review": {
+          "en": "Publisher bibliography and abstract consulted. Actual He coefficients are aligned through the packaged data and libraries, not presented as a full-precision transcription from the paper’s tables.",
+          "ja": "出版社の書誌・抄録を確認。実際のHe係数は同梱データと両ライブラリで照合し、原論文の表からの全桁の直接転記とは扱いません。"
+        },
+        "review_level": "abstract-and-metadata",
+        "source": "https://journals.aps.org/prb/abstract/10.1103/PhysRevB.54.1703",
+        "title": "Separable dual-space Gaussian pseudopotentials",
+        "year": 1996
+      },
+      {
+        "author": "Goedecker, S. and Teter, M. and Hutter, J.",
+        "doi": "10.1103/PhysRevB.54.1703",
+        "id": "gth1996",
+        "journal": "Physical Review B",
+        "note": "Publisher abstract and metadata checked; exact selected He parameters are recorded separately.",
+        "origin": "curated-quantum-reading",
+        "source": "https://doi.org/10.1103/PhysRevB.54.1703",
+        "title": "Separable dual-space Gaussian pseudopotentials",
+        "type": "article",
+        "year": 1996
+      }
+    ],
+    "related_cards": [],
+    "resource_kind": "bibliography",
+    "rights_scope": "Original per-resource rights apply. No blanket license or AI-use permission is inferred.",
+    "schema_version": "2.0.0",
+    "sources": [
+      {
+        "path": "catalog/atlas-forces-reading.json",
+        "pointer": "/references/0",
+        "record_sha256": "6b08d29d3394b91eff419aa33952edbf2e7eff1fcdcce098154a029b0ac4efb5",
+        "sha256": "453865159c641ec1e24254124b6e5f2c1c2d617128d6128dd34c6e57275c826e",
+        "url": "https://hrkoyama.github.io/catalog/atlas-forces-reading.json"
+      },
+      {
+        "path": "catalog/atlas-periodic-reading.json",
+        "pointer": "/references/5",
+        "record_sha256": "6b08d29d3394b91eff419aa33952edbf2e7eff1fcdcce098154a029b0ac4efb5",
+        "sha256": "707244b48be91a8b9ad7e9798c39cd78602c3958c0493cad5628e5fb60503dd2",
+        "url": "https://hrkoyama.github.io/catalog/atlas-periodic-reading.json"
+      },
+      {
+        "path": "catalog/atlas-quantum.json",
+        "pointer": "/references/31",
+        "record_sha256": "8ba699e77dfe252ca9620c9152dc155003fed9a338cbb1d5c8116ae86efe98de",
+        "sha256": "3feb53116924e72bf9ff8dd952a87ec6b287d3623ce024294b37933d495dc195",
+        "url": "https://hrkoyama.github.io/catalog/atlas-quantum.json"
+      }
+    ],
+    "status": "documented",
+    "urls": {},
+    "verification_scope": "Metadata conversion only. Saved results are inherited evidence; no new scientific execution or full-text review."
+  },
+  "description": "Metadata record describing an atlas bibliography resource. Source-preserving metadata for bibliography 4492f1d35918356c11ec8d8e. See the original record for evidence and limitations.",
+  "developed_by": [
+    "Hiroshi Koyama (NaN metadata)"
+  ],
+  "extension": {
+    "accessibility": {
+      "access": {
+        "current_location": "https://hrkoyama.github.io/catalog/atlas-forces-reading.json"
+      },
+      "access_policy": {
+        "access_level": "Open"
+      }
+    },
+    "discoverability": {
+      "authors": [
+        {
+          "person": {
+            "email": "hrkoyamacontact@gmail.com",
+            "family_name": "Koyama",
+            "given_name": "Hiroshi"
+          }
+        }
+      ],
+      "contact": {
+        "person": {
+          "email": "hrkoyamacontact@gmail.com",
+          "family_name": "Koyama",
+          "given_name": "Hiroshi"
+        }
+      },
+      "datacard": {
+        "change_log": [
+          {
+            "change_date": "2026-12-21",
+            "datacard_version": "1.1.0",
+            "summary": "Registry-native Markdown and standard relationship conversion from the public Atlas. No new scientific run or external Registry registration."
+          }
+        ],
+        "created_by": [
+          {
+            "contribution_date": "2026-12-18",
+            "creator": {
+              "software": {
+                "identifier": {
+                  "type": "local",
+                  "value": "openai-codex"
+                },
+                "name": "OpenAI Codex",
+                "relationship": "used_to_create"
+              }
+            },
+            "description": "AI-assisted metadata preparation from the public resource; no human review asserted."
+          }
+        ],
+        "created_date": "2026-12-18",
+        "creation_method": "Automated",
+        "datacard_version": "1.1.0",
+        "filename": "genesis_datacard_nma_bibliography_4492f1d35918356c11ec8d8e.md",
+        "id": {
+          "type": "local",
+          "value": "nma-bibliography-4492f1d35918356c11ec8d8e-metadata"
+        },
+        "language": "en",
+        "sensitivity": {
+          "classified_status": "No",
+          "cui_status": "No",
+          "overall_sensitivity": "Public",
+          "source_marking_scheme": "None",
+          "source_marking_string": "not_applicable",
+          "ucni_status": "No"
+        },
+        "template_version": "2.0.0",
+        "updated_date": "2026-12-21"
+      },
+      "dataset_description": {
+        "dataset_summary": "Metadata record for bibliography 4492f1d35918356c11ec8d8e. Original scientific scope and rights are retained.",
+        "keywords": [
+          "bibliography",
+          "4492f1d35918356c11ec8d8e",
+          "Separable dual-space Gaussian pseudopotentials"
+        ]
+      },
+      "dataset_publisher": {
+        "name": "Hiroshi Koyama"
+      },
+      "identification": {
+        "name": "Separable dual-space Gaussian pseudopotentials",
+        "primary_id": {
+          "type": "url",
+          "value": "https://hrkoyama.github.io/catalog/atlas-forces-reading.json"
+        },
+        "version": "1.0.0"
+      },
+      "product_type": "Collection",
+      "release_status": "Published",
+      "research_organizations": [],
+      "sensitivity": {
+        "classified_status": "No",
+        "cui_status": "No",
+        "overall_sensitivity": "Public",
+        "source_marking_scheme": "None",
+        "source_marking_string": "not_applicable",
+        "ucni_status": "No"
+      },
+      "sponsor_organizations": [],
+      "workflow": {
+        "state": "Published"
+      }
+    },
+    "supports_accessibility": "Yes",
+    "supports_ai_usability": "No",
+    "supports_discoverability": "Yes",
+    "supports_governed_use": "No",
+    "supports_interoperability": "No",
+    "supports_reusability": "No"
+  },
+  "id": "nma-bibliography-4492f1d35918356c11ec8d8e",
+  "io_contract": {
+    "dataset_role": "final",
+    "input_modes": [],
+    "modalities": [
+      "text"
+    ],
+    "output_modes": [
+      "application/json",
+      "text/markdown"
+    ],
+    "task_tags": [
+      "resource-discovery"
+    ]
+  },
+  "keywords": [
+    "bibliography",
+    "4492f1d35918356c11ec8d8e",
+    "Separable dual-space Gaussian pseudopotentials"
+  ],
+  "last_updated": "2026-12-21",
+  "name": "Separable dual-space Gaussian pseudopotentials",
+  "persistent_id": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#nma-bibliography-4492f1d35918356c11ec8d8e",
+  "relationships": [],
+  "science": [
+    "applied-mathematics",
+    "computational-science"
+  ],
+  "sensitivity": "general",
+  "version": "1.1.0",
+  "xCard": {
+    "card_type": "data",
+    "version": "0.1"
+  }
+}
+---
+
 # Separable dual-space Gaussian pseudopotentials
 
 Metadata record describing an atlas bibliography resource. Source-preserving metadata for bibliography 4492f1d35918356c11ec8d8e. See the original record for evidence and limitations.
 
-Source: https://hrkoyama.github.io/catalog/atlas-forces-reading.json
+## Identity and scope
 
-ID: nma-bibliography-4492f1d35918356c11ec8d8e
-
-Status: documented
-
-JSON: nma-bibliography-4492f1d35918356c11ec8d8e.json
+- Card ID: nma-bibliography-4492f1d35918356c11ec8d8e
+- Record type: bibliography
+- Status: documented
 
 Metadata conversion only. Saved results are inherited evidence; no new scientific execution or full-text review.
 
 Original per-resource rights apply. No blanket license or AI-use permission is inferred.
+
+## Sources and evidence
+
+https://hrkoyama.github.io/catalog/atlas-forces-reading.json
+
+- JSON pointer: /references/0
+- Source SHA256: 453865159c641ec1e24254124b6e5f2c1c2d617128d6128dd34c6e57275c826e
+
+https://hrkoyama.github.io/catalog/atlas-periodic-reading.json
+
+- JSON pointer: /references/5
+- Source SHA256: 707244b48be91a8b9ad7e9798c39cd78602c3958c0493cad5628e5fb60503dd2
+
+https://hrkoyama.github.io/catalog/atlas-quantum.json
+
+- JSON pointer: /references/31
+- Source SHA256: 3feb53116924e72bf9ff8dd952a87ec6b287d3623ce024294b37933d495dc195

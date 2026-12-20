@@ -1,15 +1,230 @@
+---
+{
+  "atlas": {
+    "bibliographic_key": "https://docs.scipy.org/doc/scipy/reference/generated/scipy.interpolate.pchipinterpolator.html",
+    "description": {
+      "en": "Source-preserving metadata for bibliography b8f573074f5c3af29ca5a25b. See the original record for evidence and limitations."
+    },
+    "legacy_id": "b8f573074f5c3af29ca5a25b",
+    "metadata_author_scope": "Authors/contact describe the atlas metadata, not authorship of third-party publications or software.",
+    "missing_metadata": [
+      "Resource-specific rights must be read at the original source."
+    ],
+    "modcon": {
+      "content_type": "text/vnd.genesis.data-card+markdown",
+      "registry_type": "data_card",
+      "schema_sha256": "a211d3f94d8999654a54f876c1d43accb47d3dce7836f2066b193ccc1fb3ced0",
+      "upstream_commit": "162659aa0aec6e6926d75c85e2621aecd1153767"
+    },
+    "name": {
+      "en": "PchipInterpolator: weighted harmonic slopes and shape conditions"
+    },
+    "records": [
+      {
+        "author": "SciPy developers",
+        "id": "am-scipy-pchip",
+        "source": "https://docs.scipy.org/doc/scipy/reference/generated/scipy.interpolate.PchipInterpolator.html",
+        "source_review": {
+          "checked_on": "2026-12-05",
+          "level": "full-text",
+          "scope": "2026 is the access year. Consulted Notes on sign tests, weighted harmonic slopes and C1 versus C2. The interpolant is constructed from the displayed Hermite basis.",
+          "scope_ja": "2026は閲覧年。Notesの同符号条件・調和平均・C1とC2の区別を参照。補間式は明示したHermite基底から導く。",
+          "url": "https://docs.scipy.org/doc/scipy/reference/generated/scipy.interpolate.PchipInterpolator.html"
+        },
+        "title": "PchipInterpolator: weighted harmonic slopes and shape conditions",
+        "type": "misc",
+        "url": "https://docs.scipy.org/doc/scipy/reference/generated/scipy.interpolate.PchipInterpolator.html",
+        "year": 2026,
+        "year_role": "access-year"
+      }
+    ],
+    "related_cards": [],
+    "resource_kind": "bibliography",
+    "rights_scope": "Original per-resource rights apply. No blanket license or AI-use permission is inferred.",
+    "schema_version": "2.0.0",
+    "sources": [
+      {
+        "path": "catalog/atlas-detailed-reading.json",
+        "pointer": "/references/109",
+        "record_sha256": "89089e19395f5c42d55da8bed3c49eee07a3edd6389b1ca3fad03885317f27b7",
+        "sha256": "ee7e6ed0208d5519ec40d42f1b78d023e945770fa9357472b8e8d3668e58d477",
+        "url": "https://hrkoyama.github.io/catalog/atlas-detailed-reading.json"
+      }
+    ],
+    "status": "documented",
+    "urls": {},
+    "verification_scope": "Metadata conversion only. Saved results are inherited evidence; no new scientific execution or full-text review."
+  },
+  "description": "Metadata record describing an atlas bibliography resource. Source-preserving metadata for bibliography b8f573074f5c3af29ca5a25b. See the original record for evidence and limitations.",
+  "developed_by": [
+    "Hiroshi Koyama (NaN metadata)"
+  ],
+  "extension": {
+    "accessibility": {
+      "access": {
+        "current_location": "https://hrkoyama.github.io/catalog/atlas-detailed-reading.json"
+      },
+      "access_policy": {
+        "access_level": "Open"
+      }
+    },
+    "discoverability": {
+      "authors": [
+        {
+          "person": {
+            "email": "hrkoyamacontact@gmail.com",
+            "family_name": "Koyama",
+            "given_name": "Hiroshi"
+          }
+        }
+      ],
+      "contact": {
+        "person": {
+          "email": "hrkoyamacontact@gmail.com",
+          "family_name": "Koyama",
+          "given_name": "Hiroshi"
+        }
+      },
+      "datacard": {
+        "change_log": [
+          {
+            "change_date": "2026-12-21",
+            "datacard_version": "1.1.0",
+            "summary": "Registry-native Markdown and standard relationship conversion from the public Atlas. No new scientific run or external Registry registration."
+          }
+        ],
+        "created_by": [
+          {
+            "contribution_date": "2026-12-18",
+            "creator": {
+              "software": {
+                "identifier": {
+                  "type": "local",
+                  "value": "openai-codex"
+                },
+                "name": "OpenAI Codex",
+                "relationship": "used_to_create"
+              }
+            },
+            "description": "AI-assisted metadata preparation from the public resource; no human review asserted."
+          }
+        ],
+        "created_date": "2026-12-18",
+        "creation_method": "Automated",
+        "datacard_version": "1.1.0",
+        "filename": "genesis_datacard_nma_bibliography_b8f573074f5c3af29ca5a25b.md",
+        "id": {
+          "type": "local",
+          "value": "nma-bibliography-b8f573074f5c3af29ca5a25b-metadata"
+        },
+        "language": "en",
+        "sensitivity": {
+          "classified_status": "No",
+          "cui_status": "No",
+          "overall_sensitivity": "Public",
+          "source_marking_scheme": "None",
+          "source_marking_string": "not_applicable",
+          "ucni_status": "No"
+        },
+        "template_version": "2.0.0",
+        "updated_date": "2026-12-21"
+      },
+      "dataset_description": {
+        "dataset_summary": "Metadata record for bibliography b8f573074f5c3af29ca5a25b. Original scientific scope and rights are retained.",
+        "keywords": [
+          "bibliography",
+          "b8f573074f5c3af29ca5a25b",
+          "PchipInterpolator: weighted harmonic slopes and shape conditions"
+        ]
+      },
+      "dataset_publisher": {
+        "name": "Hiroshi Koyama"
+      },
+      "identification": {
+        "name": "PchipInterpolator: weighted harmonic slopes and shape conditions",
+        "primary_id": {
+          "type": "url",
+          "value": "https://hrkoyama.github.io/catalog/atlas-detailed-reading.json"
+        },
+        "version": "1.0.0"
+      },
+      "product_type": "Collection",
+      "release_status": "Published",
+      "research_organizations": [],
+      "sensitivity": {
+        "classified_status": "No",
+        "cui_status": "No",
+        "overall_sensitivity": "Public",
+        "source_marking_scheme": "None",
+        "source_marking_string": "not_applicable",
+        "ucni_status": "No"
+      },
+      "sponsor_organizations": [],
+      "workflow": {
+        "state": "Published"
+      }
+    },
+    "supports_accessibility": "Yes",
+    "supports_ai_usability": "No",
+    "supports_discoverability": "Yes",
+    "supports_governed_use": "No",
+    "supports_interoperability": "No",
+    "supports_reusability": "No"
+  },
+  "id": "nma-bibliography-b8f573074f5c3af29ca5a25b",
+  "io_contract": {
+    "dataset_role": "final",
+    "input_modes": [],
+    "modalities": [
+      "text"
+    ],
+    "output_modes": [
+      "application/json",
+      "text/markdown"
+    ],
+    "task_tags": [
+      "resource-discovery"
+    ]
+  },
+  "keywords": [
+    "bibliography",
+    "b8f573074f5c3af29ca5a25b",
+    "PchipInterpolator: weighted harmonic slopes and shape conditions"
+  ],
+  "last_updated": "2026-12-21",
+  "name": "PchipInterpolator: weighted harmonic slopes and shape conditions",
+  "persistent_id": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#nma-bibliography-b8f573074f5c3af29ca5a25b",
+  "relationships": [],
+  "science": [
+    "applied-mathematics",
+    "computational-science"
+  ],
+  "sensitivity": "general",
+  "version": "1.1.0",
+  "xCard": {
+    "card_type": "data",
+    "version": "0.1"
+  }
+}
+---
+
 # PchipInterpolator: weighted harmonic slopes and shape conditions
 
 Metadata record describing an atlas bibliography resource. Source-preserving metadata for bibliography b8f573074f5c3af29ca5a25b. See the original record for evidence and limitations.
 
-Source: https://hrkoyama.github.io/catalog/atlas-detailed-reading.json
+## Identity and scope
 
-ID: nma-bibliography-b8f573074f5c3af29ca5a25b
-
-Status: documented
-
-JSON: nma-bibliography-b8f573074f5c3af29ca5a25b.json
+- Card ID: nma-bibliography-b8f573074f5c3af29ca5a25b
+- Record type: bibliography
+- Status: documented
 
 Metadata conversion only. Saved results are inherited evidence; no new scientific execution or full-text review.
 
 Original per-resource rights apply. No blanket license or AI-use permission is inferred.
+
+## Sources and evidence
+
+https://hrkoyama.github.io/catalog/atlas-detailed-reading.json
+
+- JSON pointer: /references/109
+- Source SHA256: ee7e6ed0208d5519ec40d42f1b78d023e945770fa9357472b8e8d3668e58d477

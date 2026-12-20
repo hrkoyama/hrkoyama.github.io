@@ -1,15 +1,254 @@
+---
+{
+  "atlas": {
+    "bibliographic_key": "10.1080/00268976900100941",
+    "description": {
+      "en": "Source-preserving metadata for bibliography 103a4142c18d00e1aa0fa1cd. See the original record for evidence and limitations."
+    },
+    "legacy_id": "103a4142c18d00e1aa0fa1cd",
+    "metadata_author_scope": "Authors/contact describe the atlas metadata, not authorship of third-party publications or software.",
+    "missing_metadata": [
+      "Resource-specific rights must be read at the original source."
+    ],
+    "modcon": {
+      "content_type": "text/vnd.genesis.data-card+markdown",
+      "registry_type": "data_card",
+      "schema_sha256": "a211d3f94d8999654a54f876c1d43accb47d3dce7836f2066b193ccc1fb3ced0",
+      "upstream_commit": "162659aa0aec6e6926d75c85e2621aecd1153767"
+    },
+    "name": {
+      "en": "Ab initio calculation of force constants and equilibrium geometries in polyatomic molecules. I. Theory"
+    },
+    "records": [
+      {
+        "author": "P. Pulay",
+        "doi": "10.1080/00268976900100941",
+        "id": "pulay1969",
+        "journal": "Molecular Physics 17(2), 197–204",
+        "review": {
+          "en": "Publisher-page bibliography and abstract returned by the search tool consulted; opening the page returned HTTP 403. Cited for finite position-dependent basis derivatives, distinct from Pulay (1980) on DIIS. No full-text audit is claimed.",
+          "ja": "検索ツールが返した出版社ページの書誌と抄録を確認。通常のページ取得は403でした。原子位置に依存する有限基底でのエネルギー微分を論じる力の原著として引用し、SCF加速DIISのPulay(1980)とは区別します。原著全文の監査は行っていません。"
+        },
+        "review_level": "search-abstract-and-metadata",
+        "source": "https://www.tandfonline.com/doi/abs/10.1080/00268976900100941",
+        "title": "Ab initio calculation of force constants and equilibrium geometries in polyatomic molecules. I. Theory",
+        "year": 1969
+      },
+      {
+        "author": "P. Pulay",
+        "doi": "10.1080/00268976900100941",
+        "id": "pulay1969",
+        "journal": "Molecular Physics 17(2), 197–204",
+        "review": {
+          "en": "Publisher-page bibliography and abstract returned by the search tool consulted; opening the page returned HTTP 403. Cited for finite position-dependent basis derivatives, distinct from Pulay (1980) on DIIS. No full-text audit is claimed.",
+          "ja": "検索ツールが返した出版社ページの書誌と抄録を確認。通常のページ取得は403でした。原子位置に依存する有限基底でのエネルギー微分を論じる力の原著として引用し、SCF加速DIISのPulay(1980)とは区別します。原著全文の監査は行っていません。"
+        },
+        "review_level": "search-abstract-and-metadata",
+        "source": "https://www.tandfonline.com/doi/abs/10.1080/00268976900100941",
+        "title": "Ab initio calculation of force constants and equilibrium geometries in polyatomic molecules. I. Theory",
+        "type": "article",
+        "year": 1969
+      }
+    ],
+    "related_cards": [],
+    "resource_kind": "bibliography",
+    "rights_scope": "Original per-resource rights apply. No blanket license or AI-use permission is inferred.",
+    "schema_version": "2.0.0",
+    "sources": [
+      {
+        "path": "catalog/atlas-forces-reading.json",
+        "pointer": "/references/8",
+        "record_sha256": "17c8c130e436dc2638d39947ec50abf908661640a7ef12e4f6423ef67788ac6d",
+        "sha256": "453865159c641ec1e24254124b6e5f2c1c2d617128d6128dd34c6e57275c826e",
+        "url": "https://hrkoyama.github.io/catalog/atlas-forces-reading.json"
+      },
+      {
+        "path": "catalog/atlas-method-primary-references.json",
+        "pointer": "/references/70",
+        "record_sha256": "29c9449f6e014267e36a69d34b489a43fb7944fb058c95030bca9891e36f188b",
+        "sha256": "93639412281f3796c1ccc1d8ba4c68a2459c0b818219feef271f6ba0ded0cf90",
+        "url": "https://hrkoyama.github.io/catalog/atlas-method-primary-references.json"
+      }
+    ],
+    "status": "documented",
+    "urls": {},
+    "verification_scope": "Metadata conversion only. Saved results are inherited evidence; no new scientific execution or full-text review."
+  },
+  "description": "Metadata record describing an atlas bibliography resource. Source-preserving metadata for bibliography 103a4142c18d00e1aa0fa1cd. See the original record for evidence and limitations.",
+  "developed_by": [
+    "Hiroshi Koyama (NaN metadata)"
+  ],
+  "extension": {
+    "accessibility": {
+      "access": {
+        "current_location": "https://hrkoyama.github.io/catalog/atlas-forces-reading.json"
+      },
+      "access_policy": {
+        "access_level": "Open"
+      }
+    },
+    "discoverability": {
+      "authors": [
+        {
+          "person": {
+            "email": "hrkoyamacontact@gmail.com",
+            "family_name": "Koyama",
+            "given_name": "Hiroshi"
+          }
+        }
+      ],
+      "contact": {
+        "person": {
+          "email": "hrkoyamacontact@gmail.com",
+          "family_name": "Koyama",
+          "given_name": "Hiroshi"
+        }
+      },
+      "datacard": {
+        "change_log": [
+          {
+            "change_date": "2026-12-21",
+            "datacard_version": "1.1.0",
+            "summary": "Registry-native Markdown and standard relationship conversion from the public Atlas. No new scientific run or external Registry registration."
+          }
+        ],
+        "created_by": [
+          {
+            "contribution_date": "2026-12-18",
+            "creator": {
+              "software": {
+                "identifier": {
+                  "type": "local",
+                  "value": "openai-codex"
+                },
+                "name": "OpenAI Codex",
+                "relationship": "used_to_create"
+              }
+            },
+            "description": "AI-assisted metadata preparation from the public resource; no human review asserted."
+          }
+        ],
+        "created_date": "2026-12-18",
+        "creation_method": "Automated",
+        "datacard_version": "1.1.0",
+        "filename": "genesis_datacard_nma_bibliography_103a4142c18d00e1aa0fa1cd.md",
+        "id": {
+          "type": "local",
+          "value": "nma-bibliography-103a4142c18d00e1aa0fa1cd-metadata"
+        },
+        "language": "en",
+        "sensitivity": {
+          "classified_status": "No",
+          "cui_status": "No",
+          "overall_sensitivity": "Public",
+          "source_marking_scheme": "None",
+          "source_marking_string": "not_applicable",
+          "ucni_status": "No"
+        },
+        "template_version": "2.0.0",
+        "updated_date": "2026-12-21"
+      },
+      "dataset_description": {
+        "dataset_summary": "Metadata record for bibliography 103a4142c18d00e1aa0fa1cd. Original scientific scope and rights are retained.",
+        "keywords": [
+          "bibliography",
+          "103a4142c18d00e1aa0fa1cd",
+          "Ab initio calculation of force constants and equilibrium geometries in polyatomic molecules. I. Theory"
+        ]
+      },
+      "dataset_publisher": {
+        "name": "Hiroshi Koyama"
+      },
+      "identification": {
+        "name": "Ab initio calculation of force constants and equilibrium geometries in polyatomic molecules. I. Theory",
+        "primary_id": {
+          "type": "url",
+          "value": "https://hrkoyama.github.io/catalog/atlas-forces-reading.json"
+        },
+        "version": "1.0.0"
+      },
+      "product_type": "Collection",
+      "release_status": "Published",
+      "research_organizations": [],
+      "sensitivity": {
+        "classified_status": "No",
+        "cui_status": "No",
+        "overall_sensitivity": "Public",
+        "source_marking_scheme": "None",
+        "source_marking_string": "not_applicable",
+        "ucni_status": "No"
+      },
+      "sponsor_organizations": [],
+      "workflow": {
+        "state": "Published"
+      }
+    },
+    "supports_accessibility": "Yes",
+    "supports_ai_usability": "No",
+    "supports_discoverability": "Yes",
+    "supports_governed_use": "No",
+    "supports_interoperability": "No",
+    "supports_reusability": "No"
+  },
+  "id": "nma-bibliography-103a4142c18d00e1aa0fa1cd",
+  "io_contract": {
+    "dataset_role": "final",
+    "input_modes": [],
+    "modalities": [
+      "text"
+    ],
+    "output_modes": [
+      "application/json",
+      "text/markdown"
+    ],
+    "task_tags": [
+      "resource-discovery"
+    ]
+  },
+  "keywords": [
+    "bibliography",
+    "103a4142c18d00e1aa0fa1cd",
+    "Ab initio calculation of force constants and equilibrium geometries in polyatomic molecules. I. Theory"
+  ],
+  "last_updated": "2026-12-21",
+  "name": "Ab initio calculation of force constants and equilibrium geometries in polyatomic molecules. I. Theory",
+  "persistent_id": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#nma-bibliography-103a4142c18d00e1aa0fa1cd",
+  "relationships": [],
+  "science": [
+    "applied-mathematics",
+    "computational-science"
+  ],
+  "sensitivity": "general",
+  "version": "1.1.0",
+  "xCard": {
+    "card_type": "data",
+    "version": "0.1"
+  }
+}
+---
+
 # Ab initio calculation of force constants and equilibrium geometries in polyatomic molecules. I. Theory
 
 Metadata record describing an atlas bibliography resource. Source-preserving metadata for bibliography 103a4142c18d00e1aa0fa1cd. See the original record for evidence and limitations.
 
-Source: https://hrkoyama.github.io/catalog/atlas-forces-reading.json
+## Identity and scope
 
-ID: nma-bibliography-103a4142c18d00e1aa0fa1cd
-
-Status: documented
-
-JSON: nma-bibliography-103a4142c18d00e1aa0fa1cd.json
+- Card ID: nma-bibliography-103a4142c18d00e1aa0fa1cd
+- Record type: bibliography
+- Status: documented
 
 Metadata conversion only. Saved results are inherited evidence; no new scientific execution or full-text review.
 
 Original per-resource rights apply. No blanket license or AI-use permission is inferred.
+
+## Sources and evidence
+
+https://hrkoyama.github.io/catalog/atlas-forces-reading.json
+
+- JSON pointer: /references/8
+- Source SHA256: 453865159c641ec1e24254124b6e5f2c1c2d617128d6128dd34c6e57275c826e
+
+https://hrkoyama.github.io/catalog/atlas-method-primary-references.json
+
+- JSON pointer: /references/70
+- Source SHA256: 93639412281f3796c1ccc1d8ba4c68a2459c0b818219feef271f6ba0ded0cf90

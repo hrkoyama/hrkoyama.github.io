@@ -8,7 +8,12 @@
     "name",
     "description",
     "extension",
-    "atlas"
+    "atlas",
+    "developed_by",
+    "last_updated",
+    "io_contract",
+    "relationships",
+    "persistent_id"
   ],
   "properties": {
     "xCard": {
@@ -48,7 +53,7 @@
       ],
       "properties": {
         "schema_version": {
-          "const": "1.0.0"
+          "const": "2.0.0"
         },
         "resource_kind": {
           "enum": [
@@ -105,5 +110,10 @@
         }
       }
     }
-  }
+  },
+  "allOf": [
+    {
+      "$ref": "genesis-xcard.schema.json"
+    }
+  ]
 }

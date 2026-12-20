@@ -347,6 +347,10 @@ AGENT_ROUTING_JSON = frozenset({
 
 
 XCARD_SITE_TOOLS = frozenset({
+    'scripts/atlas_xcard_contract.py','scripts/fetch-modcon-sources.py','scripts/verify-modcon-xcards.py','scripts/import-modcon-xcards.py',
+    'docs/licenses/genesis-xcard-LICENSE.txt','docs/licenses/genesis-xcard-NOTICE.txt',
+    'numerical-methods-atlas/xcard/demo.js','numerical-methods-atlas/xcard/catalog/native-manifest.json',
+    'numerical-methods-atlas/xcard/catalog/nan-modcon-xcards.zip','numerical-methods-atlas/xcard/catalog/overview/genesis_datacard_nan_atlas_agent_resource_catalog.md',
     'scripts/atlas_xcards.py','scripts/build-atlas-xcards.py','scripts/validate-atlas-xcard-schema.py',
     'scripts/test_atlas_xcards.py','scripts/site_ci_reuse.py','scripts/test_site_ci_reuse.py',
     'scripts/xcard-browser.spec.mjs','scripts/fixtures/legacy-query-source.mjs',

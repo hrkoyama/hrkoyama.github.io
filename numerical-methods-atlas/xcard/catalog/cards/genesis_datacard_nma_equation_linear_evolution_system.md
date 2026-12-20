@@ -1,15 +1,265 @@
+---
+{
+  "atlas": {
+    "description": {
+      "en": "Each example distinguishes physical time in damped rotation from pseudo-time used to reduce steady residuals.",
+      "ja": "減衰回転の物理時刻と、定常残差を減衰させる擬似時間を例ごとに区別します。"
+    },
+    "legacy_id": "linear-evolution-system",
+    "metadata_author_scope": "Authors/contact describe the atlas metadata, not authorship of third-party publications or software.",
+    "missing_metadata": [
+      "Resource-specific rights must be read at the original source."
+    ],
+    "modcon": {
+      "content_type": "text/vnd.genesis.data-card+markdown",
+      "registry_type": "data_card",
+      "schema_sha256": "a211d3f94d8999654a54f876c1d43accb47d3dce7836f2066b193ccc1fb3ced0",
+      "upstream_commit": "162659aa0aec6e6926d75c85e2621aecd1153767"
+    },
+    "name": {
+      "en": "Finite-dimensional linear evolution systems",
+      "ja": "有限次元の線形発展系"
+    },
+    "records": [
+      {
+        "chapter": "time-integration",
+        "coverage_scope": "Fixed educational models; see each release for inputs, reference qualification and limits.",
+        "formula": [
+          "\\dot y=Ay+b"
+        ],
+        "group": "physical",
+        "id": "linear-evolution-system",
+        "name": {
+          "en": "Finite-dimensional linear evolution systems",
+          "ja": "有限次元の線形発展系"
+        },
+        "note": {
+          "en": "Each example distinguishes physical time in damped rotation from pseudo-time used to reduce steady residuals.",
+          "ja": "減衰回転の物理時刻と、定常残差を減衰させる擬似時間を例ごとに区別します。"
+        },
+        "status": "local-example",
+        "supplemental_examples": [
+          "rk45-dense-events",
+          "jameson-steady-linear-modes"
+        ]
+      }
+    ],
+    "related_cards": [
+      "NMA-C-000080",
+      "NMA-C-000136"
+    ],
+    "resource_kind": "equation",
+    "rights_scope": "Original per-resource rights apply. No blanket license or AI-use permission is inferred.",
+    "schema_version": "2.0.0",
+    "sources": [
+      {
+        "path": "catalog/atlas-equations.json",
+        "pointer": "/equations/74",
+        "record_sha256": "252607dd659edaff9eae1742f94aa139930c9d1cdec8e89e148495efd8d0e0be",
+        "sha256": "ecf174410cb43ef1f584f0c3cb50dd790ecc5a41db7bc0040e63b14ba91716a8",
+        "url": "https://hrkoyama.github.io/catalog/atlas-equations.json"
+      }
+    ],
+    "status": "local-example",
+    "urls": {},
+    "verification_scope": "Metadata conversion only. Saved results are inherited evidence; no new scientific execution or full-text review."
+  },
+  "description": "Metadata record describing an atlas equation resource. Each example distinguishes physical time in damped rotation from pseudo-time used to reduce steady residuals.",
+  "developed_by": [
+    "Hiroshi Koyama (NaN metadata)"
+  ],
+  "extension": {
+    "accessibility": {
+      "access": {
+        "current_location": "https://hrkoyama.github.io/catalog/atlas-equations.json"
+      },
+      "access_policy": {
+        "access_level": "Open"
+      }
+    },
+    "discoverability": {
+      "authors": [
+        {
+          "person": {
+            "email": "hrkoyamacontact@gmail.com",
+            "family_name": "Koyama",
+            "given_name": "Hiroshi"
+          }
+        }
+      ],
+      "contact": {
+        "person": {
+          "email": "hrkoyamacontact@gmail.com",
+          "family_name": "Koyama",
+          "given_name": "Hiroshi"
+        }
+      },
+      "datacard": {
+        "change_log": [
+          {
+            "change_date": "2026-12-21",
+            "datacard_version": "1.1.0",
+            "summary": "Registry-native Markdown and standard relationship conversion from the public Atlas. No new scientific run or external Registry registration."
+          }
+        ],
+        "created_by": [
+          {
+            "contribution_date": "2026-12-18",
+            "creator": {
+              "software": {
+                "identifier": {
+                  "type": "local",
+                  "value": "openai-codex"
+                },
+                "name": "OpenAI Codex",
+                "relationship": "used_to_create"
+              }
+            },
+            "description": "AI-assisted metadata preparation from the public resource; no human review asserted."
+          }
+        ],
+        "created_date": "2026-12-18",
+        "creation_method": "Automated",
+        "datacard_version": "1.1.0",
+        "filename": "genesis_datacard_nma_equation_linear_evolution_system.md",
+        "id": {
+          "type": "local",
+          "value": "nma-equation-linear-evolution-system-metadata"
+        },
+        "language": "en",
+        "sensitivity": {
+          "classified_status": "No",
+          "cui_status": "No",
+          "overall_sensitivity": "Public",
+          "source_marking_scheme": "None",
+          "source_marking_string": "not_applicable",
+          "ucni_status": "No"
+        },
+        "template_version": "2.0.0",
+        "updated_date": "2026-12-21"
+      },
+      "dataset_description": {
+        "dataset_summary": "Metadata record for equation linear-evolution-system. Original scientific scope and rights are retained.",
+        "keywords": [
+          "equation",
+          "linear-evolution-system",
+          "有限次元の線形発展系",
+          "Finite-dimensional linear evolution systems"
+        ]
+      },
+      "dataset_publisher": {
+        "name": "Hiroshi Koyama"
+      },
+      "identification": {
+        "name": "Finite-dimensional linear evolution systems",
+        "primary_id": {
+          "type": "url",
+          "value": "https://hrkoyama.github.io/catalog/atlas-equations.json"
+        },
+        "version": "1.0.0"
+      },
+      "product_type": "Collection",
+      "release_status": "Published",
+      "research_organizations": [],
+      "sensitivity": {
+        "classified_status": "No",
+        "cui_status": "No",
+        "overall_sensitivity": "Public",
+        "source_marking_scheme": "None",
+        "source_marking_string": "not_applicable",
+        "ucni_status": "No"
+      },
+      "sponsor_organizations": [],
+      "workflow": {
+        "state": "Published"
+      }
+    },
+    "supports_accessibility": "Yes",
+    "supports_ai_usability": "No",
+    "supports_discoverability": "Yes",
+    "supports_governed_use": "No",
+    "supports_interoperability": "No",
+    "supports_reusability": "No"
+  },
+  "id": "nma-equation-linear-evolution-system",
+  "io_contract": {
+    "dataset_role": "final",
+    "input_modes": [],
+    "modalities": [
+      "text"
+    ],
+    "output_modes": [
+      "application/json",
+      "text/markdown"
+    ],
+    "task_tags": [
+      "resource-discovery"
+    ]
+  },
+  "keywords": [
+    "equation",
+    "linear-evolution-system",
+    "有限次元の線形発展系",
+    "Finite-dimensional linear evolution systems"
+  ],
+  "last_updated": "2026-12-21",
+  "name": "Finite-dimensional linear evolution systems",
+  "persistent_id": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#nma-equation-linear-evolution-system",
+  "relationships": [
+    {
+      "target": "NMA-C-000080",
+      "target_label": "Real-space mode damping with steady multistage RK",
+      "type": "references"
+    },
+    {
+      "target": "NMA-C-000136",
+      "target_label": "RK45: embedded errors, dense output and events",
+      "type": "references"
+    }
+  ],
+  "science": [
+    "applied-mathematics",
+    "computational-science"
+  ],
+  "sensitivity": "general",
+  "version": "1.1.0",
+  "xCard": {
+    "card_type": "data",
+    "version": "0.1"
+  }
+}
+---
+
 # Finite-dimensional linear evolution systems
 
 Metadata record describing an atlas equation resource. Each example distinguishes physical time in damped rotation from pseudo-time used to reduce steady residuals.
 
-Source: https://hrkoyama.github.io/catalog/atlas-equations.json
+## Identity and scope
 
-ID: nma-equation-linear-evolution-system
-
-Status: local-example
-
-JSON: nma-equation-linear-evolution-system.json
+- Card ID: nma-equation-linear-evolution-system
+- Record type: equation
+- Status: local-example
 
 Metadata conversion only. Saved results are inherited evidence; no new scientific execution or full-text review.
 
 Original per-resource rights apply. No blanket license or AI-use permission is inferred.
+
+## Sources and evidence
+
+https://hrkoyama.github.io/catalog/atlas-equations.json
+
+- JSON pointer: /equations/74
+- Source SHA256: ecf174410cb43ef1f584f0c3cb50dd790ecc5a41db7bc0040e63b14ba91716a8
+
+## 日本語
+
+有限次元の線形発展系
+
+減衰回転の物理時刻と、定常残差を減衰させる擬似時間を例ごとに区別します。
+
+原資料・恒久ID・改訂・科学的な確認範囲は構造化データとリンク先に保持しています。
+
+## Referenced cards
+
+- NMA-C-000080 — Real-space mode damping with steady multistage RK
+- NMA-C-000136 — RK45: embedded errors, dense output and events

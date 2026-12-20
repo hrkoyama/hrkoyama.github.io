@@ -87,11 +87,21 @@ jobs:
           else
             python3 -B scripts/check-search-update.py $([ "$SITE_VALIDATION_SCOPE" = policy ] && printf '%s' '--scope hpci')
           fi
-      - name: Validate xCard schemas
-        if: needs.plan.outputs.reuse != 'true' && needs.plan.outputs.scope == 'atlas'
+      - name: Validate native xCards and pinned upstream interoperability
+        if: needs.plan.outputs.reuse != 'true' && needs.plan.outputs.scope != 'policy'
         run: |
-          python3 -m pip install --disable-pip-version-check jsonschema==4.26.0
-          python3 -B scripts/validate-atlas-xcard-schema.py
+          python3 -m pip install --disable-pip-version-check --no-cache-dir jsonschema==4.26.0 PyYAML==6.0.3 linkml==1.10.0 fastapi==0.138.0 httpx==0.28.1 aiobotocore==3.7.0
+          python3 -B scripts/validate-atlas-xcard-schema.py --report test-results/modcon/static.json
+          python3 -B scripts/fetch-modcon-sources.py --destination "$RUNNER_TEMP/modcon-sources"
+          python3 -m pip install --disable-pip-version-check --no-cache-dir --no-deps -e "$RUNNER_TEMP/modcon-sources/registry/app"
+          python3 -B scripts/verify-modcon-xcards.py --registry-source "$RUNNER_TEMP/modcon-sources/registry/app" --engine-source "$RUNNER_TEMP/modcon-sources/engine/app" --report test-results/modcon/upstream.json
+      - name: Retain native xCard validation evidence
+        if: always() && needs.plan.outputs.reuse != 'true'
+        uses: actions/upload-artifact@v4
+        with:
+          name: modcon-xcard-validation
+          path: test-results/modcon/
+          if-no-files-found: ignore
       - name: Check active public links and search data
         if: needs.plan.outputs.reuse != 'true'
         run: |

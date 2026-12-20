@@ -2,7 +2,7 @@
 
 ## xCardとCIの効率化（2026-12-18）
 
-xCardは `scripts/build-atlas-xcards.py` で公開台帳からまとめて生成する。通常は `--check` で入力と出力のSHA256、原レコード、恒久IDと関連カードを照合し、生成器変更時には `--regenerate-check` も行う。カードの独自項目は `atlas`、標準Data Card項目は `extension`。`validate-atlas-xcard-schema.py` は双方を検証するが、ModCon Registry全体の適合とはしない。
+xCardは `scripts/build-atlas-xcards.py` で公開台帳からまとめて生成する。通常は `--check` で入力と出力のSHA256、原レコード、恒久IDと関連カードを照合し、生成器変更時には `--regenerate-check` も行う。カードの独自項目は `atlas`、標準Data Card項目は `extension`。`validate-atlas-xcard-schema.py` は双方と公式spineを検証する。固定版の公式Registry APIのメモリ内登録・読み戻しとEngine解析も既存CI内で全件確認する。外部登録、S3永続化、検索モデル実行とは区別する。[ModCon用xCardの利用・仕様](docs/modcon-xcards.md)を参照。
 
 Public site checksの `atlas` scopeはアトラス・必要な検索資産だけを取得する。科学ZIPを取得せず、atlas分野のreceipt検査・カード全件照合・対象Node検査・日英と画面幅のブラウザー検査を行う。未知のファイルと科学入力は既存のfull判定を維持する。科学追試は既存の専用workflowで独立した判定を続ける。これらを一つの全サイト再生成へ戻さない。
 

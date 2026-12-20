@@ -9,7 +9,7 @@ const messages = {
     states: {documented:'資料あり','educational-example':'教育用実行例','local-example':'実行例あり',planned:'整備予定',reading:'解説あり','reading-only':'解説のみ','saved-output':'保存出力','source-catalog':'原台帳','versioned-source':'版付き実装'},
     query:'名称・ID・説明',placeholder:'例：Poisson、WENO、NMA-P-000001',list:'カード一覧',empty:'該当するカードがありません。',unknown:'指定されたカードIDはありません。',
     loadError:'読み込みに失敗しました: ',hashError:'カードのハッシュが一致しません。再読み込みしてください。',fatal:'読み込みを完了できませんでした。再読み込みするか、全件索引を直接開いてください。',
-    legacy:'元のID',status:'状態',verification:'検証範囲',rights:'権利',download:'JSONをダウンロード',copy:'JSONをコピー',copied:'コピーしました',copyError:'下のJSONを選択してコピーしてください',
+    legacy:'元のID',status:'状態',verification:'検証範囲',rights:'権利',native:'ModCon xCard（Markdown）を取得',nativeView:'登録用Markdown（YAML前付け付き）',download:'JSONをダウンロード',copy:'JSONをコピー',copied:'コピーしました',copyError:'下のJSONを選択してコピーしてください',
     sources:'原資料・公開ページ',related:'関連カード',noRelated:'元台帳に明示された関連カードはありません。',fullJSON:'完全なカード JSON',
     pageNames:{ja:'日本語のページ',en:'英語のページ',source:'原資料のページ'},fallback:'英語のメタデータは未記載です。元の表記を表示しています。',
     verificationScope:'メタデータの変換のみ。保存結果は元資料の検証根拠を引き継ぎ、今回の数値再実行や文献全文の新規確認を意味しません。',
@@ -20,7 +20,7 @@ const messages = {
     states: {documented:'Documented','educational-example':'Educational example','local-example':'Local example',planned:'Planned',reading:'Reading available','reading-only':'Reading only','saved-output':'Saved output','source-catalog':'Source catalog','versioned-source':'Versioned implementation'},
     query:'Name, ID or description',placeholder:'e.g. Poisson, WENO, NMA-P-000001',list:'Card list',empty:'No cards match your search.',unknown:'The requested card ID was not found.',
     loadError:'Could not load the resource: ',hashError:'The card checksum does not match. Please reload the page.',fatal:'Loading could not be completed. Reload the page or open the complete index directly.',
-    legacy:'Legacy ID',status:'Status',verification:'Verification scope',rights:'Rights',download:'Download JSON',copy:'Copy JSON',copied:'Copied',copyError:'Select and copy the JSON below.',
+    legacy:'Legacy ID',status:'Status',verification:'Verification scope',rights:'Rights',native:'Download ModCon xCard (Markdown)',nativeView:'Registry Markdown with YAML front matter',download:'Download JSON',copy:'Copy JSON',copied:'Copied',copyError:'Select and copy the JSON below.',
     sources:'Sources and public pages',related:'Related cards',noRelated:'The source registry declares no related cards.',fullJSON:'Complete card JSON',
     pageNames:{ja:'Japanese page',en:'English page',source:'Source page'},fallback:'English metadata is not available; the original wording is shown.',
     verificationScope:'Metadata conversion only. Saved results are inherited evidence; no new scientific execution or full-text review.',
@@ -43,7 +43,7 @@ function safeURL(value) {
   try { const url=new URL(value,location.href); return ['http:','https:'].includes(url.protocol) ? url.href : null; }
   catch { return null; }
 }
-async function checked(url, expected) {
+async function checked(url, expected, plain=false) {
   const response=await fetch(url);
   if (!response.ok) throw Error(text.loadError+response.status);
   const bytes=await response.arrayBuffer();
@@ -52,7 +52,7 @@ async function checked(url, expected) {
     const hex=[...new Uint8Array(digest)].map(value=>value.toString(16).padStart(2,'0')).join('');
     if (hex!==expected) throw Error(text.hashError);
   }
-  return JSON.parse(new TextDecoder().decode(bytes));
+  const value=new TextDecoder().decode(bytes); return plain?value:JSON.parse(value);
 }
 function render() {
   const query=$('query').value.normalize('NFKC').toLowerCase(), kind=$('kind').value, state=$('state').value;
@@ -81,6 +81,8 @@ async function select() {
   try {
     const card=await checked(row.url,row.sha256);
     if (ticket!==sequence) return;
+    const markdown=await checked(row.markdown_url,row.markdown_sha256,true);
+    if(ticket!==sequence)return;
     const atlas=card.atlas, detail=$('detail');
     detail.replaceChildren(node('span',kindLabel(row.kind),'pill'),node('h2',localized(atlas.name,card.name)));
     if (language==='ja'&&atlas.name.en) detail.append(node('p',atlas.name.en,'meta'));
@@ -94,7 +96,7 @@ async function select() {
     }
     detail.append(fields);
     const actions=node('div',undefined,'actions'), download=link(text.download,row.url);
-    download.download=card.id+'.json'; actions.append(download);
+    download.download=card.id+'.json'; const native=link(text.native,row.markdown_url);native.download=card.id+'.md'; actions.append(native,download);
     const copy=node('button',text.copy);
     copy.onclick=async()=>{
       try { await navigator.clipboard.writeText(JSON.stringify(card,null,2)); copy.textContent=text.copied; }
@@ -120,7 +122,7 @@ async function select() {
     detail.append(related);
     const disclosure=node('details');
     disclosure.append(node('summary',text.fullJSON),node('pre',JSON.stringify(card,null,2)));
-    detail.append(disclosure); render();
+    const nativeDisclosure=node('details');nativeDisclosure.append(node('summary',text.nativeView),node('pre',markdown));detail.append(nativeDisclosure,disclosure); render();
   } catch(error) { $('message').textContent=error.message; }
 }
 $('query').placeholder=text.placeholder;

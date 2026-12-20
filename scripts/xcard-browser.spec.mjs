@@ -9,7 +9,7 @@ test('all-card catalog filters, follows identities, downloads and fits the viewp
  await page.locator('#cards .item').click();await expect(page.locator('#detail')).toContainText('NMA-P-000001');
  await expect(page.locator('#detail h2')).toHaveText(info.project.metadata.language==='en'?'Periodic sine-wave advection':'周期正弦波の線形移流');
  await expect(page.locator('#detail dd').nth(2)).toHaveText(info.project.metadata.language==='en'?'Saved output':'保存出力');
- const pending=page.waitForEvent('download');await page.locator('#detail a[download]').click();const download=await pending;expect(download.suggestedFilename()).toBe('NMA-P-000001.json');
+ const pending=page.waitForEvent('download');await page.locator('#detail a[download$=".json"]').click();const download=await pending;expect(download.suggestedFilename()).toBe('NMA-P-000001.json');
  await page.locator('#query').fill('');await page.locator('#kind').selectOption('method');
  await expect(page.locator('#status')).toContainText(index.counts.method+' /');
  await page.locator('#query').fill('存在しないカードを探す');await expect(page.locator('#cards')).toContainText(info.project.metadata.language==='en'?'No cards match your search.':'該当するカードがありません');
@@ -58,14 +58,15 @@ test('catalog content follows the language and switching preserves the selected 
  await expect(page.locator('#kind option[value="method"]')).toHaveText((language==='en'?'Method':'手法')+' ('+index.counts.method+')');
  await expect(page.locator('#detail h3').first()).toHaveText(language==='en'?'Sources and public pages':'原資料・公開ページ');
  await expect(page.locator('#detail .related a').first()).toHaveText(index.cards.find(row=>row.id==='NMA-C-000001').name[language]);
+ await expect(page.locator('#detail a[download$=".md"]')).toHaveAttribute('href',/cards\/NMA-P-000001[.]md$/);
  await expect(page.locator('#detail button')).toHaveText(language==='en'?'Copy JSON':'JSONをコピー');
- const download=await page.locator('#detail a[download]').getAttribute('href');
+ const download=await page.locator('#detail a[download$=".json"]').getAttribute('href');
  await page.getByRole('link',{name:other==='en'?'English':'日本語',exact:true}).click();
  await expect(page).toHaveURL(new RegExp('[?]lang='+other+'#NMA-P-000001$'));
  await expect(page.locator('html')).toHaveAttribute('lang',other);
  await expect(page.getByRole('heading',{level:1})).toHaveText(headings[other],{useInnerText:true});
  await expect(page.locator('#detail h2')).toHaveText(names[other]);
- await expect(page.locator('#detail a[download]')).toHaveAttribute('href',download);
+ await expect(page.locator('#detail a[download$=".json"]')).toHaveAttribute('href',download);
  expect(await page.evaluate(()=>document.documentElement.scrollWidth>innerWidth)).toBe(false);
 });
 
@@ -82,6 +83,7 @@ test('single-card demo localizes its content, tabs and save notices without chan
  await expect(page.locator('.site-content-note')).toHaveCount(0);
  await expect(page.getByRole('tablist',{name:language==='en'?'Card display format':'カードの表示形式',exact:true})).toBeVisible();
  await expect(page.locator('#tab-key')).toHaveText(language==='en'?'Key fields':'主要フィールド',{useInnerText:true});
+ await expect(page.locator('html')).toHaveAttribute('data-card-ready','true');
  await page.locator('#tab-json').click();await expect(page.locator('#tab-json')).toHaveAttribute('aria-selected','true');
  expect(JSON.parse(await page.locator('#code').textContent())).toEqual(expected);
  for(const [id,extension]of [['yaml','yaml'],['md','md']]){
