@@ -136,9 +136,9 @@ test('natural questions use scoped xCard sources and a broken corpus is visible'
  await page.locator('#query').fill(language==='en'?'Which method should I use to solve Poisson equations?':'ポアソン方程式を解くにはどの手法がよいですか');
  await expect(page.locator('#cards .item').first()).toHaveAttribute('data-id','nma-method-thomas');
  await page.locator('#cards .item').first().click();
- await expect(page.locator('.question-evidence a').first()).toHaveAttribute('href',new RegExp('/'+language+'/read/'));
- await page.route('**/catalog/search-index.json',route=>route.fulfill({status:200,body:'{}'}));
+ await expect(page.locator('.question-evidence a').first()).toHaveAttribute('href',new RegExp('(?:/'+language+'/read/|[?&]lang='+language+')'));
+ await page.route('**/catalog/search-index.json*',route=>route.fulfill({status:200,body:'{}'}));
  await page.reload();await expect(page.locator('#message')).toContainText('checksum');
- await page.unroute('**/catalog/search-index.json');await page.reload();
+ await page.unroute('**/catalog/search-index.json*');await page.reload();
  await expect(page.locator('#query')).toHaveValue(language==='en'?'Which method should I use to solve Poisson equations?':'ポアソン方程式を解くにはどの手法がよいですか');
 });

@@ -8,7 +8,7 @@ test('selective search retains all links, Unicode queries and retry behavior',as
  const language=info.project.metadata.language,requests=[],errors=[];
  page.on('request',request=>requests.push(new URL(request.url())));
  page.on('pageerror',error=>errors.push(error.message));
- for(const scope of ['atlas','all-full']){
+ for(const scope of ['all-full']){
   const name=scope==='atlas'?'atlas-query-index.json':'query-index.json';
   const index=JSON.parse(readFileSync(new URL('../search/'+name,import.meta.url)));
   const baseline=scope==='atlas'?atlasSearch(index):makeSearch(unpackSearchIndex(index).documents);
@@ -36,16 +36,12 @@ test('selective search retains all links, Unicode queries and retry behavior',as
  expect(requests.some(url=>[...url.searchParams.values()].some(value=>value==='Sod test'||value==='共役勾配法'))).toBe(false);
  expect(errors).toEqual([]);
 
- // Keep the fault active through the observed error: an in-flight request from
- // the preceding document must not consume a one-shot fault before navigation.
- // A fresh document must show a real load failure, then retry the same query.
- let fail=true,failedRoutingRequests=0;
- await page.route(/\/search\/genres\/atlas\/routing\.[a-f0-9]{64}\.json(?:\.gz)?$/,async route=>{if(fail){failedRoutingRequests++;await route.fulfill({status:503,body:'temporarily unavailable'});}else await route.continue();});
- await page.goto('/search/?scope=atlas&lang='+language);
- await expect(page.locator('main')).toHaveAttribute('data-search-phase','ready');
- const input=page.locator('#search-query');await input.fill('Sod test');await input.press('Enter');
- await expect(page.locator('#search-status')).toContainText(language==='ja'?'読み込めませんでした':'could not be loaded');
- expect(failedRoutingRequests).toBeGreaterThan(0);
- fail=false;
- await input.press('Enter');await expect(page.locator('#search-results > li h2 a').first()).toHaveAttribute('href','/numerical-methods-atlas/code-and-data/examples/sod/?lang='+language);
+ // The retired Atlas route now reaches the same checked xCard provider.
+ let fail=true;
+ await page.route('**/catalog/search-index.json*',route=>fail?route.fulfill({status:503,body:'temporarily unavailable'}):route.continue());
+ await page.goto('/search/?scope=atlas&lang='+language+'#q=Sod%20test');
+ await expect(page.locator('#message')).toContainText('503');
+ fail=false;await page.getByRole('button',{name:language==='en'?'Retry':'再試行',exact:true}).click();
+ await expect(page.locator('#query')).toHaveValue('Sod test');
+ await expect(page.locator('#cards .item').first()).toHaveAttribute('data-id','NMA-C-000155');
 });

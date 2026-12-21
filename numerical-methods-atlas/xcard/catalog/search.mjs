@@ -65,10 +65,12 @@ export function createXCardSearch(corpus,engineModule){
   function search(query='',language='ja',{kind='',status='',limit=50}={}){
     query=String(query).trim().slice(0,500);
     if(!['ja','en'].includes(language)||!Number.isInteger(limit)||limit<1||limit>2000)throw Error('Invalid xCard search options');
-    const eligible=card=>(!kind||card.kind===kind)&&(!status||card.status===status);
-    if(!query)return {query,mode:'browse',cards:corpus.cards.filter(eligible),results:[],matched:corpus.cards.filter(eligible).length};
+    const inputQuery=query,booksOnly=/(?:^|\s)type:book(?=\s|$)/i.test(query),papersOnly=/(?:^|\s)type:paper(?=\s|$)/i.test(query);
+    query=query.replace(/(?:^|\s)type:(?:book|paper)(?=\s|$)/ig,' ').trim();
+    const eligible=card=>(!kind||card.kind===kind)&&(!status||card.status===status)&&(!booksOnly||card.publication_types?.includes('book'))&&(!papersOnly||card.publication_types?.some(type=>['article','inproceedings'].includes(type)));
+    if(!query)return {query:inputQuery,mode:'browse',cards:corpus.cards.filter(eligible),results:[],matched:corpus.cards.filter(eligible).length};
     const exact=cards.find(card=>normalize(card.id)===normalize(query));
-    if(exact)return {query,mode:'identity',cards:eligible(exact)?[{...exact,matches:[]}]:[],matched:eligible(exact)?1:0,results:[]};
+    if(exact)return {query:inputQuery,mode:'identity',cards:eligible(exact)?[{...exact,matches:[]}]:[],matched:eligible(exact)?1:0,results:[]};
     let rows=nativeResults(query,language),mode='keywords';
     if(!rows.length&&/(?:[?？]|どう|どの|したい|には|解く|教えて|適した|\b(?:what|which|how|where|why|should|could|would|recommend)\b)/i.test(query)){
       const normalized=normalize(query);
@@ -96,7 +98,7 @@ export function createXCardSearch(corpus,engineModule){
       const matches=selected.get(id).matches;
       if(matches.length<5&&!matches.some(item=>item.source_id===result.source_id))matches.push(result);
     }
-    return {query,mode,cards:[...selected.values()].slice(0,limit),matched:selected.size,results:all};
+    return {query:inputQuery,mode,cards:[...selected.values()].slice(0,limit),matched:selected.size,results:all};
   }
   return {cards:corpus.cards,byId,search,nativeResults,sourceIndexSHA256:corpus.source_index_sha256,cardIndexSHA256:corpus.card_index_sha256};
 }
@@ -105,7 +107,7 @@ export function loadXCardSearch({fetcher=globalThis.fetch,base=new URL('./',impo
   if(currentPromise)return currentPromise;
   currentPromise=(async()=>{
     async function read(name,limit){
-      const response=await fetcher(new URL(name,base));
+      const response=await fetcher(new URL(name,base),{cache:name.startsWith('search-receipt.')?'no-cache':'force-cache'});
       if(!response.ok)throw Error('xCard search resource unavailable: '+response.status);
       if(!response.body)throw Error('Empty xCard search response');
       const reader=response.body.getReader(),chunks=[];let length=0;
@@ -115,7 +117,7 @@ export function loadXCardSearch({fetcher=globalThis.fetch,base=new URL('./',impo
     }
     const receipt=JSON.parse(new TextDecoder().decode(await read('search-receipt.json',512*1024)));
     if(receipt.format!=='nan-xcard-search-receipt-v1'||receipt.output.path!=='search-index.json'||!HEX.test(receipt.output.sha256)||!HEX.test(receipt.engine_sha256))throw Error('Invalid xCard search receipt');
-    const raw=await read('search-index.json',24*1024*1024);
+    const raw=await read('search-index.json?v='+receipt.output.sha256.slice(0,12),24*1024*1024);
     const digest=await crypto.subtle.digest('SHA-256',raw);
     const hash=[...new Uint8Array(digest)].map(value=>value.toString(16).padStart(2,'0')).join('');
     if(hash!==receipt.output.sha256||raw.byteLength!==receipt.output.bytes)throw Error('xCard search checksum differs; reload to retry');

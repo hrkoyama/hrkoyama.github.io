@@ -364,7 +364,7 @@ AGENT_ROUTING_JSON = frozenset({
 })
 
 
-XCARD_SITE_TOOLS = frozenset(('site.js', 'scripts/site-chrome.mjs', 'frontend/atlas/app.js', 'frontend/search/home-search.js', 'frontend/search/search.js', 'scripts/build-xcard-search.mjs', 'scripts/xcard-search.test.mjs', 'scripts/fixtures/xcard-search-unification-2026-12-21.json', 'scripts/fixtures/genre-search-preservation.mjs', 'numerical-methods-atlas/xcard/entrypoints.mjs', 'numerical-methods-atlas/xcard/catalog/search.mjs', 'numerical-methods-atlas/xcard/catalog/search-index.json', 'numerical-methods-atlas/xcard/catalog/search-receipt.json')) | frozenset({
+XCARD_SITE_TOOLS = frozenset(('scripts/genre-preservation.test.mjs','scripts/atlas-home-landing.test.mjs','browser/atlas-smoke.spec.mjs','browser/search-partitions.spec.mjs')) | frozenset(('site.js', 'scripts/site-chrome.mjs', 'frontend/atlas/app.js', 'frontend/search/home-search.js', 'frontend/search/search.js', 'scripts/build-xcard-search.mjs', 'scripts/xcard-search.test.mjs', 'scripts/fixtures/xcard-search-unification-2026-12-21.json', 'scripts/fixtures/genre-search-preservation.mjs', 'numerical-methods-atlas/xcard/entrypoints.mjs', 'numerical-methods-atlas/xcard/catalog/search.mjs', 'numerical-methods-atlas/xcard/catalog/search-index.json', 'numerical-methods-atlas/xcard/catalog/search-receipt.json')) | frozenset({
     'scripts/atlas_xcard_contract.py','scripts/fetch-modcon-sources.py','scripts/verify-modcon-xcards.py','scripts/import-modcon-xcards.py',
     'docs/licenses/genesis-xcard-LICENSE.txt','docs/licenses/genesis-xcard-NOTICE.txt',
     'numerical-methods-atlas/xcard/demo.js','numerical-methods-atlas/xcard/catalog/native-manifest.json',

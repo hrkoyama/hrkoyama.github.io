@@ -16,9 +16,12 @@ export const browserFaultExtension={
 // predecessor. Earlier revisions and unknown edits still face the existing
 // strict preservation chain; numerical sources and expectations are untouched.
 export const linuxRepairSearchExtension=JSON.parse(readFileSync(new URL('./linux-repair-search-preservation-2026-12-18.json',import.meta.url)));
-const xcardUnification=JSON.parse(readFileSync(new URL('./xcard-search-unification-2026-12-21.json',import.meta.url)));
+export const xcardUnification=JSON.parse(readFileSync(new URL('./xcard-search-unification-2026-12-21.json',import.meta.url)));
+export function beforeXCardUnification(path,current){
+ const unified=xcardUnification.files[path];if(unified){if(sha(unified.before)!==unified.before_sha256)throw Error('Invalid xCard search predecessor');if(sha(current)===unified.reviewed_after_sha256)current=unified.before;}return current;
+}
 export function projectGenreSearchSource(path,current){
- const unified=xcardUnification.files[path];if(unified){if(sha(unified.before)!==unified.before_sha256)throw Error('Invalid xCard search predecessor');if(sha(current)===unified.reviewed_after_sha256)current=unified.before;}
+ current=beforeXCardUnification(path,current);
  const repair=linuxRepairSearchExtension.files[path];
  if(repair){
   if(sha(repair.before)!==repair.before_sha256)throw Error('Invalid Linux-repair preservation source');

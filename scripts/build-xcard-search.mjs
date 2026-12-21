@@ -23,7 +23,7 @@ const documents=atlasDocuments(unpackSearchIndex(native));
 const cards=index.cards.map(row=>{
   const raw=bytes(folder+row.url);if(sha(raw)!==row.sha256)throw Error('Card checksum differs: '+row.id);
   const card=JSON.parse(raw);
-  return {...row,description:card.description,keywords:card.keywords,urls:card.atlas.urls};
+  return {...row,description:card.description,keywords:card.keywords,urls:card.atlas.urls,publication_types:[...new Set(card.atlas.records.map(record=>record.type).filter(Boolean))]};
 });
 const overviewPath='numerical-methods-atlas/xcard/cards/genesis_datacard_nan_atlas_agent_resource_catalog.json';
 const overviewRaw=bytes(overviewPath),overviewCard=JSON.parse(overviewRaw);
@@ -54,7 +54,8 @@ function source(value){
     const local=new URL(path,root);
     sourceCache.set(path,{path,...(file?{git_blob_sha1:file.git_blob_sha1}:{source_card:overview.id}),...(existsSync(local)?{sha256:sha(readFileSync(local))}:{})});
   }
-  return {url,...sourceCache.get(path)};
+  const localized=new URL(value,'https://hrkoyama.github.io');
+  return {url:localized.pathname+localized.search+localized.hash,...sourceCache.get(path)};
 }
 const bindings={},methods={},statistics={typed:0,url:0,file:0,collection:0};
 const goalResources=[...new Map(goals.flatMap(goal=>goal.resources||[]).map(resource=>[resource.id,resource])).values()];

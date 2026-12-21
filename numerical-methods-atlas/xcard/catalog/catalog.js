@@ -75,9 +75,10 @@ function render() {
     }
     $('cards').append(anchor);
   }
+  const total=rows.length+(filtered.some(row=>row.overview)?1:0);
   $('status').textContent=language==='en'
-    ? `${result.matched} / ${rows.length} cards · ${Math.min(limit,filtered.length)} shown`
-    : `${result.matched} / ${rows.length}件 · ${Math.min(limit,filtered.length)}件表示`;
+    ? `${result.matched} / ${total} cards · ${Math.min(limit,filtered.length)} shown`
+    : `${result.matched} / ${total}件 · ${Math.min(limit,filtered.length)}件表示`;
   $('more').hidden=filtered.length<=limit;
   if (!filtered.length) $('cards').append(node('p',text.empty));
 }
@@ -151,21 +152,23 @@ $('query').disabled=true;
 $('query').placeholder=text.placeholder;
 $('query').setAttribute('aria-label',text.query);
 $('cards').setAttribute('aria-label',text.list);
+function selectionHint(){const detail=$('detail');detail.replaceChildren(node('h2',language==='en'?'Select a card':'カードを選択'),node('p',language==='en'?'Choose a result to inspect its scope, sources and related resources.':'候補を選ぶと、適用範囲・原資料・関連資源を確認できます。'));}
 function synchronize(){
   if(!provider)return;
   questionState={query:$('query').value,kind:$('kind').value,status:$('state').value,card:''};
   providerModule.then(({questionURL})=>history.replaceState(null,'',questionURL({...questionState,language})));
-  limit=50;++sequence;render();$('detail').replaceChildren();$('message').textContent='';
+  limit=50;++sequence;render();selectionHint();$('message').textContent='';
 }
 let debounce;
 $('query').addEventListener('input',()=>{clearTimeout(debounce);debounce=setTimeout(synchronize,180);});
+$('query').addEventListener('keydown',event=>{if(event.key==='Enter'){event.preventDefault();clearTimeout(debounce);synchronize();}});
 for(const id of ['kind','state'])$(id).addEventListener('input',synchronize);
 $('more').onclick=()=>{limit+=50;render();};
 async function navigate(){
   if(!provider)return;
   const {readQuestionState}=await providerModule;questionState=readQuestionState(location.href);
   $('query').value=questionState.query;$('kind').value=questionState.kind;$('state').value=questionState.status;
-  render();if(questionState.card)await select();else $('detail').replaceChildren();
+  render();if(questionState.card)await select();else selectionHint();
 }
 addEventListener('hashchange',navigate);addEventListener('popstate',navigate);
 async function initialize(){

@@ -27,7 +27,7 @@ function actualDestination(href) {
   return url;
 }
 
-test('the bilingual landing offers exactly one local search and the four requested entrances', () => {
+test('the bilingual landing offers one canonical xCard entry and the four requested entrances', () => {
   const expectedPaths = ['/numerical-methods-atlas/start/', '/numerical-methods-atlas/code-and-data/examples/', '/numerical-methods-atlas/explore/', '/numerical-methods-atlas/agent/'];
   assert.deepEqual(copy.ja.entries.map(entry => entry.title), ['目的から探す','まず計算を試す','体系的に読む','AIエージェントで使う']);
   for (const lang of ['ja','en']) {
@@ -36,10 +36,10 @@ test('the bilingual landing offers exactly one local search and the four request
     const choices = entries(html);
     assert.deepEqual(choices.map(entry => entry['data-home-entry']), ['goals','try','read','agent']);
     assert.equal((html.match(/<h1\b/g)||[]).length, 1);
-    assert.equal((html.match(/<form\b[^>]*\brole="search"/g)||[]).length, 1);
-    assert.equal((html.match(/\bid="home-search-input"/g)||[]).length, 1);
-    assert.ok(html.indexOf('home-search-form') < html.indexOf('home-entrypoints'), 'search precedes the four paths');
-    const order = ['landing-heading','landing-beginner','home-search-form','home-entrypoints','home-collection-grid','landing-about'].map(value=>html.indexOf(value));
+    assert.equal((html.match(/<form\b[^>]*\brole="search"/g)||[]).length, 0);
+    assert.equal((html.match(/\bid="home-search-input"/g)||[]).length, 0);
+    assert.ok(html.indexOf('home-search-static') < html.indexOf('home-entrypoints'), 'search precedes the four paths');
+    const order = ['landing-heading','landing-beginner','home-search-static','home-entrypoints','home-collection-grid','landing-about'].map(value=>html.indexOf(value));
     assert.ok(order.every((value,index)=>value>=0&&(index===0||value>order[index-1])), 'beginner, search, choices and inventories precede the long introduction');
     const about = html.match(/<details\b[^>]*class="page-width landing-about"[^>]*>[\s\S]*?<\/details>/)?.[0];
     assert.ok(about, 'the existing long introduction and AI kit remain available on demand');

@@ -27,6 +27,8 @@ test('natural questions, aliases, IDs and filtering use the same verified card i
   for(const language of ['ja','en'])assert.equal(service.search(query,language).cards[0].id,id);
  }
  assert.deepEqual(service.search('NMA-P-000001','en').cards.map(r=>r.id),['NMA-P-000001']);
+ assert.ok(service.search('type:book','en',{kind:'bibliography',limit:2000}).cards.every(row=>row.publication_types.includes('book')));
+ assert.ok(service.search('type:book','en',{kind:'bibliography',limit:2000}).matched>0);
  assert.equal(service.search('a-query-that-does-not-exist-87123','en').matched,0);
  assert.ok(service.search('','en',{kind:'method'}).cards.every(r=>r.kind==='method'));
  const broken=structuredClone(corpus);broken.bindings[Object.keys(broken.bindings)[0]].card_ids=['missing'];assert.throws(()=>createXCardSearch(broken,engine));
