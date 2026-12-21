@@ -39,9 +39,17 @@ function retire(){
   const label=document.querySelector('label[for="'+CSS.escape(field.id)+'"]');if(label)label.hidden=true;
   if(!retired.has(container)&&!container.querySelector('[data-xcard-entry]')){
    const kind=field.id.startsWith('method-query')?'method':field.id.startsWith('gallery-query')?'problem':field.id==='reading-filter'?'chapter':field.id==='reference-search'?'bibliography':'';
-   container.prepend(entry(kind));retired.add(container);
+   const jump=entry(kind);if(field.id==='home-search-input')jump.classList.add('home-search-static');container.prepend(jump);retired.add(container);
   }
-  if(container.matches('[data-site-search-form]'))container.querySelectorAll('button').forEach(button=>button.hidden=true);
+  if(container.matches('[data-site-search-form]')||field.id==='home-search-input'){container.querySelectorAll('button').forEach(button=>{button.hidden=true;button.disabled=true;button.style.setProperty('display','none','important');});}
+ });
+ // Some older rendered shells already contain a disabled hidden search input.
+ // Finish retiring that shell even when there is no remaining search-type input.
+ document.querySelectorAll('#home-search-form').forEach(form=>{
+  const controls=form.querySelector('.home-search-controls')||form;
+  let jump=controls.querySelector('[data-xcard-entry]');if(!jump){jump=entry();controls.prepend(jump);}
+  jump.classList.add('home-search-static');
+  controls.querySelectorAll('button').forEach(button=>{button.hidden=true;button.disabled=true;button.style.setProperty('display','none','important');});
  });
  document.querySelectorAll('a[href]').forEach(a=>{
   const u=new URL(a.getAttribute('href'),location.href);

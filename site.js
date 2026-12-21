@@ -2,7 +2,7 @@
   'use strict';
   // atlas-xcard-entrypoints:start
   if (location.pathname.startsWith('/numerical-methods-atlas/') || (location.pathname === '/search/' && new URLSearchParams(location.search).get('scope') === 'atlas')) {
-    import('/numerical-methods-atlas/xcard/entrypoints.mjs?v=20261221-1');
+    import('/numerical-methods-atlas/xcard/entrypoints.mjs?v=20261221-2');
   }
   // atlas-xcard-entrypoints:end
   const key = 'hrkoyama.home.language';

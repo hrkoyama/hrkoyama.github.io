@@ -65,6 +65,15 @@ export function homeSearchPage(){
  const lang=currentLanguage(),label=lang==='en'?'Search the Atlas with xCards →':'xCardでアトラスを検索 →';
  return `<section class="page-width home-search home-search-fallback"><a class="home-search-static" data-xcard-entry href="/numerical-methods-atlas/xcard/catalog/?lang=${lang}">${label}</a></section>`;
 }
+// Compatibility for archived callers; every live query uses the xCard provider.
+let sharedLoader;
+async function loadIndex(){
+ if(!sharedLoader)sharedLoader=import('./xcard/catalog/search.mjs').then(module=>module.loadXCardSearch()).then(service=>{
+  const search=(query,language)=>service.nativeResults(query,language).map(row=>row.legacy_result);
+  search.preview=async()=>[];return search;
+ }).catch(error=>{sharedLoader=null;throw error;});
+ return sharedLoader;
+}
 export function wireHomeSearch({load=loadIndex}={}){
  const form=document.getElementById('home-search-form');if(!form)return;
  const input=form.querySelector('input'),status=document.getElementById('home-search-status'),list=document.getElementById('home-search-results'),language=currentLanguage(),c=copy[language];

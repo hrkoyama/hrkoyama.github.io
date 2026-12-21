@@ -6,14 +6,14 @@
       "source": "frontend/atlas/app.js",
       "output": "numerical-methods-atlas/app.js",
       "source_sha256": "806b4ef9804a29f575bcb42c35e4d5a71678fad7aafca95e6b85eba7fb04c660",
-      "sha256": "0c7672d6f4474bd32bd0d3527e348b5ddb5bc075468239d53fcbb80d14350402",
+      "sha256": "b5c1553f0bfdceb1e280695a18ec514c78281ffd42a58ce55279986fb1d39fc6",
       "dependencies": {
         "numerical-methods-atlas/atlas-runtime-data.mjs": "263458f62ddad4b6eed3942e706361b1ed5ff5c00b069c02cc3c6d3092d86ce6",
         "numerical-methods-atlas/chapter-resources.mjs": "531b38572a0634df2bbc0e1b51cef7926d8ecad3a02e234beb62fb338e50825f",
         "numerical-methods-atlas/coverage.js": "6ff11947c360a1292179c333c5226356494ba5a1ebedc1dae7b5cf0f3ae92d0b",
         "numerical-methods-atlas/coverage.json": "20b8d4192051eea2e4ba409e33f1374f25ffec07f94b51f2612be3e71421fa83",
         "numerical-methods-atlas/home-navigation.mjs": "4acca5112ea345fcda8f23bb5100dc3d635eaa20b0355ee94ce4f336d68f61e0",
-        "numerical-methods-atlas/home-overview.js": "5b96039cbba5225e6463a2d2a01baad9b7d88716ae2f9c279e8c81a639206e3c",
+        "numerical-methods-atlas/home-overview.js": "845e974c1cd70851f971be2754a94a7cbf6a40564242f81001f498de36a75369",
         "numerical-methods-atlas/locales/messages.json": "5afdb797b5d4cd4464220baa7112e0c0a68fbb1e344c35182c58bd9111b91253",
         "numerical-methods-atlas/references.json": "2a14fce8102c3485e86c8cafa1629e4ed9ba1948b499be92851692451549e864",
         "numerical-methods-atlas/wave-evolution.js": "f53bf3879d2a8531da1bc22422b074c3850324afde54898ecc9e036b5bfdb7e8"

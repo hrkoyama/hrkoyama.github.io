@@ -34,7 +34,7 @@ test('home and agent entries lead to the one xCard search and retain source link
  expect(requests.some(u=>/\/search\/(?:genres|terms|details)\//.test(u.pathname))).toBe(false);
  expect(requests.some(u=>[...u.searchParams.values()].includes('Sod run'))).toBe(false);
  await page.goto('/numerical-methods-atlas/agent/?lang='+language);
- await page.locator('a[href*="/xcard/"]:visible').first().click();
+ await page.locator('main a[href*="/xcard/"]:visible').first().click();
  await page.getByRole('link',{name:language==='en'?'Open the complete xCard catalog →':'全件xCardカタログを開く →'}).click();
  await expect(page.locator('#query')).toBeVisible();
 });

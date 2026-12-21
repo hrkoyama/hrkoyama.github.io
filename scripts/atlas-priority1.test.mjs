@@ -1,4 +1,5 @@
 import {projectCatalogBeforeFinal23} from './fixtures/atlas-final23-projection.mjs';
+import {loadLegacySearchUI,legacyHomeSearchSource} from './fixtures/legacy-search-ui.mjs';
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import {readFileSync} from 'node:fs';
@@ -90,7 +91,7 @@ test('large navigation graphs load on opening, preserve all scoped routes and ne
  assert.throws(()=>unpackSearchIndex({format:'compact-search-v1',kind:'site',terms:['x'],documents:[{search_terms:[9]}]}));
 });
 
-test('both entry points share the genre manifest and defer all bodies until a query',async()=>{
+test('retained legacy entry points share the genre manifest and defer bodies until a query',async()=>{
  const dom=searchDOM({kind:'site',query:'',fetch:async value=>{
   const url=new URL(value,'https://hrkoyama.github.io');
   if(url.pathname.startsWith('/search/details/'))return Response.json({});
@@ -98,7 +99,7 @@ test('both entry points share the genre manifest and defer all bodies until a qu
   return new Response(readFileSync(new URL(url.pathname.slice(1),root)));
  }});
  try{
-  await import('../search/search.js?priority-one-empty-query');await flushSearch();
+  await loadLegacySearchUI();await flushSearch();
   const initial=Date.now()+5000;while(dom.nodes('search-main').dataset.searchPhase!=='ready'&&Date.now()<initial)await new Promise(resolve=>setTimeout(resolve,2));
   assert.deepEqual(dom.fetches.map(row=>row.url),['/search/genres/manifest.json'],'only small scope metadata loads before a query');
   dom.location.hash='q=Sod%20test';dom.fireWindow('hashchange');await flushSearch();
@@ -108,5 +109,5 @@ test('both entry points share the genre manifest and defer all bodies until a qu
   assert.ok(dom.fetches.every(x=>!x.url.includes('Sod')&&!x.url.includes('test')));
  }finally{dom.restore();}
  const html=read('search/index.html');assert.match(html,/data-atlas-search-index="\/search\/genres\/manifest[.]json"/);assert.match(html,/data-search-index="\/search\/genres\/manifest[.]json"/);
- const homeScript=read('numerical-methods-atlas/home-search.js');assert.match(homeScript,/loadGenreSearch\('\/search\/genres\/manifest[.]json'\)/);
+ const homeScript=legacyHomeSearchSource;assert.match(homeScript,/loadGenreSearch\('\/search\/genres\/manifest[.]json'\)/);
 });

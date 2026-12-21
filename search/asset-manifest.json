@@ -13,8 +13,8 @@
     {
       "source": "frontend/search/home-search.js",
       "output": "numerical-methods-atlas/home-search.js",
-      "source_sha256": "7d523373ff84b270970cb02f709020a810aa8bc96e9a22a4d80de763b2588ce3",
-      "sha256": "12f5589a4fba9ba8bb99055b26046559c0b71cc5629e2d5ab16bc4ab9892f4f6",
+      "source_sha256": "753ec30f45e6dc7e48f3774b2b722eab4d20b7a759da881d91db855ee84ebf5d",
+      "sha256": "2be6afeda273e713a69b3dfb10984d37faaa5ccb8e47660cb2a502fd1b998c02",
       "dependencies": {
         "search/engine.mjs": "2b5c56b0f8e4e9e07ce8885d0c88f0d8c91b62418447828de29213fe216104cc",
         "search/genre-index.mjs": "c2127f4656d55bed618d71bd4b7fd13eedfa5f6fea0649269aa85c03161a702a",

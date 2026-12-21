@@ -1,3 +1,4 @@
+import {loadLegacySearchUI} from './fixtures/legacy-search-ui.mjs';
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import {searchDOM,flushSearch,descendants} from './fixtures/search-dom.mjs';
@@ -6,7 +7,7 @@ const first=dom=>descendants(dom.nodes('search-results')).find(x=>x.tag==='a')?.
 let sequence=0;
 async function until(predicate){const end=Date.now()+5000;while(!predicate()){if(Date.now()>end)assert.fail('Search UI did not reach the expected state');await new Promise(resolve=>setTimeout(resolve,2));}}
 const settled=async()=>{await flushSearch();await new Promise(resolve=>setTimeout(resolve,20));};
-async function boot(){await import('../search/search.js?failure-order='+sequence++);}
+async function boot(){await loadLegacySearchUI();}
 function delayed(language){
  const net=genreUINetwork();let yes,no,started=false;
  const pending=new Promise((resolve,reject)=>{yes=resolve;no=reject;});

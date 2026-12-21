@@ -19,7 +19,7 @@ export const immutablePresentations = new Map([
   ["numerical-methods-atlas/agent-kits/rkdg2d/results/2026-11-23-v1/index.html", { sharedVersion: 'dd1850095415', sha256: '0d44249eca43b41661424af923c9a8571522a70cac044e9f4b2e675132c7dacc' }],
 ]);
 export function decorateSite(html, { contentLanguage = '', pagePath = '' } = {}) {
-  const atlasPage=pagePath.startsWith('numerical-methods-atlas/');
+  const atlasPage=pagePath.startsWith('numerical-methods-atlas/')||/<link rel="canonical" href="https:\/\/hrkoyama[.]github[.]io\/numerical-methods-atlas\//.test(html);
   const sharedVersion = immutablePresentations.get(pagePath)?.sharedVersion ?? (atlasPage?version:commonVersion);
   html = html.replace(/<!-- site-head -->[\s\S]*?<!-- \/site-head -->\n?/g, '')
     .replace(/<!-- site-top -->[\s\S]*?<!-- \/site-top -->\n?/g, '')

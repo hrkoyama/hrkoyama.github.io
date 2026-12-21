@@ -77,7 +77,8 @@ test('the human entry, atlas guide and Skill index expose the same bootstrap', (
   assert.ok(page.includes('159 supplemental validation cases'));
   assert.equal((page.match(/class="site-chrome site-top"/g) || []).length, 1);
   assert.equal((page.match(/class="site-chrome site-bottom"/g) || []).length, 1);
-  assert.equal((page.match(/data-site-search-input/g) || []).length, 1);
+  assert.equal((page.match(/data-site-search-input/g) || []).length, 0);
+  assert.ok(page.includes('href="/numerical-methods-atlas/xcard/catalog/"'));
   assert.ok(bootstrap.startsWith('NaN AGENT BOOTSTRAP 0.2.1'));
   assert.ok(bootstrap.includes('choose exactly one task profile'));
   assert.ok(atlasGuide.includes(manifestURL()));
