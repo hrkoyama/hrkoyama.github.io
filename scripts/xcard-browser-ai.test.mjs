@@ -8,7 +8,7 @@ test('no model library or worker loads before an explicit generation; unsupporte
  assert.equal(local.supported,false);assert.equal(imports,0);
  await assert.rejects(local.generate({messages:[]}),/WebGPU/);
  assert.equal(imports,0);assert.equal(workers,0);
- assert.ok(modelRecord.model.includes('/resolve/8c14ce'));
+ assert.match(modelRecord.model,/\/resolve\/[a-f0-9]{40}\/$/);
  assert.ok(!modelRecord.model_lib.includes('/main/'));
 });
 test('local engine is reused and called with schema-constrained JSON and disabled thinking',async()=>{

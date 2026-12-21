@@ -1,4 +1,4 @@
-import {generateGroundedAnswer} from './answer-core.mjs?v=20261221-1';
+import {generateGroundedAnswer} from './answer-core.mjs?v=20261221-4';
 
 const messages = {
   ja: {title:'AIによる出典付き回答',ask:'出典付きで回答',cancel:'中止',working:'資料を確認して回答を生成しています…',

@@ -2,7 +2,7 @@
 
 The existing catalog query is the only question input. Enter searches and requests an answer; the answer button explicitly starts local AI. The model is never loaded merely by opening or typing in the catalog. No completion API, account, key, paid backend, hosted fallback or server has been added.
 
-The first use fetches about 400 MB from fixed public model/library revisions. WebLLM 0.2.89 is vendored unchanged under Apache-2.0; Qwen3-0.6B weights are from the pinned mlc-ai revision, with configuration, tokenizer and WASM integrity checks. Browser cache reuse is best-effort: browsers may evict it. Network access to Hugging Face and GitHub is necessary for the first download. Questions and passages are processed on the client, not sent to an answer server. Download endpoints still receive ordinary download-request metadata.
+The first use fetches about 1 GB from fixed public model/library revisions. WebLLM 0.2.89 is vendored unchanged under Apache-2.0; Qwen3-1.7B weights are from the pinned mlc-ai revision, with configuration, tokenizer and WASM integrity checks. Browser cache reuse is best-effort: browsers may evict it. Network access to Hugging Face and GitHub is necessary for the first download. Questions and passages are processed on the client, not sent to an answer server. Download endpoints still receive ordinary download-request metadata.
 
 WebGPU and shader-f16 support, sufficient browser storage, and GPU memory are required. Unsupported devices keep ordinary xCard search. Cancellation terminates the dedicated worker, releases its GPU resources and permits a fresh attempt; leaving the page also terminates it. No global app or browser settings are changed.
 
