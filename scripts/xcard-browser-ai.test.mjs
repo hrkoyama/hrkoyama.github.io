@@ -43,3 +43,7 @@ test('insufficient storage and missing f16 fail before model files are requested
  }
  assert.equal(loads,0);
 });
+test('worker string errors are normalized into useful diagnostics',async()=>{
+ const local=createBrowserGenerator({gpu,importRuntime:async()=>{throw 'Model fetch failed';}});
+ await assert.rejects(local.generate({messages:[],signal:new AbortController().signal}),error=>error instanceof Error&&error.message==='Model fetch failed');
+});

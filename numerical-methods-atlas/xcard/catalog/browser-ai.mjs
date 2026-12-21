@@ -36,7 +36,7 @@ const messages = {
 function publicError(message) {const error = Error(message); error.publicMessage = message; return error;}
 export function createBrowserGenerator({language = 'ja', gpu = globalThis.navigator?.gpu,
   storage = globalThis.navigator?.storage,
-  makeWorker = () => new Worker(new URL('./browser-ai-worker.mjs?v=20261221-1', import.meta.url), {type:'module'}),
+  makeWorker = () => new Worker(new URL('./browser-ai-worker.mjs?v=20261221-8', import.meta.url), {type:'module'}),
   importRuntime = () => import('./vendor/webllm-0.2.89.mjs')
 } = {}) {
   const text = messages[language === 'en' ? 'en' : 'ja'];
@@ -73,7 +73,7 @@ export function createBrowserGenerator({language = 'ja', gpu = globalThis.naviga
         signal?.throwIfAborted();
         const current = {worker:makeWorker(), engine:null}; session = current;
         current.engine = await guard(runtime.CreateWebWorkerMLCEngine(current.worker, modelRecord.model_id, {
-          appConfig:{model_list:[modelRecord]}, logLevel:'ERROR',
+          appConfig:{model_list:[modelRecord],cacheBackend:'indexeddb'}, logLevel:'ERROR',
           initProgressCallback:progress=>onProgress(text.progress(Math.max(0, Math.min(100, Math.round(progress.progress * 100)))))
         }, {context_window_size:8192}));
       }
@@ -89,7 +89,7 @@ export function createBrowserGenerator({language = 'ja', gpu = globalThis.naviga
       if (result.choices?.[0]?.finish_reason !== 'stop') throw Error('Answer output budget exceeded');
       return result.choices[0].message.content;
     } catch (error) {
-      dispose(); throw error;
+      dispose(); throw error instanceof Error ? error : Error(typeof error === 'string' ? error : JSON.stringify(error));
     } finally {
       clearTimeout(timer); aborted.cleanup?.(); busy = false;
     }

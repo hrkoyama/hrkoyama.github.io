@@ -1,4 +1,4 @@
-import {generateGroundedAnswer} from './answer-core.mjs?v=20261221-4';
+import {generateGroundedAnswer} from './answer-core.mjs?v=20261221-8';
 
 const messages = {
   ja: {title:'AIによる出典付き回答',ask:'出典付きで回答',cancel:'中止',working:'資料を確認して回答を生成しています…',
@@ -89,6 +89,7 @@ export function installAnswerUI({provider, language, query, filters, beforeAnswe
         body.append(list);
       }
     } catch (error) {
+      console.warn('NaN local AI:',error.name,String(error.message).slice(0,500));
       if (revision !== ticket || active.signal.aborted) return;
       status.textContent = error.publicMessage || (/citation|JSON|Answer contains|output budget/.test(error.message) ? text.invalid : text.failed);
     } finally {

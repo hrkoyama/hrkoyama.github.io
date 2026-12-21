@@ -181,7 +181,7 @@ async function initialize(){
     await navigate();
     if(!answerUI){
       const [{installAnswerUI},{createBrowserGenerator}]=await Promise.all([
-        import('./answer-ui.mjs?v=20261221-4'),import('./browser-ai.mjs?v=20261221-4')]);
+        import('./answer-ui.mjs?v=20261221-8'),import('./browser-ai.mjs?v=20261221-8')]);
       const localAI=createBrowserGenerator({language});
       answerUI=installAnswerUI({provider,language,query:$('query'),
         filters:()=>({kind:$('kind').value,status:$('state').value}),beforeAnswer:synchronize,...localAI});
