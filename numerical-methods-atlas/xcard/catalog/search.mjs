@@ -19,13 +19,14 @@ export function questionURL({query='',card='',kind='',status='',language='ja'}={
   return url.pathname+url.search+url.hash;
 }
 function validateCorpus(corpus){
-  if(corpus?.format!=='nan-xcard-search-v1'||!Array.isArray(corpus.cards)||!corpus.native||!corpus.bindings||!corpus.methods)throw Error('Invalid xCard retrieval corpus');
+  if(corpus?.format!=='nan-xcard-search-v1'||!Array.isArray(corpus.cards)||!corpus.native||!corpus.bindings||!corpus.methods||!Array.isArray(corpus.library))throw Error('Invalid xCard retrieval corpus');
   const ids=new Set();
   for(const card of [...corpus.cards,...(corpus.overview?[corpus.overview]:[])]){
     if(!ID.test(card.id)||ids.has(card.id)||!HEX.test(card.sha256)||!(card.url==='cards/'+card.id+'.json'||card.overview&&card.id==='nan-atlas-agent-resource-catalog'&&card.url==='../cards/genesis_datacard_nan_atlas_agent_resource_catalog.json')||!Array.isArray(card.keywords))throw Error('Invalid xCard retrieval identity');
     ids.add(card.id);
   }
-  for(const binding of [...Object.values(corpus.bindings),...Object.values(corpus.methods)]){
+  for(const entry of corpus.library||[]){if(!entry.xcardIds?.length||entry.xcardIds.some(id=>!ids.has(id))||!HEX.test(entry.libraryEntry?.original?.sha256||''))throw Error('Invalid source-library xCard binding');}
+  for(const binding of [...Object.values(corpus.bindings),...Object.values(corpus.methods),...corpus.library.map(entry=>({card_ids:entry.xcardIds,evidence:entry.libraryEntry.evidence}))]){
     if(!binding.card_ids?.length||binding.card_ids.some(id=>!ids.has(id)))throw Error('Unresolved xCard retrieval binding');
     for(const item of Object.values(binding.evidence||{})){
       if(!item.url?.startsWith('/numerical-methods-atlas/')||item.url.includes('..')||!item.path?.startsWith('numerical-methods-atlas/')||!HEX.test(item.sha256||''))throw Error('Unverified xCard source binding');
@@ -37,16 +38,19 @@ export function createXCardSearch(corpus,engineModule){
   const {atlasSearch,makeSearch,normalize,excerpt}=engineModule;
   const cards=[...corpus.cards,...(corpus.overview?[corpus.overview]:[])],byId=new Map(cards.map(card=>[card.id,card]));
   const original=atlasSearch(corpus.native);
-  const metadata=makeSearch(cards.map(card=>({
+  const metadataDocuments=cards.map(card=>({
     id:'xcard:'+card.id,xcardId:card.id,url:questionURL({card:card.id}),
     title:card.name.ja||card.name.en,titleEn:card.name.en||card.name.ja,
     text:card.description,search_text:[card.id,card.legacy_id,card.description,...card.keywords].join(' '),
     headings:'',lang:card.name.ja&&card.name.en?'both':card.name.ja?'ja':'en',kind:card.kind,
     categoryJa:'数値計算資源',categoryEn:'Numerical computing resource',categoryText:'数値計算 Numerical computing'
-  })));
+  }));
+  const libraryDocuments=(corpus.library||[]).map(row=>({...row,search_text:[row.libraryEntry.id,row.text,row.libraryEntry.translated_note].join(' ')}));
+  const metadata=makeSearch([...metadataDocuments,...libraryDocuments]);
   const aliases=[...new Set(cards.flatMap(card=>[...Object.values(card.name),...card.keywords])
     .filter(value=>typeof value==='string'&&value.length>=2&&value.length<=100&&!questionWords.has(normalize(value))&&!['source','catalog','chapter','bibliography','collection','data','metadata','numerical','nan'].includes(normalize(value))))].sort((a,b)=>b.length-a.length);
   function binding(result){
+    if(result.libraryEntry)return {card_ids:result.xcardIds,evidence:result.libraryEntry.evidence,kind:'bibliography',binding:'source-library'};
     if(result.xcardId)return {card_ids:[result.xcardId],evidence:{},kind:byId.get(result.xcardId).kind,binding:'card-metadata'};
     return result.method?.id?corpus.methods[result.method.id]:corpus.bindings[result.id];
   }
@@ -67,11 +71,11 @@ export function createXCardSearch(corpus,engineModule){
     if(!['ja','en'].includes(language)||!Number.isInteger(limit)||limit<1||limit>2000)throw Error('Invalid xCard search options');
     const inputQuery=query,booksOnly=/(?:^|\s)type:book(?=\s|$)/i.test(query),papersOnly=/(?:^|\s)type:paper(?=\s|$)/i.test(query);
     query=query.replace(/(?:^|\s)type:(?:book|paper)(?=\s|$)/ig,' ').trim();
-    const eligible=card=>(!kind||card.kind===kind)&&(!status||card.status===status)&&(!booksOnly||card.publication_types?.includes('book'))&&(!papersOnly||card.publication_types?.some(type=>['article','inproceedings'].includes(type)));
-    if(!query)return {query:inputQuery,mode:'browse',cards:corpus.cards.filter(eligible),results:[],matched:corpus.cards.filter(eligible).length};
+    const eligible=(card,match)=>(!kind||card.kind===kind||kind==='bibliography'&&match?.legacy_result?.libraryEntry)&&(!status||card.status===status)&&(!booksOnly||(match?.legacy_result?.libraryEntry?.type==='book'||card.publication_types?.includes('book')))&&(!papersOnly||(['article','inproceedings'].includes(match?.legacy_result?.libraryEntry?.type)||card.publication_types?.some(type=>['article','inproceedings'].includes(type))));
+    if(!query&&!booksOnly&&!papersOnly)return {query:inputQuery,mode:'browse',cards:corpus.cards.filter(card=>eligible(card)),results:[],matched:corpus.cards.filter(card=>eligible(card)).length};
     const exact=cards.find(card=>normalize(card.id)===normalize(query));
     if(exact)return {query:inputQuery,mode:'identity',cards:eligible(exact)?[{...exact,matches:[]}]:[],matched:eligible(exact)?1:0,results:[]};
-    let rows=nativeResults(query,language),mode='keywords';
+    let rows=query?nativeResults(query,language):libraryDocuments.map(row=>wrap(row,query,language)),mode='keywords';
     if(!rows.length&&/(?:[?？]|どう|どの|したい|には|解く|教えて|適した|\b(?:what|which|how|where|why|should|could|would|recommend)\b)/i.test(query)){
       const normalized=normalize(query);
       const recognized=aliases.filter(alias=>{
@@ -93,10 +97,10 @@ export function createXCardSearch(corpus,engineModule){
     const all=[...rows,...metaRows],selected=new Map();
     if(exact&&eligible(exact))selected.set(exact.id,{...exact,matches:[]});
     for(const result of all)for(const id of result.card_ids){
-      const card=byId.get(id);if(!card||!eligible(card))continue;
+      const card=byId.get(id);if(!card||!eligible(card,result))continue;
       if(!selected.has(id))selected.set(id,{...card,matches:[]});
       const matches=selected.get(id).matches;
-      if(matches.length<5&&!matches.some(item=>item.source_id===result.source_id))matches.push(result);
+      if(matches.length<(result.legacy_result?.libraryEntry?1000:5)&&!matches.some(item=>item.source_id===result.source_id))matches.push(result);
     }
     return {query:inputQuery,mode,cards:[...selected.values()].slice(0,limit),matched:selected.size,results:all};
   }

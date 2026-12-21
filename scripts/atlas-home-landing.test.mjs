@@ -101,8 +101,8 @@ test('static and client landings keep the same entrances without requiring JavaS
     const search = html.match(/<a\b[^>]*class="home-search-static"[^>]*>/)?.[0];
     assert.ok(search, lang+' static search destination');
     const searchURL = actualDestination(attributes(search).href);
-    assert.equal(searchURL.pathname, '/search/');
-    assert.equal(searchURL.searchParams.get('scope'), 'atlas');
+    assert.equal(searchURL.pathname, '/numerical-methods-atlas/xcard/catalog/');
+    assert.equal(searchURL.searchParams.get('scope'), null);
     assert.equal(searchURL.searchParams.get('lang'), lang);
     assert.ok(!searchURL.searchParams.has('q'));
     for (const choice of choices) actualDestination(choice.href);

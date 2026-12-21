@@ -584,5 +584,5 @@ class XCardNavigationProtectionTests(unittest.TestCase):
         before=b'<input id="method-query-en" type="search" maxlength="200">'
         after=before.replace(b'type="search"',b'type="hidden" disabled hidden data-xcard-retired')
         self.assertEqual(scope.active_content(before,path=path),scope.active_content(after,path=path))
-        for altered in [after.replace(b'maxlength="200"',b'maxlength="201"'),after.replace(b'method-query-en',b'solver-input'),after.replace(b'<input',b'<input onclick="run()"'),scope.NEW_XCARD_HEADER.replace('href=','onclick="run()" href=').encode()]:
+        for altered in [after.replace(b'maxlength="200"',b'maxlength="201"'),after.replace(b'method-query-en',b'solver-input'),after.replace(b'id="method-query-en"',b'id="solver-input" data-id="reading-filter"'),after.replace(b'<input',b'<input onclick="run()"'),scope.NEW_XCARD_HEADER.replace('href=','onclick="run()" href=').encode()]:
             self.assertNotEqual(scope.active_content(before,path=path),scope.active_content(altered,path=path))

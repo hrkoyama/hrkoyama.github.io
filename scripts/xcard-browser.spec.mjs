@@ -101,10 +101,11 @@ test('single-card demo localizes its content, tabs and save notices without chan
 
 test('all retired locations expose links and no active question box, including frozen editions',async({page},info)=>{
  const language=info.project.metadata.language,errors=[];page.on('pageerror',e=>errors.push(e.message));
- for(const path of ['','methods/','gallery/','backlog/',language+'/read/','agent-kits/rkdg2d/']){
+ for(const path of ['','methods/','gallery/','backlog/',language+'/read/','agent-kits/rkdg2d/','agent-kits/rkdg2d/results/2026-11-23-v1/']){
   await page.goto('/numerical-methods-atlas/'+path+'?lang='+language);
   await expect(page.locator('a[data-xcard-entry]:visible').first()).toBeVisible();
   await expect(page.locator('input[type="search"]:visible,textarea:not([readonly]):visible')).toHaveCount(0);
+  await expect(page.locator('[data-xcard-retired]:visible')).toHaveCount(0);
   expect(await page.evaluate(()=>document.documentElement.scrollWidth>innerWidth)).toBe(false);
  }
  await page.goto('/numerical-methods-atlas/?lang='+language+'#/references');

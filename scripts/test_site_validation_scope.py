@@ -88,7 +88,8 @@ class XCardSearchScopeTests(unittest.TestCase):
         from site_validation_scope import classify_ci
         paths=['site.js','scripts/site-chrome.mjs','frontend/atlas/app.js','frontend/search/home-search.js','frontend/search/search.js','scripts/build-xcard-search.mjs','scripts/xcard-search.test.mjs','numerical-methods-atlas/xcard/entrypoints.mjs','numerical-methods-atlas/xcard/catalog/search.mjs','numerical-methods-atlas/xcard/catalog/search-index.json','numerical-methods-atlas/ja/read/bratu/index.html']
         self.assertEqual(classify_ci(paths),'atlas')
-        for other in ['code/example/inputs.json','frontend/solver.js','numerical-methods-atlas/unknown.js','unreviewed/index.html']:
+        self.assertEqual(classify_ci(paths+['numerical-methods-atlas/gallery/index.html','numerical-methods-atlas/learn/numerical-foundations/en/index.html']),'atlas')
+        for other in ['code/example/inputs.json','frontend/solver.js','numerical-methods-atlas/unknown.js','numerical-methods-atlas/unknown/index.html','unreviewed/index.html']:
             self.assertEqual(classify_ci(paths+[other]),'full')
 
 

@@ -3,6 +3,7 @@ import {readFileSync, writeFileSync, existsSync} from 'node:fs';
 import {createHash} from 'node:crypto';
 import {fileURLToPath} from 'node:url';
 import {unpackSearchIndex} from '../search/compact-index.mjs';
+import {configureLocale,translateText} from '../numerical-methods-atlas/i18n.js';
 import {goals} from '../search/goals-data.mjs';
 import {atlasDocuments} from '../search/engine.mjs';
 const root=new URL('../',import.meta.url), folder='numerical-methods-atlas/xcard/catalog/';
@@ -78,17 +79,41 @@ for(const doc of retrievalDocuments){
   const binding={card_ids:[...targets].sort(),kind:doc.kind,evidence,binding:mode};
   bindings[doc.id]=binding;if(doc.method?.id)methods[doc.method.id]=binding;statistics[mode]++;
 }
-const inputPaths=[overviewPath,folder+'index.json',folder+'files.json','search/atlas-query-index.json',
+// The former bibliography filter had a separate320-record source. Preserve
+// every record and its publication-type rule, bound to the containing xCard.
+const libraryPath='numerical-methods-atlas/references.json',coveragePath='numerical-methods-atlas/coverage.json';
+const publicationTypes=new Map(json(coveragePath).publications.map(record=>[record.id,record.type]));
+const librarySource=source('/'+libraryPath);
+if(!librarySource)throw Error('Unbound original reference library');
+const chapterBinding=Object.values(bindings).find(binding=>binding.kind==='chapter'&&binding.card_ids.includes('nma-chapter-references'));
+if(!chapterBinding)throw Error('Missing reference chapter binding');
+const referenceBody=bytes('numerical-methods-atlas/en/read/references/index.html').toString('utf8').replace(/<[^>]*>/g,' ').replace(/&(?:amp|quot|apos|lt|gt);/g,' ');
+const letters=value=>String(value).normalize('NFKC').toLowerCase().replace(/[^\p{L}\p{N}]/gu,'');
+const referenceText=letters(referenceBody);
+configureLocale(json('numerical-methods-atlas/locales/messages.json'),'ja');
+const library=json(libraryPath).map((record,index)=>{
+ const inChapter=referenceText.includes(letters(record.title));
+ const recordSource={...librarySource,url:librarySource.url+'#/'+index,pointer:'/'+index};
+ const evidence={ja:recordSource,en:recordSource};
+ const targets=[...new Set([...(inChapter?chapterBinding.card_ids:[]),...fileMap.get(libraryPath).cards])];
+ return {id:'library:'+record.id,xcardIds:targets,title:record.title,titleEn:record.title,
+  text:[record.author,record.year,record.title,record.journal,record.publisher,record.institution,record.note,record.doi,record.source].filter(Boolean).join(' · '),
+  url:evidence.en.url,lang:'both',kind:'bibliography',headings:'',
+  libraryEntry:{id:record.id,translated_note:translateText(record.note),type:publicationTypes.get(record.id)||'',record,evidence,
+    original:recordSource,containing_pages:inChapter?chapterBinding.evidence:{}},categoryJa:'文献',categoryEn:'Bibliography'};
+});
+const inputPaths=['numerical-methods-atlas/i18n.js','numerical-methods-atlas/locales/messages.json',libraryPath,coveragePath,overviewPath,folder+'index.json',folder+'files.json','search/atlas-query-index.json',
   'scripts/build-xcard-search.mjs',folder+'search.mjs','search/engine.mjs','search/method-search.mjs','search/compact-index.mjs','search/navigation.mjs','search/goals-data.mjs',...sourceCache.keys()];
 const inputs=Object.fromEntries(inputPaths.map(path=>[path,sha(bytes(path))]));
 const corpus={format:'nan-xcard-search-v1',cards,overview,native,bindings,methods,
-  scope:'Every search result resolves through a published xCard. The source corpus preserves existing Atlas text, aliases and execution/identity ranking. Scientific results are inherited evidence.',
+  library,scope:'Every search result resolves through a published xCard. The source corpus preserves existing Atlas text, aliases and execution/identity ranking. Scientific results are inherited evidence.',
   source_index_sha256:inputs['search/atlas-query-index.json'],card_index_sha256:inputs[folder+'index.json']};
 const raw=Buffer.from(JSON.stringify(corpus)+'\n');
 if(raw.length>24*1024*1024)throw Error('xCard search corpus exceeds its transfer budget');
 const receipt={format:'nan-xcard-search-receipt-v1',inputs,output:{path:'search-index.json',sha256:sha(raw),bytes:raw.length},
-  engine_sha256:inputs['search/engine.mjs'],resource_cards:cards.length,source_documents:documents.length,statistics};
+  engine_sha256:inputs['search/engine.mjs'],resource_cards:cards.length,source_documents:documents.length,library_records:library.length,statistics};
 const receiptRaw=Buffer.from(JSON.stringify(receipt)+'\n');
+if(process.argv.includes('--stdout')){process.stdout.write(raw);process.exit(0);}
 if(process.argv.includes('--check')){
   for(const [path,data]of [[folder+'search-index.json',raw],[folder+'search-receipt.json',receiptRaw]])if(!bytes(path).equals(data))throw Error('Stale xCard search output: '+path);
 }else{

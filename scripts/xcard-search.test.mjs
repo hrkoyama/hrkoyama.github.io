@@ -27,7 +27,14 @@ test('natural questions, aliases, IDs and filtering use the same verified card i
   for(const language of ['ja','en'])assert.equal(service.search(query,language).cards[0].id,id);
  }
  assert.deepEqual(service.search('NMA-P-000001','en').cards.map(r=>r.id),['NMA-P-000001']);
- assert.ok(service.search('type:book','en',{kind:'bibliography',limit:2000}).cards.every(row=>row.publication_types.includes('book')));
+ const books=service.search('type:book','en',{kind:'bibliography',limit:2000});
+ const preservedBooks=books.cards.flatMap(row=>row.matches).filter(match=>match.legacy_result?.libraryEntry?.type==='book');
+ assert.equal(new Set(preservedBooks.map(match=>match.source_id)).size,25);
+ const originals=JSON.parse(read('numerical-methods-atlas/references.json'));
+ assert.equal(corpus.library.length,originals.length);
+ assert.equal(new Set(corpus.library.map(entry=>entry.id)).size,originals.length);
+ assert.deepEqual(corpus.library.map(entry=>entry.libraryEntry.record),originals);
+ for(const entry of corpus.library){assert.ok(entry.xcardIds.every(id=>service.byId.has(id)));assert.ok(service.search(entry.libraryEntry.id,'en',{limit:2000}).results.some(match=>match.source_id===entry.id));}
  assert.ok(service.search('type:book','en',{kind:'bibliography',limit:2000}).matched>0);
  assert.equal(service.search('a-query-that-does-not-exist-87123','en').matched,0);
  assert.ok(service.search('','en',{kind:'method'}).cards.every(r=>r.kind==='method'));

@@ -33,7 +33,7 @@ function retire(){
   let container=field.closest('[data-site-search-form]')||field.closest('.backlog-query-row,.gallery-search-row,.reading-filter-row,.home-search-controls,.search-wrap')||field.parentElement;
   // Preserve old DOM IDs used by archive scripts, while removing every active
   // input/listener from the interface. The disabled copies cannot take input.
-  const replacement=field.cloneNode(true);replacement.disabled=true;replacement.hidden=true;replacement.tabIndex=-1;
+  const replacement=field.cloneNode(true);replacement.disabled=true;replacement.hidden=true;replacement.style.setProperty('display','none','important');replacement.tabIndex=-1;
   if(replacement.tagName==='INPUT')replacement.type='hidden';else replacement.readOnly=true;
   replacement.dataset.xcardRetired='';field.replaceWith(replacement);
   const label=document.querySelector('label[for="'+CSS.escape(field.id)+'"]');if(label)label.hidden=true;

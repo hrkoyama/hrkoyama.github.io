@@ -283,7 +283,7 @@ def xcard_question_presentation(text, path):
     text=text.replace(NEW_XCARD_HEADER, OLD_XCARD_HEADER)
     def restore(match):
         tag=match.group()
-        if not re.search(r'\bid="(?:method-query-(?:ja|en)|gallery-query-(?:ja|en)|backlog-query-(?:ja|en)|reading-filter)"',tag):return tag
+        if not re.search(r'(?:^|\s)id="(?:method-query-(?:ja|en)|gallery-query-(?:ja|en)|backlog-query-(?:ja|en)|reading-filter)"',tag):return tag
         return tag.replace('type="hidden" disabled hidden data-xcard-retired','type="search"')
     text=re.sub(r'<input\b[^>]*>',restore,text)
     # This link marker only invokes navigation. Every other data attribute stays bound.
