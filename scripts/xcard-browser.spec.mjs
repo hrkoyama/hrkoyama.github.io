@@ -21,24 +21,22 @@ test('card failure is visible and retryable',async({page},info)=>{
  fail=false;await page.reload();await expect(page.locator('#detail')).toContainText('NMA-P-000001');
 });
 
-test('Atlas existing search and agent entry remain connected to the xCard demo',async({page},info)=>{
- const language=info.project.metadata.language,responses=[],requests=[];
- page.on('request',r=>requests.push(new URL(r.url()).pathname));
- page.on('response',r=>{if(new URL(r.url()).pathname.startsWith('/search/genres/'))responses.push(r);});
+test('home and agent entries lead to the one xCard search and retain source links',async({page},info)=>{
+ const language=info.project.metadata.language,requests=[];page.on('request',r=>requests.push(new URL(r.url())));
  await page.goto('/numerical-methods-atlas/?lang='+language);
- await page.locator('#home-search-input').fill('Sod test');
- await page.locator('#home-search-form').evaluate(form=>form.requestSubmit());
- await expect(page.locator('#home-search-form')).toHaveAttribute('data-search-phase','complete');
- await expect(page.locator('#home-search-results > li').first().locator('a').first()).toHaveAttribute('href',new RegExp('/examples/sod/[?]lang='+language));
- const sizes=await Promise.all(responses.map(async r=>({path:new URL(r.url()).pathname,bytes:(await r.body()).length})));
- expect(sizes.every(r=>r.path==='/search/genres/manifest.json'||r.path.startsWith('/search/genres/atlas/'))).toBe(true);
- expect(sizes.every(r=>r.bytes<=24*1024*1024+128)).toBe(true);expect(sizes.reduce((n,r)=>n+r.bytes,0)).toBeLessThanOrEqual(48*1024*1024);
- expect(requests.some(p=>/\/search\/(?:atlas-)?(?:query|route|paged)-index[.]json/.test(p))).toBe(false);
+ await expect(page.locator('input[type="search"]:visible')).toHaveCount(0);
+ await page.locator('.home-search-static').click();
+ await expect(page.locator('#status')).toContainText('/ '+index.count);
+ await page.locator('#query').fill('Sod run');
+ await expect(page.locator('#cards .item').first()).toHaveAttribute('data-id','NMA-C-000155');
+ await page.locator('#cards .item').first().click();
+ await expect(page.locator('#detail a[href*="/examples/sod/"]').first()).toBeVisible();
+ expect(requests.some(u=>/\/search\/(?:genres|terms|details)\//.test(u.pathname))).toBe(false);
+ expect(requests.some(u=>[...u.searchParams.values()].includes('Sod run'))).toBe(false);
  await page.goto('/numerical-methods-atlas/agent/?lang='+language);
- await page.locator('a[href*="/xcard/"]:visible').click();
- const catalog=page.getByRole('link',{name:language==='en'?'Open the complete xCard catalog →':'全件xCardカタログを開く →'});
- await expect(catalog).toBeVisible();await catalog.click();
- await expect(page).toHaveURL(/\/xcard\/catalog\/(?:[?#]|$)/);await expect(page.locator('#status')).toContainText('/ '+index.count+(language==='en'?' cards':'件'));
+ await page.locator('a[href*="/xcard/"]:visible').first().click();
+ await page.getByRole('link',{name:language==='en'?'Open the complete xCard catalog →':'全件xCardカタログを開く →'}).click();
+ await expect(page.locator('#query')).toBeVisible();
 });
 
 test('catalog content follows the language and switching preserves the selected ID and download',async({page},info)=>{
@@ -54,7 +52,7 @@ test('catalog content follows the language and switching preserves the selected 
  await expect(page).toHaveTitle(language==='en'?'Complete xCard Catalog | Numerical Methods Atlas':'全件xCardカタログ | 数値計算アトラス');
  await expect(page.locator('.site-content-note')).toHaveCount(0);
  await expect(page.getByRole('button',{name:language==='en'?'Show 50 more':'さらに50件表示',exact:true})).toBeVisible();
- await expect(page.getByRole('searchbox',{name:language==='en'?'Name, ID or description':'名称・ID・説明',exact:true})).toBeVisible();
+ await expect(page.getByRole('searchbox',{name:language==='en'?'Question, keywords or ID':'質問・キーワード・ID',exact:true})).toBeVisible();
  await expect(page.locator('#kind option[value="method"]')).toHaveText((language==='en'?'Method':'手法')+' ('+index.counts.method+')');
  await expect(page.locator('#detail h3').first()).toHaveText(language==='en'?'Sources and public pages':'原資料・公開ページ');
  await expect(page.locator('#detail .related a').first()).toHaveText(index.cards.find(row=>row.id==='NMA-C-000001').name[language]);
@@ -99,4 +97,48 @@ test('single-card demo localizes its content, tabs and save notices without chan
  await expect(page.locator('html')).toHaveAttribute('lang',other);
  await expect(page.getByRole('heading',{level:1})).toHaveText(headings[other],{useInnerText:true});
  expect(await page.evaluate(()=>document.documentElement.scrollWidth>innerWidth)).toBe(false);
+});
+
+test('all retired locations expose links and no active question box, including frozen editions',async({page},info)=>{
+ const language=info.project.metadata.language,errors=[];page.on('pageerror',e=>errors.push(e.message));
+ for(const path of ['','methods/','gallery/','backlog/',language+'/read/','agent-kits/rkdg2d/']){
+  await page.goto('/numerical-methods-atlas/'+path+'?lang='+language);
+  await expect(page.locator('a[data-xcard-entry]:visible').first()).toBeVisible();
+  await expect(page.locator('input[type="search"]:visible,textarea:not([readonly]):visible')).toHaveCount(0);
+  expect(await page.evaluate(()=>document.documentElement.scrollWidth>innerWidth)).toBe(false);
+ }
+ await page.goto('/numerical-methods-atlas/?lang='+language+'#/references');
+ await expect(page.locator('#reference-results')).toBeVisible();
+ await expect(page.locator('input[type="search"]:visible')).toHaveCount(0);
+ expect(errors).toEqual([]);
+});
+
+test('legacy URLs preserve the question, language and selected xCard through reload and language switching',async({page},info)=>{
+ const language=info.project.metadata.language,other=language==='en'?'ja':'en',q='Poisson Neumann';
+ await page.goto('/search/?lang='+language+'&scope=atlas#q='+encodeURIComponent(q));
+ await expect(page).toHaveURL(/\/xcard\/catalog\//);
+ await expect(page.locator('#query')).toHaveValue(q);
+ await expect(page.locator('#cards .item').first()).toHaveAttribute('data-id','NMA-C-000122');
+ await expect(page.locator('input[type="search"]:visible')).toHaveCount(1);
+ await page.locator('#cards .item').first().click();
+ await expect(page.locator('.question-evidence')).toContainText('SHA-256:');
+ await page.getByRole('link',{name:other==='en'?'English':'日本語',exact:true}).click();
+ await expect(page.locator('#query')).toHaveValue(q);
+ await expect(page.locator('#detail')).toContainText('NMA-C-000122');
+ await page.reload();await expect(page.locator('#query')).toHaveValue(q);
+ expect(new URL(page.url()).searchParams.has('q')).toBe(false);
+});
+
+test('natural questions use scoped xCard sources and a broken corpus is visible',async({page},info)=>{
+ const language=info.project.metadata.language;
+ await page.goto('/numerical-methods-atlas/xcard/catalog/?lang='+language);
+ await expect(page.locator('#status')).toContainText('/ '+index.count);
+ await page.locator('#query').fill(language==='en'?'Which method should I use to solve Poisson equations?':'ポアソン方程式を解くにはどの手法がよいですか');
+ await expect(page.locator('#cards .item').first()).toHaveAttribute('data-id','nma-method-thomas');
+ await page.locator('#cards .item').first().click();
+ await expect(page.locator('.question-evidence a').first()).toHaveAttribute('href',new RegExp('/'+language+'/read/'));
+ await page.route('**/catalog/search-index.json',route=>route.fulfill({status:200,body:'{}'}));
+ await page.reload();await expect(page.locator('#message')).toContainText('checksum');
+ await page.unroute('**/catalog/search-index.json');await page.reload();
+ await expect(page.locator('#query')).toHaveValue(language==='en'?'Which method should I use to solve Poisson equations?':'ポアソン方程式を解くにはどの手法がよいですか');
 });

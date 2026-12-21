@@ -1,5 +1,13 @@
 # 更新と復元の手順
 
+## xCard検索への入口統合（2026-12-21）
+
+アトラスの自由入力は `/numerical-methods-atlas/xcard/catalog/` の `query` 一つに統一する。ホーム・各一覧・共通ヘッダー・原文保存版の旧入力欄はxCardへのリンクに移行し、旧 `/search/?scope=atlas#q=...` は質問と言語を引き継ぐ。他分野のサイト検索、構造化された分類選択、科学計算のパラメータ、readonlyの配布文面は維持する。不変の旧版HTMLは変更せず共有runtimeで入力を無効化する。
+
+検索は `xcard/catalog/search.mjs` が担当する。元の本文・名称・目的別案内を `build-xcard-search.mjs` で全件xCardへ結び付け、原資料URLとSHA256を伴う候補として示す。生成AIによる回答とは表示しない。質問はfragmentに保持し、サーバーや外部モデルへ送信しない。将来のAI接続でもこの検索・出典取得を共有し、別の質問窓を作らない。
+
+本文・カード・共通ナビゲーションの変更をまとめて一度生成し、その後は `search-receipt.json` の入力・出力照合を使う。通常CIでnative索引を毎回再生成しない。xCardの再生成一致検査には派生検索corpusの一致も含める。
+
 ## xCardとCIの効率化（2026-12-18）
 
 xCardは `scripts/build-atlas-xcards.py` で公開台帳からまとめて生成する。通常は `--check` で入力と出力のSHA256、原レコード、恒久IDと関連カードを照合し、生成器変更時には `--regenerate-check` も行う。カードの独自項目は `atlas`、標準Data Card項目は `extension`。`validate-atlas-xcard-schema.py` は双方と公式spineを検証する。固定版の公式Registry APIのメモリ内登録・読み戻しとEngine解析も既存CI内で全件確認する。外部登録、S3永続化、検索モデル実行とは区別する。[ModCon用xCardの利用・仕様](docs/modcon-xcards.md)を参照。

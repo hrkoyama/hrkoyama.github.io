@@ -195,6 +195,7 @@ jobs:
             npx --no-install playwright test --config=playwright.xcard.config.mjs
           else
             npx --no-install playwright test --config=playwright.genre-search.config.mjs
+            npx --no-install playwright test --config=playwright.xcard.config.mjs
           fi
       - name: Retain browser results and screenshots
         if: always() && needs.plan.outputs.reuse != 'true'

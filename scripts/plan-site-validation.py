@@ -5,7 +5,7 @@ import json
 import os
 import re
 import subprocess
-from site_validation_scope import classify_ci as classify,pipeline_metadata_only,regular_diff_row,atlas_workflow_coordination_only
+from site_validation_scope import classify_ci as classify,pipeline_metadata_only,regular_diff_row,atlas_workflow_coordination_only,requires_rebuild
 from site_ci_reuse import find_reusable
 
 POLICY_CHECKOUT = '''/hpci-policy/
@@ -110,7 +110,7 @@ def main():
     legacy=scope=='atlas' and any(p in {'scripts/general-query-assertions.mjs','scripts/method-query-assertions.mjs','scripts/partitioned-search.test.mjs','scripts/fixtures/legacy-query-source.mjs','scripts/fixtures/legacy-atlas-query-2026-12-18.json.gz'} for p in paths)
     logic_checkout=checkout+('\n/search/terms/' if legacy else '')
     reuse=find_reusable()
-    rebuild=scope=='full' or any(p.startswith('frontend/search/') or p in {'scripts/build-search.py','scripts/genre_search.py','scripts/public_search_documents.py','scripts/export-atlas-genre.mjs','catalog/search-genres.json','package-lock.json'} for p in paths)
+    rebuild=requires_rebuild(scope,paths)
     with Path(os.environ['GITHUB_OUTPUT']).open('a') as output:
         output.write('legacy='+('true' if legacy else 'false')+'\nlogic_checkout<<LOGIC_PATHS\n'+logic_checkout+'\nLOGIC_PATHS\n')
         output.write('rebuild='+('true' if rebuild else 'false')+'\n')

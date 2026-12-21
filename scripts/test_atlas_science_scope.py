@@ -575,3 +575,14 @@ class RealGitSnapshotTests(unittest.TestCase):
 
 
 if __name__=='__main__':unittest.main()
+
+
+class XCardNavigationProtectionTests(unittest.TestCase):
+    def test_only_the_exact_retired_search_controls_normalize(self):
+        path='numerical-methods-atlas/index.html'
+        self.assertEqual(scope.active_content(scope.OLD_XCARD_HEADER.encode(),path=path),scope.active_content(scope.NEW_XCARD_HEADER.encode(),path=path))
+        before=b'<input id="method-query-en" type="search" maxlength="200">'
+        after=before.replace(b'type="search"',b'type="hidden" disabled hidden data-xcard-retired')
+        self.assertEqual(scope.active_content(before,path=path),scope.active_content(after,path=path))
+        for altered in [after.replace(b'maxlength="200"',b'maxlength="201"'),after.replace(b'method-query-en',b'solver-input'),after.replace(b'<input',b'<input onclick="run()"'),scope.NEW_XCARD_HEADER.replace('href=','onclick="run()" href=').encode()]:
+            self.assertNotEqual(scope.active_content(before,path=path),scope.active_content(altered,path=path))

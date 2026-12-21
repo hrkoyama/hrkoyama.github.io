@@ -273,6 +273,24 @@ class _ActiveHTML(HTMLParser):
     handle_charref = lambda self, name: self.handle_data("&#" + name + ";")
 
 
+OLD_XCARD_HEADER='<form class="site-search" action="/search/" role="search" aria-label="サイト内検索 / Site search" data-site-search-form><input type="search" data-site-search-input aria-label="サイト内検索 / Search this site" placeholder="サイト内検索 / Search this site" maxlength="200" autocomplete="off" enterkeyhint="search"><button type="submit"><span data-ui-ja="検索" data-ui-en="Search">検索 / Search</span></button></form>'
+NEW_XCARD_HEADER='<a class="site-search" data-xcard-entry href="/numerical-methods-atlas/xcard/catalog/"><span data-ui-ja="xCardで検索" data-ui-en="Search with xCards">xCardで検索 / Search with xCards</span></a>'
+
+def xcard_question_presentation(text, path):
+    if not path or not path.startswith('numerical-methods-atlas/'):
+        return text
+    # The header transformation is exact; altered handlers or controls do not match.
+    text=text.replace(NEW_XCARD_HEADER, OLD_XCARD_HEADER)
+    def restore(match):
+        tag=match.group()
+        if not re.search(r'\bid="(?:method-query-(?:ja|en)|gallery-query-(?:ja|en)|backlog-query-(?:ja|en)|reading-filter)"',tag):return tag
+        return tag.replace('type="hidden" disabled hidden data-xcard-retired','type="search"')
+    text=re.sub(r'<input\b[^>]*>',restore,text)
+    # This link marker only invokes navigation. Every other data attribute stays bound.
+    text=re.sub(r'(<a\b[^>]*?) data-xcard-entry(?=[ >])',r'\1',text)
+    return text
+
+
 def active_content(raw, json_document=False, path=None):
     """Math, numbers, links and code examples are prose; executable HTML is not."""
     def strings(value):
@@ -289,7 +307,7 @@ def active_content(raw, json_document=False, path=None):
     for text in values:
         parser = _ActiveHTML(search_page=path == "search/index.html",
                              agent_page=path == "numerical-methods-atlas/agent/index.html")
-        parser.feed(text)
+        parser.feed(xcard_question_presentation(text, path))
         parser.close()
         events.extend(parser.events)
     digest = canonical_digest(events)
@@ -346,7 +364,7 @@ AGENT_ROUTING_JSON = frozenset({
 })
 
 
-XCARD_SITE_TOOLS = frozenset({
+XCARD_SITE_TOOLS = frozenset(('site.js', 'scripts/site-chrome.mjs', 'frontend/atlas/app.js', 'frontend/search/home-search.js', 'frontend/search/search.js', 'scripts/build-xcard-search.mjs', 'scripts/xcard-search.test.mjs', 'scripts/fixtures/xcard-search-unification-2026-12-21.json', 'scripts/fixtures/genre-search-preservation.mjs', 'numerical-methods-atlas/xcard/entrypoints.mjs', 'numerical-methods-atlas/xcard/catalog/search.mjs', 'numerical-methods-atlas/xcard/catalog/search-index.json', 'numerical-methods-atlas/xcard/catalog/search-receipt.json')) | frozenset({
     'scripts/atlas_xcard_contract.py','scripts/fetch-modcon-sources.py','scripts/verify-modcon-xcards.py','scripts/import-modcon-xcards.py',
     'docs/licenses/genesis-xcard-LICENSE.txt','docs/licenses/genesis-xcard-NOTICE.txt',
     'numerical-methods-atlas/xcard/demo.js','numerical-methods-atlas/xcard/catalog/native-manifest.json',

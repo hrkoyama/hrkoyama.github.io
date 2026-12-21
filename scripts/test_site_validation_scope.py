@@ -81,3 +81,21 @@ class SiteValidationScopeTests(unittest.TestCase):
 
 
 if __name__=='__main__':unittest.main()
+
+
+class XCardSearchScopeTests(unittest.TestCase):
+    def test_unification_uses_atlas_only_and_unknown_science_stays_full(self):
+        from site_validation_scope import classify_ci
+        paths=['site.js','scripts/site-chrome.mjs','frontend/atlas/app.js','frontend/search/home-search.js','frontend/search/search.js','scripts/build-xcard-search.mjs','scripts/xcard-search.test.mjs','numerical-methods-atlas/xcard/entrypoints.mjs','numerical-methods-atlas/xcard/catalog/search.mjs','numerical-methods-atlas/xcard/catalog/search-index.json','numerical-methods-atlas/ja/read/bratu/index.html']
+        self.assertEqual(classify_ci(paths),'atlas')
+        for other in ['code/example/inputs.json','frontend/solver.js','numerical-methods-atlas/unknown.js','unreviewed/index.html']:
+            self.assertEqual(classify_ci(paths+[other]),'full')
+
+
+class XCardReceiptEfficiencyTests(unittest.TestCase):
+    def test_atlas_source_changes_use_receipts_and_unknown_inputs_keep_full_generation(self):
+        from site_validation_scope import classify_ci,requires_rebuild
+        paths=['frontend/search/home-search.js','frontend/search/search.js']
+        self.assertFalse(requires_rebuild(classify_ci(paths),paths))
+        self.assertTrue(requires_rebuild('full',paths+['code/solver.py']))
+        self.assertTrue(requires_rebuild('search',['frontend/search/genre-index.mjs']))

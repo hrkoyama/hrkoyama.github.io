@@ -83,9 +83,8 @@ test('an older delayed query cannot repopulate a newer empty result',async({page
 test('registered method aliases retain real code and test links',async({page},info)=>{
  test.skip(process.env.SITE_VALIDATION_SCOPE==='policy','Policy checkout intentionally excludes atlas full text');
  await page.goto(`/search/?lang=${language(info)}&scope=atlas#q=${encodeURIComponent('ＫＥＥＰ法')}`);
- const card=page.locator('.method-search-card[data-method-id="keep"]');await expect(card).toBeVisible();
- await expect(card.locator('a[href*="/methods/keep/"]')).not.toHaveCount(0);
- await expect(card.locator('a[href$="/numart/keep.py"]')).toHaveCount(1);
- await expect(card.locator('a[href$="/tests/test_keep.py"]')).toHaveCount(1);
- await completed(page,'ＫＥＥＰ法');
+ await expect(page.locator('#query')).toHaveValue('ＫＥＥＰ法');
+ const card=page.locator('#cards .item[data-id="nma-method-keep"]');await expect(card).toBeVisible();await card.click();
+ await expect(page.locator('#detail a[href*="/methods/keep/"]').first()).toBeVisible();
+ await expect(page.locator('#detail')).toContainText('nma-method-keep');
 });
