@@ -1,0 +1,7 @@
+WebLLM 0.2.89, Copyright MLC-AI contributors, Apache-2.0.
+Official npm distribution @mlc-ai/web-llm; bundled upstream JavaScript is unmodified.
+Includes MLC web-runtime, web-tokenizers and web-xgrammar (Apache-2.0), loglevel (MIT).
+Model: Qwen3-0.6B, Qwen team / Alibaba Cloud, Apache-2.0.
+Weights are fetched only on explicit use from the pinned mlc-ai Hugging Face revision.
+Source: https://github.com/mlc-ai/web-llm
+Model: https://huggingface.co/Qwen/Qwen3-0.6B

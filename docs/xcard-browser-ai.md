@@ -1,0 +1,11 @@
+# xCard browser-local AI
+
+The existing catalog query is the only question input. Enter searches and requests an answer; the answer button explicitly starts local AI. The model is never loaded merely by opening or typing in the catalog. No completion API, account, key, paid backend, hosted fallback or server has been added.
+
+The first use fetches about 400 MB from fixed public model/library revisions. WebLLM 0.2.89 is vendored unchanged under Apache-2.0; Qwen3-0.6B weights are from the pinned mlc-ai revision, with configuration, tokenizer and WASM integrity checks. Browser cache reuse is best-effort: browsers may evict it. Network access to Hugging Face and GitHub is necessary for the first download. Questions and passages are processed on the client, not sent to an answer server. Download endpoints still receive ordinary download-request metadata.
+
+WebGPU and shader-f16 support, sufficient browser storage, and GPU memory are required. Unsupported devices keep ordinary xCard search. Cancellation terminates the dedicated worker, releases its GPU resources and permits a fresh attempt; leaving the page also terminates it. No global app or browser settings are changed.
+
+The current source-bound search provider selects up to four original passages. The prompt treats sources as untrusted data, preserves their documented status and scope, and asks for short Japanese/English answers. Every substantive paragraph must cite an available source ID. Unknown or missing references, malformed or truncated JSON are withheld. Citation validation checks identity, not semantic truth: users should inspect the original passages and limitations. The small local model may make factual or language errors. This feature performs no numerical experiment and does not turn a reading-only resource into a verified solver.
+
+The unchanged xCard source/search receipts are checked without regenerating the atlas. Unit tests cover citation rejection, no-evidence behavior, cancellation, lazy loading, unsupported devices, storage failure and engine reuse. Browser CI stubs only the generation transport to test the real answer UI; real model inference is separately checked in the actual browser and recorded in the task publication evidence.

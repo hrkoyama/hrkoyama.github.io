@@ -92,6 +92,8 @@ ATLAS_OUTPUTS = frozenset(('scripts/fixtures/legacy-search-ui.mjs','scripts/atla
     'sitemap.xml','numerical-methods-atlas/sitemap.xml','llms.txt',
     'numerical-methods-atlas/llms.txt','search/atlas-native-receipt.json','playwright.xcard.config.mjs'))
 
+ATLAS_OUTPUTS = ATLAS_OUTPUTS | frozenset(('numerical-methods-atlas/xcard/catalog/answer-core.mjs', 'numerical-methods-atlas/xcard/catalog/answer-ui.mjs', 'numerical-methods-atlas/xcard/catalog/browser-ai-worker.mjs', 'numerical-methods-atlas/xcard/catalog/browser-ai.mjs', 'numerical-methods-atlas/xcard/catalog/vendor/webllm-0.2.89.mjs', 'numerical-methods-atlas/xcard/catalog/vendor/webllm-LICENSE.txt', 'numerical-methods-atlas/xcard/catalog/vendor/model-provenance.json', 'numerical-methods-atlas/xcard/catalog/vendor/NOTICE.txt', 'scripts/xcard-answer.test.mjs', 'scripts/xcard-browser-ai.test.mjs', 'numerical-methods-atlas/xcard/catalog/catalog.js', 'numerical-methods-atlas/xcard/catalog/index.html', 'scripts/run-site-logic.mjs'))
+
 def atlas_path(path):
     if path.startswith('/') or '..' in path.split('/'):return False
     return (path in ATLAS_TOOLS or path in ATLAS_COORDINATION or path in ATLAS_OUTPUTS

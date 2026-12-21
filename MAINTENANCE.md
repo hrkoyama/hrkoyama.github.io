@@ -4,7 +4,7 @@
 
 アトラスの自由入力は `/numerical-methods-atlas/xcard/catalog/` の `query` 一つに統一する。ホーム・各一覧・共通ヘッダー・原文保存版の旧入力欄はxCardへのリンクに移行し、旧 `/search/?scope=atlas#q=...` は質問と言語を引き継ぐ。他分野のサイト検索、構造化された分類選択、科学計算のパラメータ、readonlyの配布文面は維持する。不変の旧版HTMLは変更せず共有runtimeで入力を無効化する。
 
-検索は `xcard/catalog/search.mjs` が担当する。元の本文・名称・目的別案内を `build-xcard-search.mjs` で全件xCardへ結び付け、原資料URLとSHA256を伴う候補として示す。生成AIによる回答とは表示しない。質問はfragmentに保持し、サーバーや外部モデルへ送信しない。将来のAI接続でもこの検索・出典取得を共有し、別の質問窓を作らない。
+検索は `xcard/catalog/search.mjs` が担当する。元の本文・名称・目的別案内を `build-xcard-search.mjs` で全件xCardへ結び付け、原資料URLとSHA256を伴う候補として示す。生成AIの回答も同じ窓で提供する。利用者が明示的に開始したときだけWebLLMと固定版Qwen3-0.6Bを読み込み、Web Worker内のWebGPUで生成する。API利用料・アカウント・APIキー・回答サーバーは不要。初回モデル取得は約400MB。質問はfragmentに保持し、質問・出典本文を外部の回答APIへ送信しない。検索・出典取得は共有し、別の質問窓を作らない。未対応端末・中止・生成失敗でも通常検索を維持し、未知の引用番号や引用欠落は回答を表示せずエラーにする。モデル取得は公開配布元からの通信であり、回答は端末内処理。固定版・ライセンスは `xcard/catalog/vendor/`、詳細は `docs/xcard-browser-ai.md`。
 
 本文・カード・共通ナビゲーションの変更をまとめて一度生成し、その後は `search-receipt.json` の入力・出力照合を使う。通常CIでnative索引を毎回再生成しない。xCardの再生成一致検査には派生検索corpusの一致も含める。
 

@@ -379,6 +379,8 @@ XCARD_SITE_TOOLS = frozenset(('scripts/fixtures/legacy-search-ui.mjs','scripts/a
     'numerical-methods-atlas/xcard/schema/genesis-datacard.linkml.yaml',
 })
 
+XCARD_SITE_TOOLS = XCARD_SITE_TOOLS | frozenset(('numerical-methods-atlas/xcard/catalog/answer-core.mjs', 'numerical-methods-atlas/xcard/catalog/answer-ui.mjs', 'numerical-methods-atlas/xcard/catalog/browser-ai-worker.mjs', 'numerical-methods-atlas/xcard/catalog/browser-ai.mjs', 'numerical-methods-atlas/xcard/catalog/vendor/webllm-0.2.89.mjs', 'numerical-methods-atlas/xcard/catalog/vendor/webllm-LICENSE.txt', 'numerical-methods-atlas/xcard/catalog/vendor/model-provenance.json', 'numerical-methods-atlas/xcard/catalog/vendor/NOTICE.txt', 'scripts/xcard-answer.test.mjs', 'scripts/xcard-browser-ai.test.mjs', 'numerical-methods-atlas/xcard/catalog/catalog.js', 'numerical-methods-atlas/xcard/catalog/index.html', 'scripts/run-site-logic.mjs'))
+
 def documentation_kind(path):
     if path in XCARD_SITE_TOOLS:return 'site-tool'
     if re.fullmatch(r'numerical-methods-atlas/xcard/(?:cards/[a-zA-Z0-9_.-]+\.(?:json|yaml|md)|schema/[a-zA-Z0-9_.-]+\.json|catalog/(?:cards/[a-zA-Z0-9_.-]+\.(?:json|md)|(?:index|receipt|coverage|files)\.json))',path):return 'generated-document'

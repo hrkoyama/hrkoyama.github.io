@@ -9,7 +9,7 @@ const priority=['genre-preservation','genre-search','search-failure-order','atla
  'atlas-priority1','atlas-search-navigation','atlas-compact-codec','general-search-audit','search-performance'].map(name=>'scripts/'+name+'.test.mjs');
 assert.ok(priority.every(path=>all.includes(path)));
 // Source-to-scientific-archive graph contracts run in full scope; Atlas metadata cannot alter their protected inputs.
-const atlasFiles=['scripts/xcard-search.test.mjs',...priority.filter(path=>!['scripts/atlas-search-navigation.test.mjs','scripts/atlas-discovery-search.test.mjs'].includes(path)),'scripts/site-language.test.mjs','scripts/atlas-agent-bootstrap.test.mjs','scripts/atlas-search-inventory.test.mjs',...(process.env.ATLAS_LEGACY_CHANGED==='true'?['scripts/general-query-atlas.test.mjs','scripts/method-query-atlas.test.mjs','scripts/partitioned-search.test.mjs']:[])];
+const atlasFiles=['scripts/xcard-answer.test.mjs','scripts/xcard-browser-ai.test.mjs','scripts/xcard-search.test.mjs',...priority.filter(path=>!['scripts/atlas-search-navigation.test.mjs','scripts/atlas-discovery-search.test.mjs'].includes(path)),'scripts/site-language.test.mjs','scripts/atlas-agent-bootstrap.test.mjs','scripts/atlas-search-inventory.test.mjs',...(process.env.ATLAS_LEGACY_CHANGED==='true'?['scripts/general-query-atlas.test.mjs','scripts/method-query-atlas.test.mjs','scripts/partitioned-search.test.mjs']:[])];
 const first=scope==='policy'?['scripts/genre-search.test.mjs']:scope==='atlas'?atlasFiles:priority;
 const remaining=['policy','atlas'].includes(scope)?[]:all.filter(path=>!first.includes(path));
 assert.equal(new Set([...first,...remaining]).size,first.length+remaining.length);

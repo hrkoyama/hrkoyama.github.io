@@ -143,3 +143,44 @@ test('natural questions use scoped xCard sources and a broken corpus is visible'
  await page.unroute('**/catalog/search-index.json*');await page.reload();
  await expect(page.locator('#query')).toHaveValue(language==='en'?'Which method should I use to solve Poisson equations?':'ポアソン方程式を解くにはどの手法がよいですか');
 });
+
+
+test('local AI is lazy and its source-linked answer preserves the sole query and citation state',async({page},info)=>{
+ const language=info.project.metadata.language,downloads=[];
+ page.on('request',request=>{if(/vendor\/webllm|huggingface\.co|binary-mlc-llm-libs/.test(request.url()))downloads.push(request.url());});
+ await page.route('**/browser-ai.mjs*',route=>route.fulfill({contentType:'text/javascript',body:`
+ export function createBrowserGenerator(){return {supported:true,disclosure:'Local test transport',dispose(){},
+ generate:async({messages})=>{const source=JSON.parse(messages[1].content).evidence[0];
+ return JSON.stringify({status:'answered',paragraphs:[{text:source.context.slice(0,100),citations:[source.id]}]});}};}
+ `}));
+ await page.goto('/numerical-methods-atlas/xcard/catalog/?lang='+language);
+ await expect(page.locator('#answer-submit')).toBeVisible();
+ await page.locator('#query').fill('Poisson');
+ await expect(page.locator('#cards .item').first()).toBeVisible();
+ expect(downloads).toEqual([]);
+ await page.locator('#answer-submit').click();
+ await expect(page.locator('#answer-content ol li').first()).toContainText('SHA-256:');
+ await expect(page.locator('#answer-content')).toContainText('[1]');
+ expect(await page.locator('input[type="search"]:visible').count()).toBe(1);
+ const url=page.url();await page.locator('#answer-content > p a').first().click();expect(page.url()).toBe(url);
+ await expect(page.locator('#answer-content ol li').first()).toBeVisible();
+ await page.locator('#query').fill('NMA-P-000001');await expect(page.locator('#answer-content')).toBeEmpty();
+ expect(downloads).toEqual([]);
+});
+
+test('local AI errors and invalid citations keep search usable and allow retry',async({page},info)=>{
+ const language=info.project.metadata.language;
+ await page.route('**/browser-ai.mjs*',route=>route.fulfill({contentType:'text/javascript',body:`
+ let count=0;export function createBrowserGenerator(){return {supported:true,disclosure:'Local test transport',dispose(){},
+ generate:async()=>{if(++count===1)throw Error('GPU failed');
+ return JSON.stringify({status:'answered',paragraphs:[{text:'Do not display this claim',citations:['S99']}]});}};}
+ `}));
+ await page.goto('/numerical-methods-atlas/xcard/catalog/?lang='+language);
+ await expect(page.locator('#answer-submit')).toBeVisible();await page.locator('#query').fill('Poisson');
+ await page.locator('#answer-submit').click();
+ await expect(page.locator('#answer [role=status]')).toContainText(language==='en'?'could not be generated':'生成できません');
+ await expect(page.locator('#answer-submit')).toBeEnabled();
+ await page.locator('#answer-submit').click();
+ await expect(page.locator('#answer [role=status]')).toContainText(language==='en'?'withheld':'表示しません');
+ await expect(page.locator('#answer-content')).toBeEmpty();await expect(page.locator('#cards .item').first()).toBeVisible();
+});

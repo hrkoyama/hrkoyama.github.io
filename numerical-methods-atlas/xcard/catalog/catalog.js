@@ -1,6 +1,7 @@
 /* Local, read-only card browser. Source strings are rendered as text nodes. */
 'use strict';
 const providerModule=import('./search.mjs?v=20261221-1');
+let answerUI;
 let provider,questionState={query:'',card:'',kind:'',status:''},searchResults=new Map();
 const cardURL=id=>!$('query').value&&!$('kind').value&&!$('state').value?'#'+encodeURIComponent(id):'/numerical-methods-atlas/xcard/catalog/?lang='+language+'#'+new URLSearchParams({...($('query').value?{q:$('query').value}:{}),card:id,...($('kind').value?{kind:$('kind').value}:{}),...($('state').value?{state:$('state').value}:{})});
 const $ = id => document.getElementById(id);
@@ -161,7 +162,7 @@ function synchronize(){
 }
 let debounce;
 $('query').addEventListener('input',()=>{clearTimeout(debounce);debounce=setTimeout(synchronize,180);});
-$('query').addEventListener('keydown',event=>{if(event.key==='Enter'){event.preventDefault();clearTimeout(debounce);synchronize();}});
+$('query').addEventListener('keydown',event=>{if(event.key==='Enter'){event.preventDefault();clearTimeout(debounce);synchronize();answerUI?.answer();}});
 for(const id of ['kind','state'])$(id).addEventListener('input',synchronize);
 $('more').onclick=()=>{limit+=50;render();};
 async function navigate(){
@@ -178,6 +179,13 @@ async function initialize(){
     for (const state of [...new Set(rows.map(row=>row.status))].sort()) $('state').append(new Option(stateLabel(state),state));
     $('query').disabled=false;
     await navigate();
+    if(!answerUI){
+      const [{installAnswerUI},{createBrowserGenerator}]=await Promise.all([
+        import('./answer-ui.mjs?v=20261221-1'),import('./browser-ai.mjs?v=20261221-1')]);
+      const localAI=createBrowserGenerator({language});
+      answerUI=installAnswerUI({provider,language,query:$('query'),
+        filters:()=>({kind:$('kind').value,status:$('state').value}),beforeAnswer:synchronize,...localAI});
+    }
     const coverage=await checked('coverage.json');
     $('coverage').textContent=JSON.stringify(coverage.summary,null,2);
   } catch(error) { $('message').textContent=error.message; $('status').textContent=text.fatal; const retry=node('button',language==='en'?'Retry':'再試行');retry.onclick=()=>{retry.remove();initialize();};$('message').append(retry); }
