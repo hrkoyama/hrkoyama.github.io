@@ -13,8 +13,8 @@
     {
       "source": "frontend/search/home-search.js",
       "output": "numerical-methods-atlas/home-search.js",
-      "source_sha256": "61d48d24c3f96b666dce2ddddd6c07fd9a36a00ab9e2fbf5e9fc2541fabbf2af",
-      "sha256": "fbcd1ff36981334e8b948f9cdec44b104675105a694b518235caa2db2817dd9a",
+      "source_sha256": "7d523373ff84b270970cb02f709020a810aa8bc96e9a22a4d80de763b2588ce3",
+      "sha256": "12f5589a4fba9ba8bb99055b26046559c0b71cc5629e2d5ab16bc4ab9892f4f6",
       "dependencies": {
         "search/engine.mjs": "2b5c56b0f8e4e9e07ce8885d0c88f0d8c91b62418447828de29213fe216104cc",
         "search/genre-index.mjs": "c2127f4656d55bed618d71bd4b7fd13eedfa5f6fea0649269aa85c03161a702a",
@@ -119,8 +119,8 @@
     {
       "source": "frontend/search/search.js",
       "output": "search/search.js",
-      "source_sha256": "7eab68eb0bc11614a6466a74b4595581f258fcea95e6e864f1c2e2803118779f",
-      "sha256": "831e844fb50e57c3c3f88695e4450b776fdd0da6136c647d72ac8b5f7a7d035e",
+      "source_sha256": "44163963ffe3bf5f53080a0de75d62238dcdd9becf802e71fa098ce45d686975",
+      "sha256": "0706a7da1604b4a5440ecc78eef8ba0165c85d8412bb0e0100e0bc1637a16262",
       "dependencies": {
         "search/compact-index.mjs": "5ac38c56172d0431611e0bd9fd4c3cc40fb8680a2568f716561713b5d6f22931",
         "search/engine.mjs": "2b5c56b0f8e4e9e07ce8885d0c88f0d8c91b62418447828de29213fe216104cc",

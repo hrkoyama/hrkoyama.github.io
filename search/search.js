@@ -90,6 +90,10 @@ async function load(scope) {
   try {return await loading;} catch(error){engines.delete(url);throw error;}
 }
 async function render() {
+  if(new URLSearchParams(location.search).get('scope')==='atlas'){
+    const url=new URL('/numerical-methods-atlas/xcard/catalog/',location.origin);url.searchParams.set('lang',locale());
+    const question=readQuery();if(question)url.hash=new URLSearchParams({q:question}).toString();location.replace(url);return;
+  }
   const ticket=++version;
   query=readQuery();input.value=query;shown=20;
   const requested=new URLSearchParams(location.search).get('scope')||'all';
