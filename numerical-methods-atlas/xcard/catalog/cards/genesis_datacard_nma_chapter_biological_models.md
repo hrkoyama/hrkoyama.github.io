@@ -2,8 +2,20 @@
 {
   "atlas": {
     "description": {
-      "en": "Source-preserving metadata for chapter biological-models. See the original record for evidence and limitations."
+      "en": "NaN metadata entry for the chapter \"Biological model equations and numerical verification\". Linked methods: Classical RK4; Classical RK4; Classical RK4. Scope of linked resources: Methods explicitly bound to this problem by the common fixed-input execution example. Inspect its input for differences from the figure’s conditions. Linked equations: Logistic population growth; SIR and SEIR compartment models; Logistic population growth; Michaelis–Menten and full enzyme kinetics; Lotka–Volterra predator–prey; McKendrick age-structured population; SIR and SEIR compartment models; Fisher–KPP invasion front; Monod growth and chemostat; Hodgkin–Huxley membrane dynamics; Turing reaction–diffusion framework; FitzHugh–Nagumo excitation and recovery; Keller–Segel chemotaxis; Gierer–Meinhardt activator–inhibitor; Fluid–elastic structure and immersed boundaries; Chemical master equation and Gillespie SSA; Mackey–Glass delayed physiological feedback; Replicator evolutionary game dynamics; Schnakenberg reaction–diffusion; Shigesada–Kawasaki–Teramoto cross-diffusion; Gray–Scott spatial autocatalysis; Aliev–Panfilov cardiac excitation; Repressilator mRNA–protein network; Genetic toggle switch; This execution’s formulation and conditions; This execution’s formulation and conditions. Scope of linked resources: Density-limited growth with carrying capacity K. It is the simplest biological ODE baseline. The linked original is the later 1847 memoir; the 1838 note itself was not audited. The differential equation is not the discrete logistic map. Scoped executed example: One dimensionless population. Compare RK4 with the analytic solution at every output time; check nonnegativity and time refinement. Excludes reaction–diffusion and multispecies models. Representative equations related to this problem. See the image/problem conditions and each execution example for initial conditions, boundary conditions and parameters. Linked references: Logistic growth: analytic solution and time refinement — references and comparison conditions; SIR: independent DOP853 reference, conservation and convergence — references and comparison conditions; Logistic growth: analytic solution and time refinement — references and checks; SIR: independent DOP853 reference, conservation and convergence — references and checks. Scope of linked resources: Use the logistic analytic solution for the specified r, K and initial value and check time refinement. Validation uses its own fixed inputs outside the 18-case reference library. Linked code: Logistic growth: analytic solution and time refinement; Logistic growth: analytic solution and time refinement — code and validation status; SIR: independent DOP853 reference, conservation and convergence; SIR: independent DOP853 reference, conservation and convergence — code and validation status. Linked figures: Logistic growth: analytic solution and time refinement; SIR: independent DOP853 reference, conservation and convergence. Scope of linked resources: Representative test-problem figure; the problem page records conditions and provenance."
     },
+    "discovery_description_sources": [
+      "/atlas/name",
+      "/atlas/records/0/resource_navigation/groups/methods",
+      "/atlas/records/0/resource_navigation/groups/methods",
+      "/atlas/records/0/resource_navigation/groups/equations",
+      "/atlas/records/0/resource_navigation/groups/equations",
+      "/atlas/records/0/resource_navigation/groups/references",
+      "/atlas/records/0/resource_navigation/groups/references",
+      "/atlas/records/0/resource_navigation/groups/code",
+      "/atlas/records/0/resource_navigation/groups/figures",
+      "/atlas/records/0/resource_navigation/groups/figures"
+    ],
     "legacy_id": "biological-models",
     "metadata_author_scope": "Authors/contact describe the atlas metadata, not authorship of third-party publications or software.",
     "missing_metadata": [
@@ -18,6 +30,9 @@
     "name": {
       "en": "Biological model equations and numerical verification",
       "ja": "生物モデル方程式と数値検証"
+    },
+    "original_metadata_description": {
+      "en": "Source-preserving metadata for chapter biological-models. See the original record for evidence and limitations."
     },
     "records": [
       {
@@ -752,7 +767,7 @@
     },
     "verification_scope": "Metadata conversion only. Saved results are inherited evidence; no new scientific execution or full-text review."
   },
-  "description": "Metadata record describing an atlas chapter resource. Source-preserving metadata for chapter biological-models. See the original record for evidence and limitations.",
+  "description": "NaN metadata entry for the chapter \"Biological model equations and numerical verification\". Linked methods: Classical RK4; Classical RK4; Classical RK4. Scope of linked resources: Methods explicitly bound to this problem by the common fixed-input execution example. Inspect its input for differences from the figure’s conditions. Linked equations: Logistic population growth; SIR and SEIR compartment models; Logistic population growth; Michaelis–Menten and full enzyme kinetics; Lotka–Volterra predator–prey; McKendrick age-structured population; SIR and SEIR compartment models; Fisher–KPP invasion front; Monod growth and chemostat; Hodgkin–Huxley membrane dynamics; Turing reaction–diffusion framework; FitzHugh–Nagumo excitation and recovery; Keller–Segel chemotaxis; Gierer–Meinhardt activator–inhibitor; Fluid–elastic structure and immersed boundaries; Chemical master equation and Gillespie SSA; Mackey–Glass delayed physiological feedback; Replicator evolutionary game dynamics; Schnakenberg reaction–diffusion; Shigesada–Kawasaki–Teramoto cross-diffusion; Gray–Scott spatial autocatalysis; Aliev–Panfilov cardiac excitation; Repressilator mRNA–protein network; Genetic toggle switch; This execution’s formulation and conditions; This execution’s formulation and conditions. Scope of linked resources: Density-limited growth with carrying capacity K. It is the simplest biological ODE baseline. The linked original is the later 1847 memoir; the 1838 note itself was not audited. The differential equation is not the discrete logistic map. Scoped executed example: One dimensionless population. Compare RK4 with the analytic solution at every output time; check nonnegativity and time refinement. Excludes reaction–diffusion and multispecies models. Representative equations related to this problem. See the image/problem conditions and each execution example for initial conditions, boundary conditions and parameters. Linked references: Logistic growth: analytic solution and time refinement — references and comparison conditions; SIR: independent DOP853 reference, conservation and convergence — references and comparison conditions; Logistic growth: analytic solution and time refinement — references and checks; SIR: independent DOP853 reference, conservation and convergence — references and checks. Scope of linked resources: Use the logistic analytic solution for the specified r, K and initial value and check time refinement. Validation uses its own fixed inputs outside the 18-case reference library. Linked code: Logistic growth: analytic solution and time refinement; Logistic growth: analytic solution and time refinement — code and validation status; SIR: independent DOP853 reference, conservation and convergence; SIR: independent DOP853 reference, conservation and convergence — code and validation status. Linked figures: Logistic growth: analytic solution and time refinement; SIR: independent DOP853 reference, conservation and convergence. Scope of linked resources: Representative test-problem figure; the problem page records conditions and provenance.",
   "developed_by": [
     "Hiroshi Koyama (NaN metadata)"
   ],
@@ -765,6 +780,12 @@
         "access_level": "Open"
       }
     },
+    "citation": {
+      "scope": "Metadata entry; underlying sources retain their own authorship and citations.",
+      "title": "Biological model equations and numerical verification",
+      "url": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#nma-chapter-biological-models"
+    },
+    "coverage": "Resource metadata for chapter biological-models. Original Japanese/English records and scientific evidence scope are retained.",
     "discoverability": {
       "authors": [
         {
@@ -827,12 +848,13 @@
         "updated_date": "2026-12-21"
       },
       "dataset_description": {
-        "dataset_summary": "Metadata record for chapter biological-models. Original scientific scope and rights are retained.",
+        "dataset_summary": "NaN metadata entry for the chapter \"Biological model equations and numerical verification\". Linked methods: Classical RK4; Classical RK4; Classical RK4. Scope of linked resources: Methods explicitly bound to this problem by the common fixed-input execution example. Inspect its input for differences from the figure’s conditions. Linked equations: Logistic population growth; SIR and SEIR compartment models; Logistic population growth; Michaelis–Menten and full enzyme kinetics; Lotka–Volterra predator–prey; McKendrick age-structured population; SIR and SEIR compartment models; Fisher–KPP invasion front; Monod growth and chemostat; Hodgkin–Huxley membrane dynamics; Turing reaction–diffusion framework; FitzHugh–Nagumo excitation and recovery; Keller–Segel chemotaxis; Gierer–Meinhardt activator–inhibitor; Fluid–elastic structure and immersed boundaries; Chemical master equation and Gillespie SSA; Mackey–Glass delayed physiological feedback; Replicator evolutionary game dynamics; Schnakenberg reaction–diffusion; Shigesada–Kawasaki–Teramoto cross-diffusion; Gray–Scott spatial autocatalysis; Aliev–Panfilov cardiac excitation; Repressilator mRNA–protein network; Genetic toggle switch; This execution’s formulation and conditions; This execution’s formulation and conditions. Scope of linked resources: Density-limited growth with carrying capacity K. It is the simplest biological ODE baseline. The linked original is the later 1847 memoir; the 1838 note itself was not audited. The differential equation is not the discrete logistic map. Scoped executed example: One dimensionless population. Compare RK4 with the analytic solution at every output time; check nonnegativity and time refinement. Excludes reaction–diffusion and multispecies models. Representative equations related to this problem. See the image/problem conditions and each execution example for initial conditions, boundary conditions and parameters. Linked references: Logistic growth: analytic solution and time refinement — references and comparison conditions; SIR: independent DOP853 reference, conservation and convergence — references and comparison conditions; Logistic growth: analytic solution and time refinement — references and checks; SIR: independent DOP853 reference, conservation and convergence — references and checks. Scope of linked resources: Use the logistic analytic solution for the specified r, K and initial value and check time refinement. Validation uses its own fixed inputs outside the 18-case reference library. Linked code: Logistic growth: analytic solution and time refinement; Logistic growth: analytic solution and time refinement — code and validation status; SIR: independent DOP853 reference, conservation and convergence; SIR: independent DOP853 reference, conservation and convergence — code and validation status. Linked figures: Logistic growth: analytic solution and time refinement; SIR: independent DOP853 reference, conservation and convergence. Scope of linked resources: Representative test-problem figure; the problem page records conditions and provenance.",
         "keywords": [
           "chapter",
           "biological-models",
           "生物モデル方程式と数値検証",
-          "Biological model equations and numerical verification"
+          "Biological model equations and numerical verification",
+          "nma-chapter-biological-models"
         ]
       },
       "dataset_publisher": {
@@ -862,12 +884,36 @@
         "state": "Published"
       }
     },
+    "encoding": "UTF-8",
+    "formats": [
+      "JSON",
+      "Markdown"
+    ],
+    "product_type": "Data",
+    "schema_fields": [
+      "xCard",
+      "id",
+      "name",
+      "description",
+      "science",
+      "keywords",
+      "developed_by",
+      "persistent_id",
+      "relationships",
+      "io_contract",
+      "extension",
+      "atlas"
+    ],
     "supports_accessibility": "Yes",
     "supports_ai_usability": "No",
     "supports_discoverability": "Yes",
     "supports_governed_use": "No",
     "supports_interoperability": "No",
-    "supports_reusability": "No"
+    "supports_reusability": "No",
+    "use_governance": {
+      "policy_url": "https://hrkoyama.github.io/rights/",
+      "scope": "Consult original per-resource terms before reuse. No blanket permission for AI training or third-party redistribution is inferred."
+    }
   },
   "id": "nma-chapter-biological-models",
   "io_contract": {
@@ -888,11 +934,21 @@
     "chapter",
     "biological-models",
     "生物モデル方程式と数値検証",
-    "Biological model equations and numerical verification"
+    "Biological model equations and numerical verification",
+    "nma-chapter-biological-models"
   ],
   "last_updated": "2026-12-21",
+  "license": {
+    "name": "Per-resource terms; no blanket license asserted",
+    "spdx_id": "NOASSERTION",
+    "url": "https://hrkoyama.github.io/rights/"
+  },
   "name": "Biological model equations and numerical verification",
   "persistent_id": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#nma-chapter-biological-models",
+  "provider": {
+    "organization": "NaN — Numerical Methods Atlas",
+    "url": "https://hrkoyama.github.io/numerical-methods-atlas/"
+  },
   "relationships": [],
   "science": [
     "applied-mathematics",
@@ -909,7 +965,7 @@
 
 # Biological model equations and numerical verification
 
-Metadata record describing an atlas chapter resource. Source-preserving metadata for chapter biological-models. See the original record for evidence and limitations.
+NaN metadata entry for the chapter "Biological model equations and numerical verification". Linked methods: Classical RK4; Classical RK4; Classical RK4. Scope of linked resources: Methods explicitly bound to this problem by the common fixed-input execution example. Inspect its input for differences from the figure’s conditions. Linked equations: Logistic population growth; SIR and SEIR compartment models; Logistic population growth; Michaelis–Menten and full enzyme kinetics; Lotka–Volterra predator–prey; McKendrick age-structured population; SIR and SEIR compartment models; Fisher–KPP invasion front; Monod growth and chemostat; Hodgkin–Huxley membrane dynamics; Turing reaction–diffusion framework; FitzHugh–Nagumo excitation and recovery; Keller–Segel chemotaxis; Gierer–Meinhardt activator–inhibitor; Fluid–elastic structure and immersed boundaries; Chemical master equation and Gillespie SSA; Mackey–Glass delayed physiological feedback; Replicator evolutionary game dynamics; Schnakenberg reaction–diffusion; Shigesada–Kawasaki–Teramoto cross-diffusion; Gray–Scott spatial autocatalysis; Aliev–Panfilov cardiac excitation; Repressilator mRNA–protein network; Genetic toggle switch; This execution’s formulation and conditions; This execution’s formulation and conditions. Scope of linked resources: Density-limited growth with carrying capacity K. It is the simplest biological ODE baseline. The linked original is the later 1847 memoir; the 1838 note itself was not audited. The differential equation is not the discrete logistic map. Scoped executed example: One dimensionless population. Compare RK4 with the analytic solution at every output time; check nonnegativity and time refinement. Excludes reaction–diffusion and multispecies models. Representative equations related to this problem. See the image/problem conditions and each execution example for initial conditions, boundary conditions and parameters. Linked references: Logistic growth: analytic solution and time refinement — references and comparison conditions; SIR: independent DOP853 reference, conservation and convergence — references and comparison conditions; Logistic growth: analytic solution and time refinement — references and checks; SIR: independent DOP853 reference, conservation and convergence — references and checks. Scope of linked resources: Use the logistic analytic solution for the specified r, K and initial value and check time refinement. Validation uses its own fixed inputs outside the 18-case reference library. Linked code: Logistic growth: analytic solution and time refinement; Logistic growth: analytic solution and time refinement — code and validation status; SIR: independent DOP853 reference, conservation and convergence; SIR: independent DOP853 reference, conservation and convergence — code and validation status. Linked figures: Logistic growth: analytic solution and time refinement; SIR: independent DOP853 reference, conservation and convergence. Scope of linked resources: Representative test-problem figure; the problem page records conditions and provenance.
 
 ## Identity and scope
 

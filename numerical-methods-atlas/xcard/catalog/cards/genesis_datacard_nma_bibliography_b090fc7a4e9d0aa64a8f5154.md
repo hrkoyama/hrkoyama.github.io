@@ -3,8 +3,13 @@
   "atlas": {
     "bibliographic_key": "https://arxiv.org/abs/1203.5428",
     "description": {
-      "en": "Source-preserving metadata for bibliography b090fc7a4e9d0aa64a8f5154. See the original record for evidence and limitations."
+      "en": "NaN metadata entry for the bibliography \"Rational Construction of Stochastic Numerical Methods for Molecular Sampling\". Authors as recorded: B. Leimkuhler and C. Matthews. Publication year: 2013. This is a bibliographic metadata record; it does not grant access or assert reproduction of the cited work."
     },
+    "discovery_description_sources": [
+      "/atlas/name",
+      "/atlas/records/0/author",
+      "/atlas/records/0/year"
+    ],
     "legacy_id": "b090fc7a4e9d0aa64a8f5154",
     "metadata_author_scope": "Authors/contact describe the atlas metadata, not authorship of third-party publications or software.",
     "missing_metadata": [
@@ -18,6 +23,9 @@
     },
     "name": {
       "en": "Rational Construction of Stochastic Numerical Methods for Molecular Sampling"
+    },
+    "original_metadata_description": {
+      "en": "Source-preserving metadata for bibliography b090fc7a4e9d0aa64a8f5154. See the original record for evidence and limitations."
     },
     "records": [
       {
@@ -50,7 +58,7 @@
     "urls": {},
     "verification_scope": "Metadata conversion only. Saved results are inherited evidence; no new scientific execution or full-text review."
   },
-  "description": "Metadata record describing an atlas bibliography resource. Source-preserving metadata for bibliography b090fc7a4e9d0aa64a8f5154. See the original record for evidence and limitations.",
+  "description": "NaN metadata entry for the bibliography \"Rational Construction of Stochastic Numerical Methods for Molecular Sampling\". Authors as recorded: B. Leimkuhler and C. Matthews. Publication year: 2013. This is a bibliographic metadata record; it does not grant access or assert reproduction of the cited work.",
   "developed_by": [
     "Hiroshi Koyama (NaN metadata)"
   ],
@@ -63,6 +71,12 @@
         "access_level": "Open"
       }
     },
+    "citation": {
+      "scope": "Metadata entry; underlying sources retain their own authorship and citations.",
+      "title": "Rational Construction of Stochastic Numerical Methods for Molecular Sampling",
+      "url": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#nma-bibliography-b090fc7a4e9d0aa64a8f5154"
+    },
+    "coverage": "Resource metadata for bibliography b090fc7a4e9d0aa64a8f5154. Original Japanese/English records and scientific evidence scope are retained.",
     "discoverability": {
       "authors": [
         {
@@ -125,11 +139,12 @@
         "updated_date": "2026-12-21"
       },
       "dataset_description": {
-        "dataset_summary": "Metadata record for bibliography b090fc7a4e9d0aa64a8f5154. Original scientific scope and rights are retained.",
+        "dataset_summary": "NaN metadata entry for the bibliography \"Rational Construction of Stochastic Numerical Methods for Molecular Sampling\". Authors as recorded: B. Leimkuhler and C. Matthews. Publication year: 2013. This is a bibliographic metadata record; it does not grant access or assert reproduction of the cited work.",
         "keywords": [
           "bibliography",
           "b090fc7a4e9d0aa64a8f5154",
-          "Rational Construction of Stochastic Numerical Methods for Molecular Sampling"
+          "Rational Construction of Stochastic Numerical Methods for Molecular Sampling",
+          "nma-bibliography-b090fc7a4e9d0aa64a8f5154"
         ]
       },
       "dataset_publisher": {
@@ -159,12 +174,36 @@
         "state": "Published"
       }
     },
+    "encoding": "UTF-8",
+    "formats": [
+      "JSON",
+      "Markdown"
+    ],
+    "product_type": "Data",
+    "schema_fields": [
+      "xCard",
+      "id",
+      "name",
+      "description",
+      "science",
+      "keywords",
+      "developed_by",
+      "persistent_id",
+      "relationships",
+      "io_contract",
+      "extension",
+      "atlas"
+    ],
     "supports_accessibility": "Yes",
     "supports_ai_usability": "No",
     "supports_discoverability": "Yes",
     "supports_governed_use": "No",
     "supports_interoperability": "No",
-    "supports_reusability": "No"
+    "supports_reusability": "No",
+    "use_governance": {
+      "policy_url": "https://hrkoyama.github.io/rights/",
+      "scope": "Consult original per-resource terms before reuse. No blanket permission for AI training or third-party redistribution is inferred."
+    }
   },
   "id": "nma-bibliography-b090fc7a4e9d0aa64a8f5154",
   "io_contract": {
@@ -184,11 +223,21 @@
   "keywords": [
     "bibliography",
     "b090fc7a4e9d0aa64a8f5154",
-    "Rational Construction of Stochastic Numerical Methods for Molecular Sampling"
+    "Rational Construction of Stochastic Numerical Methods for Molecular Sampling",
+    "nma-bibliography-b090fc7a4e9d0aa64a8f5154"
   ],
   "last_updated": "2026-12-21",
+  "license": {
+    "name": "Per-resource terms; no blanket license asserted",
+    "spdx_id": "NOASSERTION",
+    "url": "https://hrkoyama.github.io/rights/"
+  },
   "name": "Rational Construction of Stochastic Numerical Methods for Molecular Sampling",
   "persistent_id": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#nma-bibliography-b090fc7a4e9d0aa64a8f5154",
+  "provider": {
+    "organization": "NaN — Numerical Methods Atlas",
+    "url": "https://hrkoyama.github.io/numerical-methods-atlas/"
+  },
   "relationships": [],
   "science": [
     "applied-mathematics",
@@ -205,7 +254,7 @@
 
 # Rational Construction of Stochastic Numerical Methods for Molecular Sampling
 
-Metadata record describing an atlas bibliography resource. Source-preserving metadata for bibliography b090fc7a4e9d0aa64a8f5154. See the original record for evidence and limitations.
+NaN metadata entry for the bibliography "Rational Construction of Stochastic Numerical Methods for Molecular Sampling". Authors as recorded: B. Leimkuhler and C. Matthews. Publication year: 2013. This is a bibliographic metadata record; it does not grant access or assert reproduction of the cited work.
 
 ## Identity and scope
 

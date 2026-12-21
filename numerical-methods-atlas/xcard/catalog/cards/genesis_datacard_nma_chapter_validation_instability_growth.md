@@ -2,8 +2,21 @@
 {
   "atlas": {
     "description": {
-      "en": "Source-preserving metadata for chapter validation-instability-growth. See the original record for evidence and limitations."
+      "en": "NaN metadata entry for the chapter \"KH/RT initial growth and independent linear references\". Linked methods: Centered spatial difference; Heun / SSPRK(2,2); Centered spatial difference; Heun / SSPRK(2,2); Centered spatial difference; Heun / SSPRK(2,2). Scope of linked resources: Advance point-sampled perturbations using centered shared-face conservative fluxes and Heun; invert the five-point Poisson symbol by FFT. Centered derivatives define divergence-free velocity. Analytic base subtraction avoids a discretization imbalance larger than the small perturbation. Linked equations: Forced vorticity about a maintained shear layer; Boussinesq vorticity with active buoyancy; Forced vorticity about a maintained shear layer; Boussinesq vorticity with active buoyancy; This execution’s formulation and conditions; This execution’s formulation and conditions. Scope of linked resources: Explicit forcing maintains the analytic base shear; actual nonlinear2D dynamics evolve its perturbations. Pressure is eliminated. Distinguish this from sharp-interface infinite-domain or compressible KH dispersion. Periodic[0,2pi]², layer width.25, nu=kappa=.005, epsilon1e-5 and32²/64²/128² grids. Explicit forcing maintains the base. U=tanh(sin y/delta),T1. Linked references: KH initial growth in a smooth periodic shear layer — references and comparison conditions; KH initial growth: independent linear Fourier-Galerkin reference; RT initial growth in smooth Boussinesq double layers — references and comparison conditions; RT initial growth: linear Boussinesq double-layer IVP reference; KH initial growth: independent linear Fourier-Galerkin reference; RT initial growth: linear Boussinesq double-layer IVP reference; KH initial growth in a smooth periodic shear layer — references and checks; KH initial growth: independent linear Fourier-Galerkin reference; RT initial growth in smooth Boussinesq double layers — references and checks; RT initial growth: linear Boussinesq double-layer IVP reference. Scope of linked resources: Freeze22pytest tests,74case gates and10nonlinear evolutions. QualifyK24/40/56references; separately check three-grid field errors/orders, five-time growth,64²halved-step/halved-amplitude probes, Poisson residual, divergence and means. Linked code: KH initial growth in a smooth periodic shear layer; RT initial growth in smooth Boussinesq double layers. Scope of linked resources: Evolve the actual nonlinear2D vorticity PDE and compare finite-time growth and spatial errors with an independent continuous Fourier–Galerkin linear IVP. Linked figures: KH initial growth in a smooth periodic shear layer; RT initial growth in smooth Boussinesq double layers; KH initial growth in a smooth periodic shear layer; RT initial growth in smooth Boussinesq double layers. Scope of linked resources: Representative test-problem figure; the problem page records conditions and provenance."
     },
+    "discovery_description_sources": [
+      "/atlas/name",
+      "/atlas/records/0/resource_navigation/groups/methods",
+      "/atlas/records/0/resource_navigation/groups/methods",
+      "/atlas/records/0/resource_navigation/groups/equations",
+      "/atlas/records/0/resource_navigation/groups/equations",
+      "/atlas/records/0/resource_navigation/groups/references",
+      "/atlas/records/0/resource_navigation/groups/references",
+      "/atlas/records/0/resource_navigation/groups/code",
+      "/atlas/records/0/resource_navigation/groups/code",
+      "/atlas/records/0/resource_navigation/groups/figures",
+      "/atlas/records/0/resource_navigation/groups/figures"
+    ],
     "legacy_id": "validation-instability-growth",
     "metadata_author_scope": "Authors/contact describe the atlas metadata, not authorship of third-party publications or software.",
     "missing_metadata": [
@@ -18,6 +31,9 @@
     "name": {
       "en": "KH/RT initial growth and independent linear references",
       "ja": "KH・RTの初期成長と独立線形参照"
+    },
+    "original_metadata_description": {
+      "en": "Source-preserving metadata for chapter validation-instability-growth. See the original record for evidence and limitations."
     },
     "records": [
       {
@@ -629,7 +645,7 @@
     },
     "verification_scope": "Metadata conversion only. Saved results are inherited evidence; no new scientific execution or full-text review."
   },
-  "description": "Metadata record describing an atlas chapter resource. Source-preserving metadata for chapter validation-instability-growth. See the original record for evidence and limitations.",
+  "description": "NaN metadata entry for the chapter \"KH/RT initial growth and independent linear references\". Linked methods: Centered spatial difference; Heun / SSPRK(2,2); Centered spatial difference; Heun / SSPRK(2,2); Centered spatial difference; Heun / SSPRK(2,2). Scope of linked resources: Advance point-sampled perturbations using centered shared-face conservative fluxes and Heun; invert the five-point Poisson symbol by FFT. Centered derivatives define divergence-free velocity. Analytic base subtraction avoids a discretization imbalance larger than the small perturbation. Linked equations: Forced vorticity about a maintained shear layer; Boussinesq vorticity with active buoyancy; Forced vorticity about a maintained shear layer; Boussinesq vorticity with active buoyancy; This execution’s formulation and conditions; This execution’s formulation and conditions. Scope of linked resources: Explicit forcing maintains the analytic base shear; actual nonlinear2D dynamics evolve its perturbations. Pressure is eliminated. Distinguish this from sharp-interface infinite-domain or compressible KH dispersion. Periodic[0,2pi]², layer width.25, nu=kappa=.005, epsilon1e-5 and32²/64²/128² grids. Explicit forcing maintains the base. U=tanh(sin y/delta),T1. Linked references: KH initial growth in a smooth periodic shear layer — references and comparison conditions; KH initial growth: independent linear Fourier-Galerkin reference; RT initial growth in smooth Boussinesq double layers — references and comparison conditions; RT initial growth: linear Boussinesq double-layer IVP reference; KH initial growth: independent linear Fourier-Galerkin reference; RT initial growth: linear Boussinesq double-layer IVP reference; KH initial growth in a smooth periodic shear layer — references and checks; KH initial growth: independent linear Fourier-Galerkin reference; RT initial growth in smooth Boussinesq double layers — references and checks; RT initial growth: linear Boussinesq double-layer IVP reference. Scope of linked resources: Freeze22pytest tests,74case gates and10nonlinear evolutions. QualifyK24/40/56references; separately check three-grid field errors/orders, five-time growth,64²halved-step/halved-amplitude probes, Poisson residual, divergence and means. Linked code: KH initial growth in a smooth periodic shear layer; RT initial growth in smooth Boussinesq double layers. Scope of linked resources: Evolve the actual nonlinear2D vorticity PDE and compare finite-time growth and spatial errors with an independent continuous Fourier–Galerkin linear IVP. Linked figures: KH initial growth in a smooth periodic shear layer; RT initial growth in smooth Boussinesq double layers; KH initial growth in a smooth periodic shear layer; RT initial growth in smooth Boussinesq double layers. Scope of linked resources: Representative test-problem figure; the problem page records conditions and provenance.",
   "developed_by": [
     "Hiroshi Koyama (NaN metadata)"
   ],
@@ -642,6 +658,12 @@
         "access_level": "Open"
       }
     },
+    "citation": {
+      "scope": "Metadata entry; underlying sources retain their own authorship and citations.",
+      "title": "KH/RT initial growth and independent linear references",
+      "url": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#nma-chapter-validation-instability-growth"
+    },
+    "coverage": "Resource metadata for chapter validation-instability-growth. Original Japanese/English records and scientific evidence scope are retained.",
     "discoverability": {
       "authors": [
         {
@@ -704,12 +726,13 @@
         "updated_date": "2026-12-21"
       },
       "dataset_description": {
-        "dataset_summary": "Metadata record for chapter validation-instability-growth. Original scientific scope and rights are retained.",
+        "dataset_summary": "NaN metadata entry for the chapter \"KH/RT initial growth and independent linear references\". Linked methods: Centered spatial difference; Heun / SSPRK(2,2); Centered spatial difference; Heun / SSPRK(2,2); Centered spatial difference; Heun / SSPRK(2,2). Scope of linked resources: Advance point-sampled perturbations using centered shared-face conservative fluxes and Heun; invert the five-point Poisson symbol by FFT. Centered derivatives define divergence-free velocity. Analytic base subtraction avoids a discretization imbalance larger than the small perturbation. Linked equations: Forced vorticity about a maintained shear layer; Boussinesq vorticity with active buoyancy; Forced vorticity about a maintained shear layer; Boussinesq vorticity with active buoyancy; This execution’s formulation and conditions; This execution’s formulation and conditions. Scope of linked resources: Explicit forcing maintains the analytic base shear; actual nonlinear2D dynamics evolve its perturbations. Pressure is eliminated. Distinguish this from sharp-interface infinite-domain or compressible KH dispersion. Periodic[0,2pi]², layer width.25, nu=kappa=.005, epsilon1e-5 and32²/64²/128² grids. Explicit forcing maintains the base. U=tanh(sin y/delta),T1. Linked references: KH initial growth in a smooth periodic shear layer — references and comparison conditions; KH initial growth: independent linear Fourier-Galerkin reference; RT initial growth in smooth Boussinesq double layers — references and comparison conditions; RT initial growth: linear Boussinesq double-layer IVP reference; KH initial growth: independent linear Fourier-Galerkin reference; RT initial growth: linear Boussinesq double-layer IVP reference; KH initial growth in a smooth periodic shear layer — references and checks; KH initial growth: independent linear Fourier-Galerkin reference; RT initial growth in smooth Boussinesq double layers — references and checks; RT initial growth: linear Boussinesq double-layer IVP reference. Scope of linked resources: Freeze22pytest tests,74case gates and10nonlinear evolutions. QualifyK24/40/56references; separately check three-grid field errors/orders, five-time growth,64²halved-step/halved-amplitude probes, Poisson residual, divergence and means. Linked code: KH initial growth in a smooth periodic shear layer; RT initial growth in smooth Boussinesq double layers. Scope of linked resources: Evolve the actual nonlinear2D vorticity PDE and compare finite-time growth and spatial errors with an independent continuous Fourier–Galerkin linear IVP. Linked figures: KH initial growth in a smooth periodic shear layer; RT initial growth in smooth Boussinesq double layers; KH initial growth in a smooth periodic shear layer; RT initial growth in smooth Boussinesq double layers. Scope of linked resources: Representative test-problem figure; the problem page records conditions and provenance.",
         "keywords": [
           "chapter",
           "validation-instability-growth",
           "KH・RTの初期成長と独立線形参照",
-          "KH/RT initial growth and independent linear references"
+          "KH/RT initial growth and independent linear references",
+          "nma-chapter-validation-instability-growth"
         ]
       },
       "dataset_publisher": {
@@ -739,12 +762,36 @@
         "state": "Published"
       }
     },
+    "encoding": "UTF-8",
+    "formats": [
+      "JSON",
+      "Markdown"
+    ],
+    "product_type": "Data",
+    "schema_fields": [
+      "xCard",
+      "id",
+      "name",
+      "description",
+      "science",
+      "keywords",
+      "developed_by",
+      "persistent_id",
+      "relationships",
+      "io_contract",
+      "extension",
+      "atlas"
+    ],
     "supports_accessibility": "Yes",
     "supports_ai_usability": "No",
     "supports_discoverability": "Yes",
     "supports_governed_use": "No",
     "supports_interoperability": "No",
-    "supports_reusability": "No"
+    "supports_reusability": "No",
+    "use_governance": {
+      "policy_url": "https://hrkoyama.github.io/rights/",
+      "scope": "Consult original per-resource terms before reuse. No blanket permission for AI training or third-party redistribution is inferred."
+    }
   },
   "id": "nma-chapter-validation-instability-growth",
   "io_contract": {
@@ -765,11 +812,21 @@
     "chapter",
     "validation-instability-growth",
     "KH・RTの初期成長と独立線形参照",
-    "KH/RT initial growth and independent linear references"
+    "KH/RT initial growth and independent linear references",
+    "nma-chapter-validation-instability-growth"
   ],
   "last_updated": "2026-12-21",
+  "license": {
+    "name": "Per-resource terms; no blanket license asserted",
+    "spdx_id": "NOASSERTION",
+    "url": "https://hrkoyama.github.io/rights/"
+  },
   "name": "KH/RT initial growth and independent linear references",
   "persistent_id": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#nma-chapter-validation-instability-growth",
+  "provider": {
+    "organization": "NaN — Numerical Methods Atlas",
+    "url": "https://hrkoyama.github.io/numerical-methods-atlas/"
+  },
   "relationships": [],
   "science": [
     "applied-mathematics",
@@ -786,7 +843,7 @@
 
 # KH/RT initial growth and independent linear references
 
-Metadata record describing an atlas chapter resource. Source-preserving metadata for chapter validation-instability-growth. See the original record for evidence and limitations.
+NaN metadata entry for the chapter "KH/RT initial growth and independent linear references". Linked methods: Centered spatial difference; Heun / SSPRK(2,2); Centered spatial difference; Heun / SSPRK(2,2); Centered spatial difference; Heun / SSPRK(2,2). Scope of linked resources: Advance point-sampled perturbations using centered shared-face conservative fluxes and Heun; invert the five-point Poisson symbol by FFT. Centered derivatives define divergence-free velocity. Analytic base subtraction avoids a discretization imbalance larger than the small perturbation. Linked equations: Forced vorticity about a maintained shear layer; Boussinesq vorticity with active buoyancy; Forced vorticity about a maintained shear layer; Boussinesq vorticity with active buoyancy; This execution’s formulation and conditions; This execution’s formulation and conditions. Scope of linked resources: Explicit forcing maintains the analytic base shear; actual nonlinear2D dynamics evolve its perturbations. Pressure is eliminated. Distinguish this from sharp-interface infinite-domain or compressible KH dispersion. Periodic[0,2pi]², layer width.25, nu=kappa=.005, epsilon1e-5 and32²/64²/128² grids. Explicit forcing maintains the base. U=tanh(sin y/delta),T1. Linked references: KH initial growth in a smooth periodic shear layer — references and comparison conditions; KH initial growth: independent linear Fourier-Galerkin reference; RT initial growth in smooth Boussinesq double layers — references and comparison conditions; RT initial growth: linear Boussinesq double-layer IVP reference; KH initial growth: independent linear Fourier-Galerkin reference; RT initial growth: linear Boussinesq double-layer IVP reference; KH initial growth in a smooth periodic shear layer — references and checks; KH initial growth: independent linear Fourier-Galerkin reference; RT initial growth in smooth Boussinesq double layers — references and checks; RT initial growth: linear Boussinesq double-layer IVP reference. Scope of linked resources: Freeze22pytest tests,74case gates and10nonlinear evolutions. QualifyK24/40/56references; separately check three-grid field errors/orders, five-time growth,64²halved-step/halved-amplitude probes, Poisson residual, divergence and means. Linked code: KH initial growth in a smooth periodic shear layer; RT initial growth in smooth Boussinesq double layers. Scope of linked resources: Evolve the actual nonlinear2D vorticity PDE and compare finite-time growth and spatial errors with an independent continuous Fourier–Galerkin linear IVP. Linked figures: KH initial growth in a smooth periodic shear layer; RT initial growth in smooth Boussinesq double layers; KH initial growth in a smooth periodic shear layer; RT initial growth in smooth Boussinesq double layers. Scope of linked resources: Representative test-problem figure; the problem page records conditions and provenance.
 
 ## Identity and scope
 

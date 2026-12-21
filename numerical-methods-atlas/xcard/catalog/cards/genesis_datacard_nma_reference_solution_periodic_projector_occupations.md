@@ -2,8 +2,17 @@
 {
   "atlas": {
     "description": {
-      "en": "Source-preserving metadata for reference-solution periodic-projector-occupations. See the original record for evidence and limitations."
+      "en": "NaN metadata entry for the reference solution \"A three-wave periodic projector and Fermi-occupation model\". Authored rank-one periodic linear model and finite-N Helmholtz forces. No real metal/element pseudopotential/norm conservation/Hartree-XC/long MD claim. N=1.5 is a mean independent-particle Fermi occupation count, not an integer-N canonical many-body ensemble. Dimensionless G=-1,0,1,p=G+k,k=±.25 with equal.5weights,T=.05,mean electron countN=1.5 and spin factor2. No physical lattice-constant or metal mapping. Check an independent cubic spectral oracle, Hermiticity, electron number, entropy, analytic force and fixed-N free-energy differences. Authored linear3-wave Hamiltonian with independent-particle mean Fermi occupations, not an integer-particle canonical many-body ensemble. No self-consistent Hartree/XC, element-fitted norm-conserving PSP, real metal, general material or longMD validation. Reference type: semi-analytic. Model identifier: finite-projector-fermi-model. Reference formula: H_{GG\\prime}(k,R)=\\tfrac12(G+k)^2\\delta_{GG\\prime}+V_{GG\\prime}+\\eta\\beta_G\\beta_{G\\prime}^*,\\quad\\beta_G=e^{-(G+k)^2/(2\\sigma^2)}e^{-i(G+k)R};\\quad f_{kn}=\\frac{2}{1+e^{(\\varepsilon_{kn}-\\mu)/T}},\\quad\\sum_{kn}w_kf_{kn}=1.5;\\quad F=\\sum_{kn}w_kf_{kn}\\varepsilon_{kn}-TS,\\quad F_R=-\\sum_{kn}w_kf_{kn}\\langle u_{kn}|\\partial_RH_k|u_{kn}\\rangle. Published parameters: {\"case_id\": \"periodic-projector-occupations\", \"case_input_keys\": [\"periodic101\"], \"inputs_sha256\": \"36f9b4b9293e5b34d554014134fbce6c31ec11a09a50d1bb5179e9dcb1cee21a\", \"public_inputs\": {\"edition\": \"2026-11-25\", \"json_pointer\": \"/periodic101\", \"member\": \"inputs.json\", \"registry_group\": \"quantum-small\", \"sha256\": \"36f9b4b9293e5b34d554014134fbce6c31ec11a09a50d1bb5179e9dcb1cee21a\", \"url\": \"https://hrkoyama.github.io/code/validated-examples/2026-11-25/quantum-small/inputs.json\"}}."
     },
+    "discovery_description_sources": [
+      "/atlas/name",
+      "/atlas/records/0/assumptions",
+      "/atlas/records/0/reference_scope",
+      "/atlas/records/0/kind",
+      "/atlas/records/0/model",
+      "/atlas/records/0/formula",
+      "/atlas/records/0/parameters"
+    ],
     "legacy_id": "periodic-projector-occupations",
     "metadata_author_scope": "Authors/contact describe the atlas metadata, not authorship of third-party publications or software.",
     "missing_metadata": [
@@ -18,6 +27,9 @@
     "name": {
       "en": "A three-wave periodic projector and Fermi-occupation model",
       "ja": "3平面波の非局所projectorと有限温度占有"
+    },
+    "original_metadata_description": {
+      "en": "Source-preserving metadata for reference-solution periodic-projector-occupations. See the original record for evidence and limitations."
     },
     "records": [
       {
@@ -206,7 +218,7 @@
     },
     "verification_scope": "Metadata conversion only. Saved results are inherited evidence; no new scientific execution or full-text review."
   },
-  "description": "Metadata record describing an atlas reference-solution resource. Source-preserving metadata for reference-solution periodic-projector-occupations. See the original record for evidence and limitations.",
+  "description": "NaN metadata entry for the reference solution \"A three-wave periodic projector and Fermi-occupation model\". Authored rank-one periodic linear model and finite-N Helmholtz forces. No real metal/element pseudopotential/norm conservation/Hartree-XC/long MD claim. N=1.5 is a mean independent-particle Fermi occupation count, not an integer-N canonical many-body ensemble. Dimensionless G=-1,0,1,p=G+k,k=±.25 with equal.5weights,T=.05,mean electron countN=1.5 and spin factor2. No physical lattice-constant or metal mapping. Check an independent cubic spectral oracle, Hermiticity, electron number, entropy, analytic force and fixed-N free-energy differences. Authored linear3-wave Hamiltonian with independent-particle mean Fermi occupations, not an integer-particle canonical many-body ensemble. No self-consistent Hartree/XC, element-fitted norm-conserving PSP, real metal, general material or longMD validation. Reference type: semi-analytic. Model identifier: finite-projector-fermi-model. Reference formula: H_{GG\\prime}(k,R)=\\tfrac12(G+k)^2\\delta_{GG\\prime}+V_{GG\\prime}+\\eta\\beta_G\\beta_{G\\prime}^*,\\quad\\beta_G=e^{-(G+k)^2/(2\\sigma^2)}e^{-i(G+k)R};\\quad f_{kn}=\\frac{2}{1+e^{(\\varepsilon_{kn}-\\mu)/T}},\\quad\\sum_{kn}w_kf_{kn}=1.5;\\quad F=\\sum_{kn}w_kf_{kn}\\varepsilon_{kn}-TS,\\quad F_R=-\\sum_{kn}w_kf_{kn}\\langle u_{kn}|\\partial_RH_k|u_{kn}\\rangle. Published parameters: {\"case_id\": \"periodic-projector-occupations\", \"case_input_keys\": [\"periodic101\"], \"inputs_sha256\": \"36f9b4b9293e5b34d554014134fbce6c31ec11a09a50d1bb5179e9dcb1cee21a\", \"public_inputs\": {\"edition\": \"2026-11-25\", \"json_pointer\": \"/periodic101\", \"member\": \"inputs.json\", \"registry_group\": \"quantum-small\", \"sha256\": \"36f9b4b9293e5b34d554014134fbce6c31ec11a09a50d1bb5179e9dcb1cee21a\", \"url\": \"https://hrkoyama.github.io/code/validated-examples/2026-11-25/quantum-small/inputs.json\"}}.",
   "developed_by": [
     "Hiroshi Koyama (NaN metadata)"
   ],
@@ -219,6 +231,12 @@
         "access_level": "Open"
       }
     },
+    "citation": {
+      "scope": "Metadata entry; underlying sources retain their own authorship and citations.",
+      "title": "A three-wave periodic projector and Fermi-occupation model",
+      "url": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#nma-reference-solution-periodic-projector-occupations"
+    },
+    "coverage": "Resource metadata for reference-solution periodic-projector-occupations. Original Japanese/English records and scientific evidence scope are retained.",
     "discoverability": {
       "authors": [
         {
@@ -281,12 +299,13 @@
         "updated_date": "2026-12-21"
       },
       "dataset_description": {
-        "dataset_summary": "Metadata record for reference-solution periodic-projector-occupations. Original scientific scope and rights are retained.",
+        "dataset_summary": "NaN metadata entry for the reference solution \"A three-wave periodic projector and Fermi-occupation model\". Authored rank-one periodic linear model and finite-N Helmholtz forces. No real metal/element pseudopotential/norm conservation/Hartree-XC/long MD claim. N=1.5 is a mean independent-particle Fermi occupation count, not an integer-N canonical many-body ensemble. Dimensionless G=-1,0,1,p=G+k,k=±.25 with equal.5weights,T=.05,mean electron countN=1.5 and spin factor2. No physical lattice-constant or metal mapping. Check an independent cubic spectral oracle, Hermiticity, electron number, entropy, analytic force and fixed-N free-energy differences. Authored linear3-wave Hamiltonian with independent-particle mean Fermi occupations, not an integer-particle canonical many-body ensemble. No self-consistent Hartree/XC, element-fitted norm-conserving PSP, real metal, general material or longMD validation. Reference type: semi-analytic. Model identifier: finite-projector-fermi-model. Reference formula: H_{GG\\prime}(k,R)=\\tfrac12(G+k)^2\\delta_{GG\\prime}+V_{GG\\prime}+\\eta\\beta_G\\beta_{G\\prime}^*,\\quad\\beta_G=e^{-(G+k)^2/(2\\sigma^2)}e^{-i(G+k)R};\\quad f_{kn}=\\frac{2}{1+e^{(\\varepsilon_{kn}-\\mu)/T}},\\quad\\sum_{kn}w_kf_{kn}=1.5;\\quad F=\\sum_{kn}w_kf_{kn}\\varepsilon_{kn}-TS,\\quad F_R=-\\sum_{kn}w_kf_{kn}\\langle u_{kn}|\\partial_RH_k|u_{kn}\\rangle. Published parameters: {\"case_id\": \"periodic-projector-occupations\", \"case_input_keys\": [\"periodic101\"], \"inputs_sha256\": \"36f9b4b9293e5b34d554014134fbce6c31ec11a09a50d1bb5179e9dcb1cee21a\", \"public_inputs\": {\"edition\": \"2026-11-25\", \"json_pointer\": \"/periodic101\", \"member\": \"inputs.json\", \"registry_group\": \"quantum-small\", \"sha256\": \"36f9b4b9293e5b34d554014134fbce6c31ec11a09a50d1bb5179e9dcb1cee21a\", \"url\": \"https://hrkoyama.github.io/code/validated-examples/2026-11-25/quantum-small/inputs.json\"}}.",
         "keywords": [
           "reference-solution",
           "periodic-projector-occupations",
           "3平面波の非局所projectorと有限温度占有",
-          "A three-wave periodic projector and Fermi-occupation model"
+          "A three-wave periodic projector and Fermi-occupation model",
+          "nma-reference-solution-periodic-projector-occupations"
         ]
       },
       "dataset_publisher": {
@@ -316,12 +335,36 @@
         "state": "Published"
       }
     },
+    "encoding": "UTF-8",
+    "formats": [
+      "JSON",
+      "Markdown"
+    ],
+    "product_type": "Data",
+    "schema_fields": [
+      "xCard",
+      "id",
+      "name",
+      "description",
+      "science",
+      "keywords",
+      "developed_by",
+      "persistent_id",
+      "relationships",
+      "io_contract",
+      "extension",
+      "atlas"
+    ],
     "supports_accessibility": "Yes",
     "supports_ai_usability": "No",
     "supports_discoverability": "Yes",
     "supports_governed_use": "No",
     "supports_interoperability": "No",
-    "supports_reusability": "No"
+    "supports_reusability": "No",
+    "use_governance": {
+      "policy_url": "https://hrkoyama.github.io/rights/",
+      "scope": "Consult original per-resource terms before reuse. No blanket permission for AI training or third-party redistribution is inferred."
+    }
   },
   "id": "nma-reference-solution-periodic-projector-occupations",
   "io_contract": {
@@ -342,11 +385,21 @@
     "reference-solution",
     "periodic-projector-occupations",
     "3平面波の非局所projectorと有限温度占有",
-    "A three-wave periodic projector and Fermi-occupation model"
+    "A three-wave periodic projector and Fermi-occupation model",
+    "nma-reference-solution-periodic-projector-occupations"
   ],
   "last_updated": "2026-12-21",
+  "license": {
+    "name": "Per-resource terms; no blanket license asserted",
+    "spdx_id": "NOASSERTION",
+    "url": "https://hrkoyama.github.io/rights/"
+  },
   "name": "A three-wave periodic projector and Fermi-occupation model",
   "persistent_id": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#nma-reference-solution-periodic-projector-occupations",
+  "provider": {
+    "organization": "NaN — Numerical Methods Atlas",
+    "url": "https://hrkoyama.github.io/numerical-methods-atlas/"
+  },
   "relationships": [],
   "science": [
     "applied-mathematics",
@@ -363,7 +416,7 @@
 
 # A three-wave periodic projector and Fermi-occupation model
 
-Metadata record describing an atlas reference-solution resource. Source-preserving metadata for reference-solution periodic-projector-occupations. See the original record for evidence and limitations.
+NaN metadata entry for the reference solution "A three-wave periodic projector and Fermi-occupation model". Authored rank-one periodic linear model and finite-N Helmholtz forces. No real metal/element pseudopotential/norm conservation/Hartree-XC/long MD claim. N=1.5 is a mean independent-particle Fermi occupation count, not an integer-N canonical many-body ensemble. Dimensionless G=-1,0,1,p=G+k,k=±.25 with equal.5weights,T=.05,mean electron countN=1.5 and spin factor2. No physical lattice-constant or metal mapping. Check an independent cubic spectral oracle, Hermiticity, electron number, entropy, analytic force and fixed-N free-energy differences. Authored linear3-wave Hamiltonian with independent-particle mean Fermi occupations, not an integer-particle canonical many-body ensemble. No self-consistent Hartree/XC, element-fitted norm-conserving PSP, real metal, general material or longMD validation. Reference type: semi-analytic. Model identifier: finite-projector-fermi-model. Reference formula: H_{GG\prime}(k,R)=\tfrac12(G+k)^2\delta_{GG\prime}+V_{GG\prime}+\eta\beta_G\beta_{G\prime}^*,\quad\beta_G=e^{-(G+k)^2/(2\sigma^2)}e^{-i(G+k)R};\quad f_{kn}=\frac{2}{1+e^{(\varepsilon_{kn}-\mu)/T}},\quad\sum_{kn}w_kf_{kn}=1.5;\quad F=\sum_{kn}w_kf_{kn}\varepsilon_{kn}-TS,\quad F_R=-\sum_{kn}w_kf_{kn}\langle u_{kn}|\partial_RH_k|u_{kn}\rangle. Published parameters: {"case_id": "periodic-projector-occupations", "case_input_keys": ["periodic101"], "inputs_sha256": "36f9b4b9293e5b34d554014134fbce6c31ec11a09a50d1bb5179e9dcb1cee21a", "public_inputs": {"edition": "2026-11-25", "json_pointer": "/periodic101", "member": "inputs.json", "registry_group": "quantum-small", "sha256": "36f9b4b9293e5b34d554014134fbce6c31ec11a09a50d1bb5179e9dcb1cee21a", "url": "https://hrkoyama.github.io/code/validated-examples/2026-11-25/quantum-small/inputs.json"}}.
 
 ## Identity and scope
 

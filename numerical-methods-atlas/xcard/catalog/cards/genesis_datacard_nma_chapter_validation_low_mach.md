@@ -2,8 +2,20 @@
 {
   "atlas": {
     "description": {
-      "en": "Source-preserving metadata for chapter validation-low-mach. See the original record for evidence and limitations."
+      "en": "NaN metadata entry for the chapter \"Low-Mach isentropic vortex: preconditioned Roe flux verification\". Linked methods: Original Cartesian KEEP split flux; Classical RK4; Roe; Low-Mach PDE preconditioning; SSPRK(3,3); MUSCL reconstruction; Roe; Low-Mach PDE preconditioning; MUSCL reconstruction; SSPRK(3,3). Scope of linked resources: Retain the historical KEEP/RK4 fixed case and connect Roe, dissipation preconditioning, unlimited central primitive MUSCL and SSPRK(3,3) to the additional low-Mach comparison. Each execution page states its own methods. Linked equations: Compressible Euler equations; This execution’s formulation and conditions; Compressible Euler equations. Scope of linked resources: The one-dimensional conservative form. Consult each test for its equation of state, initial data and boundaries. Representative equations related to this problem. See the image/problem conditions and each execution example for initial conditions, boundary conditions and parameters. Linked references: Periodic moving isentropic vortex — references and comparison conditions; Isentropic vortex: analytic Euler field for low-Mach comparisons; Isentropic vortex: analytic Euler field for low-Mach comparisons; Low-Mach isentropic vortex: preconditioned Roe flux verification — references and checks; Isentropic vortex: analytic Euler field for low-Mach comparisons. Scope of linked resources: This extends the analytic family used by the historical KEEP vortex with consistently scaled pressure and density at background Mach numbers .1 and .01. The analytic field is a translating whole-plane Euler solution; tiny finite-periodic-box tails and numerical quadrature of conservative cell averages are qualified separately. Scope of linked resources: The same nonlinear 2D Euler vortex is evolved to T=0.1 on N=16/32/64 at background Mach 0.1/0.01, comparing ordinary Roe with Miczek spatial flux preconditioning. Twelve fixed runs retain velocity and dynamically scaled pressure errors, conserved budgets, acoustic steps and actual stage states. Linked figures: Periodic moving isentropic vortex; Low-Mach isentropic vortex: preconditioned Roe flux verification. Scope of linked resources: Representative test-problem figure; the problem page records conditions and provenance."
     },
+    "discovery_description_sources": [
+      "/atlas/name",
+      "/atlas/records/0/resource_navigation/groups/methods",
+      "/atlas/records/0/resource_navigation/groups/methods",
+      "/atlas/records/0/resource_navigation/groups/equations",
+      "/atlas/records/0/resource_navigation/groups/equations",
+      "/atlas/records/0/resource_navigation/groups/references",
+      "/atlas/records/0/resource_navigation/groups/references",
+      "/atlas/records/0/resource_navigation/groups/code",
+      "/atlas/records/0/resource_navigation/groups/figures",
+      "/atlas/records/0/resource_navigation/groups/figures"
+    ],
     "legacy_id": "validation-low-mach",
     "metadata_author_scope": "Authors/contact describe the atlas metadata, not authorship of third-party publications or software.",
     "missing_metadata": [
@@ -18,6 +30,9 @@
     "name": {
       "en": "Low-Mach isentropic vortex: preconditioned Roe flux verification",
       "ja": "低Mach等エントロピー渦：前処理Roe流束の軽量検証"
+    },
+    "original_metadata_description": {
+      "en": "Source-preserving metadata for chapter validation-low-mach. See the original record for evidence and limitations."
     },
     "records": [
       {
@@ -490,7 +505,7 @@
     },
     "verification_scope": "Metadata conversion only. Saved results are inherited evidence; no new scientific execution or full-text review."
   },
-  "description": "Metadata record describing an atlas chapter resource. Source-preserving metadata for chapter validation-low-mach. See the original record for evidence and limitations.",
+  "description": "NaN metadata entry for the chapter \"Low-Mach isentropic vortex: preconditioned Roe flux verification\". Linked methods: Original Cartesian KEEP split flux; Classical RK4; Roe; Low-Mach PDE preconditioning; SSPRK(3,3); MUSCL reconstruction; Roe; Low-Mach PDE preconditioning; MUSCL reconstruction; SSPRK(3,3). Scope of linked resources: Retain the historical KEEP/RK4 fixed case and connect Roe, dissipation preconditioning, unlimited central primitive MUSCL and SSPRK(3,3) to the additional low-Mach comparison. Each execution page states its own methods. Linked equations: Compressible Euler equations; This execution’s formulation and conditions; Compressible Euler equations. Scope of linked resources: The one-dimensional conservative form. Consult each test for its equation of state, initial data and boundaries. Representative equations related to this problem. See the image/problem conditions and each execution example for initial conditions, boundary conditions and parameters. Linked references: Periodic moving isentropic vortex — references and comparison conditions; Isentropic vortex: analytic Euler field for low-Mach comparisons; Isentropic vortex: analytic Euler field for low-Mach comparisons; Low-Mach isentropic vortex: preconditioned Roe flux verification — references and checks; Isentropic vortex: analytic Euler field for low-Mach comparisons. Scope of linked resources: This extends the analytic family used by the historical KEEP vortex with consistently scaled pressure and density at background Mach numbers .1 and .01. The analytic field is a translating whole-plane Euler solution; tiny finite-periodic-box tails and numerical quadrature of conservative cell averages are qualified separately. Scope of linked resources: The same nonlinear 2D Euler vortex is evolved to T=0.1 on N=16/32/64 at background Mach 0.1/0.01, comparing ordinary Roe with Miczek spatial flux preconditioning. Twelve fixed runs retain velocity and dynamically scaled pressure errors, conserved budgets, acoustic steps and actual stage states. Linked figures: Periodic moving isentropic vortex; Low-Mach isentropic vortex: preconditioned Roe flux verification. Scope of linked resources: Representative test-problem figure; the problem page records conditions and provenance.",
   "developed_by": [
     "Hiroshi Koyama (NaN metadata)"
   ],
@@ -503,6 +518,12 @@
         "access_level": "Open"
       }
     },
+    "citation": {
+      "scope": "Metadata entry; underlying sources retain their own authorship and citations.",
+      "title": "Low-Mach isentropic vortex: preconditioned Roe flux verification",
+      "url": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#nma-chapter-validation-low-mach"
+    },
+    "coverage": "Resource metadata for chapter validation-low-mach. Original Japanese/English records and scientific evidence scope are retained.",
     "discoverability": {
       "authors": [
         {
@@ -565,12 +586,13 @@
         "updated_date": "2026-12-21"
       },
       "dataset_description": {
-        "dataset_summary": "Metadata record for chapter validation-low-mach. Original scientific scope and rights are retained.",
+        "dataset_summary": "NaN metadata entry for the chapter \"Low-Mach isentropic vortex: preconditioned Roe flux verification\". Linked methods: Original Cartesian KEEP split flux; Classical RK4; Roe; Low-Mach PDE preconditioning; SSPRK(3,3); MUSCL reconstruction; Roe; Low-Mach PDE preconditioning; MUSCL reconstruction; SSPRK(3,3). Scope of linked resources: Retain the historical KEEP/RK4 fixed case and connect Roe, dissipation preconditioning, unlimited central primitive MUSCL and SSPRK(3,3) to the additional low-Mach comparison. Each execution page states its own methods. Linked equations: Compressible Euler equations; This execution’s formulation and conditions; Compressible Euler equations. Scope of linked resources: The one-dimensional conservative form. Consult each test for its equation of state, initial data and boundaries. Representative equations related to this problem. See the image/problem conditions and each execution example for initial conditions, boundary conditions and parameters. Linked references: Periodic moving isentropic vortex — references and comparison conditions; Isentropic vortex: analytic Euler field for low-Mach comparisons; Isentropic vortex: analytic Euler field for low-Mach comparisons; Low-Mach isentropic vortex: preconditioned Roe flux verification — references and checks; Isentropic vortex: analytic Euler field for low-Mach comparisons. Scope of linked resources: This extends the analytic family used by the historical KEEP vortex with consistently scaled pressure and density at background Mach numbers .1 and .01. The analytic field is a translating whole-plane Euler solution; tiny finite-periodic-box tails and numerical quadrature of conservative cell averages are qualified separately. Scope of linked resources: The same nonlinear 2D Euler vortex is evolved to T=0.1 on N=16/32/64 at background Mach 0.1/0.01, comparing ordinary Roe with Miczek spatial flux preconditioning. Twelve fixed runs retain velocity and dynamically scaled pressure errors, conserved budgets, acoustic steps and actual stage states. Linked figures: Periodic moving isentropic vortex; Low-Mach isentropic vortex: preconditioned Roe flux verification. Scope of linked resources: Representative test-problem figure; the problem page records conditions and provenance.",
         "keywords": [
           "chapter",
           "validation-low-mach",
           "低Mach等エントロピー渦：前処理Roe流束の軽量検証",
-          "Low-Mach isentropic vortex: preconditioned Roe flux verification"
+          "Low-Mach isentropic vortex: preconditioned Roe flux verification",
+          "nma-chapter-validation-low-mach"
         ]
       },
       "dataset_publisher": {
@@ -600,12 +622,36 @@
         "state": "Published"
       }
     },
+    "encoding": "UTF-8",
+    "formats": [
+      "JSON",
+      "Markdown"
+    ],
+    "product_type": "Data",
+    "schema_fields": [
+      "xCard",
+      "id",
+      "name",
+      "description",
+      "science",
+      "keywords",
+      "developed_by",
+      "persistent_id",
+      "relationships",
+      "io_contract",
+      "extension",
+      "atlas"
+    ],
     "supports_accessibility": "Yes",
     "supports_ai_usability": "No",
     "supports_discoverability": "Yes",
     "supports_governed_use": "No",
     "supports_interoperability": "No",
-    "supports_reusability": "No"
+    "supports_reusability": "No",
+    "use_governance": {
+      "policy_url": "https://hrkoyama.github.io/rights/",
+      "scope": "Consult original per-resource terms before reuse. No blanket permission for AI training or third-party redistribution is inferred."
+    }
   },
   "id": "nma-chapter-validation-low-mach",
   "io_contract": {
@@ -626,11 +672,21 @@
     "chapter",
     "validation-low-mach",
     "低Mach等エントロピー渦：前処理Roe流束の軽量検証",
-    "Low-Mach isentropic vortex: preconditioned Roe flux verification"
+    "Low-Mach isentropic vortex: preconditioned Roe flux verification",
+    "nma-chapter-validation-low-mach"
   ],
   "last_updated": "2026-12-21",
+  "license": {
+    "name": "Per-resource terms; no blanket license asserted",
+    "spdx_id": "NOASSERTION",
+    "url": "https://hrkoyama.github.io/rights/"
+  },
   "name": "Low-Mach isentropic vortex: preconditioned Roe flux verification",
   "persistent_id": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#nma-chapter-validation-low-mach",
+  "provider": {
+    "organization": "NaN — Numerical Methods Atlas",
+    "url": "https://hrkoyama.github.io/numerical-methods-atlas/"
+  },
   "relationships": [],
   "science": [
     "applied-mathematics",
@@ -647,7 +703,7 @@
 
 # Low-Mach isentropic vortex: preconditioned Roe flux verification
 
-Metadata record describing an atlas chapter resource. Source-preserving metadata for chapter validation-low-mach. See the original record for evidence and limitations.
+NaN metadata entry for the chapter "Low-Mach isentropic vortex: preconditioned Roe flux verification". Linked methods: Original Cartesian KEEP split flux; Classical RK4; Roe; Low-Mach PDE preconditioning; SSPRK(3,3); MUSCL reconstruction; Roe; Low-Mach PDE preconditioning; MUSCL reconstruction; SSPRK(3,3). Scope of linked resources: Retain the historical KEEP/RK4 fixed case and connect Roe, dissipation preconditioning, unlimited central primitive MUSCL and SSPRK(3,3) to the additional low-Mach comparison. Each execution page states its own methods. Linked equations: Compressible Euler equations; This execution’s formulation and conditions; Compressible Euler equations. Scope of linked resources: The one-dimensional conservative form. Consult each test for its equation of state, initial data and boundaries. Representative equations related to this problem. See the image/problem conditions and each execution example for initial conditions, boundary conditions and parameters. Linked references: Periodic moving isentropic vortex — references and comparison conditions; Isentropic vortex: analytic Euler field for low-Mach comparisons; Isentropic vortex: analytic Euler field for low-Mach comparisons; Low-Mach isentropic vortex: preconditioned Roe flux verification — references and checks; Isentropic vortex: analytic Euler field for low-Mach comparisons. Scope of linked resources: This extends the analytic family used by the historical KEEP vortex with consistently scaled pressure and density at background Mach numbers .1 and .01. The analytic field is a translating whole-plane Euler solution; tiny finite-periodic-box tails and numerical quadrature of conservative cell averages are qualified separately. Scope of linked resources: The same nonlinear 2D Euler vortex is evolved to T=0.1 on N=16/32/64 at background Mach 0.1/0.01, comparing ordinary Roe with Miczek spatial flux preconditioning. Twelve fixed runs retain velocity and dynamically scaled pressure errors, conserved budgets, acoustic steps and actual stage states. Linked figures: Periodic moving isentropic vortex; Low-Mach isentropic vortex: preconditioned Roe flux verification. Scope of linked resources: Representative test-problem figure; the problem page records conditions and provenance.
 
 ## Identity and scope
 

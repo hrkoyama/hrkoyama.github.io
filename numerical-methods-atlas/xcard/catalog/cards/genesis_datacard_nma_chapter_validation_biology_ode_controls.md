@@ -2,8 +2,20 @@
 {
   "atlas": {
     "description": {
-      "en": "Source-preserving metadata for chapter validation-biology-ode-controls. See the original record for evidence and limitations."
+      "en": "NaN metadata entry for the chapter \"Independent checks of membrane dynamics and reaction SSA\". Linked methods: Classical RK4; Dormand–Prince RK45; Gillespie direct stochastic simulation (SSA); Classical RK4; Dormand–Prince RK45; Gillespie direct stochastic simulation (SSA). Scope of linked resources: Use classicalRK4 with all stages owned by each current segment. Separately qualify removable rate singularities, a Decimal rest root and independently written DP5(4)/Cash–Karp references. Linked equations: Hodgkin–Huxley membrane dynamics; Chemical master equation and Gillespie SSA; Immigration–death reaction and exact transient law; Immigration–death reaction and exact transient law; This execution’s formulation and conditions; Hodgkin–Huxley membrane dynamics; This execution’s formulation and conditions; Chemical master equation and Gillespie SSA. Scope of linked resources: Voltage and gating variables z=m,h,n describe an ionic excitable membrane. A cable extension adds spatial axial current. The original squid-axon model is not a calibrated human cardiac model. No single rate parameter set is selected by this survey. Not implementation of the entire model family. Fixed cases: Hodgkin–Huxley: clamps, rest and firing Fix6.3°C and the NEURON8.2.6 analytic absolute-voltage convention in ms/mV/µA cm⁻². Use four clamp voltages, three steps, a20ms rest and a10–11ms pulse. Linked references: Hodgkin–Huxley: clamps, rest and firing — references and comparison conditions; Hodgkin–Huxley: clamps, rest and firing; Immigration–death SSA: exact transient laws — references and comparison conditions; Immigration–death SSA: exact transient laws; Hodgkin–Huxley: clamps, rest and firing; Immigration–death SSA: exact transient laws; Hodgkin–Huxley: clamps, rest and firing — references and checks; Hodgkin–Huxley: clamps, rest and firing; Immigration–death SSA: exact transient laws — references and checks; Immigration–death SSA: exact transient laws. Scope of linked resources: Retain errors over all accepted times, voltage/gate ranges and Hermite firing events from fresh accepted-endpoint derivatives. Preserve the original1e-8clamp goal even when unmet. Scope of linked resources: Compare analytic clamp gates and a four-state system with segment-owned current. Linked figures: Hodgkin–Huxley: clamps, rest and firing; Immigration–death SSA: exact transient laws; Hodgkin–Huxley: clamps, rest and firing; Immigration–death SSA: exact transient laws. Scope of linked resources: Representative test-problem figure; the problem page records conditions and provenance."
     },
+    "discovery_description_sources": [
+      "/atlas/name",
+      "/atlas/records/0/resource_navigation/groups/methods",
+      "/atlas/records/0/resource_navigation/groups/methods",
+      "/atlas/records/0/resource_navigation/groups/equations",
+      "/atlas/records/0/resource_navigation/groups/equations",
+      "/atlas/records/0/resource_navigation/groups/references",
+      "/atlas/records/0/resource_navigation/groups/references",
+      "/atlas/records/0/resource_navigation/groups/code",
+      "/atlas/records/0/resource_navigation/groups/figures",
+      "/atlas/records/0/resource_navigation/groups/figures"
+    ],
     "legacy_id": "validation-biology-ode-controls",
     "metadata_author_scope": "Authors/contact describe the atlas metadata, not authorship of third-party publications or software.",
     "missing_metadata": [
@@ -18,6 +30,9 @@
     "name": {
       "en": "Independent checks of membrane dynamics and reaction SSA",
       "ja": "神経膜と反応SSAの独立検証"
+    },
+    "original_metadata_description": {
+      "en": "Source-preserving metadata for chapter validation-biology-ode-controls. See the original record for evidence and limitations."
     },
     "records": [
       {
@@ -654,7 +669,7 @@
     },
     "verification_scope": "Metadata conversion only. Saved results are inherited evidence; no new scientific execution or full-text review."
   },
-  "description": "Metadata record describing an atlas chapter resource. Source-preserving metadata for chapter validation-biology-ode-controls. See the original record for evidence and limitations.",
+  "description": "NaN metadata entry for the chapter \"Independent checks of membrane dynamics and reaction SSA\". Linked methods: Classical RK4; Dormand–Prince RK45; Gillespie direct stochastic simulation (SSA); Classical RK4; Dormand–Prince RK45; Gillespie direct stochastic simulation (SSA). Scope of linked resources: Use classicalRK4 with all stages owned by each current segment. Separately qualify removable rate singularities, a Decimal rest root and independently written DP5(4)/Cash–Karp references. Linked equations: Hodgkin–Huxley membrane dynamics; Chemical master equation and Gillespie SSA; Immigration–death reaction and exact transient law; Immigration–death reaction and exact transient law; This execution’s formulation and conditions; Hodgkin–Huxley membrane dynamics; This execution’s formulation and conditions; Chemical master equation and Gillespie SSA. Scope of linked resources: Voltage and gating variables z=m,h,n describe an ionic excitable membrane. A cable extension adds spatial axial current. The original squid-axon model is not a calibrated human cardiac model. No single rate parameter set is selected by this survey. Not implementation of the entire model family. Fixed cases: Hodgkin–Huxley: clamps, rest and firing Fix6.3°C and the NEURON8.2.6 analytic absolute-voltage convention in ms/mV/µA cm⁻². Use four clamp voltages, three steps, a20ms rest and a10–11ms pulse. Linked references: Hodgkin–Huxley: clamps, rest and firing — references and comparison conditions; Hodgkin–Huxley: clamps, rest and firing; Immigration–death SSA: exact transient laws — references and comparison conditions; Immigration–death SSA: exact transient laws; Hodgkin–Huxley: clamps, rest and firing; Immigration–death SSA: exact transient laws; Hodgkin–Huxley: clamps, rest and firing — references and checks; Hodgkin–Huxley: clamps, rest and firing; Immigration–death SSA: exact transient laws — references and checks; Immigration–death SSA: exact transient laws. Scope of linked resources: Retain errors over all accepted times, voltage/gate ranges and Hermite firing events from fresh accepted-endpoint derivatives. Preserve the original1e-8clamp goal even when unmet. Scope of linked resources: Compare analytic clamp gates and a four-state system with segment-owned current. Linked figures: Hodgkin–Huxley: clamps, rest and firing; Immigration–death SSA: exact transient laws; Hodgkin–Huxley: clamps, rest and firing; Immigration–death SSA: exact transient laws. Scope of linked resources: Representative test-problem figure; the problem page records conditions and provenance.",
   "developed_by": [
     "Hiroshi Koyama (NaN metadata)"
   ],
@@ -667,6 +682,12 @@
         "access_level": "Open"
       }
     },
+    "citation": {
+      "scope": "Metadata entry; underlying sources retain their own authorship and citations.",
+      "title": "Independent checks of membrane dynamics and reaction SSA",
+      "url": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#nma-chapter-validation-biology-ode-controls"
+    },
+    "coverage": "Resource metadata for chapter validation-biology-ode-controls. Original Japanese/English records and scientific evidence scope are retained.",
     "discoverability": {
       "authors": [
         {
@@ -729,12 +750,13 @@
         "updated_date": "2026-12-21"
       },
       "dataset_description": {
-        "dataset_summary": "Metadata record for chapter validation-biology-ode-controls. Original scientific scope and rights are retained.",
+        "dataset_summary": "NaN metadata entry for the chapter \"Independent checks of membrane dynamics and reaction SSA\". Linked methods: Classical RK4; Dormand–Prince RK45; Gillespie direct stochastic simulation (SSA); Classical RK4; Dormand–Prince RK45; Gillespie direct stochastic simulation (SSA). Scope of linked resources: Use classicalRK4 with all stages owned by each current segment. Separately qualify removable rate singularities, a Decimal rest root and independently written DP5(4)/Cash–Karp references. Linked equations: Hodgkin–Huxley membrane dynamics; Chemical master equation and Gillespie SSA; Immigration–death reaction and exact transient law; Immigration–death reaction and exact transient law; This execution’s formulation and conditions; Hodgkin–Huxley membrane dynamics; This execution’s formulation and conditions; Chemical master equation and Gillespie SSA. Scope of linked resources: Voltage and gating variables z=m,h,n describe an ionic excitable membrane. A cable extension adds spatial axial current. The original squid-axon model is not a calibrated human cardiac model. No single rate parameter set is selected by this survey. Not implementation of the entire model family. Fixed cases: Hodgkin–Huxley: clamps, rest and firing Fix6.3°C and the NEURON8.2.6 analytic absolute-voltage convention in ms/mV/µA cm⁻². Use four clamp voltages, three steps, a20ms rest and a10–11ms pulse. Linked references: Hodgkin–Huxley: clamps, rest and firing — references and comparison conditions; Hodgkin–Huxley: clamps, rest and firing; Immigration–death SSA: exact transient laws — references and comparison conditions; Immigration–death SSA: exact transient laws; Hodgkin–Huxley: clamps, rest and firing; Immigration–death SSA: exact transient laws; Hodgkin–Huxley: clamps, rest and firing — references and checks; Hodgkin–Huxley: clamps, rest and firing; Immigration–death SSA: exact transient laws — references and checks; Immigration–death SSA: exact transient laws. Scope of linked resources: Retain errors over all accepted times, voltage/gate ranges and Hermite firing events from fresh accepted-endpoint derivatives. Preserve the original1e-8clamp goal even when unmet. Scope of linked resources: Compare analytic clamp gates and a four-state system with segment-owned current. Linked figures: Hodgkin–Huxley: clamps, rest and firing; Immigration–death SSA: exact transient laws; Hodgkin–Huxley: clamps, rest and firing; Immigration–death SSA: exact transient laws. Scope of linked resources: Representative test-problem figure; the problem page records conditions and provenance.",
         "keywords": [
           "chapter",
           "validation-biology-ode-controls",
           "神経膜と反応SSAの独立検証",
-          "Independent checks of membrane dynamics and reaction SSA"
+          "Independent checks of membrane dynamics and reaction SSA",
+          "nma-chapter-validation-biology-ode-controls"
         ]
       },
       "dataset_publisher": {
@@ -764,12 +786,36 @@
         "state": "Published"
       }
     },
+    "encoding": "UTF-8",
+    "formats": [
+      "JSON",
+      "Markdown"
+    ],
+    "product_type": "Data",
+    "schema_fields": [
+      "xCard",
+      "id",
+      "name",
+      "description",
+      "science",
+      "keywords",
+      "developed_by",
+      "persistent_id",
+      "relationships",
+      "io_contract",
+      "extension",
+      "atlas"
+    ],
     "supports_accessibility": "Yes",
     "supports_ai_usability": "No",
     "supports_discoverability": "Yes",
     "supports_governed_use": "No",
     "supports_interoperability": "No",
-    "supports_reusability": "No"
+    "supports_reusability": "No",
+    "use_governance": {
+      "policy_url": "https://hrkoyama.github.io/rights/",
+      "scope": "Consult original per-resource terms before reuse. No blanket permission for AI training or third-party redistribution is inferred."
+    }
   },
   "id": "nma-chapter-validation-biology-ode-controls",
   "io_contract": {
@@ -790,11 +836,21 @@
     "chapter",
     "validation-biology-ode-controls",
     "神経膜と反応SSAの独立検証",
-    "Independent checks of membrane dynamics and reaction SSA"
+    "Independent checks of membrane dynamics and reaction SSA",
+    "nma-chapter-validation-biology-ode-controls"
   ],
   "last_updated": "2026-12-21",
+  "license": {
+    "name": "Per-resource terms; no blanket license asserted",
+    "spdx_id": "NOASSERTION",
+    "url": "https://hrkoyama.github.io/rights/"
+  },
   "name": "Independent checks of membrane dynamics and reaction SSA",
   "persistent_id": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#nma-chapter-validation-biology-ode-controls",
+  "provider": {
+    "organization": "NaN — Numerical Methods Atlas",
+    "url": "https://hrkoyama.github.io/numerical-methods-atlas/"
+  },
   "relationships": [],
   "science": [
     "applied-mathematics",
@@ -811,7 +867,7 @@
 
 # Independent checks of membrane dynamics and reaction SSA
 
-Metadata record describing an atlas chapter resource. Source-preserving metadata for chapter validation-biology-ode-controls. See the original record for evidence and limitations.
+NaN metadata entry for the chapter "Independent checks of membrane dynamics and reaction SSA". Linked methods: Classical RK4; Dormand–Prince RK45; Gillespie direct stochastic simulation (SSA); Classical RK4; Dormand–Prince RK45; Gillespie direct stochastic simulation (SSA). Scope of linked resources: Use classicalRK4 with all stages owned by each current segment. Separately qualify removable rate singularities, a Decimal rest root and independently written DP5(4)/Cash–Karp references. Linked equations: Hodgkin–Huxley membrane dynamics; Chemical master equation and Gillespie SSA; Immigration–death reaction and exact transient law; Immigration–death reaction and exact transient law; This execution’s formulation and conditions; Hodgkin–Huxley membrane dynamics; This execution’s formulation and conditions; Chemical master equation and Gillespie SSA. Scope of linked resources: Voltage and gating variables z=m,h,n describe an ionic excitable membrane. A cable extension adds spatial axial current. The original squid-axon model is not a calibrated human cardiac model. No single rate parameter set is selected by this survey. Not implementation of the entire model family. Fixed cases: Hodgkin–Huxley: clamps, rest and firing Fix6.3°C and the NEURON8.2.6 analytic absolute-voltage convention in ms/mV/µA cm⁻². Use four clamp voltages, three steps, a20ms rest and a10–11ms pulse. Linked references: Hodgkin–Huxley: clamps, rest and firing — references and comparison conditions; Hodgkin–Huxley: clamps, rest and firing; Immigration–death SSA: exact transient laws — references and comparison conditions; Immigration–death SSA: exact transient laws; Hodgkin–Huxley: clamps, rest and firing; Immigration–death SSA: exact transient laws; Hodgkin–Huxley: clamps, rest and firing — references and checks; Hodgkin–Huxley: clamps, rest and firing; Immigration–death SSA: exact transient laws — references and checks; Immigration–death SSA: exact transient laws. Scope of linked resources: Retain errors over all accepted times, voltage/gate ranges and Hermite firing events from fresh accepted-endpoint derivatives. Preserve the original1e-8clamp goal even when unmet. Scope of linked resources: Compare analytic clamp gates and a four-state system with segment-owned current. Linked figures: Hodgkin–Huxley: clamps, rest and firing; Immigration–death SSA: exact transient laws; Hodgkin–Huxley: clamps, rest and firing; Immigration–death SSA: exact transient laws. Scope of linked resources: Representative test-problem figure; the problem page records conditions and provenance.
 
 ## Identity and scope
 

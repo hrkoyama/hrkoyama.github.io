@@ -2,9 +2,14 @@
 {
   "atlas": {
     "description": {
-      "en": "Actually process62 byte-identical datasets with separately installed ArviZ0.20.0, bound by recipe/input/chain/official-source hashes. Separate finite-value agreement from explicit degeneracy-policy differences.",
+      "en": "Metadata record describing an atlas case resource. Actually process62 byte-identical datasets with separately installed ArviZ0.20.0, bound by recipe/input/chain/official-source hashes. Separate finite-value agreement from explicit degeneracy-policy differences. These additional validation supplements are managed separately from the common 22-example registry. Receipts cover independent ZIP extraction, tests and every fixed input within each group. Changes of settings, methods or step sizes do not add independent physical problems. Dimensionless1D target p=.5N(−6,1)+.5N(6,1), mean0/variance37/positive occupancy.5. Three fixed seeds, four chains,1024 warmup and16384 retained draws/chain. Prefixes1024/4096/16384 are nested, not independent replications. Rejections/self-transitions are retained.",
       "ja": "同一鎖の62datasetを別環境ArviZ0.20.0で実計算し、固定recipe・入力・鎖・公式ソースSHAで結びます。通常の有限値照合と、不定値のpolicy差を分けて検査します。"
     },
+    "discovery_description_sources": [
+      "/atlas/name",
+      "/atlas/records/0/scope",
+      "/atlas/records/0/assumptions"
+    ],
     "identity": {
       "current_revision": "00",
       "id": "NMA-C-000101",
@@ -87,6 +92,10 @@
     "name": {
       "en": "Independent MCMC diagnostic checks: rank Rhat, bulk/tail ESS and degeneracies",
       "ja": "MCMC診断の独立照合：rank Rhat・bulk/tail ESS・退化条件"
+    },
+    "original_metadata_description": {
+      "en": "Actually process62 byte-identical datasets with separately installed ArviZ0.20.0, bound by recipe/input/chain/official-source hashes. Separate finite-value agreement from explicit degeneracy-policy differences.",
+      "ja": "同一鎖の62datasetを別環境ArviZ0.20.0で実計算し、固定recipe・入力・鎖・公式ソースSHAで結びます。通常の有限値照合と、不定値のpolicy差を分けて検査します。"
     },
     "records": [
       {
@@ -4224,7 +4233,7 @@
     },
     "verification_scope": "Metadata conversion only. Saved results are inherited evidence; no new scientific execution or full-text review."
   },
-  "description": "Metadata record describing an atlas case resource. Actually process62 byte-identical datasets with separately installed ArviZ0.20.0, bound by recipe/input/chain/official-source hashes. Separate finite-value agreement from explicit degeneracy-policy differences.",
+  "description": "Metadata record describing an atlas case resource. Actually process62 byte-identical datasets with separately installed ArviZ0.20.0, bound by recipe/input/chain/official-source hashes. Separate finite-value agreement from explicit degeneracy-policy differences. These additional validation supplements are managed separately from the common 22-example registry. Receipts cover independent ZIP extraction, tests and every fixed input within each group. Changes of settings, methods or step sizes do not add independent physical problems. Dimensionless1D target p=.5N(−6,1)+.5N(6,1), mean0/variance37/positive occupancy.5. Three fixed seeds, four chains,1024 warmup and16384 retained draws/chain. Prefixes1024/4096/16384 are nested, not independent replications. Rejections/self-transitions are retained.",
   "developed_by": [
     "Hiroshi Koyama (NaN metadata)"
   ],
@@ -4237,6 +4246,12 @@
         "access_level": "Open"
       }
     },
+    "citation": {
+      "scope": "Metadata entry; underlying sources retain their own authorship and citations.",
+      "title": "Independent MCMC diagnostic checks: rank Rhat, bulk/tail ESS and degeneracies",
+      "url": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#NMA-C-000101"
+    },
+    "coverage": "Resource metadata for case mcmc-diagnostic-reference. Original Japanese/English records and scientific evidence scope are retained.",
     "discoverability": {
       "authors": [
         {
@@ -4299,13 +4314,14 @@
         "updated_date": "2026-12-21"
       },
       "dataset_description": {
-        "dataset_summary": "Metadata record for case mcmc-diagnostic-reference. Original scientific scope and rights are retained.",
+        "dataset_summary": "Metadata record describing an atlas case resource. Actually process62 byte-identical datasets with separately installed ArviZ0.20.0, bound by recipe/input/chain/official-source hashes. Separate finite-value agreement from explicit degeneracy-policy differences. These additional validation supplements are managed separately from the common 22-example registry. Receipts cover independent ZIP extraction, tests and every fixed input within each group. Changes of settings, methods or step sizes do not add independent physical problems. Dimensionless1D target p=.5N(−6,1)+.5N(6,1), mean0/variance37/positive occupancy.5. Three fixed seeds, four chains,1024 warmup and16384 retained draws/chain. Prefixes1024/4096/16384 are nested, not independent replications. Rejections/self-transitions are retained.",
         "keywords": [
           "case",
           "mcmc-diagnostic-reference",
           "MCMC診断の独立照合：rank Rhat・bulk/tail ESS・退化条件",
           "Independent MCMC diagnostic checks: rank Rhat, bulk/tail ESS and degeneracies",
-          "mcmc"
+          "mcmc",
+          "NMA-C-000101"
         ]
       },
       "dataset_publisher": {
@@ -4335,12 +4351,36 @@
         "state": "Published"
       }
     },
+    "encoding": "UTF-8",
+    "formats": [
+      "JSON",
+      "Markdown"
+    ],
+    "product_type": "Data",
+    "schema_fields": [
+      "xCard",
+      "id",
+      "name",
+      "description",
+      "science",
+      "keywords",
+      "developed_by",
+      "persistent_id",
+      "relationships",
+      "io_contract",
+      "extension",
+      "atlas"
+    ],
     "supports_accessibility": "Yes",
     "supports_ai_usability": "No",
     "supports_discoverability": "Yes",
     "supports_governed_use": "No",
     "supports_interoperability": "No",
-    "supports_reusability": "No"
+    "supports_reusability": "No",
+    "use_governance": {
+      "policy_url": "https://hrkoyama.github.io/rights/",
+      "scope": "Consult original per-resource terms before reuse. No blanket permission for AI training or third-party redistribution is inferred."
+    }
   },
   "id": "NMA-C-000101",
   "io_contract": {
@@ -4362,11 +4402,21 @@
     "mcmc-diagnostic-reference",
     "MCMC診断の独立照合：rank Rhat・bulk/tail ESS・退化条件",
     "Independent MCMC diagnostic checks: rank Rhat, bulk/tail ESS and degeneracies",
-    "mcmc"
+    "mcmc",
+    "NMA-C-000101"
   ],
   "last_updated": "2026-12-21",
+  "license": {
+    "name": "Per-resource terms; no blanket license asserted",
+    "spdx_id": "NOASSERTION",
+    "url": "https://hrkoyama.github.io/rights/"
+  },
   "name": "Independent MCMC diagnostic checks: rank Rhat, bulk/tail ESS and degeneracies",
   "persistent_id": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#NMA-C-000101",
+  "provider": {
+    "organization": "NaN — Numerical Methods Atlas",
+    "url": "https://hrkoyama.github.io/numerical-methods-atlas/"
+  },
   "relationships": [
     {
       "target": "NMA-S-000051",
@@ -4394,7 +4444,7 @@
 
 # Independent MCMC diagnostic checks: rank Rhat, bulk/tail ESS and degeneracies
 
-Metadata record describing an atlas case resource. Actually process62 byte-identical datasets with separately installed ArviZ0.20.0, bound by recipe/input/chain/official-source hashes. Separate finite-value agreement from explicit degeneracy-policy differences.
+Metadata record describing an atlas case resource. Actually process62 byte-identical datasets with separately installed ArviZ0.20.0, bound by recipe/input/chain/official-source hashes. Separate finite-value agreement from explicit degeneracy-policy differences. These additional validation supplements are managed separately from the common 22-example registry. Receipts cover independent ZIP extraction, tests and every fixed input within each group. Changes of settings, methods or step sizes do not add independent physical problems. Dimensionless1D target p=.5N(−6,1)+.5N(6,1), mean0/variance37/positive occupancy.5. Three fixed seeds, four chains,1024 warmup and16384 retained draws/chain. Prefixes1024/4096/16384 are nested, not independent replications. Rejections/self-transitions are retained.
 
 ## Identity and scope
 

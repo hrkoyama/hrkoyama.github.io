@@ -2,8 +2,20 @@
 {
   "atlas": {
     "description": {
-      "en": "Source-preserving metadata for chapter fem. See the original record for evidence and limitations."
+      "en": "NaN metadata entry for the chapter \"Continuous finite elements: from weak form to sparse assembly\". Linked methods: Conjugate gradients; Geometric multigrid V-cycle; Continuous P1 Galerkin FEM; Algebraic multigrid / AMG; Spectral element method (SEM); Conjugate gradients; Geometric multigrid V-cycle; Continuous P1 Galerkin FEM. Scope of linked resources: Methods from explicitly bound supplementary examples and, where present, the common execution example. No release for a different problem is borrowed. C0 tensor Qp Lagrange SEM with p+1 Legendre GLL nodes/quadrature, sparse stiffness assembly and a SciPy direct solve. At p=2 use2/4/8 elements per axis; separately fix2x2 elements and p=1..6. Execute the byte-identical published Numart triangle P1 FEM/GMRES at4/8/16 subdivisions, matching9/49/225 free unknowns. Linked equations: Poisson / Laplace equations; This execution’s formulation and conditions; Poisson / Laplace equations. Scope of linked resources: Elliptic boundary-value problems: check sign conventions, iterative solvers, sparse matrices and boundaries. Representative equations related to this problem. See the image/problem conditions and each execution example for initial conditions, boundary conditions and parameters. Linked references: 2D Poisson / single sine mode, including FEM — references and comparison conditions; Poisson / manufactured sine; 2D Poisson sine manufactured solution: shared SEM/P1 FEM reference; 2D Poisson: CG, multigrid and P1 FEM — references and checks; Poisson / manufactured sine; 2D Poisson sine manufactured solution: shared SEM/P1 FEM reference. Scope of linked resources: Use sin(πx)sin(πy) on the unit square to check finite-difference and continuous-P1 FEM mesh errors, plus the supplemental AMG example's discrete reference. The added amg-conditioning case uses known algebraic solutions for conditioning/residual diagnostics and has no physical-problem binding. Its results are not borrowed as evidence for this Poisson problem’s mesh accuracy or independent reference. Compare with the analytic manufactured sine solution/gradient. Integrate continuous L2/H1-seminorm errors at independent higher-order Gauss points. Check h/p refinement, matched-unknown errors, boundary data and true residuals; save actual2D SEM fields and P1 vertices/triangles/values in NPZ. Linked code: 2D Poisson: CG, multigrid and P1 FEM; Matrix-based AMG: distinguish residual and solution error; 2D spectral-element Poisson: P1 FEM comparison and h/p refinement. Scope of linked resources: Reference sin(πx)sin(πy) on the unit square; refine CG/MG through 15/31/63 interior nodes and P1 FEM through 4/8/16 subdivisions. Independently evaluate FD maximum errors/true residuals and FEM element-interior L2/H1-seminorm errors. Scope of linked resources: Representative test-problem figure; the problem page records conditions and provenance."
     },
+    "discovery_description_sources": [
+      "/atlas/name",
+      "/atlas/records/0/resource_navigation/groups/methods",
+      "/atlas/records/0/resource_navigation/groups/methods",
+      "/atlas/records/0/resource_navigation/groups/equations",
+      "/atlas/records/0/resource_navigation/groups/equations",
+      "/atlas/records/0/resource_navigation/groups/references",
+      "/atlas/records/0/resource_navigation/groups/references",
+      "/atlas/records/0/resource_navigation/groups/code",
+      "/atlas/records/0/resource_navigation/groups/code",
+      "/atlas/records/0/resource_navigation/groups/figures"
+    ],
     "legacy_id": "fem",
     "metadata_author_scope": "Authors/contact describe the atlas metadata, not authorship of third-party publications or software.",
     "missing_metadata": [
@@ -18,6 +30,9 @@
     "name": {
       "en": "Continuous finite elements: from weak form to sparse assembly",
       "ja": "連続有限要素法：弱形式から疎行列の組立てへ"
+    },
+    "original_metadata_description": {
+      "en": "Source-preserving metadata for chapter fem. See the original record for evidence and limitations."
     },
     "records": [
       {
@@ -490,7 +505,7 @@
     },
     "verification_scope": "Metadata conversion only. Saved results are inherited evidence; no new scientific execution or full-text review."
   },
-  "description": "Metadata record describing an atlas chapter resource. Source-preserving metadata for chapter fem. See the original record for evidence and limitations.",
+  "description": "NaN metadata entry for the chapter \"Continuous finite elements: from weak form to sparse assembly\". Linked methods: Conjugate gradients; Geometric multigrid V-cycle; Continuous P1 Galerkin FEM; Algebraic multigrid / AMG; Spectral element method (SEM); Conjugate gradients; Geometric multigrid V-cycle; Continuous P1 Galerkin FEM. Scope of linked resources: Methods from explicitly bound supplementary examples and, where present, the common execution example. No release for a different problem is borrowed. C0 tensor Qp Lagrange SEM with p+1 Legendre GLL nodes/quadrature, sparse stiffness assembly and a SciPy direct solve. At p=2 use2/4/8 elements per axis; separately fix2x2 elements and p=1..6. Execute the byte-identical published Numart triangle P1 FEM/GMRES at4/8/16 subdivisions, matching9/49/225 free unknowns. Linked equations: Poisson / Laplace equations; This execution’s formulation and conditions; Poisson / Laplace equations. Scope of linked resources: Elliptic boundary-value problems: check sign conventions, iterative solvers, sparse matrices and boundaries. Representative equations related to this problem. See the image/problem conditions and each execution example for initial conditions, boundary conditions and parameters. Linked references: 2D Poisson / single sine mode, including FEM — references and comparison conditions; Poisson / manufactured sine; 2D Poisson sine manufactured solution: shared SEM/P1 FEM reference; 2D Poisson: CG, multigrid and P1 FEM — references and checks; Poisson / manufactured sine; 2D Poisson sine manufactured solution: shared SEM/P1 FEM reference. Scope of linked resources: Use sin(πx)sin(πy) on the unit square to check finite-difference and continuous-P1 FEM mesh errors, plus the supplemental AMG example's discrete reference. The added amg-conditioning case uses known algebraic solutions for conditioning/residual diagnostics and has no physical-problem binding. Its results are not borrowed as evidence for this Poisson problem’s mesh accuracy or independent reference. Compare with the analytic manufactured sine solution/gradient. Integrate continuous L2/H1-seminorm errors at independent higher-order Gauss points. Check h/p refinement, matched-unknown errors, boundary data and true residuals; save actual2D SEM fields and P1 vertices/triangles/values in NPZ. Linked code: 2D Poisson: CG, multigrid and P1 FEM; Matrix-based AMG: distinguish residual and solution error; 2D spectral-element Poisson: P1 FEM comparison and h/p refinement. Scope of linked resources: Reference sin(πx)sin(πy) on the unit square; refine CG/MG through 15/31/63 interior nodes and P1 FEM through 4/8/16 subdivisions. Independently evaluate FD maximum errors/true residuals and FEM element-interior L2/H1-seminorm errors. Scope of linked resources: Representative test-problem figure; the problem page records conditions and provenance.",
   "developed_by": [
     "Hiroshi Koyama (NaN metadata)"
   ],
@@ -503,6 +518,12 @@
         "access_level": "Open"
       }
     },
+    "citation": {
+      "scope": "Metadata entry; underlying sources retain their own authorship and citations.",
+      "title": "Continuous finite elements: from weak form to sparse assembly",
+      "url": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#nma-chapter-fem"
+    },
+    "coverage": "Resource metadata for chapter fem. Original Japanese/English records and scientific evidence scope are retained.",
     "discoverability": {
       "authors": [
         {
@@ -565,12 +586,13 @@
         "updated_date": "2026-12-21"
       },
       "dataset_description": {
-        "dataset_summary": "Metadata record for chapter fem. Original scientific scope and rights are retained.",
+        "dataset_summary": "NaN metadata entry for the chapter \"Continuous finite elements: from weak form to sparse assembly\". Linked methods: Conjugate gradients; Geometric multigrid V-cycle; Continuous P1 Galerkin FEM; Algebraic multigrid / AMG; Spectral element method (SEM); Conjugate gradients; Geometric multigrid V-cycle; Continuous P1 Galerkin FEM. Scope of linked resources: Methods from explicitly bound supplementary examples and, where present, the common execution example. No release for a different problem is borrowed. C0 tensor Qp Lagrange SEM with p+1 Legendre GLL nodes/quadrature, sparse stiffness assembly and a SciPy direct solve. At p=2 use2/4/8 elements per axis; separately fix2x2 elements and p=1..6. Execute the byte-identical published Numart triangle P1 FEM/GMRES at4/8/16 subdivisions, matching9/49/225 free unknowns. Linked equations: Poisson / Laplace equations; This execution’s formulation and conditions; Poisson / Laplace equations. Scope of linked resources: Elliptic boundary-value problems: check sign conventions, iterative solvers, sparse matrices and boundaries. Representative equations related to this problem. See the image/problem conditions and each execution example for initial conditions, boundary conditions and parameters. Linked references: 2D Poisson / single sine mode, including FEM — references and comparison conditions; Poisson / manufactured sine; 2D Poisson sine manufactured solution: shared SEM/P1 FEM reference; 2D Poisson: CG, multigrid and P1 FEM — references and checks; Poisson / manufactured sine; 2D Poisson sine manufactured solution: shared SEM/P1 FEM reference. Scope of linked resources: Use sin(πx)sin(πy) on the unit square to check finite-difference and continuous-P1 FEM mesh errors, plus the supplemental AMG example's discrete reference. The added amg-conditioning case uses known algebraic solutions for conditioning/residual diagnostics and has no physical-problem binding. Its results are not borrowed as evidence for this Poisson problem’s mesh accuracy or independent reference. Compare with the analytic manufactured sine solution/gradient. Integrate continuous L2/H1-seminorm errors at independent higher-order Gauss points. Check h/p refinement, matched-unknown errors, boundary data and true residuals; save actual2D SEM fields and P1 vertices/triangles/values in NPZ. Linked code: 2D Poisson: CG, multigrid and P1 FEM; Matrix-based AMG: distinguish residual and solution error; 2D spectral-element Poisson: P1 FEM comparison and h/p refinement. Scope of linked resources: Reference sin(πx)sin(πy) on the unit square; refine CG/MG through 15/31/63 interior nodes and P1 FEM through 4/8/16 subdivisions. Independently evaluate FD maximum errors/true residuals and FEM element-interior L2/H1-seminorm errors. Scope of linked resources: Representative test-problem figure; the problem page records conditions and provenance.",
         "keywords": [
           "chapter",
           "fem",
           "連続有限要素法：弱形式から疎行列の組立てへ",
-          "Continuous finite elements: from weak form to sparse assembly"
+          "Continuous finite elements: from weak form to sparse assembly",
+          "nma-chapter-fem"
         ]
       },
       "dataset_publisher": {
@@ -600,12 +622,36 @@
         "state": "Published"
       }
     },
+    "encoding": "UTF-8",
+    "formats": [
+      "JSON",
+      "Markdown"
+    ],
+    "product_type": "Data",
+    "schema_fields": [
+      "xCard",
+      "id",
+      "name",
+      "description",
+      "science",
+      "keywords",
+      "developed_by",
+      "persistent_id",
+      "relationships",
+      "io_contract",
+      "extension",
+      "atlas"
+    ],
     "supports_accessibility": "Yes",
     "supports_ai_usability": "No",
     "supports_discoverability": "Yes",
     "supports_governed_use": "No",
     "supports_interoperability": "No",
-    "supports_reusability": "No"
+    "supports_reusability": "No",
+    "use_governance": {
+      "policy_url": "https://hrkoyama.github.io/rights/",
+      "scope": "Consult original per-resource terms before reuse. No blanket permission for AI training or third-party redistribution is inferred."
+    }
   },
   "id": "nma-chapter-fem",
   "io_contract": {
@@ -626,11 +672,21 @@
     "chapter",
     "fem",
     "連続有限要素法：弱形式から疎行列の組立てへ",
-    "Continuous finite elements: from weak form to sparse assembly"
+    "Continuous finite elements: from weak form to sparse assembly",
+    "nma-chapter-fem"
   ],
   "last_updated": "2026-12-21",
+  "license": {
+    "name": "Per-resource terms; no blanket license asserted",
+    "spdx_id": "NOASSERTION",
+    "url": "https://hrkoyama.github.io/rights/"
+  },
   "name": "Continuous finite elements: from weak form to sparse assembly",
   "persistent_id": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#nma-chapter-fem",
+  "provider": {
+    "organization": "NaN — Numerical Methods Atlas",
+    "url": "https://hrkoyama.github.io/numerical-methods-atlas/"
+  },
   "relationships": [],
   "science": [
     "applied-mathematics",
@@ -647,7 +703,7 @@
 
 # Continuous finite elements: from weak form to sparse assembly
 
-Metadata record describing an atlas chapter resource. Source-preserving metadata for chapter fem. See the original record for evidence and limitations.
+NaN metadata entry for the chapter "Continuous finite elements: from weak form to sparse assembly". Linked methods: Conjugate gradients; Geometric multigrid V-cycle; Continuous P1 Galerkin FEM; Algebraic multigrid / AMG; Spectral element method (SEM); Conjugate gradients; Geometric multigrid V-cycle; Continuous P1 Galerkin FEM. Scope of linked resources: Methods from explicitly bound supplementary examples and, where present, the common execution example. No release for a different problem is borrowed. C0 tensor Qp Lagrange SEM with p+1 Legendre GLL nodes/quadrature, sparse stiffness assembly and a SciPy direct solve. At p=2 use2/4/8 elements per axis; separately fix2x2 elements and p=1..6. Execute the byte-identical published Numart triangle P1 FEM/GMRES at4/8/16 subdivisions, matching9/49/225 free unknowns. Linked equations: Poisson / Laplace equations; This execution’s formulation and conditions; Poisson / Laplace equations. Scope of linked resources: Elliptic boundary-value problems: check sign conventions, iterative solvers, sparse matrices and boundaries. Representative equations related to this problem. See the image/problem conditions and each execution example for initial conditions, boundary conditions and parameters. Linked references: 2D Poisson / single sine mode, including FEM — references and comparison conditions; Poisson / manufactured sine; 2D Poisson sine manufactured solution: shared SEM/P1 FEM reference; 2D Poisson: CG, multigrid and P1 FEM — references and checks; Poisson / manufactured sine; 2D Poisson sine manufactured solution: shared SEM/P1 FEM reference. Scope of linked resources: Use sin(πx)sin(πy) on the unit square to check finite-difference and continuous-P1 FEM mesh errors, plus the supplemental AMG example's discrete reference. The added amg-conditioning case uses known algebraic solutions for conditioning/residual diagnostics and has no physical-problem binding. Its results are not borrowed as evidence for this Poisson problem’s mesh accuracy or independent reference. Compare with the analytic manufactured sine solution/gradient. Integrate continuous L2/H1-seminorm errors at independent higher-order Gauss points. Check h/p refinement, matched-unknown errors, boundary data and true residuals; save actual2D SEM fields and P1 vertices/triangles/values in NPZ. Linked code: 2D Poisson: CG, multigrid and P1 FEM; Matrix-based AMG: distinguish residual and solution error; 2D spectral-element Poisson: P1 FEM comparison and h/p refinement. Scope of linked resources: Reference sin(πx)sin(πy) on the unit square; refine CG/MG through 15/31/63 interior nodes and P1 FEM through 4/8/16 subdivisions. Independently evaluate FD maximum errors/true residuals and FEM element-interior L2/H1-seminorm errors. Scope of linked resources: Representative test-problem figure; the problem page records conditions and provenance.
 
 ## Identity and scope
 

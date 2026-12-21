@@ -2,8 +2,17 @@
 {
   "atlas": {
     "description": {
-      "en": "Source-preserving metadata for reference-solution su-olson-diffusion1996. See the original record for evidence and limitations."
+      "en": "NaN metadata entry for the reference solution \"Su–Olson1996 diffusion: pinned independent integral evaluator\". Half-space Marshak diffusion with zero initial radiation/material variables and epsilon1. Direct dimensionless evaluator; no ambiguous physical mass-opacity wrapper convention. Pinned official ExactPack1.7.5 implementation of independent1996diffusion integrals. Selected original/tighter evaluator sensitivities plus independent PDE/Robin residuals and transport-table controls jointly passed54checks. Finite numerical integral reference,not a rigorous quadrature bound. Original1996full text is unread; this is not the1997transport oracle. Reference type: semi-analytic. Model identifier: non-equilibrium-diffusion-exchange. Reference formula: epsilon*u_tau-u_xx=v-u; v_tau=u-v; u(0,tau)-2/sqrt(3)*u_x(0,tau)=1; u(infinity,tau)=0; epsilon*u+v is the capacity-weighted total. Published parameters: {\"epsilon\": 1.0, \"epsilon_definition\": \"4a/alpha\", \"nonunit_capacity_controls\": [0.25, 2.0], \"physical_material_energy\": \"v/epsilon times E0\", \"reference_times\": [0.1, 1.0, 3.0], \"tau_definition\": \"epsilon*c*kappa*t\", \"x_definition\": \"sqrt(3)*kappa*z\"}."
     },
+    "discovery_description_sources": [
+      "/atlas/name",
+      "/atlas/records/0/assumptions",
+      "/atlas/records/0/reference_scope",
+      "/atlas/records/0/kind",
+      "/atlas/records/0/model",
+      "/atlas/records/0/formula",
+      "/atlas/records/0/parameters"
+    ],
     "legacy_id": "su-olson-diffusion1996",
     "metadata_author_scope": "Authors/contact describe the atlas metadata, not authorship of third-party publications or software.",
     "missing_metadata": [
@@ -18,6 +27,9 @@
     "name": {
       "en": "Su–Olson1996 diffusion: pinned independent integral evaluator",
       "ja": "Su–Olson1996拡散：固定版の独立積分評価関数"
+    },
+    "original_metadata_description": {
+      "en": "Source-preserving metadata for reference-solution su-olson-diffusion1996. See the original record for evidence and limitations."
     },
     "records": [
       {
@@ -186,7 +198,7 @@
     },
     "verification_scope": "Metadata conversion only. Saved results are inherited evidence; no new scientific execution or full-text review."
   },
-  "description": "Metadata record describing an atlas reference-solution resource. Source-preserving metadata for reference-solution su-olson-diffusion1996. See the original record for evidence and limitations.",
+  "description": "NaN metadata entry for the reference solution \"Su–Olson1996 diffusion: pinned independent integral evaluator\". Half-space Marshak diffusion with zero initial radiation/material variables and epsilon1. Direct dimensionless evaluator; no ambiguous physical mass-opacity wrapper convention. Pinned official ExactPack1.7.5 implementation of independent1996diffusion integrals. Selected original/tighter evaluator sensitivities plus independent PDE/Robin residuals and transport-table controls jointly passed54checks. Finite numerical integral reference,not a rigorous quadrature bound. Original1996full text is unread; this is not the1997transport oracle. Reference type: semi-analytic. Model identifier: non-equilibrium-diffusion-exchange. Reference formula: epsilon*u_tau-u_xx=v-u; v_tau=u-v; u(0,tau)-2/sqrt(3)*u_x(0,tau)=1; u(infinity,tau)=0; epsilon*u+v is the capacity-weighted total. Published parameters: {\"epsilon\": 1.0, \"epsilon_definition\": \"4a/alpha\", \"nonunit_capacity_controls\": [0.25, 2.0], \"physical_material_energy\": \"v/epsilon times E0\", \"reference_times\": [0.1, 1.0, 3.0], \"tau_definition\": \"epsilon*c*kappa*t\", \"x_definition\": \"sqrt(3)*kappa*z\"}.",
   "developed_by": [
     "Hiroshi Koyama (NaN metadata)"
   ],
@@ -199,6 +211,12 @@
         "access_level": "Open"
       }
     },
+    "citation": {
+      "scope": "Metadata entry; underlying sources retain their own authorship and citations.",
+      "title": "Su–Olson1996 diffusion: pinned independent integral evaluator",
+      "url": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#nma-reference-solution-su-olson-diffusion1996"
+    },
+    "coverage": "Resource metadata for reference-solution su-olson-diffusion1996. Original Japanese/English records and scientific evidence scope are retained.",
     "discoverability": {
       "authors": [
         {
@@ -261,12 +279,13 @@
         "updated_date": "2026-12-21"
       },
       "dataset_description": {
-        "dataset_summary": "Metadata record for reference-solution su-olson-diffusion1996. Original scientific scope and rights are retained.",
+        "dataset_summary": "NaN metadata entry for the reference solution \"Su–Olson1996 diffusion: pinned independent integral evaluator\". Half-space Marshak diffusion with zero initial radiation/material variables and epsilon1. Direct dimensionless evaluator; no ambiguous physical mass-opacity wrapper convention. Pinned official ExactPack1.7.5 implementation of independent1996diffusion integrals. Selected original/tighter evaluator sensitivities plus independent PDE/Robin residuals and transport-table controls jointly passed54checks. Finite numerical integral reference,not a rigorous quadrature bound. Original1996full text is unread; this is not the1997transport oracle. Reference type: semi-analytic. Model identifier: non-equilibrium-diffusion-exchange. Reference formula: epsilon*u_tau-u_xx=v-u; v_tau=u-v; u(0,tau)-2/sqrt(3)*u_x(0,tau)=1; u(infinity,tau)=0; epsilon*u+v is the capacity-weighted total. Published parameters: {\"epsilon\": 1.0, \"epsilon_definition\": \"4a/alpha\", \"nonunit_capacity_controls\": [0.25, 2.0], \"physical_material_energy\": \"v/epsilon times E0\", \"reference_times\": [0.1, 1.0, 3.0], \"tau_definition\": \"epsilon*c*kappa*t\", \"x_definition\": \"sqrt(3)*kappa*z\"}.",
         "keywords": [
           "reference-solution",
           "su-olson-diffusion1996",
           "Su–Olson1996拡散：固定版の独立積分評価関数",
-          "Su–Olson1996 diffusion: pinned independent integral evaluator"
+          "Su–Olson1996 diffusion: pinned independent integral evaluator",
+          "nma-reference-solution-su-olson-diffusion1996"
         ]
       },
       "dataset_publisher": {
@@ -296,12 +315,36 @@
         "state": "Published"
       }
     },
+    "encoding": "UTF-8",
+    "formats": [
+      "JSON",
+      "Markdown"
+    ],
+    "product_type": "Data",
+    "schema_fields": [
+      "xCard",
+      "id",
+      "name",
+      "description",
+      "science",
+      "keywords",
+      "developed_by",
+      "persistent_id",
+      "relationships",
+      "io_contract",
+      "extension",
+      "atlas"
+    ],
     "supports_accessibility": "Yes",
     "supports_ai_usability": "No",
     "supports_discoverability": "Yes",
     "supports_governed_use": "No",
     "supports_interoperability": "No",
-    "supports_reusability": "No"
+    "supports_reusability": "No",
+    "use_governance": {
+      "policy_url": "https://hrkoyama.github.io/rights/",
+      "scope": "Consult original per-resource terms before reuse. No blanket permission for AI training or third-party redistribution is inferred."
+    }
   },
   "id": "nma-reference-solution-su-olson-diffusion1996",
   "io_contract": {
@@ -322,11 +365,21 @@
     "reference-solution",
     "su-olson-diffusion1996",
     "Su–Olson1996拡散：固定版の独立積分評価関数",
-    "Su–Olson1996 diffusion: pinned independent integral evaluator"
+    "Su–Olson1996 diffusion: pinned independent integral evaluator",
+    "nma-reference-solution-su-olson-diffusion1996"
   ],
   "last_updated": "2026-12-21",
+  "license": {
+    "name": "Per-resource terms; no blanket license asserted",
+    "spdx_id": "NOASSERTION",
+    "url": "https://hrkoyama.github.io/rights/"
+  },
   "name": "Su–Olson1996 diffusion: pinned independent integral evaluator",
   "persistent_id": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#nma-reference-solution-su-olson-diffusion1996",
+  "provider": {
+    "organization": "NaN — Numerical Methods Atlas",
+    "url": "https://hrkoyama.github.io/numerical-methods-atlas/"
+  },
   "relationships": [],
   "science": [
     "applied-mathematics",
@@ -343,7 +396,7 @@
 
 # Su–Olson1996 diffusion: pinned independent integral evaluator
 
-Metadata record describing an atlas reference-solution resource. Source-preserving metadata for reference-solution su-olson-diffusion1996. See the original record for evidence and limitations.
+NaN metadata entry for the reference solution "Su–Olson1996 diffusion: pinned independent integral evaluator". Half-space Marshak diffusion with zero initial radiation/material variables and epsilon1. Direct dimensionless evaluator; no ambiguous physical mass-opacity wrapper convention. Pinned official ExactPack1.7.5 implementation of independent1996diffusion integrals. Selected original/tighter evaluator sensitivities plus independent PDE/Robin residuals and transport-table controls jointly passed54checks. Finite numerical integral reference,not a rigorous quadrature bound. Original1996full text is unread; this is not the1997transport oracle. Reference type: semi-analytic. Model identifier: non-equilibrium-diffusion-exchange. Reference formula: epsilon*u_tau-u_xx=v-u; v_tau=u-v; u(0,tau)-2/sqrt(3)*u_x(0,tau)=1; u(infinity,tau)=0; epsilon*u+v is the capacity-weighted total. Published parameters: {"epsilon": 1.0, "epsilon_definition": "4a/alpha", "nonunit_capacity_controls": [0.25, 2.0], "physical_material_energy": "v/epsilon times E0", "reference_times": [0.1, 1.0, 3.0], "tau_definition": "epsilon*c*kappa*t", "x_definition": "sqrt(3)*kappa*z"}.
 
 ## Identity and scope
 

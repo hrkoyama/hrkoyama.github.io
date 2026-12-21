@@ -2,8 +2,13 @@
 {
   "atlas": {
     "description": {
-      "en": "Source-preserving metadata for chapter reference-solutions. See the original record for evidence and limitations."
+      "en": "NaN metadata entry for the chapter \"Exact and reference solutions\". Linked references: Advection / sine translation; Heat / Fourier-mode decay; Burgers / shock; Burgers / rarefaction; Traffic / upstream shock; Traffic / clearing fan; Euler / Sod; Euler / Lax; Euler / double rarefaction; Euler / generated vacuum; Shallow water / wet dam break; Shallow water / dry-bed fan; Shallow water / dry middle state; Isothermal / density jump; Poisson / manufactured sine; Viscous channel / Couette; Viscous channel / Poiseuille; Viscous flow / 2D Taylor–Green. Scope of linked resources: Analytic reference Periodic unit interval; constant advection speed 1."
     },
+    "discovery_description_sources": [
+      "/atlas/name",
+      "/atlas/records/0/resource_navigation/groups/references",
+      "/atlas/records/0/resource_navigation/groups/references"
+    ],
     "legacy_id": "reference-solutions",
     "metadata_author_scope": "Authors/contact describe the atlas metadata, not authorship of third-party publications or software.",
     "missing_metadata": [
@@ -18,6 +23,9 @@
     "name": {
       "en": "Exact and reference solutions",
       "ja": "厳密解・参照解ライブラリ"
+    },
+    "original_metadata_description": {
+      "en": "Source-preserving metadata for chapter reference-solutions. See the original record for evidence and limitations."
     },
     "records": [
       {
@@ -409,7 +417,7 @@
     },
     "verification_scope": "Metadata conversion only. Saved results are inherited evidence; no new scientific execution or full-text review."
   },
-  "description": "Metadata record describing an atlas chapter resource. Source-preserving metadata for chapter reference-solutions. See the original record for evidence and limitations.",
+  "description": "NaN metadata entry for the chapter \"Exact and reference solutions\". Linked references: Advection / sine translation; Heat / Fourier-mode decay; Burgers / shock; Burgers / rarefaction; Traffic / upstream shock; Traffic / clearing fan; Euler / Sod; Euler / Lax; Euler / double rarefaction; Euler / generated vacuum; Shallow water / wet dam break; Shallow water / dry-bed fan; Shallow water / dry middle state; Isothermal / density jump; Poisson / manufactured sine; Viscous channel / Couette; Viscous channel / Poiseuille; Viscous flow / 2D Taylor–Green. Scope of linked resources: Analytic reference Periodic unit interval; constant advection speed 1.",
   "developed_by": [
     "Hiroshi Koyama (NaN metadata)"
   ],
@@ -422,6 +430,12 @@
         "access_level": "Open"
       }
     },
+    "citation": {
+      "scope": "Metadata entry; underlying sources retain their own authorship and citations.",
+      "title": "Exact and reference solutions",
+      "url": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#nma-chapter-reference-solutions"
+    },
+    "coverage": "Resource metadata for chapter reference-solutions. Original Japanese/English records and scientific evidence scope are retained.",
     "discoverability": {
       "authors": [
         {
@@ -484,12 +498,13 @@
         "updated_date": "2026-12-21"
       },
       "dataset_description": {
-        "dataset_summary": "Metadata record for chapter reference-solutions. Original scientific scope and rights are retained.",
+        "dataset_summary": "NaN metadata entry for the chapter \"Exact and reference solutions\". Linked references: Advection / sine translation; Heat / Fourier-mode decay; Burgers / shock; Burgers / rarefaction; Traffic / upstream shock; Traffic / clearing fan; Euler / Sod; Euler / Lax; Euler / double rarefaction; Euler / generated vacuum; Shallow water / wet dam break; Shallow water / dry-bed fan; Shallow water / dry middle state; Isothermal / density jump; Poisson / manufactured sine; Viscous channel / Couette; Viscous channel / Poiseuille; Viscous flow / 2D Taylor–Green. Scope of linked resources: Analytic reference Periodic unit interval; constant advection speed 1.",
         "keywords": [
           "chapter",
           "reference-solutions",
           "厳密解・参照解ライブラリ",
-          "Exact and reference solutions"
+          "Exact and reference solutions",
+          "nma-chapter-reference-solutions"
         ]
       },
       "dataset_publisher": {
@@ -519,12 +534,36 @@
         "state": "Published"
       }
     },
+    "encoding": "UTF-8",
+    "formats": [
+      "JSON",
+      "Markdown"
+    ],
+    "product_type": "Data",
+    "schema_fields": [
+      "xCard",
+      "id",
+      "name",
+      "description",
+      "science",
+      "keywords",
+      "developed_by",
+      "persistent_id",
+      "relationships",
+      "io_contract",
+      "extension",
+      "atlas"
+    ],
     "supports_accessibility": "Yes",
     "supports_ai_usability": "No",
     "supports_discoverability": "Yes",
     "supports_governed_use": "No",
     "supports_interoperability": "No",
-    "supports_reusability": "No"
+    "supports_reusability": "No",
+    "use_governance": {
+      "policy_url": "https://hrkoyama.github.io/rights/",
+      "scope": "Consult original per-resource terms before reuse. No blanket permission for AI training or third-party redistribution is inferred."
+    }
   },
   "id": "nma-chapter-reference-solutions",
   "io_contract": {
@@ -545,11 +584,21 @@
     "chapter",
     "reference-solutions",
     "厳密解・参照解ライブラリ",
-    "Exact and reference solutions"
+    "Exact and reference solutions",
+    "nma-chapter-reference-solutions"
   ],
   "last_updated": "2026-12-21",
+  "license": {
+    "name": "Per-resource terms; no blanket license asserted",
+    "spdx_id": "NOASSERTION",
+    "url": "https://hrkoyama.github.io/rights/"
+  },
   "name": "Exact and reference solutions",
   "persistent_id": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#nma-chapter-reference-solutions",
+  "provider": {
+    "organization": "NaN — Numerical Methods Atlas",
+    "url": "https://hrkoyama.github.io/numerical-methods-atlas/"
+  },
   "relationships": [],
   "science": [
     "applied-mathematics",
@@ -566,7 +615,7 @@
 
 # Exact and reference solutions
 
-Metadata record describing an atlas chapter resource. Source-preserving metadata for chapter reference-solutions. See the original record for evidence and limitations.
+NaN metadata entry for the chapter "Exact and reference solutions". Linked references: Advection / sine translation; Heat / Fourier-mode decay; Burgers / shock; Burgers / rarefaction; Traffic / upstream shock; Traffic / clearing fan; Euler / Sod; Euler / Lax; Euler / double rarefaction; Euler / generated vacuum; Shallow water / wet dam break; Shallow water / dry-bed fan; Shallow water / dry middle state; Isothermal / density jump; Poisson / manufactured sine; Viscous channel / Couette; Viscous channel / Poiseuille; Viscous flow / 2D Taylor–Green. Scope of linked resources: Analytic reference Periodic unit interval; constant advection speed 1.
 
 ## Identity and scope
 

@@ -2,8 +2,17 @@
 {
   "atlas": {
     "description": {
-      "en": "Source-preserving metadata for reference-solution ritter-dry-bed. See the original record for evidence and limitations."
+      "en": "NaN metadata entry for the reference solution \"Ritter dry-bed dam break: dedicated g9.81 cell-mean reference\". Flat frictionless[-10,10]m, dam x00,hL1m/hR0,zero initial velocity,g9.81,t.5s. Split conserved(h,hu) cell means at the rarefaction head−sqrt(g)t and genuine dry front2sqrt(g)t. Separately track the fixed depth.001m contour. These dedicated gravity/domain/time inputs differ from the historical card, whose values remain unchanged. Analytic Ritter fields integrated as conserved cell means. Preserve actual zero depths and distinguish the fixed-threshold contour from the mathematical dry front. Reference type: analytic. Model identifier: shallow-water. Reference formula: cL=sqrt(g*hL); h=(2*cL-(x-x0)/t)^2/(9*g), u=2*((x-x0)/t+cL)/3 inside fan; hR=0 beyond x0+2*cL*t. Published parameters: {\"dam_position\": 0.0, \"front_depth_threshold\": 0.001, \"g\": 9.81, \"grids\": [1600, 3200, 6400], \"left_depth\": 1.0, \"right_depth\": 0.0, \"time\": 0.5}."
     },
+    "discovery_description_sources": [
+      "/atlas/name",
+      "/atlas/records/0/assumptions",
+      "/atlas/records/0/reference_scope",
+      "/atlas/records/0/kind",
+      "/atlas/records/0/model",
+      "/atlas/records/0/formula",
+      "/atlas/records/0/parameters"
+    ],
     "legacy_id": "ritter-dry-bed",
     "metadata_author_scope": "Authors/contact describe the atlas metadata, not authorship of third-party publications or software.",
     "missing_metadata": [
@@ -18,6 +27,9 @@
     "name": {
       "en": "Ritter dry-bed dam break: dedicated g9.81 cell-mean reference",
       "ja": "Ritter乾燥床破堤：g9.81の専用セル平均参照"
+    },
+    "original_metadata_description": {
+      "en": "Source-preserving metadata for reference-solution ritter-dry-bed. See the original record for evidence and limitations."
     },
     "records": [
       {
@@ -163,7 +175,7 @@
     },
     "verification_scope": "Metadata conversion only. Saved results are inherited evidence; no new scientific execution or full-text review."
   },
-  "description": "Metadata record describing an atlas reference-solution resource. Source-preserving metadata for reference-solution ritter-dry-bed. See the original record for evidence and limitations.",
+  "description": "NaN metadata entry for the reference solution \"Ritter dry-bed dam break: dedicated g9.81 cell-mean reference\". Flat frictionless[-10,10]m, dam x00,hL1m/hR0,zero initial velocity,g9.81,t.5s. Split conserved(h,hu) cell means at the rarefaction head−sqrt(g)t and genuine dry front2sqrt(g)t. Separately track the fixed depth.001m contour. These dedicated gravity/domain/time inputs differ from the historical card, whose values remain unchanged. Analytic Ritter fields integrated as conserved cell means. Preserve actual zero depths and distinguish the fixed-threshold contour from the mathematical dry front. Reference type: analytic. Model identifier: shallow-water. Reference formula: cL=sqrt(g*hL); h=(2*cL-(x-x0)/t)^2/(9*g), u=2*((x-x0)/t+cL)/3 inside fan; hR=0 beyond x0+2*cL*t. Published parameters: {\"dam_position\": 0.0, \"front_depth_threshold\": 0.001, \"g\": 9.81, \"grids\": [1600, 3200, 6400], \"left_depth\": 1.0, \"right_depth\": 0.0, \"time\": 0.5}.",
   "developed_by": [
     "Hiroshi Koyama (NaN metadata)"
   ],
@@ -176,6 +188,12 @@
         "access_level": "Open"
       }
     },
+    "citation": {
+      "scope": "Metadata entry; underlying sources retain their own authorship and citations.",
+      "title": "Ritter dry-bed dam break: dedicated g9.81 cell-mean reference",
+      "url": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#nma-reference-solution-ritter-dry-bed"
+    },
+    "coverage": "Resource metadata for reference-solution ritter-dry-bed. Original Japanese/English records and scientific evidence scope are retained.",
     "discoverability": {
       "authors": [
         {
@@ -238,12 +256,13 @@
         "updated_date": "2026-12-21"
       },
       "dataset_description": {
-        "dataset_summary": "Metadata record for reference-solution ritter-dry-bed. Original scientific scope and rights are retained.",
+        "dataset_summary": "NaN metadata entry for the reference solution \"Ritter dry-bed dam break: dedicated g9.81 cell-mean reference\". Flat frictionless[-10,10]m, dam x00,hL1m/hR0,zero initial velocity,g9.81,t.5s. Split conserved(h,hu) cell means at the rarefaction head−sqrt(g)t and genuine dry front2sqrt(g)t. Separately track the fixed depth.001m contour. These dedicated gravity/domain/time inputs differ from the historical card, whose values remain unchanged. Analytic Ritter fields integrated as conserved cell means. Preserve actual zero depths and distinguish the fixed-threshold contour from the mathematical dry front. Reference type: analytic. Model identifier: shallow-water. Reference formula: cL=sqrt(g*hL); h=(2*cL-(x-x0)/t)^2/(9*g), u=2*((x-x0)/t+cL)/3 inside fan; hR=0 beyond x0+2*cL*t. Published parameters: {\"dam_position\": 0.0, \"front_depth_threshold\": 0.001, \"g\": 9.81, \"grids\": [1600, 3200, 6400], \"left_depth\": 1.0, \"right_depth\": 0.0, \"time\": 0.5}.",
         "keywords": [
           "reference-solution",
           "ritter-dry-bed",
           "Ritter乾燥床破堤：g9.81の専用セル平均参照",
-          "Ritter dry-bed dam break: dedicated g9.81 cell-mean reference"
+          "Ritter dry-bed dam break: dedicated g9.81 cell-mean reference",
+          "nma-reference-solution-ritter-dry-bed"
         ]
       },
       "dataset_publisher": {
@@ -273,12 +292,36 @@
         "state": "Published"
       }
     },
+    "encoding": "UTF-8",
+    "formats": [
+      "JSON",
+      "Markdown"
+    ],
+    "product_type": "Data",
+    "schema_fields": [
+      "xCard",
+      "id",
+      "name",
+      "description",
+      "science",
+      "keywords",
+      "developed_by",
+      "persistent_id",
+      "relationships",
+      "io_contract",
+      "extension",
+      "atlas"
+    ],
     "supports_accessibility": "Yes",
     "supports_ai_usability": "No",
     "supports_discoverability": "Yes",
     "supports_governed_use": "No",
     "supports_interoperability": "No",
-    "supports_reusability": "No"
+    "supports_reusability": "No",
+    "use_governance": {
+      "policy_url": "https://hrkoyama.github.io/rights/",
+      "scope": "Consult original per-resource terms before reuse. No blanket permission for AI training or third-party redistribution is inferred."
+    }
   },
   "id": "nma-reference-solution-ritter-dry-bed",
   "io_contract": {
@@ -299,11 +342,21 @@
     "reference-solution",
     "ritter-dry-bed",
     "Ritter乾燥床破堤：g9.81の専用セル平均参照",
-    "Ritter dry-bed dam break: dedicated g9.81 cell-mean reference"
+    "Ritter dry-bed dam break: dedicated g9.81 cell-mean reference",
+    "nma-reference-solution-ritter-dry-bed"
   ],
   "last_updated": "2026-12-21",
+  "license": {
+    "name": "Per-resource terms; no blanket license asserted",
+    "spdx_id": "NOASSERTION",
+    "url": "https://hrkoyama.github.io/rights/"
+  },
   "name": "Ritter dry-bed dam break: dedicated g9.81 cell-mean reference",
   "persistent_id": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#nma-reference-solution-ritter-dry-bed",
+  "provider": {
+    "organization": "NaN — Numerical Methods Atlas",
+    "url": "https://hrkoyama.github.io/numerical-methods-atlas/"
+  },
   "relationships": [],
   "science": [
     "applied-mathematics",
@@ -320,7 +373,7 @@
 
 # Ritter dry-bed dam break: dedicated g9.81 cell-mean reference
 
-Metadata record describing an atlas reference-solution resource. Source-preserving metadata for reference-solution ritter-dry-bed. See the original record for evidence and limitations.
+NaN metadata entry for the reference solution "Ritter dry-bed dam break: dedicated g9.81 cell-mean reference". Flat frictionless[-10,10]m, dam x00,hL1m/hR0,zero initial velocity,g9.81,t.5s. Split conserved(h,hu) cell means at the rarefaction head−sqrt(g)t and genuine dry front2sqrt(g)t. Separately track the fixed depth.001m contour. These dedicated gravity/domain/time inputs differ from the historical card, whose values remain unchanged. Analytic Ritter fields integrated as conserved cell means. Preserve actual zero depths and distinguish the fixed-threshold contour from the mathematical dry front. Reference type: analytic. Model identifier: shallow-water. Reference formula: cL=sqrt(g*hL); h=(2*cL-(x-x0)/t)^2/(9*g), u=2*((x-x0)/t+cL)/3 inside fan; hR=0 beyond x0+2*cL*t. Published parameters: {"dam_position": 0.0, "front_depth_threshold": 0.001, "g": 9.81, "grids": [1600, 3200, 6400], "left_depth": 1.0, "right_depth": 0.0, "time": 0.5}.
 
 ## Identity and scope
 

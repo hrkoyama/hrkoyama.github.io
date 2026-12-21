@@ -3,8 +3,16 @@
   "atlas": {
     "bibliographic_key": "10.1006/jcph.2000.6537",
     "description": {
-      "en": "Source-preserving metadata for bibliography 3a190220db51f44a130ca738. See the original record for evidence and limitations."
+      "en": "NaN metadata entry for the bibliography \"A Coupled Level Set and Volume-of-Fluid Method for Computing 3D and Axisymmetric Incompressible Two-Phase Flows\". Authors as recorded: M. Sussman and E. G. Puckett. Publication year: 2000. Publication venue: Journal of Computational Physics. DOI: 10.1006/jcph.2000.6537. Recorded source review scope: Author-hosted pp.302–305, equations(1)–(6),(9),(12),(15): signed-distance geometry, enclosed-mass issue and volume-fraction conservation. Sign is reversed here to make phi negative inside. No CLSVOF or two-phase fluid experiment executed. This is a bibliographic metadata record; it does not grant access or assert reproduction of the cited work."
     },
+    "discovery_description_sources": [
+      "/atlas/name",
+      "/atlas/records/0/author",
+      "/atlas/records/0/year",
+      "/atlas/records/0/journal",
+      "/atlas/records/0/doi",
+      "/atlas/records/0/source_review/scope"
+    ],
     "legacy_id": "3a190220db51f44a130ca738",
     "metadata_author_scope": "Authors/contact describe the atlas metadata, not authorship of third-party publications or software.",
     "missing_metadata": [
@@ -18,6 +26,9 @@
     },
     "name": {
       "en": "A Coupled Level Set and Volume-of-Fluid Method for Computing 3D and Axisymmetric Incompressible Two-Phase Flows"
+    },
+    "original_metadata_description": {
+      "en": "Source-preserving metadata for bibliography 3a190220db51f44a130ca738. See the original record for evidence and limitations."
     },
     "records": [
       {
@@ -81,7 +92,7 @@
     "urls": {},
     "verification_scope": "Metadata conversion only. Saved results are inherited evidence; no new scientific execution or full-text review."
   },
-  "description": "Metadata record describing an atlas bibliography resource. Source-preserving metadata for bibliography 3a190220db51f44a130ca738. See the original record for evidence and limitations.",
+  "description": "NaN metadata entry for the bibliography \"A Coupled Level Set and Volume-of-Fluid Method for Computing 3D and Axisymmetric Incompressible Two-Phase Flows\". Authors as recorded: M. Sussman and E. G. Puckett. Publication year: 2000. Publication venue: Journal of Computational Physics. DOI: 10.1006/jcph.2000.6537. Recorded source review scope: Author-hosted pp.302–305, equations(1)–(6),(9),(12),(15): signed-distance geometry, enclosed-mass issue and volume-fraction conservation. Sign is reversed here to make phi negative inside. No CLSVOF or two-phase fluid experiment executed. This is a bibliographic metadata record; it does not grant access or assert reproduction of the cited work.",
   "developed_by": [
     "Hiroshi Koyama (NaN metadata)"
   ],
@@ -94,6 +105,12 @@
         "access_level": "Open"
       }
     },
+    "citation": {
+      "scope": "Metadata entry; underlying sources retain their own authorship and citations.",
+      "title": "A Coupled Level Set and Volume-of-Fluid Method for Computing 3D and Axisymmetric Incompressible Two-Phase Flows",
+      "url": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#nma-bibliography-3a190220db51f44a130ca738"
+    },
+    "coverage": "Resource metadata for bibliography 3a190220db51f44a130ca738. Original Japanese/English records and scientific evidence scope are retained.",
     "discoverability": {
       "authors": [
         {
@@ -156,11 +173,12 @@
         "updated_date": "2026-12-21"
       },
       "dataset_description": {
-        "dataset_summary": "Metadata record for bibliography 3a190220db51f44a130ca738. Original scientific scope and rights are retained.",
+        "dataset_summary": "NaN metadata entry for the bibliography \"A Coupled Level Set and Volume-of-Fluid Method for Computing 3D and Axisymmetric Incompressible Two-Phase Flows\". Authors as recorded: M. Sussman and E. G. Puckett. Publication year: 2000. Publication venue: Journal of Computational Physics. DOI: 10.1006/jcph.2000.6537. Recorded source review scope: Author-hosted pp.302–305, equations(1)–(6),(9),(12),(15): signed-distance geometry, enclosed-mass issue and volume-fraction conservation. Sign is reversed here to make phi negative inside. No CLSVOF or two-phase fluid experiment executed. This is a bibliographic metadata record; it does not grant access or assert reproduction of the cited work.",
         "keywords": [
           "bibliography",
           "3a190220db51f44a130ca738",
-          "A Coupled Level Set and Volume-of-Fluid Method for Computing 3D and Axisymmetric Incompressible Two-Phase Flows"
+          "A Coupled Level Set and Volume-of-Fluid Method for Computing 3D and Axisymmetric Incompressible Two-Phase Flows",
+          "nma-bibliography-3a190220db51f44a130ca738"
         ]
       },
       "dataset_publisher": {
@@ -190,12 +208,36 @@
         "state": "Published"
       }
     },
+    "encoding": "UTF-8",
+    "formats": [
+      "JSON",
+      "Markdown"
+    ],
+    "product_type": "Data",
+    "schema_fields": [
+      "xCard",
+      "id",
+      "name",
+      "description",
+      "science",
+      "keywords",
+      "developed_by",
+      "persistent_id",
+      "relationships",
+      "io_contract",
+      "extension",
+      "atlas"
+    ],
     "supports_accessibility": "Yes",
     "supports_ai_usability": "No",
     "supports_discoverability": "Yes",
     "supports_governed_use": "No",
     "supports_interoperability": "No",
-    "supports_reusability": "No"
+    "supports_reusability": "No",
+    "use_governance": {
+      "policy_url": "https://hrkoyama.github.io/rights/",
+      "scope": "Consult original per-resource terms before reuse. No blanket permission for AI training or third-party redistribution is inferred."
+    }
   },
   "id": "nma-bibliography-3a190220db51f44a130ca738",
   "io_contract": {
@@ -215,11 +257,21 @@
   "keywords": [
     "bibliography",
     "3a190220db51f44a130ca738",
-    "A Coupled Level Set and Volume-of-Fluid Method for Computing 3D and Axisymmetric Incompressible Two-Phase Flows"
+    "A Coupled Level Set and Volume-of-Fluid Method for Computing 3D and Axisymmetric Incompressible Two-Phase Flows",
+    "nma-bibliography-3a190220db51f44a130ca738"
   ],
   "last_updated": "2026-12-21",
+  "license": {
+    "name": "Per-resource terms; no blanket license asserted",
+    "spdx_id": "NOASSERTION",
+    "url": "https://hrkoyama.github.io/rights/"
+  },
   "name": "A Coupled Level Set and Volume-of-Fluid Method for Computing 3D and Axisymmetric Incompressible Two-Phase Flows",
   "persistent_id": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#nma-bibliography-3a190220db51f44a130ca738",
+  "provider": {
+    "organization": "NaN — Numerical Methods Atlas",
+    "url": "https://hrkoyama.github.io/numerical-methods-atlas/"
+  },
   "relationships": [],
   "science": [
     "applied-mathematics",
@@ -236,7 +288,7 @@
 
 # A Coupled Level Set and Volume-of-Fluid Method for Computing 3D and Axisymmetric Incompressible Two-Phase Flows
 
-Metadata record describing an atlas bibliography resource. Source-preserving metadata for bibliography 3a190220db51f44a130ca738. See the original record for evidence and limitations.
+NaN metadata entry for the bibliography "A Coupled Level Set and Volume-of-Fluid Method for Computing 3D and Axisymmetric Incompressible Two-Phase Flows". Authors as recorded: M. Sussman and E. G. Puckett. Publication year: 2000. Publication venue: Journal of Computational Physics. DOI: 10.1006/jcph.2000.6537. Recorded source review scope: Author-hosted pp.302–305, equations(1)–(6),(9),(12),(15): signed-distance geometry, enclosed-mass issue and volume-fraction conservation. Sign is reversed here to make phi negative inside. No CLSVOF or two-phase fluid experiment executed. This is a bibliographic metadata record; it does not grant access or assert reproduction of the cited work.
 
 ## Identity and scope
 

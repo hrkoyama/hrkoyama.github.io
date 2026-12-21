@@ -2,8 +2,21 @@
 {
   "atlas": {
     "description": {
-      "en": "Source-preserving metadata for chapter gravity-boundaries. See the original record for evidence and limitations."
+      "en": "NaN metadata entry for the chapter \"Gravity kernels: isolated FFTs and a periodic slab\". Linked methods: Isolated doubled-grid FFT convolution; Horizontal-periodic slab Green-function FFT; Isolated doubled-grid FFT convolution; Horizontal-periodic slab Green-function FFT; Horizontal-periodic slab Green-function FFT. Scope of linked resources: Methods used by this problem’s stored comparison data or corresponding public checks, rather than added solely for general applicability. Linked equations: Poisson / Laplace equations; Poisson / Laplace equations; Poisson / Laplace equations. Scope of linked resources: Elliptic boundary-value problems: check sign conventions, iterative solvers, sparse matrices and boundaries. A density-field convolution for the gravitational Poisson equation with isolated boundaries, distinct from softened particle-pair forces or fully periodic Poisson examples. This visual compares zero-padded FFT with nonperiodic direct convolution using the same discrete kernel. Linked references: Isolated FFT versus direct nonperiodic convolution — references and comparison conditions; Uniform plane-slab gravity — references and comparison conditions; Sinusoidal sheet gravity — references and comparison conditions. Scope of linked resources: Check zero-padded FFT against nonperiodic direct convolution using the same discrete kernel, cell volumes and self term. This is separate from continuum-kernel discretization error. Linked code: Isolated doubled-grid FFT convolution — code and checks; Horizontal-periodic slab Green-function FFT — code and checks; Isolated FFT versus direct nonperiodic convolution — code and validation status. Scope of linked resources: Method-specific editions and related sources; fixed-input runs are listed separately. Linked figures: Isolated FFT versus direct nonperiodic convolution; Uniform plane-slab gravity; Sinusoidal sheet gravity. Scope of linked resources: Representative test-problem figure; the problem page records conditions and provenance."
     },
+    "discovery_description_sources": [
+      "/atlas/name",
+      "/atlas/records/0/resource_navigation/groups/methods",
+      "/atlas/records/0/resource_navigation/groups/methods",
+      "/atlas/records/0/resource_navigation/groups/equations",
+      "/atlas/records/0/resource_navigation/groups/equations",
+      "/atlas/records/0/resource_navigation/groups/references",
+      "/atlas/records/0/resource_navigation/groups/references",
+      "/atlas/records/0/resource_navigation/groups/code",
+      "/atlas/records/0/resource_navigation/groups/code",
+      "/atlas/records/0/resource_navigation/groups/figures",
+      "/atlas/records/0/resource_navigation/groups/figures"
+    ],
     "legacy_id": "gravity-boundaries",
     "metadata_author_scope": "Authors/contact describe the atlas metadata, not authorship of third-party publications or software.",
     "missing_metadata": [
@@ -18,6 +31,9 @@
     "name": {
       "en": "Gravity kernels: isolated FFTs and a periodic slab",
       "ja": "重力核：孤立FFTと周期スラブ"
+    },
+    "original_metadata_description": {
+      "en": "Source-preserving metadata for chapter gravity-boundaries. See the original record for evidence and limitations."
     },
     "records": [
       {
@@ -428,7 +444,7 @@
     },
     "verification_scope": "Metadata conversion only. Saved results are inherited evidence; no new scientific execution or full-text review."
   },
-  "description": "Metadata record describing an atlas chapter resource. Source-preserving metadata for chapter gravity-boundaries. See the original record for evidence and limitations.",
+  "description": "NaN metadata entry for the chapter \"Gravity kernels: isolated FFTs and a periodic slab\". Linked methods: Isolated doubled-grid FFT convolution; Horizontal-periodic slab Green-function FFT; Isolated doubled-grid FFT convolution; Horizontal-periodic slab Green-function FFT; Horizontal-periodic slab Green-function FFT. Scope of linked resources: Methods used by this problem’s stored comparison data or corresponding public checks, rather than added solely for general applicability. Linked equations: Poisson / Laplace equations; Poisson / Laplace equations; Poisson / Laplace equations. Scope of linked resources: Elliptic boundary-value problems: check sign conventions, iterative solvers, sparse matrices and boundaries. A density-field convolution for the gravitational Poisson equation with isolated boundaries, distinct from softened particle-pair forces or fully periodic Poisson examples. This visual compares zero-padded FFT with nonperiodic direct convolution using the same discrete kernel. Linked references: Isolated FFT versus direct nonperiodic convolution — references and comparison conditions; Uniform plane-slab gravity — references and comparison conditions; Sinusoidal sheet gravity — references and comparison conditions. Scope of linked resources: Check zero-padded FFT against nonperiodic direct convolution using the same discrete kernel, cell volumes and self term. This is separate from continuum-kernel discretization error. Linked code: Isolated doubled-grid FFT convolution — code and checks; Horizontal-periodic slab Green-function FFT — code and checks; Isolated FFT versus direct nonperiodic convolution — code and validation status. Scope of linked resources: Method-specific editions and related sources; fixed-input runs are listed separately. Linked figures: Isolated FFT versus direct nonperiodic convolution; Uniform plane-slab gravity; Sinusoidal sheet gravity. Scope of linked resources: Representative test-problem figure; the problem page records conditions and provenance.",
   "developed_by": [
     "Hiroshi Koyama (NaN metadata)"
   ],
@@ -441,6 +457,12 @@
         "access_level": "Open"
       }
     },
+    "citation": {
+      "scope": "Metadata entry; underlying sources retain their own authorship and citations.",
+      "title": "Gravity kernels: isolated FFTs and a periodic slab",
+      "url": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#nma-chapter-gravity-boundaries"
+    },
+    "coverage": "Resource metadata for chapter gravity-boundaries. Original Japanese/English records and scientific evidence scope are retained.",
     "discoverability": {
       "authors": [
         {
@@ -503,12 +525,13 @@
         "updated_date": "2026-12-21"
       },
       "dataset_description": {
-        "dataset_summary": "Metadata record for chapter gravity-boundaries. Original scientific scope and rights are retained.",
+        "dataset_summary": "NaN metadata entry for the chapter \"Gravity kernels: isolated FFTs and a periodic slab\". Linked methods: Isolated doubled-grid FFT convolution; Horizontal-periodic slab Green-function FFT; Isolated doubled-grid FFT convolution; Horizontal-periodic slab Green-function FFT; Horizontal-periodic slab Green-function FFT. Scope of linked resources: Methods used by this problem’s stored comparison data or corresponding public checks, rather than added solely for general applicability. Linked equations: Poisson / Laplace equations; Poisson / Laplace equations; Poisson / Laplace equations. Scope of linked resources: Elliptic boundary-value problems: check sign conventions, iterative solvers, sparse matrices and boundaries. A density-field convolution for the gravitational Poisson equation with isolated boundaries, distinct from softened particle-pair forces or fully periodic Poisson examples. This visual compares zero-padded FFT with nonperiodic direct convolution using the same discrete kernel. Linked references: Isolated FFT versus direct nonperiodic convolution — references and comparison conditions; Uniform plane-slab gravity — references and comparison conditions; Sinusoidal sheet gravity — references and comparison conditions. Scope of linked resources: Check zero-padded FFT against nonperiodic direct convolution using the same discrete kernel, cell volumes and self term. This is separate from continuum-kernel discretization error. Linked code: Isolated doubled-grid FFT convolution — code and checks; Horizontal-periodic slab Green-function FFT — code and checks; Isolated FFT versus direct nonperiodic convolution — code and validation status. Scope of linked resources: Method-specific editions and related sources; fixed-input runs are listed separately. Linked figures: Isolated FFT versus direct nonperiodic convolution; Uniform plane-slab gravity; Sinusoidal sheet gravity. Scope of linked resources: Representative test-problem figure; the problem page records conditions and provenance.",
         "keywords": [
           "chapter",
           "gravity-boundaries",
           "重力核：孤立FFTと周期スラブ",
-          "Gravity kernels: isolated FFTs and a periodic slab"
+          "Gravity kernels: isolated FFTs and a periodic slab",
+          "nma-chapter-gravity-boundaries"
         ]
       },
       "dataset_publisher": {
@@ -538,12 +561,36 @@
         "state": "Published"
       }
     },
+    "encoding": "UTF-8",
+    "formats": [
+      "JSON",
+      "Markdown"
+    ],
+    "product_type": "Data",
+    "schema_fields": [
+      "xCard",
+      "id",
+      "name",
+      "description",
+      "science",
+      "keywords",
+      "developed_by",
+      "persistent_id",
+      "relationships",
+      "io_contract",
+      "extension",
+      "atlas"
+    ],
     "supports_accessibility": "Yes",
     "supports_ai_usability": "No",
     "supports_discoverability": "Yes",
     "supports_governed_use": "No",
     "supports_interoperability": "No",
-    "supports_reusability": "No"
+    "supports_reusability": "No",
+    "use_governance": {
+      "policy_url": "https://hrkoyama.github.io/rights/",
+      "scope": "Consult original per-resource terms before reuse. No blanket permission for AI training or third-party redistribution is inferred."
+    }
   },
   "id": "nma-chapter-gravity-boundaries",
   "io_contract": {
@@ -564,11 +611,21 @@
     "chapter",
     "gravity-boundaries",
     "重力核：孤立FFTと周期スラブ",
-    "Gravity kernels: isolated FFTs and a periodic slab"
+    "Gravity kernels: isolated FFTs and a periodic slab",
+    "nma-chapter-gravity-boundaries"
   ],
   "last_updated": "2026-12-21",
+  "license": {
+    "name": "Per-resource terms; no blanket license asserted",
+    "spdx_id": "NOASSERTION",
+    "url": "https://hrkoyama.github.io/rights/"
+  },
   "name": "Gravity kernels: isolated FFTs and a periodic slab",
   "persistent_id": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#nma-chapter-gravity-boundaries",
+  "provider": {
+    "organization": "NaN — Numerical Methods Atlas",
+    "url": "https://hrkoyama.github.io/numerical-methods-atlas/"
+  },
   "relationships": [],
   "science": [
     "applied-mathematics",
@@ -585,7 +642,7 @@
 
 # Gravity kernels: isolated FFTs and a periodic slab
 
-Metadata record describing an atlas chapter resource. Source-preserving metadata for chapter gravity-boundaries. See the original record for evidence and limitations.
+NaN metadata entry for the chapter "Gravity kernels: isolated FFTs and a periodic slab". Linked methods: Isolated doubled-grid FFT convolution; Horizontal-periodic slab Green-function FFT; Isolated doubled-grid FFT convolution; Horizontal-periodic slab Green-function FFT; Horizontal-periodic slab Green-function FFT. Scope of linked resources: Methods used by this problem’s stored comparison data or corresponding public checks, rather than added solely for general applicability. Linked equations: Poisson / Laplace equations; Poisson / Laplace equations; Poisson / Laplace equations. Scope of linked resources: Elliptic boundary-value problems: check sign conventions, iterative solvers, sparse matrices and boundaries. A density-field convolution for the gravitational Poisson equation with isolated boundaries, distinct from softened particle-pair forces or fully periodic Poisson examples. This visual compares zero-padded FFT with nonperiodic direct convolution using the same discrete kernel. Linked references: Isolated FFT versus direct nonperiodic convolution — references and comparison conditions; Uniform plane-slab gravity — references and comparison conditions; Sinusoidal sheet gravity — references and comparison conditions. Scope of linked resources: Check zero-padded FFT against nonperiodic direct convolution using the same discrete kernel, cell volumes and self term. This is separate from continuum-kernel discretization error. Linked code: Isolated doubled-grid FFT convolution — code and checks; Horizontal-periodic slab Green-function FFT — code and checks; Isolated FFT versus direct nonperiodic convolution — code and validation status. Scope of linked resources: Method-specific editions and related sources; fixed-input runs are listed separately. Linked figures: Isolated FFT versus direct nonperiodic convolution; Uniform plane-slab gravity; Sinusoidal sheet gravity. Scope of linked resources: Representative test-problem figure; the problem page records conditions and provenance.
 
 ## Identity and scope
 

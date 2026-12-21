@@ -2,8 +2,21 @@
 {
   "atlas": {
     "description": {
-      "en": "Source-preserving metadata for chapter validation-relativistic. See the original record for evidence and limitations."
+      "en": "NaN metadata entry for the chapter \"SRHD collision and nonlinear SRMHD Alfven wave\". Linked methods: HLL; MUSCL reconstruction; Minmod; SSPRK(3,3); HLL; MUSCL reconstruction; Minmod; SSPRK(3,3); HLL; MUSCL reconstruction; Minmod; SSPRK(3,3). Scope of linked resources: Use the shared seven-component RMHD operator at B=0 with primitive MUSCL/minmod, causal HLL bounds±1 and SSPRK33. Safeguarded Newton recovers the physical Z=rho h W² root; check residual and full conserved-state roundtrip. Linked equations: Special-relativistic hydrodynamics (SRHD); Special-relativistic ideal MHD (SRMHD); Special-relativistic ideal MHD (SRMHD); This execution’s formulation and conditions; Special-relativistic hydrodynamics (SRHD); This execution’s formulation and conditions. Scope of linked resources: Ideal fluid in flat Cartesian spacetime,c=1. Add a mild fixed symmetric two-shock example with gamma-law EOS and primitive recovery; no general three-wave Riemann,extreme-Lorentz-factor or GR claim. c=1,gamma5/3,rho1,p.1,opposite normal v±.3,B0. Domain[0,1], initial jump .5,t=.3,96/192/384 cells. Constant extrapolation boundaries before shocks reach endpoints. Linked references: SRHD symmetric two-shock collision — references and comparison conditions; Relativistic symmetric collision: specialized two-shock Taub reference; SRMHD finite-amplitude circularly polarized Alfvén wave — references and comparison conditions; SRMHD circular wave: finite-amplitude exact family and independent tensor integration; Relativistic symmetric collision: specialized two-shock Taub reference; SRMHD circular wave: finite-amplitude exact family and independent tensor integration; SRHD symmetric two-shock collision — references and checks; Relativistic symmetric collision: specialized two-shock Taub reference; SRMHD finite-amplitude circularly polarized Alfvén wave — references and checks; SRMHD circular wave: finite-amplitude exact family and independent tensor integration. Scope of linked resources: Predeclare25 pytest tests,six runs,110 group gates and six reference qualifiers. Check all-component boundary budgets, stage/face admissibility,D/E refinement,star pressure,shock positions and reflection. Compare actual final states with independent scalar-pressure SRHD recovery and flux. Linked code: SRHD symmetric two-shock collision; SRMHD finite-amplitude circularly polarized Alfvén wave. Scope of linked resources: Compare a relativistic symmetric collision with independent exact Taub-based conserved cell means; save actual1D x–t fields. Linked figures: SRHD symmetric two-shock collision; SRMHD finite-amplitude circularly polarized Alfvén wave; SRHD symmetric two-shock collision; SRMHD finite-amplitude circularly polarized Alfvén wave. Scope of linked resources: Representative test-problem figure; the problem page records conditions and provenance."
     },
+    "discovery_description_sources": [
+      "/atlas/name",
+      "/atlas/records/0/resource_navigation/groups/methods",
+      "/atlas/records/0/resource_navigation/groups/methods",
+      "/atlas/records/0/resource_navigation/groups/equations",
+      "/atlas/records/0/resource_navigation/groups/equations",
+      "/atlas/records/0/resource_navigation/groups/references",
+      "/atlas/records/0/resource_navigation/groups/references",
+      "/atlas/records/0/resource_navigation/groups/code",
+      "/atlas/records/0/resource_navigation/groups/code",
+      "/atlas/records/0/resource_navigation/groups/figures",
+      "/atlas/records/0/resource_navigation/groups/figures"
+    ],
     "legacy_id": "validation-relativistic",
     "metadata_author_scope": "Authors/contact describe the atlas metadata, not authorship of third-party publications or software.",
     "missing_metadata": [
@@ -18,6 +31,9 @@
     "name": {
       "en": "SRHD collision and nonlinear SRMHD Alfven wave",
       "ja": "SRHD衝突・SRMHD非線形Alfvén波"
+    },
+    "original_metadata_description": {
+      "en": "Source-preserving metadata for chapter validation-relativistic. See the original record for evidence and limitations."
     },
     "records": [
       {
@@ -731,7 +747,7 @@
     },
     "verification_scope": "Metadata conversion only. Saved results are inherited evidence; no new scientific execution or full-text review."
   },
-  "description": "Metadata record describing an atlas chapter resource. Source-preserving metadata for chapter validation-relativistic. See the original record for evidence and limitations.",
+  "description": "NaN metadata entry for the chapter \"SRHD collision and nonlinear SRMHD Alfven wave\". Linked methods: HLL; MUSCL reconstruction; Minmod; SSPRK(3,3); HLL; MUSCL reconstruction; Minmod; SSPRK(3,3); HLL; MUSCL reconstruction; Minmod; SSPRK(3,3). Scope of linked resources: Use the shared seven-component RMHD operator at B=0 with primitive MUSCL/minmod, causal HLL bounds±1 and SSPRK33. Safeguarded Newton recovers the physical Z=rho h W² root; check residual and full conserved-state roundtrip. Linked equations: Special-relativistic hydrodynamics (SRHD); Special-relativistic ideal MHD (SRMHD); Special-relativistic ideal MHD (SRMHD); This execution’s formulation and conditions; Special-relativistic hydrodynamics (SRHD); This execution’s formulation and conditions. Scope of linked resources: Ideal fluid in flat Cartesian spacetime,c=1. Add a mild fixed symmetric two-shock example with gamma-law EOS and primitive recovery; no general three-wave Riemann,extreme-Lorentz-factor or GR claim. c=1,gamma5/3,rho1,p.1,opposite normal v±.3,B0. Domain[0,1], initial jump .5,t=.3,96/192/384 cells. Constant extrapolation boundaries before shocks reach endpoints. Linked references: SRHD symmetric two-shock collision — references and comparison conditions; Relativistic symmetric collision: specialized two-shock Taub reference; SRMHD finite-amplitude circularly polarized Alfvén wave — references and comparison conditions; SRMHD circular wave: finite-amplitude exact family and independent tensor integration; Relativistic symmetric collision: specialized two-shock Taub reference; SRMHD circular wave: finite-amplitude exact family and independent tensor integration; SRHD symmetric two-shock collision — references and checks; Relativistic symmetric collision: specialized two-shock Taub reference; SRMHD finite-amplitude circularly polarized Alfvén wave — references and checks; SRMHD circular wave: finite-amplitude exact family and independent tensor integration. Scope of linked resources: Predeclare25 pytest tests,six runs,110 group gates and six reference qualifiers. Check all-component boundary budgets, stage/face admissibility,D/E refinement,star pressure,shock positions and reflection. Compare actual final states with independent scalar-pressure SRHD recovery and flux. Linked code: SRHD symmetric two-shock collision; SRMHD finite-amplitude circularly polarized Alfvén wave. Scope of linked resources: Compare a relativistic symmetric collision with independent exact Taub-based conserved cell means; save actual1D x–t fields. Linked figures: SRHD symmetric two-shock collision; SRMHD finite-amplitude circularly polarized Alfvén wave; SRHD symmetric two-shock collision; SRMHD finite-amplitude circularly polarized Alfvén wave. Scope of linked resources: Representative test-problem figure; the problem page records conditions and provenance.",
   "developed_by": [
     "Hiroshi Koyama (NaN metadata)"
   ],
@@ -744,6 +760,12 @@
         "access_level": "Open"
       }
     },
+    "citation": {
+      "scope": "Metadata entry; underlying sources retain their own authorship and citations.",
+      "title": "SRHD collision and nonlinear SRMHD Alfven wave",
+      "url": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#nma-chapter-validation-relativistic"
+    },
+    "coverage": "Resource metadata for chapter validation-relativistic. Original Japanese/English records and scientific evidence scope are retained.",
     "discoverability": {
       "authors": [
         {
@@ -806,12 +828,13 @@
         "updated_date": "2026-12-21"
       },
       "dataset_description": {
-        "dataset_summary": "Metadata record for chapter validation-relativistic. Original scientific scope and rights are retained.",
+        "dataset_summary": "NaN metadata entry for the chapter \"SRHD collision and nonlinear SRMHD Alfven wave\". Linked methods: HLL; MUSCL reconstruction; Minmod; SSPRK(3,3); HLL; MUSCL reconstruction; Minmod; SSPRK(3,3); HLL; MUSCL reconstruction; Minmod; SSPRK(3,3). Scope of linked resources: Use the shared seven-component RMHD operator at B=0 with primitive MUSCL/minmod, causal HLL bounds±1 and SSPRK33. Safeguarded Newton recovers the physical Z=rho h W² root; check residual and full conserved-state roundtrip. Linked equations: Special-relativistic hydrodynamics (SRHD); Special-relativistic ideal MHD (SRMHD); Special-relativistic ideal MHD (SRMHD); This execution’s formulation and conditions; Special-relativistic hydrodynamics (SRHD); This execution’s formulation and conditions. Scope of linked resources: Ideal fluid in flat Cartesian spacetime,c=1. Add a mild fixed symmetric two-shock example with gamma-law EOS and primitive recovery; no general three-wave Riemann,extreme-Lorentz-factor or GR claim. c=1,gamma5/3,rho1,p.1,opposite normal v±.3,B0. Domain[0,1], initial jump .5,t=.3,96/192/384 cells. Constant extrapolation boundaries before shocks reach endpoints. Linked references: SRHD symmetric two-shock collision — references and comparison conditions; Relativistic symmetric collision: specialized two-shock Taub reference; SRMHD finite-amplitude circularly polarized Alfvén wave — references and comparison conditions; SRMHD circular wave: finite-amplitude exact family and independent tensor integration; Relativistic symmetric collision: specialized two-shock Taub reference; SRMHD circular wave: finite-amplitude exact family and independent tensor integration; SRHD symmetric two-shock collision — references and checks; Relativistic symmetric collision: specialized two-shock Taub reference; SRMHD finite-amplitude circularly polarized Alfvén wave — references and checks; SRMHD circular wave: finite-amplitude exact family and independent tensor integration. Scope of linked resources: Predeclare25 pytest tests,six runs,110 group gates and six reference qualifiers. Check all-component boundary budgets, stage/face admissibility,D/E refinement,star pressure,shock positions and reflection. Compare actual final states with independent scalar-pressure SRHD recovery and flux. Linked code: SRHD symmetric two-shock collision; SRMHD finite-amplitude circularly polarized Alfvén wave. Scope of linked resources: Compare a relativistic symmetric collision with independent exact Taub-based conserved cell means; save actual1D x–t fields. Linked figures: SRHD symmetric two-shock collision; SRMHD finite-amplitude circularly polarized Alfvén wave; SRHD symmetric two-shock collision; SRMHD finite-amplitude circularly polarized Alfvén wave. Scope of linked resources: Representative test-problem figure; the problem page records conditions and provenance.",
         "keywords": [
           "chapter",
           "validation-relativistic",
           "SRHD衝突・SRMHD非線形Alfvén波",
-          "SRHD collision and nonlinear SRMHD Alfven wave"
+          "SRHD collision and nonlinear SRMHD Alfven wave",
+          "nma-chapter-validation-relativistic"
         ]
       },
       "dataset_publisher": {
@@ -841,12 +864,36 @@
         "state": "Published"
       }
     },
+    "encoding": "UTF-8",
+    "formats": [
+      "JSON",
+      "Markdown"
+    ],
+    "product_type": "Data",
+    "schema_fields": [
+      "xCard",
+      "id",
+      "name",
+      "description",
+      "science",
+      "keywords",
+      "developed_by",
+      "persistent_id",
+      "relationships",
+      "io_contract",
+      "extension",
+      "atlas"
+    ],
     "supports_accessibility": "Yes",
     "supports_ai_usability": "No",
     "supports_discoverability": "Yes",
     "supports_governed_use": "No",
     "supports_interoperability": "No",
-    "supports_reusability": "No"
+    "supports_reusability": "No",
+    "use_governance": {
+      "policy_url": "https://hrkoyama.github.io/rights/",
+      "scope": "Consult original per-resource terms before reuse. No blanket permission for AI training or third-party redistribution is inferred."
+    }
   },
   "id": "nma-chapter-validation-relativistic",
   "io_contract": {
@@ -867,11 +914,21 @@
     "chapter",
     "validation-relativistic",
     "SRHD衝突・SRMHD非線形Alfvén波",
-    "SRHD collision and nonlinear SRMHD Alfven wave"
+    "SRHD collision and nonlinear SRMHD Alfven wave",
+    "nma-chapter-validation-relativistic"
   ],
   "last_updated": "2026-12-21",
+  "license": {
+    "name": "Per-resource terms; no blanket license asserted",
+    "spdx_id": "NOASSERTION",
+    "url": "https://hrkoyama.github.io/rights/"
+  },
   "name": "SRHD collision and nonlinear SRMHD Alfven wave",
   "persistent_id": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#nma-chapter-validation-relativistic",
+  "provider": {
+    "organization": "NaN — Numerical Methods Atlas",
+    "url": "https://hrkoyama.github.io/numerical-methods-atlas/"
+  },
   "relationships": [],
   "science": [
     "applied-mathematics",
@@ -888,7 +945,7 @@
 
 # SRHD collision and nonlinear SRMHD Alfven wave
 
-Metadata record describing an atlas chapter resource. Source-preserving metadata for chapter validation-relativistic. See the original record for evidence and limitations.
+NaN metadata entry for the chapter "SRHD collision and nonlinear SRMHD Alfven wave". Linked methods: HLL; MUSCL reconstruction; Minmod; SSPRK(3,3); HLL; MUSCL reconstruction; Minmod; SSPRK(3,3); HLL; MUSCL reconstruction; Minmod; SSPRK(3,3). Scope of linked resources: Use the shared seven-component RMHD operator at B=0 with primitive MUSCL/minmod, causal HLL bounds±1 and SSPRK33. Safeguarded Newton recovers the physical Z=rho h W² root; check residual and full conserved-state roundtrip. Linked equations: Special-relativistic hydrodynamics (SRHD); Special-relativistic ideal MHD (SRMHD); Special-relativistic ideal MHD (SRMHD); This execution’s formulation and conditions; Special-relativistic hydrodynamics (SRHD); This execution’s formulation and conditions. Scope of linked resources: Ideal fluid in flat Cartesian spacetime,c=1. Add a mild fixed symmetric two-shock example with gamma-law EOS and primitive recovery; no general three-wave Riemann,extreme-Lorentz-factor or GR claim. c=1,gamma5/3,rho1,p.1,opposite normal v±.3,B0. Domain[0,1], initial jump .5,t=.3,96/192/384 cells. Constant extrapolation boundaries before shocks reach endpoints. Linked references: SRHD symmetric two-shock collision — references and comparison conditions; Relativistic symmetric collision: specialized two-shock Taub reference; SRMHD finite-amplitude circularly polarized Alfvén wave — references and comparison conditions; SRMHD circular wave: finite-amplitude exact family and independent tensor integration; Relativistic symmetric collision: specialized two-shock Taub reference; SRMHD circular wave: finite-amplitude exact family and independent tensor integration; SRHD symmetric two-shock collision — references and checks; Relativistic symmetric collision: specialized two-shock Taub reference; SRMHD finite-amplitude circularly polarized Alfvén wave — references and checks; SRMHD circular wave: finite-amplitude exact family and independent tensor integration. Scope of linked resources: Predeclare25 pytest tests,six runs,110 group gates and six reference qualifiers. Check all-component boundary budgets, stage/face admissibility,D/E refinement,star pressure,shock positions and reflection. Compare actual final states with independent scalar-pressure SRHD recovery and flux. Linked code: SRHD symmetric two-shock collision; SRMHD finite-amplitude circularly polarized Alfvén wave. Scope of linked resources: Compare a relativistic symmetric collision with independent exact Taub-based conserved cell means; save actual1D x–t fields. Linked figures: SRHD symmetric two-shock collision; SRMHD finite-amplitude circularly polarized Alfvén wave; SRHD symmetric two-shock collision; SRMHD finite-amplitude circularly polarized Alfvén wave. Scope of linked resources: Representative test-problem figure; the problem page records conditions and provenance.
 
 ## Identity and scope
 

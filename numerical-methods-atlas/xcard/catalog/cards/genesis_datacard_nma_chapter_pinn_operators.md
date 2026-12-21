@@ -2,8 +2,13 @@
 {
   "atlas": {
     "description": {
-      "en": "Source-preserving metadata for chapter pinn-operators. See the original record for evidence and limitations."
+      "en": "NaN metadata entry for the chapter \"PINNs and neural operators\". Linked code: Tiny FNO on held-out heat problems; Poisson PINN: independent grid error; PINNs and neural operators — code and checks. Scope of linked resources: Evaluate the same learned weights on 32/64-point grids, held-out functions and separate OOD inputs."
     },
+    "discovery_description_sources": [
+      "/atlas/name",
+      "/atlas/records/0/resource_navigation/groups/code",
+      "/atlas/records/0/resource_navigation/groups/code"
+    ],
     "legacy_id": "pinn-operators",
     "metadata_author_scope": "Authors/contact describe the atlas metadata, not authorship of third-party publications or software.",
     "missing_metadata": [
@@ -18,6 +23,9 @@
     "name": {
       "en": "PINNs and neural operators",
       "ja": "PINN・ニューラル演算子"
+    },
+    "original_metadata_description": {
+      "en": "Source-preserving metadata for chapter pinn-operators. See the original record for evidence and limitations."
     },
     "records": [
       {
@@ -192,7 +200,7 @@
     },
     "verification_scope": "Metadata conversion only. Saved results are inherited evidence; no new scientific execution or full-text review."
   },
-  "description": "Metadata record describing an atlas chapter resource. Source-preserving metadata for chapter pinn-operators. See the original record for evidence and limitations.",
+  "description": "NaN metadata entry for the chapter \"PINNs and neural operators\". Linked code: Tiny FNO on held-out heat problems; Poisson PINN: independent grid error; PINNs and neural operators — code and checks. Scope of linked resources: Evaluate the same learned weights on 32/64-point grids, held-out functions and separate OOD inputs.",
   "developed_by": [
     "Hiroshi Koyama (NaN metadata)"
   ],
@@ -205,6 +213,12 @@
         "access_level": "Open"
       }
     },
+    "citation": {
+      "scope": "Metadata entry; underlying sources retain their own authorship and citations.",
+      "title": "PINNs and neural operators",
+      "url": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#nma-chapter-pinn-operators"
+    },
+    "coverage": "Resource metadata for chapter pinn-operators. Original Japanese/English records and scientific evidence scope are retained.",
     "discoverability": {
       "authors": [
         {
@@ -267,12 +281,13 @@
         "updated_date": "2026-12-21"
       },
       "dataset_description": {
-        "dataset_summary": "Metadata record for chapter pinn-operators. Original scientific scope and rights are retained.",
+        "dataset_summary": "NaN metadata entry for the chapter \"PINNs and neural operators\". Linked code: Tiny FNO on held-out heat problems; Poisson PINN: independent grid error; PINNs and neural operators — code and checks. Scope of linked resources: Evaluate the same learned weights on 32/64-point grids, held-out functions and separate OOD inputs.",
         "keywords": [
           "chapter",
           "pinn-operators",
           "PINN・ニューラル演算子",
-          "PINNs and neural operators"
+          "PINNs and neural operators",
+          "nma-chapter-pinn-operators"
         ]
       },
       "dataset_publisher": {
@@ -302,12 +317,36 @@
         "state": "Published"
       }
     },
+    "encoding": "UTF-8",
+    "formats": [
+      "JSON",
+      "Markdown"
+    ],
+    "product_type": "Data",
+    "schema_fields": [
+      "xCard",
+      "id",
+      "name",
+      "description",
+      "science",
+      "keywords",
+      "developed_by",
+      "persistent_id",
+      "relationships",
+      "io_contract",
+      "extension",
+      "atlas"
+    ],
     "supports_accessibility": "Yes",
     "supports_ai_usability": "No",
     "supports_discoverability": "Yes",
     "supports_governed_use": "No",
     "supports_interoperability": "No",
-    "supports_reusability": "No"
+    "supports_reusability": "No",
+    "use_governance": {
+      "policy_url": "https://hrkoyama.github.io/rights/",
+      "scope": "Consult original per-resource terms before reuse. No blanket permission for AI training or third-party redistribution is inferred."
+    }
   },
   "id": "nma-chapter-pinn-operators",
   "io_contract": {
@@ -328,11 +367,21 @@
     "chapter",
     "pinn-operators",
     "PINN・ニューラル演算子",
-    "PINNs and neural operators"
+    "PINNs and neural operators",
+    "nma-chapter-pinn-operators"
   ],
   "last_updated": "2026-12-21",
+  "license": {
+    "name": "Per-resource terms; no blanket license asserted",
+    "spdx_id": "NOASSERTION",
+    "url": "https://hrkoyama.github.io/rights/"
+  },
   "name": "PINNs and neural operators",
   "persistent_id": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#nma-chapter-pinn-operators",
+  "provider": {
+    "organization": "NaN — Numerical Methods Atlas",
+    "url": "https://hrkoyama.github.io/numerical-methods-atlas/"
+  },
   "relationships": [],
   "science": [
     "applied-mathematics",
@@ -349,7 +398,7 @@
 
 # PINNs and neural operators
 
-Metadata record describing an atlas chapter resource. Source-preserving metadata for chapter pinn-operators. See the original record for evidence and limitations.
+NaN metadata entry for the chapter "PINNs and neural operators". Linked code: Tiny FNO on held-out heat problems; Poisson PINN: independent grid error; PINNs and neural operators — code and checks. Scope of linked resources: Evaluate the same learned weights on 32/64-point grids, held-out functions and separate OOD inputs.
 
 ## Identity and scope
 

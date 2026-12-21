@@ -2,8 +2,20 @@
 {
   "atlas": {
     "description": {
-      "en": "Source-preserving metadata for chapter validation-dsmc-shock. See the original record for evidence and limitations."
+      "en": "NaN metadata entry for the chapter \"Mach2 planar shock with hard-sphere DSMC\". Linked methods: DSMC and kinetic transport; DSMC and kinetic transport. Scope of linked resources: Disjoint cell-local random pairs with even/odd finite-N physical-time sigma*g acceptance,energy-based safe majorant and predeclared bounded subcycling; no probability caps. Exact flight-to-wall and flux-conditioned diffuse/reservoir velocities with remaining flight time. Open-reservoir macro counts use unbiased floor(mean)+Bernoulli(fraction) per face/species/half-stream to reduce artificial sampling variance; no Poisson number-fluctuation or thermodynamic-fluctuation reproduction claim. Retain the original four seeds and append the next eight consecutive seeds; uniform permutation/stable integer sorting preserves the ideal within-cell matching law,not RNG consumption or bit-identical trajectories. Linked equations: Hard-sphere Boltzmann transport,walls and reservoirs; This execution’s formulation and conditions; Hard-sphere Boltzmann transport,walls and reservoirs. Scope of linked resources: 1D space,3D velocity monatomic gas. Physical-time speed-dependent hard-sphere collisions,wall flux distributions and open reservoirs. {\"kind\":\"shock\",\"cells\":192,\"length\":16,\"weight\":0.005208333333333333,\"dt\":0.01,\"burn_in\":20,\"sample_time\":20,\"blocks\":5,\"bins\":64,\"sample_every\":10,\"hist_velocity\":[-4,7]} Twelve independent seeds; primary fixed-weight mesh,particle-weight,and half-step companions each retain seed1. Linked references: Hard-sphere DSMC Mach2 planar shock — references and comparison conditions; Mach2 planar hard-sphere shock; Mach2 planar hard-sphere shock; Hard-sphere DSMC Mach2 planar shock — references and checks; Mach2 planar hard-sphere shock. Scope of linked resources: Predeclare20pytest per group and15new fixed primary runs. Separate boundary-inclusive budgets,local lambda/collision-time diagnostics,reference error,whole-seed precision and block stationarity. Reference36runs/87qualifiers already passed; primary results remain pending until the frozen run. Preserve all81old gates and add48new-run gates=129. Primary12seed t95 usesdf11,reference4seed usesdf3; descriptive approximate-normal whole-seed intervals,not unconditional adaptive-study coverage. Scope of linked resources: Evolve physical-time hard-sphere collisions and molecular streaming; compare actual moments with qualified independent SPARTA fields. Linked figures: Hard-sphere DSMC Mach2 planar shock; Hard-sphere DSMC Mach2 planar shock. Scope of linked resources: Representative test-problem figure; the problem page records conditions and provenance."
     },
+    "discovery_description_sources": [
+      "/atlas/name",
+      "/atlas/records/0/resource_navigation/groups/methods",
+      "/atlas/records/0/resource_navigation/groups/methods",
+      "/atlas/records/0/resource_navigation/groups/equations",
+      "/atlas/records/0/resource_navigation/groups/equations",
+      "/atlas/records/0/resource_navigation/groups/references",
+      "/atlas/records/0/resource_navigation/groups/references",
+      "/atlas/records/0/resource_navigation/groups/code",
+      "/atlas/records/0/resource_navigation/groups/figures",
+      "/atlas/records/0/resource_navigation/groups/figures"
+    ],
     "legacy_id": "validation-dsmc-shock",
     "metadata_author_scope": "Authors/contact describe the atlas metadata, not authorship of third-party publications or software.",
     "missing_metadata": [
@@ -18,6 +30,9 @@
     "name": {
       "en": "Mach2 planar shock with hard-sphere DSMC",
       "ja": "剛体球DSMCのMach2平面衝撃波"
+    },
+    "original_metadata_description": {
+      "en": "Source-preserving metadata for chapter validation-dsmc-shock. See the original record for evidence and limitations."
     },
     "records": [
       {
@@ -358,7 +373,7 @@
     },
     "verification_scope": "Metadata conversion only. Saved results are inherited evidence; no new scientific execution or full-text review."
   },
-  "description": "Metadata record describing an atlas chapter resource. Source-preserving metadata for chapter validation-dsmc-shock. See the original record for evidence and limitations.",
+  "description": "NaN metadata entry for the chapter \"Mach2 planar shock with hard-sphere DSMC\". Linked methods: DSMC and kinetic transport; DSMC and kinetic transport. Scope of linked resources: Disjoint cell-local random pairs with even/odd finite-N physical-time sigma*g acceptance,energy-based safe majorant and predeclared bounded subcycling; no probability caps. Exact flight-to-wall and flux-conditioned diffuse/reservoir velocities with remaining flight time. Open-reservoir macro counts use unbiased floor(mean)+Bernoulli(fraction) per face/species/half-stream to reduce artificial sampling variance; no Poisson number-fluctuation or thermodynamic-fluctuation reproduction claim. Retain the original four seeds and append the next eight consecutive seeds; uniform permutation/stable integer sorting preserves the ideal within-cell matching law,not RNG consumption or bit-identical trajectories. Linked equations: Hard-sphere Boltzmann transport,walls and reservoirs; This execution’s formulation and conditions; Hard-sphere Boltzmann transport,walls and reservoirs. Scope of linked resources: 1D space,3D velocity monatomic gas. Physical-time speed-dependent hard-sphere collisions,wall flux distributions and open reservoirs. {\"kind\":\"shock\",\"cells\":192,\"length\":16,\"weight\":0.005208333333333333,\"dt\":0.01,\"burn_in\":20,\"sample_time\":20,\"blocks\":5,\"bins\":64,\"sample_every\":10,\"hist_velocity\":[-4,7]} Twelve independent seeds; primary fixed-weight mesh,particle-weight,and half-step companions each retain seed1. Linked references: Hard-sphere DSMC Mach2 planar shock — references and comparison conditions; Mach2 planar hard-sphere shock; Mach2 planar hard-sphere shock; Hard-sphere DSMC Mach2 planar shock — references and checks; Mach2 planar hard-sphere shock. Scope of linked resources: Predeclare20pytest per group and15new fixed primary runs. Separate boundary-inclusive budgets,local lambda/collision-time diagnostics,reference error,whole-seed precision and block stationarity. Reference36runs/87qualifiers already passed; primary results remain pending until the frozen run. Preserve all81old gates and add48new-run gates=129. Primary12seed t95 usesdf11,reference4seed usesdf3; descriptive approximate-normal whole-seed intervals,not unconditional adaptive-study coverage. Scope of linked resources: Evolve physical-time hard-sphere collisions and molecular streaming; compare actual moments with qualified independent SPARTA fields. Linked figures: Hard-sphere DSMC Mach2 planar shock; Hard-sphere DSMC Mach2 planar shock. Scope of linked resources: Representative test-problem figure; the problem page records conditions and provenance.",
   "developed_by": [
     "Hiroshi Koyama (NaN metadata)"
   ],
@@ -371,6 +386,12 @@
         "access_level": "Open"
       }
     },
+    "citation": {
+      "scope": "Metadata entry; underlying sources retain their own authorship and citations.",
+      "title": "Mach2 planar shock with hard-sphere DSMC",
+      "url": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#nma-chapter-validation-dsmc-shock"
+    },
+    "coverage": "Resource metadata for chapter validation-dsmc-shock. Original Japanese/English records and scientific evidence scope are retained.",
     "discoverability": {
       "authors": [
         {
@@ -433,12 +454,13 @@
         "updated_date": "2026-12-21"
       },
       "dataset_description": {
-        "dataset_summary": "Metadata record for chapter validation-dsmc-shock. Original scientific scope and rights are retained.",
+        "dataset_summary": "NaN metadata entry for the chapter \"Mach2 planar shock with hard-sphere DSMC\". Linked methods: DSMC and kinetic transport; DSMC and kinetic transport. Scope of linked resources: Disjoint cell-local random pairs with even/odd finite-N physical-time sigma*g acceptance,energy-based safe majorant and predeclared bounded subcycling; no probability caps. Exact flight-to-wall and flux-conditioned diffuse/reservoir velocities with remaining flight time. Open-reservoir macro counts use unbiased floor(mean)+Bernoulli(fraction) per face/species/half-stream to reduce artificial sampling variance; no Poisson number-fluctuation or thermodynamic-fluctuation reproduction claim. Retain the original four seeds and append the next eight consecutive seeds; uniform permutation/stable integer sorting preserves the ideal within-cell matching law,not RNG consumption or bit-identical trajectories. Linked equations: Hard-sphere Boltzmann transport,walls and reservoirs; This execution’s formulation and conditions; Hard-sphere Boltzmann transport,walls and reservoirs. Scope of linked resources: 1D space,3D velocity monatomic gas. Physical-time speed-dependent hard-sphere collisions,wall flux distributions and open reservoirs. {\"kind\":\"shock\",\"cells\":192,\"length\":16,\"weight\":0.005208333333333333,\"dt\":0.01,\"burn_in\":20,\"sample_time\":20,\"blocks\":5,\"bins\":64,\"sample_every\":10,\"hist_velocity\":[-4,7]} Twelve independent seeds; primary fixed-weight mesh,particle-weight,and half-step companions each retain seed1. Linked references: Hard-sphere DSMC Mach2 planar shock — references and comparison conditions; Mach2 planar hard-sphere shock; Mach2 planar hard-sphere shock; Hard-sphere DSMC Mach2 planar shock — references and checks; Mach2 planar hard-sphere shock. Scope of linked resources: Predeclare20pytest per group and15new fixed primary runs. Separate boundary-inclusive budgets,local lambda/collision-time diagnostics,reference error,whole-seed precision and block stationarity. Reference36runs/87qualifiers already passed; primary results remain pending until the frozen run. Preserve all81old gates and add48new-run gates=129. Primary12seed t95 usesdf11,reference4seed usesdf3; descriptive approximate-normal whole-seed intervals,not unconditional adaptive-study coverage. Scope of linked resources: Evolve physical-time hard-sphere collisions and molecular streaming; compare actual moments with qualified independent SPARTA fields. Linked figures: Hard-sphere DSMC Mach2 planar shock; Hard-sphere DSMC Mach2 planar shock. Scope of linked resources: Representative test-problem figure; the problem page records conditions and provenance.",
         "keywords": [
           "chapter",
           "validation-dsmc-shock",
           "剛体球DSMCのMach2平面衝撃波",
-          "Mach2 planar shock with hard-sphere DSMC"
+          "Mach2 planar shock with hard-sphere DSMC",
+          "nma-chapter-validation-dsmc-shock"
         ]
       },
       "dataset_publisher": {
@@ -468,12 +490,36 @@
         "state": "Published"
       }
     },
+    "encoding": "UTF-8",
+    "formats": [
+      "JSON",
+      "Markdown"
+    ],
+    "product_type": "Data",
+    "schema_fields": [
+      "xCard",
+      "id",
+      "name",
+      "description",
+      "science",
+      "keywords",
+      "developed_by",
+      "persistent_id",
+      "relationships",
+      "io_contract",
+      "extension",
+      "atlas"
+    ],
     "supports_accessibility": "Yes",
     "supports_ai_usability": "No",
     "supports_discoverability": "Yes",
     "supports_governed_use": "No",
     "supports_interoperability": "No",
-    "supports_reusability": "No"
+    "supports_reusability": "No",
+    "use_governance": {
+      "policy_url": "https://hrkoyama.github.io/rights/",
+      "scope": "Consult original per-resource terms before reuse. No blanket permission for AI training or third-party redistribution is inferred."
+    }
   },
   "id": "nma-chapter-validation-dsmc-shock",
   "io_contract": {
@@ -494,11 +540,21 @@
     "chapter",
     "validation-dsmc-shock",
     "剛体球DSMCのMach2平面衝撃波",
-    "Mach2 planar shock with hard-sphere DSMC"
+    "Mach2 planar shock with hard-sphere DSMC",
+    "nma-chapter-validation-dsmc-shock"
   ],
   "last_updated": "2026-12-21",
+  "license": {
+    "name": "Per-resource terms; no blanket license asserted",
+    "spdx_id": "NOASSERTION",
+    "url": "https://hrkoyama.github.io/rights/"
+  },
   "name": "Mach2 planar shock with hard-sphere DSMC",
   "persistent_id": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#nma-chapter-validation-dsmc-shock",
+  "provider": {
+    "organization": "NaN — Numerical Methods Atlas",
+    "url": "https://hrkoyama.github.io/numerical-methods-atlas/"
+  },
   "relationships": [],
   "science": [
     "applied-mathematics",
@@ -515,7 +571,7 @@
 
 # Mach2 planar shock with hard-sphere DSMC
 
-Metadata record describing an atlas chapter resource. Source-preserving metadata for chapter validation-dsmc-shock. See the original record for evidence and limitations.
+NaN metadata entry for the chapter "Mach2 planar shock with hard-sphere DSMC". Linked methods: DSMC and kinetic transport; DSMC and kinetic transport. Scope of linked resources: Disjoint cell-local random pairs with even/odd finite-N physical-time sigma*g acceptance,energy-based safe majorant and predeclared bounded subcycling; no probability caps. Exact flight-to-wall and flux-conditioned diffuse/reservoir velocities with remaining flight time. Open-reservoir macro counts use unbiased floor(mean)+Bernoulli(fraction) per face/species/half-stream to reduce artificial sampling variance; no Poisson number-fluctuation or thermodynamic-fluctuation reproduction claim. Retain the original four seeds and append the next eight consecutive seeds; uniform permutation/stable integer sorting preserves the ideal within-cell matching law,not RNG consumption or bit-identical trajectories. Linked equations: Hard-sphere Boltzmann transport,walls and reservoirs; This execution’s formulation and conditions; Hard-sphere Boltzmann transport,walls and reservoirs. Scope of linked resources: 1D space,3D velocity monatomic gas. Physical-time speed-dependent hard-sphere collisions,wall flux distributions and open reservoirs. {"kind":"shock","cells":192,"length":16,"weight":0.005208333333333333,"dt":0.01,"burn_in":20,"sample_time":20,"blocks":5,"bins":64,"sample_every":10,"hist_velocity":[-4,7]} Twelve independent seeds; primary fixed-weight mesh,particle-weight,and half-step companions each retain seed1. Linked references: Hard-sphere DSMC Mach2 planar shock — references and comparison conditions; Mach2 planar hard-sphere shock; Mach2 planar hard-sphere shock; Hard-sphere DSMC Mach2 planar shock — references and checks; Mach2 planar hard-sphere shock. Scope of linked resources: Predeclare20pytest per group and15new fixed primary runs. Separate boundary-inclusive budgets,local lambda/collision-time diagnostics,reference error,whole-seed precision and block stationarity. Reference36runs/87qualifiers already passed; primary results remain pending until the frozen run. Preserve all81old gates and add48new-run gates=129. Primary12seed t95 usesdf11,reference4seed usesdf3; descriptive approximate-normal whole-seed intervals,not unconditional adaptive-study coverage. Scope of linked resources: Evolve physical-time hard-sphere collisions and molecular streaming; compare actual moments with qualified independent SPARTA fields. Linked figures: Hard-sphere DSMC Mach2 planar shock; Hard-sphere DSMC Mach2 planar shock. Scope of linked resources: Representative test-problem figure; the problem page records conditions and provenance.
 
 ## Identity and scope
 

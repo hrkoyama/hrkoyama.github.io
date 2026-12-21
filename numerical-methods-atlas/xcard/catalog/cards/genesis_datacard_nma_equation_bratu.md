@@ -2,9 +2,12 @@
 {
   "atlas": {
     "description": {
-      "en": "The convention here is −u″=λ exp(u). Newton–Krylov checks cover residuals, refinement and inner-solver failures.",
+      "en": "Metadata record describing an atlas equation resource. The convention here is −u″=λ exp(u). Newton–Krylov checks cover residuals, refinement and inner-solver failures.",
       "ja": "ここでは−u″=λexp(u)の符号規約。Newton–Krylov法で残差・格子収束・内側線形解法の失敗を確認します。"
     },
+    "discovery_description_sources": [
+      "/atlas/name"
+    ],
     "legacy_id": "bratu",
     "metadata_author_scope": "Authors/contact describe the atlas metadata, not authorship of third-party publications or software.",
     "missing_metadata": [
@@ -19,6 +22,10 @@
     "name": {
       "en": "Bratu nonlinear boundary-value problem",
       "ja": "Bratu非線形境界値問題"
+    },
+    "original_metadata_description": {
+      "en": "The convention here is −u″=λ exp(u). Newton–Krylov checks cover residuals, refinement and inner-solver failures.",
+      "ja": "ここでは−u″=λexp(u)の符号規約。Newton–Krylov法で残差・格子収束・内側線形解法の失敗を確認します。"
     },
     "records": [
       {
@@ -92,6 +99,12 @@
         "access_level": "Open"
       }
     },
+    "citation": {
+      "scope": "Metadata entry; underlying sources retain their own authorship and citations.",
+      "title": "Bratu nonlinear boundary-value problem",
+      "url": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#nma-equation-bratu"
+    },
+    "coverage": "Resource metadata for equation bratu. Original Japanese/English records and scientific evidence scope are retained.",
     "discoverability": {
       "authors": [
         {
@@ -154,12 +167,13 @@
         "updated_date": "2026-12-21"
       },
       "dataset_description": {
-        "dataset_summary": "Metadata record for equation bratu. Original scientific scope and rights are retained.",
+        "dataset_summary": "Metadata record describing an atlas equation resource. The convention here is −u″=λ exp(u). Newton–Krylov checks cover residuals, refinement and inner-solver failures.",
         "keywords": [
           "equation",
           "bratu",
           "Bratu非線形境界値問題",
-          "Bratu nonlinear boundary-value problem"
+          "Bratu nonlinear boundary-value problem",
+          "nma-equation-bratu"
         ]
       },
       "dataset_publisher": {
@@ -189,12 +203,36 @@
         "state": "Published"
       }
     },
+    "encoding": "UTF-8",
+    "formats": [
+      "JSON",
+      "Markdown"
+    ],
+    "product_type": "Data",
+    "schema_fields": [
+      "xCard",
+      "id",
+      "name",
+      "description",
+      "science",
+      "keywords",
+      "developed_by",
+      "persistent_id",
+      "relationships",
+      "io_contract",
+      "extension",
+      "atlas"
+    ],
     "supports_accessibility": "Yes",
     "supports_ai_usability": "No",
     "supports_discoverability": "Yes",
     "supports_governed_use": "No",
     "supports_interoperability": "No",
-    "supports_reusability": "No"
+    "supports_reusability": "No",
+    "use_governance": {
+      "policy_url": "https://hrkoyama.github.io/rights/",
+      "scope": "Consult original per-resource terms before reuse. No blanket permission for AI training or third-party redistribution is inferred."
+    }
   },
   "id": "nma-equation-bratu",
   "io_contract": {
@@ -215,11 +253,21 @@
     "equation",
     "bratu",
     "Bratu非線形境界値問題",
-    "Bratu nonlinear boundary-value problem"
+    "Bratu nonlinear boundary-value problem",
+    "nma-equation-bratu"
   ],
   "last_updated": "2026-12-21",
+  "license": {
+    "name": "Per-resource terms; no blanket license asserted",
+    "spdx_id": "NOASSERTION",
+    "url": "https://hrkoyama.github.io/rights/"
+  },
   "name": "Bratu nonlinear boundary-value problem",
   "persistent_id": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#nma-equation-bratu",
+  "provider": {
+    "organization": "NaN — Numerical Methods Atlas",
+    "url": "https://hrkoyama.github.io/numerical-methods-atlas/"
+  },
   "relationships": [
     {
       "target": "NMA-C-000012",

@@ -2,8 +2,16 @@
 {
   "atlas": {
     "description": {
-      "en": "Source-preserving metadata for reference-solution gsph-sod. See the original record for evidence and limitations."
+      "en": "NaN metadata entry for the reference solution \"Sod-type particle shock tube with Gaussian-convolution GSPH\". Actual Gaussian linear-specific-volume GSPH overlap with symmetric variable h, independent pair Riemann solves and antisymmetric total-energy exchange; not substitution of star pressure into ordinary SPH. First-order reconstruction only, not the paper cubic/MUSCL implementation or a general accuracy claim. Reference type: semi-analytic. Model identifier: euler. Reference formula: U_t+F(U)_x=0,\\quad p=(\\gamma-1)\\rho e,\\quad\\gamma=1.4; V_{ij}^2(h)=\\frac{h^2}{4}\\left(\\frac{V_i-V_j}{r_{ij}}\\right)^2+\\left(\\frac{V_i+V_j}{2}\\right)^2,\\quad V_i=1/\\rho_i,\\quad h_i=\\eta m_i/\\rho_{\\rm smooth,i}. Published parameters: {\"case_id\": \"gsph-sod\", \"input_binding\": {\"json_pointer\": \"/groups/particle-gsph/cases/0\", \"sha256\": \"5f49881f37b07c47f674979a4886e6da0421be06ddb6bb213ab7dfea6bf6e0f5\", \"url\": \"https://hrkoyama.github.io/code/validated-examples/2026-11-25/continuum-particle-controls/inputs.json\"}}."
     },
+    "discovery_description_sources": [
+      "/atlas/name",
+      "/atlas/records/0/assumptions",
+      "/atlas/records/0/kind",
+      "/atlas/records/0/model",
+      "/atlas/records/0/formula",
+      "/atlas/records/0/parameters"
+    ],
     "legacy_id": "gsph-sod",
     "metadata_author_scope": "Authors/contact describe the atlas metadata, not authorship of third-party publications or software.",
     "missing_metadata": [
@@ -18,6 +26,9 @@
     "name": {
       "en": "Sod-type particle shock tube with Gaussian-convolution GSPH",
       "ja": "Gaussian畳込みGSPHによるSod型粒子衝撃管"
+    },
+    "original_metadata_description": {
+      "en": "Source-preserving metadata for reference-solution gsph-sod. See the original record for evidence and limitations."
     },
     "records": [
       {
@@ -199,7 +210,7 @@
     },
     "verification_scope": "Metadata conversion only. Saved results are inherited evidence; no new scientific execution or full-text review."
   },
-  "description": "Metadata record describing an atlas reference-solution resource. Source-preserving metadata for reference-solution gsph-sod. See the original record for evidence and limitations.",
+  "description": "NaN metadata entry for the reference solution \"Sod-type particle shock tube with Gaussian-convolution GSPH\". Actual Gaussian linear-specific-volume GSPH overlap with symmetric variable h, independent pair Riemann solves and antisymmetric total-energy exchange; not substitution of star pressure into ordinary SPH. First-order reconstruction only, not the paper cubic/MUSCL implementation or a general accuracy claim. Reference type: semi-analytic. Model identifier: euler. Reference formula: U_t+F(U)_x=0,\\quad p=(\\gamma-1)\\rho e,\\quad\\gamma=1.4; V_{ij}^2(h)=\\frac{h^2}{4}\\left(\\frac{V_i-V_j}{r_{ij}}\\right)^2+\\left(\\frac{V_i+V_j}{2}\\right)^2,\\quad V_i=1/\\rho_i,\\quad h_i=\\eta m_i/\\rho_{\\rm smooth,i}. Published parameters: {\"case_id\": \"gsph-sod\", \"input_binding\": {\"json_pointer\": \"/groups/particle-gsph/cases/0\", \"sha256\": \"5f49881f37b07c47f674979a4886e6da0421be06ddb6bb213ab7dfea6bf6e0f5\", \"url\": \"https://hrkoyama.github.io/code/validated-examples/2026-11-25/continuum-particle-controls/inputs.json\"}}.",
   "developed_by": [
     "Hiroshi Koyama (NaN metadata)"
   ],
@@ -212,6 +223,12 @@
         "access_level": "Open"
       }
     },
+    "citation": {
+      "scope": "Metadata entry; underlying sources retain their own authorship and citations.",
+      "title": "Sod-type particle shock tube with Gaussian-convolution GSPH",
+      "url": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#nma-reference-solution-gsph-sod"
+    },
+    "coverage": "Resource metadata for reference-solution gsph-sod. Original Japanese/English records and scientific evidence scope are retained.",
     "discoverability": {
       "authors": [
         {
@@ -274,12 +291,13 @@
         "updated_date": "2026-12-21"
       },
       "dataset_description": {
-        "dataset_summary": "Metadata record for reference-solution gsph-sod. Original scientific scope and rights are retained.",
+        "dataset_summary": "NaN metadata entry for the reference solution \"Sod-type particle shock tube with Gaussian-convolution GSPH\". Actual Gaussian linear-specific-volume GSPH overlap with symmetric variable h, independent pair Riemann solves and antisymmetric total-energy exchange; not substitution of star pressure into ordinary SPH. First-order reconstruction only, not the paper cubic/MUSCL implementation or a general accuracy claim. Reference type: semi-analytic. Model identifier: euler. Reference formula: U_t+F(U)_x=0,\\quad p=(\\gamma-1)\\rho e,\\quad\\gamma=1.4; V_{ij}^2(h)=\\frac{h^2}{4}\\left(\\frac{V_i-V_j}{r_{ij}}\\right)^2+\\left(\\frac{V_i+V_j}{2}\\right)^2,\\quad V_i=1/\\rho_i,\\quad h_i=\\eta m_i/\\rho_{\\rm smooth,i}. Published parameters: {\"case_id\": \"gsph-sod\", \"input_binding\": {\"json_pointer\": \"/groups/particle-gsph/cases/0\", \"sha256\": \"5f49881f37b07c47f674979a4886e6da0421be06ddb6bb213ab7dfea6bf6e0f5\", \"url\": \"https://hrkoyama.github.io/code/validated-examples/2026-11-25/continuum-particle-controls/inputs.json\"}}.",
         "keywords": [
           "reference-solution",
           "gsph-sod",
           "Gaussian畳込みGSPHによるSod型粒子衝撃管",
-          "Sod-type particle shock tube with Gaussian-convolution GSPH"
+          "Sod-type particle shock tube with Gaussian-convolution GSPH",
+          "nma-reference-solution-gsph-sod"
         ]
       },
       "dataset_publisher": {
@@ -309,12 +327,36 @@
         "state": "Published"
       }
     },
+    "encoding": "UTF-8",
+    "formats": [
+      "JSON",
+      "Markdown"
+    ],
+    "product_type": "Data",
+    "schema_fields": [
+      "xCard",
+      "id",
+      "name",
+      "description",
+      "science",
+      "keywords",
+      "developed_by",
+      "persistent_id",
+      "relationships",
+      "io_contract",
+      "extension",
+      "atlas"
+    ],
     "supports_accessibility": "Yes",
     "supports_ai_usability": "No",
     "supports_discoverability": "Yes",
     "supports_governed_use": "No",
     "supports_interoperability": "No",
-    "supports_reusability": "No"
+    "supports_reusability": "No",
+    "use_governance": {
+      "policy_url": "https://hrkoyama.github.io/rights/",
+      "scope": "Consult original per-resource terms before reuse. No blanket permission for AI training or third-party redistribution is inferred."
+    }
   },
   "id": "nma-reference-solution-gsph-sod",
   "io_contract": {
@@ -335,11 +377,21 @@
     "reference-solution",
     "gsph-sod",
     "Gaussian畳込みGSPHによるSod型粒子衝撃管",
-    "Sod-type particle shock tube with Gaussian-convolution GSPH"
+    "Sod-type particle shock tube with Gaussian-convolution GSPH",
+    "nma-reference-solution-gsph-sod"
   ],
   "last_updated": "2026-12-21",
+  "license": {
+    "name": "Per-resource terms; no blanket license asserted",
+    "spdx_id": "NOASSERTION",
+    "url": "https://hrkoyama.github.io/rights/"
+  },
   "name": "Sod-type particle shock tube with Gaussian-convolution GSPH",
   "persistent_id": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#nma-reference-solution-gsph-sod",
+  "provider": {
+    "organization": "NaN — Numerical Methods Atlas",
+    "url": "https://hrkoyama.github.io/numerical-methods-atlas/"
+  },
   "relationships": [],
   "science": [
     "applied-mathematics",
@@ -356,7 +408,7 @@
 
 # Sod-type particle shock tube with Gaussian-convolution GSPH
 
-Metadata record describing an atlas reference-solution resource. Source-preserving metadata for reference-solution gsph-sod. See the original record for evidence and limitations.
+NaN metadata entry for the reference solution "Sod-type particle shock tube with Gaussian-convolution GSPH". Actual Gaussian linear-specific-volume GSPH overlap with symmetric variable h, independent pair Riemann solves and antisymmetric total-energy exchange; not substitution of star pressure into ordinary SPH. First-order reconstruction only, not the paper cubic/MUSCL implementation or a general accuracy claim. Reference type: semi-analytic. Model identifier: euler. Reference formula: U_t+F(U)_x=0,\quad p=(\gamma-1)\rho e,\quad\gamma=1.4; V_{ij}^2(h)=\frac{h^2}{4}\left(\frac{V_i-V_j}{r_{ij}}\right)^2+\left(\frac{V_i+V_j}{2}\right)^2,\quad V_i=1/\rho_i,\quad h_i=\eta m_i/\rho_{\rm smooth,i}. Published parameters: {"case_id": "gsph-sod", "input_binding": {"json_pointer": "/groups/particle-gsph/cases/0", "sha256": "5f49881f37b07c47f674979a4886e6da0421be06ddb6bb213ab7dfea6bf6e0f5", "url": "https://hrkoyama.github.io/code/validated-examples/2026-11-25/continuum-particle-controls/inputs.json"}}.
 
 ## Identity and scope
 

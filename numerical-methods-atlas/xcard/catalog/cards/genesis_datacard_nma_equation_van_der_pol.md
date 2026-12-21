@@ -2,9 +2,12 @@
 {
   "atlas": {
     "description": {
-      "en": "Compare work and error for fixed mu values over a short interval; this does not validate a full relaxation cycle.",
+      "en": "Metadata record describing an atlas equation resource. Compare work and error for fixed mu values over a short interval; this does not validate a full relaxation cycle.",
       "ja": "固定したμと短い時区間で硬さによる仕事量と誤差を比較します。完全な緩和振動周期の検証ではありません。"
     },
+    "discovery_description_sources": [
+      "/atlas/name"
+    ],
     "legacy_id": "van-der-pol",
     "metadata_author_scope": "Authors/contact describe the atlas metadata, not authorship of third-party publications or software.",
     "missing_metadata": [
@@ -19,6 +22,10 @@
     "name": {
       "en": "Van der Pol oscillator",
       "ja": "van der Pol振動子"
+    },
+    "original_metadata_description": {
+      "en": "Compare work and error for fixed mu values over a short interval; this does not validate a full relaxation cycle.",
+      "ja": "固定したμと短い時区間で硬さによる仕事量と誤差を比較します。完全な緩和振動周期の検証ではありません。"
     },
     "records": [
       {
@@ -75,6 +82,12 @@
         "access_level": "Open"
       }
     },
+    "citation": {
+      "scope": "Metadata entry; underlying sources retain their own authorship and citations.",
+      "title": "Van der Pol oscillator",
+      "url": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#nma-equation-van-der-pol"
+    },
+    "coverage": "Resource metadata for equation van-der-pol. Original Japanese/English records and scientific evidence scope are retained.",
     "discoverability": {
       "authors": [
         {
@@ -137,12 +150,13 @@
         "updated_date": "2026-12-21"
       },
       "dataset_description": {
-        "dataset_summary": "Metadata record for equation van-der-pol. Original scientific scope and rights are retained.",
+        "dataset_summary": "Metadata record describing an atlas equation resource. Compare work and error for fixed mu values over a short interval; this does not validate a full relaxation cycle.",
         "keywords": [
           "equation",
           "van-der-pol",
           "van der Pol振動子",
-          "Van der Pol oscillator"
+          "Van der Pol oscillator",
+          "nma-equation-van-der-pol"
         ]
       },
       "dataset_publisher": {
@@ -172,12 +186,36 @@
         "state": "Published"
       }
     },
+    "encoding": "UTF-8",
+    "formats": [
+      "JSON",
+      "Markdown"
+    ],
+    "product_type": "Data",
+    "schema_fields": [
+      "xCard",
+      "id",
+      "name",
+      "description",
+      "science",
+      "keywords",
+      "developed_by",
+      "persistent_id",
+      "relationships",
+      "io_contract",
+      "extension",
+      "atlas"
+    ],
     "supports_accessibility": "Yes",
     "supports_ai_usability": "No",
     "supports_discoverability": "Yes",
     "supports_governed_use": "No",
     "supports_interoperability": "No",
-    "supports_reusability": "No"
+    "supports_reusability": "No",
+    "use_governance": {
+      "policy_url": "https://hrkoyama.github.io/rights/",
+      "scope": "Consult original per-resource terms before reuse. No blanket permission for AI training or third-party redistribution is inferred."
+    }
   },
   "id": "nma-equation-van-der-pol",
   "io_contract": {
@@ -198,11 +236,21 @@
     "equation",
     "van-der-pol",
     "van der Pol振動子",
-    "Van der Pol oscillator"
+    "Van der Pol oscillator",
+    "nma-equation-van-der-pol"
   ],
   "last_updated": "2026-12-21",
+  "license": {
+    "name": "Per-resource terms; no blanket license asserted",
+    "spdx_id": "NOASSERTION",
+    "url": "https://hrkoyama.github.io/rights/"
+  },
   "name": "Van der Pol oscillator",
   "persistent_id": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#nma-equation-van-der-pol",
+  "provider": {
+    "organization": "NaN — Numerical Methods Atlas",
+    "url": "https://hrkoyama.github.io/numerical-methods-atlas/"
+  },
   "relationships": [
     {
       "target": "NMA-C-000175",

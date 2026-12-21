@@ -2,8 +2,17 @@
 {
   "atlas": {
     "description": {
-      "en": "Source-preserving metadata for reference-solution magnetic-loop-independent. See the original record for evidence and limitations."
+      "en": "NaN metadata entry for the reference solution \"Magnetic loop: pinned independent Athena++ final-field reference\". Periodic[-1,1]x[-.5,.5],rho=p1,Az=.001max(.3-r,0),T1,(Nx,Ny)=(16,8),(32,16),(64,32). Use unchanged official-generator v=(2,1,2), explicitly distinct from old vz0 inputs. Execute the unchanged official generator at pinned commit1395e2f…; qualify Ny64/128 and finest-grid half-CFL sensitivity. Compare final conserved fields only after conservative restriction. Actually executed independent HLLD/PLM/RK2/native-CT finite-grid reference. Reference increment.120074 is47.44% of primary error.253088, not a precision exact-solution bound. Athena intermediate times are not aligned and native-face divergence was not exported; only common-cell divergence uses the same operator. Reference type: numerical-reference. Model identifier: mhd. Reference formula: Az=.001*max(.3-sqrt(x*x+y*y),0); rho=p=1; v=(2,1,2); T=1; Uref_coarse=conservative_block_average(Uref_fine). Published parameters: {\"gamma\": 1.6666666666666667, \"nx_factor\": 2, \"primary_ny\": [8, 16, 32], \"reference_cfl\": [0.3, 0.15], \"reference_commit\": \"1395e2f543f4368d448cb1a2cf92ba1f910e3416\", \"reference_comparison_times\": [1], \"reference_ny\": [64, 128], \"reference_requalification_pde_rerun\": false, \"time\": 1, \"velocity\": [2, 1, 2]}."
     },
+    "discovery_description_sources": [
+      "/atlas/name",
+      "/atlas/records/0/assumptions",
+      "/atlas/records/0/reference_scope",
+      "/atlas/records/0/kind",
+      "/atlas/records/0/model",
+      "/atlas/records/0/formula",
+      "/atlas/records/0/parameters"
+    ],
     "legacy_id": "magnetic-loop-independent",
     "metadata_author_scope": "Authors/contact describe the atlas metadata, not authorship of third-party publications or software.",
     "missing_metadata": [
@@ -18,6 +27,9 @@
     "name": {
       "en": "Magnetic loop: pinned independent Athena++ final-field reference",
       "ja": "磁場ループ：固定Athena++の独立終端参照"
+    },
+    "original_metadata_description": {
+      "en": "Source-preserving metadata for reference-solution magnetic-loop-independent. See the original record for evidence and limitations."
     },
     "records": [
       {
@@ -203,7 +215,7 @@
     },
     "verification_scope": "Metadata conversion only. Saved results are inherited evidence; no new scientific execution or full-text review."
   },
-  "description": "Metadata record describing an atlas reference-solution resource. Source-preserving metadata for reference-solution magnetic-loop-independent. See the original record for evidence and limitations.",
+  "description": "NaN metadata entry for the reference solution \"Magnetic loop: pinned independent Athena++ final-field reference\". Periodic[-1,1]x[-.5,.5],rho=p1,Az=.001max(.3-r,0),T1,(Nx,Ny)=(16,8),(32,16),(64,32). Use unchanged official-generator v=(2,1,2), explicitly distinct from old vz0 inputs. Execute the unchanged official generator at pinned commit1395e2f…; qualify Ny64/128 and finest-grid half-CFL sensitivity. Compare final conserved fields only after conservative restriction. Actually executed independent HLLD/PLM/RK2/native-CT finite-grid reference. Reference increment.120074 is47.44% of primary error.253088, not a precision exact-solution bound. Athena intermediate times are not aligned and native-face divergence was not exported; only common-cell divergence uses the same operator. Reference type: numerical-reference. Model identifier: mhd. Reference formula: Az=.001*max(.3-sqrt(x*x+y*y),0); rho=p=1; v=(2,1,2); T=1; Uref_coarse=conservative_block_average(Uref_fine). Published parameters: {\"gamma\": 1.6666666666666667, \"nx_factor\": 2, \"primary_ny\": [8, 16, 32], \"reference_cfl\": [0.3, 0.15], \"reference_commit\": \"1395e2f543f4368d448cb1a2cf92ba1f910e3416\", \"reference_comparison_times\": [1], \"reference_ny\": [64, 128], \"reference_requalification_pde_rerun\": false, \"time\": 1, \"velocity\": [2, 1, 2]}.",
   "developed_by": [
     "Hiroshi Koyama (NaN metadata)"
   ],
@@ -216,6 +228,12 @@
         "access_level": "Open"
       }
     },
+    "citation": {
+      "scope": "Metadata entry; underlying sources retain their own authorship and citations.",
+      "title": "Magnetic loop: pinned independent Athena++ final-field reference",
+      "url": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#nma-reference-solution-magnetic-loop-independent"
+    },
+    "coverage": "Resource metadata for reference-solution magnetic-loop-independent. Original Japanese/English records and scientific evidence scope are retained.",
     "discoverability": {
       "authors": [
         {
@@ -278,12 +296,13 @@
         "updated_date": "2026-12-21"
       },
       "dataset_description": {
-        "dataset_summary": "Metadata record for reference-solution magnetic-loop-independent. Original scientific scope and rights are retained.",
+        "dataset_summary": "NaN metadata entry for the reference solution \"Magnetic loop: pinned independent Athena++ final-field reference\". Periodic[-1,1]x[-.5,.5],rho=p1,Az=.001max(.3-r,0),T1,(Nx,Ny)=(16,8),(32,16),(64,32). Use unchanged official-generator v=(2,1,2), explicitly distinct from old vz0 inputs. Execute the unchanged official generator at pinned commit1395e2f…; qualify Ny64/128 and finest-grid half-CFL sensitivity. Compare final conserved fields only after conservative restriction. Actually executed independent HLLD/PLM/RK2/native-CT finite-grid reference. Reference increment.120074 is47.44% of primary error.253088, not a precision exact-solution bound. Athena intermediate times are not aligned and native-face divergence was not exported; only common-cell divergence uses the same operator. Reference type: numerical-reference. Model identifier: mhd. Reference formula: Az=.001*max(.3-sqrt(x*x+y*y),0); rho=p=1; v=(2,1,2); T=1; Uref_coarse=conservative_block_average(Uref_fine). Published parameters: {\"gamma\": 1.6666666666666667, \"nx_factor\": 2, \"primary_ny\": [8, 16, 32], \"reference_cfl\": [0.3, 0.15], \"reference_commit\": \"1395e2f543f4368d448cb1a2cf92ba1f910e3416\", \"reference_comparison_times\": [1], \"reference_ny\": [64, 128], \"reference_requalification_pde_rerun\": false, \"time\": 1, \"velocity\": [2, 1, 2]}.",
         "keywords": [
           "reference-solution",
           "magnetic-loop-independent",
           "磁場ループ：固定Athena++の独立終端参照",
-          "Magnetic loop: pinned independent Athena++ final-field reference"
+          "Magnetic loop: pinned independent Athena++ final-field reference",
+          "nma-reference-solution-magnetic-loop-independent"
         ]
       },
       "dataset_publisher": {
@@ -313,12 +332,36 @@
         "state": "Published"
       }
     },
+    "encoding": "UTF-8",
+    "formats": [
+      "JSON",
+      "Markdown"
+    ],
+    "product_type": "Data",
+    "schema_fields": [
+      "xCard",
+      "id",
+      "name",
+      "description",
+      "science",
+      "keywords",
+      "developed_by",
+      "persistent_id",
+      "relationships",
+      "io_contract",
+      "extension",
+      "atlas"
+    ],
     "supports_accessibility": "Yes",
     "supports_ai_usability": "No",
     "supports_discoverability": "Yes",
     "supports_governed_use": "No",
     "supports_interoperability": "No",
-    "supports_reusability": "No"
+    "supports_reusability": "No",
+    "use_governance": {
+      "policy_url": "https://hrkoyama.github.io/rights/",
+      "scope": "Consult original per-resource terms before reuse. No blanket permission for AI training or third-party redistribution is inferred."
+    }
   },
   "id": "nma-reference-solution-magnetic-loop-independent",
   "io_contract": {
@@ -339,11 +382,21 @@
     "reference-solution",
     "magnetic-loop-independent",
     "磁場ループ：固定Athena++の独立終端参照",
-    "Magnetic loop: pinned independent Athena++ final-field reference"
+    "Magnetic loop: pinned independent Athena++ final-field reference",
+    "nma-reference-solution-magnetic-loop-independent"
   ],
   "last_updated": "2026-12-21",
+  "license": {
+    "name": "Per-resource terms; no blanket license asserted",
+    "spdx_id": "NOASSERTION",
+    "url": "https://hrkoyama.github.io/rights/"
+  },
   "name": "Magnetic loop: pinned independent Athena++ final-field reference",
   "persistent_id": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#nma-reference-solution-magnetic-loop-independent",
+  "provider": {
+    "organization": "NaN — Numerical Methods Atlas",
+    "url": "https://hrkoyama.github.io/numerical-methods-atlas/"
+  },
   "relationships": [],
   "science": [
     "applied-mathematics",
@@ -360,7 +413,7 @@
 
 # Magnetic loop: pinned independent Athena++ final-field reference
 
-Metadata record describing an atlas reference-solution resource. Source-preserving metadata for reference-solution magnetic-loop-independent. See the original record for evidence and limitations.
+NaN metadata entry for the reference solution "Magnetic loop: pinned independent Athena++ final-field reference". Periodic[-1,1]x[-.5,.5],rho=p1,Az=.001max(.3-r,0),T1,(Nx,Ny)=(16,8),(32,16),(64,32). Use unchanged official-generator v=(2,1,2), explicitly distinct from old vz0 inputs. Execute the unchanged official generator at pinned commit1395e2f…; qualify Ny64/128 and finest-grid half-CFL sensitivity. Compare final conserved fields only after conservative restriction. Actually executed independent HLLD/PLM/RK2/native-CT finite-grid reference. Reference increment.120074 is47.44% of primary error.253088, not a precision exact-solution bound. Athena intermediate times are not aligned and native-face divergence was not exported; only common-cell divergence uses the same operator. Reference type: numerical-reference. Model identifier: mhd. Reference formula: Az=.001*max(.3-sqrt(x*x+y*y),0); rho=p=1; v=(2,1,2); T=1; Uref_coarse=conservative_block_average(Uref_fine). Published parameters: {"gamma": 1.6666666666666667, "nx_factor": 2, "primary_ny": [8, 16, 32], "reference_cfl": [0.3, 0.15], "reference_commit": "1395e2f543f4368d448cb1a2cf92ba1f910e3416", "reference_comparison_times": [1], "reference_ny": [64, 128], "reference_requalification_pde_rerun": false, "time": 1, "velocity": [2, 1, 2]}.
 
 ## Identity and scope
 

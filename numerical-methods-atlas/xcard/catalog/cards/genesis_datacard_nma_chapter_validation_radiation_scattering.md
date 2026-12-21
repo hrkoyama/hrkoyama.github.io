@@ -2,8 +2,20 @@
 {
   "atlas": {
     "description": {
-      "en": "Source-preserving metadata for chapter validation-radiation-scattering. See the original record for evidence and limitations."
+      "en": "NaN metadata entry for the chapter \"Isotropically scattering slabs and continuum-angle references\". Linked methods: Radiation transport and moment methods; Upwind finite differences; Radiation transport and moment methods; Upwind finite differences. Scope of linked resources: Conservative upwind FV with the full discrete angular source coupling solved by sweep-response elimination. Positive hemisphere Gauss weights normalize incoming fluxpi;absorption is independently accumulated from the volume source. Linked equations: Static grey radiative transfer,scattering and linear exchange; This execution’s formulation and conditions; Static grey radiative transfer,scattering and linear exchange. Scope of linked resources: Use a normalized angular mean. Material exchange is evolved in the1997 transport example and periodic Fourier controls. The1997 optical coordinates give a unit exchange coefficient; physical-coordinate controls multiply both exchange terms by kappa. Four fixed inputs L=.5/3,albedo=.5/.9;unit left incoming radiance,right vacuum incoming.64/128/256cells at32signed angles and a separate64angle probe. Linked references: Isotropic scattering in a finite slab — references and comparison conditions; Isotropically scattering slab: continuous-angle Fredholm flux reference; Isotropically scattering slab: continuous-angle Fredholm flux reference; Isotropic scattering in a finite slab — references and checks; Isotropically scattering slab: continuous-angle Fredholm flux reference. Scope of linked resources: Independent reference78checks passed before main.18primary/control solves test budget,positivity,residuals,separate space/angle changes,pure absorption and conservative scattering. Scope of linked resources: Solve genuinely coupled signed-angle steady transport and compare R/T/A with an independent continuum-angle Fredholm reference. Linked figures: Isotropic scattering in a finite slab; Isotropic scattering in a finite slab. Scope of linked resources: Representative test-problem figure; the problem page records conditions and provenance."
     },
+    "discovery_description_sources": [
+      "/atlas/name",
+      "/atlas/records/0/resource_navigation/groups/methods",
+      "/atlas/records/0/resource_navigation/groups/methods",
+      "/atlas/records/0/resource_navigation/groups/equations",
+      "/atlas/records/0/resource_navigation/groups/equations",
+      "/atlas/records/0/resource_navigation/groups/references",
+      "/atlas/records/0/resource_navigation/groups/references",
+      "/atlas/records/0/resource_navigation/groups/code",
+      "/atlas/records/0/resource_navigation/groups/figures",
+      "/atlas/records/0/resource_navigation/groups/figures"
+    ],
     "legacy_id": "validation-radiation-scattering",
     "metadata_author_scope": "Authors/contact describe the atlas metadata, not authorship of third-party publications or software.",
     "missing_metadata": [
@@ -18,6 +30,9 @@
     "name": {
       "en": "Isotropically scattering slabs and continuum-angle references",
       "ja": "等方散乱平板と連続角度参照"
+    },
+    "original_metadata_description": {
+      "en": "Source-preserving metadata for chapter validation-radiation-scattering. See the original record for evidence and limitations."
     },
     "records": [
       {
@@ -390,7 +405,7 @@
     },
     "verification_scope": "Metadata conversion only. Saved results are inherited evidence; no new scientific execution or full-text review."
   },
-  "description": "Metadata record describing an atlas chapter resource. Source-preserving metadata for chapter validation-radiation-scattering. See the original record for evidence and limitations.",
+  "description": "NaN metadata entry for the chapter \"Isotropically scattering slabs and continuum-angle references\". Linked methods: Radiation transport and moment methods; Upwind finite differences; Radiation transport and moment methods; Upwind finite differences. Scope of linked resources: Conservative upwind FV with the full discrete angular source coupling solved by sweep-response elimination. Positive hemisphere Gauss weights normalize incoming fluxpi;absorption is independently accumulated from the volume source. Linked equations: Static grey radiative transfer,scattering and linear exchange; This execution’s formulation and conditions; Static grey radiative transfer,scattering and linear exchange. Scope of linked resources: Use a normalized angular mean. Material exchange is evolved in the1997 transport example and periodic Fourier controls. The1997 optical coordinates give a unit exchange coefficient; physical-coordinate controls multiply both exchange terms by kappa. Four fixed inputs L=.5/3,albedo=.5/.9;unit left incoming radiance,right vacuum incoming.64/128/256cells at32signed angles and a separate64angle probe. Linked references: Isotropic scattering in a finite slab — references and comparison conditions; Isotropically scattering slab: continuous-angle Fredholm flux reference; Isotropically scattering slab: continuous-angle Fredholm flux reference; Isotropic scattering in a finite slab — references and checks; Isotropically scattering slab: continuous-angle Fredholm flux reference. Scope of linked resources: Independent reference78checks passed before main.18primary/control solves test budget,positivity,residuals,separate space/angle changes,pure absorption and conservative scattering. Scope of linked resources: Solve genuinely coupled signed-angle steady transport and compare R/T/A with an independent continuum-angle Fredholm reference. Linked figures: Isotropic scattering in a finite slab; Isotropic scattering in a finite slab. Scope of linked resources: Representative test-problem figure; the problem page records conditions and provenance.",
   "developed_by": [
     "Hiroshi Koyama (NaN metadata)"
   ],
@@ -403,6 +418,12 @@
         "access_level": "Open"
       }
     },
+    "citation": {
+      "scope": "Metadata entry; underlying sources retain their own authorship and citations.",
+      "title": "Isotropically scattering slabs and continuum-angle references",
+      "url": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#nma-chapter-validation-radiation-scattering"
+    },
+    "coverage": "Resource metadata for chapter validation-radiation-scattering. Original Japanese/English records and scientific evidence scope are retained.",
     "discoverability": {
       "authors": [
         {
@@ -465,12 +486,13 @@
         "updated_date": "2026-12-21"
       },
       "dataset_description": {
-        "dataset_summary": "Metadata record for chapter validation-radiation-scattering. Original scientific scope and rights are retained.",
+        "dataset_summary": "NaN metadata entry for the chapter \"Isotropically scattering slabs and continuum-angle references\". Linked methods: Radiation transport and moment methods; Upwind finite differences; Radiation transport and moment methods; Upwind finite differences. Scope of linked resources: Conservative upwind FV with the full discrete angular source coupling solved by sweep-response elimination. Positive hemisphere Gauss weights normalize incoming fluxpi;absorption is independently accumulated from the volume source. Linked equations: Static grey radiative transfer,scattering and linear exchange; This execution’s formulation and conditions; Static grey radiative transfer,scattering and linear exchange. Scope of linked resources: Use a normalized angular mean. Material exchange is evolved in the1997 transport example and periodic Fourier controls. The1997 optical coordinates give a unit exchange coefficient; physical-coordinate controls multiply both exchange terms by kappa. Four fixed inputs L=.5/3,albedo=.5/.9;unit left incoming radiance,right vacuum incoming.64/128/256cells at32signed angles and a separate64angle probe. Linked references: Isotropic scattering in a finite slab — references and comparison conditions; Isotropically scattering slab: continuous-angle Fredholm flux reference; Isotropically scattering slab: continuous-angle Fredholm flux reference; Isotropic scattering in a finite slab — references and checks; Isotropically scattering slab: continuous-angle Fredholm flux reference. Scope of linked resources: Independent reference78checks passed before main.18primary/control solves test budget,positivity,residuals,separate space/angle changes,pure absorption and conservative scattering. Scope of linked resources: Solve genuinely coupled signed-angle steady transport and compare R/T/A with an independent continuum-angle Fredholm reference. Linked figures: Isotropic scattering in a finite slab; Isotropic scattering in a finite slab. Scope of linked resources: Representative test-problem figure; the problem page records conditions and provenance.",
         "keywords": [
           "chapter",
           "validation-radiation-scattering",
           "等方散乱平板と連続角度参照",
-          "Isotropically scattering slabs and continuum-angle references"
+          "Isotropically scattering slabs and continuum-angle references",
+          "nma-chapter-validation-radiation-scattering"
         ]
       },
       "dataset_publisher": {
@@ -500,12 +522,36 @@
         "state": "Published"
       }
     },
+    "encoding": "UTF-8",
+    "formats": [
+      "JSON",
+      "Markdown"
+    ],
+    "product_type": "Data",
+    "schema_fields": [
+      "xCard",
+      "id",
+      "name",
+      "description",
+      "science",
+      "keywords",
+      "developed_by",
+      "persistent_id",
+      "relationships",
+      "io_contract",
+      "extension",
+      "atlas"
+    ],
     "supports_accessibility": "Yes",
     "supports_ai_usability": "No",
     "supports_discoverability": "Yes",
     "supports_governed_use": "No",
     "supports_interoperability": "No",
-    "supports_reusability": "No"
+    "supports_reusability": "No",
+    "use_governance": {
+      "policy_url": "https://hrkoyama.github.io/rights/",
+      "scope": "Consult original per-resource terms before reuse. No blanket permission for AI training or third-party redistribution is inferred."
+    }
   },
   "id": "nma-chapter-validation-radiation-scattering",
   "io_contract": {
@@ -526,11 +572,21 @@
     "chapter",
     "validation-radiation-scattering",
     "等方散乱平板と連続角度参照",
-    "Isotropically scattering slabs and continuum-angle references"
+    "Isotropically scattering slabs and continuum-angle references",
+    "nma-chapter-validation-radiation-scattering"
   ],
   "last_updated": "2026-12-21",
+  "license": {
+    "name": "Per-resource terms; no blanket license asserted",
+    "spdx_id": "NOASSERTION",
+    "url": "https://hrkoyama.github.io/rights/"
+  },
   "name": "Isotropically scattering slabs and continuum-angle references",
   "persistent_id": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#nma-chapter-validation-radiation-scattering",
+  "provider": {
+    "organization": "NaN — Numerical Methods Atlas",
+    "url": "https://hrkoyama.github.io/numerical-methods-atlas/"
+  },
   "relationships": [],
   "science": [
     "applied-mathematics",
@@ -547,7 +603,7 @@
 
 # Isotropically scattering slabs and continuum-angle references
 
-Metadata record describing an atlas chapter resource. Source-preserving metadata for chapter validation-radiation-scattering. See the original record for evidence and limitations.
+NaN metadata entry for the chapter "Isotropically scattering slabs and continuum-angle references". Linked methods: Radiation transport and moment methods; Upwind finite differences; Radiation transport and moment methods; Upwind finite differences. Scope of linked resources: Conservative upwind FV with the full discrete angular source coupling solved by sweep-response elimination. Positive hemisphere Gauss weights normalize incoming fluxpi;absorption is independently accumulated from the volume source. Linked equations: Static grey radiative transfer,scattering and linear exchange; This execution’s formulation and conditions; Static grey radiative transfer,scattering and linear exchange. Scope of linked resources: Use a normalized angular mean. Material exchange is evolved in the1997 transport example and periodic Fourier controls. The1997 optical coordinates give a unit exchange coefficient; physical-coordinate controls multiply both exchange terms by kappa. Four fixed inputs L=.5/3,albedo=.5/.9;unit left incoming radiance,right vacuum incoming.64/128/256cells at32signed angles and a separate64angle probe. Linked references: Isotropic scattering in a finite slab — references and comparison conditions; Isotropically scattering slab: continuous-angle Fredholm flux reference; Isotropically scattering slab: continuous-angle Fredholm flux reference; Isotropic scattering in a finite slab — references and checks; Isotropically scattering slab: continuous-angle Fredholm flux reference. Scope of linked resources: Independent reference78checks passed before main.18primary/control solves test budget,positivity,residuals,separate space/angle changes,pure absorption and conservative scattering. Scope of linked resources: Solve genuinely coupled signed-angle steady transport and compare R/T/A with an independent continuum-angle Fredholm reference. Linked figures: Isotropic scattering in a finite slab; Isotropic scattering in a finite slab. Scope of linked resources: Representative test-problem figure; the problem page records conditions and provenance.
 
 ## Identity and scope
 

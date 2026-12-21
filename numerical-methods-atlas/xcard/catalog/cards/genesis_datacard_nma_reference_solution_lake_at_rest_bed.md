@@ -2,8 +2,17 @@
 {
   "atlas": {
     "description": {
-      "en": "Source-preserving metadata for reference-solution lake-at-rest-bed. See the original record for evidence and limitations."
+      "en": "NaN metadata entry for the reference solution \"Lake at rest: wet and emerged equilibrium over represented bed\". Use g9.81,[0,25]m and200cells. Represent z=.2−.05(x−10)² on8<x<12 by split Gauss8 cell means, initializing h_i=max(eta0−z_i,0),q_i0 with eta0=.5/.1m. Hydrostatic reconstruction preserves equilibrium over this represented piecewise-constant bed; this differs from directly averaging depth over the continuous bed. Discrete hydrostatic equilibrium for the represented bed; wet and emerged cases are distinct. No universal fully discrete entropy inequality is claimed. Reference type: analytic. Model identifier: shallow-water-bed. Reference formula: q_i=0; h_i=max(eta0-z_i,0); z_i=cellmean(z); eta0=.5 or .1. Published parameters: {\"bed\": \"split Gauss8 cell mean\", \"cells\": 200, \"g\": 9.81, \"surface_levels\": [0.5, 0.1]}."
     },
+    "discovery_description_sources": [
+      "/atlas/name",
+      "/atlas/records/0/assumptions",
+      "/atlas/records/0/reference_scope",
+      "/atlas/records/0/kind",
+      "/atlas/records/0/model",
+      "/atlas/records/0/formula",
+      "/atlas/records/0/parameters"
+    ],
     "legacy_id": "lake-at-rest-bed",
     "metadata_author_scope": "Authors/contact describe the atlas metadata, not authorship of third-party publications or software.",
     "missing_metadata": [
@@ -18,6 +27,9 @@
     "name": {
       "en": "Lake at rest: wet and emerged equilibrium over represented bed",
       "ja": "静止湖：表現した床の上の湿潤・露出平衡"
+    },
+    "original_metadata_description": {
+      "en": "Source-preserving metadata for reference-solution lake-at-rest-bed. See the original record for evidence and limitations."
     },
     "records": [
       {
@@ -182,7 +194,7 @@
     },
     "verification_scope": "Metadata conversion only. Saved results are inherited evidence; no new scientific execution or full-text review."
   },
-  "description": "Metadata record describing an atlas reference-solution resource. Source-preserving metadata for reference-solution lake-at-rest-bed. See the original record for evidence and limitations.",
+  "description": "NaN metadata entry for the reference solution \"Lake at rest: wet and emerged equilibrium over represented bed\". Use g9.81,[0,25]m and200cells. Represent z=.2−.05(x−10)² on8<x<12 by split Gauss8 cell means, initializing h_i=max(eta0−z_i,0),q_i0 with eta0=.5/.1m. Hydrostatic reconstruction preserves equilibrium over this represented piecewise-constant bed; this differs from directly averaging depth over the continuous bed. Discrete hydrostatic equilibrium for the represented bed; wet and emerged cases are distinct. No universal fully discrete entropy inequality is claimed. Reference type: analytic. Model identifier: shallow-water-bed. Reference formula: q_i=0; h_i=max(eta0-z_i,0); z_i=cellmean(z); eta0=.5 or .1. Published parameters: {\"bed\": \"split Gauss8 cell mean\", \"cells\": 200, \"g\": 9.81, \"surface_levels\": [0.5, 0.1]}.",
   "developed_by": [
     "Hiroshi Koyama (NaN metadata)"
   ],
@@ -195,6 +207,12 @@
         "access_level": "Open"
       }
     },
+    "citation": {
+      "scope": "Metadata entry; underlying sources retain their own authorship and citations.",
+      "title": "Lake at rest: wet and emerged equilibrium over represented bed",
+      "url": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#nma-reference-solution-lake-at-rest-bed"
+    },
+    "coverage": "Resource metadata for reference-solution lake-at-rest-bed. Original Japanese/English records and scientific evidence scope are retained.",
     "discoverability": {
       "authors": [
         {
@@ -257,12 +275,13 @@
         "updated_date": "2026-12-21"
       },
       "dataset_description": {
-        "dataset_summary": "Metadata record for reference-solution lake-at-rest-bed. Original scientific scope and rights are retained.",
+        "dataset_summary": "NaN metadata entry for the reference solution \"Lake at rest: wet and emerged equilibrium over represented bed\". Use g9.81,[0,25]m and200cells. Represent z=.2−.05(x−10)² on8<x<12 by split Gauss8 cell means, initializing h_i=max(eta0−z_i,0),q_i0 with eta0=.5/.1m. Hydrostatic reconstruction preserves equilibrium over this represented piecewise-constant bed; this differs from directly averaging depth over the continuous bed. Discrete hydrostatic equilibrium for the represented bed; wet and emerged cases are distinct. No universal fully discrete entropy inequality is claimed. Reference type: analytic. Model identifier: shallow-water-bed. Reference formula: q_i=0; h_i=max(eta0-z_i,0); z_i=cellmean(z); eta0=.5 or .1. Published parameters: {\"bed\": \"split Gauss8 cell mean\", \"cells\": 200, \"g\": 9.81, \"surface_levels\": [0.5, 0.1]}.",
         "keywords": [
           "reference-solution",
           "lake-at-rest-bed",
           "静止湖：表現した床の上の湿潤・露出平衡",
-          "Lake at rest: wet and emerged equilibrium over represented bed"
+          "Lake at rest: wet and emerged equilibrium over represented bed",
+          "nma-reference-solution-lake-at-rest-bed"
         ]
       },
       "dataset_publisher": {
@@ -292,12 +311,36 @@
         "state": "Published"
       }
     },
+    "encoding": "UTF-8",
+    "formats": [
+      "JSON",
+      "Markdown"
+    ],
+    "product_type": "Data",
+    "schema_fields": [
+      "xCard",
+      "id",
+      "name",
+      "description",
+      "science",
+      "keywords",
+      "developed_by",
+      "persistent_id",
+      "relationships",
+      "io_contract",
+      "extension",
+      "atlas"
+    ],
     "supports_accessibility": "Yes",
     "supports_ai_usability": "No",
     "supports_discoverability": "Yes",
     "supports_governed_use": "No",
     "supports_interoperability": "No",
-    "supports_reusability": "No"
+    "supports_reusability": "No",
+    "use_governance": {
+      "policy_url": "https://hrkoyama.github.io/rights/",
+      "scope": "Consult original per-resource terms before reuse. No blanket permission for AI training or third-party redistribution is inferred."
+    }
   },
   "id": "nma-reference-solution-lake-at-rest-bed",
   "io_contract": {
@@ -318,11 +361,21 @@
     "reference-solution",
     "lake-at-rest-bed",
     "静止湖：表現した床の上の湿潤・露出平衡",
-    "Lake at rest: wet and emerged equilibrium over represented bed"
+    "Lake at rest: wet and emerged equilibrium over represented bed",
+    "nma-reference-solution-lake-at-rest-bed"
   ],
   "last_updated": "2026-12-21",
+  "license": {
+    "name": "Per-resource terms; no blanket license asserted",
+    "spdx_id": "NOASSERTION",
+    "url": "https://hrkoyama.github.io/rights/"
+  },
   "name": "Lake at rest: wet and emerged equilibrium over represented bed",
   "persistent_id": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#nma-reference-solution-lake-at-rest-bed",
+  "provider": {
+    "organization": "NaN — Numerical Methods Atlas",
+    "url": "https://hrkoyama.github.io/numerical-methods-atlas/"
+  },
   "relationships": [],
   "science": [
     "applied-mathematics",
@@ -339,7 +392,7 @@
 
 # Lake at rest: wet and emerged equilibrium over represented bed
 
-Metadata record describing an atlas reference-solution resource. Source-preserving metadata for reference-solution lake-at-rest-bed. See the original record for evidence and limitations.
+NaN metadata entry for the reference solution "Lake at rest: wet and emerged equilibrium over represented bed". Use g9.81,[0,25]m and200cells. Represent z=.2−.05(x−10)² on8<x<12 by split Gauss8 cell means, initializing h_i=max(eta0−z_i,0),q_i0 with eta0=.5/.1m. Hydrostatic reconstruction preserves equilibrium over this represented piecewise-constant bed; this differs from directly averaging depth over the continuous bed. Discrete hydrostatic equilibrium for the represented bed; wet and emerged cases are distinct. No universal fully discrete entropy inequality is claimed. Reference type: analytic. Model identifier: shallow-water-bed. Reference formula: q_i=0; h_i=max(eta0-z_i,0); z_i=cellmean(z); eta0=.5 or .1. Published parameters: {"bed": "split Gauss8 cell mean", "cells": 200, "g": 9.81, "surface_levels": [0.5, 0.1]}.
 
 ## Identity and scope
 

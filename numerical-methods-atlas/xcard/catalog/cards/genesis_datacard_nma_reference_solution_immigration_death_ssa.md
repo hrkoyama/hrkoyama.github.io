@@ -2,8 +2,17 @@
 {
   "atlas": {
     "description": {
-      "en": "Source-preserving metadata for reference-solution immigration-death-ssa. See the original record for evidence and limitations."
+      "en": "NaN metadata entry for the reference solution \"Immigration–death SSA: exact transient laws\". Use immigration6, per-particle death1 and observations0/0.5/2/4. Compare initial0,5 and nominal stationary Poisson(6), two seeds each and2,048paths per record. Integer particle counts and a fixed time unit; death rate 1 per particle and immigration rate 6. Nonnegative integer counts; death propensity vanishes at N=0. Qualify exact Binomial-plus-Poisson transients with directed80/120digit intervals and tail bounds. Combine20DKW and20exact-sum mean goals under nominal union bound0.01; retain five-SE variance goals separately. Finite deterministic-start transients are not stationary. Interval qualification concerns the idealIID reference law, without a whole-software PRNG/logarithm coverage guarantee or a claim that one path represents the ensemble. The nominal union bound 0.01 covers only 20 DKW plus 20 exact-sum mean goals. Twenty variance five-SE goals are separate; no PRNG/software-wide coverage theorem is claimed. Reference type: analytic. Model identifier: immigration-death-model. Reference formula: \\varnothing\\xrightarrow{6}N,\\qquad N\\xrightarrow{N} \\varnothing;\\quad N(t)\\mid N(0)=n_0\\;\\overset d=\\mathrm{Bin}(n_0,e^{-t})+\\mathrm{Pois}(6(1-e^{-t})). Published parameters: {\"case_id\": \"immigration-death-ssa\", \"case_input_keys\": [\"SSA\"], \"inputs_sha256\": \"f15bd046bb65798a49c2e1f5ef75e7aedfb23a7aec0c09f2d11cec5a3a6b58a8\", \"public_inputs\": {\"edition\": \"2026-11-25\", \"json_pointer\": \"/SSA\", \"member\": \"inputs.json\", \"registry_group\": \"biology-ode-controls\", \"sha256\": \"f15bd046bb65798a49c2e1f5ef75e7aedfb23a7aec0c09f2d11cec5a3a6b58a8\", \"url\": \"https://hrkoyama.github.io/code/validated-examples/2026-11-25/biology-ode-controls/inputs.json\"}}."
     },
+    "discovery_description_sources": [
+      "/atlas/name",
+      "/atlas/records/0/assumptions",
+      "/atlas/records/0/reference_scope",
+      "/atlas/records/0/kind",
+      "/atlas/records/0/model",
+      "/atlas/records/0/formula",
+      "/atlas/records/0/parameters"
+    ],
     "legacy_id": "immigration-death-ssa",
     "metadata_author_scope": "Authors/contact describe the atlas metadata, not authorship of third-party publications or software.",
     "missing_metadata": [
@@ -18,6 +27,9 @@
     "name": {
       "en": "Immigration–death SSA: exact transient laws",
       "ja": "移入–死亡SSA：有限時刻の厳密分布"
+    },
+    "original_metadata_description": {
+      "en": "Source-preserving metadata for reference-solution immigration-death-ssa. See the original record for evidence and limitations."
     },
     "records": [
       {
@@ -198,7 +210,7 @@
     },
     "verification_scope": "Metadata conversion only. Saved results are inherited evidence; no new scientific execution or full-text review."
   },
-  "description": "Metadata record describing an atlas reference-solution resource. Source-preserving metadata for reference-solution immigration-death-ssa. See the original record for evidence and limitations.",
+  "description": "NaN metadata entry for the reference solution \"Immigration–death SSA: exact transient laws\". Use immigration6, per-particle death1 and observations0/0.5/2/4. Compare initial0,5 and nominal stationary Poisson(6), two seeds each and2,048paths per record. Integer particle counts and a fixed time unit; death rate 1 per particle and immigration rate 6. Nonnegative integer counts; death propensity vanishes at N=0. Qualify exact Binomial-plus-Poisson transients with directed80/120digit intervals and tail bounds. Combine20DKW and20exact-sum mean goals under nominal union bound0.01; retain five-SE variance goals separately. Finite deterministic-start transients are not stationary. Interval qualification concerns the idealIID reference law, without a whole-software PRNG/logarithm coverage guarantee or a claim that one path represents the ensemble. The nominal union bound 0.01 covers only 20 DKW plus 20 exact-sum mean goals. Twenty variance five-SE goals are separate; no PRNG/software-wide coverage theorem is claimed. Reference type: analytic. Model identifier: immigration-death-model. Reference formula: \\varnothing\\xrightarrow{6}N,\\qquad N\\xrightarrow{N} \\varnothing;\\quad N(t)\\mid N(0)=n_0\\;\\overset d=\\mathrm{Bin}(n_0,e^{-t})+\\mathrm{Pois}(6(1-e^{-t})). Published parameters: {\"case_id\": \"immigration-death-ssa\", \"case_input_keys\": [\"SSA\"], \"inputs_sha256\": \"f15bd046bb65798a49c2e1f5ef75e7aedfb23a7aec0c09f2d11cec5a3a6b58a8\", \"public_inputs\": {\"edition\": \"2026-11-25\", \"json_pointer\": \"/SSA\", \"member\": \"inputs.json\", \"registry_group\": \"biology-ode-controls\", \"sha256\": \"f15bd046bb65798a49c2e1f5ef75e7aedfb23a7aec0c09f2d11cec5a3a6b58a8\", \"url\": \"https://hrkoyama.github.io/code/validated-examples/2026-11-25/biology-ode-controls/inputs.json\"}}.",
   "developed_by": [
     "Hiroshi Koyama (NaN metadata)"
   ],
@@ -211,6 +223,12 @@
         "access_level": "Open"
       }
     },
+    "citation": {
+      "scope": "Metadata entry; underlying sources retain their own authorship and citations.",
+      "title": "Immigration–death SSA: exact transient laws",
+      "url": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#nma-reference-solution-immigration-death-ssa"
+    },
+    "coverage": "Resource metadata for reference-solution immigration-death-ssa. Original Japanese/English records and scientific evidence scope are retained.",
     "discoverability": {
       "authors": [
         {
@@ -273,12 +291,13 @@
         "updated_date": "2026-12-21"
       },
       "dataset_description": {
-        "dataset_summary": "Metadata record for reference-solution immigration-death-ssa. Original scientific scope and rights are retained.",
+        "dataset_summary": "NaN metadata entry for the reference solution \"Immigration–death SSA: exact transient laws\". Use immigration6, per-particle death1 and observations0/0.5/2/4. Compare initial0,5 and nominal stationary Poisson(6), two seeds each and2,048paths per record. Integer particle counts and a fixed time unit; death rate 1 per particle and immigration rate 6. Nonnegative integer counts; death propensity vanishes at N=0. Qualify exact Binomial-plus-Poisson transients with directed80/120digit intervals and tail bounds. Combine20DKW and20exact-sum mean goals under nominal union bound0.01; retain five-SE variance goals separately. Finite deterministic-start transients are not stationary. Interval qualification concerns the idealIID reference law, without a whole-software PRNG/logarithm coverage guarantee or a claim that one path represents the ensemble. The nominal union bound 0.01 covers only 20 DKW plus 20 exact-sum mean goals. Twenty variance five-SE goals are separate; no PRNG/software-wide coverage theorem is claimed. Reference type: analytic. Model identifier: immigration-death-model. Reference formula: \\varnothing\\xrightarrow{6}N,\\qquad N\\xrightarrow{N} \\varnothing;\\quad N(t)\\mid N(0)=n_0\\;\\overset d=\\mathrm{Bin}(n_0,e^{-t})+\\mathrm{Pois}(6(1-e^{-t})). Published parameters: {\"case_id\": \"immigration-death-ssa\", \"case_input_keys\": [\"SSA\"], \"inputs_sha256\": \"f15bd046bb65798a49c2e1f5ef75e7aedfb23a7aec0c09f2d11cec5a3a6b58a8\", \"public_inputs\": {\"edition\": \"2026-11-25\", \"json_pointer\": \"/SSA\", \"member\": \"inputs.json\", \"registry_group\": \"biology-ode-controls\", \"sha256\": \"f15bd046bb65798a49c2e1f5ef75e7aedfb23a7aec0c09f2d11cec5a3a6b58a8\", \"url\": \"https://hrkoyama.github.io/code/validated-examples/2026-11-25/biology-ode-controls/inputs.json\"}}.",
         "keywords": [
           "reference-solution",
           "immigration-death-ssa",
           "移入–死亡SSA：有限時刻の厳密分布",
-          "Immigration–death SSA: exact transient laws"
+          "Immigration–death SSA: exact transient laws",
+          "nma-reference-solution-immigration-death-ssa"
         ]
       },
       "dataset_publisher": {
@@ -308,12 +327,36 @@
         "state": "Published"
       }
     },
+    "encoding": "UTF-8",
+    "formats": [
+      "JSON",
+      "Markdown"
+    ],
+    "product_type": "Data",
+    "schema_fields": [
+      "xCard",
+      "id",
+      "name",
+      "description",
+      "science",
+      "keywords",
+      "developed_by",
+      "persistent_id",
+      "relationships",
+      "io_contract",
+      "extension",
+      "atlas"
+    ],
     "supports_accessibility": "Yes",
     "supports_ai_usability": "No",
     "supports_discoverability": "Yes",
     "supports_governed_use": "No",
     "supports_interoperability": "No",
-    "supports_reusability": "No"
+    "supports_reusability": "No",
+    "use_governance": {
+      "policy_url": "https://hrkoyama.github.io/rights/",
+      "scope": "Consult original per-resource terms before reuse. No blanket permission for AI training or third-party redistribution is inferred."
+    }
   },
   "id": "nma-reference-solution-immigration-death-ssa",
   "io_contract": {
@@ -334,11 +377,21 @@
     "reference-solution",
     "immigration-death-ssa",
     "移入–死亡SSA：有限時刻の厳密分布",
-    "Immigration–death SSA: exact transient laws"
+    "Immigration–death SSA: exact transient laws",
+    "nma-reference-solution-immigration-death-ssa"
   ],
   "last_updated": "2026-12-21",
+  "license": {
+    "name": "Per-resource terms; no blanket license asserted",
+    "spdx_id": "NOASSERTION",
+    "url": "https://hrkoyama.github.io/rights/"
+  },
   "name": "Immigration–death SSA: exact transient laws",
   "persistent_id": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#nma-reference-solution-immigration-death-ssa",
+  "provider": {
+    "organization": "NaN — Numerical Methods Atlas",
+    "url": "https://hrkoyama.github.io/numerical-methods-atlas/"
+  },
   "relationships": [],
   "science": [
     "applied-mathematics",
@@ -355,7 +408,7 @@
 
 # Immigration–death SSA: exact transient laws
 
-Metadata record describing an atlas reference-solution resource. Source-preserving metadata for reference-solution immigration-death-ssa. See the original record for evidence and limitations.
+NaN metadata entry for the reference solution "Immigration–death SSA: exact transient laws". Use immigration6, per-particle death1 and observations0/0.5/2/4. Compare initial0,5 and nominal stationary Poisson(6), two seeds each and2,048paths per record. Integer particle counts and a fixed time unit; death rate 1 per particle and immigration rate 6. Nonnegative integer counts; death propensity vanishes at N=0. Qualify exact Binomial-plus-Poisson transients with directed80/120digit intervals and tail bounds. Combine20DKW and20exact-sum mean goals under nominal union bound0.01; retain five-SE variance goals separately. Finite deterministic-start transients are not stationary. Interval qualification concerns the idealIID reference law, without a whole-software PRNG/logarithm coverage guarantee or a claim that one path represents the ensemble. The nominal union bound 0.01 covers only 20 DKW plus 20 exact-sum mean goals. Twenty variance five-SE goals are separate; no PRNG/software-wide coverage theorem is claimed. Reference type: analytic. Model identifier: immigration-death-model. Reference formula: \varnothing\xrightarrow{6}N,\qquad N\xrightarrow{N} \varnothing;\quad N(t)\mid N(0)=n_0\;\overset d=\mathrm{Bin}(n_0,e^{-t})+\mathrm{Pois}(6(1-e^{-t})). Published parameters: {"case_id": "immigration-death-ssa", "case_input_keys": ["SSA"], "inputs_sha256": "f15bd046bb65798a49c2e1f5ef75e7aedfb23a7aec0c09f2d11cec5a3a6b58a8", "public_inputs": {"edition": "2026-11-25", "json_pointer": "/SSA", "member": "inputs.json", "registry_group": "biology-ode-controls", "sha256": "f15bd046bb65798a49c2e1f5ef75e7aedfb23a7aec0c09f2d11cec5a3a6b58a8", "url": "https://hrkoyama.github.io/code/validated-examples/2026-11-25/biology-ode-controls/inputs.json"}}.
 
 ## Identity and scope
 

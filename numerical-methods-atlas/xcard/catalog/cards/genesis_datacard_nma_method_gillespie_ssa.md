@@ -2,9 +2,13 @@
 {
   "atlas": {
     "description": {
-      "en": "Draw an exponential waiting time and a reaction channel from state-dependent propensities to generate a continuous-time reaction path. The fixed example is immigration–death.",
+      "en": "Metadata record describing an atlas method resource. Draw an exponential waiting time and a reaction channel from state-dependent propensities to generate a continuous-time reaction path. The fixed example is immigration–death. Finite deterministic-start transients are not stationary. Interval qualification concerns the idealIID reference law, without a whole-software PRNG/logarithm coverage guarantee or a claim that one path represents the ensemble.",
       "ja": "状態ごとの反応propensityから指数待ち時間と反応種を抽選し、連続時間の反応軌道を生成します。固定例は移入–死亡反応です。"
     },
+    "discovery_description_sources": [
+      "/atlas/name",
+      "/atlas/records/0/limitations"
+    ],
     "legacy_id": "gillespie-ssa",
     "metadata_author_scope": "Authors/contact describe the atlas metadata, not authorship of third-party publications or software.",
     "missing_metadata": [
@@ -19,6 +23,10 @@
     "name": {
       "en": "Gillespie direct stochastic simulation (SSA)",
       "ja": "Gillespie直接確率シミュレーション（SSA）"
+    },
+    "original_metadata_description": {
+      "en": "Draw an exponential waiting time and a reaction channel from state-dependent propensities to generate a continuous-time reaction path. The fixed example is immigration–death.",
+      "ja": "状態ごとの反応propensityから指数待ち時間と反応種を抽選し、連続時間の反応軌道を生成します。固定例は移入–死亡反応です。"
     },
     "records": [
       {
@@ -142,7 +150,7 @@
     },
     "verification_scope": "Metadata conversion only. Saved results are inherited evidence; no new scientific execution or full-text review."
   },
-  "description": "Metadata record describing an atlas method resource. Draw an exponential waiting time and a reaction channel from state-dependent propensities to generate a continuous-time reaction path. The fixed example is immigration–death.",
+  "description": "Metadata record describing an atlas method resource. Draw an exponential waiting time and a reaction channel from state-dependent propensities to generate a continuous-time reaction path. The fixed example is immigration–death. Finite deterministic-start transients are not stationary. Interval qualification concerns the idealIID reference law, without a whole-software PRNG/logarithm coverage guarantee or a claim that one path represents the ensemble.",
   "developed_by": [
     "Hiroshi Koyama (NaN metadata)"
   ],
@@ -155,6 +163,12 @@
         "access_level": "Open"
       }
     },
+    "citation": {
+      "scope": "Metadata entry; underlying sources retain their own authorship and citations.",
+      "title": "Gillespie direct stochastic simulation (SSA)",
+      "url": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#nma-method-gillespie-ssa"
+    },
+    "coverage": "Resource metadata for method gillespie-ssa. Original Japanese/English records and scientific evidence scope are retained.",
     "discoverability": {
       "authors": [
         {
@@ -217,7 +231,7 @@
         "updated_date": "2026-12-21"
       },
       "dataset_description": {
-        "dataset_summary": "Metadata record for method gillespie-ssa. Original scientific scope and rights are retained.",
+        "dataset_summary": "Metadata record describing an atlas method resource. Draw an exponential waiting time and a reaction channel from state-dependent propensities to generate a continuous-time reaction path. The fixed example is immigration–death. Finite deterministic-start transients are not stationary. Interval qualification concerns the idealIID reference law, without a whole-software PRNG/logarithm coverage guarantee or a claim that one path represents the ensemble.",
         "keywords": [
           "method",
           "gillespie-ssa",
@@ -227,7 +241,8 @@
           "direct method",
           "chemical master equation",
           "chemical reaction SSA",
-          "確率反応シミュレーション"
+          "確率反応シミュレーション",
+          "nma-method-gillespie-ssa"
         ]
       },
       "dataset_publisher": {
@@ -257,12 +272,36 @@
         "state": "Published"
       }
     },
+    "encoding": "UTF-8",
+    "formats": [
+      "JSON",
+      "Markdown"
+    ],
+    "product_type": "Data",
+    "schema_fields": [
+      "xCard",
+      "id",
+      "name",
+      "description",
+      "science",
+      "keywords",
+      "developed_by",
+      "persistent_id",
+      "relationships",
+      "io_contract",
+      "extension",
+      "atlas"
+    ],
     "supports_accessibility": "Yes",
     "supports_ai_usability": "No",
     "supports_discoverability": "Yes",
     "supports_governed_use": "No",
     "supports_interoperability": "No",
-    "supports_reusability": "No"
+    "supports_reusability": "No",
+    "use_governance": {
+      "policy_url": "https://hrkoyama.github.io/rights/",
+      "scope": "Consult original per-resource terms before reuse. No blanket permission for AI training or third-party redistribution is inferred."
+    }
   },
   "id": "nma-method-gillespie-ssa",
   "io_contract": {
@@ -288,11 +327,21 @@
     "direct method",
     "chemical master equation",
     "chemical reaction SSA",
-    "確率反応シミュレーション"
+    "確率反応シミュレーション",
+    "nma-method-gillespie-ssa"
   ],
   "last_updated": "2026-12-21",
+  "license": {
+    "name": "Per-resource terms; no blanket license asserted",
+    "spdx_id": "NOASSERTION",
+    "url": "https://hrkoyama.github.io/rights/"
+  },
   "name": "Gillespie direct stochastic simulation (SSA)",
   "persistent_id": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#nma-method-gillespie-ssa",
+  "provider": {
+    "organization": "NaN — Numerical Methods Atlas",
+    "url": "https://hrkoyama.github.io/numerical-methods-atlas/"
+  },
   "relationships": [],
   "science": [
     "applied-mathematics",
@@ -309,7 +358,7 @@
 
 # Gillespie direct stochastic simulation (SSA)
 
-Metadata record describing an atlas method resource. Draw an exponential waiting time and a reaction channel from state-dependent propensities to generate a continuous-time reaction path. The fixed example is immigration–death.
+Metadata record describing an atlas method resource. Draw an exponential waiting time and a reaction channel from state-dependent propensities to generate a continuous-time reaction path. The fixed example is immigration–death. Finite deterministic-start transients are not stationary. Interval qualification concerns the idealIID reference law, without a whole-software PRNG/logarithm coverage guarantee or a claim that one path represents the ensemble.
 
 ## Identity and scope
 

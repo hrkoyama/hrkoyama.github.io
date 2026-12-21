@@ -2,8 +2,14 @@
 {
   "atlas": {
     "description": {
-      "en": "Source-preserving metadata for chapter electronic-structure-steps. See the original record for evidence and limitations."
+      "en": "NaN metadata entry for the chapter \"Electronic structure: determine operators, amplitudes and orbitals\". Linked methods: Hartree–Fock; Pulay / DIIS acceleration; Pseudopotentials and PAW; Coupled cluster / CCSD(T); CASSCF and multireference methods; Time-dependent density functional theory / TDDFT; Quantum Monte Carlo; DMRG and tensor networks; Car–Parrinello molecular dynamics / CPMD. Linked code: Helium: closed-shell HF and exchange-only LDA; Hydrogenic formulas and immutable finite-basis helium reference cards; H₂ molecular RHF: independent reference, SCF and s-basis refinement; Minimal-basis H2: RHF, broken-spin UHF and finite-basis FCI; A tiny three-center H3+ RHF / MP2 / FCI example; Hartree–Fock — code and checks; Periodic-He KS-LDA: Gamma, k meshes, basis and SCF; Periodic-He₂ forces: analytic derivatives, finite differences and BOMD interface; Immutable periodic-helium energy and force reference audit; A three-wave periodic projector and Fermi-occupation model; Pseudopotentials and PAW — code and checks; A two-state BO / CP-type model with a short nuclear thermostat coupling; Car–Parrinello molecular dynamics / CPMD — code and checks. Scope of linked resources: Compare spherical 1s² closed-shell helium HF and spin-unpolarized Dirac exchange-only LDA. No electron correlation, molecules or periodic systems."
     },
+    "discovery_description_sources": [
+      "/atlas/name",
+      "/atlas/records/0/resource_navigation/groups/methods",
+      "/atlas/records/0/resource_navigation/groups/code",
+      "/atlas/records/0/resource_navigation/groups/code"
+    ],
     "legacy_id": "electronic-structure-steps",
     "metadata_author_scope": "Authors/contact describe the atlas metadata, not authorship of third-party publications or software.",
     "missing_metadata": [
@@ -18,6 +24,9 @@
     "name": {
       "en": "Electronic structure: determine operators, amplitudes and orbitals",
       "ja": "電子状態：演算子・振幅・軌道を決める式"
+    },
+    "original_metadata_description": {
+      "en": "Source-preserving metadata for chapter electronic-structure-steps. See the original record for evidence and limitations."
     },
     "records": [
       {
@@ -505,7 +514,7 @@
     },
     "verification_scope": "Metadata conversion only. Saved results are inherited evidence; no new scientific execution or full-text review."
   },
-  "description": "Metadata record describing an atlas chapter resource. Source-preserving metadata for chapter electronic-structure-steps. See the original record for evidence and limitations.",
+  "description": "NaN metadata entry for the chapter \"Electronic structure: determine operators, amplitudes and orbitals\". Linked methods: Hartree–Fock; Pulay / DIIS acceleration; Pseudopotentials and PAW; Coupled cluster / CCSD(T); CASSCF and multireference methods; Time-dependent density functional theory / TDDFT; Quantum Monte Carlo; DMRG and tensor networks; Car–Parrinello molecular dynamics / CPMD. Linked code: Helium: closed-shell HF and exchange-only LDA; Hydrogenic formulas and immutable finite-basis helium reference cards; H₂ molecular RHF: independent reference, SCF and s-basis refinement; Minimal-basis H2: RHF, broken-spin UHF and finite-basis FCI; A tiny three-center H3+ RHF / MP2 / FCI example; Hartree–Fock — code and checks; Periodic-He KS-LDA: Gamma, k meshes, basis and SCF; Periodic-He₂ forces: analytic derivatives, finite differences and BOMD interface; Immutable periodic-helium energy and force reference audit; A three-wave periodic projector and Fermi-occupation model; Pseudopotentials and PAW — code and checks; A two-state BO / CP-type model with a short nuclear thermostat coupling; Car–Parrinello molecular dynamics / CPMD — code and checks. Scope of linked resources: Compare spherical 1s² closed-shell helium HF and spin-unpolarized Dirac exchange-only LDA. No electron correlation, molecules or periodic systems.",
   "developed_by": [
     "Hiroshi Koyama (NaN metadata)"
   ],
@@ -518,6 +527,12 @@
         "access_level": "Open"
       }
     },
+    "citation": {
+      "scope": "Metadata entry; underlying sources retain their own authorship and citations.",
+      "title": "Electronic structure: determine operators, amplitudes and orbitals",
+      "url": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#nma-chapter-electronic-structure-steps"
+    },
+    "coverage": "Resource metadata for chapter electronic-structure-steps. Original Japanese/English records and scientific evidence scope are retained.",
     "discoverability": {
       "authors": [
         {
@@ -580,12 +595,13 @@
         "updated_date": "2026-12-21"
       },
       "dataset_description": {
-        "dataset_summary": "Metadata record for chapter electronic-structure-steps. Original scientific scope and rights are retained.",
+        "dataset_summary": "NaN metadata entry for the chapter \"Electronic structure: determine operators, amplitudes and orbitals\". Linked methods: Hartree–Fock; Pulay / DIIS acceleration; Pseudopotentials and PAW; Coupled cluster / CCSD(T); CASSCF and multireference methods; Time-dependent density functional theory / TDDFT; Quantum Monte Carlo; DMRG and tensor networks; Car–Parrinello molecular dynamics / CPMD. Linked code: Helium: closed-shell HF and exchange-only LDA; Hydrogenic formulas and immutable finite-basis helium reference cards; H₂ molecular RHF: independent reference, SCF and s-basis refinement; Minimal-basis H2: RHF, broken-spin UHF and finite-basis FCI; A tiny three-center H3+ RHF / MP2 / FCI example; Hartree–Fock — code and checks; Periodic-He KS-LDA: Gamma, k meshes, basis and SCF; Periodic-He₂ forces: analytic derivatives, finite differences and BOMD interface; Immutable periodic-helium energy and force reference audit; A three-wave periodic projector and Fermi-occupation model; Pseudopotentials and PAW — code and checks; A two-state BO / CP-type model with a short nuclear thermostat coupling; Car–Parrinello molecular dynamics / CPMD — code and checks. Scope of linked resources: Compare spherical 1s² closed-shell helium HF and spin-unpolarized Dirac exchange-only LDA. No electron correlation, molecules or periodic systems.",
         "keywords": [
           "chapter",
           "electronic-structure-steps",
           "電子状態：演算子・振幅・軌道を決める式",
-          "Electronic structure: determine operators, amplitudes and orbitals"
+          "Electronic structure: determine operators, amplitudes and orbitals",
+          "nma-chapter-electronic-structure-steps"
         ]
       },
       "dataset_publisher": {
@@ -615,12 +631,36 @@
         "state": "Published"
       }
     },
+    "encoding": "UTF-8",
+    "formats": [
+      "JSON",
+      "Markdown"
+    ],
+    "product_type": "Data",
+    "schema_fields": [
+      "xCard",
+      "id",
+      "name",
+      "description",
+      "science",
+      "keywords",
+      "developed_by",
+      "persistent_id",
+      "relationships",
+      "io_contract",
+      "extension",
+      "atlas"
+    ],
     "supports_accessibility": "Yes",
     "supports_ai_usability": "No",
     "supports_discoverability": "Yes",
     "supports_governed_use": "No",
     "supports_interoperability": "No",
-    "supports_reusability": "No"
+    "supports_reusability": "No",
+    "use_governance": {
+      "policy_url": "https://hrkoyama.github.io/rights/",
+      "scope": "Consult original per-resource terms before reuse. No blanket permission for AI training or third-party redistribution is inferred."
+    }
   },
   "id": "nma-chapter-electronic-structure-steps",
   "io_contract": {
@@ -641,11 +681,21 @@
     "chapter",
     "electronic-structure-steps",
     "電子状態：演算子・振幅・軌道を決める式",
-    "Electronic structure: determine operators, amplitudes and orbitals"
+    "Electronic structure: determine operators, amplitudes and orbitals",
+    "nma-chapter-electronic-structure-steps"
   ],
   "last_updated": "2026-12-21",
+  "license": {
+    "name": "Per-resource terms; no blanket license asserted",
+    "spdx_id": "NOASSERTION",
+    "url": "https://hrkoyama.github.io/rights/"
+  },
   "name": "Electronic structure: determine operators, amplitudes and orbitals",
   "persistent_id": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#nma-chapter-electronic-structure-steps",
+  "provider": {
+    "organization": "NaN — Numerical Methods Atlas",
+    "url": "https://hrkoyama.github.io/numerical-methods-atlas/"
+  },
   "relationships": [],
   "science": [
     "applied-mathematics",
@@ -662,7 +712,7 @@
 
 # Electronic structure: determine operators, amplitudes and orbitals
 
-Metadata record describing an atlas chapter resource. Source-preserving metadata for chapter electronic-structure-steps. See the original record for evidence and limitations.
+NaN metadata entry for the chapter "Electronic structure: determine operators, amplitudes and orbitals". Linked methods: Hartree–Fock; Pulay / DIIS acceleration; Pseudopotentials and PAW; Coupled cluster / CCSD(T); CASSCF and multireference methods; Time-dependent density functional theory / TDDFT; Quantum Monte Carlo; DMRG and tensor networks; Car–Parrinello molecular dynamics / CPMD. Linked code: Helium: closed-shell HF and exchange-only LDA; Hydrogenic formulas and immutable finite-basis helium reference cards; H₂ molecular RHF: independent reference, SCF and s-basis refinement; Minimal-basis H2: RHF, broken-spin UHF and finite-basis FCI; A tiny three-center H3+ RHF / MP2 / FCI example; Hartree–Fock — code and checks; Periodic-He KS-LDA: Gamma, k meshes, basis and SCF; Periodic-He₂ forces: analytic derivatives, finite differences and BOMD interface; Immutable periodic-helium energy and force reference audit; A three-wave periodic projector and Fermi-occupation model; Pseudopotentials and PAW — code and checks; A two-state BO / CP-type model with a short nuclear thermostat coupling; Car–Parrinello molecular dynamics / CPMD — code and checks. Scope of linked resources: Compare spherical 1s² closed-shell helium HF and spin-unpolarized Dirac exchange-only LDA. No electron correlation, molecules or periodic systems.
 
 ## Identity and scope
 

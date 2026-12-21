@@ -2,8 +2,16 @@
 {
   "atlas": {
     "description": {
-      "en": "Source-preserving metadata for reference-solution isentropic-vortex. See the original record for evidence and limitations."
+      "en": "NaN metadata entry for the reference solution \"Isentropic vortex: analytic Euler field for low-Mach comparisons\". The translating whole-plane ideal-gas Euler vortex uses gamma=1.4, beta=3, far-field density1 and background velocity U=(1,.5). For background Mach number M, p_inf=1.25/(1.4*M^2); theta=1-(gamma-1)*beta^2*exp(1-r^2)/(8*gamma*pi^2*p_inf), rho=theta^(1/(gamma-1)), p=p_inf*theta^(gamma/(gamma-1)). Coordinates move with U and are wrapped in [-10,10]^2. The whole-plane field is analytic; the finite minimum-image periodic field retains nonzero Gaussian seam tails and is not a globally exact smooth torus solution. Tensor Gauss8 cell means of all conserved variables are checked against Gauss16, then primitive pressure and velocity are recovered from those means. These are numerical cell quadratures, not closed-form exact cell averages or means of primitive variables. The low-Mach fixed runs use M=.1/.01 and T=.1; the historical KEEP case is recovered by p_inf=1. Whole-plane analytic Euler field, evaluated without primary flux imports. Finite periodic minimum-image tails and conservative cell quadrature are separately qualified. This does not reuse an incompressible Taylor–Green field or run an independent external PDE engine. Model identifier: euler. Reference formula: a=beta exp((1-X²-Y²)/2)/(2pi); (u,v)=(1-aY,.5+aX); theta=1-(gamma-1)beta² exp(1-X²-Y²)/(8 gamma pi² p_inf); rho=theta^(1/(gamma-1)); p=p_inf theta^(gamma/(gamma-1)); p_inf=1.25/(1.4 M_inf²). Published parameters: {\"background_mach_values\": [0.1, 0.01], \"background_velocity\": [1.0, 0.5], \"beta\": 3.0, \"cell_quadrature_orders\": [8, 16], \"far_field_density\": 1.0, \"final_time\": 0.1, \"gamma\": 1.4}."
     },
+    "discovery_description_sources": [
+      "/atlas/name",
+      "/atlas/records/0/assumptions",
+      "/atlas/records/0/reference_scope",
+      "/atlas/records/0/model",
+      "/atlas/records/0/formula",
+      "/atlas/records/0/parameters"
+    ],
     "legacy_id": "isentropic-vortex",
     "metadata_author_scope": "Authors/contact describe the atlas metadata, not authorship of third-party publications or software.",
     "missing_metadata": [
@@ -18,6 +26,9 @@
     "name": {
       "en": "Isentropic vortex: analytic Euler field for low-Mach comparisons",
       "ja": "等エントロピー渦：低Mach比較に用いるEuler解析場"
+    },
+    "original_metadata_description": {
+      "en": "Source-preserving metadata for reference-solution isentropic-vortex. See the original record for evidence and limitations."
     },
     "records": [
       {
@@ -189,7 +200,7 @@
     },
     "verification_scope": "Metadata conversion only. Saved results are inherited evidence; no new scientific execution or full-text review."
   },
-  "description": "Metadata record describing an atlas reference-solution resource. Source-preserving metadata for reference-solution isentropic-vortex. See the original record for evidence and limitations.",
+  "description": "NaN metadata entry for the reference solution \"Isentropic vortex: analytic Euler field for low-Mach comparisons\". The translating whole-plane ideal-gas Euler vortex uses gamma=1.4, beta=3, far-field density1 and background velocity U=(1,.5). For background Mach number M, p_inf=1.25/(1.4*M^2); theta=1-(gamma-1)*beta^2*exp(1-r^2)/(8*gamma*pi^2*p_inf), rho=theta^(1/(gamma-1)), p=p_inf*theta^(gamma/(gamma-1)). Coordinates move with U and are wrapped in [-10,10]^2. The whole-plane field is analytic; the finite minimum-image periodic field retains nonzero Gaussian seam tails and is not a globally exact smooth torus solution. Tensor Gauss8 cell means of all conserved variables are checked against Gauss16, then primitive pressure and velocity are recovered from those means. These are numerical cell quadratures, not closed-form exact cell averages or means of primitive variables. The low-Mach fixed runs use M=.1/.01 and T=.1; the historical KEEP case is recovered by p_inf=1. Whole-plane analytic Euler field, evaluated without primary flux imports. Finite periodic minimum-image tails and conservative cell quadrature are separately qualified. This does not reuse an incompressible Taylor–Green field or run an independent external PDE engine. Model identifier: euler. Reference formula: a=beta exp((1-X²-Y²)/2)/(2pi); (u,v)=(1-aY,.5+aX); theta=1-(gamma-1)beta² exp(1-X²-Y²)/(8 gamma pi² p_inf); rho=theta^(1/(gamma-1)); p=p_inf theta^(gamma/(gamma-1)); p_inf=1.25/(1.4 M_inf²). Published parameters: {\"background_mach_values\": [0.1, 0.01], \"background_velocity\": [1.0, 0.5], \"beta\": 3.0, \"cell_quadrature_orders\": [8, 16], \"far_field_density\": 1.0, \"final_time\": 0.1, \"gamma\": 1.4}.",
   "developed_by": [
     "Hiroshi Koyama (NaN metadata)"
   ],
@@ -202,6 +213,12 @@
         "access_level": "Open"
       }
     },
+    "citation": {
+      "scope": "Metadata entry; underlying sources retain their own authorship and citations.",
+      "title": "Isentropic vortex: analytic Euler field for low-Mach comparisons",
+      "url": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#nma-reference-solution-isentropic-vortex"
+    },
+    "coverage": "Resource metadata for reference-solution isentropic-vortex. Original Japanese/English records and scientific evidence scope are retained.",
     "discoverability": {
       "authors": [
         {
@@ -264,12 +281,13 @@
         "updated_date": "2026-12-21"
       },
       "dataset_description": {
-        "dataset_summary": "Metadata record for reference-solution isentropic-vortex. Original scientific scope and rights are retained.",
+        "dataset_summary": "NaN metadata entry for the reference solution \"Isentropic vortex: analytic Euler field for low-Mach comparisons\". The translating whole-plane ideal-gas Euler vortex uses gamma=1.4, beta=3, far-field density1 and background velocity U=(1,.5). For background Mach number M, p_inf=1.25/(1.4*M^2); theta=1-(gamma-1)*beta^2*exp(1-r^2)/(8*gamma*pi^2*p_inf), rho=theta^(1/(gamma-1)), p=p_inf*theta^(gamma/(gamma-1)). Coordinates move with U and are wrapped in [-10,10]^2. The whole-plane field is analytic; the finite minimum-image periodic field retains nonzero Gaussian seam tails and is not a globally exact smooth torus solution. Tensor Gauss8 cell means of all conserved variables are checked against Gauss16, then primitive pressure and velocity are recovered from those means. These are numerical cell quadratures, not closed-form exact cell averages or means of primitive variables. The low-Mach fixed runs use M=.1/.01 and T=.1; the historical KEEP case is recovered by p_inf=1. Whole-plane analytic Euler field, evaluated without primary flux imports. Finite periodic minimum-image tails and conservative cell quadrature are separately qualified. This does not reuse an incompressible Taylor–Green field or run an independent external PDE engine. Model identifier: euler. Reference formula: a=beta exp((1-X²-Y²)/2)/(2pi); (u,v)=(1-aY,.5+aX); theta=1-(gamma-1)beta² exp(1-X²-Y²)/(8 gamma pi² p_inf); rho=theta^(1/(gamma-1)); p=p_inf theta^(gamma/(gamma-1)); p_inf=1.25/(1.4 M_inf²). Published parameters: {\"background_mach_values\": [0.1, 0.01], \"background_velocity\": [1.0, 0.5], \"beta\": 3.0, \"cell_quadrature_orders\": [8, 16], \"far_field_density\": 1.0, \"final_time\": 0.1, \"gamma\": 1.4}.",
         "keywords": [
           "reference-solution",
           "isentropic-vortex",
           "等エントロピー渦：低Mach比較に用いるEuler解析場",
-          "Isentropic vortex: analytic Euler field for low-Mach comparisons"
+          "Isentropic vortex: analytic Euler field for low-Mach comparisons",
+          "nma-reference-solution-isentropic-vortex"
         ]
       },
       "dataset_publisher": {
@@ -299,12 +317,36 @@
         "state": "Published"
       }
     },
+    "encoding": "UTF-8",
+    "formats": [
+      "JSON",
+      "Markdown"
+    ],
+    "product_type": "Data",
+    "schema_fields": [
+      "xCard",
+      "id",
+      "name",
+      "description",
+      "science",
+      "keywords",
+      "developed_by",
+      "persistent_id",
+      "relationships",
+      "io_contract",
+      "extension",
+      "atlas"
+    ],
     "supports_accessibility": "Yes",
     "supports_ai_usability": "No",
     "supports_discoverability": "Yes",
     "supports_governed_use": "No",
     "supports_interoperability": "No",
-    "supports_reusability": "No"
+    "supports_reusability": "No",
+    "use_governance": {
+      "policy_url": "https://hrkoyama.github.io/rights/",
+      "scope": "Consult original per-resource terms before reuse. No blanket permission for AI training or third-party redistribution is inferred."
+    }
   },
   "id": "nma-reference-solution-isentropic-vortex",
   "io_contract": {
@@ -325,11 +367,21 @@
     "reference-solution",
     "isentropic-vortex",
     "等エントロピー渦：低Mach比較に用いるEuler解析場",
-    "Isentropic vortex: analytic Euler field for low-Mach comparisons"
+    "Isentropic vortex: analytic Euler field for low-Mach comparisons",
+    "nma-reference-solution-isentropic-vortex"
   ],
   "last_updated": "2026-12-21",
+  "license": {
+    "name": "Per-resource terms; no blanket license asserted",
+    "spdx_id": "NOASSERTION",
+    "url": "https://hrkoyama.github.io/rights/"
+  },
   "name": "Isentropic vortex: analytic Euler field for low-Mach comparisons",
   "persistent_id": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#nma-reference-solution-isentropic-vortex",
+  "provider": {
+    "organization": "NaN — Numerical Methods Atlas",
+    "url": "https://hrkoyama.github.io/numerical-methods-atlas/"
+  },
   "relationships": [],
   "science": [
     "applied-mathematics",
@@ -346,7 +398,7 @@
 
 # Isentropic vortex: analytic Euler field for low-Mach comparisons
 
-Metadata record describing an atlas reference-solution resource. Source-preserving metadata for reference-solution isentropic-vortex. See the original record for evidence and limitations.
+NaN metadata entry for the reference solution "Isentropic vortex: analytic Euler field for low-Mach comparisons". The translating whole-plane ideal-gas Euler vortex uses gamma=1.4, beta=3, far-field density1 and background velocity U=(1,.5). For background Mach number M, p_inf=1.25/(1.4*M^2); theta=1-(gamma-1)*beta^2*exp(1-r^2)/(8*gamma*pi^2*p_inf), rho=theta^(1/(gamma-1)), p=p_inf*theta^(gamma/(gamma-1)). Coordinates move with U and are wrapped in [-10,10]^2. The whole-plane field is analytic; the finite minimum-image periodic field retains nonzero Gaussian seam tails and is not a globally exact smooth torus solution. Tensor Gauss8 cell means of all conserved variables are checked against Gauss16, then primitive pressure and velocity are recovered from those means. These are numerical cell quadratures, not closed-form exact cell averages or means of primitive variables. The low-Mach fixed runs use M=.1/.01 and T=.1; the historical KEEP case is recovered by p_inf=1. Whole-plane analytic Euler field, evaluated without primary flux imports. Finite periodic minimum-image tails and conservative cell quadrature are separately qualified. This does not reuse an incompressible Taylor–Green field or run an independent external PDE engine. Model identifier: euler. Reference formula: a=beta exp((1-X²-Y²)/2)/(2pi); (u,v)=(1-aY,.5+aX); theta=1-(gamma-1)beta² exp(1-X²-Y²)/(8 gamma pi² p_inf); rho=theta^(1/(gamma-1)); p=p_inf theta^(gamma/(gamma-1)); p_inf=1.25/(1.4 M_inf²). Published parameters: {"background_mach_values": [0.1, 0.01], "background_velocity": [1.0, 0.5], "beta": 3.0, "cell_quadrature_orders": [8, 16], "far_field_density": 1.0, "final_time": 0.1, "gamma": 1.4}.
 
 ## Identity and scope
 

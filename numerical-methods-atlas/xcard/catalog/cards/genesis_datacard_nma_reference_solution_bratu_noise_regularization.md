@@ -2,8 +2,17 @@
 {
   "atlas": {
     "description": {
-      "en": "Source-preserving metadata for reference-solution bratu-noise-regularization. See the original record for evidence and limitations."
+      "en": "NaN metadata entry for the reference solution \"Bratu references for finite gamma paths and local linear noise propagation\". Use 31 interior nodes, five observations, W=I/5 and Sigma=sigma² I. Reuse existing 31/1023-grid observations. The noise standard deviations sigma are 1e-4 and 1e-3; two seeds provide independent base noises, while scaled/grid-context variants are paired. Gamma has five fixed values. Independent small 2-by-2 linear-estimator formulas check fixed-gamma noise propagation and bias in a local Gauss–Newton linear model; nonlinear fits have separate Thomas/KKT audits. Evaluation at a selected gamma is not selection-conditional covariance, covariance including nonlinear residual Hessians, a posterior or a coverage guarantee. Selection requires all five fits qualified, never a successful subset. Ellipses are diagnostics in coefficient space. Reference type: numerical-reference. Model identifier: bratu. Reference formula: G=K^TWK+\\gamma I,\\quad C_\\gamma=G^{-1}K^TW\\Sigma WKG^{-T},\\quad b_\\gamma=-\\gamma G^{-1}(\\theta_*-\\theta_0). Published parameters: {\"base_seeds\": [67001, 67002], \"case_id\": \"bratu-noise-regularization\", \"fixed_fits\": 42, \"gamma_values\": [0, 1e-05, 0.0001, 0.001, 0.01], \"inputs_sha256\": \"dca8cf2a84355ebbb881bc17232923c5fa0ee16f34c7d2a8a8c58da702e9b3b1\", \"interior_nodes\": 31, \"observations\": 5, \"public_inputs\": {\"edition\": \"2026-11-24\", \"json_pointer\": \"/case67\", \"member\": \"inputs.json\", \"registry_group\": \"inverse-optimization\", \"sha256\": \"dca8cf2a84355ebbb881bc17232923c5fa0ee16f34c7d2a8a8c58da702e9b3b1\", \"url\": \"https://hrkoyama.github.io/code/validated-examples/2026-11-24/inverse-optimization/inputs.json\"}, \"sigmas\": [0.0001, 0.001]}."
     },
+    "discovery_description_sources": [
+      "/atlas/name",
+      "/atlas/records/0/assumptions",
+      "/atlas/records/0/reference_scope",
+      "/atlas/records/0/kind",
+      "/atlas/records/0/model",
+      "/atlas/records/0/formula",
+      "/atlas/records/0/parameters"
+    ],
     "legacy_id": "bratu-noise-regularization",
     "metadata_author_scope": "Authors/contact describe the atlas metadata, not authorship of third-party publications or software.",
     "missing_metadata": [
@@ -18,6 +27,9 @@
     "name": {
       "en": "Bratu references for finite gamma paths and local linear noise propagation",
       "ja": "有限γ経路と局所線形雑音伝播のBratu参照"
+    },
+    "original_metadata_description": {
+      "en": "Source-preserving metadata for reference-solution bratu-noise-regularization. See the original record for evidence and limitations."
     },
     "records": [
       {
@@ -210,7 +222,7 @@
     },
     "verification_scope": "Metadata conversion only. Saved results are inherited evidence; no new scientific execution or full-text review."
   },
-  "description": "Metadata record describing an atlas reference-solution resource. Source-preserving metadata for reference-solution bratu-noise-regularization. See the original record for evidence and limitations.",
+  "description": "NaN metadata entry for the reference solution \"Bratu references for finite gamma paths and local linear noise propagation\". Use 31 interior nodes, five observations, W=I/5 and Sigma=sigma² I. Reuse existing 31/1023-grid observations. The noise standard deviations sigma are 1e-4 and 1e-3; two seeds provide independent base noises, while scaled/grid-context variants are paired. Gamma has five fixed values. Independent small 2-by-2 linear-estimator formulas check fixed-gamma noise propagation and bias in a local Gauss–Newton linear model; nonlinear fits have separate Thomas/KKT audits. Evaluation at a selected gamma is not selection-conditional covariance, covariance including nonlinear residual Hessians, a posterior or a coverage guarantee. Selection requires all five fits qualified, never a successful subset. Ellipses are diagnostics in coefficient space. Reference type: numerical-reference. Model identifier: bratu. Reference formula: G=K^TWK+\\gamma I,\\quad C_\\gamma=G^{-1}K^TW\\Sigma WKG^{-T},\\quad b_\\gamma=-\\gamma G^{-1}(\\theta_*-\\theta_0). Published parameters: {\"base_seeds\": [67001, 67002], \"case_id\": \"bratu-noise-regularization\", \"fixed_fits\": 42, \"gamma_values\": [0, 1e-05, 0.0001, 0.001, 0.01], \"inputs_sha256\": \"dca8cf2a84355ebbb881bc17232923c5fa0ee16f34c7d2a8a8c58da702e9b3b1\", \"interior_nodes\": 31, \"observations\": 5, \"public_inputs\": {\"edition\": \"2026-11-24\", \"json_pointer\": \"/case67\", \"member\": \"inputs.json\", \"registry_group\": \"inverse-optimization\", \"sha256\": \"dca8cf2a84355ebbb881bc17232923c5fa0ee16f34c7d2a8a8c58da702e9b3b1\", \"url\": \"https://hrkoyama.github.io/code/validated-examples/2026-11-24/inverse-optimization/inputs.json\"}, \"sigmas\": [0.0001, 0.001]}.",
   "developed_by": [
     "Hiroshi Koyama (NaN metadata)"
   ],
@@ -223,6 +235,12 @@
         "access_level": "Open"
       }
     },
+    "citation": {
+      "scope": "Metadata entry; underlying sources retain their own authorship and citations.",
+      "title": "Bratu references for finite gamma paths and local linear noise propagation",
+      "url": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#nma-reference-solution-bratu-noise-regularization"
+    },
+    "coverage": "Resource metadata for reference-solution bratu-noise-regularization. Original Japanese/English records and scientific evidence scope are retained.",
     "discoverability": {
       "authors": [
         {
@@ -285,12 +303,13 @@
         "updated_date": "2026-12-21"
       },
       "dataset_description": {
-        "dataset_summary": "Metadata record for reference-solution bratu-noise-regularization. Original scientific scope and rights are retained.",
+        "dataset_summary": "NaN metadata entry for the reference solution \"Bratu references for finite gamma paths and local linear noise propagation\". Use 31 interior nodes, five observations, W=I/5 and Sigma=sigma² I. Reuse existing 31/1023-grid observations. The noise standard deviations sigma are 1e-4 and 1e-3; two seeds provide independent base noises, while scaled/grid-context variants are paired. Gamma has five fixed values. Independent small 2-by-2 linear-estimator formulas check fixed-gamma noise propagation and bias in a local Gauss–Newton linear model; nonlinear fits have separate Thomas/KKT audits. Evaluation at a selected gamma is not selection-conditional covariance, covariance including nonlinear residual Hessians, a posterior or a coverage guarantee. Selection requires all five fits qualified, never a successful subset. Ellipses are diagnostics in coefficient space. Reference type: numerical-reference. Model identifier: bratu. Reference formula: G=K^TWK+\\gamma I,\\quad C_\\gamma=G^{-1}K^TW\\Sigma WKG^{-T},\\quad b_\\gamma=-\\gamma G^{-1}(\\theta_*-\\theta_0). Published parameters: {\"base_seeds\": [67001, 67002], \"case_id\": \"bratu-noise-regularization\", \"fixed_fits\": 42, \"gamma_values\": [0, 1e-05, 0.0001, 0.001, 0.01], \"inputs_sha256\": \"dca8cf2a84355ebbb881bc17232923c5fa0ee16f34c7d2a8a8c58da702e9b3b1\", \"interior_nodes\": 31, \"observations\": 5, \"public_inputs\": {\"edition\": \"2026-11-24\", \"json_pointer\": \"/case67\", \"member\": \"inputs.json\", \"registry_group\": \"inverse-optimization\", \"sha256\": \"dca8cf2a84355ebbb881bc17232923c5fa0ee16f34c7d2a8a8c58da702e9b3b1\", \"url\": \"https://hrkoyama.github.io/code/validated-examples/2026-11-24/inverse-optimization/inputs.json\"}, \"sigmas\": [0.0001, 0.001]}.",
         "keywords": [
           "reference-solution",
           "bratu-noise-regularization",
           "有限γ経路と局所線形雑音伝播のBratu参照",
-          "Bratu references for finite gamma paths and local linear noise propagation"
+          "Bratu references for finite gamma paths and local linear noise propagation",
+          "nma-reference-solution-bratu-noise-regularization"
         ]
       },
       "dataset_publisher": {
@@ -320,12 +339,36 @@
         "state": "Published"
       }
     },
+    "encoding": "UTF-8",
+    "formats": [
+      "JSON",
+      "Markdown"
+    ],
+    "product_type": "Data",
+    "schema_fields": [
+      "xCard",
+      "id",
+      "name",
+      "description",
+      "science",
+      "keywords",
+      "developed_by",
+      "persistent_id",
+      "relationships",
+      "io_contract",
+      "extension",
+      "atlas"
+    ],
     "supports_accessibility": "Yes",
     "supports_ai_usability": "No",
     "supports_discoverability": "Yes",
     "supports_governed_use": "No",
     "supports_interoperability": "No",
-    "supports_reusability": "No"
+    "supports_reusability": "No",
+    "use_governance": {
+      "policy_url": "https://hrkoyama.github.io/rights/",
+      "scope": "Consult original per-resource terms before reuse. No blanket permission for AI training or third-party redistribution is inferred."
+    }
   },
   "id": "nma-reference-solution-bratu-noise-regularization",
   "io_contract": {
@@ -346,11 +389,21 @@
     "reference-solution",
     "bratu-noise-regularization",
     "有限γ経路と局所線形雑音伝播のBratu参照",
-    "Bratu references for finite gamma paths and local linear noise propagation"
+    "Bratu references for finite gamma paths and local linear noise propagation",
+    "nma-reference-solution-bratu-noise-regularization"
   ],
   "last_updated": "2026-12-21",
+  "license": {
+    "name": "Per-resource terms; no blanket license asserted",
+    "spdx_id": "NOASSERTION",
+    "url": "https://hrkoyama.github.io/rights/"
+  },
   "name": "Bratu references for finite gamma paths and local linear noise propagation",
   "persistent_id": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#nma-reference-solution-bratu-noise-regularization",
+  "provider": {
+    "organization": "NaN — Numerical Methods Atlas",
+    "url": "https://hrkoyama.github.io/numerical-methods-atlas/"
+  },
   "relationships": [],
   "science": [
     "applied-mathematics",
@@ -367,7 +420,7 @@
 
 # Bratu references for finite gamma paths and local linear noise propagation
 
-Metadata record describing an atlas reference-solution resource. Source-preserving metadata for reference-solution bratu-noise-regularization. See the original record for evidence and limitations.
+NaN metadata entry for the reference solution "Bratu references for finite gamma paths and local linear noise propagation". Use 31 interior nodes, five observations, W=I/5 and Sigma=sigma² I. Reuse existing 31/1023-grid observations. The noise standard deviations sigma are 1e-4 and 1e-3; two seeds provide independent base noises, while scaled/grid-context variants are paired. Gamma has five fixed values. Independent small 2-by-2 linear-estimator formulas check fixed-gamma noise propagation and bias in a local Gauss–Newton linear model; nonlinear fits have separate Thomas/KKT audits. Evaluation at a selected gamma is not selection-conditional covariance, covariance including nonlinear residual Hessians, a posterior or a coverage guarantee. Selection requires all five fits qualified, never a successful subset. Ellipses are diagnostics in coefficient space. Reference type: numerical-reference. Model identifier: bratu. Reference formula: G=K^TWK+\gamma I,\quad C_\gamma=G^{-1}K^TW\Sigma WKG^{-T},\quad b_\gamma=-\gamma G^{-1}(\theta_*-\theta_0). Published parameters: {"base_seeds": [67001, 67002], "case_id": "bratu-noise-regularization", "fixed_fits": 42, "gamma_values": [0, 1e-05, 0.0001, 0.001, 0.01], "inputs_sha256": "dca8cf2a84355ebbb881bc17232923c5fa0ee16f34c7d2a8a8c58da702e9b3b1", "interior_nodes": 31, "observations": 5, "public_inputs": {"edition": "2026-11-24", "json_pointer": "/case67", "member": "inputs.json", "registry_group": "inverse-optimization", "sha256": "dca8cf2a84355ebbb881bc17232923c5fa0ee16f34c7d2a8a8c58da702e9b3b1", "url": "https://hrkoyama.github.io/code/validated-examples/2026-11-24/inverse-optimization/inputs.json"}, "sigmas": [0.0001, 0.001]}.
 
 ## Identity and scope
 

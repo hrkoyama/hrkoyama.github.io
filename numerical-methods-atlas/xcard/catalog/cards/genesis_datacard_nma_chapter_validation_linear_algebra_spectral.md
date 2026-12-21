@@ -2,8 +2,21 @@
 {
   "atlas": {
     "description": {
-      "en": "Source-preserving metadata for chapter validation-linear-algebra-spectral. See the original record for evidence and limitations."
+      "en": "NaN metadata entry for the chapter \"Linear algebra: factorizations, saddle systems, restarting and mass eigenpairs\". Linked methods: Partial-pivot LU and mixed-precision refinement; Cholesky factorization and triangular solves; Educational MINRES for symmetric-indefinite systems; Restarted GMRES; Krylov eigenvalue solvers; Krylov eigenvalue solvers; Generalized eigenpairs with SciPy LOBPCG; Partial-pivot LU and mixed-precision refinement; Cholesky factorization and triangular solves; Educational MINRES for symmetric-indefinite systems; Restarted GMRES; Krylov eigenvalue solvers; Generalized eigenpairs with SciPy LOBPCG. Scope of linked resources: Original implementations of LU with partial pivoting, lower Cholesky factorization and triangular substitution. Linked equations: Finite-dimensional linear systems and factorizations; Finite-dimensional linear systems and factorizations; Finite-dimensional matrix eigenproblems; Fixed-end string eigenvalues and consistent-mass FEM; Finite-dimensional linear systems and factorizations; Finite-dimensional matrix eigenproblems; Fixed-end string eigenvalues and consistent-mass FEM; This execution’s formulation and conditions; This execution’s formulation and conditions; This execution’s formulation and conditions; This execution’s formulation and conditions. Scope of linked resources: Finite matrices A and right-hand sides b define algebraic problems. Fixed LU, Cholesky, refinement and symmetric-indefinite saddle controls are distinct from continuum PDE solutions. Fixed SPD matrix of size 12, a nearly singular rank-one matrix of size 8, Hilbert matrix of size 5 and Wilkinson matrix of size 12. Factors and triangular corrections use binary32; residuals use binary64, with five updates. Linked references: Pivoted LU, Cholesky and iterative refinement — references and comparison conditions; Pivoted LU and Cholesky: exact-rational references for actual binary input; Symmetric saddle systems and Schur preconditioning — references and comparison conditions; Symmetric saddles: independent dense solutions and the ideal-Schur spectrum; Explicitly restarted Krylov and interior eigenvalues — references and comparison conditions; Restarting and shift-invert: the closed spectrum of a fixed discrete matrix; Consistent-mass FEM string eigenpairs — references and comparison conditions; Consistent-mass P1 string: closed discrete and continuum eigenvalues; Pivoted LU and Cholesky: exact-rational references for actual binary input; Symmetric saddles: independent dense solutions and the ideal-Schur spectrum; Restarting and shift-invert: the closed spectrum of a fixed discrete matrix; Consistent-mass P1 string: closed discrete and continuum eigenvalues; Pivoted LU, Cholesky and iterative refinement — references and checks; Pivoted LU and Cholesky: exact-rational references for actual binary input; Symmetric saddle systems and Schur preconditioning — references and checks; Symmetric saddles: independent dense solutions and the ideal-Schur spectrum; Explicitly restarted Krylov and interior eigenvalues — references and checks; Restarting and shift-invert: the closed spectrum of a fixed discrete matrix; Consistent-mass FEM string eigenpairs — references and checks; Consistent-mass P1 string: closed discrete and continuum eigenvalues. Scope of linked resources: Exact-rational solutions for the actual binary64 inputs and separate LAPACK DGESV/DPOSV comparisons. Conditioning, forward error and backward error are reported separately. Each saved reference component is the exact Fraction solution rounded to binary64. Linked code: Pivoted LU, Cholesky and iterative refinement; Symmetric saddle systems and Schur preconditioning; Explicitly restarted Krylov and interior eigenvalues; Consistent-mass FEM string eigenpairs. Scope of linked resources: Exact-rational comparisons separate conditioning, forward and backward error, and pivot growth. Linked figures: Pivoted LU, Cholesky and iterative refinement; Symmetric saddle systems and Schur preconditioning; Explicitly restarted Krylov and interior eigenvalues; Consistent-mass FEM string eigenpairs; Pivoted LU, Cholesky and iterative refinement; Symmetric saddle systems and Schur preconditioning; Explicitly restarted Krylov and interior eigenvalues; Consistent-mass FEM string eigenpairs. Scope of linked resources: Representative test-problem figure; the problem page records conditions and provenance."
     },
+    "discovery_description_sources": [
+      "/atlas/name",
+      "/atlas/records/0/resource_navigation/groups/methods",
+      "/atlas/records/0/resource_navigation/groups/methods",
+      "/atlas/records/0/resource_navigation/groups/equations",
+      "/atlas/records/0/resource_navigation/groups/equations",
+      "/atlas/records/0/resource_navigation/groups/references",
+      "/atlas/records/0/resource_navigation/groups/references",
+      "/atlas/records/0/resource_navigation/groups/code",
+      "/atlas/records/0/resource_navigation/groups/code",
+      "/atlas/records/0/resource_navigation/groups/figures",
+      "/atlas/records/0/resource_navigation/groups/figures"
+    ],
     "legacy_id": "validation-linear-algebra-spectral",
     "metadata_author_scope": "Authors/contact describe the atlas metadata, not authorship of third-party publications or software.",
     "missing_metadata": [
@@ -18,6 +31,9 @@
     "name": {
       "en": "Linear algebra: factorizations, saddle systems, restarting and mass eigenpairs",
       "ja": "線形代数：直接法・鞍点系・再始動と整合質量固有値"
+    },
+    "original_metadata_description": {
+      "en": "Source-preserving metadata for chapter validation-linear-algebra-spectral. See the original record for evidence and limitations."
     },
     "records": [
       {
@@ -1125,7 +1141,7 @@
     },
     "verification_scope": "Metadata conversion only. Saved results are inherited evidence; no new scientific execution or full-text review."
   },
-  "description": "Metadata record describing an atlas chapter resource. Source-preserving metadata for chapter validation-linear-algebra-spectral. See the original record for evidence and limitations.",
+  "description": "NaN metadata entry for the chapter \"Linear algebra: factorizations, saddle systems, restarting and mass eigenpairs\". Linked methods: Partial-pivot LU and mixed-precision refinement; Cholesky factorization and triangular solves; Educational MINRES for symmetric-indefinite systems; Restarted GMRES; Krylov eigenvalue solvers; Krylov eigenvalue solvers; Generalized eigenpairs with SciPy LOBPCG; Partial-pivot LU and mixed-precision refinement; Cholesky factorization and triangular solves; Educational MINRES for symmetric-indefinite systems; Restarted GMRES; Krylov eigenvalue solvers; Generalized eigenpairs with SciPy LOBPCG. Scope of linked resources: Original implementations of LU with partial pivoting, lower Cholesky factorization and triangular substitution. Linked equations: Finite-dimensional linear systems and factorizations; Finite-dimensional linear systems and factorizations; Finite-dimensional matrix eigenproblems; Fixed-end string eigenvalues and consistent-mass FEM; Finite-dimensional linear systems and factorizations; Finite-dimensional matrix eigenproblems; Fixed-end string eigenvalues and consistent-mass FEM; This execution’s formulation and conditions; This execution’s formulation and conditions; This execution’s formulation and conditions; This execution’s formulation and conditions. Scope of linked resources: Finite matrices A and right-hand sides b define algebraic problems. Fixed LU, Cholesky, refinement and symmetric-indefinite saddle controls are distinct from continuum PDE solutions. Fixed SPD matrix of size 12, a nearly singular rank-one matrix of size 8, Hilbert matrix of size 5 and Wilkinson matrix of size 12. Factors and triangular corrections use binary32; residuals use binary64, with five updates. Linked references: Pivoted LU, Cholesky and iterative refinement — references and comparison conditions; Pivoted LU and Cholesky: exact-rational references for actual binary input; Symmetric saddle systems and Schur preconditioning — references and comparison conditions; Symmetric saddles: independent dense solutions and the ideal-Schur spectrum; Explicitly restarted Krylov and interior eigenvalues — references and comparison conditions; Restarting and shift-invert: the closed spectrum of a fixed discrete matrix; Consistent-mass FEM string eigenpairs — references and comparison conditions; Consistent-mass P1 string: closed discrete and continuum eigenvalues; Pivoted LU and Cholesky: exact-rational references for actual binary input; Symmetric saddles: independent dense solutions and the ideal-Schur spectrum; Restarting and shift-invert: the closed spectrum of a fixed discrete matrix; Consistent-mass P1 string: closed discrete and continuum eigenvalues; Pivoted LU, Cholesky and iterative refinement — references and checks; Pivoted LU and Cholesky: exact-rational references for actual binary input; Symmetric saddle systems and Schur preconditioning — references and checks; Symmetric saddles: independent dense solutions and the ideal-Schur spectrum; Explicitly restarted Krylov and interior eigenvalues — references and checks; Restarting and shift-invert: the closed spectrum of a fixed discrete matrix; Consistent-mass FEM string eigenpairs — references and checks; Consistent-mass P1 string: closed discrete and continuum eigenvalues. Scope of linked resources: Exact-rational solutions for the actual binary64 inputs and separate LAPACK DGESV/DPOSV comparisons. Conditioning, forward error and backward error are reported separately. Each saved reference component is the exact Fraction solution rounded to binary64. Linked code: Pivoted LU, Cholesky and iterative refinement; Symmetric saddle systems and Schur preconditioning; Explicitly restarted Krylov and interior eigenvalues; Consistent-mass FEM string eigenpairs. Scope of linked resources: Exact-rational comparisons separate conditioning, forward and backward error, and pivot growth. Linked figures: Pivoted LU, Cholesky and iterative refinement; Symmetric saddle systems and Schur preconditioning; Explicitly restarted Krylov and interior eigenvalues; Consistent-mass FEM string eigenpairs; Pivoted LU, Cholesky and iterative refinement; Symmetric saddle systems and Schur preconditioning; Explicitly restarted Krylov and interior eigenvalues; Consistent-mass FEM string eigenpairs. Scope of linked resources: Representative test-problem figure; the problem page records conditions and provenance.",
   "developed_by": [
     "Hiroshi Koyama (NaN metadata)"
   ],
@@ -1138,6 +1154,12 @@
         "access_level": "Open"
       }
     },
+    "citation": {
+      "scope": "Metadata entry; underlying sources retain their own authorship and citations.",
+      "title": "Linear algebra: factorizations, saddle systems, restarting and mass eigenpairs",
+      "url": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#nma-chapter-validation-linear-algebra-spectral"
+    },
+    "coverage": "Resource metadata for chapter validation-linear-algebra-spectral. Original Japanese/English records and scientific evidence scope are retained.",
     "discoverability": {
       "authors": [
         {
@@ -1200,12 +1222,13 @@
         "updated_date": "2026-12-21"
       },
       "dataset_description": {
-        "dataset_summary": "Metadata record for chapter validation-linear-algebra-spectral. Original scientific scope and rights are retained.",
+        "dataset_summary": "NaN metadata entry for the chapter \"Linear algebra: factorizations, saddle systems, restarting and mass eigenpairs\". Linked methods: Partial-pivot LU and mixed-precision refinement; Cholesky factorization and triangular solves; Educational MINRES for symmetric-indefinite systems; Restarted GMRES; Krylov eigenvalue solvers; Krylov eigenvalue solvers; Generalized eigenpairs with SciPy LOBPCG; Partial-pivot LU and mixed-precision refinement; Cholesky factorization and triangular solves; Educational MINRES for symmetric-indefinite systems; Restarted GMRES; Krylov eigenvalue solvers; Generalized eigenpairs with SciPy LOBPCG. Scope of linked resources: Original implementations of LU with partial pivoting, lower Cholesky factorization and triangular substitution. Linked equations: Finite-dimensional linear systems and factorizations; Finite-dimensional linear systems and factorizations; Finite-dimensional matrix eigenproblems; Fixed-end string eigenvalues and consistent-mass FEM; Finite-dimensional linear systems and factorizations; Finite-dimensional matrix eigenproblems; Fixed-end string eigenvalues and consistent-mass FEM; This execution’s formulation and conditions; This execution’s formulation and conditions; This execution’s formulation and conditions; This execution’s formulation and conditions. Scope of linked resources: Finite matrices A and right-hand sides b define algebraic problems. Fixed LU, Cholesky, refinement and symmetric-indefinite saddle controls are distinct from continuum PDE solutions. Fixed SPD matrix of size 12, a nearly singular rank-one matrix of size 8, Hilbert matrix of size 5 and Wilkinson matrix of size 12. Factors and triangular corrections use binary32; residuals use binary64, with five updates. Linked references: Pivoted LU, Cholesky and iterative refinement — references and comparison conditions; Pivoted LU and Cholesky: exact-rational references for actual binary input; Symmetric saddle systems and Schur preconditioning — references and comparison conditions; Symmetric saddles: independent dense solutions and the ideal-Schur spectrum; Explicitly restarted Krylov and interior eigenvalues — references and comparison conditions; Restarting and shift-invert: the closed spectrum of a fixed discrete matrix; Consistent-mass FEM string eigenpairs — references and comparison conditions; Consistent-mass P1 string: closed discrete and continuum eigenvalues; Pivoted LU and Cholesky: exact-rational references for actual binary input; Symmetric saddles: independent dense solutions and the ideal-Schur spectrum; Restarting and shift-invert: the closed spectrum of a fixed discrete matrix; Consistent-mass P1 string: closed discrete and continuum eigenvalues; Pivoted LU, Cholesky and iterative refinement — references and checks; Pivoted LU and Cholesky: exact-rational references for actual binary input; Symmetric saddle systems and Schur preconditioning — references and checks; Symmetric saddles: independent dense solutions and the ideal-Schur spectrum; Explicitly restarted Krylov and interior eigenvalues — references and checks; Restarting and shift-invert: the closed spectrum of a fixed discrete matrix; Consistent-mass FEM string eigenpairs — references and checks; Consistent-mass P1 string: closed discrete and continuum eigenvalues. Scope of linked resources: Exact-rational solutions for the actual binary64 inputs and separate LAPACK DGESV/DPOSV comparisons. Conditioning, forward error and backward error are reported separately. Each saved reference component is the exact Fraction solution rounded to binary64. Linked code: Pivoted LU, Cholesky and iterative refinement; Symmetric saddle systems and Schur preconditioning; Explicitly restarted Krylov and interior eigenvalues; Consistent-mass FEM string eigenpairs. Scope of linked resources: Exact-rational comparisons separate conditioning, forward and backward error, and pivot growth. Linked figures: Pivoted LU, Cholesky and iterative refinement; Symmetric saddle systems and Schur preconditioning; Explicitly restarted Krylov and interior eigenvalues; Consistent-mass FEM string eigenpairs; Pivoted LU, Cholesky and iterative refinement; Symmetric saddle systems and Schur preconditioning; Explicitly restarted Krylov and interior eigenvalues; Consistent-mass FEM string eigenpairs. Scope of linked resources: Representative test-problem figure; the problem page records conditions and provenance.",
         "keywords": [
           "chapter",
           "validation-linear-algebra-spectral",
           "線形代数：直接法・鞍点系・再始動と整合質量固有値",
-          "Linear algebra: factorizations, saddle systems, restarting and mass eigenpairs"
+          "Linear algebra: factorizations, saddle systems, restarting and mass eigenpairs",
+          "nma-chapter-validation-linear-algebra-spectral"
         ]
       },
       "dataset_publisher": {
@@ -1235,12 +1258,36 @@
         "state": "Published"
       }
     },
+    "encoding": "UTF-8",
+    "formats": [
+      "JSON",
+      "Markdown"
+    ],
+    "product_type": "Data",
+    "schema_fields": [
+      "xCard",
+      "id",
+      "name",
+      "description",
+      "science",
+      "keywords",
+      "developed_by",
+      "persistent_id",
+      "relationships",
+      "io_contract",
+      "extension",
+      "atlas"
+    ],
     "supports_accessibility": "Yes",
     "supports_ai_usability": "No",
     "supports_discoverability": "Yes",
     "supports_governed_use": "No",
     "supports_interoperability": "No",
-    "supports_reusability": "No"
+    "supports_reusability": "No",
+    "use_governance": {
+      "policy_url": "https://hrkoyama.github.io/rights/",
+      "scope": "Consult original per-resource terms before reuse. No blanket permission for AI training or third-party redistribution is inferred."
+    }
   },
   "id": "nma-chapter-validation-linear-algebra-spectral",
   "io_contract": {
@@ -1261,11 +1308,21 @@
     "chapter",
     "validation-linear-algebra-spectral",
     "線形代数：直接法・鞍点系・再始動と整合質量固有値",
-    "Linear algebra: factorizations, saddle systems, restarting and mass eigenpairs"
+    "Linear algebra: factorizations, saddle systems, restarting and mass eigenpairs",
+    "nma-chapter-validation-linear-algebra-spectral"
   ],
   "last_updated": "2026-12-21",
+  "license": {
+    "name": "Per-resource terms; no blanket license asserted",
+    "spdx_id": "NOASSERTION",
+    "url": "https://hrkoyama.github.io/rights/"
+  },
   "name": "Linear algebra: factorizations, saddle systems, restarting and mass eigenpairs",
   "persistent_id": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#nma-chapter-validation-linear-algebra-spectral",
+  "provider": {
+    "organization": "NaN — Numerical Methods Atlas",
+    "url": "https://hrkoyama.github.io/numerical-methods-atlas/"
+  },
   "relationships": [],
   "science": [
     "applied-mathematics",
@@ -1282,7 +1339,7 @@
 
 # Linear algebra: factorizations, saddle systems, restarting and mass eigenpairs
 
-Metadata record describing an atlas chapter resource. Source-preserving metadata for chapter validation-linear-algebra-spectral. See the original record for evidence and limitations.
+NaN metadata entry for the chapter "Linear algebra: factorizations, saddle systems, restarting and mass eigenpairs". Linked methods: Partial-pivot LU and mixed-precision refinement; Cholesky factorization and triangular solves; Educational MINRES for symmetric-indefinite systems; Restarted GMRES; Krylov eigenvalue solvers; Krylov eigenvalue solvers; Generalized eigenpairs with SciPy LOBPCG; Partial-pivot LU and mixed-precision refinement; Cholesky factorization and triangular solves; Educational MINRES for symmetric-indefinite systems; Restarted GMRES; Krylov eigenvalue solvers; Generalized eigenpairs with SciPy LOBPCG. Scope of linked resources: Original implementations of LU with partial pivoting, lower Cholesky factorization and triangular substitution. Linked equations: Finite-dimensional linear systems and factorizations; Finite-dimensional linear systems and factorizations; Finite-dimensional matrix eigenproblems; Fixed-end string eigenvalues and consistent-mass FEM; Finite-dimensional linear systems and factorizations; Finite-dimensional matrix eigenproblems; Fixed-end string eigenvalues and consistent-mass FEM; This execution’s formulation and conditions; This execution’s formulation and conditions; This execution’s formulation and conditions; This execution’s formulation and conditions. Scope of linked resources: Finite matrices A and right-hand sides b define algebraic problems. Fixed LU, Cholesky, refinement and symmetric-indefinite saddle controls are distinct from continuum PDE solutions. Fixed SPD matrix of size 12, a nearly singular rank-one matrix of size 8, Hilbert matrix of size 5 and Wilkinson matrix of size 12. Factors and triangular corrections use binary32; residuals use binary64, with five updates. Linked references: Pivoted LU, Cholesky and iterative refinement — references and comparison conditions; Pivoted LU and Cholesky: exact-rational references for actual binary input; Symmetric saddle systems and Schur preconditioning — references and comparison conditions; Symmetric saddles: independent dense solutions and the ideal-Schur spectrum; Explicitly restarted Krylov and interior eigenvalues — references and comparison conditions; Restarting and shift-invert: the closed spectrum of a fixed discrete matrix; Consistent-mass FEM string eigenpairs — references and comparison conditions; Consistent-mass P1 string: closed discrete and continuum eigenvalues; Pivoted LU and Cholesky: exact-rational references for actual binary input; Symmetric saddles: independent dense solutions and the ideal-Schur spectrum; Restarting and shift-invert: the closed spectrum of a fixed discrete matrix; Consistent-mass P1 string: closed discrete and continuum eigenvalues; Pivoted LU, Cholesky and iterative refinement — references and checks; Pivoted LU and Cholesky: exact-rational references for actual binary input; Symmetric saddle systems and Schur preconditioning — references and checks; Symmetric saddles: independent dense solutions and the ideal-Schur spectrum; Explicitly restarted Krylov and interior eigenvalues — references and checks; Restarting and shift-invert: the closed spectrum of a fixed discrete matrix; Consistent-mass FEM string eigenpairs — references and checks; Consistent-mass P1 string: closed discrete and continuum eigenvalues. Scope of linked resources: Exact-rational solutions for the actual binary64 inputs and separate LAPACK DGESV/DPOSV comparisons. Conditioning, forward error and backward error are reported separately. Each saved reference component is the exact Fraction solution rounded to binary64. Linked code: Pivoted LU, Cholesky and iterative refinement; Symmetric saddle systems and Schur preconditioning; Explicitly restarted Krylov and interior eigenvalues; Consistent-mass FEM string eigenpairs. Scope of linked resources: Exact-rational comparisons separate conditioning, forward and backward error, and pivot growth. Linked figures: Pivoted LU, Cholesky and iterative refinement; Symmetric saddle systems and Schur preconditioning; Explicitly restarted Krylov and interior eigenvalues; Consistent-mass FEM string eigenpairs; Pivoted LU, Cholesky and iterative refinement; Symmetric saddle systems and Schur preconditioning; Explicitly restarted Krylov and interior eigenvalues; Consistent-mass FEM string eigenpairs. Scope of linked resources: Representative test-problem figure; the problem page records conditions and provenance.
 
 ## Identity and scope
 

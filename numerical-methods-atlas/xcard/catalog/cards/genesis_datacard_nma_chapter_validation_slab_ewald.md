@@ -2,8 +2,19 @@
 {
   "atlas": {
     "description": {
-      "en": "Source-preserving metadata for chapter validation-slab-ewald. See the original record for evidence and limitations."
+      "en": "NaN metadata entry for the chapter \"Neutral slabs: corrected3P and genuine2P references\". Linked methods: Ewald summation; Slab electrostatics and 2D-periodic Ewald; Ewald summation; Slab electrostatics and 2D-periodic Ewald. Scope of linked resources: Full±3D reciprocal sum/self term and2pi Mz²/V correction; independent2P retains zero/self terms and stable exp-erfc evaluation. Linked equations: Coulomb electrostatics with mixed periodic boundaries; Coulomb electrostatics with mixed periodic boundaries; This execution’s formulation and conditions. Scope of linked resources: Neutral system,Coulomb constant1. Distinguish genuine2P references from finite-vacuum3P plus correction. Coulomb1, lateral1×1.25, extendedLz1.5/3/6,4neutral charges±1,physical-z dipole.34 andalpha3/4. Linked references: Neutral rectangular slab: genuine2P reference and YB — references and comparison conditions; Neutral rectangular slab: genuine2P reference and YB; Neutral rectangular slab: genuine2P reference and YB; Neutral rectangular slab: genuine2P reference and YB — references and checks; Neutral rectangular slab: genuine2P reference and YB. Scope of linked resources: Separate reference cutoff/splitting qualification, energy gradients, vacuum error, all forces, zero-mode control/far gauge and neutral translations. Scope of linked resources: Compare corrected orthorhombic3P Ewald energy/all forces against a separately implemented genuine2P series. Scope of linked resources: Representative test-problem figure; the problem page records conditions and provenance."
     },
+    "discovery_description_sources": [
+      "/atlas/name",
+      "/atlas/records/0/resource_navigation/groups/methods",
+      "/atlas/records/0/resource_navigation/groups/methods",
+      "/atlas/records/0/resource_navigation/groups/equations",
+      "/atlas/records/0/resource_navigation/groups/equations",
+      "/atlas/records/0/resource_navigation/groups/references",
+      "/atlas/records/0/resource_navigation/groups/references",
+      "/atlas/records/0/resource_navigation/groups/code",
+      "/atlas/records/0/resource_navigation/groups/figures"
+    ],
     "legacy_id": "validation-slab-ewald",
     "metadata_author_scope": "Authors/contact describe the atlas metadata, not authorship of third-party publications or software.",
     "missing_metadata": [
@@ -18,6 +29,9 @@
     "name": {
       "en": "Neutral slabs: corrected3P and genuine2P references",
       "ja": "中性スラブ：3周期補正と真の2周期参照"
+    },
+    "original_metadata_description": {
+      "en": "Source-preserving metadata for chapter validation-slab-ewald. See the original record for evidence and limitations."
     },
     "records": [
       {
@@ -390,7 +404,7 @@
     },
     "verification_scope": "Metadata conversion only. Saved results are inherited evidence; no new scientific execution or full-text review."
   },
-  "description": "Metadata record describing an atlas chapter resource. Source-preserving metadata for chapter validation-slab-ewald. See the original record for evidence and limitations.",
+  "description": "NaN metadata entry for the chapter \"Neutral slabs: corrected3P and genuine2P references\". Linked methods: Ewald summation; Slab electrostatics and 2D-periodic Ewald; Ewald summation; Slab electrostatics and 2D-periodic Ewald. Scope of linked resources: Full±3D reciprocal sum/self term and2pi Mz²/V correction; independent2P retains zero/self terms and stable exp-erfc evaluation. Linked equations: Coulomb electrostatics with mixed periodic boundaries; Coulomb electrostatics with mixed periodic boundaries; This execution’s formulation and conditions. Scope of linked resources: Neutral system,Coulomb constant1. Distinguish genuine2P references from finite-vacuum3P plus correction. Coulomb1, lateral1×1.25, extendedLz1.5/3/6,4neutral charges±1,physical-z dipole.34 andalpha3/4. Linked references: Neutral rectangular slab: genuine2P reference and YB — references and comparison conditions; Neutral rectangular slab: genuine2P reference and YB; Neutral rectangular slab: genuine2P reference and YB; Neutral rectangular slab: genuine2P reference and YB — references and checks; Neutral rectangular slab: genuine2P reference and YB. Scope of linked resources: Separate reference cutoff/splitting qualification, energy gradients, vacuum error, all forces, zero-mode control/far gauge and neutral translations. Scope of linked resources: Compare corrected orthorhombic3P Ewald energy/all forces against a separately implemented genuine2P series. Scope of linked resources: Representative test-problem figure; the problem page records conditions and provenance.",
   "developed_by": [
     "Hiroshi Koyama (NaN metadata)"
   ],
@@ -403,6 +417,12 @@
         "access_level": "Open"
       }
     },
+    "citation": {
+      "scope": "Metadata entry; underlying sources retain their own authorship and citations.",
+      "title": "Neutral slabs: corrected3P and genuine2P references",
+      "url": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#nma-chapter-validation-slab-ewald"
+    },
+    "coverage": "Resource metadata for chapter validation-slab-ewald. Original Japanese/English records and scientific evidence scope are retained.",
     "discoverability": {
       "authors": [
         {
@@ -465,12 +485,13 @@
         "updated_date": "2026-12-21"
       },
       "dataset_description": {
-        "dataset_summary": "Metadata record for chapter validation-slab-ewald. Original scientific scope and rights are retained.",
+        "dataset_summary": "NaN metadata entry for the chapter \"Neutral slabs: corrected3P and genuine2P references\". Linked methods: Ewald summation; Slab electrostatics and 2D-periodic Ewald; Ewald summation; Slab electrostatics and 2D-periodic Ewald. Scope of linked resources: Full±3D reciprocal sum/self term and2pi Mz²/V correction; independent2P retains zero/self terms and stable exp-erfc evaluation. Linked equations: Coulomb electrostatics with mixed periodic boundaries; Coulomb electrostatics with mixed periodic boundaries; This execution’s formulation and conditions. Scope of linked resources: Neutral system,Coulomb constant1. Distinguish genuine2P references from finite-vacuum3P plus correction. Coulomb1, lateral1×1.25, extendedLz1.5/3/6,4neutral charges±1,physical-z dipole.34 andalpha3/4. Linked references: Neutral rectangular slab: genuine2P reference and YB — references and comparison conditions; Neutral rectangular slab: genuine2P reference and YB; Neutral rectangular slab: genuine2P reference and YB; Neutral rectangular slab: genuine2P reference and YB — references and checks; Neutral rectangular slab: genuine2P reference and YB. Scope of linked resources: Separate reference cutoff/splitting qualification, energy gradients, vacuum error, all forces, zero-mode control/far gauge and neutral translations. Scope of linked resources: Compare corrected orthorhombic3P Ewald energy/all forces against a separately implemented genuine2P series. Scope of linked resources: Representative test-problem figure; the problem page records conditions and provenance.",
         "keywords": [
           "chapter",
           "validation-slab-ewald",
           "中性スラブ：3周期補正と真の2周期参照",
-          "Neutral slabs: corrected3P and genuine2P references"
+          "Neutral slabs: corrected3P and genuine2P references",
+          "nma-chapter-validation-slab-ewald"
         ]
       },
       "dataset_publisher": {
@@ -500,12 +521,36 @@
         "state": "Published"
       }
     },
+    "encoding": "UTF-8",
+    "formats": [
+      "JSON",
+      "Markdown"
+    ],
+    "product_type": "Data",
+    "schema_fields": [
+      "xCard",
+      "id",
+      "name",
+      "description",
+      "science",
+      "keywords",
+      "developed_by",
+      "persistent_id",
+      "relationships",
+      "io_contract",
+      "extension",
+      "atlas"
+    ],
     "supports_accessibility": "Yes",
     "supports_ai_usability": "No",
     "supports_discoverability": "Yes",
     "supports_governed_use": "No",
     "supports_interoperability": "No",
-    "supports_reusability": "No"
+    "supports_reusability": "No",
+    "use_governance": {
+      "policy_url": "https://hrkoyama.github.io/rights/",
+      "scope": "Consult original per-resource terms before reuse. No blanket permission for AI training or third-party redistribution is inferred."
+    }
   },
   "id": "nma-chapter-validation-slab-ewald",
   "io_contract": {
@@ -526,11 +571,21 @@
     "chapter",
     "validation-slab-ewald",
     "中性スラブ：3周期補正と真の2周期参照",
-    "Neutral slabs: corrected3P and genuine2P references"
+    "Neutral slabs: corrected3P and genuine2P references",
+    "nma-chapter-validation-slab-ewald"
   ],
   "last_updated": "2026-12-21",
+  "license": {
+    "name": "Per-resource terms; no blanket license asserted",
+    "spdx_id": "NOASSERTION",
+    "url": "https://hrkoyama.github.io/rights/"
+  },
   "name": "Neutral slabs: corrected3P and genuine2P references",
   "persistent_id": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#nma-chapter-validation-slab-ewald",
+  "provider": {
+    "organization": "NaN — Numerical Methods Atlas",
+    "url": "https://hrkoyama.github.io/numerical-methods-atlas/"
+  },
   "relationships": [],
   "science": [
     "applied-mathematics",
@@ -547,7 +602,7 @@
 
 # Neutral slabs: corrected3P and genuine2P references
 
-Metadata record describing an atlas chapter resource. Source-preserving metadata for chapter validation-slab-ewald. See the original record for evidence and limitations.
+NaN metadata entry for the chapter "Neutral slabs: corrected3P and genuine2P references". Linked methods: Ewald summation; Slab electrostatics and 2D-periodic Ewald; Ewald summation; Slab electrostatics and 2D-periodic Ewald. Scope of linked resources: Full±3D reciprocal sum/self term and2pi Mz²/V correction; independent2P retains zero/self terms and stable exp-erfc evaluation. Linked equations: Coulomb electrostatics with mixed periodic boundaries; Coulomb electrostatics with mixed periodic boundaries; This execution’s formulation and conditions. Scope of linked resources: Neutral system,Coulomb constant1. Distinguish genuine2P references from finite-vacuum3P plus correction. Coulomb1, lateral1×1.25, extendedLz1.5/3/6,4neutral charges±1,physical-z dipole.34 andalpha3/4. Linked references: Neutral rectangular slab: genuine2P reference and YB — references and comparison conditions; Neutral rectangular slab: genuine2P reference and YB; Neutral rectangular slab: genuine2P reference and YB; Neutral rectangular slab: genuine2P reference and YB — references and checks; Neutral rectangular slab: genuine2P reference and YB. Scope of linked resources: Separate reference cutoff/splitting qualification, energy gradients, vacuum error, all forces, zero-mode control/far gauge and neutral translations. Scope of linked resources: Compare corrected orthorhombic3P Ewald energy/all forces against a separately implemented genuine2P series. Scope of linked resources: Representative test-problem figure; the problem page records conditions and provenance.
 
 ## Identity and scope
 

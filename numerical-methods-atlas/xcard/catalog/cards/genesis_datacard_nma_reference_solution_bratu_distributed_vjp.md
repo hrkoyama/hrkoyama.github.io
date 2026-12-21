@@ -2,8 +2,17 @@
 {
   "atlas": {
     "description": {
-      "en": "Source-preserving metadata for reference-solution bratu-distributed-vjp. See the original record for evidence and limitations."
+      "en": "NaN metadata entry for the reference solution \"Independent dense sensitivities and matrix-free VJPs for distributed Bratu coefficients\". A one-dimensional zero-Dirichlet problem with 63 interior nodes. The coefficient a(x)=2+Btheta uses 8/16/32 linear-hat controls and stays between 1.7 and 2.3 in the fixed main cases. Endpoint coefficient controls are not zeroed like state Dirichlet values. A separately evaluated full dense-hat matrix and banded tangent solves for all controls form the numerical reference. They differ from the primary two-neighbor gather/scatter action but share the discrete forward model. This is not an independent exact continuum PDE solution or a claim of m-fold wall-time speedup. Coefficient-profile figures remain one-dimensional. Reference type: numerical-reference. Model identifier: bratu. Reference formula: J_hU_\\theta=\\operatorname{diag}(e^u)B,\\quad J_h^\\top p=q,\\quad \\nabla_\\theta\\Psi=B^\\top(e^u\\odot p). Published parameters: {\"case_id\": \"bratu-distributed-vjp\", \"coefficient_baseline\": 2, \"coefficient_controls\": [8, 16, 32], \"fixed_coefficient_range\": [1.7, 2.3], \"inputs_sha256\": \"d50b4ccd1559cae3830dd6496bfe5fade4f3587b5c5782bcc0003615c35045f7\", \"interior_nodes\": 63, \"public_inputs\": {\"edition\": \"2026-11-24\", \"json_pointer\": \"/cases/bratu-distributed-vjp\", \"member\": \"inputs.json\", \"registry_group\": \"adjoint\", \"sha256\": \"d50b4ccd1559cae3830dd6496bfe5fade4f3587b5c5782bcc0003615c35045f7\", \"url\": \"https://hrkoyama.github.io/code/validated-examples/2026-11-24/adjoint/inputs.json\"}}."
     },
+    "discovery_description_sources": [
+      "/atlas/name",
+      "/atlas/records/0/assumptions",
+      "/atlas/records/0/reference_scope",
+      "/atlas/records/0/kind",
+      "/atlas/records/0/model",
+      "/atlas/records/0/formula",
+      "/atlas/records/0/parameters"
+    ],
     "legacy_id": "bratu-distributed-vjp",
     "metadata_author_scope": "Authors/contact describe the atlas metadata, not authorship of third-party publications or software.",
     "missing_metadata": [
@@ -18,6 +27,9 @@
     "name": {
       "en": "Independent dense sensitivities and matrix-free VJPs for distributed Bratu coefficients",
       "ja": "分布Bratu係数の独立dense感度と行列不要VJP"
+    },
+    "original_metadata_description": {
+      "en": "Source-preserving metadata for reference-solution bratu-distributed-vjp. See the original record for evidence and limitations."
     },
     "records": [
       {
@@ -203,7 +215,7 @@
     },
     "verification_scope": "Metadata conversion only. Saved results are inherited evidence; no new scientific execution or full-text review."
   },
-  "description": "Metadata record describing an atlas reference-solution resource. Source-preserving metadata for reference-solution bratu-distributed-vjp. See the original record for evidence and limitations.",
+  "description": "NaN metadata entry for the reference solution \"Independent dense sensitivities and matrix-free VJPs for distributed Bratu coefficients\". A one-dimensional zero-Dirichlet problem with 63 interior nodes. The coefficient a(x)=2+Btheta uses 8/16/32 linear-hat controls and stays between 1.7 and 2.3 in the fixed main cases. Endpoint coefficient controls are not zeroed like state Dirichlet values. A separately evaluated full dense-hat matrix and banded tangent solves for all controls form the numerical reference. They differ from the primary two-neighbor gather/scatter action but share the discrete forward model. This is not an independent exact continuum PDE solution or a claim of m-fold wall-time speedup. Coefficient-profile figures remain one-dimensional. Reference type: numerical-reference. Model identifier: bratu. Reference formula: J_hU_\\theta=\\operatorname{diag}(e^u)B,\\quad J_h^\\top p=q,\\quad \\nabla_\\theta\\Psi=B^\\top(e^u\\odot p). Published parameters: {\"case_id\": \"bratu-distributed-vjp\", \"coefficient_baseline\": 2, \"coefficient_controls\": [8, 16, 32], \"fixed_coefficient_range\": [1.7, 2.3], \"inputs_sha256\": \"d50b4ccd1559cae3830dd6496bfe5fade4f3587b5c5782bcc0003615c35045f7\", \"interior_nodes\": 63, \"public_inputs\": {\"edition\": \"2026-11-24\", \"json_pointer\": \"/cases/bratu-distributed-vjp\", \"member\": \"inputs.json\", \"registry_group\": \"adjoint\", \"sha256\": \"d50b4ccd1559cae3830dd6496bfe5fade4f3587b5c5782bcc0003615c35045f7\", \"url\": \"https://hrkoyama.github.io/code/validated-examples/2026-11-24/adjoint/inputs.json\"}}.",
   "developed_by": [
     "Hiroshi Koyama (NaN metadata)"
   ],
@@ -216,6 +228,12 @@
         "access_level": "Open"
       }
     },
+    "citation": {
+      "scope": "Metadata entry; underlying sources retain their own authorship and citations.",
+      "title": "Independent dense sensitivities and matrix-free VJPs for distributed Bratu coefficients",
+      "url": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#nma-reference-solution-bratu-distributed-vjp"
+    },
+    "coverage": "Resource metadata for reference-solution bratu-distributed-vjp. Original Japanese/English records and scientific evidence scope are retained.",
     "discoverability": {
       "authors": [
         {
@@ -278,12 +296,13 @@
         "updated_date": "2026-12-21"
       },
       "dataset_description": {
-        "dataset_summary": "Metadata record for reference-solution bratu-distributed-vjp. Original scientific scope and rights are retained.",
+        "dataset_summary": "NaN metadata entry for the reference solution \"Independent dense sensitivities and matrix-free VJPs for distributed Bratu coefficients\". A one-dimensional zero-Dirichlet problem with 63 interior nodes. The coefficient a(x)=2+Btheta uses 8/16/32 linear-hat controls and stays between 1.7 and 2.3 in the fixed main cases. Endpoint coefficient controls are not zeroed like state Dirichlet values. A separately evaluated full dense-hat matrix and banded tangent solves for all controls form the numerical reference. They differ from the primary two-neighbor gather/scatter action but share the discrete forward model. This is not an independent exact continuum PDE solution or a claim of m-fold wall-time speedup. Coefficient-profile figures remain one-dimensional. Reference type: numerical-reference. Model identifier: bratu. Reference formula: J_hU_\\theta=\\operatorname{diag}(e^u)B,\\quad J_h^\\top p=q,\\quad \\nabla_\\theta\\Psi=B^\\top(e^u\\odot p). Published parameters: {\"case_id\": \"bratu-distributed-vjp\", \"coefficient_baseline\": 2, \"coefficient_controls\": [8, 16, 32], \"fixed_coefficient_range\": [1.7, 2.3], \"inputs_sha256\": \"d50b4ccd1559cae3830dd6496bfe5fade4f3587b5c5782bcc0003615c35045f7\", \"interior_nodes\": 63, \"public_inputs\": {\"edition\": \"2026-11-24\", \"json_pointer\": \"/cases/bratu-distributed-vjp\", \"member\": \"inputs.json\", \"registry_group\": \"adjoint\", \"sha256\": \"d50b4ccd1559cae3830dd6496bfe5fade4f3587b5c5782bcc0003615c35045f7\", \"url\": \"https://hrkoyama.github.io/code/validated-examples/2026-11-24/adjoint/inputs.json\"}}.",
         "keywords": [
           "reference-solution",
           "bratu-distributed-vjp",
           "分布Bratu係数の独立dense感度と行列不要VJP",
-          "Independent dense sensitivities and matrix-free VJPs for distributed Bratu coefficients"
+          "Independent dense sensitivities and matrix-free VJPs for distributed Bratu coefficients",
+          "nma-reference-solution-bratu-distributed-vjp"
         ]
       },
       "dataset_publisher": {
@@ -313,12 +332,36 @@
         "state": "Published"
       }
     },
+    "encoding": "UTF-8",
+    "formats": [
+      "JSON",
+      "Markdown"
+    ],
+    "product_type": "Data",
+    "schema_fields": [
+      "xCard",
+      "id",
+      "name",
+      "description",
+      "science",
+      "keywords",
+      "developed_by",
+      "persistent_id",
+      "relationships",
+      "io_contract",
+      "extension",
+      "atlas"
+    ],
     "supports_accessibility": "Yes",
     "supports_ai_usability": "No",
     "supports_discoverability": "Yes",
     "supports_governed_use": "No",
     "supports_interoperability": "No",
-    "supports_reusability": "No"
+    "supports_reusability": "No",
+    "use_governance": {
+      "policy_url": "https://hrkoyama.github.io/rights/",
+      "scope": "Consult original per-resource terms before reuse. No blanket permission for AI training or third-party redistribution is inferred."
+    }
   },
   "id": "nma-reference-solution-bratu-distributed-vjp",
   "io_contract": {
@@ -339,11 +382,21 @@
     "reference-solution",
     "bratu-distributed-vjp",
     "分布Bratu係数の独立dense感度と行列不要VJP",
-    "Independent dense sensitivities and matrix-free VJPs for distributed Bratu coefficients"
+    "Independent dense sensitivities and matrix-free VJPs for distributed Bratu coefficients",
+    "nma-reference-solution-bratu-distributed-vjp"
   ],
   "last_updated": "2026-12-21",
+  "license": {
+    "name": "Per-resource terms; no blanket license asserted",
+    "spdx_id": "NOASSERTION",
+    "url": "https://hrkoyama.github.io/rights/"
+  },
   "name": "Independent dense sensitivities and matrix-free VJPs for distributed Bratu coefficients",
   "persistent_id": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#nma-reference-solution-bratu-distributed-vjp",
+  "provider": {
+    "organization": "NaN — Numerical Methods Atlas",
+    "url": "https://hrkoyama.github.io/numerical-methods-atlas/"
+  },
   "relationships": [],
   "science": [
     "applied-mathematics",
@@ -360,7 +413,7 @@
 
 # Independent dense sensitivities and matrix-free VJPs for distributed Bratu coefficients
 
-Metadata record describing an atlas reference-solution resource. Source-preserving metadata for reference-solution bratu-distributed-vjp. See the original record for evidence and limitations.
+NaN metadata entry for the reference solution "Independent dense sensitivities and matrix-free VJPs for distributed Bratu coefficients". A one-dimensional zero-Dirichlet problem with 63 interior nodes. The coefficient a(x)=2+Btheta uses 8/16/32 linear-hat controls and stays between 1.7 and 2.3 in the fixed main cases. Endpoint coefficient controls are not zeroed like state Dirichlet values. A separately evaluated full dense-hat matrix and banded tangent solves for all controls form the numerical reference. They differ from the primary two-neighbor gather/scatter action but share the discrete forward model. This is not an independent exact continuum PDE solution or a claim of m-fold wall-time speedup. Coefficient-profile figures remain one-dimensional. Reference type: numerical-reference. Model identifier: bratu. Reference formula: J_hU_\theta=\operatorname{diag}(e^u)B,\quad J_h^\top p=q,\quad \nabla_\theta\Psi=B^\top(e^u\odot p). Published parameters: {"case_id": "bratu-distributed-vjp", "coefficient_baseline": 2, "coefficient_controls": [8, 16, 32], "fixed_coefficient_range": [1.7, 2.3], "inputs_sha256": "d50b4ccd1559cae3830dd6496bfe5fade4f3587b5c5782bcc0003615c35045f7", "interior_nodes": 63, "public_inputs": {"edition": "2026-11-24", "json_pointer": "/cases/bratu-distributed-vjp", "member": "inputs.json", "registry_group": "adjoint", "sha256": "d50b4ccd1559cae3830dd6496bfe5fade4f3587b5c5782bcc0003615c35045f7", "url": "https://hrkoyama.github.io/code/validated-examples/2026-11-24/adjoint/inputs.json"}}.
 
 ## Identity and scope
 

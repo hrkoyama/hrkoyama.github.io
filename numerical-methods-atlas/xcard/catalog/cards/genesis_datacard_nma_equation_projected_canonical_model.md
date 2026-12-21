@@ -2,9 +2,12 @@
 {
   "atlas": {
     "description": {
-      "en": "These fixed linear constraints do not cover nonlinear molecular constraints,Fixman corrections or transport coefficients. Redundant systems with independent seeds need not have identical paths; CSVR dynamical correlations are empirical.",
+      "en": "Metadata record describing an atlas equation resource. These fixed linear constraints do not cover nonlinear molecular constraints,Fixman corrections or transport coefficients. Redundant systems with independent seeds need not have identical paths; CSVR dynamical correlations are empirical.",
       "ja": "固定線形拘束の小例です。非線形分子拘束、Fixman補正、輸送係数へ一般化しません。独立seedの冗長拘束系には軌跡の一致を要求せず、CSVRの動的相関は経験的な結果です。"
     },
+    "discovery_description_sources": [
+      "/atlas/name"
+    ],
     "legacy_id": "projected-canonical-model",
     "metadata_author_scope": "Authors/contact describe the atlas metadata, not authorship of third-party publications or software.",
     "missing_metadata": [
@@ -19,6 +22,10 @@
     "name": {
       "en": "Canonical momentum under fixed linear constraints",
       "ja": "固定線形拘束の正準運動量"
+    },
+    "original_metadata_description": {
+      "en": "These fixed linear constraints do not cover nonlinear molecular constraints,Fixman corrections or transport coefficients. Redundant systems with independent seeds need not have identical paths; CSVR dynamical correlations are empirical.",
+      "ja": "固定線形拘束の小例です。非線形分子拘束、Fixman補正、輸送係数へ一般化しません。独立seedの冗長拘束系には軌跡の一致を要求せず、CSVRの動的相関は経験的な結果です。"
     },
     "records": [
       {
@@ -80,6 +87,12 @@
         "access_level": "Open"
       }
     },
+    "citation": {
+      "scope": "Metadata entry; underlying sources retain their own authorship and citations.",
+      "title": "Canonical momentum under fixed linear constraints",
+      "url": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#nma-equation-projected-canonical-model"
+    },
+    "coverage": "Resource metadata for equation projected-canonical-model. Original Japanese/English records and scientific evidence scope are retained.",
     "discoverability": {
       "authors": [
         {
@@ -142,12 +155,13 @@
         "updated_date": "2026-12-21"
       },
       "dataset_description": {
-        "dataset_summary": "Metadata record for equation projected-canonical-model. Original scientific scope and rights are retained.",
+        "dataset_summary": "Metadata record describing an atlas equation resource. These fixed linear constraints do not cover nonlinear molecular constraints,Fixman corrections or transport coefficients. Redundant systems with independent seeds need not have identical paths; CSVR dynamical correlations are empirical.",
         "keywords": [
           "equation",
           "projected-canonical-model",
           "固定線形拘束の正準運動量",
-          "Canonical momentum under fixed linear constraints"
+          "Canonical momentum under fixed linear constraints",
+          "nma-equation-projected-canonical-model"
         ]
       },
       "dataset_publisher": {
@@ -177,12 +191,36 @@
         "state": "Published"
       }
     },
+    "encoding": "UTF-8",
+    "formats": [
+      "JSON",
+      "Markdown"
+    ],
+    "product_type": "Data",
+    "schema_fields": [
+      "xCard",
+      "id",
+      "name",
+      "description",
+      "science",
+      "keywords",
+      "developed_by",
+      "persistent_id",
+      "relationships",
+      "io_contract",
+      "extension",
+      "atlas"
+    ],
     "supports_accessibility": "Yes",
     "supports_ai_usability": "No",
     "supports_discoverability": "Yes",
     "supports_governed_use": "No",
     "supports_interoperability": "No",
-    "supports_reusability": "No"
+    "supports_reusability": "No",
+    "use_governance": {
+      "policy_url": "https://hrkoyama.github.io/rights/",
+      "scope": "Consult original per-resource terms before reuse. No blanket permission for AI training or third-party redistribution is inferred."
+    }
   },
   "id": "nma-equation-projected-canonical-model",
   "io_contract": {
@@ -203,11 +241,21 @@
     "equation",
     "projected-canonical-model",
     "固定線形拘束の正準運動量",
-    "Canonical momentum under fixed linear constraints"
+    "Canonical momentum under fixed linear constraints",
+    "nma-equation-projected-canonical-model"
   ],
   "last_updated": "2026-12-21",
+  "license": {
+    "name": "Per-resource terms; no blanket license asserted",
+    "spdx_id": "NOASSERTION",
+    "url": "https://hrkoyama.github.io/rights/"
+  },
   "name": "Canonical momentum under fixed linear constraints",
   "persistent_id": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#nma-equation-projected-canonical-model",
+  "provider": {
+    "organization": "NaN — Numerical Methods Atlas",
+    "url": "https://hrkoyama.github.io/numerical-methods-atlas/"
+  },
   "relationships": [
     {
       "target": "NMA-C-000125",

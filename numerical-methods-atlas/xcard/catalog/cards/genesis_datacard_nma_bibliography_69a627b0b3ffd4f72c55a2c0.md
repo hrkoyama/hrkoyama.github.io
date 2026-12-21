@@ -3,8 +3,15 @@
   "atlas": {
     "bibliographic_key": "https://www.jmlr.org/papers/v18/17-468.html",
     "description": {
-      "en": "Survey reference. Journal landing-page abstract and bibliographic metadata checked; this note does not claim a full-text review or reproduction of its examples."
+      "en": "Metadata record describing an atlas bibliography resource. Survey reference. Journal landing-page abstract and bibliographic metadata checked; this note does not claim a full-text review or reproduction of its examples. Authors as recorded: Atilim Gunes Baydin, Barak A. Pearlmutter, Alexey Andreyevich Radul and Jeffrey Mark Siskind. Publication year: 2018. Publication venue: Journal of Machine Learning Research. Recorded source review scope: Consulted the journal abstract and author/title/year/volume/article/page metadata. Used as a conceptual survey pointer; full-text review and reproduction of paper examples are not claimed. This is a bibliographic metadata record; it does not grant access or assert reproduction of the cited work."
     },
+    "discovery_description_sources": [
+      "/atlas/name",
+      "/atlas/records/0/author",
+      "/atlas/records/0/year",
+      "/atlas/records/0/journal",
+      "/atlas/records/0/source_review/scope"
+    ],
     "legacy_id": "69a627b0b3ffd4f72c55a2c0",
     "metadata_author_scope": "Authors/contact describe the atlas metadata, not authorship of third-party publications or software.",
     "missing_metadata": [
@@ -18,6 +25,9 @@
     },
     "name": {
       "en": "Automatic Differentiation in Machine Learning: a Survey"
+    },
+    "original_metadata_description": {
+      "en": "Survey reference. Journal landing-page abstract and bibliographic metadata checked; this note does not claim a full-text review or reproduction of its examples."
     },
     "records": [
       {
@@ -58,7 +68,7 @@
     "urls": {},
     "verification_scope": "Metadata conversion only. Saved results are inherited evidence; no new scientific execution or full-text review."
   },
-  "description": "Metadata record describing an atlas bibliography resource. Survey reference. Journal landing-page abstract and bibliographic metadata checked; this note does not claim a full-text review or reproduction of its examples.",
+  "description": "Metadata record describing an atlas bibliography resource. Survey reference. Journal landing-page abstract and bibliographic metadata checked; this note does not claim a full-text review or reproduction of its examples. Authors as recorded: Atilim Gunes Baydin, Barak A. Pearlmutter, Alexey Andreyevich Radul and Jeffrey Mark Siskind. Publication year: 2018. Publication venue: Journal of Machine Learning Research. Recorded source review scope: Consulted the journal abstract and author/title/year/volume/article/page metadata. Used as a conceptual survey pointer; full-text review and reproduction of paper examples are not claimed. This is a bibliographic metadata record; it does not grant access or assert reproduction of the cited work.",
   "developed_by": [
     "Hiroshi Koyama (NaN metadata)"
   ],
@@ -71,6 +81,12 @@
         "access_level": "Open"
       }
     },
+    "citation": {
+      "scope": "Metadata entry; underlying sources retain their own authorship and citations.",
+      "title": "Automatic Differentiation in Machine Learning: a Survey",
+      "url": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#nma-bibliography-69a627b0b3ffd4f72c55a2c0"
+    },
+    "coverage": "Resource metadata for bibliography 69a627b0b3ffd4f72c55a2c0. Original Japanese/English records and scientific evidence scope are retained.",
     "discoverability": {
       "authors": [
         {
@@ -133,11 +149,12 @@
         "updated_date": "2026-12-21"
       },
       "dataset_description": {
-        "dataset_summary": "Metadata record for bibliography 69a627b0b3ffd4f72c55a2c0. Original scientific scope and rights are retained.",
+        "dataset_summary": "Metadata record describing an atlas bibliography resource. Survey reference. Journal landing-page abstract and bibliographic metadata checked; this note does not claim a full-text review or reproduction of its examples. Authors as recorded: Atilim Gunes Baydin, Barak A. Pearlmutter, Alexey Andreyevich Radul and Jeffrey Mark Siskind. Publication year: 2018. Publication venue: Journal of Machine Learning Research. Recorded source review scope: Consulted the journal abstract and author/title/year/volume/article/page metadata. Used as a conceptual survey pointer; full-text review and reproduction of paper examples are not claimed. This is a bibliographic metadata record; it does not grant access or assert reproduction of the cited work.",
         "keywords": [
           "bibliography",
           "69a627b0b3ffd4f72c55a2c0",
-          "Automatic Differentiation in Machine Learning: a Survey"
+          "Automatic Differentiation in Machine Learning: a Survey",
+          "nma-bibliography-69a627b0b3ffd4f72c55a2c0"
         ]
       },
       "dataset_publisher": {
@@ -167,12 +184,36 @@
         "state": "Published"
       }
     },
+    "encoding": "UTF-8",
+    "formats": [
+      "JSON",
+      "Markdown"
+    ],
+    "product_type": "Data",
+    "schema_fields": [
+      "xCard",
+      "id",
+      "name",
+      "description",
+      "science",
+      "keywords",
+      "developed_by",
+      "persistent_id",
+      "relationships",
+      "io_contract",
+      "extension",
+      "atlas"
+    ],
     "supports_accessibility": "Yes",
     "supports_ai_usability": "No",
     "supports_discoverability": "Yes",
     "supports_governed_use": "No",
     "supports_interoperability": "No",
-    "supports_reusability": "No"
+    "supports_reusability": "No",
+    "use_governance": {
+      "policy_url": "https://hrkoyama.github.io/rights/",
+      "scope": "Consult original per-resource terms before reuse. No blanket permission for AI training or third-party redistribution is inferred."
+    }
   },
   "id": "nma-bibliography-69a627b0b3ffd4f72c55a2c0",
   "io_contract": {
@@ -192,11 +233,21 @@
   "keywords": [
     "bibliography",
     "69a627b0b3ffd4f72c55a2c0",
-    "Automatic Differentiation in Machine Learning: a Survey"
+    "Automatic Differentiation in Machine Learning: a Survey",
+    "nma-bibliography-69a627b0b3ffd4f72c55a2c0"
   ],
   "last_updated": "2026-12-21",
+  "license": {
+    "name": "Per-resource terms; no blanket license asserted",
+    "spdx_id": "NOASSERTION",
+    "url": "https://hrkoyama.github.io/rights/"
+  },
   "name": "Automatic Differentiation in Machine Learning: a Survey",
   "persistent_id": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#nma-bibliography-69a627b0b3ffd4f72c55a2c0",
+  "provider": {
+    "organization": "NaN — Numerical Methods Atlas",
+    "url": "https://hrkoyama.github.io/numerical-methods-atlas/"
+  },
   "relationships": [],
   "science": [
     "applied-mathematics",
@@ -213,7 +264,7 @@
 
 # Automatic Differentiation in Machine Learning: a Survey
 
-Metadata record describing an atlas bibliography resource. Survey reference. Journal landing-page abstract and bibliographic metadata checked; this note does not claim a full-text review or reproduction of its examples.
+Metadata record describing an atlas bibliography resource. Survey reference. Journal landing-page abstract and bibliographic metadata checked; this note does not claim a full-text review or reproduction of its examples. Authors as recorded: Atilim Gunes Baydin, Barak A. Pearlmutter, Alexey Andreyevich Radul and Jeffrey Mark Siskind. Publication year: 2018. Publication venue: Journal of Machine Learning Research. Recorded source review scope: Consulted the journal abstract and author/title/year/volume/article/page metadata. Used as a conceptual survey pointer; full-text review and reproduction of paper examples are not claimed. This is a bibliographic metadata record; it does not grant access or assert reproduction of the cited work.
 
 ## Identity and scope
 

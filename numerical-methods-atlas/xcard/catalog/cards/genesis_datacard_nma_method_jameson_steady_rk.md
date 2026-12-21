@@ -2,9 +2,13 @@
 {
   "atlas": {
     "description": {
-      "en": "A multistage iteration forms each stage from a fixed base state and advances pseudo-time to damp steady residuals.",
+      "en": "Metadata record describing an atlas method resource. A multistage iteration forms each stage from a fixed base state and advances pseudo-time to damp steady residuals. The chosen stability polynomial matches classical RK4 on linear problems, but this is not a fourth-order method for general nonlinear problems. Stable modes, a neutral control and an expanding control are distinguished.",
       "ja": "基準状態から各段階を構成する多段反復で、擬似時間を進めて定常残差を減衰させます。"
     },
+    "discovery_description_sources": [
+      "/atlas/name",
+      "/atlas/records/0/limitations"
+    ],
     "legacy_id": "jameson-steady-rk",
     "metadata_author_scope": "Authors/contact describe the atlas metadata, not authorship of third-party publications or software.",
     "missing_metadata": [
@@ -19,6 +23,10 @@
     "name": {
       "en": "Jameson-type steady multistage Runge–Kutta",
       "ja": "Jameson型の定常多段Runge–Kutta"
+    },
+    "original_metadata_description": {
+      "en": "A multistage iteration forms each stage from a fixed base state and advances pseudo-time to damp steady residuals.",
+      "ja": "基準状態から各段階を構成する多段反復で、擬似時間を進めて定常残差を減衰させます。"
     },
     "records": [
       {
@@ -136,7 +144,7 @@
     },
     "verification_scope": "Metadata conversion only. Saved results are inherited evidence; no new scientific execution or full-text review."
   },
-  "description": "Metadata record describing an atlas method resource. A multistage iteration forms each stage from a fixed base state and advances pseudo-time to damp steady residuals.",
+  "description": "Metadata record describing an atlas method resource. A multistage iteration forms each stage from a fixed base state and advances pseudo-time to damp steady residuals. The chosen stability polynomial matches classical RK4 on linear problems, but this is not a fourth-order method for general nonlinear problems. Stable modes, a neutral control and an expanding control are distinguished.",
   "developed_by": [
     "Hiroshi Koyama (NaN metadata)"
   ],
@@ -149,6 +157,12 @@
         "access_level": "Open"
       }
     },
+    "citation": {
+      "scope": "Metadata entry; underlying sources retain their own authorship and citations.",
+      "title": "Jameson-type steady multistage Runge–Kutta",
+      "url": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#nma-method-jameson-steady-rk"
+    },
+    "coverage": "Resource metadata for method jameson-steady-rk. Original Japanese/English records and scientific evidence scope are retained.",
     "discoverability": {
       "authors": [
         {
@@ -211,7 +225,7 @@
         "updated_date": "2026-12-21"
       },
       "dataset_description": {
-        "dataset_summary": "Metadata record for method jameson-steady-rk. Original scientific scope and rights are retained.",
+        "dataset_summary": "Metadata record describing an atlas method resource. A multistage iteration forms each stage from a fixed base state and advances pseudo-time to damp steady residuals. The chosen stability polynomial matches classical RK4 on linear problems, but this is not a fourth-order method for general nonlinear problems. Stable modes, a neutral control and an expanding control are distinguished.",
         "keywords": [
           "method",
           "jameson-steady-rk",
@@ -219,7 +233,8 @@
           "Jameson-type steady multistage Runge–Kutta",
           "Jameson multistage",
           "steady Runge-Kutta",
-          "定常多段RK"
+          "定常多段RK",
+          "nma-method-jameson-steady-rk"
         ]
       },
       "dataset_publisher": {
@@ -249,12 +264,36 @@
         "state": "Published"
       }
     },
+    "encoding": "UTF-8",
+    "formats": [
+      "JSON",
+      "Markdown"
+    ],
+    "product_type": "Data",
+    "schema_fields": [
+      "xCard",
+      "id",
+      "name",
+      "description",
+      "science",
+      "keywords",
+      "developed_by",
+      "persistent_id",
+      "relationships",
+      "io_contract",
+      "extension",
+      "atlas"
+    ],
     "supports_accessibility": "Yes",
     "supports_ai_usability": "No",
     "supports_discoverability": "Yes",
     "supports_governed_use": "No",
     "supports_interoperability": "No",
-    "supports_reusability": "No"
+    "supports_reusability": "No",
+    "use_governance": {
+      "policy_url": "https://hrkoyama.github.io/rights/",
+      "scope": "Consult original per-resource terms before reuse. No blanket permission for AI training or third-party redistribution is inferred."
+    }
   },
   "id": "nma-method-jameson-steady-rk",
   "io_contract": {
@@ -278,11 +317,21 @@
     "Jameson-type steady multistage Runge–Kutta",
     "Jameson multistage",
     "steady Runge-Kutta",
-    "定常多段RK"
+    "定常多段RK",
+    "nma-method-jameson-steady-rk"
   ],
   "last_updated": "2026-12-21",
+  "license": {
+    "name": "Per-resource terms; no blanket license asserted",
+    "spdx_id": "NOASSERTION",
+    "url": "https://hrkoyama.github.io/rights/"
+  },
   "name": "Jameson-type steady multistage Runge–Kutta",
   "persistent_id": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#nma-method-jameson-steady-rk",
+  "provider": {
+    "organization": "NaN — Numerical Methods Atlas",
+    "url": "https://hrkoyama.github.io/numerical-methods-atlas/"
+  },
   "relationships": [],
   "science": [
     "applied-mathematics",
@@ -299,7 +348,7 @@
 
 # Jameson-type steady multistage Runge–Kutta
 
-Metadata record describing an atlas method resource. A multistage iteration forms each stage from a fixed base state and advances pseudo-time to damp steady residuals.
+Metadata record describing an atlas method resource. A multistage iteration forms each stage from a fixed base state and advances pseudo-time to damp steady residuals. The chosen stability polynomial matches classical RK4 on linear problems, but this is not a fourth-order method for general nonlinear problems. Stable modes, a neutral control and an expanding control are distinguished.
 
 ## Identity and scope
 

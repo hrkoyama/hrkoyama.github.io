@@ -2,9 +2,12 @@
 {
   "atlas": {
     "description": {
-      "en": "Inertial density is constant; density contrast enters buoyancy only. Forcing maintains the base profile. The curl of vertical buoyancy yields theta_x; this is a perturbation Boussinesq system rather than variable-density Euler.",
+      "en": "Metadata record describing an atlas equation resource. Inertial density is constant; density contrast enters buoyancy only. Forcing maintains the base profile. The curl of vertical buoyancy yields theta_x; this is a perturbation Boussinesq system rather than variable-density Euler.",
       "ja": "慣性密度を一定とし、密度差は浮力だけに残します。基底浮力を外力で維持した摂動形です。全浮力bの鉛直力のcurlがθxを与え、可変密度Euler系とは異なります。"
     },
+    "discovery_description_sources": [
+      "/atlas/name"
+    ],
     "legacy_id": "boussinesq-buoyancy",
     "metadata_author_scope": "Authors/contact describe the atlas metadata, not authorship of third-party publications or software.",
     "missing_metadata": [
@@ -19,6 +22,10 @@
     "name": {
       "en": "Boussinesq vorticity with active buoyancy",
       "ja": "能動浮力を伴うBoussinesq渦度系"
+    },
+    "original_metadata_description": {
+      "en": "Inertial density is constant; density contrast enters buoyancy only. Forcing maintains the base profile. The curl of vertical buoyancy yields theta_x; this is a perturbation Boussinesq system rather than variable-density Euler.",
+      "ja": "慣性密度を一定とし、密度差は浮力だけに残します。基底浮力を外力で維持した摂動形です。全浮力bの鉛直力のcurlがθxを与え、可変密度Euler系とは異なります。"
     },
     "records": [
       {
@@ -102,6 +109,12 @@
         "access_level": "Open"
       }
     },
+    "citation": {
+      "scope": "Metadata entry; underlying sources retain their own authorship and citations.",
+      "title": "Boussinesq vorticity with active buoyancy",
+      "url": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#nma-equation-boussinesq-buoyancy"
+    },
+    "coverage": "Resource metadata for equation boussinesq-buoyancy. Original Japanese/English records and scientific evidence scope are retained.",
     "discoverability": {
       "authors": [
         {
@@ -164,12 +177,13 @@
         "updated_date": "2026-12-21"
       },
       "dataset_description": {
-        "dataset_summary": "Metadata record for equation boussinesq-buoyancy. Original scientific scope and rights are retained.",
+        "dataset_summary": "Metadata record describing an atlas equation resource. Inertial density is constant; density contrast enters buoyancy only. Forcing maintains the base profile. The curl of vertical buoyancy yields theta_x; this is a perturbation Boussinesq system rather than variable-density Euler.",
         "keywords": [
           "equation",
           "boussinesq-buoyancy",
           "能動浮力を伴うBoussinesq渦度系",
-          "Boussinesq vorticity with active buoyancy"
+          "Boussinesq vorticity with active buoyancy",
+          "nma-equation-boussinesq-buoyancy"
         ]
       },
       "dataset_publisher": {
@@ -199,12 +213,36 @@
         "state": "Published"
       }
     },
+    "encoding": "UTF-8",
+    "formats": [
+      "JSON",
+      "Markdown"
+    ],
+    "product_type": "Data",
+    "schema_fields": [
+      "xCard",
+      "id",
+      "name",
+      "description",
+      "science",
+      "keywords",
+      "developed_by",
+      "persistent_id",
+      "relationships",
+      "io_contract",
+      "extension",
+      "atlas"
+    ],
     "supports_accessibility": "Yes",
     "supports_ai_usability": "No",
     "supports_discoverability": "Yes",
     "supports_governed_use": "No",
     "supports_interoperability": "No",
-    "supports_reusability": "No"
+    "supports_reusability": "No",
+    "use_governance": {
+      "policy_url": "https://hrkoyama.github.io/rights/",
+      "scope": "Consult original per-resource terms before reuse. No blanket permission for AI training or third-party redistribution is inferred."
+    }
   },
   "id": "nma-equation-boussinesq-buoyancy",
   "io_contract": {
@@ -225,11 +263,21 @@
     "equation",
     "boussinesq-buoyancy",
     "能動浮力を伴うBoussinesq渦度系",
-    "Boussinesq vorticity with active buoyancy"
+    "Boussinesq vorticity with active buoyancy",
+    "nma-equation-boussinesq-buoyancy"
   ],
   "last_updated": "2026-12-21",
+  "license": {
+    "name": "Per-resource terms; no blanket license asserted",
+    "spdx_id": "NOASSERTION",
+    "url": "https://hrkoyama.github.io/rights/"
+  },
   "name": "Boussinesq vorticity with active buoyancy",
   "persistent_id": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#nma-equation-boussinesq-buoyancy",
+  "provider": {
+    "organization": "NaN — Numerical Methods Atlas",
+    "url": "https://hrkoyama.github.io/numerical-methods-atlas/"
+  },
   "relationships": [
     {
       "target": "NMA-C-000140",

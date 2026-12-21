@@ -2,8 +2,14 @@
 {
   "atlas": {
     "description": {
-      "en": "Source-preserving metadata for chapter spatial-assembly-steps. See the original record for evidence and limitations."
+      "en": "NaN metadata entry for the chapter \"Spatial constructions: finite elements, residuals, characteristics and fractions\". Linked methods: Continuous P1 Galerkin FEM; Scalar residual distribution; Volume-of-fluid / VOF; Q1 FEM for scalar diffusion and mapped vector BVPs; Semi-Lagrangian transport: a limited prescribed sphere rotation. Linked code: 2D Poisson: CG, multigrid and P1 FEM; 2D spectral-element Poisson: P1 FEM comparison and h/p refinement; L-corner P1 FEM: grading and separate mesh distortion; Continuous P1 Galerkin FEM — code and checks; Scalar residual distribution — code and checks; Annular variable-viscosity vector PDE MMS; Rotated diffusion: full-tensor Q1, MG and AMG; Q1 FEM for scalar diffusion and mapped vector BVPs — code and checks; Williamson-type spherical rotation: tilted axes and pole crossing; Semi-Lagrangian transport: a limited prescribed sphere rotation — code and checks. Scope of linked resources: Reference sin(πx)sin(πy) on the unit square; refine CG/MG through 15/31/63 interior nodes and P1 FEM through 4/8/16 subdivisions. Independently evaluate FD maximum errors/true residuals and FEM element-interior L2/H1-seminorm errors."
     },
+    "discovery_description_sources": [
+      "/atlas/name",
+      "/atlas/records/0/resource_navigation/groups/methods",
+      "/atlas/records/0/resource_navigation/groups/code",
+      "/atlas/records/0/resource_navigation/groups/code"
+    ],
     "legacy_id": "spatial-assembly-steps",
     "metadata_author_scope": "Authors/contact describe the atlas metadata, not authorship of third-party publications or software.",
     "missing_metadata": [
@@ -18,6 +24,9 @@
     "name": {
       "en": "Spatial constructions: finite elements, residuals, characteristics and fractions",
       "ja": "空間の構成：有限要素・残差分配・特性線・体積率"
+    },
+    "original_metadata_description": {
+      "en": "Source-preserving metadata for chapter spatial-assembly-steps. See the original record for evidence and limitations."
     },
     "records": [
       {
@@ -378,7 +387,7 @@
     },
     "verification_scope": "Metadata conversion only. Saved results are inherited evidence; no new scientific execution or full-text review."
   },
-  "description": "Metadata record describing an atlas chapter resource. Source-preserving metadata for chapter spatial-assembly-steps. See the original record for evidence and limitations.",
+  "description": "NaN metadata entry for the chapter \"Spatial constructions: finite elements, residuals, characteristics and fractions\". Linked methods: Continuous P1 Galerkin FEM; Scalar residual distribution; Volume-of-fluid / VOF; Q1 FEM for scalar diffusion and mapped vector BVPs; Semi-Lagrangian transport: a limited prescribed sphere rotation. Linked code: 2D Poisson: CG, multigrid and P1 FEM; 2D spectral-element Poisson: P1 FEM comparison and h/p refinement; L-corner P1 FEM: grading and separate mesh distortion; Continuous P1 Galerkin FEM — code and checks; Scalar residual distribution — code and checks; Annular variable-viscosity vector PDE MMS; Rotated diffusion: full-tensor Q1, MG and AMG; Q1 FEM for scalar diffusion and mapped vector BVPs — code and checks; Williamson-type spherical rotation: tilted axes and pole crossing; Semi-Lagrangian transport: a limited prescribed sphere rotation — code and checks. Scope of linked resources: Reference sin(πx)sin(πy) on the unit square; refine CG/MG through 15/31/63 interior nodes and P1 FEM through 4/8/16 subdivisions. Independently evaluate FD maximum errors/true residuals and FEM element-interior L2/H1-seminorm errors.",
   "developed_by": [
     "Hiroshi Koyama (NaN metadata)"
   ],
@@ -391,6 +400,12 @@
         "access_level": "Open"
       }
     },
+    "citation": {
+      "scope": "Metadata entry; underlying sources retain their own authorship and citations.",
+      "title": "Spatial constructions: finite elements, residuals, characteristics and fractions",
+      "url": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#nma-chapter-spatial-assembly-steps"
+    },
+    "coverage": "Resource metadata for chapter spatial-assembly-steps. Original Japanese/English records and scientific evidence scope are retained.",
     "discoverability": {
       "authors": [
         {
@@ -453,12 +468,13 @@
         "updated_date": "2026-12-21"
       },
       "dataset_description": {
-        "dataset_summary": "Metadata record for chapter spatial-assembly-steps. Original scientific scope and rights are retained.",
+        "dataset_summary": "NaN metadata entry for the chapter \"Spatial constructions: finite elements, residuals, characteristics and fractions\". Linked methods: Continuous P1 Galerkin FEM; Scalar residual distribution; Volume-of-fluid / VOF; Q1 FEM for scalar diffusion and mapped vector BVPs; Semi-Lagrangian transport: a limited prescribed sphere rotation. Linked code: 2D Poisson: CG, multigrid and P1 FEM; 2D spectral-element Poisson: P1 FEM comparison and h/p refinement; L-corner P1 FEM: grading and separate mesh distortion; Continuous P1 Galerkin FEM — code and checks; Scalar residual distribution — code and checks; Annular variable-viscosity vector PDE MMS; Rotated diffusion: full-tensor Q1, MG and AMG; Q1 FEM for scalar diffusion and mapped vector BVPs — code and checks; Williamson-type spherical rotation: tilted axes and pole crossing; Semi-Lagrangian transport: a limited prescribed sphere rotation — code and checks. Scope of linked resources: Reference sin(πx)sin(πy) on the unit square; refine CG/MG through 15/31/63 interior nodes and P1 FEM through 4/8/16 subdivisions. Independently evaluate FD maximum errors/true residuals and FEM element-interior L2/H1-seminorm errors.",
         "keywords": [
           "chapter",
           "spatial-assembly-steps",
           "空間の構成：有限要素・残差分配・特性線・体積率",
-          "Spatial constructions: finite elements, residuals, characteristics and fractions"
+          "Spatial constructions: finite elements, residuals, characteristics and fractions",
+          "nma-chapter-spatial-assembly-steps"
         ]
       },
       "dataset_publisher": {
@@ -488,12 +504,36 @@
         "state": "Published"
       }
     },
+    "encoding": "UTF-8",
+    "formats": [
+      "JSON",
+      "Markdown"
+    ],
+    "product_type": "Data",
+    "schema_fields": [
+      "xCard",
+      "id",
+      "name",
+      "description",
+      "science",
+      "keywords",
+      "developed_by",
+      "persistent_id",
+      "relationships",
+      "io_contract",
+      "extension",
+      "atlas"
+    ],
     "supports_accessibility": "Yes",
     "supports_ai_usability": "No",
     "supports_discoverability": "Yes",
     "supports_governed_use": "No",
     "supports_interoperability": "No",
-    "supports_reusability": "No"
+    "supports_reusability": "No",
+    "use_governance": {
+      "policy_url": "https://hrkoyama.github.io/rights/",
+      "scope": "Consult original per-resource terms before reuse. No blanket permission for AI training or third-party redistribution is inferred."
+    }
   },
   "id": "nma-chapter-spatial-assembly-steps",
   "io_contract": {
@@ -514,11 +554,21 @@
     "chapter",
     "spatial-assembly-steps",
     "空間の構成：有限要素・残差分配・特性線・体積率",
-    "Spatial constructions: finite elements, residuals, characteristics and fractions"
+    "Spatial constructions: finite elements, residuals, characteristics and fractions",
+    "nma-chapter-spatial-assembly-steps"
   ],
   "last_updated": "2026-12-21",
+  "license": {
+    "name": "Per-resource terms; no blanket license asserted",
+    "spdx_id": "NOASSERTION",
+    "url": "https://hrkoyama.github.io/rights/"
+  },
   "name": "Spatial constructions: finite elements, residuals, characteristics and fractions",
   "persistent_id": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#nma-chapter-spatial-assembly-steps",
+  "provider": {
+    "organization": "NaN — Numerical Methods Atlas",
+    "url": "https://hrkoyama.github.io/numerical-methods-atlas/"
+  },
   "relationships": [],
   "science": [
     "applied-mathematics",
@@ -535,7 +585,7 @@
 
 # Spatial constructions: finite elements, residuals, characteristics and fractions
 
-Metadata record describing an atlas chapter resource. Source-preserving metadata for chapter spatial-assembly-steps. See the original record for evidence and limitations.
+NaN metadata entry for the chapter "Spatial constructions: finite elements, residuals, characteristics and fractions". Linked methods: Continuous P1 Galerkin FEM; Scalar residual distribution; Volume-of-fluid / VOF; Q1 FEM for scalar diffusion and mapped vector BVPs; Semi-Lagrangian transport: a limited prescribed sphere rotation. Linked code: 2D Poisson: CG, multigrid and P1 FEM; 2D spectral-element Poisson: P1 FEM comparison and h/p refinement; L-corner P1 FEM: grading and separate mesh distortion; Continuous P1 Galerkin FEM — code and checks; Scalar residual distribution — code and checks; Annular variable-viscosity vector PDE MMS; Rotated diffusion: full-tensor Q1, MG and AMG; Q1 FEM for scalar diffusion and mapped vector BVPs — code and checks; Williamson-type spherical rotation: tilted axes and pole crossing; Semi-Lagrangian transport: a limited prescribed sphere rotation — code and checks. Scope of linked resources: Reference sin(πx)sin(πy) on the unit square; refine CG/MG through 15/31/63 interior nodes and P1 FEM through 4/8/16 subdivisions. Independently evaluate FD maximum errors/true residuals and FEM element-interior L2/H1-seminorm errors.
 
 ## Identity and scope
 

@@ -2,8 +2,20 @@
 {
   "atlas": {
     "description": {
-      "en": "Source-preserving metadata for chapter periodic-forces. See the original record for evidence and limitations."
+      "en": "NaN metadata entry for the chapter \"From DFT to atomic forces: finite differences, independent references, force convergence and the BOMD interface\". Linked methods: Kohn–Sham density functional theory / DFT; Electronic-structure basis sets; Self-consistent field iteration / SCF; LDA, GGA and hybrid functionals; Pseudopotentials and PAW; Periodic electronic structure and k-point sampling; Kohn–Sham density functional theory / DFT; Electronic-structure basis sets; Self-consistent field iteration / SCF; LDA, GGA and hybrid functionals; Pseudopotentials and PAW; Periodic electronic structure and k-point sampling. Scope of linked resources: Methods explicitly bound to this problem by the common fixed-input execution example. Inspect its input for differences from the figure’s conditions. Linked equations: Local Kohn–Sham DFT; This execution’s formulation and conditions; Local Kohn–Sham DFT. Scope of linked resources: Representative local Kohn–Sham equations. Published examples cover spin-unpolarized exchange-only Dirac LDA for spherical helium and LDA exchange plus VWN5 correlation for fixed periodic He/He₂ cells. The radial atomic implementation and periodic PySCF workflows are separate series with different bases, boundaries and references. Inspect each input and validation record below; these examples do not validate GGA, hybrids, general materials or excited states. Representative equations related to this problem. See the image/problem conditions and each execution example for initial conditions, boundary conditions and parameters. Linked references: Periodic-He₂ forces: analytic derivatives, finite differences and BOMD interface — references and comparison conditions; Immutable periodic-helium energy and force reference audit; Periodic-He₂ forces: analytic derivatives, finite differences and BOMD interface — references and checks; Immutable periodic-helium energy and force reference audit. Scope of linked resources: Distinguish energy finite differences versus analytic forces, independent DFTK references and stored convergence checks for fixed He₂ configurations. This certifies no long-time first-principles MD accuracy. Linked code: Periodic-He₂ forces: analytic derivatives, finite differences and BOMD interface; Immutable periodic-helium energy and force reference audit; Periodic-He₂ forces: analytic derivatives, finite differences and BOMD interface — code and validation status. Scope of linked resources: Asymmetric two-He periodic cell with local GTH and LDA exchange plus VWN5. Compare PySCF analytic forces, including Gaussian-basis derivatives, with energy finite differences for all six coordinates and independent DFTK plane waves. Separate force basis, k-point, SCF and FFT refinement. BOMD coverage is a force interface and short step comparison; long NVE, CPMD and general materials remain unvalidated. Scope of linked resources: Representative test-problem figure; the problem page records conditions and provenance."
     },
+    "discovery_description_sources": [
+      "/atlas/name",
+      "/atlas/records/0/resource_navigation/groups/methods",
+      "/atlas/records/0/resource_navigation/groups/methods",
+      "/atlas/records/0/resource_navigation/groups/equations",
+      "/atlas/records/0/resource_navigation/groups/equations",
+      "/atlas/records/0/resource_navigation/groups/references",
+      "/atlas/records/0/resource_navigation/groups/references",
+      "/atlas/records/0/resource_navigation/groups/code",
+      "/atlas/records/0/resource_navigation/groups/code",
+      "/atlas/records/0/resource_navigation/groups/figures"
+    ],
     "legacy_id": "periodic-forces",
     "metadata_author_scope": "Authors/contact describe the atlas metadata, not authorship of third-party publications or software.",
     "missing_metadata": [
@@ -18,6 +30,9 @@
     "name": {
       "en": "From DFT to atomic forces: finite differences, independent references, force convergence and the BOMD interface",
       "ja": "DFTから原子間力へ：有限差分・独立参照・力の収束とBOMDへの接続"
+    },
+    "original_metadata_description": {
+      "en": "Source-preserving metadata for chapter periodic-forces. See the original record for evidence and limitations."
     },
     "records": [
       {
@@ -511,7 +526,7 @@
     },
     "verification_scope": "Metadata conversion only. Saved results are inherited evidence; no new scientific execution or full-text review."
   },
-  "description": "Metadata record describing an atlas chapter resource. Source-preserving metadata for chapter periodic-forces. See the original record for evidence and limitations.",
+  "description": "NaN metadata entry for the chapter \"From DFT to atomic forces: finite differences, independent references, force convergence and the BOMD interface\". Linked methods: Kohn–Sham density functional theory / DFT; Electronic-structure basis sets; Self-consistent field iteration / SCF; LDA, GGA and hybrid functionals; Pseudopotentials and PAW; Periodic electronic structure and k-point sampling; Kohn–Sham density functional theory / DFT; Electronic-structure basis sets; Self-consistent field iteration / SCF; LDA, GGA and hybrid functionals; Pseudopotentials and PAW; Periodic electronic structure and k-point sampling. Scope of linked resources: Methods explicitly bound to this problem by the common fixed-input execution example. Inspect its input for differences from the figure’s conditions. Linked equations: Local Kohn–Sham DFT; This execution’s formulation and conditions; Local Kohn–Sham DFT. Scope of linked resources: Representative local Kohn–Sham equations. Published examples cover spin-unpolarized exchange-only Dirac LDA for spherical helium and LDA exchange plus VWN5 correlation for fixed periodic He/He₂ cells. The radial atomic implementation and periodic PySCF workflows are separate series with different bases, boundaries and references. Inspect each input and validation record below; these examples do not validate GGA, hybrids, general materials or excited states. Representative equations related to this problem. See the image/problem conditions and each execution example for initial conditions, boundary conditions and parameters. Linked references: Periodic-He₂ forces: analytic derivatives, finite differences and BOMD interface — references and comparison conditions; Immutable periodic-helium energy and force reference audit; Periodic-He₂ forces: analytic derivatives, finite differences and BOMD interface — references and checks; Immutable periodic-helium energy and force reference audit. Scope of linked resources: Distinguish energy finite differences versus analytic forces, independent DFTK references and stored convergence checks for fixed He₂ configurations. This certifies no long-time first-principles MD accuracy. Linked code: Periodic-He₂ forces: analytic derivatives, finite differences and BOMD interface; Immutable periodic-helium energy and force reference audit; Periodic-He₂ forces: analytic derivatives, finite differences and BOMD interface — code and validation status. Scope of linked resources: Asymmetric two-He periodic cell with local GTH and LDA exchange plus VWN5. Compare PySCF analytic forces, including Gaussian-basis derivatives, with energy finite differences for all six coordinates and independent DFTK plane waves. Separate force basis, k-point, SCF and FFT refinement. BOMD coverage is a force interface and short step comparison; long NVE, CPMD and general materials remain unvalidated. Scope of linked resources: Representative test-problem figure; the problem page records conditions and provenance.",
   "developed_by": [
     "Hiroshi Koyama (NaN metadata)"
   ],
@@ -524,6 +539,12 @@
         "access_level": "Open"
       }
     },
+    "citation": {
+      "scope": "Metadata entry; underlying sources retain their own authorship and citations.",
+      "title": "From DFT to atomic forces: finite differences, independent references, force convergence and the BOMD interface",
+      "url": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#nma-chapter-periodic-forces"
+    },
+    "coverage": "Resource metadata for chapter periodic-forces. Original Japanese/English records and scientific evidence scope are retained.",
     "discoverability": {
       "authors": [
         {
@@ -586,12 +607,13 @@
         "updated_date": "2026-12-21"
       },
       "dataset_description": {
-        "dataset_summary": "Metadata record for chapter periodic-forces. Original scientific scope and rights are retained.",
+        "dataset_summary": "NaN metadata entry for the chapter \"From DFT to atomic forces: finite differences, independent references, force convergence and the BOMD interface\". Linked methods: Kohn–Sham density functional theory / DFT; Electronic-structure basis sets; Self-consistent field iteration / SCF; LDA, GGA and hybrid functionals; Pseudopotentials and PAW; Periodic electronic structure and k-point sampling; Kohn–Sham density functional theory / DFT; Electronic-structure basis sets; Self-consistent field iteration / SCF; LDA, GGA and hybrid functionals; Pseudopotentials and PAW; Periodic electronic structure and k-point sampling. Scope of linked resources: Methods explicitly bound to this problem by the common fixed-input execution example. Inspect its input for differences from the figure’s conditions. Linked equations: Local Kohn–Sham DFT; This execution’s formulation and conditions; Local Kohn–Sham DFT. Scope of linked resources: Representative local Kohn–Sham equations. Published examples cover spin-unpolarized exchange-only Dirac LDA for spherical helium and LDA exchange plus VWN5 correlation for fixed periodic He/He₂ cells. The radial atomic implementation and periodic PySCF workflows are separate series with different bases, boundaries and references. Inspect each input and validation record below; these examples do not validate GGA, hybrids, general materials or excited states. Representative equations related to this problem. See the image/problem conditions and each execution example for initial conditions, boundary conditions and parameters. Linked references: Periodic-He₂ forces: analytic derivatives, finite differences and BOMD interface — references and comparison conditions; Immutable periodic-helium energy and force reference audit; Periodic-He₂ forces: analytic derivatives, finite differences and BOMD interface — references and checks; Immutable periodic-helium energy and force reference audit. Scope of linked resources: Distinguish energy finite differences versus analytic forces, independent DFTK references and stored convergence checks for fixed He₂ configurations. This certifies no long-time first-principles MD accuracy. Linked code: Periodic-He₂ forces: analytic derivatives, finite differences and BOMD interface; Immutable periodic-helium energy and force reference audit; Periodic-He₂ forces: analytic derivatives, finite differences and BOMD interface — code and validation status. Scope of linked resources: Asymmetric two-He periodic cell with local GTH and LDA exchange plus VWN5. Compare PySCF analytic forces, including Gaussian-basis derivatives, with energy finite differences for all six coordinates and independent DFTK plane waves. Separate force basis, k-point, SCF and FFT refinement. BOMD coverage is a force interface and short step comparison; long NVE, CPMD and general materials remain unvalidated. Scope of linked resources: Representative test-problem figure; the problem page records conditions and provenance.",
         "keywords": [
           "chapter",
           "periodic-forces",
           "DFTから原子間力へ：有限差分・独立参照・力の収束とBOMDへの接続",
-          "From DFT to atomic forces: finite differences, independent references, force convergence and the BOMD interface"
+          "From DFT to atomic forces: finite differences, independent references, force convergence and the BOMD interface",
+          "nma-chapter-periodic-forces"
         ]
       },
       "dataset_publisher": {
@@ -621,12 +643,36 @@
         "state": "Published"
       }
     },
+    "encoding": "UTF-8",
+    "formats": [
+      "JSON",
+      "Markdown"
+    ],
+    "product_type": "Data",
+    "schema_fields": [
+      "xCard",
+      "id",
+      "name",
+      "description",
+      "science",
+      "keywords",
+      "developed_by",
+      "persistent_id",
+      "relationships",
+      "io_contract",
+      "extension",
+      "atlas"
+    ],
     "supports_accessibility": "Yes",
     "supports_ai_usability": "No",
     "supports_discoverability": "Yes",
     "supports_governed_use": "No",
     "supports_interoperability": "No",
-    "supports_reusability": "No"
+    "supports_reusability": "No",
+    "use_governance": {
+      "policy_url": "https://hrkoyama.github.io/rights/",
+      "scope": "Consult original per-resource terms before reuse. No blanket permission for AI training or third-party redistribution is inferred."
+    }
   },
   "id": "nma-chapter-periodic-forces",
   "io_contract": {
@@ -647,11 +693,21 @@
     "chapter",
     "periodic-forces",
     "DFTから原子間力へ：有限差分・独立参照・力の収束とBOMDへの接続",
-    "From DFT to atomic forces: finite differences, independent references, force convergence and the BOMD interface"
+    "From DFT to atomic forces: finite differences, independent references, force convergence and the BOMD interface",
+    "nma-chapter-periodic-forces"
   ],
   "last_updated": "2026-12-21",
+  "license": {
+    "name": "Per-resource terms; no blanket license asserted",
+    "spdx_id": "NOASSERTION",
+    "url": "https://hrkoyama.github.io/rights/"
+  },
   "name": "From DFT to atomic forces: finite differences, independent references, force convergence and the BOMD interface",
   "persistent_id": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#nma-chapter-periodic-forces",
+  "provider": {
+    "organization": "NaN — Numerical Methods Atlas",
+    "url": "https://hrkoyama.github.io/numerical-methods-atlas/"
+  },
   "relationships": [],
   "science": [
     "applied-mathematics",
@@ -668,7 +724,7 @@
 
 # From DFT to atomic forces: finite differences, independent references, force convergence and the BOMD interface
 
-Metadata record describing an atlas chapter resource. Source-preserving metadata for chapter periodic-forces. See the original record for evidence and limitations.
+NaN metadata entry for the chapter "From DFT to atomic forces: finite differences, independent references, force convergence and the BOMD interface". Linked methods: Kohn–Sham density functional theory / DFT; Electronic-structure basis sets; Self-consistent field iteration / SCF; LDA, GGA and hybrid functionals; Pseudopotentials and PAW; Periodic electronic structure and k-point sampling; Kohn–Sham density functional theory / DFT; Electronic-structure basis sets; Self-consistent field iteration / SCF; LDA, GGA and hybrid functionals; Pseudopotentials and PAW; Periodic electronic structure and k-point sampling. Scope of linked resources: Methods explicitly bound to this problem by the common fixed-input execution example. Inspect its input for differences from the figure’s conditions. Linked equations: Local Kohn–Sham DFT; This execution’s formulation and conditions; Local Kohn–Sham DFT. Scope of linked resources: Representative local Kohn–Sham equations. Published examples cover spin-unpolarized exchange-only Dirac LDA for spherical helium and LDA exchange plus VWN5 correlation for fixed periodic He/He₂ cells. The radial atomic implementation and periodic PySCF workflows are separate series with different bases, boundaries and references. Inspect each input and validation record below; these examples do not validate GGA, hybrids, general materials or excited states. Representative equations related to this problem. See the image/problem conditions and each execution example for initial conditions, boundary conditions and parameters. Linked references: Periodic-He₂ forces: analytic derivatives, finite differences and BOMD interface — references and comparison conditions; Immutable periodic-helium energy and force reference audit; Periodic-He₂ forces: analytic derivatives, finite differences and BOMD interface — references and checks; Immutable periodic-helium energy and force reference audit. Scope of linked resources: Distinguish energy finite differences versus analytic forces, independent DFTK references and stored convergence checks for fixed He₂ configurations. This certifies no long-time first-principles MD accuracy. Linked code: Periodic-He₂ forces: analytic derivatives, finite differences and BOMD interface; Immutable periodic-helium energy and force reference audit; Periodic-He₂ forces: analytic derivatives, finite differences and BOMD interface — code and validation status. Scope of linked resources: Asymmetric two-He periodic cell with local GTH and LDA exchange plus VWN5. Compare PySCF analytic forces, including Gaussian-basis derivatives, with energy finite differences for all six coordinates and independent DFTK plane waves. Separate force basis, k-point, SCF and FFT refinement. BOMD coverage is a force interface and short step comparison; long NVE, CPMD and general materials remain unvalidated. Scope of linked resources: Representative test-problem figure; the problem page records conditions and provenance.
 
 ## Identity and scope
 

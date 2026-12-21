@@ -2,8 +2,20 @@
 {
   "atlas": {
     "description": {
-      "en": "Source-preserving metadata for chapter validation-double-mach. See the original record for evidence and limitations."
+      "en": "NaN metadata entry for the chapter \"Double Mach reflection: lightweight grid verification\". Linked methods: Godunov-type finite volumes; HLL; Heun / SSPRK(2,2); HLL; Heun / SSPRK(2,2). Scope of linked resources: Distinguish the existing Godunov/HLL view from new piecewise-constant HLL plus Heun fixed inputs. Each execution links only the methods actually used in that computation. Linked equations: Compressible Euler equations; This execution’s formulation and conditions; Compressible Euler equations. Scope of linked resources: The one-dimensional conservative form. Consult each test for its equation of state, initial data and boundaries. Compressible Euler with the same Mach10 data and gamma1.4 is evolved over the full rectangle[0,4]×[0,1]. Linked references: Double Mach reflection — references and comparison conditions; Double Mach reflection: saved independent finite-grid numerical reference; Double Mach reflection: saved independent finite-grid numerical reference; Double Mach reflection: lightweight grid verification — references and checks; Double Mach reflection: saved independent finite-grid numerical reference. Scope of linked resources: Preserve the previously published coarse HLL view and add comparison with a saved reference from a separate finite-volume implementation. The reference is itself a finite-grid numerical solution, not an exact full-field solution or error bound. Scope of linked resources: Full 2D Euler finite volumes evolve the existing Double Mach initial/boundary data to T=.2 on64x16,128x32 and256x64 cells. Compare a separately written finite-grid reference, actual boundary-flux budgets, an upper incident-front position and a fixed near-wall region. Linked figures: Double Mach reflection; Double Mach reflection: lightweight grid verification. Scope of linked resources: Representative test-problem figure; the problem page records conditions and provenance."
     },
+    "discovery_description_sources": [
+      "/atlas/name",
+      "/atlas/records/0/resource_navigation/groups/methods",
+      "/atlas/records/0/resource_navigation/groups/methods",
+      "/atlas/records/0/resource_navigation/groups/equations",
+      "/atlas/records/0/resource_navigation/groups/equations",
+      "/atlas/records/0/resource_navigation/groups/references",
+      "/atlas/records/0/resource_navigation/groups/references",
+      "/atlas/records/0/resource_navigation/groups/code",
+      "/atlas/records/0/resource_navigation/groups/figures",
+      "/atlas/records/0/resource_navigation/groups/figures"
+    ],
     "legacy_id": "validation-double-mach",
     "metadata_author_scope": "Authors/contact describe the atlas metadata, not authorship of third-party publications or software.",
     "missing_metadata": [
@@ -18,6 +30,9 @@
     "name": {
       "en": "Double Mach reflection: lightweight grid verification",
       "ja": "Double Mach反射：多格子の軽量検証"
+    },
+    "original_metadata_description": {
+      "en": "Source-preserving metadata for chapter validation-double-mach. See the original record for evidence and limitations."
     },
     "records": [
       {
@@ -408,7 +423,7 @@
     },
     "verification_scope": "Metadata conversion only. Saved results are inherited evidence; no new scientific execution or full-text review."
   },
-  "description": "Metadata record describing an atlas chapter resource. Source-preserving metadata for chapter validation-double-mach. See the original record for evidence and limitations.",
+  "description": "NaN metadata entry for the chapter \"Double Mach reflection: lightweight grid verification\". Linked methods: Godunov-type finite volumes; HLL; Heun / SSPRK(2,2); HLL; Heun / SSPRK(2,2). Scope of linked resources: Distinguish the existing Godunov/HLL view from new piecewise-constant HLL plus Heun fixed inputs. Each execution links only the methods actually used in that computation. Linked equations: Compressible Euler equations; This execution’s formulation and conditions; Compressible Euler equations. Scope of linked resources: The one-dimensional conservative form. Consult each test for its equation of state, initial data and boundaries. Compressible Euler with the same Mach10 data and gamma1.4 is evolved over the full rectangle[0,4]×[0,1]. Linked references: Double Mach reflection — references and comparison conditions; Double Mach reflection: saved independent finite-grid numerical reference; Double Mach reflection: saved independent finite-grid numerical reference; Double Mach reflection: lightweight grid verification — references and checks; Double Mach reflection: saved independent finite-grid numerical reference. Scope of linked resources: Preserve the previously published coarse HLL view and add comparison with a saved reference from a separate finite-volume implementation. The reference is itself a finite-grid numerical solution, not an exact full-field solution or error bound. Scope of linked resources: Full 2D Euler finite volumes evolve the existing Double Mach initial/boundary data to T=.2 on64x16,128x32 and256x64 cells. Compare a separately written finite-grid reference, actual boundary-flux budgets, an upper incident-front position and a fixed near-wall region. Linked figures: Double Mach reflection; Double Mach reflection: lightweight grid verification. Scope of linked resources: Representative test-problem figure; the problem page records conditions and provenance.",
   "developed_by": [
     "Hiroshi Koyama (NaN metadata)"
   ],
@@ -421,6 +436,12 @@
         "access_level": "Open"
       }
     },
+    "citation": {
+      "scope": "Metadata entry; underlying sources retain their own authorship and citations.",
+      "title": "Double Mach reflection: lightweight grid verification",
+      "url": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#nma-chapter-validation-double-mach"
+    },
+    "coverage": "Resource metadata for chapter validation-double-mach. Original Japanese/English records and scientific evidence scope are retained.",
     "discoverability": {
       "authors": [
         {
@@ -483,12 +504,13 @@
         "updated_date": "2026-12-21"
       },
       "dataset_description": {
-        "dataset_summary": "Metadata record for chapter validation-double-mach. Original scientific scope and rights are retained.",
+        "dataset_summary": "NaN metadata entry for the chapter \"Double Mach reflection: lightweight grid verification\". Linked methods: Godunov-type finite volumes; HLL; Heun / SSPRK(2,2); HLL; Heun / SSPRK(2,2). Scope of linked resources: Distinguish the existing Godunov/HLL view from new piecewise-constant HLL plus Heun fixed inputs. Each execution links only the methods actually used in that computation. Linked equations: Compressible Euler equations; This execution’s formulation and conditions; Compressible Euler equations. Scope of linked resources: The one-dimensional conservative form. Consult each test for its equation of state, initial data and boundaries. Compressible Euler with the same Mach10 data and gamma1.4 is evolved over the full rectangle[0,4]×[0,1]. Linked references: Double Mach reflection — references and comparison conditions; Double Mach reflection: saved independent finite-grid numerical reference; Double Mach reflection: saved independent finite-grid numerical reference; Double Mach reflection: lightweight grid verification — references and checks; Double Mach reflection: saved independent finite-grid numerical reference. Scope of linked resources: Preserve the previously published coarse HLL view and add comparison with a saved reference from a separate finite-volume implementation. The reference is itself a finite-grid numerical solution, not an exact full-field solution or error bound. Scope of linked resources: Full 2D Euler finite volumes evolve the existing Double Mach initial/boundary data to T=.2 on64x16,128x32 and256x64 cells. Compare a separately written finite-grid reference, actual boundary-flux budgets, an upper incident-front position and a fixed near-wall region. Linked figures: Double Mach reflection; Double Mach reflection: lightweight grid verification. Scope of linked resources: Representative test-problem figure; the problem page records conditions and provenance.",
         "keywords": [
           "chapter",
           "validation-double-mach",
           "Double Mach反射：多格子の軽量検証",
-          "Double Mach reflection: lightweight grid verification"
+          "Double Mach reflection: lightweight grid verification",
+          "nma-chapter-validation-double-mach"
         ]
       },
       "dataset_publisher": {
@@ -518,12 +540,36 @@
         "state": "Published"
       }
     },
+    "encoding": "UTF-8",
+    "formats": [
+      "JSON",
+      "Markdown"
+    ],
+    "product_type": "Data",
+    "schema_fields": [
+      "xCard",
+      "id",
+      "name",
+      "description",
+      "science",
+      "keywords",
+      "developed_by",
+      "persistent_id",
+      "relationships",
+      "io_contract",
+      "extension",
+      "atlas"
+    ],
     "supports_accessibility": "Yes",
     "supports_ai_usability": "No",
     "supports_discoverability": "Yes",
     "supports_governed_use": "No",
     "supports_interoperability": "No",
-    "supports_reusability": "No"
+    "supports_reusability": "No",
+    "use_governance": {
+      "policy_url": "https://hrkoyama.github.io/rights/",
+      "scope": "Consult original per-resource terms before reuse. No blanket permission for AI training or third-party redistribution is inferred."
+    }
   },
   "id": "nma-chapter-validation-double-mach",
   "io_contract": {
@@ -544,11 +590,21 @@
     "chapter",
     "validation-double-mach",
     "Double Mach反射：多格子の軽量検証",
-    "Double Mach reflection: lightweight grid verification"
+    "Double Mach reflection: lightweight grid verification",
+    "nma-chapter-validation-double-mach"
   ],
   "last_updated": "2026-12-21",
+  "license": {
+    "name": "Per-resource terms; no blanket license asserted",
+    "spdx_id": "NOASSERTION",
+    "url": "https://hrkoyama.github.io/rights/"
+  },
   "name": "Double Mach reflection: lightweight grid verification",
   "persistent_id": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#nma-chapter-validation-double-mach",
+  "provider": {
+    "organization": "NaN — Numerical Methods Atlas",
+    "url": "https://hrkoyama.github.io/numerical-methods-atlas/"
+  },
   "relationships": [],
   "science": [
     "applied-mathematics",
@@ -565,7 +621,7 @@
 
 # Double Mach reflection: lightweight grid verification
 
-Metadata record describing an atlas chapter resource. Source-preserving metadata for chapter validation-double-mach. See the original record for evidence and limitations.
+NaN metadata entry for the chapter "Double Mach reflection: lightweight grid verification". Linked methods: Godunov-type finite volumes; HLL; Heun / SSPRK(2,2); HLL; Heun / SSPRK(2,2). Scope of linked resources: Distinguish the existing Godunov/HLL view from new piecewise-constant HLL plus Heun fixed inputs. Each execution links only the methods actually used in that computation. Linked equations: Compressible Euler equations; This execution’s formulation and conditions; Compressible Euler equations. Scope of linked resources: The one-dimensional conservative form. Consult each test for its equation of state, initial data and boundaries. Compressible Euler with the same Mach10 data and gamma1.4 is evolved over the full rectangle[0,4]×[0,1]. Linked references: Double Mach reflection — references and comparison conditions; Double Mach reflection: saved independent finite-grid numerical reference; Double Mach reflection: saved independent finite-grid numerical reference; Double Mach reflection: lightweight grid verification — references and checks; Double Mach reflection: saved independent finite-grid numerical reference. Scope of linked resources: Preserve the previously published coarse HLL view and add comparison with a saved reference from a separate finite-volume implementation. The reference is itself a finite-grid numerical solution, not an exact full-field solution or error bound. Scope of linked resources: Full 2D Euler finite volumes evolve the existing Double Mach initial/boundary data to T=.2 on64x16,128x32 and256x64 cells. Compare a separately written finite-grid reference, actual boundary-flux budgets, an upper incident-front position and a fixed near-wall region. Linked figures: Double Mach reflection; Double Mach reflection: lightweight grid verification. Scope of linked resources: Representative test-problem figure; the problem page records conditions and provenance.
 
 ## Identity and scope
 

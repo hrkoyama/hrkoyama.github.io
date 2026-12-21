@@ -2,9 +2,12 @@
 {
   "atlas": {
     "description": {
-      "en": "Closed homogeneous population-fraction SIR. Compare RK4 with independently implemented SciPy DOP853; check conservation, nonnegativity and time convergence. Excludes SEIR, spatial spread and calibration to observations.",
+      "en": "Metadata record describing an atlas case resource. Closed homogeneous population-fraction SIR. Compare RK4 with independently implemented SciPy DOP853; check conservation, nonnegativity and time convergence. Excludes SEIR, spatial spread and calibration to observations.",
       "ja": "閉鎖・均質な人口割合SIR。RK4と別実装のSciPy DOP853を比較。人口保存・非負性・時間収束を確認。SEIR・空間伝播・実データ較正は対象外。"
     },
+    "discovery_description_sources": [
+      "/atlas/name"
+    ],
     "identity": {
       "current_revision": "00",
       "id": "NMA-C-000153",
@@ -94,6 +97,10 @@
     "name": {
       "en": "SIR: independent DOP853 reference, conservation and convergence",
       "ja": "SIR：独立DOP853参照・人口保存・収束"
+    },
+    "original_metadata_description": {
+      "en": "Closed homogeneous population-fraction SIR. Compare RK4 with independently implemented SciPy DOP853; check conservation, nonnegativity and time convergence. Excludes SEIR, spatial spread and calibration to observations.",
+      "ja": "閉鎖・均質な人口割合SIR。RK4と別実装のSciPy DOP853を比較。人口保存・非負性・時間収束を確認。SEIR・空間伝播・実データ較正は対象外。"
     },
     "records": [
       {
@@ -329,6 +336,12 @@
         "access_level": "Open"
       }
     },
+    "citation": {
+      "scope": "Metadata entry; underlying sources retain their own authorship and citations.",
+      "title": "SIR: independent DOP853 reference, conservation and convergence",
+      "url": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#NMA-C-000153"
+    },
+    "coverage": "Resource metadata for case sir-epidemic. Original Japanese/English records and scientific evidence scope are retained.",
     "discoverability": {
       "authors": [
         {
@@ -391,13 +404,14 @@
         "updated_date": "2026-12-21"
       },
       "dataset_description": {
-        "dataset_summary": "Metadata record for case sir-epidemic. Original scientific scope and rights are retained.",
+        "dataset_summary": "Metadata record describing an atlas case resource. Closed homogeneous population-fraction SIR. Compare RK4 with independently implemented SciPy DOP853; check conservation, nonnegativity and time convergence. Excludes SEIR, spatial spread and calibration to observations.",
         "keywords": [
           "case",
           "sir-epidemic",
           "SIR：独立DOP853参照・人口保存・収束",
           "SIR: independent DOP853 reference, conservation and convergence",
-          "rk4"
+          "rk4",
+          "NMA-C-000153"
         ]
       },
       "dataset_publisher": {
@@ -427,12 +441,36 @@
         "state": "Published"
       }
     },
+    "encoding": "UTF-8",
+    "formats": [
+      "JSON",
+      "Markdown"
+    ],
+    "product_type": "Data",
+    "schema_fields": [
+      "xCard",
+      "id",
+      "name",
+      "description",
+      "science",
+      "keywords",
+      "developed_by",
+      "persistent_id",
+      "relationships",
+      "io_contract",
+      "extension",
+      "atlas"
+    ],
     "supports_accessibility": "Yes",
     "supports_ai_usability": "No",
     "supports_discoverability": "Yes",
     "supports_governed_use": "No",
     "supports_interoperability": "No",
-    "supports_reusability": "No"
+    "supports_reusability": "No",
+    "use_governance": {
+      "policy_url": "https://hrkoyama.github.io/rights/",
+      "scope": "Consult original per-resource terms before reuse. No blanket permission for AI training or third-party redistribution is inferred."
+    }
   },
   "id": "NMA-C-000153",
   "io_contract": {
@@ -454,11 +492,21 @@
     "sir-epidemic",
     "SIR：独立DOP853参照・人口保存・収束",
     "SIR: independent DOP853 reference, conservation and convergence",
-    "rk4"
+    "rk4",
+    "NMA-C-000153"
   ],
   "last_updated": "2026-12-21",
+  "license": {
+    "name": "Per-resource terms; no blanket license asserted",
+    "spdx_id": "NOASSERTION",
+    "url": "https://hrkoyama.github.io/rights/"
+  },
   "name": "SIR: independent DOP853 reference, conservation and convergence",
   "persistent_id": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#NMA-C-000153",
+  "provider": {
+    "organization": "NaN — Numerical Methods Atlas",
+    "url": "https://hrkoyama.github.io/numerical-methods-atlas/"
+  },
   "relationships": [
     {
       "target": "NMA-P-000143",

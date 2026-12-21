@@ -2,8 +2,14 @@
 {
   "atlas": {
     "description": {
-      "en": "Source-preserving metadata for chapter krylov-methods. See the original record for evidence and limitations."
+      "en": "NaN metadata entry for the chapter \"CG, GMRES and BiCGSTAB: follow the recurrences for the same Ax=b\". Linked methods: Conjugate gradients; Restarted GMRES; BiCGSTAB; Algebraic multigrid / AMG. Linked code: 2D Poisson: CG, multigrid and P1 FEM; Pure Neumann compatibility and mean gauge; Checkerboard diffusion: shared flux, MG and AMG; Rotated diffusion: full-tensor Q1, MG and AMG; Conjugate gradients — code and checks; Symmetric saddle systems and Schur preconditioning; Jacobian-free Newton–Krylov with analytic, central-FD and directional-AD products; Bratu sensitivity near the discrete fold; Matrix-free VJP for distributed Bratu coefficients; Restarted GMRES — code and checks; BiCGSTAB — code and checks. Scope of linked resources: Reference sin(πx)sin(πy) on the unit square; refine CG/MG through 15/31/63 interior nodes and P1 FEM through 4/8/16 subdivisions. Independently evaluate FD maximum errors/true residuals and FEM element-interior L2/H1-seminorm errors."
     },
+    "discovery_description_sources": [
+      "/atlas/name",
+      "/atlas/records/0/resource_navigation/groups/methods",
+      "/atlas/records/0/resource_navigation/groups/code",
+      "/atlas/records/0/resource_navigation/groups/code"
+    ],
     "legacy_id": "krylov-methods",
     "metadata_author_scope": "Authors/contact describe the atlas metadata, not authorship of third-party publications or software.",
     "missing_metadata": [
@@ -18,6 +24,9 @@
     "name": {
       "en": "CG, GMRES and BiCGSTAB: follow the recurrences for the same Ax=b",
       "ja": "CG・GMRES・BiCGSTAB：同じAx=bから反復式を比較する"
+    },
+    "original_metadata_description": {
+      "en": "Source-preserving metadata for chapter krylov-methods. See the original record for evidence and limitations."
     },
     "records": [
       {
@@ -399,7 +408,7 @@
     },
     "verification_scope": "Metadata conversion only. Saved results are inherited evidence; no new scientific execution or full-text review."
   },
-  "description": "Metadata record describing an atlas chapter resource. Source-preserving metadata for chapter krylov-methods. See the original record for evidence and limitations.",
+  "description": "NaN metadata entry for the chapter \"CG, GMRES and BiCGSTAB: follow the recurrences for the same Ax=b\". Linked methods: Conjugate gradients; Restarted GMRES; BiCGSTAB; Algebraic multigrid / AMG. Linked code: 2D Poisson: CG, multigrid and P1 FEM; Pure Neumann compatibility and mean gauge; Checkerboard diffusion: shared flux, MG and AMG; Rotated diffusion: full-tensor Q1, MG and AMG; Conjugate gradients — code and checks; Symmetric saddle systems and Schur preconditioning; Jacobian-free Newton–Krylov with analytic, central-FD and directional-AD products; Bratu sensitivity near the discrete fold; Matrix-free VJP for distributed Bratu coefficients; Restarted GMRES — code and checks; BiCGSTAB — code and checks. Scope of linked resources: Reference sin(πx)sin(πy) on the unit square; refine CG/MG through 15/31/63 interior nodes and P1 FEM through 4/8/16 subdivisions. Independently evaluate FD maximum errors/true residuals and FEM element-interior L2/H1-seminorm errors.",
   "developed_by": [
     "Hiroshi Koyama (NaN metadata)"
   ],
@@ -412,6 +421,12 @@
         "access_level": "Open"
       }
     },
+    "citation": {
+      "scope": "Metadata entry; underlying sources retain their own authorship and citations.",
+      "title": "CG, GMRES and BiCGSTAB: follow the recurrences for the same Ax=b",
+      "url": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#nma-chapter-krylov-methods"
+    },
+    "coverage": "Resource metadata for chapter krylov-methods. Original Japanese/English records and scientific evidence scope are retained.",
     "discoverability": {
       "authors": [
         {
@@ -474,12 +489,13 @@
         "updated_date": "2026-12-21"
       },
       "dataset_description": {
-        "dataset_summary": "Metadata record for chapter krylov-methods. Original scientific scope and rights are retained.",
+        "dataset_summary": "NaN metadata entry for the chapter \"CG, GMRES and BiCGSTAB: follow the recurrences for the same Ax=b\". Linked methods: Conjugate gradients; Restarted GMRES; BiCGSTAB; Algebraic multigrid / AMG. Linked code: 2D Poisson: CG, multigrid and P1 FEM; Pure Neumann compatibility and mean gauge; Checkerboard diffusion: shared flux, MG and AMG; Rotated diffusion: full-tensor Q1, MG and AMG; Conjugate gradients — code and checks; Symmetric saddle systems and Schur preconditioning; Jacobian-free Newton–Krylov with analytic, central-FD and directional-AD products; Bratu sensitivity near the discrete fold; Matrix-free VJP for distributed Bratu coefficients; Restarted GMRES — code and checks; BiCGSTAB — code and checks. Scope of linked resources: Reference sin(πx)sin(πy) on the unit square; refine CG/MG through 15/31/63 interior nodes and P1 FEM through 4/8/16 subdivisions. Independently evaluate FD maximum errors/true residuals and FEM element-interior L2/H1-seminorm errors.",
         "keywords": [
           "chapter",
           "krylov-methods",
           "CG・GMRES・BiCGSTAB：同じAx=bから反復式を比較する",
-          "CG, GMRES and BiCGSTAB: follow the recurrences for the same Ax=b"
+          "CG, GMRES and BiCGSTAB: follow the recurrences for the same Ax=b",
+          "nma-chapter-krylov-methods"
         ]
       },
       "dataset_publisher": {
@@ -509,12 +525,36 @@
         "state": "Published"
       }
     },
+    "encoding": "UTF-8",
+    "formats": [
+      "JSON",
+      "Markdown"
+    ],
+    "product_type": "Data",
+    "schema_fields": [
+      "xCard",
+      "id",
+      "name",
+      "description",
+      "science",
+      "keywords",
+      "developed_by",
+      "persistent_id",
+      "relationships",
+      "io_contract",
+      "extension",
+      "atlas"
+    ],
     "supports_accessibility": "Yes",
     "supports_ai_usability": "No",
     "supports_discoverability": "Yes",
     "supports_governed_use": "No",
     "supports_interoperability": "No",
-    "supports_reusability": "No"
+    "supports_reusability": "No",
+    "use_governance": {
+      "policy_url": "https://hrkoyama.github.io/rights/",
+      "scope": "Consult original per-resource terms before reuse. No blanket permission for AI training or third-party redistribution is inferred."
+    }
   },
   "id": "nma-chapter-krylov-methods",
   "io_contract": {
@@ -535,11 +575,21 @@
     "chapter",
     "krylov-methods",
     "CG・GMRES・BiCGSTAB：同じAx=bから反復式を比較する",
-    "CG, GMRES and BiCGSTAB: follow the recurrences for the same Ax=b"
+    "CG, GMRES and BiCGSTAB: follow the recurrences for the same Ax=b",
+    "nma-chapter-krylov-methods"
   ],
   "last_updated": "2026-12-21",
+  "license": {
+    "name": "Per-resource terms; no blanket license asserted",
+    "spdx_id": "NOASSERTION",
+    "url": "https://hrkoyama.github.io/rights/"
+  },
   "name": "CG, GMRES and BiCGSTAB: follow the recurrences for the same Ax=b",
   "persistent_id": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#nma-chapter-krylov-methods",
+  "provider": {
+    "organization": "NaN — Numerical Methods Atlas",
+    "url": "https://hrkoyama.github.io/numerical-methods-atlas/"
+  },
   "relationships": [],
   "science": [
     "applied-mathematics",
@@ -556,7 +606,7 @@
 
 # CG, GMRES and BiCGSTAB: follow the recurrences for the same Ax=b
 
-Metadata record describing an atlas chapter resource. Source-preserving metadata for chapter krylov-methods. See the original record for evidence and limitations.
+NaN metadata entry for the chapter "CG, GMRES and BiCGSTAB: follow the recurrences for the same Ax=b". Linked methods: Conjugate gradients; Restarted GMRES; BiCGSTAB; Algebraic multigrid / AMG. Linked code: 2D Poisson: CG, multigrid and P1 FEM; Pure Neumann compatibility and mean gauge; Checkerboard diffusion: shared flux, MG and AMG; Rotated diffusion: full-tensor Q1, MG and AMG; Conjugate gradients — code and checks; Symmetric saddle systems and Schur preconditioning; Jacobian-free Newton–Krylov with analytic, central-FD and directional-AD products; Bratu sensitivity near the discrete fold; Matrix-free VJP for distributed Bratu coefficients; Restarted GMRES — code and checks; BiCGSTAB — code and checks. Scope of linked resources: Reference sin(πx)sin(πy) on the unit square; refine CG/MG through 15/31/63 interior nodes and P1 FEM through 4/8/16 subdivisions. Independently evaluate FD maximum errors/true residuals and FEM element-interior L2/H1-seminorm errors.
 
 ## Identity and scope
 

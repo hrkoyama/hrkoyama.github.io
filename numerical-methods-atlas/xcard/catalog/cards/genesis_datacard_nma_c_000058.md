@@ -2,9 +2,12 @@
 {
   "atlas": {
     "description": {
-      "en": "Euler–Maruyama for scalar geometric Brownian motion. Coarse/fine steps and analytic endpoints share the same Brownian paths; measure strong RMS error across 4096 paths. Does not validate general SDEs, MCMC or weak convergence order.",
+      "en": "Metadata record describing an atlas case resource. Euler–Maruyama for scalar geometric Brownian motion. Coarse/fine steps and analytic endpoints share the same Brownian paths; measure strong RMS error across 4096 paths. Does not validate general SDEs, MCMC or weak convergence order.",
       "ja": "スカラー幾何Brown運動のEuler–Maruyama。粗細刻みと解析解で同じBrown運動を共有し、4096経路で強RMS誤差を測定。一般SDE・MCMC・弱収束次数は検証しない。"
     },
+    "discovery_description_sources": [
+      "/atlas/name"
+    ],
     "identity": {
       "current_revision": "00",
       "id": "NMA-C-000058",
@@ -89,6 +92,10 @@
     "name": {
       "en": "Itô SDE: strong convergence with coupled Brownian paths",
       "ja": "Itô SDE：共有Brown運動による強収束"
+    },
+    "original_metadata_description": {
+      "en": "Euler–Maruyama for scalar geometric Brownian motion. Coarse/fine steps and analytic endpoints share the same Brownian paths; measure strong RMS error across 4096 paths. Does not validate general SDEs, MCMC or weak convergence order.",
+      "ja": "スカラー幾何Brown運動のEuler–Maruyama。粗細刻みと解析解で同じBrown運動を共有し、4096経路で強RMS誤差を測定。一般SDE・MCMC・弱収束次数は検証しない。"
     },
     "records": [
       {
@@ -324,6 +331,12 @@
         "access_level": "Open"
       }
     },
+    "citation": {
+      "scope": "Metadata entry; underlying sources retain their own authorship and citations.",
+      "title": "Itô SDE: strong convergence with coupled Brownian paths",
+      "url": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#NMA-C-000058"
+    },
+    "coverage": "Resource metadata for case gbm-sde. Original Japanese/English records and scientific evidence scope are retained.",
     "discoverability": {
       "authors": [
         {
@@ -386,13 +399,14 @@
         "updated_date": "2026-12-21"
       },
       "dataset_description": {
-        "dataset_summary": "Metadata record for case gbm-sde. Original scientific scope and rights are retained.",
+        "dataset_summary": "Metadata record describing an atlas case resource. Euler–Maruyama for scalar geometric Brownian motion. Coarse/fine steps and analytic endpoints share the same Brownian paths; measure strong RMS error across 4096 paths. Does not validate general SDEs, MCMC or weak convergence order.",
         "keywords": [
           "case",
           "gbm-sde",
           "Itô SDE：共有Brown運動による強収束",
           "Itô SDE: strong convergence with coupled Brownian paths",
-          "sde"
+          "sde",
+          "NMA-C-000058"
         ]
       },
       "dataset_publisher": {
@@ -422,12 +436,36 @@
         "state": "Published"
       }
     },
+    "encoding": "UTF-8",
+    "formats": [
+      "JSON",
+      "Markdown"
+    ],
+    "product_type": "Data",
+    "schema_fields": [
+      "xCard",
+      "id",
+      "name",
+      "description",
+      "science",
+      "keywords",
+      "developed_by",
+      "persistent_id",
+      "relationships",
+      "io_contract",
+      "extension",
+      "atlas"
+    ],
     "supports_accessibility": "Yes",
     "supports_ai_usability": "No",
     "supports_discoverability": "Yes",
     "supports_governed_use": "No",
     "supports_interoperability": "No",
-    "supports_reusability": "No"
+    "supports_reusability": "No",
+    "use_governance": {
+      "policy_url": "https://hrkoyama.github.io/rights/",
+      "scope": "Consult original per-resource terms before reuse. No blanket permission for AI training or third-party redistribution is inferred."
+    }
   },
   "id": "NMA-C-000058",
   "io_contract": {
@@ -449,11 +487,21 @@
     "gbm-sde",
     "Itô SDE：共有Brown運動による強収束",
     "Itô SDE: strong convergence with coupled Brownian paths",
-    "sde"
+    "sde",
+    "NMA-C-000058"
   ],
   "last_updated": "2026-12-21",
+  "license": {
+    "name": "Per-resource terms; no blanket license asserted",
+    "spdx_id": "NOASSERTION",
+    "url": "https://hrkoyama.github.io/rights/"
+  },
   "name": "Itô SDE: strong convergence with coupled Brownian paths",
   "persistent_id": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#NMA-C-000058",
+  "provider": {
+    "organization": "NaN — Numerical Methods Atlas",
+    "url": "https://hrkoyama.github.io/numerical-methods-atlas/"
+  },
   "relationships": [
     {
       "target": "NMA-P-000048",

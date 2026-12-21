@@ -2,9 +2,13 @@
 {
   "atlas": {
     "description": {
-      "en": "Use the tensor form of the VEF closure. Retain the full three-dimensional angular measure in two-dimensional space and check off-diagonal pressure and flux.",
+      "en": "Metadata record describing an atlas method resource. Use the tensor form of the VEF closure. Retain the full three-dimensional angular measure in two-dimensional space and check off-diagonal pressure and flux. Pointwise M1 comparison is a closure diagnostic; no M1 PDE is solved. This is not a reproduction of Athena, short characteristics, shadows, crossing beams, RHD or boundary closures, and does not claim exact fixed-grid HO/LO agreement or universal convergence rates.",
       "ja": "VEFの多次元でのテンソル閉包を用います。2D空間でも3D角度測度を保ち、非対角成分を含む圧力と流束を確認します。"
     },
+    "discovery_description_sources": [
+      "/atlas/name",
+      "/atlas/records/0/limitations"
+    ],
     "legacy_id": "variable-eddington-tensor",
     "metadata_author_scope": "Authors/contact describe the atlas metadata, not authorship of third-party publications or software.",
     "missing_metadata": [
@@ -19,6 +23,10 @@
     "name": {
       "en": "Variable Eddington tensor (VET)",
       "ja": "可変Eddingtonテンソル（VET）"
+    },
+    "original_metadata_description": {
+      "en": "Use the tensor form of the VEF closure. Retain the full three-dimensional angular measure in two-dimensional space and check off-diagonal pressure and flux.",
+      "ja": "VEFの多次元でのテンソル閉包を用います。2D空間でも3D角度測度を保ち、非対角成分を含む圧力と流束を確認します。"
     },
     "records": [
       {
@@ -122,7 +130,7 @@
     },
     "verification_scope": "Metadata conversion only. Saved results are inherited evidence; no new scientific execution or full-text review."
   },
-  "description": "Metadata record describing an atlas method resource. Use the tensor form of the VEF closure. Retain the full three-dimensional angular measure in two-dimensional space and check off-diagonal pressure and flux.",
+  "description": "Metadata record describing an atlas method resource. Use the tensor form of the VEF closure. Retain the full three-dimensional angular measure in two-dimensional space and check off-diagonal pressure and flux. Pointwise M1 comparison is a closure diagnostic; no M1 PDE is solved. This is not a reproduction of Athena, short characteristics, shadows, crossing beams, RHD or boundary closures, and does not claim exact fixed-grid HO/LO agreement or universal convergence rates.",
   "developed_by": [
     "Hiroshi Koyama (NaN metadata)"
   ],
@@ -135,6 +143,12 @@
         "access_level": "Open"
       }
     },
+    "citation": {
+      "scope": "Metadata entry; underlying sources retain their own authorship and citations.",
+      "title": "Variable Eddington tensor (VET)",
+      "url": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#nma-method-variable-eddington-tensor"
+    },
+    "coverage": "Resource metadata for method variable-eddington-tensor. Original Japanese/English records and scientific evidence scope are retained.",
     "discoverability": {
       "authors": [
         {
@@ -197,7 +211,7 @@
         "updated_date": "2026-12-21"
       },
       "dataset_description": {
-        "dataset_summary": "Metadata record for method variable-eddington-tensor. Original scientific scope and rights are retained.",
+        "dataset_summary": "Metadata record describing an atlas method resource. Use the tensor form of the VEF closure. Retain the full three-dimensional angular measure in two-dimensional space and check off-diagonal pressure and flux. Pointwise M1 comparison is a closure diagnostic; no M1 PDE is solved. This is not a reproduction of Athena, short characteristics, shadows, crossing beams, RHD or boundary closures, and does not claim exact fixed-grid HO/LO agreement or universal convergence rates.",
         "keywords": [
           "method",
           "variable-eddington-tensor",
@@ -206,7 +220,8 @@
           "VET",
           "variable Eddington tensor",
           "可変エディントンテンソル",
-          "transport-derived closure"
+          "transport-derived closure",
+          "nma-method-variable-eddington-tensor"
         ]
       },
       "dataset_publisher": {
@@ -236,12 +251,36 @@
         "state": "Published"
       }
     },
+    "encoding": "UTF-8",
+    "formats": [
+      "JSON",
+      "Markdown"
+    ],
+    "product_type": "Data",
+    "schema_fields": [
+      "xCard",
+      "id",
+      "name",
+      "description",
+      "science",
+      "keywords",
+      "developed_by",
+      "persistent_id",
+      "relationships",
+      "io_contract",
+      "extension",
+      "atlas"
+    ],
     "supports_accessibility": "Yes",
     "supports_ai_usability": "No",
     "supports_discoverability": "Yes",
     "supports_governed_use": "No",
     "supports_interoperability": "No",
-    "supports_reusability": "No"
+    "supports_reusability": "No",
+    "use_governance": {
+      "policy_url": "https://hrkoyama.github.io/rights/",
+      "scope": "Consult original per-resource terms before reuse. No blanket permission for AI training or third-party redistribution is inferred."
+    }
   },
   "id": "nma-method-variable-eddington-tensor",
   "io_contract": {
@@ -266,11 +305,21 @@
     "VET",
     "variable Eddington tensor",
     "可変エディントンテンソル",
-    "transport-derived closure"
+    "transport-derived closure",
+    "nma-method-variable-eddington-tensor"
   ],
   "last_updated": "2026-12-21",
+  "license": {
+    "name": "Per-resource terms; no blanket license asserted",
+    "spdx_id": "NOASSERTION",
+    "url": "https://hrkoyama.github.io/rights/"
+  },
   "name": "Variable Eddington tensor (VET)",
   "persistent_id": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#nma-method-variable-eddington-tensor",
+  "provider": {
+    "organization": "NaN — Numerical Methods Atlas",
+    "url": "https://hrkoyama.github.io/numerical-methods-atlas/"
+  },
   "relationships": [],
   "science": [
     "applied-mathematics",
@@ -287,7 +336,7 @@
 
 # Variable Eddington tensor (VET)
 
-Metadata record describing an atlas method resource. Use the tensor form of the VEF closure. Retain the full three-dimensional angular measure in two-dimensional space and check off-diagonal pressure and flux.
+Metadata record describing an atlas method resource. Use the tensor form of the VEF closure. Retain the full three-dimensional angular measure in two-dimensional space and check off-diagonal pressure and flux. Pointwise M1 comparison is a closure diagnostic; no M1 PDE is solved. This is not a reproduction of Athena, short characteristics, shadows, crossing beams, RHD or boundary closures, and does not claim exact fixed-grid HO/LO agreement or universal convergence rates.
 
 ## Identity and scope
 

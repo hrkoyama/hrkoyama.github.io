@@ -2,8 +2,16 @@
 {
   "atlas": {
     "description": {
-      "en": "Source-preserving metadata for reference-solution noh. See the original record for evidence and limitations."
+      "en": "NaN metadata entry for the reference solution \"Noh cold-inflow shock: planar, cylindrical and spherical symmetry\". Ideal-gas Euler, gamma=5/3, rho0=1, inward speed 1, p0=0; r in [0,1], t=0.6. Planar (d=1), cylindrical-radial (d=2) and spherical-radial (d=3) finite-volume calculations without a pressure floor. The spherical color picture is a central section of one-dimensional radial data, not a Cartesian three-dimensional computation. A separate full-square2D Cartesian calculation uses [-.5,.5]^2 with32²/64²/128² cells, both momenta and no radial reduction. Its density-cell reference is shock-split quadrature, checked at orders64/128. Analytic continuous solution and independently evaluated ExactPack values. Conserved-volume averages are the FV reference; primitive pressure of a conserved average is distinguished from averaged analytic pressure. The PDE numerical solution is Atlas original code. Model identifier: euler. Reference formula: s=(gamma-1)/2=1/3; rho2=4^d; u2=0; p2=4^d/3; r_s=t/3; upstream rho=(1+t/r)^(d-1), u=-1, p=0. Published parameters: {\"cartesian_2d_grids\": [32, 64, 128], \"gamma\": 1.6666666666666667, \"geometry_dimensions\": [1, 2, 3], \"inward_speed\": 1.0, \"p0\": 0.0, \"rho0\": 1.0, \"time\": 0.6}."
     },
+    "discovery_description_sources": [
+      "/atlas/name",
+      "/atlas/records/0/assumptions",
+      "/atlas/records/0/reference_scope",
+      "/atlas/records/0/model",
+      "/atlas/records/0/formula",
+      "/atlas/records/0/parameters"
+    ],
     "legacy_id": "noh",
     "metadata_author_scope": "Authors/contact describe the atlas metadata, not authorship of third-party publications or software.",
     "missing_metadata": [
@@ -18,6 +26,9 @@
     "name": {
       "en": "Noh cold-inflow shock: planar, cylindrical and spherical symmetry",
       "ja": "Nohの冷たい流入衝撃波：平面・円筒・球対称"
+    },
+    "original_metadata_description": {
+      "en": "Source-preserving metadata for reference-solution noh. See the original record for evidence and limitations."
     },
     "records": [
       {
@@ -206,7 +217,7 @@
     },
     "verification_scope": "Metadata conversion only. Saved results are inherited evidence; no new scientific execution or full-text review."
   },
-  "description": "Metadata record describing an atlas reference-solution resource. Source-preserving metadata for reference-solution noh. See the original record for evidence and limitations.",
+  "description": "NaN metadata entry for the reference solution \"Noh cold-inflow shock: planar, cylindrical and spherical symmetry\". Ideal-gas Euler, gamma=5/3, rho0=1, inward speed 1, p0=0; r in [0,1], t=0.6. Planar (d=1), cylindrical-radial (d=2) and spherical-radial (d=3) finite-volume calculations without a pressure floor. The spherical color picture is a central section of one-dimensional radial data, not a Cartesian three-dimensional computation. A separate full-square2D Cartesian calculation uses [-.5,.5]^2 with32²/64²/128² cells, both momenta and no radial reduction. Its density-cell reference is shock-split quadrature, checked at orders64/128. Analytic continuous solution and independently evaluated ExactPack values. Conserved-volume averages are the FV reference; primitive pressure of a conserved average is distinguished from averaged analytic pressure. The PDE numerical solution is Atlas original code. Model identifier: euler. Reference formula: s=(gamma-1)/2=1/3; rho2=4^d; u2=0; p2=4^d/3; r_s=t/3; upstream rho=(1+t/r)^(d-1), u=-1, p=0. Published parameters: {\"cartesian_2d_grids\": [32, 64, 128], \"gamma\": 1.6666666666666667, \"geometry_dimensions\": [1, 2, 3], \"inward_speed\": 1.0, \"p0\": 0.0, \"rho0\": 1.0, \"time\": 0.6}.",
   "developed_by": [
     "Hiroshi Koyama (NaN metadata)"
   ],
@@ -219,6 +230,12 @@
         "access_level": "Open"
       }
     },
+    "citation": {
+      "scope": "Metadata entry; underlying sources retain their own authorship and citations.",
+      "title": "Noh cold-inflow shock: planar, cylindrical and spherical symmetry",
+      "url": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#nma-reference-solution-noh"
+    },
+    "coverage": "Resource metadata for reference-solution noh. Original Japanese/English records and scientific evidence scope are retained.",
     "discoverability": {
       "authors": [
         {
@@ -281,12 +298,13 @@
         "updated_date": "2026-12-21"
       },
       "dataset_description": {
-        "dataset_summary": "Metadata record for reference-solution noh. Original scientific scope and rights are retained.",
+        "dataset_summary": "NaN metadata entry for the reference solution \"Noh cold-inflow shock: planar, cylindrical and spherical symmetry\". Ideal-gas Euler, gamma=5/3, rho0=1, inward speed 1, p0=0; r in [0,1], t=0.6. Planar (d=1), cylindrical-radial (d=2) and spherical-radial (d=3) finite-volume calculations without a pressure floor. The spherical color picture is a central section of one-dimensional radial data, not a Cartesian three-dimensional computation. A separate full-square2D Cartesian calculation uses [-.5,.5]^2 with32²/64²/128² cells, both momenta and no radial reduction. Its density-cell reference is shock-split quadrature, checked at orders64/128. Analytic continuous solution and independently evaluated ExactPack values. Conserved-volume averages are the FV reference; primitive pressure of a conserved average is distinguished from averaged analytic pressure. The PDE numerical solution is Atlas original code. Model identifier: euler. Reference formula: s=(gamma-1)/2=1/3; rho2=4^d; u2=0; p2=4^d/3; r_s=t/3; upstream rho=(1+t/r)^(d-1), u=-1, p=0. Published parameters: {\"cartesian_2d_grids\": [32, 64, 128], \"gamma\": 1.6666666666666667, \"geometry_dimensions\": [1, 2, 3], \"inward_speed\": 1.0, \"p0\": 0.0, \"rho0\": 1.0, \"time\": 0.6}.",
         "keywords": [
           "reference-solution",
           "noh",
           "Nohの冷たい流入衝撃波：平面・円筒・球対称",
-          "Noh cold-inflow shock: planar, cylindrical and spherical symmetry"
+          "Noh cold-inflow shock: planar, cylindrical and spherical symmetry",
+          "nma-reference-solution-noh"
         ]
       },
       "dataset_publisher": {
@@ -316,12 +334,36 @@
         "state": "Published"
       }
     },
+    "encoding": "UTF-8",
+    "formats": [
+      "JSON",
+      "Markdown"
+    ],
+    "product_type": "Data",
+    "schema_fields": [
+      "xCard",
+      "id",
+      "name",
+      "description",
+      "science",
+      "keywords",
+      "developed_by",
+      "persistent_id",
+      "relationships",
+      "io_contract",
+      "extension",
+      "atlas"
+    ],
     "supports_accessibility": "Yes",
     "supports_ai_usability": "No",
     "supports_discoverability": "Yes",
     "supports_governed_use": "No",
     "supports_interoperability": "No",
-    "supports_reusability": "No"
+    "supports_reusability": "No",
+    "use_governance": {
+      "policy_url": "https://hrkoyama.github.io/rights/",
+      "scope": "Consult original per-resource terms before reuse. No blanket permission for AI training or third-party redistribution is inferred."
+    }
   },
   "id": "nma-reference-solution-noh",
   "io_contract": {
@@ -342,11 +384,21 @@
     "reference-solution",
     "noh",
     "Nohの冷たい流入衝撃波：平面・円筒・球対称",
-    "Noh cold-inflow shock: planar, cylindrical and spherical symmetry"
+    "Noh cold-inflow shock: planar, cylindrical and spherical symmetry",
+    "nma-reference-solution-noh"
   ],
   "last_updated": "2026-12-21",
+  "license": {
+    "name": "Per-resource terms; no blanket license asserted",
+    "spdx_id": "NOASSERTION",
+    "url": "https://hrkoyama.github.io/rights/"
+  },
   "name": "Noh cold-inflow shock: planar, cylindrical and spherical symmetry",
   "persistent_id": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#nma-reference-solution-noh",
+  "provider": {
+    "organization": "NaN — Numerical Methods Atlas",
+    "url": "https://hrkoyama.github.io/numerical-methods-atlas/"
+  },
   "relationships": [],
   "science": [
     "applied-mathematics",
@@ -363,7 +415,7 @@
 
 # Noh cold-inflow shock: planar, cylindrical and spherical symmetry
 
-Metadata record describing an atlas reference-solution resource. Source-preserving metadata for reference-solution noh. See the original record for evidence and limitations.
+NaN metadata entry for the reference solution "Noh cold-inflow shock: planar, cylindrical and spherical symmetry". Ideal-gas Euler, gamma=5/3, rho0=1, inward speed 1, p0=0; r in [0,1], t=0.6. Planar (d=1), cylindrical-radial (d=2) and spherical-radial (d=3) finite-volume calculations without a pressure floor. The spherical color picture is a central section of one-dimensional radial data, not a Cartesian three-dimensional computation. A separate full-square2D Cartesian calculation uses [-.5,.5]^2 with32²/64²/128² cells, both momenta and no radial reduction. Its density-cell reference is shock-split quadrature, checked at orders64/128. Analytic continuous solution and independently evaluated ExactPack values. Conserved-volume averages are the FV reference; primitive pressure of a conserved average is distinguished from averaged analytic pressure. The PDE numerical solution is Atlas original code. Model identifier: euler. Reference formula: s=(gamma-1)/2=1/3; rho2=4^d; u2=0; p2=4^d/3; r_s=t/3; upstream rho=(1+t/r)^(d-1), u=-1, p=0. Published parameters: {"cartesian_2d_grids": [32, 64, 128], "gamma": 1.6666666666666667, "geometry_dimensions": [1, 2, 3], "inward_speed": 1.0, "p0": 0.0, "rho0": 1.0, "time": 0.6}.
 
 ## Identity and scope
 

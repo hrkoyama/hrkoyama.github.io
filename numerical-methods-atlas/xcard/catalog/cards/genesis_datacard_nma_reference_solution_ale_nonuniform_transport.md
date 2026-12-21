@@ -2,8 +2,16 @@
 {
   "atlas": {
     "description": {
-      "en": "Source-preserving metadata for reference-solution ale-nonuniform-transport. See the original record for evidence and limitations."
+      "en": "NaN metadata entry for the reference solution \"ALE: analytic moving-cell integrals and separate time reference\". Periodic unit interval, speed.7,q0=1+.2sin(2pi x), grid speed .2sin(2pi xi)cos(2pi t),N40/80/160,T1. Separate N40,T.25 time series32/64/128steps. Integrate q(x,t)=1+.2sin[2pi(x-.7t)] between the actual saved primary faces. Separately record geometry error against analytic face positions. Time checks use independent DOP853 at two tolerances for the same FV ODE. Distinguish analytic continuous moving-cell integrals from a time-only independent reference of the same semidiscrete system. Actual nonuniform moving volumes evolve, but this remains a1D scalar problem; its x-t image does not validate2D fluid dynamics or Euler/remap. Model identifier: ale-scalar-transport. Reference formula: x(xi,t)=xi+.2*sin(2*pi*xi)*sin(2*pi*t)/(2*pi); m_i=integral_[x_i,x_(i+1)](1+.2*sin(2*pi*(x-.7*t)))dx. Published parameters: {\"grids\": [40, 80, 160], \"mesh_motion_amplitude\": 0.2, \"spatial_dimension\": 1, \"speed\": 0.7, \"time\": 1, \"time_probe_final_time\": 0.25, \"time_probe_grid\": 40, \"time_probe_steps\": [32, 64, 128]}."
     },
+    "discovery_description_sources": [
+      "/atlas/name",
+      "/atlas/records/0/assumptions",
+      "/atlas/records/0/reference_scope",
+      "/atlas/records/0/model",
+      "/atlas/records/0/formula",
+      "/atlas/records/0/parameters"
+    ],
     "legacy_id": "ale-nonuniform-transport",
     "metadata_author_scope": "Authors/contact describe the atlas metadata, not authorship of third-party publications or software.",
     "missing_metadata": [
@@ -18,6 +26,9 @@
     "name": {
       "en": "ALE: analytic moving-cell integrals and separate time reference",
       "ja": "ALE：実際の移動セル上の解析積分と時間参照"
+    },
+    "original_metadata_description": {
+      "en": "Source-preserving metadata for reference-solution ale-nonuniform-transport. See the original record for evidence and limitations."
     },
     "records": [
       {
@@ -169,7 +180,7 @@
     },
     "verification_scope": "Metadata conversion only. Saved results are inherited evidence; no new scientific execution or full-text review."
   },
-  "description": "Metadata record describing an atlas reference-solution resource. Source-preserving metadata for reference-solution ale-nonuniform-transport. See the original record for evidence and limitations.",
+  "description": "NaN metadata entry for the reference solution \"ALE: analytic moving-cell integrals and separate time reference\". Periodic unit interval, speed.7,q0=1+.2sin(2pi x), grid speed .2sin(2pi xi)cos(2pi t),N40/80/160,T1. Separate N40,T.25 time series32/64/128steps. Integrate q(x,t)=1+.2sin[2pi(x-.7t)] between the actual saved primary faces. Separately record geometry error against analytic face positions. Time checks use independent DOP853 at two tolerances for the same FV ODE. Distinguish analytic continuous moving-cell integrals from a time-only independent reference of the same semidiscrete system. Actual nonuniform moving volumes evolve, but this remains a1D scalar problem; its x-t image does not validate2D fluid dynamics or Euler/remap. Model identifier: ale-scalar-transport. Reference formula: x(xi,t)=xi+.2*sin(2*pi*xi)*sin(2*pi*t)/(2*pi); m_i=integral_[x_i,x_(i+1)](1+.2*sin(2*pi*(x-.7*t)))dx. Published parameters: {\"grids\": [40, 80, 160], \"mesh_motion_amplitude\": 0.2, \"spatial_dimension\": 1, \"speed\": 0.7, \"time\": 1, \"time_probe_final_time\": 0.25, \"time_probe_grid\": 40, \"time_probe_steps\": [32, 64, 128]}.",
   "developed_by": [
     "Hiroshi Koyama (NaN metadata)"
   ],
@@ -182,6 +193,12 @@
         "access_level": "Open"
       }
     },
+    "citation": {
+      "scope": "Metadata entry; underlying sources retain their own authorship and citations.",
+      "title": "ALE: analytic moving-cell integrals and separate time reference",
+      "url": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#nma-reference-solution-ale-nonuniform-transport"
+    },
+    "coverage": "Resource metadata for reference-solution ale-nonuniform-transport. Original Japanese/English records and scientific evidence scope are retained.",
     "discoverability": {
       "authors": [
         {
@@ -244,12 +261,13 @@
         "updated_date": "2026-12-21"
       },
       "dataset_description": {
-        "dataset_summary": "Metadata record for reference-solution ale-nonuniform-transport. Original scientific scope and rights are retained.",
+        "dataset_summary": "NaN metadata entry for the reference solution \"ALE: analytic moving-cell integrals and separate time reference\". Periodic unit interval, speed.7,q0=1+.2sin(2pi x), grid speed .2sin(2pi xi)cos(2pi t),N40/80/160,T1. Separate N40,T.25 time series32/64/128steps. Integrate q(x,t)=1+.2sin[2pi(x-.7t)] between the actual saved primary faces. Separately record geometry error against analytic face positions. Time checks use independent DOP853 at two tolerances for the same FV ODE. Distinguish analytic continuous moving-cell integrals from a time-only independent reference of the same semidiscrete system. Actual nonuniform moving volumes evolve, but this remains a1D scalar problem; its x-t image does not validate2D fluid dynamics or Euler/remap. Model identifier: ale-scalar-transport. Reference formula: x(xi,t)=xi+.2*sin(2*pi*xi)*sin(2*pi*t)/(2*pi); m_i=integral_[x_i,x_(i+1)](1+.2*sin(2*pi*(x-.7*t)))dx. Published parameters: {\"grids\": [40, 80, 160], \"mesh_motion_amplitude\": 0.2, \"spatial_dimension\": 1, \"speed\": 0.7, \"time\": 1, \"time_probe_final_time\": 0.25, \"time_probe_grid\": 40, \"time_probe_steps\": [32, 64, 128]}.",
         "keywords": [
           "reference-solution",
           "ale-nonuniform-transport",
           "ALE：実際の移動セル上の解析積分と時間参照",
-          "ALE: analytic moving-cell integrals and separate time reference"
+          "ALE: analytic moving-cell integrals and separate time reference",
+          "nma-reference-solution-ale-nonuniform-transport"
         ]
       },
       "dataset_publisher": {
@@ -279,12 +297,36 @@
         "state": "Published"
       }
     },
+    "encoding": "UTF-8",
+    "formats": [
+      "JSON",
+      "Markdown"
+    ],
+    "product_type": "Data",
+    "schema_fields": [
+      "xCard",
+      "id",
+      "name",
+      "description",
+      "science",
+      "keywords",
+      "developed_by",
+      "persistent_id",
+      "relationships",
+      "io_contract",
+      "extension",
+      "atlas"
+    ],
     "supports_accessibility": "Yes",
     "supports_ai_usability": "No",
     "supports_discoverability": "Yes",
     "supports_governed_use": "No",
     "supports_interoperability": "No",
-    "supports_reusability": "No"
+    "supports_reusability": "No",
+    "use_governance": {
+      "policy_url": "https://hrkoyama.github.io/rights/",
+      "scope": "Consult original per-resource terms before reuse. No blanket permission for AI training or third-party redistribution is inferred."
+    }
   },
   "id": "nma-reference-solution-ale-nonuniform-transport",
   "io_contract": {
@@ -305,11 +347,21 @@
     "reference-solution",
     "ale-nonuniform-transport",
     "ALE：実際の移動セル上の解析積分と時間参照",
-    "ALE: analytic moving-cell integrals and separate time reference"
+    "ALE: analytic moving-cell integrals and separate time reference",
+    "nma-reference-solution-ale-nonuniform-transport"
   ],
   "last_updated": "2026-12-21",
+  "license": {
+    "name": "Per-resource terms; no blanket license asserted",
+    "spdx_id": "NOASSERTION",
+    "url": "https://hrkoyama.github.io/rights/"
+  },
   "name": "ALE: analytic moving-cell integrals and separate time reference",
   "persistent_id": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#nma-reference-solution-ale-nonuniform-transport",
+  "provider": {
+    "organization": "NaN — Numerical Methods Atlas",
+    "url": "https://hrkoyama.github.io/numerical-methods-atlas/"
+  },
   "relationships": [],
   "science": [
     "applied-mathematics",
@@ -326,7 +378,7 @@
 
 # ALE: analytic moving-cell integrals and separate time reference
 
-Metadata record describing an atlas reference-solution resource. Source-preserving metadata for reference-solution ale-nonuniform-transport. See the original record for evidence and limitations.
+NaN metadata entry for the reference solution "ALE: analytic moving-cell integrals and separate time reference". Periodic unit interval, speed.7,q0=1+.2sin(2pi x), grid speed .2sin(2pi xi)cos(2pi t),N40/80/160,T1. Separate N40,T.25 time series32/64/128steps. Integrate q(x,t)=1+.2sin[2pi(x-.7t)] between the actual saved primary faces. Separately record geometry error against analytic face positions. Time checks use independent DOP853 at two tolerances for the same FV ODE. Distinguish analytic continuous moving-cell integrals from a time-only independent reference of the same semidiscrete system. Actual nonuniform moving volumes evolve, but this remains a1D scalar problem; its x-t image does not validate2D fluid dynamics or Euler/remap. Model identifier: ale-scalar-transport. Reference formula: x(xi,t)=xi+.2*sin(2*pi*xi)*sin(2*pi*t)/(2*pi); m_i=integral_[x_i,x_(i+1)](1+.2*sin(2*pi*(x-.7*t)))dx. Published parameters: {"grids": [40, 80, 160], "mesh_motion_amplitude": 0.2, "spatial_dimension": 1, "speed": 0.7, "time": 1, "time_probe_final_time": 0.25, "time_probe_grid": 40, "time_probe_steps": [32, 64, 128]}.
 
 ## Identity and scope
 

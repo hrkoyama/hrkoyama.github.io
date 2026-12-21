@@ -2,8 +2,15 @@
 {
   "atlas": {
     "description": {
-      "en": "Source-preserving metadata for problem advected-magnetostatic-equilibrium. See the original record for evidence and limitations."
+      "en": "NaN metadata entry for the problem \"CT and GLM: mesh/time convergence of a moving magnetostatic equilibrium\". Problem family: mhd. Reading chapter: validation-mhd-convergence. Published availability label: saved-output. Related execution scope (not a general validation claim): CT and GLM: mesh/time convergence of a moving magnetostatic equilibrium: Use a constructed exact equilibrium with nonzero magnetic force balanced by a pressure gradient, matching CT/GLM initial cell states, flux speed bound and time-step sequence."
     },
+    "discovery_description_sources": [
+      "/atlas/name",
+      "/atlas/records/0/group",
+      "/atlas/records/0/chapter",
+      "/atlas/records/0/availability",
+      "card:NMA-C-000031#/atlas/original_metadata_description/en"
+    ],
     "identity": {
       "current_revision": "00",
       "id": "NMA-P-000005",
@@ -45,6 +52,9 @@
     "name": {
       "en": "CT and GLM: mesh/time convergence of a moving magnetostatic equilibrium",
       "ja": "CT・GLM：移動する磁気静力学平衡の格子・時間収束"
+    },
+    "original_metadata_description": {
+      "en": "Source-preserving metadata for problem advected-magnetostatic-equilibrium. See the original record for evidence and limitations."
     },
     "records": [
       {
@@ -115,7 +125,7 @@
     "urls": {},
     "verification_scope": "Metadata conversion only. Saved results are inherited evidence; no new scientific execution or full-text review."
   },
-  "description": "Metadata record describing an atlas problem resource. Source-preserving metadata for problem advected-magnetostatic-equilibrium. See the original record for evidence and limitations.",
+  "description": "NaN metadata entry for the problem \"CT and GLM: mesh/time convergence of a moving magnetostatic equilibrium\". Problem family: mhd. Reading chapter: validation-mhd-convergence. Published availability label: saved-output. Related execution scope (not a general validation claim): CT and GLM: mesh/time convergence of a moving magnetostatic equilibrium: Use a constructed exact equilibrium with nonzero magnetic force balanced by a pressure gradient, matching CT/GLM initial cell states, flux speed bound and time-step sequence.",
   "developed_by": [
     "Hiroshi Koyama (NaN metadata)"
   ],
@@ -128,6 +138,12 @@
         "access_level": "Open"
       }
     },
+    "citation": {
+      "scope": "Metadata entry; underlying sources retain their own authorship and citations.",
+      "title": "CT and GLM: mesh/time convergence of a moving magnetostatic equilibrium",
+      "url": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#NMA-P-000005"
+    },
+    "coverage": "Resource metadata for problem advected-magnetostatic-equilibrium. Original Japanese/English records and scientific evidence scope are retained.",
     "discoverability": {
       "authors": [
         {
@@ -190,12 +206,13 @@
         "updated_date": "2026-12-21"
       },
       "dataset_description": {
-        "dataset_summary": "Metadata record for problem advected-magnetostatic-equilibrium. Original scientific scope and rights are retained.",
+        "dataset_summary": "NaN metadata entry for the problem \"CT and GLM: mesh/time convergence of a moving magnetostatic equilibrium\". Problem family: mhd. Reading chapter: validation-mhd-convergence. Published availability label: saved-output. Related execution scope (not a general validation claim): CT and GLM: mesh/time convergence of a moving magnetostatic equilibrium: Use a constructed exact equilibrium with nonzero magnetic force balanced by a pressure gradient, matching CT/GLM initial cell states, flux speed bound and time-step sequence.",
         "keywords": [
           "problem",
           "advected-magnetostatic-equilibrium",
           "CT・GLM：移動する磁気静力学平衡の格子・時間収束",
-          "CT and GLM: mesh/time convergence of a moving magnetostatic equilibrium"
+          "CT and GLM: mesh/time convergence of a moving magnetostatic equilibrium",
+          "NMA-P-000005"
         ]
       },
       "dataset_publisher": {
@@ -225,12 +242,36 @@
         "state": "Published"
       }
     },
+    "encoding": "UTF-8",
+    "formats": [
+      "JSON",
+      "Markdown"
+    ],
+    "product_type": "Data",
+    "schema_fields": [
+      "xCard",
+      "id",
+      "name",
+      "description",
+      "science",
+      "keywords",
+      "developed_by",
+      "persistent_id",
+      "relationships",
+      "io_contract",
+      "extension",
+      "atlas"
+    ],
     "supports_accessibility": "Yes",
     "supports_ai_usability": "No",
     "supports_discoverability": "Yes",
     "supports_governed_use": "No",
     "supports_interoperability": "No",
-    "supports_reusability": "No"
+    "supports_reusability": "No",
+    "use_governance": {
+      "policy_url": "https://hrkoyama.github.io/rights/",
+      "scope": "Consult original per-resource terms before reuse. No blanket permission for AI training or third-party redistribution is inferred."
+    }
   },
   "id": "NMA-P-000005",
   "io_contract": {
@@ -251,11 +292,21 @@
     "problem",
     "advected-magnetostatic-equilibrium",
     "CT・GLM：移動する磁気静力学平衡の格子・時間収束",
-    "CT and GLM: mesh/time convergence of a moving magnetostatic equilibrium"
+    "CT and GLM: mesh/time convergence of a moving magnetostatic equilibrium",
+    "NMA-P-000005"
   ],
   "last_updated": "2026-12-21",
+  "license": {
+    "name": "Per-resource terms; no blanket license asserted",
+    "spdx_id": "NOASSERTION",
+    "url": "https://hrkoyama.github.io/rights/"
+  },
   "name": "CT and GLM: mesh/time convergence of a moving magnetostatic equilibrium",
   "persistent_id": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#NMA-P-000005",
+  "provider": {
+    "organization": "NaN — Numerical Methods Atlas",
+    "url": "https://hrkoyama.github.io/numerical-methods-atlas/"
+  },
   "relationships": [
     {
       "target": "NMA-C-000031",
@@ -278,7 +329,7 @@
 
 # CT and GLM: mesh/time convergence of a moving magnetostatic equilibrium
 
-Metadata record describing an atlas problem resource. Source-preserving metadata for problem advected-magnetostatic-equilibrium. See the original record for evidence and limitations.
+NaN metadata entry for the problem "CT and GLM: mesh/time convergence of a moving magnetostatic equilibrium". Problem family: mhd. Reading chapter: validation-mhd-convergence. Published availability label: saved-output. Related execution scope (not a general validation claim): CT and GLM: mesh/time convergence of a moving magnetostatic equilibrium: Use a constructed exact equilibrium with nonzero magnetic force balanced by a pressure gradient, matching CT/GLM initial cell states, flux speed bound and time-step sequence.
 
 ## Identity and scope
 

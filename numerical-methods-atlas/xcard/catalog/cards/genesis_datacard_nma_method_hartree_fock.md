@@ -2,9 +2,13 @@
 {
   "atlas": {
     "description": {
-      "en": "Find an exchange-containing mean field in a single Slater determinant. The released implementation is restricted to spherical closed-shell helium 1s² and uses the local reduction valid for one occupied spatial orbital.",
+      "en": "Metadata record describing an atlas method resource. Find an exchange-containing mean field in a single Slater determinant. The released implementation is restricted to spherical closed-shell helium 1s² and uses the local reduction valid for one occupied spatial orbital. The local exchange reduction cannot be transferred unchanged to multi-orbital, open-shell, molecular or periodic systems. The atomic edition does not implement UHF/ROHF, molecular integrals or orbital-stability analysis. Saved PySCF RHF references are independent finite-Gaussian-basis calculations, not exact correlated helium energies. Separate grid, domain and SCF convergence from physical model error. H₂ uses a separate molecular-integral implementation. Molecular DFT, general multicenter molecules, open shells and orbital-stability analysis remain unimplemented.",
       "ja": "単一Slater行列式により交換を含む平均場を求める。公開実装は球対称He 1s²の閉殻解に限り、1個の空間軌道で成立する局所交換への簡約を用いる。"
     },
+    "discovery_description_sources": [
+      "/atlas/name",
+      "/atlas/records/0/limitations"
+    ],
     "legacy_id": "hartree-fock",
     "metadata_author_scope": "Authors/contact describe the atlas metadata, not authorship of third-party publications or software.",
     "missing_metadata": [
@@ -19,6 +23,10 @@
     "name": {
       "en": "Hartree–Fock",
       "ja": "Hartree–Fock法"
+    },
+    "original_metadata_description": {
+      "en": "Find an exchange-containing mean field in a single Slater determinant. The released implementation is restricted to spherical closed-shell helium 1s² and uses the local reduction valid for one occupied spatial orbital.",
+      "ja": "単一Slater行列式により交換を含む平均場を求める。公開実装は球対称He 1s²の閉殻解に限り、1個の空間軌道で成立する局所交換への簡約を用いる。"
     },
     "records": [
       {
@@ -330,7 +338,7 @@
     },
     "verification_scope": "Metadata conversion only. Saved results are inherited evidence; no new scientific execution or full-text review."
   },
-  "description": "Metadata record describing an atlas method resource. Find an exchange-containing mean field in a single Slater determinant. The released implementation is restricted to spherical closed-shell helium 1s² and uses the local reduction valid for one occupied spatial orbital.",
+  "description": "Metadata record describing an atlas method resource. Find an exchange-containing mean field in a single Slater determinant. The released implementation is restricted to spherical closed-shell helium 1s² and uses the local reduction valid for one occupied spatial orbital. The local exchange reduction cannot be transferred unchanged to multi-orbital, open-shell, molecular or periodic systems. The atomic edition does not implement UHF/ROHF, molecular integrals or orbital-stability analysis. Saved PySCF RHF references are independent finite-Gaussian-basis calculations, not exact correlated helium energies. Separate grid, domain and SCF convergence from physical model error. H₂ uses a separate molecular-integral implementation. Molecular DFT, general multicenter molecules, open shells and orbital-stability analysis remain unimplemented.",
   "developed_by": [
     "Hiroshi Koyama (NaN metadata)"
   ],
@@ -343,6 +351,12 @@
         "access_level": "Open"
       }
     },
+    "citation": {
+      "scope": "Metadata entry; underlying sources retain their own authorship and citations.",
+      "title": "Hartree–Fock",
+      "url": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#nma-method-hartree-fock"
+    },
+    "coverage": "Resource metadata for method hartree-fock. Original Japanese/English records and scientific evidence scope are retained.",
     "discoverability": {
       "authors": [
         {
@@ -405,7 +419,7 @@
         "updated_date": "2026-12-21"
       },
       "dataset_description": {
-        "dataset_summary": "Metadata record for method hartree-fock. Original scientific scope and rights are retained.",
+        "dataset_summary": "Metadata record describing an atlas method resource. Find an exchange-containing mean field in a single Slater determinant. The released implementation is restricted to spherical closed-shell helium 1s² and uses the local reduction valid for one occupied spatial orbital. The local exchange reduction cannot be transferred unchanged to multi-orbital, open-shell, molecular or periodic systems. The atomic edition does not implement UHF/ROHF, molecular integrals or orbital-stability analysis. Saved PySCF RHF references are independent finite-Gaussian-basis calculations, not exact correlated helium energies. Separate grid, domain and SCF convergence from physical model error. H₂ uses a separate molecular-integral implementation. Molecular DFT, general multicenter molecules, open shells and orbital-stability analysis remain unimplemented.",
         "keywords": [
           "method",
           "hartree-fock",
@@ -415,7 +429,8 @@
           "RHF",
           "UHF",
           "ROHF",
-          "ハートリー・フォック"
+          "ハートリー・フォック",
+          "nma-method-hartree-fock"
         ]
       },
       "dataset_publisher": {
@@ -445,12 +460,36 @@
         "state": "Published"
       }
     },
+    "encoding": "UTF-8",
+    "formats": [
+      "JSON",
+      "Markdown"
+    ],
+    "product_type": "Data",
+    "schema_fields": [
+      "xCard",
+      "id",
+      "name",
+      "description",
+      "science",
+      "keywords",
+      "developed_by",
+      "persistent_id",
+      "relationships",
+      "io_contract",
+      "extension",
+      "atlas"
+    ],
     "supports_accessibility": "Yes",
     "supports_ai_usability": "No",
     "supports_discoverability": "Yes",
     "supports_governed_use": "No",
     "supports_interoperability": "No",
-    "supports_reusability": "No"
+    "supports_reusability": "No",
+    "use_governance": {
+      "policy_url": "https://hrkoyama.github.io/rights/",
+      "scope": "Consult original per-resource terms before reuse. No blanket permission for AI training or third-party redistribution is inferred."
+    }
   },
   "id": "nma-method-hartree-fock",
   "io_contract": {
@@ -476,11 +515,21 @@
     "RHF",
     "UHF",
     "ROHF",
-    "ハートリー・フォック"
+    "ハートリー・フォック",
+    "nma-method-hartree-fock"
   ],
   "last_updated": "2026-12-21",
+  "license": {
+    "name": "Per-resource terms; no blanket license asserted",
+    "spdx_id": "NOASSERTION",
+    "url": "https://hrkoyama.github.io/rights/"
+  },
   "name": "Hartree–Fock",
   "persistent_id": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#nma-method-hartree-fock",
+  "provider": {
+    "organization": "NaN — Numerical Methods Atlas",
+    "url": "https://hrkoyama.github.io/numerical-methods-atlas/"
+  },
   "relationships": [],
   "science": [
     "applied-mathematics",
@@ -497,7 +546,7 @@
 
 # Hartree–Fock
 
-Metadata record describing an atlas method resource. Find an exchange-containing mean field in a single Slater determinant. The released implementation is restricted to spherical closed-shell helium 1s² and uses the local reduction valid for one occupied spatial orbital.
+Metadata record describing an atlas method resource. Find an exchange-containing mean field in a single Slater determinant. The released implementation is restricted to spherical closed-shell helium 1s² and uses the local reduction valid for one occupied spatial orbital. The local exchange reduction cannot be transferred unchanged to multi-orbital, open-shell, molecular or periodic systems. The atomic edition does not implement UHF/ROHF, molecular integrals or orbital-stability analysis. Saved PySCF RHF references are independent finite-Gaussian-basis calculations, not exact correlated helium energies. Separate grid, domain and SCF convergence from physical model error. H₂ uses a separate molecular-integral implementation. Molecular DFT, general multicenter molecules, open shells and orbital-stability analysis remain unimplemented.
 
 ## Identity and scope
 

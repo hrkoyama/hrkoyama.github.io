@@ -2,8 +2,20 @@
 {
   "atlas": {
     "description": {
-      "en": "Source-preserving metadata for chapter elliptic. See the original record for evidence and limitations."
+      "en": "NaN metadata entry for the chapter \"Diffusion, elliptic equations, boundary conditions, and iteration\". Linked methods: Crank–Nicolson; Centered spatial difference; Forward Euler; PINNs and neural operators; Centered spatial difference; Forward Euler; Backward Euler; Crank–Nicolson; Thomas tridiagonal elimination; Thomas tridiagonal elimination; PINNs and neural operators; Thomas tridiagonal elimination; Thomas tridiagonal elimination; Thomas tridiagonal elimination; Jacobi iteration; Red-black Gauss–Seidel; Successive over-relaxation / SOR; Conjugate gradients; Geometric multigrid V-cycle; Thomas tridiagonal elimination; Fourier differentiation and evolution; Jacobi iteration; Red-black Gauss–Seidel; Successive over-relaxation / SOR; Conjugate gradients; Geometric multigrid V-cycle; Thomas tridiagonal elimination; Fourier differentiation and evolution; Geometric multigrid V-cycle; Conjugate gradients; Thomas tridiagonal elimination. Scope of linked resources: Methods used by this problem’s stored comparison data or corresponding public checks, rather than added solely for general applicability. Lift (u₀,ν) to width two and apply two blocks containing a local linear map, real DC and complex Fourier modes 1–4, then tanh. Train with a fixed L-BFGS-B budget and evaluate the same weights at N=32 and 64. Nonlinear terms are evaluated on each native grid without dealiasing. Linked equations: Heat / diffusion equation; Heat / diffusion equation; Poisson / Laplace equations; Poisson / Laplace equations; Poisson / Laplace equations; Poisson / Laplace equations; Poisson / Laplace equations; Poisson / Laplace equations; Poisson / Laplace equations; Poisson / Laplace equations; Heat / diffusion equation; Poisson / Laplace equations; This execution’s formulation and conditions. Scope of linked resources: A representative constant-diffusivity form: mode decay, time integration and boundaries. Use periodic heat flow uₜ=νuₓₓ on [0,2π) to T=0.25. Split 46 whole problems into 24 training, 6 validation, 8 held-out ID, 4 viscosity-OOD and 4 spectrum-OOD problems. Use two fixed seeds and 93 real parameters. Linked references: Periodic Fourier-mode heat decay — references and comparison conditions; Heat / Fourier-mode decay; Tiny FNO on held-out heat problems; Heat decay with Dirichlet boundaries — references and comparison conditions; Heat / Fourier-mode decay; 1D Poisson / smooth Dirichlet manufactured solutions — references and comparison conditions; Poisson / manufactured sine; Poisson PINN: independent grid error; 1D Poisson / pure Neumann boundaries — references and comparison conditions; Poisson / manufactured sine; 1D Poisson / mixed Dirichlet-Neumann boundaries — references and comparison conditions; Poisson / manufactured sine; 1D Poisson / Robin manufactured solutions — references and comparison conditions; Poisson / manufactured sine; 2D Poisson / broad smooth manufactured forcing — references and comparison conditions; Poisson / manufactured sine; 2D Poisson / localized source — references and comparison conditions; 2D Poisson / uniform source — references and comparison conditions; 2D Poisson / random-source discrete residual — references and comparison conditions; 1D Poisson: Dirichlet sine solution and second-order refinement — references and checks; Poisson / manufactured sine; Poisson PINN: independent grid error. Scope of linked resources: Analytic exponential decay of a periodic Fourier mode is the standard. Distinguish the saved figure's amplitude 0.25 and viscosity 0.02 from code checks using other frequencies. Qualify all 93 real loss-gradient coordinates at two fixed finite-difference widths and compare Fourier blocks with direct DFT sums. Separate analytic heat-mode errors, grid-restriction differences and ID/OOD diagnostics. Relative error is NA when reference RMS≤10⁻¹²; zero and near-zero controls retain absolute errors. Linked code: Schnakenberg:2D boundaries and initial modes; Crank–Nicolson — code and checks; Tiny FNO on held-out heat problems; Periodic Fourier-mode heat decay — code and validation status; Heat decay with Dirichlet boundaries — code and validation status; 1D Poisson: Dirichlet sine solution and second-order refinement; Poisson PINN: independent grid error; 1D Poisson / smooth Dirichlet manufactured solutions — code and validation status; 1D Poisson / pure Neumann boundaries — code and validation status; 1D Poisson / mixed Dirichlet-Neumann boundaries — code and validation status; 1D Poisson / Robin manufactured solutions — code and validation status; 2D Poisson / uniform source — code and validation status; 2D Poisson / random-source discrete residual — code and validation status. Scope of linked resources: Compare two Neumann perturbations and a Dirichlet perturbation against nonlinear Galerkin references. Scope of linked resources: Representative test-problem figure; the problem page records conditions and provenance."
     },
+    "discovery_description_sources": [
+      "/atlas/name",
+      "/atlas/records/0/resource_navigation/groups/methods",
+      "/atlas/records/0/resource_navigation/groups/methods",
+      "/atlas/records/0/resource_navigation/groups/equations",
+      "/atlas/records/0/resource_navigation/groups/equations",
+      "/atlas/records/0/resource_navigation/groups/references",
+      "/atlas/records/0/resource_navigation/groups/references",
+      "/atlas/records/0/resource_navigation/groups/code",
+      "/atlas/records/0/resource_navigation/groups/code",
+      "/atlas/records/0/resource_navigation/groups/figures"
+    ],
     "legacy_id": "elliptic",
     "metadata_author_scope": "Authors/contact describe the atlas metadata, not authorship of third-party publications or software.",
     "missing_metadata": [
@@ -18,6 +30,9 @@
     "name": {
       "en": "Diffusion, elliptic equations, boundary conditions, and iteration",
       "ja": "拡散、楕円型方程式、境界条件、反復法"
+    },
+    "original_metadata_description": {
+      "en": "Source-preserving metadata for chapter elliptic. See the original record for evidence and limitations."
     },
     "records": [
       {
@@ -1728,7 +1743,7 @@
     },
     "verification_scope": "Metadata conversion only. Saved results are inherited evidence; no new scientific execution or full-text review."
   },
-  "description": "Metadata record describing an atlas chapter resource. Source-preserving metadata for chapter elliptic. See the original record for evidence and limitations.",
+  "description": "NaN metadata entry for the chapter \"Diffusion, elliptic equations, boundary conditions, and iteration\". Linked methods: Crank–Nicolson; Centered spatial difference; Forward Euler; PINNs and neural operators; Centered spatial difference; Forward Euler; Backward Euler; Crank–Nicolson; Thomas tridiagonal elimination; Thomas tridiagonal elimination; PINNs and neural operators; Thomas tridiagonal elimination; Thomas tridiagonal elimination; Thomas tridiagonal elimination; Jacobi iteration; Red-black Gauss–Seidel; Successive over-relaxation / SOR; Conjugate gradients; Geometric multigrid V-cycle; Thomas tridiagonal elimination; Fourier differentiation and evolution; Jacobi iteration; Red-black Gauss–Seidel; Successive over-relaxation / SOR; Conjugate gradients; Geometric multigrid V-cycle; Thomas tridiagonal elimination; Fourier differentiation and evolution; Geometric multigrid V-cycle; Conjugate gradients; Thomas tridiagonal elimination. Scope of linked resources: Methods used by this problem’s stored comparison data or corresponding public checks, rather than added solely for general applicability. Lift (u₀,ν) to width two and apply two blocks containing a local linear map, real DC and complex Fourier modes 1–4, then tanh. Train with a fixed L-BFGS-B budget and evaluate the same weights at N=32 and 64. Nonlinear terms are evaluated on each native grid without dealiasing. Linked equations: Heat / diffusion equation; Heat / diffusion equation; Poisson / Laplace equations; Poisson / Laplace equations; Poisson / Laplace equations; Poisson / Laplace equations; Poisson / Laplace equations; Poisson / Laplace equations; Poisson / Laplace equations; Poisson / Laplace equations; Heat / diffusion equation; Poisson / Laplace equations; This execution’s formulation and conditions. Scope of linked resources: A representative constant-diffusivity form: mode decay, time integration and boundaries. Use periodic heat flow uₜ=νuₓₓ on [0,2π) to T=0.25. Split 46 whole problems into 24 training, 6 validation, 8 held-out ID, 4 viscosity-OOD and 4 spectrum-OOD problems. Use two fixed seeds and 93 real parameters. Linked references: Periodic Fourier-mode heat decay — references and comparison conditions; Heat / Fourier-mode decay; Tiny FNO on held-out heat problems; Heat decay with Dirichlet boundaries — references and comparison conditions; Heat / Fourier-mode decay; 1D Poisson / smooth Dirichlet manufactured solutions — references and comparison conditions; Poisson / manufactured sine; Poisson PINN: independent grid error; 1D Poisson / pure Neumann boundaries — references and comparison conditions; Poisson / manufactured sine; 1D Poisson / mixed Dirichlet-Neumann boundaries — references and comparison conditions; Poisson / manufactured sine; 1D Poisson / Robin manufactured solutions — references and comparison conditions; Poisson / manufactured sine; 2D Poisson / broad smooth manufactured forcing — references and comparison conditions; Poisson / manufactured sine; 2D Poisson / localized source — references and comparison conditions; 2D Poisson / uniform source — references and comparison conditions; 2D Poisson / random-source discrete residual — references and comparison conditions; 1D Poisson: Dirichlet sine solution and second-order refinement — references and checks; Poisson / manufactured sine; Poisson PINN: independent grid error. Scope of linked resources: Analytic exponential decay of a periodic Fourier mode is the standard. Distinguish the saved figure's amplitude 0.25 and viscosity 0.02 from code checks using other frequencies. Qualify all 93 real loss-gradient coordinates at two fixed finite-difference widths and compare Fourier blocks with direct DFT sums. Separate analytic heat-mode errors, grid-restriction differences and ID/OOD diagnostics. Relative error is NA when reference RMS≤10⁻¹²; zero and near-zero controls retain absolute errors. Linked code: Schnakenberg:2D boundaries and initial modes; Crank–Nicolson — code and checks; Tiny FNO on held-out heat problems; Periodic Fourier-mode heat decay — code and validation status; Heat decay with Dirichlet boundaries — code and validation status; 1D Poisson: Dirichlet sine solution and second-order refinement; Poisson PINN: independent grid error; 1D Poisson / smooth Dirichlet manufactured solutions — code and validation status; 1D Poisson / pure Neumann boundaries — code and validation status; 1D Poisson / mixed Dirichlet-Neumann boundaries — code and validation status; 1D Poisson / Robin manufactured solutions — code and validation status; 2D Poisson / uniform source — code and validation status; 2D Poisson / random-source discrete residual — code and validation status. Scope of linked resources: Compare two Neumann perturbations and a Dirichlet perturbation against nonlinear Galerkin references. Scope of linked resources: Representative test-problem figure; the problem page records conditions and provenance.",
   "developed_by": [
     "Hiroshi Koyama (NaN metadata)"
   ],
@@ -1741,6 +1756,12 @@
         "access_level": "Open"
       }
     },
+    "citation": {
+      "scope": "Metadata entry; underlying sources retain their own authorship and citations.",
+      "title": "Diffusion, elliptic equations, boundary conditions, and iteration",
+      "url": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#nma-chapter-elliptic"
+    },
+    "coverage": "Resource metadata for chapter elliptic. Original Japanese/English records and scientific evidence scope are retained.",
     "discoverability": {
       "authors": [
         {
@@ -1803,12 +1824,13 @@
         "updated_date": "2026-12-21"
       },
       "dataset_description": {
-        "dataset_summary": "Metadata record for chapter elliptic. Original scientific scope and rights are retained.",
+        "dataset_summary": "NaN metadata entry for the chapter \"Diffusion, elliptic equations, boundary conditions, and iteration\". Linked methods: Crank–Nicolson; Centered spatial difference; Forward Euler; PINNs and neural operators; Centered spatial difference; Forward Euler; Backward Euler; Crank–Nicolson; Thomas tridiagonal elimination; Thomas tridiagonal elimination; PINNs and neural operators; Thomas tridiagonal elimination; Thomas tridiagonal elimination; Thomas tridiagonal elimination; Jacobi iteration; Red-black Gauss–Seidel; Successive over-relaxation / SOR; Conjugate gradients; Geometric multigrid V-cycle; Thomas tridiagonal elimination; Fourier differentiation and evolution; Jacobi iteration; Red-black Gauss–Seidel; Successive over-relaxation / SOR; Conjugate gradients; Geometric multigrid V-cycle; Thomas tridiagonal elimination; Fourier differentiation and evolution; Geometric multigrid V-cycle; Conjugate gradients; Thomas tridiagonal elimination. Scope of linked resources: Methods used by this problem’s stored comparison data or corresponding public checks, rather than added solely for general applicability. Lift (u₀,ν) to width two and apply two blocks containing a local linear map, real DC and complex Fourier modes 1–4, then tanh. Train with a fixed L-BFGS-B budget and evaluate the same weights at N=32 and 64. Nonlinear terms are evaluated on each native grid without dealiasing. Linked equations: Heat / diffusion equation; Heat / diffusion equation; Poisson / Laplace equations; Poisson / Laplace equations; Poisson / Laplace equations; Poisson / Laplace equations; Poisson / Laplace equations; Poisson / Laplace equations; Poisson / Laplace equations; Poisson / Laplace equations; Heat / diffusion equation; Poisson / Laplace equations; This execution’s formulation and conditions. Scope of linked resources: A representative constant-diffusivity form: mode decay, time integration and boundaries. Use periodic heat flow uₜ=νuₓₓ on [0,2π) to T=0.25. Split 46 whole problems into 24 training, 6 validation, 8 held-out ID, 4 viscosity-OOD and 4 spectrum-OOD problems. Use two fixed seeds and 93 real parameters. Linked references: Periodic Fourier-mode heat decay — references and comparison conditions; Heat / Fourier-mode decay; Tiny FNO on held-out heat problems; Heat decay with Dirichlet boundaries — references and comparison conditions; Heat / Fourier-mode decay; 1D Poisson / smooth Dirichlet manufactured solutions — references and comparison conditions; Poisson / manufactured sine; Poisson PINN: independent grid error; 1D Poisson / pure Neumann boundaries — references and comparison conditions; Poisson / manufactured sine; 1D Poisson / mixed Dirichlet-Neumann boundaries — references and comparison conditions; Poisson / manufactured sine; 1D Poisson / Robin manufactured solutions — references and comparison conditions; Poisson / manufactured sine; 2D Poisson / broad smooth manufactured forcing — references and comparison conditions; Poisson / manufactured sine; 2D Poisson / localized source — references and comparison conditions; 2D Poisson / uniform source — references and comparison conditions; 2D Poisson / random-source discrete residual — references and comparison conditions; 1D Poisson: Dirichlet sine solution and second-order refinement — references and checks; Poisson / manufactured sine; Poisson PINN: independent grid error. Scope of linked resources: Analytic exponential decay of a periodic Fourier mode is the standard. Distinguish the saved figure's amplitude 0.25 and viscosity 0.02 from code checks using other frequencies. Qualify all 93 real loss-gradient coordinates at two fixed finite-difference widths and compare Fourier blocks with direct DFT sums. Separate analytic heat-mode errors, grid-restriction differences and ID/OOD diagnostics. Relative error is NA when reference RMS≤10⁻¹²; zero and near-zero controls retain absolute errors. Linked code: Schnakenberg:2D boundaries and initial modes; Crank–Nicolson — code and checks; Tiny FNO on held-out heat problems; Periodic Fourier-mode heat decay — code and validation status; Heat decay with Dirichlet boundaries — code and validation status; 1D Poisson: Dirichlet sine solution and second-order refinement; Poisson PINN: independent grid error; 1D Poisson / smooth Dirichlet manufactured solutions — code and validation status; 1D Poisson / pure Neumann boundaries — code and validation status; 1D Poisson / mixed Dirichlet-Neumann boundaries — code and validation status; 1D Poisson / Robin manufactured solutions — code and validation status; 2D Poisson / uniform source — code and validation status; 2D Poisson / random-source discrete residual — code and validation status. Scope of linked resources: Compare two Neumann perturbations and a Dirichlet perturbation against nonlinear Galerkin references. Scope of linked resources: Representative test-problem figure; the problem page records conditions and provenance.",
         "keywords": [
           "chapter",
           "elliptic",
           "拡散、楕円型方程式、境界条件、反復法",
-          "Diffusion, elliptic equations, boundary conditions, and iteration"
+          "Diffusion, elliptic equations, boundary conditions, and iteration",
+          "nma-chapter-elliptic"
         ]
       },
       "dataset_publisher": {
@@ -1838,12 +1860,36 @@
         "state": "Published"
       }
     },
+    "encoding": "UTF-8",
+    "formats": [
+      "JSON",
+      "Markdown"
+    ],
+    "product_type": "Data",
+    "schema_fields": [
+      "xCard",
+      "id",
+      "name",
+      "description",
+      "science",
+      "keywords",
+      "developed_by",
+      "persistent_id",
+      "relationships",
+      "io_contract",
+      "extension",
+      "atlas"
+    ],
     "supports_accessibility": "Yes",
     "supports_ai_usability": "No",
     "supports_discoverability": "Yes",
     "supports_governed_use": "No",
     "supports_interoperability": "No",
-    "supports_reusability": "No"
+    "supports_reusability": "No",
+    "use_governance": {
+      "policy_url": "https://hrkoyama.github.io/rights/",
+      "scope": "Consult original per-resource terms before reuse. No blanket permission for AI training or third-party redistribution is inferred."
+    }
   },
   "id": "nma-chapter-elliptic",
   "io_contract": {
@@ -1864,11 +1910,21 @@
     "chapter",
     "elliptic",
     "拡散、楕円型方程式、境界条件、反復法",
-    "Diffusion, elliptic equations, boundary conditions, and iteration"
+    "Diffusion, elliptic equations, boundary conditions, and iteration",
+    "nma-chapter-elliptic"
   ],
   "last_updated": "2026-12-21",
+  "license": {
+    "name": "Per-resource terms; no blanket license asserted",
+    "spdx_id": "NOASSERTION",
+    "url": "https://hrkoyama.github.io/rights/"
+  },
   "name": "Diffusion, elliptic equations, boundary conditions, and iteration",
   "persistent_id": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#nma-chapter-elliptic",
+  "provider": {
+    "organization": "NaN — Numerical Methods Atlas",
+    "url": "https://hrkoyama.github.io/numerical-methods-atlas/"
+  },
   "relationships": [],
   "science": [
     "applied-mathematics",
@@ -1885,7 +1941,7 @@
 
 # Diffusion, elliptic equations, boundary conditions, and iteration
 
-Metadata record describing an atlas chapter resource. Source-preserving metadata for chapter elliptic. See the original record for evidence and limitations.
+NaN metadata entry for the chapter "Diffusion, elliptic equations, boundary conditions, and iteration". Linked methods: Crank–Nicolson; Centered spatial difference; Forward Euler; PINNs and neural operators; Centered spatial difference; Forward Euler; Backward Euler; Crank–Nicolson; Thomas tridiagonal elimination; Thomas tridiagonal elimination; PINNs and neural operators; Thomas tridiagonal elimination; Thomas tridiagonal elimination; Thomas tridiagonal elimination; Jacobi iteration; Red-black Gauss–Seidel; Successive over-relaxation / SOR; Conjugate gradients; Geometric multigrid V-cycle; Thomas tridiagonal elimination; Fourier differentiation and evolution; Jacobi iteration; Red-black Gauss–Seidel; Successive over-relaxation / SOR; Conjugate gradients; Geometric multigrid V-cycle; Thomas tridiagonal elimination; Fourier differentiation and evolution; Geometric multigrid V-cycle; Conjugate gradients; Thomas tridiagonal elimination. Scope of linked resources: Methods used by this problem’s stored comparison data or corresponding public checks, rather than added solely for general applicability. Lift (u₀,ν) to width two and apply two blocks containing a local linear map, real DC and complex Fourier modes 1–4, then tanh. Train with a fixed L-BFGS-B budget and evaluate the same weights at N=32 and 64. Nonlinear terms are evaluated on each native grid without dealiasing. Linked equations: Heat / diffusion equation; Heat / diffusion equation; Poisson / Laplace equations; Poisson / Laplace equations; Poisson / Laplace equations; Poisson / Laplace equations; Poisson / Laplace equations; Poisson / Laplace equations; Poisson / Laplace equations; Poisson / Laplace equations; Heat / diffusion equation; Poisson / Laplace equations; This execution’s formulation and conditions. Scope of linked resources: A representative constant-diffusivity form: mode decay, time integration and boundaries. Use periodic heat flow uₜ=νuₓₓ on [0,2π) to T=0.25. Split 46 whole problems into 24 training, 6 validation, 8 held-out ID, 4 viscosity-OOD and 4 spectrum-OOD problems. Use two fixed seeds and 93 real parameters. Linked references: Periodic Fourier-mode heat decay — references and comparison conditions; Heat / Fourier-mode decay; Tiny FNO on held-out heat problems; Heat decay with Dirichlet boundaries — references and comparison conditions; Heat / Fourier-mode decay; 1D Poisson / smooth Dirichlet manufactured solutions — references and comparison conditions; Poisson / manufactured sine; Poisson PINN: independent grid error; 1D Poisson / pure Neumann boundaries — references and comparison conditions; Poisson / manufactured sine; 1D Poisson / mixed Dirichlet-Neumann boundaries — references and comparison conditions; Poisson / manufactured sine; 1D Poisson / Robin manufactured solutions — references and comparison conditions; Poisson / manufactured sine; 2D Poisson / broad smooth manufactured forcing — references and comparison conditions; Poisson / manufactured sine; 2D Poisson / localized source — references and comparison conditions; 2D Poisson / uniform source — references and comparison conditions; 2D Poisson / random-source discrete residual — references and comparison conditions; 1D Poisson: Dirichlet sine solution and second-order refinement — references and checks; Poisson / manufactured sine; Poisson PINN: independent grid error. Scope of linked resources: Analytic exponential decay of a periodic Fourier mode is the standard. Distinguish the saved figure's amplitude 0.25 and viscosity 0.02 from code checks using other frequencies. Qualify all 93 real loss-gradient coordinates at two fixed finite-difference widths and compare Fourier blocks with direct DFT sums. Separate analytic heat-mode errors, grid-restriction differences and ID/OOD diagnostics. Relative error is NA when reference RMS≤10⁻¹²; zero and near-zero controls retain absolute errors. Linked code: Schnakenberg:2D boundaries and initial modes; Crank–Nicolson — code and checks; Tiny FNO on held-out heat problems; Periodic Fourier-mode heat decay — code and validation status; Heat decay with Dirichlet boundaries — code and validation status; 1D Poisson: Dirichlet sine solution and second-order refinement; Poisson PINN: independent grid error; 1D Poisson / smooth Dirichlet manufactured solutions — code and validation status; 1D Poisson / pure Neumann boundaries — code and validation status; 1D Poisson / mixed Dirichlet-Neumann boundaries — code and validation status; 1D Poisson / Robin manufactured solutions — code and validation status; 2D Poisson / uniform source — code and validation status; 2D Poisson / random-source discrete residual — code and validation status. Scope of linked resources: Compare two Neumann perturbations and a Dirichlet perturbation against nonlinear Galerkin references. Scope of linked resources: Representative test-problem figure; the problem page records conditions and provenance.
 
 ## Identity and scope
 

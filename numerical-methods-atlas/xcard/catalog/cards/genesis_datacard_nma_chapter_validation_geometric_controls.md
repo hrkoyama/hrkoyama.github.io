@@ -2,8 +2,20 @@
 {
   "atlas": {
     "description": {
-      "en": "Source-preserving metadata for chapter validation-geometric-controls. See the original record for evidence and limitations."
+      "en": "NaN metadata entry for the chapter \"Geometric integration of constraints, orbits and multiple frequencies\". Linked methods: Velocity Verlet / particle leapfrog; Strang splitting; SHAKE constrained integration; RATTLE constrained integration; Velocity Verlet / particle leapfrog; Strang splitting. Scope of linked resources: Full-potential Verlet and a Strang impulse composition: half B kick, exact A flow, half B kick. A contains the fast oscillator and slow free drift; B contains the slow potential and the coupling. Linked equations: Coupled two-frequency harmonic oscillators; Hamiltonian systems and oscillators; This execution’s formulation and conditions; Constrained planar pendulum; Hamiltonian systems and oscillators; This execution’s formulation and conditions; Kepler two-body problem; Gravitational particle model; This execution’s formulation and conditions; Coupled two-frequency harmonic oscillators. Scope of linked resources: Separate continuous normal modes, the ideal split map, a map with stored floating-point coefficients, and repeated rounded updates. alpha=1, omega=10/20, q0=(1,1/omega) and p0=0. Central probes retain the evaluated binary64 h and sin/cos coefficients without snapping to mathematical pi. Linked references: Coupled frequencies and finite-window resonance — references and comparison conditions; Coupled frequencies and finite-window resonance; SHAKE and RATTLE: constraints and momentum ownership; Kepler eccentricity and time-step controls; Coupled frequencies and finite-window resonance; SHAKE and RATTLE: constraints and momentum ownership — references and checks; Index reduction, constraint drift and explicit stabilization for a pendulum; SHAKE and RATTLE: constraints and momentum ownership; Kepler eccentricity and time-step controls — references and checks; Unsoftened Kepler two-body time error; Kepler eccentricity and time-step controls; Coupled frequencies and finite-window resonance — references and checks; Coupled frequencies and finite-window resonance; Constrained planar pendulum — references and comparison conditions; Index reduction, constraint drift and explicit stabilization for a pendulum; SHAKE and RATTLE: constraints and momentum ownership; Unsoftened Kepler two-body time error — references and comparison conditions; Unsoftened Kepler two-body time error; Kepler eccentricity and time-step controls. Scope of linked resources: The 116 main decisions distinguish independent coupled normal modes, Decimal80/120 and Fraction frozen-coefficient maps, and stagewise gamma8 roundoff allowances. Ideal-pi Jordan structure is checked separately by rational identities. Each probe uses the current saved coefficient hex for its own Decimal80/120 actions; six accuracy actions use Decimal80. Scope of linked resources: A genuinely coupled two-degree-of-freedom system uses twelve 64-step probes and six accuracy trajectories to separate normal modes, coordinate exchange, discrete maps and roundoff. Linked figures: Coupled frequencies and finite-window resonance; SHAKE and RATTLE: constraints and momentum ownership; Kepler eccentricity and time-step controls; Coupled frequencies and finite-window resonance; Constrained planar pendulum; Unsoftened Kepler two-body time error. Scope of linked resources: Representative test-problem figure; the problem page records conditions and provenance."
     },
+    "discovery_description_sources": [
+      "/atlas/name",
+      "/atlas/records/0/resource_navigation/groups/methods",
+      "/atlas/records/0/resource_navigation/groups/methods",
+      "/atlas/records/0/resource_navigation/groups/equations",
+      "/atlas/records/0/resource_navigation/groups/equations",
+      "/atlas/records/0/resource_navigation/groups/references",
+      "/atlas/records/0/resource_navigation/groups/references",
+      "/atlas/records/0/resource_navigation/groups/code",
+      "/atlas/records/0/resource_navigation/groups/figures",
+      "/atlas/records/0/resource_navigation/groups/figures"
+    ],
     "legacy_id": "validation-geometric-controls",
     "metadata_author_scope": "Authors/contact describe the atlas metadata, not authorship of third-party publications or software.",
     "missing_metadata": [
@@ -18,6 +30,9 @@
     "name": {
       "en": "Geometric integration of constraints, orbits and multiple frequencies",
       "ja": "拘束・軌道・多周波数の幾何積分"
+    },
+    "original_metadata_description": {
+      "en": "Source-preserving metadata for chapter validation-geometric-controls. See the original record for evidence and limitations."
     },
     "records": [
       {
@@ -923,7 +938,7 @@
     },
     "verification_scope": "Metadata conversion only. Saved results are inherited evidence; no new scientific execution or full-text review."
   },
-  "description": "Metadata record describing an atlas chapter resource. Source-preserving metadata for chapter validation-geometric-controls. See the original record for evidence and limitations.",
+  "description": "NaN metadata entry for the chapter \"Geometric integration of constraints, orbits and multiple frequencies\". Linked methods: Velocity Verlet / particle leapfrog; Strang splitting; SHAKE constrained integration; RATTLE constrained integration; Velocity Verlet / particle leapfrog; Strang splitting. Scope of linked resources: Full-potential Verlet and a Strang impulse composition: half B kick, exact A flow, half B kick. A contains the fast oscillator and slow free drift; B contains the slow potential and the coupling. Linked equations: Coupled two-frequency harmonic oscillators; Hamiltonian systems and oscillators; This execution’s formulation and conditions; Constrained planar pendulum; Hamiltonian systems and oscillators; This execution’s formulation and conditions; Kepler two-body problem; Gravitational particle model; This execution’s formulation and conditions; Coupled two-frequency harmonic oscillators. Scope of linked resources: Separate continuous normal modes, the ideal split map, a map with stored floating-point coefficients, and repeated rounded updates. alpha=1, omega=10/20, q0=(1,1/omega) and p0=0. Central probes retain the evaluated binary64 h and sin/cos coefficients without snapping to mathematical pi. Linked references: Coupled frequencies and finite-window resonance — references and comparison conditions; Coupled frequencies and finite-window resonance; SHAKE and RATTLE: constraints and momentum ownership; Kepler eccentricity and time-step controls; Coupled frequencies and finite-window resonance; SHAKE and RATTLE: constraints and momentum ownership — references and checks; Index reduction, constraint drift and explicit stabilization for a pendulum; SHAKE and RATTLE: constraints and momentum ownership; Kepler eccentricity and time-step controls — references and checks; Unsoftened Kepler two-body time error; Kepler eccentricity and time-step controls; Coupled frequencies and finite-window resonance — references and checks; Coupled frequencies and finite-window resonance; Constrained planar pendulum — references and comparison conditions; Index reduction, constraint drift and explicit stabilization for a pendulum; SHAKE and RATTLE: constraints and momentum ownership; Unsoftened Kepler two-body time error — references and comparison conditions; Unsoftened Kepler two-body time error; Kepler eccentricity and time-step controls. Scope of linked resources: The 116 main decisions distinguish independent coupled normal modes, Decimal80/120 and Fraction frozen-coefficient maps, and stagewise gamma8 roundoff allowances. Ideal-pi Jordan structure is checked separately by rational identities. Each probe uses the current saved coefficient hex for its own Decimal80/120 actions; six accuracy actions use Decimal80. Scope of linked resources: A genuinely coupled two-degree-of-freedom system uses twelve 64-step probes and six accuracy trajectories to separate normal modes, coordinate exchange, discrete maps and roundoff. Linked figures: Coupled frequencies and finite-window resonance; SHAKE and RATTLE: constraints and momentum ownership; Kepler eccentricity and time-step controls; Coupled frequencies and finite-window resonance; Constrained planar pendulum; Unsoftened Kepler two-body time error. Scope of linked resources: Representative test-problem figure; the problem page records conditions and provenance.",
   "developed_by": [
     "Hiroshi Koyama (NaN metadata)"
   ],
@@ -936,6 +951,12 @@
         "access_level": "Open"
       }
     },
+    "citation": {
+      "scope": "Metadata entry; underlying sources retain their own authorship and citations.",
+      "title": "Geometric integration of constraints, orbits and multiple frequencies",
+      "url": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#nma-chapter-validation-geometric-controls"
+    },
+    "coverage": "Resource metadata for chapter validation-geometric-controls. Original Japanese/English records and scientific evidence scope are retained.",
     "discoverability": {
       "authors": [
         {
@@ -998,12 +1019,13 @@
         "updated_date": "2026-12-21"
       },
       "dataset_description": {
-        "dataset_summary": "Metadata record for chapter validation-geometric-controls. Original scientific scope and rights are retained.",
+        "dataset_summary": "NaN metadata entry for the chapter \"Geometric integration of constraints, orbits and multiple frequencies\". Linked methods: Velocity Verlet / particle leapfrog; Strang splitting; SHAKE constrained integration; RATTLE constrained integration; Velocity Verlet / particle leapfrog; Strang splitting. Scope of linked resources: Full-potential Verlet and a Strang impulse composition: half B kick, exact A flow, half B kick. A contains the fast oscillator and slow free drift; B contains the slow potential and the coupling. Linked equations: Coupled two-frequency harmonic oscillators; Hamiltonian systems and oscillators; This execution’s formulation and conditions; Constrained planar pendulum; Hamiltonian systems and oscillators; This execution’s formulation and conditions; Kepler two-body problem; Gravitational particle model; This execution’s formulation and conditions; Coupled two-frequency harmonic oscillators. Scope of linked resources: Separate continuous normal modes, the ideal split map, a map with stored floating-point coefficients, and repeated rounded updates. alpha=1, omega=10/20, q0=(1,1/omega) and p0=0. Central probes retain the evaluated binary64 h and sin/cos coefficients without snapping to mathematical pi. Linked references: Coupled frequencies and finite-window resonance — references and comparison conditions; Coupled frequencies and finite-window resonance; SHAKE and RATTLE: constraints and momentum ownership; Kepler eccentricity and time-step controls; Coupled frequencies and finite-window resonance; SHAKE and RATTLE: constraints and momentum ownership — references and checks; Index reduction, constraint drift and explicit stabilization for a pendulum; SHAKE and RATTLE: constraints and momentum ownership; Kepler eccentricity and time-step controls — references and checks; Unsoftened Kepler two-body time error; Kepler eccentricity and time-step controls; Coupled frequencies and finite-window resonance — references and checks; Coupled frequencies and finite-window resonance; Constrained planar pendulum — references and comparison conditions; Index reduction, constraint drift and explicit stabilization for a pendulum; SHAKE and RATTLE: constraints and momentum ownership; Unsoftened Kepler two-body time error — references and comparison conditions; Unsoftened Kepler two-body time error; Kepler eccentricity and time-step controls. Scope of linked resources: The 116 main decisions distinguish independent coupled normal modes, Decimal80/120 and Fraction frozen-coefficient maps, and stagewise gamma8 roundoff allowances. Ideal-pi Jordan structure is checked separately by rational identities. Each probe uses the current saved coefficient hex for its own Decimal80/120 actions; six accuracy actions use Decimal80. Scope of linked resources: A genuinely coupled two-degree-of-freedom system uses twelve 64-step probes and six accuracy trajectories to separate normal modes, coordinate exchange, discrete maps and roundoff. Linked figures: Coupled frequencies and finite-window resonance; SHAKE and RATTLE: constraints and momentum ownership; Kepler eccentricity and time-step controls; Coupled frequencies and finite-window resonance; Constrained planar pendulum; Unsoftened Kepler two-body time error. Scope of linked resources: Representative test-problem figure; the problem page records conditions and provenance.",
         "keywords": [
           "chapter",
           "validation-geometric-controls",
           "拘束・軌道・多周波数の幾何積分",
-          "Geometric integration of constraints, orbits and multiple frequencies"
+          "Geometric integration of constraints, orbits and multiple frequencies",
+          "nma-chapter-validation-geometric-controls"
         ]
       },
       "dataset_publisher": {
@@ -1033,12 +1055,36 @@
         "state": "Published"
       }
     },
+    "encoding": "UTF-8",
+    "formats": [
+      "JSON",
+      "Markdown"
+    ],
+    "product_type": "Data",
+    "schema_fields": [
+      "xCard",
+      "id",
+      "name",
+      "description",
+      "science",
+      "keywords",
+      "developed_by",
+      "persistent_id",
+      "relationships",
+      "io_contract",
+      "extension",
+      "atlas"
+    ],
     "supports_accessibility": "Yes",
     "supports_ai_usability": "No",
     "supports_discoverability": "Yes",
     "supports_governed_use": "No",
     "supports_interoperability": "No",
-    "supports_reusability": "No"
+    "supports_reusability": "No",
+    "use_governance": {
+      "policy_url": "https://hrkoyama.github.io/rights/",
+      "scope": "Consult original per-resource terms before reuse. No blanket permission for AI training or third-party redistribution is inferred."
+    }
   },
   "id": "nma-chapter-validation-geometric-controls",
   "io_contract": {
@@ -1059,11 +1105,21 @@
     "chapter",
     "validation-geometric-controls",
     "拘束・軌道・多周波数の幾何積分",
-    "Geometric integration of constraints, orbits and multiple frequencies"
+    "Geometric integration of constraints, orbits and multiple frequencies",
+    "nma-chapter-validation-geometric-controls"
   ],
   "last_updated": "2026-12-21",
+  "license": {
+    "name": "Per-resource terms; no blanket license asserted",
+    "spdx_id": "NOASSERTION",
+    "url": "https://hrkoyama.github.io/rights/"
+  },
   "name": "Geometric integration of constraints, orbits and multiple frequencies",
   "persistent_id": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#nma-chapter-validation-geometric-controls",
+  "provider": {
+    "organization": "NaN — Numerical Methods Atlas",
+    "url": "https://hrkoyama.github.io/numerical-methods-atlas/"
+  },
   "relationships": [],
   "science": [
     "applied-mathematics",
@@ -1080,7 +1136,7 @@
 
 # Geometric integration of constraints, orbits and multiple frequencies
 
-Metadata record describing an atlas chapter resource. Source-preserving metadata for chapter validation-geometric-controls. See the original record for evidence and limitations.
+NaN metadata entry for the chapter "Geometric integration of constraints, orbits and multiple frequencies". Linked methods: Velocity Verlet / particle leapfrog; Strang splitting; SHAKE constrained integration; RATTLE constrained integration; Velocity Verlet / particle leapfrog; Strang splitting. Scope of linked resources: Full-potential Verlet and a Strang impulse composition: half B kick, exact A flow, half B kick. A contains the fast oscillator and slow free drift; B contains the slow potential and the coupling. Linked equations: Coupled two-frequency harmonic oscillators; Hamiltonian systems and oscillators; This execution’s formulation and conditions; Constrained planar pendulum; Hamiltonian systems and oscillators; This execution’s formulation and conditions; Kepler two-body problem; Gravitational particle model; This execution’s formulation and conditions; Coupled two-frequency harmonic oscillators. Scope of linked resources: Separate continuous normal modes, the ideal split map, a map with stored floating-point coefficients, and repeated rounded updates. alpha=1, omega=10/20, q0=(1,1/omega) and p0=0. Central probes retain the evaluated binary64 h and sin/cos coefficients without snapping to mathematical pi. Linked references: Coupled frequencies and finite-window resonance — references and comparison conditions; Coupled frequencies and finite-window resonance; SHAKE and RATTLE: constraints and momentum ownership; Kepler eccentricity and time-step controls; Coupled frequencies and finite-window resonance; SHAKE and RATTLE: constraints and momentum ownership — references and checks; Index reduction, constraint drift and explicit stabilization for a pendulum; SHAKE and RATTLE: constraints and momentum ownership; Kepler eccentricity and time-step controls — references and checks; Unsoftened Kepler two-body time error; Kepler eccentricity and time-step controls; Coupled frequencies and finite-window resonance — references and checks; Coupled frequencies and finite-window resonance; Constrained planar pendulum — references and comparison conditions; Index reduction, constraint drift and explicit stabilization for a pendulum; SHAKE and RATTLE: constraints and momentum ownership; Unsoftened Kepler two-body time error — references and comparison conditions; Unsoftened Kepler two-body time error; Kepler eccentricity and time-step controls. Scope of linked resources: The 116 main decisions distinguish independent coupled normal modes, Decimal80/120 and Fraction frozen-coefficient maps, and stagewise gamma8 roundoff allowances. Ideal-pi Jordan structure is checked separately by rational identities. Each probe uses the current saved coefficient hex for its own Decimal80/120 actions; six accuracy actions use Decimal80. Scope of linked resources: A genuinely coupled two-degree-of-freedom system uses twelve 64-step probes and six accuracy trajectories to separate normal modes, coordinate exchange, discrete maps and roundoff. Linked figures: Coupled frequencies and finite-window resonance; SHAKE and RATTLE: constraints and momentum ownership; Kepler eccentricity and time-step controls; Coupled frequencies and finite-window resonance; Constrained planar pendulum; Unsoftened Kepler two-body time error. Scope of linked resources: Representative test-problem figure; the problem page records conditions and provenance.
 
 ## Identity and scope
 

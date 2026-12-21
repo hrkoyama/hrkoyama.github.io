@@ -2,8 +2,16 @@
 {
   "atlas": {
     "description": {
-      "en": "Source-preserving metadata for reference-solution vet-fourier-source2d. See the original record for evidence and limitations."
+      "en": "NaN metadata entry for the reference solution \"Authored continuum Fourier response for periodic 2D VET\". Static steady grey unit-periodic square; dimensionless st=4, ss=3, sa=1 and c=1, using point samples. q=1+0.3 cos(2pi x)+0.2 sin(2pi(x+y)). Space is2D, but directions cover full S2 and Dzz is retained. Positive prescribed isotropic source; physical angle space remains S2. Independent continuous angular integrals and scalar scattering feedback are evaluated analytically. A distinct fixed angular-integration component check qualifies the formulas. Finite-grid HO/LO solutions differ; their gap is retained. No general boundary, time-dependent, gas-coupled or AP claim. Model identifier: static-grey-variable-eddington-moments. Reference formula: For k>0: R=atan(k/st)/k, A=b/(1-ss*R), B=(1-st*R)/k, C=st*(1-st*R)/k^2, T=(R-C)/2. E=E0+Re(sum A*R*exp(i*k.x)); H=Re(sum -i*A*B*khat*exp(i*k.x)); K=E0*I3/3+Re(sum A*(T*I3+(C-T)*khat*khat^T)*exp(i*k.x)); D=K/E; E0=qmean/(st-ss). Published parameters: {\"angular_measure\": \"dOmega/(4pi)\", \"c\": 1.0, \"fixed_rows\": [{\"id\": \"space-coarse\", \"mu_order\": 12, \"phi_order\": 48, \"shape\": [17, 17]}, {\"id\": \"space-fine\", \"mu_order\": 12, \"phi_order\": 48, \"shape\": [33, 33]}, {\"id\": \"angle-probe\", \"mu_order\": 16, \"phi_order\": 64, \"shape\": [33, 33]}], \"source\": {\"mean\": 1.0, \"modes\": [{\"amplitude\": {\"imag\": 0.0, \"real\": 0.3}, \"wave_numbers\": [1, 0]}, {\"amplitude\": {\"imag\": -0.2, \"real\": 0.0}, \"wave_numbers\": [1, 1]}]}, \"spatial_samples\": \"point values i/N, not exact cell averages\", \"ss\": 3.0, \"st\": 4.0}."
     },
+    "discovery_description_sources": [
+      "/atlas/name",
+      "/atlas/records/0/assumptions",
+      "/atlas/records/0/reference_scope",
+      "/atlas/records/0/model",
+      "/atlas/records/0/formula",
+      "/atlas/records/0/parameters"
+    ],
     "legacy_id": "vet-fourier-source2d",
     "metadata_author_scope": "Authors/contact describe the atlas metadata, not authorship of third-party publications or software.",
     "missing_metadata": [
@@ -18,6 +26,9 @@
     "name": {
       "en": "Authored continuum Fourier response for periodic 2D VET",
       "ja": "本例のために導出した周期2D VETの連続Fourier応答"
+    },
+    "original_metadata_description": {
+      "en": "Source-preserving metadata for reference-solution vet-fourier-source2d. See the original record for evidence and limitations."
     },
     "records": [
       {
@@ -227,7 +238,7 @@
     },
     "verification_scope": "Metadata conversion only. Saved results are inherited evidence; no new scientific execution or full-text review."
   },
-  "description": "Metadata record describing an atlas reference-solution resource. Source-preserving metadata for reference-solution vet-fourier-source2d. See the original record for evidence and limitations.",
+  "description": "NaN metadata entry for the reference solution \"Authored continuum Fourier response for periodic 2D VET\". Static steady grey unit-periodic square; dimensionless st=4, ss=3, sa=1 and c=1, using point samples. q=1+0.3 cos(2pi x)+0.2 sin(2pi(x+y)). Space is2D, but directions cover full S2 and Dzz is retained. Positive prescribed isotropic source; physical angle space remains S2. Independent continuous angular integrals and scalar scattering feedback are evaluated analytically. A distinct fixed angular-integration component check qualifies the formulas. Finite-grid HO/LO solutions differ; their gap is retained. No general boundary, time-dependent, gas-coupled or AP claim. Model identifier: static-grey-variable-eddington-moments. Reference formula: For k>0: R=atan(k/st)/k, A=b/(1-ss*R), B=(1-st*R)/k, C=st*(1-st*R)/k^2, T=(R-C)/2. E=E0+Re(sum A*R*exp(i*k.x)); H=Re(sum -i*A*B*khat*exp(i*k.x)); K=E0*I3/3+Re(sum A*(T*I3+(C-T)*khat*khat^T)*exp(i*k.x)); D=K/E; E0=qmean/(st-ss). Published parameters: {\"angular_measure\": \"dOmega/(4pi)\", \"c\": 1.0, \"fixed_rows\": [{\"id\": \"space-coarse\", \"mu_order\": 12, \"phi_order\": 48, \"shape\": [17, 17]}, {\"id\": \"space-fine\", \"mu_order\": 12, \"phi_order\": 48, \"shape\": [33, 33]}, {\"id\": \"angle-probe\", \"mu_order\": 16, \"phi_order\": 64, \"shape\": [33, 33]}], \"source\": {\"mean\": 1.0, \"modes\": [{\"amplitude\": {\"imag\": 0.0, \"real\": 0.3}, \"wave_numbers\": [1, 0]}, {\"amplitude\": {\"imag\": -0.2, \"real\": 0.0}, \"wave_numbers\": [1, 1]}]}, \"spatial_samples\": \"point values i/N, not exact cell averages\", \"ss\": 3.0, \"st\": 4.0}.",
   "developed_by": [
     "Hiroshi Koyama (NaN metadata)"
   ],
@@ -240,6 +251,12 @@
         "access_level": "Open"
       }
     },
+    "citation": {
+      "scope": "Metadata entry; underlying sources retain their own authorship and citations.",
+      "title": "Authored continuum Fourier response for periodic 2D VET",
+      "url": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#nma-reference-solution-vet-fourier-source2d"
+    },
+    "coverage": "Resource metadata for reference-solution vet-fourier-source2d. Original Japanese/English records and scientific evidence scope are retained.",
     "discoverability": {
       "authors": [
         {
@@ -302,12 +319,13 @@
         "updated_date": "2026-12-21"
       },
       "dataset_description": {
-        "dataset_summary": "Metadata record for reference-solution vet-fourier-source2d. Original scientific scope and rights are retained.",
+        "dataset_summary": "NaN metadata entry for the reference solution \"Authored continuum Fourier response for periodic 2D VET\". Static steady grey unit-periodic square; dimensionless st=4, ss=3, sa=1 and c=1, using point samples. q=1+0.3 cos(2pi x)+0.2 sin(2pi(x+y)). Space is2D, but directions cover full S2 and Dzz is retained. Positive prescribed isotropic source; physical angle space remains S2. Independent continuous angular integrals and scalar scattering feedback are evaluated analytically. A distinct fixed angular-integration component check qualifies the formulas. Finite-grid HO/LO solutions differ; their gap is retained. No general boundary, time-dependent, gas-coupled or AP claim. Model identifier: static-grey-variable-eddington-moments. Reference formula: For k>0: R=atan(k/st)/k, A=b/(1-ss*R), B=(1-st*R)/k, C=st*(1-st*R)/k^2, T=(R-C)/2. E=E0+Re(sum A*R*exp(i*k.x)); H=Re(sum -i*A*B*khat*exp(i*k.x)); K=E0*I3/3+Re(sum A*(T*I3+(C-T)*khat*khat^T)*exp(i*k.x)); D=K/E; E0=qmean/(st-ss). Published parameters: {\"angular_measure\": \"dOmega/(4pi)\", \"c\": 1.0, \"fixed_rows\": [{\"id\": \"space-coarse\", \"mu_order\": 12, \"phi_order\": 48, \"shape\": [17, 17]}, {\"id\": \"space-fine\", \"mu_order\": 12, \"phi_order\": 48, \"shape\": [33, 33]}, {\"id\": \"angle-probe\", \"mu_order\": 16, \"phi_order\": 64, \"shape\": [33, 33]}], \"source\": {\"mean\": 1.0, \"modes\": [{\"amplitude\": {\"imag\": 0.0, \"real\": 0.3}, \"wave_numbers\": [1, 0]}, {\"amplitude\": {\"imag\": -0.2, \"real\": 0.0}, \"wave_numbers\": [1, 1]}]}, \"spatial_samples\": \"point values i/N, not exact cell averages\", \"ss\": 3.0, \"st\": 4.0}.",
         "keywords": [
           "reference-solution",
           "vet-fourier-source2d",
           "本例のために導出した周期2D VETの連続Fourier応答",
-          "Authored continuum Fourier response for periodic 2D VET"
+          "Authored continuum Fourier response for periodic 2D VET",
+          "nma-reference-solution-vet-fourier-source2d"
         ]
       },
       "dataset_publisher": {
@@ -337,12 +355,36 @@
         "state": "Published"
       }
     },
+    "encoding": "UTF-8",
+    "formats": [
+      "JSON",
+      "Markdown"
+    ],
+    "product_type": "Data",
+    "schema_fields": [
+      "xCard",
+      "id",
+      "name",
+      "description",
+      "science",
+      "keywords",
+      "developed_by",
+      "persistent_id",
+      "relationships",
+      "io_contract",
+      "extension",
+      "atlas"
+    ],
     "supports_accessibility": "Yes",
     "supports_ai_usability": "No",
     "supports_discoverability": "Yes",
     "supports_governed_use": "No",
     "supports_interoperability": "No",
-    "supports_reusability": "No"
+    "supports_reusability": "No",
+    "use_governance": {
+      "policy_url": "https://hrkoyama.github.io/rights/",
+      "scope": "Consult original per-resource terms before reuse. No blanket permission for AI training or third-party redistribution is inferred."
+    }
   },
   "id": "nma-reference-solution-vet-fourier-source2d",
   "io_contract": {
@@ -363,11 +405,21 @@
     "reference-solution",
     "vet-fourier-source2d",
     "本例のために導出した周期2D VETの連続Fourier応答",
-    "Authored continuum Fourier response for periodic 2D VET"
+    "Authored continuum Fourier response for periodic 2D VET",
+    "nma-reference-solution-vet-fourier-source2d"
   ],
   "last_updated": "2026-12-21",
+  "license": {
+    "name": "Per-resource terms; no blanket license asserted",
+    "spdx_id": "NOASSERTION",
+    "url": "https://hrkoyama.github.io/rights/"
+  },
   "name": "Authored continuum Fourier response for periodic 2D VET",
   "persistent_id": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#nma-reference-solution-vet-fourier-source2d",
+  "provider": {
+    "organization": "NaN — Numerical Methods Atlas",
+    "url": "https://hrkoyama.github.io/numerical-methods-atlas/"
+  },
   "relationships": [],
   "science": [
     "applied-mathematics",
@@ -384,7 +436,7 @@
 
 # Authored continuum Fourier response for periodic 2D VET
 
-Metadata record describing an atlas reference-solution resource. Source-preserving metadata for reference-solution vet-fourier-source2d. See the original record for evidence and limitations.
+NaN metadata entry for the reference solution "Authored continuum Fourier response for periodic 2D VET". Static steady grey unit-periodic square; dimensionless st=4, ss=3, sa=1 and c=1, using point samples. q=1+0.3 cos(2pi x)+0.2 sin(2pi(x+y)). Space is2D, but directions cover full S2 and Dzz is retained. Positive prescribed isotropic source; physical angle space remains S2. Independent continuous angular integrals and scalar scattering feedback are evaluated analytically. A distinct fixed angular-integration component check qualifies the formulas. Finite-grid HO/LO solutions differ; their gap is retained. No general boundary, time-dependent, gas-coupled or AP claim. Model identifier: static-grey-variable-eddington-moments. Reference formula: For k>0: R=atan(k/st)/k, A=b/(1-ss*R), B=(1-st*R)/k, C=st*(1-st*R)/k^2, T=(R-C)/2. E=E0+Re(sum A*R*exp(i*k.x)); H=Re(sum -i*A*B*khat*exp(i*k.x)); K=E0*I3/3+Re(sum A*(T*I3+(C-T)*khat*khat^T)*exp(i*k.x)); D=K/E; E0=qmean/(st-ss). Published parameters: {"angular_measure": "dOmega/(4pi)", "c": 1.0, "fixed_rows": [{"id": "space-coarse", "mu_order": 12, "phi_order": 48, "shape": [17, 17]}, {"id": "space-fine", "mu_order": 12, "phi_order": 48, "shape": [33, 33]}, {"id": "angle-probe", "mu_order": 16, "phi_order": 64, "shape": [33, 33]}], "source": {"mean": 1.0, "modes": [{"amplitude": {"imag": 0.0, "real": 0.3}, "wave_numbers": [1, 0]}, {"amplitude": {"imag": -0.2, "real": 0.0}, "wave_numbers": [1, 1]}]}, "spatial_samples": "point values i/N, not exact cell averages", "ss": 3.0, "st": 4.0}.
 
 ## Identity and scope
 

@@ -2,8 +2,17 @@
 {
   "atlas": {
     "description": {
-      "en": "Source-preserving metadata for reference-solution shake-rattle-pendulum. See the original record for evidence and limitations."
+      "en": "NaN metadata entry for the reference solution \"SHAKE and RATTLE: constraints and momentum ownership\". L=m=g=1, initial angle 0.7 and zero angular velocity. C=(q·q−1)/2, T=100 and h=0.04/0.02/0.01; position targets are fixed at 1e−13, with a coarse 1e−10 companion. A separately qualified Jacobi family and angular DOP853 reference support 74 main decisions. Finite-C centered identities, two-delta reduced-map diagnostics and position-pair versus full-state reversals are distinct. Original SHAKE and RATTLE full texts remain unread; selected author lecture notes were inspected. The finite-difference symplectic defect is a local proxy, not a general proof, and centered SHAKE velocity is not assigned RATTLE tangency. Reference type: semi-analytic. Model identifier: constrained-pendulum. Reference formula: C(q)=\\tfrac12(q^Tq-1)=0;\\quad q_{n+1}=q_n+h p_n+\\tfrac12h^2 f-\\eta_n q_n;\\quad q_n^Tp_n^c=\\frac{\\|q_n-q_{n-1}\\|^2-\\|q_{n+1}-q_n\\|^2}{4h}+\\frac{C_{n+1}-C_{n-1}}{2h}. Published parameters: {\"case_id\": \"shake-rattle-pendulum\", \"inputs_sha256\": \"3f5ae2a9e57f8f420dc3e0916414c33dbcb7ad575974f3122aa13385473da31b\", \"public_inputs\": {\"edition\": \"2026-11-24\", \"json_pointer\": \"/pendulum\", \"member\": \"inputs.json\", \"registry_group\": \"geometric-controls\", \"sha256\": \"3f5ae2a9e57f8f420dc3e0916414c33dbcb7ad575974f3122aa13385473da31b\", \"url\": \"https://hrkoyama.github.io/code/validated-examples/2026-11-24/geometric-controls/inputs.json\"}}."
     },
+    "discovery_description_sources": [
+      "/atlas/name",
+      "/atlas/records/0/assumptions",
+      "/atlas/records/0/reference_scope",
+      "/atlas/records/0/kind",
+      "/atlas/records/0/model",
+      "/atlas/records/0/formula",
+      "/atlas/records/0/parameters"
+    ],
     "legacy_id": "shake-rattle-pendulum",
     "metadata_author_scope": "Authors/contact describe the atlas metadata, not authorship of third-party publications or software.",
     "missing_metadata": [
@@ -18,6 +27,9 @@
     "name": {
       "en": "SHAKE and RATTLE: constraints and momentum ownership",
       "ja": "SHAKEとRATTLE：拘束と運動量の違い"
+    },
+    "original_metadata_description": {
+      "en": "Source-preserving metadata for reference-solution shake-rattle-pendulum. See the original record for evidence and limitations."
     },
     "records": [
       {
@@ -218,7 +230,7 @@
     },
     "verification_scope": "Metadata conversion only. Saved results are inherited evidence; no new scientific execution or full-text review."
   },
-  "description": "Metadata record describing an atlas reference-solution resource. Source-preserving metadata for reference-solution shake-rattle-pendulum. See the original record for evidence and limitations.",
+  "description": "NaN metadata entry for the reference solution \"SHAKE and RATTLE: constraints and momentum ownership\". L=m=g=1, initial angle 0.7 and zero angular velocity. C=(q·q−1)/2, T=100 and h=0.04/0.02/0.01; position targets are fixed at 1e−13, with a coarse 1e−10 companion. A separately qualified Jacobi family and angular DOP853 reference support 74 main decisions. Finite-C centered identities, two-delta reduced-map diagnostics and position-pair versus full-state reversals are distinct. Original SHAKE and RATTLE full texts remain unread; selected author lecture notes were inspected. The finite-difference symplectic defect is a local proxy, not a general proof, and centered SHAKE velocity is not assigned RATTLE tangency. Reference type: semi-analytic. Model identifier: constrained-pendulum. Reference formula: C(q)=\\tfrac12(q^Tq-1)=0;\\quad q_{n+1}=q_n+h p_n+\\tfrac12h^2 f-\\eta_n q_n;\\quad q_n^Tp_n^c=\\frac{\\|q_n-q_{n-1}\\|^2-\\|q_{n+1}-q_n\\|^2}{4h}+\\frac{C_{n+1}-C_{n-1}}{2h}. Published parameters: {\"case_id\": \"shake-rattle-pendulum\", \"inputs_sha256\": \"3f5ae2a9e57f8f420dc3e0916414c33dbcb7ad575974f3122aa13385473da31b\", \"public_inputs\": {\"edition\": \"2026-11-24\", \"json_pointer\": \"/pendulum\", \"member\": \"inputs.json\", \"registry_group\": \"geometric-controls\", \"sha256\": \"3f5ae2a9e57f8f420dc3e0916414c33dbcb7ad575974f3122aa13385473da31b\", \"url\": \"https://hrkoyama.github.io/code/validated-examples/2026-11-24/geometric-controls/inputs.json\"}}.",
   "developed_by": [
     "Hiroshi Koyama (NaN metadata)"
   ],
@@ -231,6 +243,12 @@
         "access_level": "Open"
       }
     },
+    "citation": {
+      "scope": "Metadata entry; underlying sources retain their own authorship and citations.",
+      "title": "SHAKE and RATTLE: constraints and momentum ownership",
+      "url": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#nma-reference-solution-shake-rattle-pendulum"
+    },
+    "coverage": "Resource metadata for reference-solution shake-rattle-pendulum. Original Japanese/English records and scientific evidence scope are retained.",
     "discoverability": {
       "authors": [
         {
@@ -293,12 +311,13 @@
         "updated_date": "2026-12-21"
       },
       "dataset_description": {
-        "dataset_summary": "Metadata record for reference-solution shake-rattle-pendulum. Original scientific scope and rights are retained.",
+        "dataset_summary": "NaN metadata entry for the reference solution \"SHAKE and RATTLE: constraints and momentum ownership\". L=m=g=1, initial angle 0.7 and zero angular velocity. C=(q·q−1)/2, T=100 and h=0.04/0.02/0.01; position targets are fixed at 1e−13, with a coarse 1e−10 companion. A separately qualified Jacobi family and angular DOP853 reference support 74 main decisions. Finite-C centered identities, two-delta reduced-map diagnostics and position-pair versus full-state reversals are distinct. Original SHAKE and RATTLE full texts remain unread; selected author lecture notes were inspected. The finite-difference symplectic defect is a local proxy, not a general proof, and centered SHAKE velocity is not assigned RATTLE tangency. Reference type: semi-analytic. Model identifier: constrained-pendulum. Reference formula: C(q)=\\tfrac12(q^Tq-1)=0;\\quad q_{n+1}=q_n+h p_n+\\tfrac12h^2 f-\\eta_n q_n;\\quad q_n^Tp_n^c=\\frac{\\|q_n-q_{n-1}\\|^2-\\|q_{n+1}-q_n\\|^2}{4h}+\\frac{C_{n+1}-C_{n-1}}{2h}. Published parameters: {\"case_id\": \"shake-rattle-pendulum\", \"inputs_sha256\": \"3f5ae2a9e57f8f420dc3e0916414c33dbcb7ad575974f3122aa13385473da31b\", \"public_inputs\": {\"edition\": \"2026-11-24\", \"json_pointer\": \"/pendulum\", \"member\": \"inputs.json\", \"registry_group\": \"geometric-controls\", \"sha256\": \"3f5ae2a9e57f8f420dc3e0916414c33dbcb7ad575974f3122aa13385473da31b\", \"url\": \"https://hrkoyama.github.io/code/validated-examples/2026-11-24/geometric-controls/inputs.json\"}}.",
         "keywords": [
           "reference-solution",
           "shake-rattle-pendulum",
           "SHAKEとRATTLE：拘束と運動量の違い",
-          "SHAKE and RATTLE: constraints and momentum ownership"
+          "SHAKE and RATTLE: constraints and momentum ownership",
+          "nma-reference-solution-shake-rattle-pendulum"
         ]
       },
       "dataset_publisher": {
@@ -328,12 +347,36 @@
         "state": "Published"
       }
     },
+    "encoding": "UTF-8",
+    "formats": [
+      "JSON",
+      "Markdown"
+    ],
+    "product_type": "Data",
+    "schema_fields": [
+      "xCard",
+      "id",
+      "name",
+      "description",
+      "science",
+      "keywords",
+      "developed_by",
+      "persistent_id",
+      "relationships",
+      "io_contract",
+      "extension",
+      "atlas"
+    ],
     "supports_accessibility": "Yes",
     "supports_ai_usability": "No",
     "supports_discoverability": "Yes",
     "supports_governed_use": "No",
     "supports_interoperability": "No",
-    "supports_reusability": "No"
+    "supports_reusability": "No",
+    "use_governance": {
+      "policy_url": "https://hrkoyama.github.io/rights/",
+      "scope": "Consult original per-resource terms before reuse. No blanket permission for AI training or third-party redistribution is inferred."
+    }
   },
   "id": "nma-reference-solution-shake-rattle-pendulum",
   "io_contract": {
@@ -354,11 +397,21 @@
     "reference-solution",
     "shake-rattle-pendulum",
     "SHAKEとRATTLE：拘束と運動量の違い",
-    "SHAKE and RATTLE: constraints and momentum ownership"
+    "SHAKE and RATTLE: constraints and momentum ownership",
+    "nma-reference-solution-shake-rattle-pendulum"
   ],
   "last_updated": "2026-12-21",
+  "license": {
+    "name": "Per-resource terms; no blanket license asserted",
+    "spdx_id": "NOASSERTION",
+    "url": "https://hrkoyama.github.io/rights/"
+  },
   "name": "SHAKE and RATTLE: constraints and momentum ownership",
   "persistent_id": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#nma-reference-solution-shake-rattle-pendulum",
+  "provider": {
+    "organization": "NaN — Numerical Methods Atlas",
+    "url": "https://hrkoyama.github.io/numerical-methods-atlas/"
+  },
   "relationships": [],
   "science": [
     "applied-mathematics",
@@ -375,7 +428,7 @@
 
 # SHAKE and RATTLE: constraints and momentum ownership
 
-Metadata record describing an atlas reference-solution resource. Source-preserving metadata for reference-solution shake-rattle-pendulum. See the original record for evidence and limitations.
+NaN metadata entry for the reference solution "SHAKE and RATTLE: constraints and momentum ownership". L=m=g=1, initial angle 0.7 and zero angular velocity. C=(q·q−1)/2, T=100 and h=0.04/0.02/0.01; position targets are fixed at 1e−13, with a coarse 1e−10 companion. A separately qualified Jacobi family and angular DOP853 reference support 74 main decisions. Finite-C centered identities, two-delta reduced-map diagnostics and position-pair versus full-state reversals are distinct. Original SHAKE and RATTLE full texts remain unread; selected author lecture notes were inspected. The finite-difference symplectic defect is a local proxy, not a general proof, and centered SHAKE velocity is not assigned RATTLE tangency. Reference type: semi-analytic. Model identifier: constrained-pendulum. Reference formula: C(q)=\tfrac12(q^Tq-1)=0;\quad q_{n+1}=q_n+h p_n+\tfrac12h^2 f-\eta_n q_n;\quad q_n^Tp_n^c=\frac{\|q_n-q_{n-1}\|^2-\|q_{n+1}-q_n\|^2}{4h}+\frac{C_{n+1}-C_{n-1}}{2h}. Published parameters: {"case_id": "shake-rattle-pendulum", "inputs_sha256": "3f5ae2a9e57f8f420dc3e0916414c33dbcb7ad575974f3122aa13385473da31b", "public_inputs": {"edition": "2026-11-24", "json_pointer": "/pendulum", "member": "inputs.json", "registry_group": "geometric-controls", "sha256": "3f5ae2a9e57f8f420dc3e0916414c33dbcb7ad575974f3122aa13385473da31b", "url": "https://hrkoyama.github.io/code/validated-examples/2026-11-24/geometric-controls/inputs.json"}}.
 
 ## Identity and scope
 

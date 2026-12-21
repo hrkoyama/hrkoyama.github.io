@@ -2,9 +2,14 @@
 {
   "atlas": {
     "description": {
-      "en": "Derive an explicit ODE from an index-three position constraint and compare drift and stabilization for consistent and inconsistent starts.",
+      "en": "Metadata record describing an atlas case resource. Derive an explicit ODE from an index-three position constraint and compare drift and stabilization for consistent and inconsistent starts. These additional validation supplements are managed separately from the common 22-example registry. Receipts cover independent ZIP extraction, tests and every fixed input within each group. Changes of settings, methods or step sizes do not add independent physical problems. m=L=g=1, initial angle 0.7 and zero angular velocity; off-manifold controls explicitly add radial velocity.",
       "ja": "位置拘束の指数3系から明示ODEを導き、整合・非整合初期値の拘束ドリフトと安定化を比較します。"
     },
+    "discovery_description_sources": [
+      "/atlas/name",
+      "/atlas/records/0/scope",
+      "/atlas/records/0/assumptions"
+    ],
     "identity": {
       "current_revision": "00",
       "id": "NMA-C-000074",
@@ -83,6 +88,10 @@
     "name": {
       "en": "Index reduction, constraint drift and explicit stabilization for a pendulum",
       "ja": "振り子の指数低減・拘束ドリフト・明示安定化"
+    },
+    "original_metadata_description": {
+      "en": "Derive an explicit ODE from an index-three position constraint and compare drift and stabilization for consistent and inconsistent starts.",
+      "ja": "位置拘束の指数3系から明示ODEを導き、整合・非整合初期値の拘束ドリフトと安定化を比較します。"
     },
     "records": [
       {
@@ -1668,7 +1677,7 @@
     },
     "verification_scope": "Metadata conversion only. Saved results are inherited evidence; no new scientific execution or full-text review."
   },
-  "description": "Metadata record describing an atlas case resource. Derive an explicit ODE from an index-three position constraint and compare drift and stabilization for consistent and inconsistent starts.",
+  "description": "Metadata record describing an atlas case resource. Derive an explicit ODE from an index-three position constraint and compare drift and stabilization for consistent and inconsistent starts. These additional validation supplements are managed separately from the common 22-example registry. Receipts cover independent ZIP extraction, tests and every fixed input within each group. Changes of settings, methods or step sizes do not add independent physical problems. m=L=g=1, initial angle 0.7 and zero angular velocity; off-manifold controls explicitly add radial velocity.",
   "developed_by": [
     "Hiroshi Koyama (NaN metadata)"
   ],
@@ -1681,6 +1690,12 @@
         "access_level": "Open"
       }
     },
+    "citation": {
+      "scope": "Metadata entry; underlying sources retain their own authorship and citations.",
+      "title": "Index reduction, constraint drift and explicit stabilization for a pendulum",
+      "url": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#NMA-C-000074"
+    },
+    "coverage": "Resource metadata for case high-index-pendulum. Original Japanese/English records and scientific evidence scope are retained.",
     "discoverability": {
       "authors": [
         {
@@ -1743,14 +1758,15 @@
         "updated_date": "2026-12-21"
       },
       "dataset_description": {
-        "dataset_summary": "Metadata record for case high-index-pendulum. Original scientific scope and rights are retained.",
+        "dataset_summary": "Metadata record describing an atlas case resource. Derive an explicit ODE from an index-three position constraint and compare drift and stabilization for consistent and inconsistent starts. These additional validation supplements are managed separately from the common 22-example registry. Receipts cover independent ZIP extraction, tests and every fixed input within each group. Changes of settings, methods or step sizes do not add independent physical problems. m=L=g=1, initial angle 0.7 and zero angular velocity; off-manifold controls explicitly add radial velocity.",
         "keywords": [
           "case",
           "high-index-pendulum",
           "振り子の指数低減・拘束ドリフト・明示安定化",
           "Index reduction, constraint drift and explicit stabilization for a pendulum",
           "dae",
-          "rk4"
+          "rk4",
+          "NMA-C-000074"
         ]
       },
       "dataset_publisher": {
@@ -1780,12 +1796,36 @@
         "state": "Published"
       }
     },
+    "encoding": "UTF-8",
+    "formats": [
+      "JSON",
+      "Markdown"
+    ],
+    "product_type": "Data",
+    "schema_fields": [
+      "xCard",
+      "id",
+      "name",
+      "description",
+      "science",
+      "keywords",
+      "developed_by",
+      "persistent_id",
+      "relationships",
+      "io_contract",
+      "extension",
+      "atlas"
+    ],
     "supports_accessibility": "Yes",
     "supports_ai_usability": "No",
     "supports_discoverability": "Yes",
     "supports_governed_use": "No",
     "supports_interoperability": "No",
-    "supports_reusability": "No"
+    "supports_reusability": "No",
+    "use_governance": {
+      "policy_url": "https://hrkoyama.github.io/rights/",
+      "scope": "Consult original per-resource terms before reuse. No blanket permission for AI training or third-party redistribution is inferred."
+    }
   },
   "id": "NMA-C-000074",
   "io_contract": {
@@ -1808,11 +1848,21 @@
     "振り子の指数低減・拘束ドリフト・明示安定化",
     "Index reduction, constraint drift and explicit stabilization for a pendulum",
     "dae",
-    "rk4"
+    "rk4",
+    "NMA-C-000074"
   ],
   "last_updated": "2026-12-21",
+  "license": {
+    "name": "Per-resource terms; no blanket license asserted",
+    "spdx_id": "NOASSERTION",
+    "url": "https://hrkoyama.github.io/rights/"
+  },
   "name": "Index reduction, constraint drift and explicit stabilization for a pendulum",
   "persistent_id": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#NMA-C-000074",
+  "provider": {
+    "organization": "NaN — Numerical Methods Atlas",
+    "url": "https://hrkoyama.github.io/numerical-methods-atlas/"
+  },
   "relationships": [
     {
       "target": "NMA-P-000062",
@@ -1850,7 +1900,7 @@
 
 # Index reduction, constraint drift and explicit stabilization for a pendulum
 
-Metadata record describing an atlas case resource. Derive an explicit ODE from an index-three position constraint and compare drift and stabilization for consistent and inconsistent starts.
+Metadata record describing an atlas case resource. Derive an explicit ODE from an index-three position constraint and compare drift and stabilization for consistent and inconsistent starts. These additional validation supplements are managed separately from the common 22-example registry. Receipts cover independent ZIP extraction, tests and every fixed input within each group. Changes of settings, methods or step sizes do not add independent physical problems. m=L=g=1, initial angle 0.7 and zero angular velocity; off-manifold controls explicitly add radial velocity.
 
 ## Identity and scope
 

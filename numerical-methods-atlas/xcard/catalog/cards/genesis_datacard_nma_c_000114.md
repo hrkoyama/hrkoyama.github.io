@@ -2,9 +2,14 @@
 {
   "atlas": {
     "description": {
-      "en": "Show a genuine rank-one nonlocal kernel and finite-temperature occupations in a three-wave periodic educational model.",
+      "en": "Metadata record describing an atlas case resource. Show a genuine rank-one nonlocal kernel and finite-temperature occupations in a three-wave periodic educational model. These additional validation supplements are managed separately from the common 22-example registry. Receipts cover independent ZIP extraction, tests and every fixed input within each group. Changes of settings, methods or step sizes do not add independent physical problems. Authored rank-one periodic linear model and finite-N Helmholtz forces. No real metal/element pseudopotential/norm conservation/Hartree-XC/long MD claim. N=1.5 is a mean independent-particle Fermi occupation count, not an integer-N canonical many-body ensemble. Dimensionless G=-1,0,1,p=G+k,k=±.25 with equal.5weights,T=.05,mean electron countN=1.5 and spin factor2. No physical lattice-constant or metal mapping.",
       "ja": "3平面波の小周期模型で、非局所projectorと有限温度占有・力を示します。"
     },
+    "discovery_description_sources": [
+      "/atlas/name",
+      "/atlas/records/0/scope",
+      "/atlas/records/0/assumptions"
+    ],
     "identity": {
       "current_revision": "00",
       "id": "NMA-C-000114",
@@ -103,6 +108,10 @@
     "name": {
       "en": "A three-wave periodic projector and Fermi-occupation model",
       "ja": "3平面波の非局所projectorと有限温度占有"
+    },
+    "original_metadata_description": {
+      "en": "Show a genuine rank-one nonlocal kernel and finite-temperature occupations in a three-wave periodic educational model.",
+      "ja": "3平面波の小周期模型で、非局所projectorと有限温度占有・力を示します。"
     },
     "records": [
       {
@@ -1354,7 +1363,7 @@
     },
     "verification_scope": "Metadata conversion only. Saved results are inherited evidence; no new scientific execution or full-text review."
   },
-  "description": "Metadata record describing an atlas case resource. Show a genuine rank-one nonlocal kernel and finite-temperature occupations in a three-wave periodic educational model.",
+  "description": "Metadata record describing an atlas case resource. Show a genuine rank-one nonlocal kernel and finite-temperature occupations in a three-wave periodic educational model. These additional validation supplements are managed separately from the common 22-example registry. Receipts cover independent ZIP extraction, tests and every fixed input within each group. Changes of settings, methods or step sizes do not add independent physical problems. Authored rank-one periodic linear model and finite-N Helmholtz forces. No real metal/element pseudopotential/norm conservation/Hartree-XC/long MD claim. N=1.5 is a mean independent-particle Fermi occupation count, not an integer-N canonical many-body ensemble. Dimensionless G=-1,0,1,p=G+k,k=±.25 with equal.5weights,T=.05,mean electron countN=1.5 and spin factor2. No physical lattice-constant or metal mapping.",
   "developed_by": [
     "Hiroshi Koyama (NaN metadata)"
   ],
@@ -1367,6 +1376,12 @@
         "access_level": "Open"
       }
     },
+    "citation": {
+      "scope": "Metadata entry; underlying sources retain their own authorship and citations.",
+      "title": "A three-wave periodic projector and Fermi-occupation model",
+      "url": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#NMA-C-000114"
+    },
+    "coverage": "Resource metadata for case periodic-projector-occupations. Original Japanese/English records and scientific evidence scope are retained.",
     "discoverability": {
       "authors": [
         {
@@ -1429,14 +1444,15 @@
         "updated_date": "2026-12-21"
       },
       "dataset_description": {
-        "dataset_summary": "Metadata record for case periodic-projector-occupations. Original scientific scope and rights are retained.",
+        "dataset_summary": "Metadata record describing an atlas case resource. Show a genuine rank-one nonlocal kernel and finite-temperature occupations in a three-wave periodic educational model. These additional validation supplements are managed separately from the common 22-example registry. Receipts cover independent ZIP extraction, tests and every fixed input within each group. Changes of settings, methods or step sizes do not add independent physical problems. Authored rank-one periodic linear model and finite-N Helmholtz forces. No real metal/element pseudopotential/norm conservation/Hartree-XC/long MD claim. N=1.5 is a mean independent-particle Fermi occupation count, not an integer-N canonical many-body ensemble. Dimensionless G=-1,0,1,p=G+k,k=±.25 with equal.5weights,T=.05,mean electron countN=1.5 and spin factor2. No physical lattice-constant or metal mapping.",
         "keywords": [
           "case",
           "periodic-projector-occupations",
           "3平面波の非局所projectorと有限温度占有",
           "A three-wave periodic projector and Fermi-occupation model",
           "schrodinger",
-          "pseudopotentials"
+          "pseudopotentials",
+          "NMA-C-000114"
         ]
       },
       "dataset_publisher": {
@@ -1466,12 +1482,36 @@
         "state": "Published"
       }
     },
+    "encoding": "UTF-8",
+    "formats": [
+      "JSON",
+      "Markdown"
+    ],
+    "product_type": "Data",
+    "schema_fields": [
+      "xCard",
+      "id",
+      "name",
+      "description",
+      "science",
+      "keywords",
+      "developed_by",
+      "persistent_id",
+      "relationships",
+      "io_contract",
+      "extension",
+      "atlas"
+    ],
     "supports_accessibility": "Yes",
     "supports_ai_usability": "No",
     "supports_discoverability": "Yes",
     "supports_governed_use": "No",
     "supports_interoperability": "No",
-    "supports_reusability": "No"
+    "supports_reusability": "No",
+    "use_governance": {
+      "policy_url": "https://hrkoyama.github.io/rights/",
+      "scope": "Consult original per-resource terms before reuse. No blanket permission for AI training or third-party redistribution is inferred."
+    }
   },
   "id": "NMA-C-000114",
   "io_contract": {
@@ -1494,11 +1534,21 @@
     "3平面波の非局所projectorと有限温度占有",
     "A three-wave periodic projector and Fermi-occupation model",
     "schrodinger",
-    "pseudopotentials"
+    "pseudopotentials",
+    "NMA-C-000114"
   ],
   "last_updated": "2026-12-21",
+  "license": {
+    "name": "Per-resource terms; no blanket license asserted",
+    "spdx_id": "NOASSERTION",
+    "url": "https://hrkoyama.github.io/rights/"
+  },
   "name": "A three-wave periodic projector and Fermi-occupation model",
   "persistent_id": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#NMA-C-000114",
+  "provider": {
+    "organization": "NaN — Numerical Methods Atlas",
+    "url": "https://hrkoyama.github.io/numerical-methods-atlas/"
+  },
   "relationships": [
     {
       "target": "NMA-P-000042",
@@ -1536,7 +1586,7 @@
 
 # A three-wave periodic projector and Fermi-occupation model
 
-Metadata record describing an atlas case resource. Show a genuine rank-one nonlocal kernel and finite-temperature occupations in a three-wave periodic educational model.
+Metadata record describing an atlas case resource. Show a genuine rank-one nonlocal kernel and finite-temperature occupations in a three-wave periodic educational model. These additional validation supplements are managed separately from the common 22-example registry. Receipts cover independent ZIP extraction, tests and every fixed input within each group. Changes of settings, methods or step sizes do not add independent physical problems. Authored rank-one periodic linear model and finite-N Helmholtz forces. No real metal/element pseudopotential/norm conservation/Hartree-XC/long MD claim. N=1.5 is a mean independent-particle Fermi occupation count, not an integer-N canonical many-body ensemble. Dimensionless G=-1,0,1,p=G+k,k=±.25 with equal.5weights,T=.05,mean electron countN=1.5 and spin factor2. No physical lattice-constant or metal mapping.
 
 ## Identity and scope
 

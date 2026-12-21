@@ -2,8 +2,16 @@
 {
   "atlas": {
     "description": {
-      "en": "Source-preserving metadata for reference-solution sem-poisson-2d. See the original record for evidence and limitations."
+      "en": "NaN metadata entry for the reference solution \"2D Poisson sine manufactured solution: shared SEM/P1 FEM reference\". Dimensionless: -Laplacian u=2pi²sin(pi x)sin(pi y) on[0,1]², u=0 on the boundary. Constant coefficient; affine Cartesian squares for SEM and the existing regular triangle mesh for P1 FEM. Compare with the analytic manufactured sine solution/gradient. Integrate continuous L2/H1-seminorm errors at independent higher-order Gauss points. Check h/p refinement, matched-unknown errors, boundary data and true residuals; save actual2D SEM fields and P1 vertices/triangles/values in NPZ. Model identifier: poisson-laplace. Reference formula: u(x,y)=sin(pi*x)*sin(pi*y); f=2*pi^2*u; grad u=(pi*cos(pi*x)*sin(pi*y),pi*sin(pi*x)*cos(pi*y)). Published parameters: {\"acceptance\": {\"p1_h1_order_max\": 1.2, \"p1_h1_order_min\": 0.8, \"p1_l2_order_max\": 2.3, \"p1_l2_order_min\": 1.7, \"p6_l2_max\": 2e-05, \"p_reduction_min\": 1000, \"relative_residual_max\": 1e-11, \"same_dof_ratio_max\": 0.3333333333333333, \"sem_h1_order_max\": 2.6, \"sem_h1_order_min\": 1.6, \"sem_l2_order_max\": 3.5, \"sem_l2_order_min\": 2.5}, \"degrees\": [1, 2, 3, 4, 5, 6], \"elements\": [2, 4, 8], \"h_degree\": 2, \"p1_grids\": [4, 8, 16], \"p_elements\": 2}."
     },
+    "discovery_description_sources": [
+      "/atlas/name",
+      "/atlas/records/0/assumptions",
+      "/atlas/records/0/reference_scope",
+      "/atlas/records/0/model",
+      "/atlas/records/0/formula",
+      "/atlas/records/0/parameters"
+    ],
     "legacy_id": "sem-poisson-2d",
     "metadata_author_scope": "Authors/contact describe the atlas metadata, not authorship of third-party publications or software.",
     "missing_metadata": [
@@ -18,6 +26,9 @@
     "name": {
       "en": "2D Poisson sine manufactured solution: shared SEM/P1 FEM reference",
       "ja": "2D Poisson正弦製造解：SEMとP1 FEMの共通参照"
+    },
+    "original_metadata_description": {
+      "en": "Source-preserving metadata for reference-solution sem-poisson-2d. See the original record for evidence and limitations."
     },
     "records": [
       {
@@ -234,7 +245,7 @@
     },
     "verification_scope": "Metadata conversion only. Saved results are inherited evidence; no new scientific execution or full-text review."
   },
-  "description": "Metadata record describing an atlas reference-solution resource. Source-preserving metadata for reference-solution sem-poisson-2d. See the original record for evidence and limitations.",
+  "description": "NaN metadata entry for the reference solution \"2D Poisson sine manufactured solution: shared SEM/P1 FEM reference\". Dimensionless: -Laplacian u=2pi²sin(pi x)sin(pi y) on[0,1]², u=0 on the boundary. Constant coefficient; affine Cartesian squares for SEM and the existing regular triangle mesh for P1 FEM. Compare with the analytic manufactured sine solution/gradient. Integrate continuous L2/H1-seminorm errors at independent higher-order Gauss points. Check h/p refinement, matched-unknown errors, boundary data and true residuals; save actual2D SEM fields and P1 vertices/triangles/values in NPZ. Model identifier: poisson-laplace. Reference formula: u(x,y)=sin(pi*x)*sin(pi*y); f=2*pi^2*u; grad u=(pi*cos(pi*x)*sin(pi*y),pi*sin(pi*x)*cos(pi*y)). Published parameters: {\"acceptance\": {\"p1_h1_order_max\": 1.2, \"p1_h1_order_min\": 0.8, \"p1_l2_order_max\": 2.3, \"p1_l2_order_min\": 1.7, \"p6_l2_max\": 2e-05, \"p_reduction_min\": 1000, \"relative_residual_max\": 1e-11, \"same_dof_ratio_max\": 0.3333333333333333, \"sem_h1_order_max\": 2.6, \"sem_h1_order_min\": 1.6, \"sem_l2_order_max\": 3.5, \"sem_l2_order_min\": 2.5}, \"degrees\": [1, 2, 3, 4, 5, 6], \"elements\": [2, 4, 8], \"h_degree\": 2, \"p1_grids\": [4, 8, 16], \"p_elements\": 2}.",
   "developed_by": [
     "Hiroshi Koyama (NaN metadata)"
   ],
@@ -247,6 +258,12 @@
         "access_level": "Open"
       }
     },
+    "citation": {
+      "scope": "Metadata entry; underlying sources retain their own authorship and citations.",
+      "title": "2D Poisson sine manufactured solution: shared SEM/P1 FEM reference",
+      "url": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#nma-reference-solution-sem-poisson-2d"
+    },
+    "coverage": "Resource metadata for reference-solution sem-poisson-2d. Original Japanese/English records and scientific evidence scope are retained.",
     "discoverability": {
       "authors": [
         {
@@ -309,12 +326,13 @@
         "updated_date": "2026-12-21"
       },
       "dataset_description": {
-        "dataset_summary": "Metadata record for reference-solution sem-poisson-2d. Original scientific scope and rights are retained.",
+        "dataset_summary": "NaN metadata entry for the reference solution \"2D Poisson sine manufactured solution: shared SEM/P1 FEM reference\". Dimensionless: -Laplacian u=2pi²sin(pi x)sin(pi y) on[0,1]², u=0 on the boundary. Constant coefficient; affine Cartesian squares for SEM and the existing regular triangle mesh for P1 FEM. Compare with the analytic manufactured sine solution/gradient. Integrate continuous L2/H1-seminorm errors at independent higher-order Gauss points. Check h/p refinement, matched-unknown errors, boundary data and true residuals; save actual2D SEM fields and P1 vertices/triangles/values in NPZ. Model identifier: poisson-laplace. Reference formula: u(x,y)=sin(pi*x)*sin(pi*y); f=2*pi^2*u; grad u=(pi*cos(pi*x)*sin(pi*y),pi*sin(pi*x)*cos(pi*y)). Published parameters: {\"acceptance\": {\"p1_h1_order_max\": 1.2, \"p1_h1_order_min\": 0.8, \"p1_l2_order_max\": 2.3, \"p1_l2_order_min\": 1.7, \"p6_l2_max\": 2e-05, \"p_reduction_min\": 1000, \"relative_residual_max\": 1e-11, \"same_dof_ratio_max\": 0.3333333333333333, \"sem_h1_order_max\": 2.6, \"sem_h1_order_min\": 1.6, \"sem_l2_order_max\": 3.5, \"sem_l2_order_min\": 2.5}, \"degrees\": [1, 2, 3, 4, 5, 6], \"elements\": [2, 4, 8], \"h_degree\": 2, \"p1_grids\": [4, 8, 16], \"p_elements\": 2}.",
         "keywords": [
           "reference-solution",
           "sem-poisson-2d",
           "2D Poisson正弦製造解：SEMとP1 FEMの共通参照",
-          "2D Poisson sine manufactured solution: shared SEM/P1 FEM reference"
+          "2D Poisson sine manufactured solution: shared SEM/P1 FEM reference",
+          "nma-reference-solution-sem-poisson-2d"
         ]
       },
       "dataset_publisher": {
@@ -344,12 +362,36 @@
         "state": "Published"
       }
     },
+    "encoding": "UTF-8",
+    "formats": [
+      "JSON",
+      "Markdown"
+    ],
+    "product_type": "Data",
+    "schema_fields": [
+      "xCard",
+      "id",
+      "name",
+      "description",
+      "science",
+      "keywords",
+      "developed_by",
+      "persistent_id",
+      "relationships",
+      "io_contract",
+      "extension",
+      "atlas"
+    ],
     "supports_accessibility": "Yes",
     "supports_ai_usability": "No",
     "supports_discoverability": "Yes",
     "supports_governed_use": "No",
     "supports_interoperability": "No",
-    "supports_reusability": "No"
+    "supports_reusability": "No",
+    "use_governance": {
+      "policy_url": "https://hrkoyama.github.io/rights/",
+      "scope": "Consult original per-resource terms before reuse. No blanket permission for AI training or third-party redistribution is inferred."
+    }
   },
   "id": "nma-reference-solution-sem-poisson-2d",
   "io_contract": {
@@ -370,11 +412,21 @@
     "reference-solution",
     "sem-poisson-2d",
     "2D Poisson正弦製造解：SEMとP1 FEMの共通参照",
-    "2D Poisson sine manufactured solution: shared SEM/P1 FEM reference"
+    "2D Poisson sine manufactured solution: shared SEM/P1 FEM reference",
+    "nma-reference-solution-sem-poisson-2d"
   ],
   "last_updated": "2026-12-21",
+  "license": {
+    "name": "Per-resource terms; no blanket license asserted",
+    "spdx_id": "NOASSERTION",
+    "url": "https://hrkoyama.github.io/rights/"
+  },
   "name": "2D Poisson sine manufactured solution: shared SEM/P1 FEM reference",
   "persistent_id": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#nma-reference-solution-sem-poisson-2d",
+  "provider": {
+    "organization": "NaN — Numerical Methods Atlas",
+    "url": "https://hrkoyama.github.io/numerical-methods-atlas/"
+  },
   "relationships": [],
   "science": [
     "applied-mathematics",
@@ -391,7 +443,7 @@
 
 # 2D Poisson sine manufactured solution: shared SEM/P1 FEM reference
 
-Metadata record describing an atlas reference-solution resource. Source-preserving metadata for reference-solution sem-poisson-2d. See the original record for evidence and limitations.
+NaN metadata entry for the reference solution "2D Poisson sine manufactured solution: shared SEM/P1 FEM reference". Dimensionless: -Laplacian u=2pi²sin(pi x)sin(pi y) on[0,1]², u=0 on the boundary. Constant coefficient; affine Cartesian squares for SEM and the existing regular triangle mesh for P1 FEM. Compare with the analytic manufactured sine solution/gradient. Integrate continuous L2/H1-seminorm errors at independent higher-order Gauss points. Check h/p refinement, matched-unknown errors, boundary data and true residuals; save actual2D SEM fields and P1 vertices/triangles/values in NPZ. Model identifier: poisson-laplace. Reference formula: u(x,y)=sin(pi*x)*sin(pi*y); f=2*pi^2*u; grad u=(pi*cos(pi*x)*sin(pi*y),pi*sin(pi*x)*cos(pi*y)). Published parameters: {"acceptance": {"p1_h1_order_max": 1.2, "p1_h1_order_min": 0.8, "p1_l2_order_max": 2.3, "p1_l2_order_min": 1.7, "p6_l2_max": 2e-05, "p_reduction_min": 1000, "relative_residual_max": 1e-11, "same_dof_ratio_max": 0.3333333333333333, "sem_h1_order_max": 2.6, "sem_h1_order_min": 1.6, "sem_l2_order_max": 3.5, "sem_l2_order_min": 2.5}, "degrees": [1, 2, 3, 4, 5, 6], "elements": [2, 4, 8], "h_degree": 2, "p1_grids": [4, 8, 16], "p_elements": 2}.
 
 ## Identity and scope
 

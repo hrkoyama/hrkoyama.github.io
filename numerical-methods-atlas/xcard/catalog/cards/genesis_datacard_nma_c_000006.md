@@ -2,9 +2,14 @@
 {
   "atlas": {
     "description": {
-      "en": "Separate condition number from anisotropy on SPD systems of 49, 225 and 961 unknowns. Compare analytic spectra, independent sparse direct solutions and DST diagonalization, and measure how residual translates to forward error.",
+      "en": "Metadata record describing an atlas case resource. Separate condition number from anisotropy on SPD systems of 49, 225 and 961 unknowns. Compare analytic spectra, independent sparse direct solutions and DST diagonalization, and measure how residual translates to forward error. These additional validation supplements are managed separately from the common 22-example registry. Receipts cover independent ZIP extraction, tests and every fixed input within each group. Changes of settings, methods or step sizes do not add independent physical problems. A=T⊗I+εI⊗T with n=7/15/31 and ε=1/.1/.01. This is a known-solution algebraic diagnostic; continuum PDE validation remains in the earlier Poisson example. At fixed square n, κ₂ is independent of ε.",
       "ja": "49・225・961未知数のSPD行列で、条件数と異方性を別々に変えます。解析スペクトル、独立疎行列直接解、DST対角化を比較し、同じ残差でも解誤差が条件数に依存することを確かめます。"
     },
+    "discovery_description_sources": [
+      "/atlas/name",
+      "/atlas/records/0/scope",
+      "/atlas/records/0/assumptions"
+    ],
     "identity": {
       "current_revision": "00",
       "id": "NMA-C-000006",
@@ -81,6 +86,10 @@
     "name": {
       "en": "AMG: conditioning, anisotropy, residual and forward error",
       "ja": "AMGの条件数・異方性・残差と前進誤差"
+    },
+    "original_metadata_description": {
+      "en": "Separate condition number from anisotropy on SPD systems of 49, 225 and 961 unknowns. Compare analytic spectra, independent sparse direct solutions and DST diagonalization, and measure how residual translates to forward error.",
+      "ja": "49・225・961未知数のSPD行列で、条件数と異方性を別々に変えます。解析スペクトル、独立疎行列直接解、DST対角化を比較し、同じ残差でも解誤差が条件数に依存することを確かめます。"
     },
     "records": [
       {
@@ -3038,7 +3047,7 @@
     },
     "verification_scope": "Metadata conversion only. Saved results are inherited evidence; no new scientific execution or full-text review."
   },
-  "description": "Metadata record describing an atlas case resource. Separate condition number from anisotropy on SPD systems of 49, 225 and 961 unknowns. Compare analytic spectra, independent sparse direct solutions and DST diagonalization, and measure how residual translates to forward error.",
+  "description": "Metadata record describing an atlas case resource. Separate condition number from anisotropy on SPD systems of 49, 225 and 961 unknowns. Compare analytic spectra, independent sparse direct solutions and DST diagonalization, and measure how residual translates to forward error. These additional validation supplements are managed separately from the common 22-example registry. Receipts cover independent ZIP extraction, tests and every fixed input within each group. Changes of settings, methods or step sizes do not add independent physical problems. A=T⊗I+εI⊗T with n=7/15/31 and ε=1/.1/.01. This is a known-solution algebraic diagnostic; continuum PDE validation remains in the earlier Poisson example. At fixed square n, κ₂ is independent of ε.",
   "developed_by": [
     "Hiroshi Koyama (NaN metadata)"
   ],
@@ -3051,6 +3060,12 @@
         "access_level": "Open"
       }
     },
+    "citation": {
+      "scope": "Metadata entry; underlying sources retain their own authorship and citations.",
+      "title": "AMG: conditioning, anisotropy, residual and forward error",
+      "url": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#NMA-C-000006"
+    },
+    "coverage": "Resource metadata for case amg-conditioning. Original Japanese/English records and scientific evidence scope are retained.",
     "discoverability": {
       "authors": [
         {
@@ -3113,13 +3128,14 @@
         "updated_date": "2026-12-21"
       },
       "dataset_description": {
-        "dataset_summary": "Metadata record for case amg-conditioning. Original scientific scope and rights are retained.",
+        "dataset_summary": "Metadata record describing an atlas case resource. Separate condition number from anisotropy on SPD systems of 49, 225 and 961 unknowns. Compare analytic spectra, independent sparse direct solutions and DST diagonalization, and measure how residual translates to forward error. These additional validation supplements are managed separately from the common 22-example registry. Receipts cover independent ZIP extraction, tests and every fixed input within each group. Changes of settings, methods or step sizes do not add independent physical problems. A=T⊗I+εI⊗T with n=7/15/31 and ε=1/.1/.01. This is a known-solution algebraic diagnostic; continuum PDE validation remains in the earlier Poisson example. At fixed square n, κ₂ is independent of ε.",
         "keywords": [
           "case",
           "amg-conditioning",
           "AMGの条件数・異方性・残差と前進誤差",
           "AMG: conditioning, anisotropy, residual and forward error",
-          "amg"
+          "amg",
+          "NMA-C-000006"
         ]
       },
       "dataset_publisher": {
@@ -3149,12 +3165,36 @@
         "state": "Published"
       }
     },
+    "encoding": "UTF-8",
+    "formats": [
+      "JSON",
+      "Markdown"
+    ],
+    "product_type": "Data",
+    "schema_fields": [
+      "xCard",
+      "id",
+      "name",
+      "description",
+      "science",
+      "keywords",
+      "developed_by",
+      "persistent_id",
+      "relationships",
+      "io_contract",
+      "extension",
+      "atlas"
+    ],
     "supports_accessibility": "Yes",
     "supports_ai_usability": "No",
     "supports_discoverability": "Yes",
     "supports_governed_use": "No",
     "supports_interoperability": "No",
-    "supports_reusability": "No"
+    "supports_reusability": "No",
+    "use_governance": {
+      "policy_url": "https://hrkoyama.github.io/rights/",
+      "scope": "Consult original per-resource terms before reuse. No blanket permission for AI training or third-party redistribution is inferred."
+    }
   },
   "id": "NMA-C-000006",
   "io_contract": {
@@ -3176,11 +3216,21 @@
     "amg-conditioning",
     "AMGの条件数・異方性・残差と前進誤差",
     "AMG: conditioning, anisotropy, residual and forward error",
-    "amg"
+    "amg",
+    "NMA-C-000006"
   ],
   "last_updated": "2026-12-21",
+  "license": {
+    "name": "Per-resource terms; no blanket license asserted",
+    "spdx_id": "NOASSERTION",
+    "url": "https://hrkoyama.github.io/rights/"
+  },
   "name": "AMG: conditioning, anisotropy, residual and forward error",
   "persistent_id": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#NMA-C-000006",
+  "provider": {
+    "organization": "NaN — Numerical Methods Atlas",
+    "url": "https://hrkoyama.github.io/numerical-methods-atlas/"
+  },
   "relationships": [
     {
       "target": "NMA-S-000034",
@@ -3208,7 +3258,7 @@
 
 # AMG: conditioning, anisotropy, residual and forward error
 
-Metadata record describing an atlas case resource. Separate condition number from anisotropy on SPD systems of 49, 225 and 961 unknowns. Compare analytic spectra, independent sparse direct solutions and DST diagonalization, and measure how residual translates to forward error.
+Metadata record describing an atlas case resource. Separate condition number from anisotropy on SPD systems of 49, 225 and 961 unknowns. Compare analytic spectra, independent sparse direct solutions and DST diagonalization, and measure how residual translates to forward error. These additional validation supplements are managed separately from the common 22-example registry. Receipts cover independent ZIP extraction, tests and every fixed input within each group. Changes of settings, methods or step sizes do not add independent physical problems. A=T⊗I+εI⊗T with n=7/15/31 and ε=1/.1/.01. This is a known-solution algebraic diagnostic; continuum PDE validation remains in the earlier Poisson example. At fixed square n, κ₂ is independent of ε.
 
 ## Identity and scope
 

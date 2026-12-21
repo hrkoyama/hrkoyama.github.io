@@ -2,8 +2,21 @@
 {
   "atlas": {
     "description": {
-      "en": "Source-preserving metadata for chapter validation-ode-adaptivity. See the original record for evidence and limitations."
+      "en": "NaN metadata entry for the chapter \"Stiff ODEs, RK45 and boundary splitting\". Linked methods: BDF2; L-stable SDIRK2; Adaptive SDIRK2 / step doubling; Armijo-damped Newton; Differential-algebraic equations / DAE; Backward Euler; BDF2; L-stable SDIRK2; Adaptive SDIRK2 / step doubling; Armijo-damped Newton; Dormand–Prince RK45; Strang splitting; Lie–Trotter splitting; Centered spatial difference; BDF2; L-stable SDIRK2; Adaptive SDIRK2 / step doubling; Armijo-damped Newton; Dormand–Prince RK45; Strang splitting; Lie–Trotter splitting; Centered spatial difference. Scope of linked resources: BDF2 starts with backward Euler on the same grid. SDIRK2 stages use a weighted maximum residual and reuse Jacobian factors only within one stage. Adaptive steps use an RMS step-doubling estimate and accept the two-half-step result. Use fixed BE/Newton with analytic Jacobians and no mass projection or concentration clipping. Linked equations: Robertson chemical kinetics; Semi-explicit index-one DAE; Van der Pol oscillator; Finite-dimensional linear evolution systems; Linear reaction-diffusion with inhomogeneous boundaries; Heat / diffusion equation; This execution’s formulation and conditions; Robertson chemical kinetics; This execution’s formulation and conditions; Van der Pol oscillator; This execution’s formulation and conditions; Finite-dimensional linear evolution systems; This execution’s formulation and conditions; Linear reaction-diffusion with inhomogeneous boundaries; Heat / diffusion equation. Scope of linked resources: Distinguish the stiff three-species ODE from an index-one DAE obtained by replacing one equation with conservation. A nondimensional three-species system starts at (1, 0, 0) and ends at T = 0.4. The fixed methods use 512, 1024 and 2048 steps; two adaptive tolerance settings bring the total to eight runs. Model time zero to four; the intermediate-species state and residual scale is 1e-4. Printing intervals and numerical errors are distinct. Linked references: Robertson kinetics: ODE and conservation DAE — references and comparison conditions; Robertson kinetics: initial stiffness and actual error; Robertson conservation DAE and stored official IDA values; Van der Pol: an early stiffness transition — references and comparison conditions; Van der Pol: an early stiffness transition; RK45: embedded errors, dense output and events — references and comparison conditions; RK45: embedded errors, dense output and events; Strang splitting: Dirichlet boundary order reduction and correction — references and comparison conditions; Strang splitting: Dirichlet boundary order reduction and correction; Robertson kinetics: initial stiffness and actual error; Van der Pol: an early stiffness transition; RK45: embedded errors, dense output and events; Strang splitting: Dirichlet boundary order reduction and correction; Robertson kinetics: initial stiffness and actual error — references and checks; Robertson kinetics: initial stiffness and actual error; Robertson conservation DAE and stored official IDA values; Van der Pol: an early stiffness transition — references and checks; Van der Pol: an early stiffness transition; RK45: embedded errors, dense output and events — references and checks; RK45: embedded errors, dense output and events; Strang splitting: Dirichlet boundary order reduction and correction — references and checks; Strang splitting: Dirichlet boundary order reduction and correction. Scope of linked resources: Check actual errors at 22 common times, mass and minimum values at every accepted state, true stage residuals, and actual RHS, Jacobian, factorization and linear-solve counts separately. Evaluate all 39 original targets, retaining the four unmet accuracy/refinement goals as study outcomes. The other 35 requirements, independent references and faithful saved-array recomputation remain mandatory. Linked code: Robertson kinetics: initial stiffness and actual error; Robertson conservation DAE and stored official IDA values; Van der Pol: an early stiffness transition; RK45: embedded errors, dense output and events; Strang splitting: Dirichlet boundary order reduction and correction. Scope of linked resources: Compare BDF2, SDIRK2 and adaptive step doubling on a short fixed interval against qualified Radau and BDF references. Linked figures: Robertson kinetics: ODE and conservation DAE; Van der Pol: an early stiffness transition; RK45: embedded errors, dense output and events; Strang splitting: Dirichlet boundary order reduction and correction; Robertson kinetics: initial stiffness and actual error; Van der Pol: an early stiffness transition; RK45: embedded errors, dense output and events; Strang splitting: Dirichlet boundary order reduction and correction. Scope of linked resources: Representative test-problem figure; the problem page records conditions and provenance."
     },
+    "discovery_description_sources": [
+      "/atlas/name",
+      "/atlas/records/0/resource_navigation/groups/methods",
+      "/atlas/records/0/resource_navigation/groups/methods",
+      "/atlas/records/0/resource_navigation/groups/equations",
+      "/atlas/records/0/resource_navigation/groups/equations",
+      "/atlas/records/0/resource_navigation/groups/references",
+      "/atlas/records/0/resource_navigation/groups/references",
+      "/atlas/records/0/resource_navigation/groups/code",
+      "/atlas/records/0/resource_navigation/groups/code",
+      "/atlas/records/0/resource_navigation/groups/figures",
+      "/atlas/records/0/resource_navigation/groups/figures"
+    ],
     "legacy_id": "validation-ode-adaptivity",
     "metadata_author_scope": "Authors/contact describe the atlas metadata, not authorship of third-party publications or software.",
     "missing_metadata": [
@@ -18,6 +31,9 @@
     "name": {
       "en": "Stiff ODEs, RK45 and boundary splitting",
       "ja": "硬いODE・RK45・境界分割"
+    },
+    "original_metadata_description": {
+      "en": "Source-preserving metadata for chapter validation-ode-adaptivity. See the original record for evidence and limitations."
     },
     "records": [
       {
@@ -1401,7 +1417,7 @@
     },
     "verification_scope": "Metadata conversion only. Saved results are inherited evidence; no new scientific execution or full-text review."
   },
-  "description": "Metadata record describing an atlas chapter resource. Source-preserving metadata for chapter validation-ode-adaptivity. See the original record for evidence and limitations.",
+  "description": "NaN metadata entry for the chapter \"Stiff ODEs, RK45 and boundary splitting\". Linked methods: BDF2; L-stable SDIRK2; Adaptive SDIRK2 / step doubling; Armijo-damped Newton; Differential-algebraic equations / DAE; Backward Euler; BDF2; L-stable SDIRK2; Adaptive SDIRK2 / step doubling; Armijo-damped Newton; Dormand–Prince RK45; Strang splitting; Lie–Trotter splitting; Centered spatial difference; BDF2; L-stable SDIRK2; Adaptive SDIRK2 / step doubling; Armijo-damped Newton; Dormand–Prince RK45; Strang splitting; Lie–Trotter splitting; Centered spatial difference. Scope of linked resources: BDF2 starts with backward Euler on the same grid. SDIRK2 stages use a weighted maximum residual and reuse Jacobian factors only within one stage. Adaptive steps use an RMS step-doubling estimate and accept the two-half-step result. Use fixed BE/Newton with analytic Jacobians and no mass projection or concentration clipping. Linked equations: Robertson chemical kinetics; Semi-explicit index-one DAE; Van der Pol oscillator; Finite-dimensional linear evolution systems; Linear reaction-diffusion with inhomogeneous boundaries; Heat / diffusion equation; This execution’s formulation and conditions; Robertson chemical kinetics; This execution’s formulation and conditions; Van der Pol oscillator; This execution’s formulation and conditions; Finite-dimensional linear evolution systems; This execution’s formulation and conditions; Linear reaction-diffusion with inhomogeneous boundaries; Heat / diffusion equation. Scope of linked resources: Distinguish the stiff three-species ODE from an index-one DAE obtained by replacing one equation with conservation. A nondimensional three-species system starts at (1, 0, 0) and ends at T = 0.4. The fixed methods use 512, 1024 and 2048 steps; two adaptive tolerance settings bring the total to eight runs. Model time zero to four; the intermediate-species state and residual scale is 1e-4. Printing intervals and numerical errors are distinct. Linked references: Robertson kinetics: ODE and conservation DAE — references and comparison conditions; Robertson kinetics: initial stiffness and actual error; Robertson conservation DAE and stored official IDA values; Van der Pol: an early stiffness transition — references and comparison conditions; Van der Pol: an early stiffness transition; RK45: embedded errors, dense output and events — references and comparison conditions; RK45: embedded errors, dense output and events; Strang splitting: Dirichlet boundary order reduction and correction — references and comparison conditions; Strang splitting: Dirichlet boundary order reduction and correction; Robertson kinetics: initial stiffness and actual error; Van der Pol: an early stiffness transition; RK45: embedded errors, dense output and events; Strang splitting: Dirichlet boundary order reduction and correction; Robertson kinetics: initial stiffness and actual error — references and checks; Robertson kinetics: initial stiffness and actual error; Robertson conservation DAE and stored official IDA values; Van der Pol: an early stiffness transition — references and checks; Van der Pol: an early stiffness transition; RK45: embedded errors, dense output and events — references and checks; RK45: embedded errors, dense output and events; Strang splitting: Dirichlet boundary order reduction and correction — references and checks; Strang splitting: Dirichlet boundary order reduction and correction. Scope of linked resources: Check actual errors at 22 common times, mass and minimum values at every accepted state, true stage residuals, and actual RHS, Jacobian, factorization and linear-solve counts separately. Evaluate all 39 original targets, retaining the four unmet accuracy/refinement goals as study outcomes. The other 35 requirements, independent references and faithful saved-array recomputation remain mandatory. Linked code: Robertson kinetics: initial stiffness and actual error; Robertson conservation DAE and stored official IDA values; Van der Pol: an early stiffness transition; RK45: embedded errors, dense output and events; Strang splitting: Dirichlet boundary order reduction and correction. Scope of linked resources: Compare BDF2, SDIRK2 and adaptive step doubling on a short fixed interval against qualified Radau and BDF references. Linked figures: Robertson kinetics: ODE and conservation DAE; Van der Pol: an early stiffness transition; RK45: embedded errors, dense output and events; Strang splitting: Dirichlet boundary order reduction and correction; Robertson kinetics: initial stiffness and actual error; Van der Pol: an early stiffness transition; RK45: embedded errors, dense output and events; Strang splitting: Dirichlet boundary order reduction and correction. Scope of linked resources: Representative test-problem figure; the problem page records conditions and provenance.",
   "developed_by": [
     "Hiroshi Koyama (NaN metadata)"
   ],
@@ -1414,6 +1430,12 @@
         "access_level": "Open"
       }
     },
+    "citation": {
+      "scope": "Metadata entry; underlying sources retain their own authorship and citations.",
+      "title": "Stiff ODEs, RK45 and boundary splitting",
+      "url": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#nma-chapter-validation-ode-adaptivity"
+    },
+    "coverage": "Resource metadata for chapter validation-ode-adaptivity. Original Japanese/English records and scientific evidence scope are retained.",
     "discoverability": {
       "authors": [
         {
@@ -1476,12 +1498,13 @@
         "updated_date": "2026-12-21"
       },
       "dataset_description": {
-        "dataset_summary": "Metadata record for chapter validation-ode-adaptivity. Original scientific scope and rights are retained.",
+        "dataset_summary": "NaN metadata entry for the chapter \"Stiff ODEs, RK45 and boundary splitting\". Linked methods: BDF2; L-stable SDIRK2; Adaptive SDIRK2 / step doubling; Armijo-damped Newton; Differential-algebraic equations / DAE; Backward Euler; BDF2; L-stable SDIRK2; Adaptive SDIRK2 / step doubling; Armijo-damped Newton; Dormand–Prince RK45; Strang splitting; Lie–Trotter splitting; Centered spatial difference; BDF2; L-stable SDIRK2; Adaptive SDIRK2 / step doubling; Armijo-damped Newton; Dormand–Prince RK45; Strang splitting; Lie–Trotter splitting; Centered spatial difference. Scope of linked resources: BDF2 starts with backward Euler on the same grid. SDIRK2 stages use a weighted maximum residual and reuse Jacobian factors only within one stage. Adaptive steps use an RMS step-doubling estimate and accept the two-half-step result. Use fixed BE/Newton with analytic Jacobians and no mass projection or concentration clipping. Linked equations: Robertson chemical kinetics; Semi-explicit index-one DAE; Van der Pol oscillator; Finite-dimensional linear evolution systems; Linear reaction-diffusion with inhomogeneous boundaries; Heat / diffusion equation; This execution’s formulation and conditions; Robertson chemical kinetics; This execution’s formulation and conditions; Van der Pol oscillator; This execution’s formulation and conditions; Finite-dimensional linear evolution systems; This execution’s formulation and conditions; Linear reaction-diffusion with inhomogeneous boundaries; Heat / diffusion equation. Scope of linked resources: Distinguish the stiff three-species ODE from an index-one DAE obtained by replacing one equation with conservation. A nondimensional three-species system starts at (1, 0, 0) and ends at T = 0.4. The fixed methods use 512, 1024 and 2048 steps; two adaptive tolerance settings bring the total to eight runs. Model time zero to four; the intermediate-species state and residual scale is 1e-4. Printing intervals and numerical errors are distinct. Linked references: Robertson kinetics: ODE and conservation DAE — references and comparison conditions; Robertson kinetics: initial stiffness and actual error; Robertson conservation DAE and stored official IDA values; Van der Pol: an early stiffness transition — references and comparison conditions; Van der Pol: an early stiffness transition; RK45: embedded errors, dense output and events — references and comparison conditions; RK45: embedded errors, dense output and events; Strang splitting: Dirichlet boundary order reduction and correction — references and comparison conditions; Strang splitting: Dirichlet boundary order reduction and correction; Robertson kinetics: initial stiffness and actual error; Van der Pol: an early stiffness transition; RK45: embedded errors, dense output and events; Strang splitting: Dirichlet boundary order reduction and correction; Robertson kinetics: initial stiffness and actual error — references and checks; Robertson kinetics: initial stiffness and actual error; Robertson conservation DAE and stored official IDA values; Van der Pol: an early stiffness transition — references and checks; Van der Pol: an early stiffness transition; RK45: embedded errors, dense output and events — references and checks; RK45: embedded errors, dense output and events; Strang splitting: Dirichlet boundary order reduction and correction — references and checks; Strang splitting: Dirichlet boundary order reduction and correction. Scope of linked resources: Check actual errors at 22 common times, mass and minimum values at every accepted state, true stage residuals, and actual RHS, Jacobian, factorization and linear-solve counts separately. Evaluate all 39 original targets, retaining the four unmet accuracy/refinement goals as study outcomes. The other 35 requirements, independent references and faithful saved-array recomputation remain mandatory. Linked code: Robertson kinetics: initial stiffness and actual error; Robertson conservation DAE and stored official IDA values; Van der Pol: an early stiffness transition; RK45: embedded errors, dense output and events; Strang splitting: Dirichlet boundary order reduction and correction. Scope of linked resources: Compare BDF2, SDIRK2 and adaptive step doubling on a short fixed interval against qualified Radau and BDF references. Linked figures: Robertson kinetics: ODE and conservation DAE; Van der Pol: an early stiffness transition; RK45: embedded errors, dense output and events; Strang splitting: Dirichlet boundary order reduction and correction; Robertson kinetics: initial stiffness and actual error; Van der Pol: an early stiffness transition; RK45: embedded errors, dense output and events; Strang splitting: Dirichlet boundary order reduction and correction. Scope of linked resources: Representative test-problem figure; the problem page records conditions and provenance.",
         "keywords": [
           "chapter",
           "validation-ode-adaptivity",
           "硬いODE・RK45・境界分割",
-          "Stiff ODEs, RK45 and boundary splitting"
+          "Stiff ODEs, RK45 and boundary splitting",
+          "nma-chapter-validation-ode-adaptivity"
         ]
       },
       "dataset_publisher": {
@@ -1511,12 +1534,36 @@
         "state": "Published"
       }
     },
+    "encoding": "UTF-8",
+    "formats": [
+      "JSON",
+      "Markdown"
+    ],
+    "product_type": "Data",
+    "schema_fields": [
+      "xCard",
+      "id",
+      "name",
+      "description",
+      "science",
+      "keywords",
+      "developed_by",
+      "persistent_id",
+      "relationships",
+      "io_contract",
+      "extension",
+      "atlas"
+    ],
     "supports_accessibility": "Yes",
     "supports_ai_usability": "No",
     "supports_discoverability": "Yes",
     "supports_governed_use": "No",
     "supports_interoperability": "No",
-    "supports_reusability": "No"
+    "supports_reusability": "No",
+    "use_governance": {
+      "policy_url": "https://hrkoyama.github.io/rights/",
+      "scope": "Consult original per-resource terms before reuse. No blanket permission for AI training or third-party redistribution is inferred."
+    }
   },
   "id": "nma-chapter-validation-ode-adaptivity",
   "io_contract": {
@@ -1537,11 +1584,21 @@
     "chapter",
     "validation-ode-adaptivity",
     "硬いODE・RK45・境界分割",
-    "Stiff ODEs, RK45 and boundary splitting"
+    "Stiff ODEs, RK45 and boundary splitting",
+    "nma-chapter-validation-ode-adaptivity"
   ],
   "last_updated": "2026-12-21",
+  "license": {
+    "name": "Per-resource terms; no blanket license asserted",
+    "spdx_id": "NOASSERTION",
+    "url": "https://hrkoyama.github.io/rights/"
+  },
   "name": "Stiff ODEs, RK45 and boundary splitting",
   "persistent_id": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#nma-chapter-validation-ode-adaptivity",
+  "provider": {
+    "organization": "NaN — Numerical Methods Atlas",
+    "url": "https://hrkoyama.github.io/numerical-methods-atlas/"
+  },
   "relationships": [],
   "science": [
     "applied-mathematics",
@@ -1558,7 +1615,7 @@
 
 # Stiff ODEs, RK45 and boundary splitting
 
-Metadata record describing an atlas chapter resource. Source-preserving metadata for chapter validation-ode-adaptivity. See the original record for evidence and limitations.
+NaN metadata entry for the chapter "Stiff ODEs, RK45 and boundary splitting". Linked methods: BDF2; L-stable SDIRK2; Adaptive SDIRK2 / step doubling; Armijo-damped Newton; Differential-algebraic equations / DAE; Backward Euler; BDF2; L-stable SDIRK2; Adaptive SDIRK2 / step doubling; Armijo-damped Newton; Dormand–Prince RK45; Strang splitting; Lie–Trotter splitting; Centered spatial difference; BDF2; L-stable SDIRK2; Adaptive SDIRK2 / step doubling; Armijo-damped Newton; Dormand–Prince RK45; Strang splitting; Lie–Trotter splitting; Centered spatial difference. Scope of linked resources: BDF2 starts with backward Euler on the same grid. SDIRK2 stages use a weighted maximum residual and reuse Jacobian factors only within one stage. Adaptive steps use an RMS step-doubling estimate and accept the two-half-step result. Use fixed BE/Newton with analytic Jacobians and no mass projection or concentration clipping. Linked equations: Robertson chemical kinetics; Semi-explicit index-one DAE; Van der Pol oscillator; Finite-dimensional linear evolution systems; Linear reaction-diffusion with inhomogeneous boundaries; Heat / diffusion equation; This execution’s formulation and conditions; Robertson chemical kinetics; This execution’s formulation and conditions; Van der Pol oscillator; This execution’s formulation and conditions; Finite-dimensional linear evolution systems; This execution’s formulation and conditions; Linear reaction-diffusion with inhomogeneous boundaries; Heat / diffusion equation. Scope of linked resources: Distinguish the stiff three-species ODE from an index-one DAE obtained by replacing one equation with conservation. A nondimensional three-species system starts at (1, 0, 0) and ends at T = 0.4. The fixed methods use 512, 1024 and 2048 steps; two adaptive tolerance settings bring the total to eight runs. Model time zero to four; the intermediate-species state and residual scale is 1e-4. Printing intervals and numerical errors are distinct. Linked references: Robertson kinetics: ODE and conservation DAE — references and comparison conditions; Robertson kinetics: initial stiffness and actual error; Robertson conservation DAE and stored official IDA values; Van der Pol: an early stiffness transition — references and comparison conditions; Van der Pol: an early stiffness transition; RK45: embedded errors, dense output and events — references and comparison conditions; RK45: embedded errors, dense output and events; Strang splitting: Dirichlet boundary order reduction and correction — references and comparison conditions; Strang splitting: Dirichlet boundary order reduction and correction; Robertson kinetics: initial stiffness and actual error; Van der Pol: an early stiffness transition; RK45: embedded errors, dense output and events; Strang splitting: Dirichlet boundary order reduction and correction; Robertson kinetics: initial stiffness and actual error — references and checks; Robertson kinetics: initial stiffness and actual error; Robertson conservation DAE and stored official IDA values; Van der Pol: an early stiffness transition — references and checks; Van der Pol: an early stiffness transition; RK45: embedded errors, dense output and events — references and checks; RK45: embedded errors, dense output and events; Strang splitting: Dirichlet boundary order reduction and correction — references and checks; Strang splitting: Dirichlet boundary order reduction and correction. Scope of linked resources: Check actual errors at 22 common times, mass and minimum values at every accepted state, true stage residuals, and actual RHS, Jacobian, factorization and linear-solve counts separately. Evaluate all 39 original targets, retaining the four unmet accuracy/refinement goals as study outcomes. The other 35 requirements, independent references and faithful saved-array recomputation remain mandatory. Linked code: Robertson kinetics: initial stiffness and actual error; Robertson conservation DAE and stored official IDA values; Van der Pol: an early stiffness transition; RK45: embedded errors, dense output and events; Strang splitting: Dirichlet boundary order reduction and correction. Scope of linked resources: Compare BDF2, SDIRK2 and adaptive step doubling on a short fixed interval against qualified Radau and BDF references. Linked figures: Robertson kinetics: ODE and conservation DAE; Van der Pol: an early stiffness transition; RK45: embedded errors, dense output and events; Strang splitting: Dirichlet boundary order reduction and correction; Robertson kinetics: initial stiffness and actual error; Van der Pol: an early stiffness transition; RK45: embedded errors, dense output and events; Strang splitting: Dirichlet boundary order reduction and correction. Scope of linked resources: Representative test-problem figure; the problem page records conditions and provenance.
 
 ## Identity and scope
 

@@ -2,8 +2,17 @@
 {
   "atlas": {
     "description": {
-      "en": "Source-preserving metadata for reference-solution restarted-shift-invert. See the original record for evidence and limitations."
+      "en": "NaN metadata entry for the reference solution \"Restarting and shift-invert: the closed spectrum of a fixed discrete matrix\". A fixed 31 x 31 Dirichlet tridiagonal matrix with h=1/32, restart lengths 8 and 16, and shifts none/0/950. The references are eigenvalues of this finite matrix, not a continuum PDE grid-convergence study. A closed finite-dimensional sine spectrum and a separate dense LAPACK qualification. Original-problem residuals and the spectral back-map are checked. No implicit restarting, Krylov-Schur or general nonnormal capability is claimed. Reference type: analytic. Model identifier: finite-dimensional-eigenproblem. Reference formula: lambda_j=4/h^2*sin(j*pi/(2*(n+1)))^2,n=31; mu=1/(lambda-sigma); lambda=sigma+1/mu. Published parameters: {\"max_cycles\": 40, \"restart_lengths\": [8, 16], \"shifts\": [null, 0.0, 950.0], \"size\": 31, \"true_residual_tolerance\": 1e-09}."
     },
+    "discovery_description_sources": [
+      "/atlas/name",
+      "/atlas/records/0/assumptions",
+      "/atlas/records/0/reference_scope",
+      "/atlas/records/0/kind",
+      "/atlas/records/0/model",
+      "/atlas/records/0/formula",
+      "/atlas/records/0/parameters"
+    ],
     "legacy_id": "restarted-shift-invert",
     "metadata_author_scope": "Authors/contact describe the atlas metadata, not authorship of third-party publications or software.",
     "missing_metadata": [
@@ -18,6 +27,9 @@
     "name": {
       "en": "Restarting and shift-invert: the closed spectrum of a fixed discrete matrix",
       "ja": "再始動/shift-invert：固定離散行列の閉スペクトル"
+    },
+    "original_metadata_description": {
+      "en": "Source-preserving metadata for reference-solution restarted-shift-invert. See the original record for evidence and limitations."
     },
     "records": [
       {
@@ -169,7 +181,7 @@
     },
     "verification_scope": "Metadata conversion only. Saved results are inherited evidence; no new scientific execution or full-text review."
   },
-  "description": "Metadata record describing an atlas reference-solution resource. Source-preserving metadata for reference-solution restarted-shift-invert. See the original record for evidence and limitations.",
+  "description": "NaN metadata entry for the reference solution \"Restarting and shift-invert: the closed spectrum of a fixed discrete matrix\". A fixed 31 x 31 Dirichlet tridiagonal matrix with h=1/32, restart lengths 8 and 16, and shifts none/0/950. The references are eigenvalues of this finite matrix, not a continuum PDE grid-convergence study. A closed finite-dimensional sine spectrum and a separate dense LAPACK qualification. Original-problem residuals and the spectral back-map are checked. No implicit restarting, Krylov-Schur or general nonnormal capability is claimed. Reference type: analytic. Model identifier: finite-dimensional-eigenproblem. Reference formula: lambda_j=4/h^2*sin(j*pi/(2*(n+1)))^2,n=31; mu=1/(lambda-sigma); lambda=sigma+1/mu. Published parameters: {\"max_cycles\": 40, \"restart_lengths\": [8, 16], \"shifts\": [null, 0.0, 950.0], \"size\": 31, \"true_residual_tolerance\": 1e-09}.",
   "developed_by": [
     "Hiroshi Koyama (NaN metadata)"
   ],
@@ -182,6 +194,12 @@
         "access_level": "Open"
       }
     },
+    "citation": {
+      "scope": "Metadata entry; underlying sources retain their own authorship and citations.",
+      "title": "Restarting and shift-invert: the closed spectrum of a fixed discrete matrix",
+      "url": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#nma-reference-solution-restarted-shift-invert"
+    },
+    "coverage": "Resource metadata for reference-solution restarted-shift-invert. Original Japanese/English records and scientific evidence scope are retained.",
     "discoverability": {
       "authors": [
         {
@@ -244,12 +262,13 @@
         "updated_date": "2026-12-21"
       },
       "dataset_description": {
-        "dataset_summary": "Metadata record for reference-solution restarted-shift-invert. Original scientific scope and rights are retained.",
+        "dataset_summary": "NaN metadata entry for the reference solution \"Restarting and shift-invert: the closed spectrum of a fixed discrete matrix\". A fixed 31 x 31 Dirichlet tridiagonal matrix with h=1/32, restart lengths 8 and 16, and shifts none/0/950. The references are eigenvalues of this finite matrix, not a continuum PDE grid-convergence study. A closed finite-dimensional sine spectrum and a separate dense LAPACK qualification. Original-problem residuals and the spectral back-map are checked. No implicit restarting, Krylov-Schur or general nonnormal capability is claimed. Reference type: analytic. Model identifier: finite-dimensional-eigenproblem. Reference formula: lambda_j=4/h^2*sin(j*pi/(2*(n+1)))^2,n=31; mu=1/(lambda-sigma); lambda=sigma+1/mu. Published parameters: {\"max_cycles\": 40, \"restart_lengths\": [8, 16], \"shifts\": [null, 0.0, 950.0], \"size\": 31, \"true_residual_tolerance\": 1e-09}.",
         "keywords": [
           "reference-solution",
           "restarted-shift-invert",
           "再始動/shift-invert：固定離散行列の閉スペクトル",
-          "Restarting and shift-invert: the closed spectrum of a fixed discrete matrix"
+          "Restarting and shift-invert: the closed spectrum of a fixed discrete matrix",
+          "nma-reference-solution-restarted-shift-invert"
         ]
       },
       "dataset_publisher": {
@@ -279,12 +298,36 @@
         "state": "Published"
       }
     },
+    "encoding": "UTF-8",
+    "formats": [
+      "JSON",
+      "Markdown"
+    ],
+    "product_type": "Data",
+    "schema_fields": [
+      "xCard",
+      "id",
+      "name",
+      "description",
+      "science",
+      "keywords",
+      "developed_by",
+      "persistent_id",
+      "relationships",
+      "io_contract",
+      "extension",
+      "atlas"
+    ],
     "supports_accessibility": "Yes",
     "supports_ai_usability": "No",
     "supports_discoverability": "Yes",
     "supports_governed_use": "No",
     "supports_interoperability": "No",
-    "supports_reusability": "No"
+    "supports_reusability": "No",
+    "use_governance": {
+      "policy_url": "https://hrkoyama.github.io/rights/",
+      "scope": "Consult original per-resource terms before reuse. No blanket permission for AI training or third-party redistribution is inferred."
+    }
   },
   "id": "nma-reference-solution-restarted-shift-invert",
   "io_contract": {
@@ -305,11 +348,21 @@
     "reference-solution",
     "restarted-shift-invert",
     "再始動/shift-invert：固定離散行列の閉スペクトル",
-    "Restarting and shift-invert: the closed spectrum of a fixed discrete matrix"
+    "Restarting and shift-invert: the closed spectrum of a fixed discrete matrix",
+    "nma-reference-solution-restarted-shift-invert"
   ],
   "last_updated": "2026-12-21",
+  "license": {
+    "name": "Per-resource terms; no blanket license asserted",
+    "spdx_id": "NOASSERTION",
+    "url": "https://hrkoyama.github.io/rights/"
+  },
   "name": "Restarting and shift-invert: the closed spectrum of a fixed discrete matrix",
   "persistent_id": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#nma-reference-solution-restarted-shift-invert",
+  "provider": {
+    "organization": "NaN — Numerical Methods Atlas",
+    "url": "https://hrkoyama.github.io/numerical-methods-atlas/"
+  },
   "relationships": [],
   "science": [
     "applied-mathematics",
@@ -326,7 +379,7 @@
 
 # Restarting and shift-invert: the closed spectrum of a fixed discrete matrix
 
-Metadata record describing an atlas reference-solution resource. Source-preserving metadata for reference-solution restarted-shift-invert. See the original record for evidence and limitations.
+NaN metadata entry for the reference solution "Restarting and shift-invert: the closed spectrum of a fixed discrete matrix". A fixed 31 x 31 Dirichlet tridiagonal matrix with h=1/32, restart lengths 8 and 16, and shifts none/0/950. The references are eigenvalues of this finite matrix, not a continuum PDE grid-convergence study. A closed finite-dimensional sine spectrum and a separate dense LAPACK qualification. Original-problem residuals and the spectral back-map are checked. No implicit restarting, Krylov-Schur or general nonnormal capability is claimed. Reference type: analytic. Model identifier: finite-dimensional-eigenproblem. Reference formula: lambda_j=4/h^2*sin(j*pi/(2*(n+1)))^2,n=31; mu=1/(lambda-sigma); lambda=sigma+1/mu. Published parameters: {"max_cycles": 40, "restart_lengths": [8, 16], "shifts": [null, 0.0, 950.0], "size": 31, "true_residual_tolerance": 1e-09}.
 
 ## Identity and scope
 

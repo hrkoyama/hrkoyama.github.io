@@ -2,9 +2,13 @@
 {
   "atlas": {
     "description": {
-      "en": "Construct shape-preserving piecewise cubics using harmonic interior slopes and endpoint limiting.",
+      "en": "Metadata record describing an atlas method resource. Construct shape-preserving piecewise cubics using harmonic interior slopes and endpoint limiting. Limited to three fixed data sets and fifteen endpoint records. Generally C1 rather than C2; extrapolation and noise smoothing are outside scope.",
       "ja": "調和平均の内部傾きと端点制限で形状を保つ区分3次補間を構成します。"
     },
+    "discovery_description_sources": [
+      "/atlas/name",
+      "/atlas/records/0/limitations"
+    ],
     "legacy_id": "pchip",
     "metadata_author_scope": "Authors/contact describe the atlas metadata, not authorship of third-party publications or software.",
     "missing_metadata": [
@@ -19,6 +23,10 @@
     "name": {
       "en": "PCHIP monotone cubic Hermite interpolation",
       "ja": "PCHIP単調3次Hermite補間"
+    },
+    "original_metadata_description": {
+      "en": "Construct shape-preserving piecewise cubics using harmonic interior slopes and endpoint limiting.",
+      "ja": "調和平均の内部傾きと端点制限で形状を保つ区分3次補間を構成します。"
     },
     "records": [
       {
@@ -141,7 +149,7 @@
     },
     "verification_scope": "Metadata conversion only. Saved results are inherited evidence; no new scientific execution or full-text review."
   },
-  "description": "Metadata record describing an atlas method resource. Construct shape-preserving piecewise cubics using harmonic interior slopes and endpoint limiting.",
+  "description": "Metadata record describing an atlas method resource. Construct shape-preserving piecewise cubics using harmonic interior slopes and endpoint limiting. Limited to three fixed data sets and fifteen endpoint records. Generally C1 rather than C2; extrapolation and noise smoothing are outside scope.",
   "developed_by": [
     "Hiroshi Koyama (NaN metadata)"
   ],
@@ -154,6 +162,12 @@
         "access_level": "Open"
       }
     },
+    "citation": {
+      "scope": "Metadata entry; underlying sources retain their own authorship and citations.",
+      "title": "PCHIP monotone cubic Hermite interpolation",
+      "url": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#nma-method-pchip"
+    },
+    "coverage": "Resource metadata for method pchip. Original Japanese/English records and scientific evidence scope are retained.",
     "discoverability": {
       "authors": [
         {
@@ -216,12 +230,13 @@
         "updated_date": "2026-12-21"
       },
       "dataset_description": {
-        "dataset_summary": "Metadata record for method pchip. Original scientific scope and rights are retained.",
+        "dataset_summary": "Metadata record describing an atlas method resource. Construct shape-preserving piecewise cubics using harmonic interior slopes and endpoint limiting. Limited to three fixed data sets and fifteen endpoint records. Generally C1 rather than C2; extrapolation and noise smoothing are outside scope.",
         "keywords": [
           "method",
           "pchip",
           "PCHIP単調3次Hermite補間",
-          "PCHIP monotone cubic Hermite interpolation"
+          "PCHIP monotone cubic Hermite interpolation",
+          "nma-method-pchip"
         ]
       },
       "dataset_publisher": {
@@ -251,12 +266,36 @@
         "state": "Published"
       }
     },
+    "encoding": "UTF-8",
+    "formats": [
+      "JSON",
+      "Markdown"
+    ],
+    "product_type": "Data",
+    "schema_fields": [
+      "xCard",
+      "id",
+      "name",
+      "description",
+      "science",
+      "keywords",
+      "developed_by",
+      "persistent_id",
+      "relationships",
+      "io_contract",
+      "extension",
+      "atlas"
+    ],
     "supports_accessibility": "Yes",
     "supports_ai_usability": "No",
     "supports_discoverability": "Yes",
     "supports_governed_use": "No",
     "supports_interoperability": "No",
-    "supports_reusability": "No"
+    "supports_reusability": "No",
+    "use_governance": {
+      "policy_url": "https://hrkoyama.github.io/rights/",
+      "scope": "Consult original per-resource terms before reuse. No blanket permission for AI training or third-party redistribution is inferred."
+    }
   },
   "id": "nma-method-pchip",
   "io_contract": {
@@ -277,11 +316,21 @@
     "method",
     "pchip",
     "PCHIP単調3次Hermite補間",
-    "PCHIP monotone cubic Hermite interpolation"
+    "PCHIP monotone cubic Hermite interpolation",
+    "nma-method-pchip"
   ],
   "last_updated": "2026-12-21",
+  "license": {
+    "name": "Per-resource terms; no blanket license asserted",
+    "spdx_id": "NOASSERTION",
+    "url": "https://hrkoyama.github.io/rights/"
+  },
   "name": "PCHIP monotone cubic Hermite interpolation",
   "persistent_id": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#nma-method-pchip",
+  "provider": {
+    "organization": "NaN — Numerical Methods Atlas",
+    "url": "https://hrkoyama.github.io/numerical-methods-atlas/"
+  },
   "relationships": [],
   "science": [
     "applied-mathematics",
@@ -298,7 +347,7 @@
 
 # PCHIP monotone cubic Hermite interpolation
 
-Metadata record describing an atlas method resource. Construct shape-preserving piecewise cubics using harmonic interior slopes and endpoint limiting.
+Metadata record describing an atlas method resource. Construct shape-preserving piecewise cubics using harmonic interior slopes and endpoint limiting. Limited to three fixed data sets and fifteen endpoint records. Generally C1 rather than C2; extrapolation and noise smoothing are outside scope.
 
 ## Identity and scope
 

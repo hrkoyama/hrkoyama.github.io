@@ -52,3 +52,13 @@ class CardTests(unittest.TestCase):
   self.assertTrue(module.full_generated_path(exact))
   for path in ['code/release.zip','numerical-methods-atlas/other.zip','catalog/atlas-identities.json']:
    self.assertFalse(module.full_generated_path(path))
+
+ def test_discovery_fields_reach_the_engine_without_changing_original_records(self):
+  from atlas_xcard_contract import genesis_projection
+  for cid in ['NMA-P-000001','NMA-S-000001','nma-reference-solution-ale-nonuniform-transport']:
+   card=json.loads((ROOT/OUT/'cards'/(cid+'.json')).read_bytes());a=card['atlas']
+   self.assertNotIn('Source-preserving metadata for ',card['description']);self.assertIn(cid,card['keywords'])
+   self.assertEqual(a['description']['en'],card['description']);self.assertEqual(a['description'].get('ja'),a['original_metadata_description'].get('ja'))
+   self.assertEqual(card['extension']['formats'],['JSON','Markdown']);self.assertNotIn('formats',genesis_projection(card['extension']))
+  reference=json.loads((ROOT/OUT/'cards/nma-reference-solution-ale-nonuniform-transport.json').read_bytes())
+  self.assertIn('DOP853',reference['description']);self.assertIn(reference['atlas']['records'][0]['reference_scope'],reference['description'])

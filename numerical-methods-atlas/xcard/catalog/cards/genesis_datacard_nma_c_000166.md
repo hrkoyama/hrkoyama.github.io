@@ -2,9 +2,14 @@
 {
   "atlas": {
     "description": {
-      "en": "Evolve actual signed-angle transport/material exchange and compare with pinned analytical benchmark tables provided by the2023primary author.",
+      "en": "Metadata record describing an atlas case resource. Evolve actual signed-angle transport/material exchange and compare with pinned analytical benchmark tables provided by the2023primary author. These additional validation supplements are managed separately from the common 22-example registry. Receipts cover independent ZIP extraction, tests and every fixed input within each group. Changes of settings, methods or step sizes do not add independent physical problems. epsilon1,noelastic scattering,coldIC,Q1inside|x|<.5untiltau10. Symmetricx0..8withreflectingleft/vacuumright;times.1/1/3.16228and13referencepointsx<6. A separate periodic length2pi control uses kappa4/8/16,cells128/512/2048,epsilon1,Q0 and actual cell means of I=V=1+.1cos x.",
       "ja": "物質交換を含む実際の正負角度輸送を進め、2023原著者公開の解析benchmark表と比較します。"
     },
+    "discovery_description_sources": [
+      "/atlas/name",
+      "/atlas/records/0/scope",
+      "/atlas/records/0/assumptions"
+    ],
     "identity": {
       "current_revision": "00",
       "id": "NMA-C-000166",
@@ -83,6 +88,10 @@
     "name": {
       "en": "Su–Olson transport with an independently published analytical table",
       "ja": "Su–Olson1997角度輸送の独立公開表比較"
+    },
+    "original_metadata_description": {
+      "en": "Evolve actual signed-angle transport/material exchange and compare with pinned analytical benchmark tables provided by the2023primary author.",
+      "ja": "物質交換を含む実際の正負角度輸送を進め、2023原著者公開の解析benchmark表と比較します。"
     },
     "records": [
       {
@@ -2047,7 +2056,7 @@
     },
     "verification_scope": "Metadata conversion only. Saved results are inherited evidence; no new scientific execution or full-text review."
   },
-  "description": "Metadata record describing an atlas case resource. Evolve actual signed-angle transport/material exchange and compare with pinned analytical benchmark tables provided by the2023primary author.",
+  "description": "Metadata record describing an atlas case resource. Evolve actual signed-angle transport/material exchange and compare with pinned analytical benchmark tables provided by the2023primary author. These additional validation supplements are managed separately from the common 22-example registry. Receipts cover independent ZIP extraction, tests and every fixed input within each group. Changes of settings, methods or step sizes do not add independent physical problems. epsilon1,noelastic scattering,coldIC,Q1inside|x|<.5untiltau10. Symmetricx0..8withreflectingleft/vacuumright;times.1/1/3.16228and13referencepointsx<6. A separate periodic length2pi control uses kappa4/8/16,cells128/512/2048,epsilon1,Q0 and actual cell means of I=V=1+.1cos x.",
   "developed_by": [
     "Hiroshi Koyama (NaN metadata)"
   ],
@@ -2060,6 +2069,12 @@
         "access_level": "Open"
       }
     },
+    "citation": {
+      "scope": "Metadata entry; underlying sources retain their own authorship and citations.",
+      "title": "Su–Olson transport with an independently published analytical table",
+      "url": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#NMA-C-000166"
+    },
+    "coverage": "Resource metadata for case su-olson-transport1997. Original Japanese/English records and scientific evidence scope are retained.",
     "discoverability": {
       "authors": [
         {
@@ -2122,7 +2137,7 @@
         "updated_date": "2026-12-21"
       },
       "dataset_description": {
-        "dataset_summary": "Metadata record for case su-olson-transport1997. Original scientific scope and rights are retained.",
+        "dataset_summary": "Metadata record describing an atlas case resource. Evolve actual signed-angle transport/material exchange and compare with pinned analytical benchmark tables provided by the2023primary author. These additional validation supplements are managed separately from the common 22-example registry. Receipts cover independent ZIP extraction, tests and every fixed input within each group. Changes of settings, methods or step sizes do not add independent physical problems. epsilon1,noelastic scattering,coldIC,Q1inside|x|<.5untiltau10. Symmetricx0..8withreflectingleft/vacuumright;times.1/1/3.16228and13referencepointsx<6. A separate periodic length2pi control uses kappa4/8/16,cells128/512/2048,epsilon1,Q0 and actual cell means of I=V=1+.1cos x.",
         "keywords": [
           "case",
           "su-olson-transport1997",
@@ -2130,7 +2145,8 @@
           "Su–Olson transport with an independently published analytical table",
           "radiation-transport",
           "upwind",
-          "heun"
+          "heun",
+          "NMA-C-000166"
         ]
       },
       "dataset_publisher": {
@@ -2160,12 +2176,36 @@
         "state": "Published"
       }
     },
+    "encoding": "UTF-8",
+    "formats": [
+      "JSON",
+      "Markdown"
+    ],
+    "product_type": "Data",
+    "schema_fields": [
+      "xCard",
+      "id",
+      "name",
+      "description",
+      "science",
+      "keywords",
+      "developed_by",
+      "persistent_id",
+      "relationships",
+      "io_contract",
+      "extension",
+      "atlas"
+    ],
     "supports_accessibility": "Yes",
     "supports_ai_usability": "No",
     "supports_discoverability": "Yes",
     "supports_governed_use": "No",
     "supports_interoperability": "No",
-    "supports_reusability": "No"
+    "supports_reusability": "No",
+    "use_governance": {
+      "policy_url": "https://hrkoyama.github.io/rights/",
+      "scope": "Consult original per-resource terms before reuse. No blanket permission for AI training or third-party redistribution is inferred."
+    }
   },
   "id": "NMA-C-000166",
   "io_contract": {
@@ -2189,11 +2229,21 @@
     "Su–Olson transport with an independently published analytical table",
     "radiation-transport",
     "upwind",
-    "heun"
+    "heun",
+    "NMA-C-000166"
   ],
   "last_updated": "2026-12-21",
+  "license": {
+    "name": "Per-resource terms; no blanket license asserted",
+    "spdx_id": "NOASSERTION",
+    "url": "https://hrkoyama.github.io/rights/"
+  },
   "name": "Su–Olson transport with an independently published analytical table",
   "persistent_id": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#NMA-C-000166",
+  "provider": {
+    "organization": "NaN — Numerical Methods Atlas",
+    "url": "https://hrkoyama.github.io/numerical-methods-atlas/"
+  },
   "relationships": [
     {
       "target": "NMA-P-000156",
@@ -2236,7 +2286,7 @@
 
 # Su–Olson transport with an independently published analytical table
 
-Metadata record describing an atlas case resource. Evolve actual signed-angle transport/material exchange and compare with pinned analytical benchmark tables provided by the2023primary author.
+Metadata record describing an atlas case resource. Evolve actual signed-angle transport/material exchange and compare with pinned analytical benchmark tables provided by the2023primary author. These additional validation supplements are managed separately from the common 22-example registry. Receipts cover independent ZIP extraction, tests and every fixed input within each group. Changes of settings, methods or step sizes do not add independent physical problems. epsilon1,noelastic scattering,coldIC,Q1inside|x|<.5untiltau10. Symmetricx0..8withreflectingleft/vacuumright;times.1/1/3.16228and13referencepointsx<6. A separate periodic length2pi control uses kappa4/8/16,cells128/512/2048,epsilon1,Q0 and actual cell means of I=V=1+.1cos x.
 
 ## Identity and scope
 

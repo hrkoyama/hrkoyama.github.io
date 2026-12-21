@@ -2,9 +2,12 @@
 {
   "atlas": {
     "description": {
-      "en": "The one-dimensional conservative form. Consult each test for its equation of state, initial data and boundaries.",
+      "en": "Metadata record describing an atlas equation resource. The one-dimensional conservative form. Consult each test for its equation of state, initial data and boundaries.",
       "ja": "1次元の保存形。状態方程式と初期・境界条件は各テストの定義を参照する。"
     },
+    "discovery_description_sources": [
+      "/atlas/name"
+    ],
     "legacy_id": "euler",
     "metadata_author_scope": "Authors/contact describe the atlas metadata, not authorship of third-party publications or software.",
     "missing_metadata": [
@@ -19,6 +22,10 @@
     "name": {
       "en": "Compressible Euler equations",
       "ja": "圧縮性Euler方程式"
+    },
+    "original_metadata_description": {
+      "en": "The one-dimensional conservative form. Consult each test for its equation of state, initial data and boundaries.",
+      "ja": "1次元の保存形。状態方程式と初期・境界条件は各テストの定義を参照する。"
     },
     "records": [
       {
@@ -81,6 +88,12 @@
         "access_level": "Open"
       }
     },
+    "citation": {
+      "scope": "Metadata entry; underlying sources retain their own authorship and citations.",
+      "title": "Compressible Euler equations",
+      "url": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#nma-equation-euler"
+    },
+    "coverage": "Resource metadata for equation euler. Original Japanese/English records and scientific evidence scope are retained.",
     "discoverability": {
       "authors": [
         {
@@ -143,12 +156,13 @@
         "updated_date": "2026-12-21"
       },
       "dataset_description": {
-        "dataset_summary": "Metadata record for equation euler. Original scientific scope and rights are retained.",
+        "dataset_summary": "Metadata record describing an atlas equation resource. The one-dimensional conservative form. Consult each test for its equation of state, initial data and boundaries.",
         "keywords": [
           "equation",
           "euler",
           "圧縮性Euler方程式",
-          "Compressible Euler equations"
+          "Compressible Euler equations",
+          "nma-equation-euler"
         ]
       },
       "dataset_publisher": {
@@ -178,12 +192,36 @@
         "state": "Published"
       }
     },
+    "encoding": "UTF-8",
+    "formats": [
+      "JSON",
+      "Markdown"
+    ],
+    "product_type": "Data",
+    "schema_fields": [
+      "xCard",
+      "id",
+      "name",
+      "description",
+      "science",
+      "keywords",
+      "developed_by",
+      "persistent_id",
+      "relationships",
+      "io_contract",
+      "extension",
+      "atlas"
+    ],
     "supports_accessibility": "Yes",
     "supports_ai_usability": "No",
     "supports_discoverability": "Yes",
     "supports_governed_use": "No",
     "supports_interoperability": "No",
-    "supports_reusability": "No"
+    "supports_reusability": "No",
+    "use_governance": {
+      "policy_url": "https://hrkoyama.github.io/rights/",
+      "scope": "Consult original per-resource terms before reuse. No blanket permission for AI training or third-party redistribution is inferred."
+    }
   },
   "id": "nma-equation-euler",
   "io_contract": {
@@ -204,11 +242,21 @@
     "equation",
     "euler",
     "圧縮性Euler方程式",
-    "Compressible Euler equations"
+    "Compressible Euler equations",
+    "nma-equation-euler"
   ],
   "last_updated": "2026-12-21",
+  "license": {
+    "name": "Per-resource terms; no blanket license asserted",
+    "spdx_id": "NOASSERTION",
+    "url": "https://hrkoyama.github.io/rights/"
+  },
   "name": "Compressible Euler equations",
   "persistent_id": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#nma-equation-euler",
+  "provider": {
+    "organization": "NaN — Numerical Methods Atlas",
+    "url": "https://hrkoyama.github.io/numerical-methods-atlas/"
+  },
   "relationships": [
     {
       "target": "NMA-C-000065",

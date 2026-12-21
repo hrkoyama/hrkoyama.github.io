@@ -2,9 +2,14 @@
 {
   "atlas": {
     "description": {
-      "en": "Use smooth exact2D fields to test cross fluxes, stage timing and mass ledgers.",
+      "en": "Metadata record describing an atlas case resource. Use smooth exact2D fields to test cross fluxes, stage timing and mass ledgers. These additional validation supplements are managed separately from the common 22-example registry. Receipts cover independent ZIP extraction, tests and every fixed input within each group. Changes of settings, methods or step sizes do not add independent physical problems. On the unit square toT.25,manufacture forcing for n=1+.1e⁻ᵗcosπx cosπy,c=1+.05e⁻²ᵗcosπx cos2πy with divergence-free tangential advection.",
       "ja": "滑らかな2D厳密場で、交差流束・段時刻・収支を検証します。"
     },
+    "discovery_description_sources": [
+      "/atlas/name",
+      "/atlas/records/0/scope",
+      "/atlas/records/0/assumptions"
+    ],
     "identity": {
       "current_revision": "00",
       "id": "NMA-C-000081",
@@ -98,6 +103,10 @@
     "name": {
       "en": "Keller–Segel: a manufactured coupled-flux solution",
       "ja": "Keller–Segel：連成流束の製造解"
+    },
+    "original_metadata_description": {
+      "en": "Use smooth exact2D fields to test cross fluxes, stage timing and mass ledgers.",
+      "ja": "滑らかな2D厳密場で、交差流束・段時刻・収支を検証します。"
     },
     "records": [
       {
@@ -1748,7 +1757,7 @@
     },
     "verification_scope": "Metadata conversion only. Saved results are inherited evidence; no new scientific execution or full-text review."
   },
-  "description": "Metadata record describing an atlas case resource. Use smooth exact2D fields to test cross fluxes, stage timing and mass ledgers.",
+  "description": "Metadata record describing an atlas case resource. Use smooth exact2D fields to test cross fluxes, stage timing and mass ledgers. These additional validation supplements are managed separately from the common 22-example registry. Receipts cover independent ZIP extraction, tests and every fixed input within each group. Changes of settings, methods or step sizes do not add independent physical problems. On the unit square toT.25,manufacture forcing for n=1+.1e⁻ᵗcosπx cosπy,c=1+.05e⁻²ᵗcosπx cos2πy with divergence-free tangential advection.",
   "developed_by": [
     "Hiroshi Koyama (NaN metadata)"
   ],
@@ -1761,6 +1770,12 @@
         "access_level": "Open"
       }
     },
+    "citation": {
+      "scope": "Metadata entry; underlying sources retain their own authorship and citations.",
+      "title": "Keller–Segel: a manufactured coupled-flux solution",
+      "url": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#NMA-C-000081"
+    },
+    "coverage": "Resource metadata for case keller-segel-forced-flux. Original Japanese/English records and scientific evidence scope are retained.",
     "discoverability": {
       "authors": [
         {
@@ -1823,14 +1838,15 @@
         "updated_date": "2026-12-21"
       },
       "dataset_description": {
-        "dataset_summary": "Metadata record for case keller-segel-forced-flux. Original scientific scope and rights are retained.",
+        "dataset_summary": "Metadata record describing an atlas case resource. Use smooth exact2D fields to test cross fluxes, stage timing and mass ledgers. These additional validation supplements are managed separately from the common 22-example registry. Receipts cover independent ZIP extraction, tests and every fixed input within each group. Changes of settings, methods or step sizes do not add independent physical problems. On the unit square toT.25,manufacture forcing for n=1+.1e⁻ᵗcosπx cosπy,c=1+.05e⁻²ᵗcosπx cos2πy with divergence-free tangential advection.",
         "keywords": [
           "case",
           "keller-segel-forced-flux",
           "Keller–Segel：連成流束の製造解",
           "Keller–Segel: a manufactured coupled-flux solution",
           "ssprk33",
-          "rk45"
+          "rk45",
+          "NMA-C-000081"
         ]
       },
       "dataset_publisher": {
@@ -1860,12 +1876,36 @@
         "state": "Published"
       }
     },
+    "encoding": "UTF-8",
+    "formats": [
+      "JSON",
+      "Markdown"
+    ],
+    "product_type": "Data",
+    "schema_fields": [
+      "xCard",
+      "id",
+      "name",
+      "description",
+      "science",
+      "keywords",
+      "developed_by",
+      "persistent_id",
+      "relationships",
+      "io_contract",
+      "extension",
+      "atlas"
+    ],
     "supports_accessibility": "Yes",
     "supports_ai_usability": "No",
     "supports_discoverability": "Yes",
     "supports_governed_use": "No",
     "supports_interoperability": "No",
-    "supports_reusability": "No"
+    "supports_reusability": "No",
+    "use_governance": {
+      "policy_url": "https://hrkoyama.github.io/rights/",
+      "scope": "Consult original per-resource terms before reuse. No blanket permission for AI training or third-party redistribution is inferred."
+    }
   },
   "id": "NMA-C-000081",
   "io_contract": {
@@ -1888,11 +1928,21 @@
     "Keller–Segel：連成流束の製造解",
     "Keller–Segel: a manufactured coupled-flux solution",
     "ssprk33",
-    "rk45"
+    "rk45",
+    "NMA-C-000081"
   ],
   "last_updated": "2026-12-21",
+  "license": {
+    "name": "Per-resource terms; no blanket license asserted",
+    "spdx_id": "NOASSERTION",
+    "url": "https://hrkoyama.github.io/rights/"
+  },
   "name": "Keller–Segel: a manufactured coupled-flux solution",
   "persistent_id": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#NMA-C-000081",
+  "provider": {
+    "organization": "NaN — Numerical Methods Atlas",
+    "url": "https://hrkoyama.github.io/numerical-methods-atlas/"
+  },
   "relationships": [
     {
       "target": "NMA-P-000074",
@@ -1930,7 +1980,7 @@
 
 # Keller–Segel: a manufactured coupled-flux solution
 
-Metadata record describing an atlas case resource. Use smooth exact2D fields to test cross fluxes, stage timing and mass ledgers.
+Metadata record describing an atlas case resource. Use smooth exact2D fields to test cross fluxes, stage timing and mass ledgers. These additional validation supplements are managed separately from the common 22-example registry. Receipts cover independent ZIP extraction, tests and every fixed input within each group. Changes of settings, methods or step sizes do not add independent physical problems. On the unit square toT.25,manufacture forcing for n=1+.1e⁻ᵗcosπx cosπy,c=1+.05e⁻²ᵗcosπx cos2πy with divergence-free tangential advection.
 
 ## Identity and scope
 

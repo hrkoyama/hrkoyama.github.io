@@ -2,9 +2,13 @@
 {
   "atlas": {
     "description": {
-      "en": "Existing releases: Conservation and Maxwell relaxation in a homogeneous DSMC collision component: Test conservation and relaxation toward equilibrium through randomized pair collisions of homogeneous Maxwell molecules. DSMC collision component: finite-N equilibrium, invariants and statistical error: Distinguish finite-particle equilibrium from the Maxwell limit; compare independent sphere samples, analytic anisotropy decay and across-seed uncertainty. Additional fixed examples: Hard-sphere DSMC finite-Kn Couette flow, Hard-sphere DSMC finite-Kn Fourier heat conduction. See each release for assumptions and checked scope. Additional fixed examples: Hard-sphere DSMC Mach2 planar shock. See each release for assumptions and checked scope.",
+      "en": "Metadata record describing an atlas method resource. Existing releases: Conservation and Maxwell relaxation in a homogeneous DSMC collision component: Test conservation and relaxation toward equilibrium through randomized pair collisions of homogeneous Maxwell molecules. DSMC collision component: finite-N equilibrium, invariants and statistical error: Distinguish finite-particle equilibrium from the Maxwell limit; compare independent sphere samples, analytic anisotropy decay and across-seed uncertainty. Additional fixed examples: Hard-sphere DSMC finite-Kn Couette flow, Hard-sphere DSMC finite-Kn Fourier heat conduction. See each release for assumptions and checked scope. Additional fixed examples: Hard-sphere DSMC Mach2 planar shock. See each release for assumptions and checked scope. Limits of existing releases: Conservation and Maxwell relaxation in a homogeneous DSMC collision component: This is an educational DSMC collision component. No spatial streaming, collision cells, speed-dependent hard-sphere selection, measured transport coefficients/flow fields or every-seed guarantee. Bird’s original hard-sphere conditions are not reproduced. DSMC collision component: finite-N equilibrium, invariants and statistical error: Statistical diagnostics cover fixed 64-seed ensembles, not every seed. Conservation correlates particles within a seed; do not use IID KS p-values. No spatial streaming, collision cells, speed-dependent hard-sphere selection or transport coefficients. Additional fixed examples: Finite-particle finite-grid independent stochastic reference,empirically qualified; no rigorous continuum bound,linear-response/general-DSMC/VHS or spatial-order claim. AtKn.5,continuum straight/no-slip profiles are not exact. Saved phase space is not a2D physical flow. Finite-particle finite-grid independent stochastic reference,empirically qualified; no rigorous continuum bound,linear-response/general-DSMC/VHS or spatial-order claim. AtKn.5,continuum straight/no-slip profiles are not exact. Saved phase space is not a2D physical flow. Additional fixed examples: Finite-particle finite-grid independent stochastic reference,empirically qualified; no rigorous continuum bound,linear-response/general-DSMC/VHS or spatial-order claim. RH validates far states/full fluxes,not an exact internal shock profile. Saved phase space is not a2D physical flow.",
       "ja": "既存配布版：等質DSMC衝突成分の保存則・Maxwell分布: 等質なMaxwell分子のランダム二体衝突で、保存則と平衡分布への緩和を検証します。 DSMC衝突成分：有限N平衡・保存則・統計誤差: 有限粒子数の平衡をMaxwell極限と区別し、独立な球面標本、解析的異方性減衰、seed間誤差と比較します。 追加固定例：硬球DSMCの有限Kn Couette流、硬球DSMCの有限Kn Fourier熱伝導。条件と検証範囲は各配布版で確認してください。 追加固定例：硬球DSMCのMach2平面衝撃波。条件と検証範囲は各配布版で確認してください。"
     },
+    "discovery_description_sources": [
+      "/atlas/name",
+      "/atlas/records/0/limitations"
+    ],
     "legacy_id": "dsmc",
     "metadata_author_scope": "Authors/contact describe the atlas metadata, not authorship of third-party publications or software.",
     "missing_metadata": [
@@ -19,6 +23,10 @@
     "name": {
       "en": "DSMC and kinetic transport",
       "ja": "DSMC・運動論輸送"
+    },
+    "original_metadata_description": {
+      "en": "Existing releases: Conservation and Maxwell relaxation in a homogeneous DSMC collision component: Test conservation and relaxation toward equilibrium through randomized pair collisions of homogeneous Maxwell molecules. DSMC collision component: finite-N equilibrium, invariants and statistical error: Distinguish finite-particle equilibrium from the Maxwell limit; compare independent sphere samples, analytic anisotropy decay and across-seed uncertainty. Additional fixed examples: Hard-sphere DSMC finite-Kn Couette flow, Hard-sphere DSMC finite-Kn Fourier heat conduction. See each release for assumptions and checked scope. Additional fixed examples: Hard-sphere DSMC Mach2 planar shock. See each release for assumptions and checked scope.",
+      "ja": "既存配布版：等質DSMC衝突成分の保存則・Maxwell分布: 等質なMaxwell分子のランダム二体衝突で、保存則と平衡分布への緩和を検証します。 DSMC衝突成分：有限N平衡・保存則・統計誤差: 有限粒子数の平衡をMaxwell極限と区別し、独立な球面標本、解析的異方性減衰、seed間誤差と比較します。 追加固定例：硬球DSMCの有限Kn Couette流、硬球DSMCの有限Kn Fourier熱伝導。条件と検証範囲は各配布版で確認してください。 追加固定例：硬球DSMCのMach2平面衝撃波。条件と検証範囲は各配布版で確認してください。"
     },
     "records": [
       {
@@ -184,7 +192,7 @@
     },
     "verification_scope": "Metadata conversion only. Saved results are inherited evidence; no new scientific execution or full-text review."
   },
-  "description": "Metadata record describing an atlas method resource. Existing releases: Conservation and Maxwell relaxation in a homogeneous DSMC collision component: Test conservation and relaxation toward equilibrium through randomized pair collisions of homogeneous Maxwell molecules. DSMC collision component: finite-N equilibrium, invariants and statistical error: Distinguish finite-particle equilibrium from the Maxwell limit; compare independent sphere samples, analytic anisotropy decay and across-seed uncertainty. Additional fixed examples: Hard-sphere DSMC finite-Kn Couette flow, Hard-sphere DSMC finite-Kn Fourier heat conduction. See each release for assumptions and checked scope. Additional fixed examples: Hard-sphere DSMC Mach2 planar shock. See each release for assumptions and checked scope.",
+  "description": "Metadata record describing an atlas method resource. Existing releases: Conservation and Maxwell relaxation in a homogeneous DSMC collision component: Test conservation and relaxation toward equilibrium through randomized pair collisions of homogeneous Maxwell molecules. DSMC collision component: finite-N equilibrium, invariants and statistical error: Distinguish finite-particle equilibrium from the Maxwell limit; compare independent sphere samples, analytic anisotropy decay and across-seed uncertainty. Additional fixed examples: Hard-sphere DSMC finite-Kn Couette flow, Hard-sphere DSMC finite-Kn Fourier heat conduction. See each release for assumptions and checked scope. Additional fixed examples: Hard-sphere DSMC Mach2 planar shock. See each release for assumptions and checked scope. Limits of existing releases: Conservation and Maxwell relaxation in a homogeneous DSMC collision component: This is an educational DSMC collision component. No spatial streaming, collision cells, speed-dependent hard-sphere selection, measured transport coefficients/flow fields or every-seed guarantee. Bird’s original hard-sphere conditions are not reproduced. DSMC collision component: finite-N equilibrium, invariants and statistical error: Statistical diagnostics cover fixed 64-seed ensembles, not every seed. Conservation correlates particles within a seed; do not use IID KS p-values. No spatial streaming, collision cells, speed-dependent hard-sphere selection or transport coefficients. Additional fixed examples: Finite-particle finite-grid independent stochastic reference,empirically qualified; no rigorous continuum bound,linear-response/general-DSMC/VHS or spatial-order claim. AtKn.5,continuum straight/no-slip profiles are not exact. Saved phase space is not a2D physical flow. Finite-particle finite-grid independent stochastic reference,empirically qualified; no rigorous continuum bound,linear-response/general-DSMC/VHS or spatial-order claim. AtKn.5,continuum straight/no-slip profiles are not exact. Saved phase space is not a2D physical flow. Additional fixed examples: Finite-particle finite-grid independent stochastic reference,empirically qualified; no rigorous continuum bound,linear-response/general-DSMC/VHS or spatial-order claim. RH validates far states/full fluxes,not an exact internal shock profile. Saved phase space is not a2D physical flow.",
   "developed_by": [
     "Hiroshi Koyama (NaN metadata)"
   ],
@@ -197,6 +205,12 @@
         "access_level": "Open"
       }
     },
+    "citation": {
+      "scope": "Metadata entry; underlying sources retain their own authorship and citations.",
+      "title": "DSMC and kinetic transport",
+      "url": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#nma-method-dsmc"
+    },
+    "coverage": "Resource metadata for method dsmc. Original Japanese/English records and scientific evidence scope are retained.",
     "discoverability": {
       "authors": [
         {
@@ -259,7 +273,7 @@
         "updated_date": "2026-12-21"
       },
       "dataset_description": {
-        "dataset_summary": "Metadata record for method dsmc. Original scientific scope and rights are retained.",
+        "dataset_summary": "Metadata record describing an atlas method resource. Existing releases: Conservation and Maxwell relaxation in a homogeneous DSMC collision component: Test conservation and relaxation toward equilibrium through randomized pair collisions of homogeneous Maxwell molecules. DSMC collision component: finite-N equilibrium, invariants and statistical error: Distinguish finite-particle equilibrium from the Maxwell limit; compare independent sphere samples, analytic anisotropy decay and across-seed uncertainty. Additional fixed examples: Hard-sphere DSMC finite-Kn Couette flow, Hard-sphere DSMC finite-Kn Fourier heat conduction. See each release for assumptions and checked scope. Additional fixed examples: Hard-sphere DSMC Mach2 planar shock. See each release for assumptions and checked scope. Limits of existing releases: Conservation and Maxwell relaxation in a homogeneous DSMC collision component: This is an educational DSMC collision component. No spatial streaming, collision cells, speed-dependent hard-sphere selection, measured transport coefficients/flow fields or every-seed guarantee. Bird’s original hard-sphere conditions are not reproduced. DSMC collision component: finite-N equilibrium, invariants and statistical error: Statistical diagnostics cover fixed 64-seed ensembles, not every seed. Conservation correlates particles within a seed; do not use IID KS p-values. No spatial streaming, collision cells, speed-dependent hard-sphere selection or transport coefficients. Additional fixed examples: Finite-particle finite-grid independent stochastic reference,empirically qualified; no rigorous continuum bound,linear-response/general-DSMC/VHS or spatial-order claim. AtKn.5,continuum straight/no-slip profiles are not exact. Saved phase space is not a2D physical flow. Finite-particle finite-grid independent stochastic reference,empirically qualified; no rigorous continuum bound,linear-response/general-DSMC/VHS or spatial-order claim. AtKn.5,continuum straight/no-slip profiles are not exact. Saved phase space is not a2D physical flow. Additional fixed examples: Finite-particle finite-grid independent stochastic reference,empirically qualified; no rigorous continuum bound,linear-response/general-DSMC/VHS or spatial-order claim. RH validates far states/full fluxes,not an exact internal shock profile. Saved phase space is not a2D physical flow.",
         "keywords": [
           "method",
           "dsmc",
@@ -267,7 +281,8 @@
           "DSMC and kinetic transport",
           "DSMC法",
           "direct simulation Monte Carlo",
-          "直接シミュレーションモンテカルロ法"
+          "直接シミュレーションモンテカルロ法",
+          "nma-method-dsmc"
         ]
       },
       "dataset_publisher": {
@@ -297,12 +312,36 @@
         "state": "Published"
       }
     },
+    "encoding": "UTF-8",
+    "formats": [
+      "JSON",
+      "Markdown"
+    ],
+    "product_type": "Data",
+    "schema_fields": [
+      "xCard",
+      "id",
+      "name",
+      "description",
+      "science",
+      "keywords",
+      "developed_by",
+      "persistent_id",
+      "relationships",
+      "io_contract",
+      "extension",
+      "atlas"
+    ],
     "supports_accessibility": "Yes",
     "supports_ai_usability": "No",
     "supports_discoverability": "Yes",
     "supports_governed_use": "No",
     "supports_interoperability": "No",
-    "supports_reusability": "No"
+    "supports_reusability": "No",
+    "use_governance": {
+      "policy_url": "https://hrkoyama.github.io/rights/",
+      "scope": "Consult original per-resource terms before reuse. No blanket permission for AI training or third-party redistribution is inferred."
+    }
   },
   "id": "nma-method-dsmc",
   "io_contract": {
@@ -326,11 +365,21 @@
     "DSMC and kinetic transport",
     "DSMC法",
     "direct simulation Monte Carlo",
-    "直接シミュレーションモンテカルロ法"
+    "直接シミュレーションモンテカルロ法",
+    "nma-method-dsmc"
   ],
   "last_updated": "2026-12-21",
+  "license": {
+    "name": "Per-resource terms; no blanket license asserted",
+    "spdx_id": "NOASSERTION",
+    "url": "https://hrkoyama.github.io/rights/"
+  },
   "name": "DSMC and kinetic transport",
   "persistent_id": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#nma-method-dsmc",
+  "provider": {
+    "organization": "NaN — Numerical Methods Atlas",
+    "url": "https://hrkoyama.github.io/numerical-methods-atlas/"
+  },
   "relationships": [],
   "science": [
     "applied-mathematics",
@@ -347,7 +396,7 @@
 
 # DSMC and kinetic transport
 
-Metadata record describing an atlas method resource. Existing releases: Conservation and Maxwell relaxation in a homogeneous DSMC collision component: Test conservation and relaxation toward equilibrium through randomized pair collisions of homogeneous Maxwell molecules. DSMC collision component: finite-N equilibrium, invariants and statistical error: Distinguish finite-particle equilibrium from the Maxwell limit; compare independent sphere samples, analytic anisotropy decay and across-seed uncertainty. Additional fixed examples: Hard-sphere DSMC finite-Kn Couette flow, Hard-sphere DSMC finite-Kn Fourier heat conduction. See each release for assumptions and checked scope. Additional fixed examples: Hard-sphere DSMC Mach2 planar shock. See each release for assumptions and checked scope.
+Metadata record describing an atlas method resource. Existing releases: Conservation and Maxwell relaxation in a homogeneous DSMC collision component: Test conservation and relaxation toward equilibrium through randomized pair collisions of homogeneous Maxwell molecules. DSMC collision component: finite-N equilibrium, invariants and statistical error: Distinguish finite-particle equilibrium from the Maxwell limit; compare independent sphere samples, analytic anisotropy decay and across-seed uncertainty. Additional fixed examples: Hard-sphere DSMC finite-Kn Couette flow, Hard-sphere DSMC finite-Kn Fourier heat conduction. See each release for assumptions and checked scope. Additional fixed examples: Hard-sphere DSMC Mach2 planar shock. See each release for assumptions and checked scope. Limits of existing releases: Conservation and Maxwell relaxation in a homogeneous DSMC collision component: This is an educational DSMC collision component. No spatial streaming, collision cells, speed-dependent hard-sphere selection, measured transport coefficients/flow fields or every-seed guarantee. Bird’s original hard-sphere conditions are not reproduced. DSMC collision component: finite-N equilibrium, invariants and statistical error: Statistical diagnostics cover fixed 64-seed ensembles, not every seed. Conservation correlates particles within a seed; do not use IID KS p-values. No spatial streaming, collision cells, speed-dependent hard-sphere selection or transport coefficients. Additional fixed examples: Finite-particle finite-grid independent stochastic reference,empirically qualified; no rigorous continuum bound,linear-response/general-DSMC/VHS or spatial-order claim. AtKn.5,continuum straight/no-slip profiles are not exact. Saved phase space is not a2D physical flow. Finite-particle finite-grid independent stochastic reference,empirically qualified; no rigorous continuum bound,linear-response/general-DSMC/VHS or spatial-order claim. AtKn.5,continuum straight/no-slip profiles are not exact. Saved phase space is not a2D physical flow. Additional fixed examples: Finite-particle finite-grid independent stochastic reference,empirically qualified; no rigorous continuum bound,linear-response/general-DSMC/VHS or spatial-order claim. RH validates far states/full fluxes,not an exact internal shock profile. Saved phase space is not a2D physical flow.
 
 ## Identity and scope
 

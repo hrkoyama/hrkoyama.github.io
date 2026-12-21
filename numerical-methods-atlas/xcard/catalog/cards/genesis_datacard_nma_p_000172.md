@@ -2,8 +2,16 @@
 {
   "atlas": {
     "description": {
-      "en": "Source-preserving metadata for problem wall-manufactured. See the original record for evidence and limitations."
+      "en": "NaN metadata entry for the problem \"Manufactured incompressible flow with nonperiodic walls\". Problem family: viscous. Reading chapter: validation-wall-flow. Published availability label: saved-output. Related fixed execution: Nonperiodic wall MMS: velocity, shear and pressure operator. Related execution scope (not a general validation claim): Nonperiodic wall MMS: velocity, shear and pressure operator: Apply analytic forcing to the same wall-bounded2D solver, measuring grid convergence of velocity/streamfunction and actual wall-vorticity/shear errors. A separate nonzero-Dirichlet manufactured pressure verifies Poisson and boundary-gradient operators."
     },
+    "discovery_description_sources": [
+      "/atlas/name",
+      "/atlas/records/0/group",
+      "/atlas/records/0/chapter",
+      "/atlas/records/0/availability",
+      "/atlas/records/0/supplemental_examples/0/name",
+      "card:NMA-C-000178#/atlas/original_metadata_description/en"
+    ],
     "identity": {
       "current_revision": "00",
       "id": "NMA-P-000172",
@@ -45,6 +53,9 @@
     "name": {
       "en": "Manufactured incompressible flow with nonperiodic walls",
       "ja": "非周期壁面の製造非圧縮流"
+    },
+    "original_metadata_description": {
+      "en": "Source-preserving metadata for problem wall-manufactured. See the original record for evidence and limitations."
     },
     "records": [
       {
@@ -115,7 +126,7 @@
     "urls": {},
     "verification_scope": "Metadata conversion only. Saved results are inherited evidence; no new scientific execution or full-text review."
   },
-  "description": "Metadata record describing an atlas problem resource. Source-preserving metadata for problem wall-manufactured. See the original record for evidence and limitations.",
+  "description": "NaN metadata entry for the problem \"Manufactured incompressible flow with nonperiodic walls\". Problem family: viscous. Reading chapter: validation-wall-flow. Published availability label: saved-output. Related fixed execution: Nonperiodic wall MMS: velocity, shear and pressure operator. Related execution scope (not a general validation claim): Nonperiodic wall MMS: velocity, shear and pressure operator: Apply analytic forcing to the same wall-bounded2D solver, measuring grid convergence of velocity/streamfunction and actual wall-vorticity/shear errors. A separate nonzero-Dirichlet manufactured pressure verifies Poisson and boundary-gradient operators.",
   "developed_by": [
     "Hiroshi Koyama (NaN metadata)"
   ],
@@ -128,6 +139,12 @@
         "access_level": "Open"
       }
     },
+    "citation": {
+      "scope": "Metadata entry; underlying sources retain their own authorship and citations.",
+      "title": "Manufactured incompressible flow with nonperiodic walls",
+      "url": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#NMA-P-000172"
+    },
+    "coverage": "Resource metadata for problem wall-manufactured. Original Japanese/English records and scientific evidence scope are retained.",
     "discoverability": {
       "authors": [
         {
@@ -190,12 +207,13 @@
         "updated_date": "2026-12-21"
       },
       "dataset_description": {
-        "dataset_summary": "Metadata record for problem wall-manufactured. Original scientific scope and rights are retained.",
+        "dataset_summary": "NaN metadata entry for the problem \"Manufactured incompressible flow with nonperiodic walls\". Problem family: viscous. Reading chapter: validation-wall-flow. Published availability label: saved-output. Related fixed execution: Nonperiodic wall MMS: velocity, shear and pressure operator. Related execution scope (not a general validation claim): Nonperiodic wall MMS: velocity, shear and pressure operator: Apply analytic forcing to the same wall-bounded2D solver, measuring grid convergence of velocity/streamfunction and actual wall-vorticity/shear errors. A separate nonzero-Dirichlet manufactured pressure verifies Poisson and boundary-gradient operators.",
         "keywords": [
           "problem",
           "wall-manufactured",
           "非周期壁面の製造非圧縮流",
-          "Manufactured incompressible flow with nonperiodic walls"
+          "Manufactured incompressible flow with nonperiodic walls",
+          "NMA-P-000172"
         ]
       },
       "dataset_publisher": {
@@ -225,12 +243,36 @@
         "state": "Published"
       }
     },
+    "encoding": "UTF-8",
+    "formats": [
+      "JSON",
+      "Markdown"
+    ],
+    "product_type": "Data",
+    "schema_fields": [
+      "xCard",
+      "id",
+      "name",
+      "description",
+      "science",
+      "keywords",
+      "developed_by",
+      "persistent_id",
+      "relationships",
+      "io_contract",
+      "extension",
+      "atlas"
+    ],
     "supports_accessibility": "Yes",
     "supports_ai_usability": "No",
     "supports_discoverability": "Yes",
     "supports_governed_use": "No",
     "supports_interoperability": "No",
-    "supports_reusability": "No"
+    "supports_reusability": "No",
+    "use_governance": {
+      "policy_url": "https://hrkoyama.github.io/rights/",
+      "scope": "Consult original per-resource terms before reuse. No blanket permission for AI training or third-party redistribution is inferred."
+    }
   },
   "id": "NMA-P-000172",
   "io_contract": {
@@ -251,11 +293,21 @@
     "problem",
     "wall-manufactured",
     "非周期壁面の製造非圧縮流",
-    "Manufactured incompressible flow with nonperiodic walls"
+    "Manufactured incompressible flow with nonperiodic walls",
+    "NMA-P-000172"
   ],
   "last_updated": "2026-12-21",
+  "license": {
+    "name": "Per-resource terms; no blanket license asserted",
+    "spdx_id": "NOASSERTION",
+    "url": "https://hrkoyama.github.io/rights/"
+  },
   "name": "Manufactured incompressible flow with nonperiodic walls",
   "persistent_id": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#NMA-P-000172",
+  "provider": {
+    "organization": "NaN — Numerical Methods Atlas",
+    "url": "https://hrkoyama.github.io/numerical-methods-atlas/"
+  },
   "relationships": [
     {
       "target": "NMA-C-000178",
@@ -278,7 +330,7 @@
 
 # Manufactured incompressible flow with nonperiodic walls
 
-Metadata record describing an atlas problem resource. Source-preserving metadata for problem wall-manufactured. See the original record for evidence and limitations.
+NaN metadata entry for the problem "Manufactured incompressible flow with nonperiodic walls". Problem family: viscous. Reading chapter: validation-wall-flow. Published availability label: saved-output. Related fixed execution: Nonperiodic wall MMS: velocity, shear and pressure operator. Related execution scope (not a general validation claim): Nonperiodic wall MMS: velocity, shear and pressure operator: Apply analytic forcing to the same wall-bounded2D solver, measuring grid convergence of velocity/streamfunction and actual wall-vorticity/shear errors. A separate nonzero-Dirichlet manufactured pressure verifies Poisson and boundary-gradient operators.
 
 ## Identity and scope
 

@@ -2,9 +2,13 @@
 {
   "atlas": {
     "description": {
-      "en": "Represent reference-interval functions in Legendre modes. The implementation tabulates P₀…Pₚ and derivatives, optionally normalizes them, and computes unweighted L2 projection and affine element matrices by Gauss quadrature.",
+      "en": "Metadata record describing an atlas method resource. Represent reference-interval functions in Legendre modes. The implementation tabulates P₀…Pₚ and derivatives, optionally normalizes them, and computes unweighted L2 projection and affine element matrices by Gauss quadrature. Educational tabulation for modest degrees, without high-degree stability/performance guarantees. Discontinuities limit single-polynomial approximation and quadrature. Do not confuse Chebyshev weights with the unit Legendre weight, or GLL quadrature's highest-mode mass with exact mass.",
       "ja": "参照区間 [−1,1] の関数をLegendre多項式のモードで表す。公開実装はP₀からPₚ、微分、任意の直交規格化、Gauss求積による重み1のL2射影とアフィン要素行列を扱う。"
     },
+    "discovery_description_sources": [
+      "/atlas/name",
+      "/atlas/records/0/limitations"
+    ],
     "legacy_id": "legendre-basis",
     "metadata_author_scope": "Authors/contact describe the atlas metadata, not authorship of third-party publications or software.",
     "missing_metadata": [
@@ -19,6 +23,10 @@
     "name": {
       "en": "Legendre modal basis / orthonormal scaling",
       "ja": "Legendreモード基底・正規直交化"
+    },
+    "original_metadata_description": {
+      "en": "Represent reference-interval functions in Legendre modes. The implementation tabulates P₀…Pₚ and derivatives, optionally normalizes them, and computes unweighted L2 projection and affine element matrices by Gauss quadrature.",
+      "ja": "参照区間 [−1,1] の関数をLegendre多項式のモードで表す。公開実装はP₀からPₚ、微分、任意の直交規格化、Gauss求積による重み1のL2射影とアフィン要素行列を扱う。"
     },
     "records": [
       {
@@ -210,7 +218,7 @@
     },
     "verification_scope": "Metadata conversion only. Saved results are inherited evidence; no new scientific execution or full-text review."
   },
-  "description": "Metadata record describing an atlas method resource. Represent reference-interval functions in Legendre modes. The implementation tabulates P₀…Pₚ and derivatives, optionally normalizes them, and computes unweighted L2 projection and affine element matrices by Gauss quadrature.",
+  "description": "Metadata record describing an atlas method resource. Represent reference-interval functions in Legendre modes. The implementation tabulates P₀…Pₚ and derivatives, optionally normalizes them, and computes unweighted L2 projection and affine element matrices by Gauss quadrature. Educational tabulation for modest degrees, without high-degree stability/performance guarantees. Discontinuities limit single-polynomial approximation and quadrature. Do not confuse Chebyshev weights with the unit Legendre weight, or GLL quadrature's highest-mode mass with exact mass.",
   "developed_by": [
     "Hiroshi Koyama (NaN metadata)"
   ],
@@ -223,6 +231,12 @@
         "access_level": "Open"
       }
     },
+    "citation": {
+      "scope": "Metadata entry; underlying sources retain their own authorship and citations.",
+      "title": "Legendre modal basis / orthonormal scaling",
+      "url": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#nma-method-legendre-basis"
+    },
+    "coverage": "Resource metadata for method legendre-basis. Original Japanese/English records and scientific evidence scope are retained.",
     "discoverability": {
       "authors": [
         {
@@ -285,7 +299,7 @@
         "updated_date": "2026-12-21"
       },
       "dataset_description": {
-        "dataset_summary": "Metadata record for method legendre-basis. Original scientific scope and rights are retained.",
+        "dataset_summary": "Metadata record describing an atlas method resource. Represent reference-interval functions in Legendre modes. The implementation tabulates P₀…Pₚ and derivatives, optionally normalizes them, and computes unweighted L2 projection and affine element matrices by Gauss quadrature. Educational tabulation for modest degrees, without high-degree stability/performance guarantees. Discontinuities limit single-polynomial approximation and quadrature. Do not confuse Chebyshev weights with the unit Legendre weight, or GLL quadrature's highest-mode mass with exact mass.",
         "keywords": [
           "method",
           "legendre-basis",
@@ -294,7 +308,8 @@
           "Legendre基底",
           "Legendre polynomials",
           "ルジャンドル基底",
-          "ルジャンドル多項式"
+          "ルジャンドル多項式",
+          "nma-method-legendre-basis"
         ]
       },
       "dataset_publisher": {
@@ -324,12 +339,36 @@
         "state": "Published"
       }
     },
+    "encoding": "UTF-8",
+    "formats": [
+      "JSON",
+      "Markdown"
+    ],
+    "product_type": "Data",
+    "schema_fields": [
+      "xCard",
+      "id",
+      "name",
+      "description",
+      "science",
+      "keywords",
+      "developed_by",
+      "persistent_id",
+      "relationships",
+      "io_contract",
+      "extension",
+      "atlas"
+    ],
     "supports_accessibility": "Yes",
     "supports_ai_usability": "No",
     "supports_discoverability": "Yes",
     "supports_governed_use": "No",
     "supports_interoperability": "No",
-    "supports_reusability": "No"
+    "supports_reusability": "No",
+    "use_governance": {
+      "policy_url": "https://hrkoyama.github.io/rights/",
+      "scope": "Consult original per-resource terms before reuse. No blanket permission for AI training or third-party redistribution is inferred."
+    }
   },
   "id": "nma-method-legendre-basis",
   "io_contract": {
@@ -354,11 +393,21 @@
     "Legendre基底",
     "Legendre polynomials",
     "ルジャンドル基底",
-    "ルジャンドル多項式"
+    "ルジャンドル多項式",
+    "nma-method-legendre-basis"
   ],
   "last_updated": "2026-12-21",
+  "license": {
+    "name": "Per-resource terms; no blanket license asserted",
+    "spdx_id": "NOASSERTION",
+    "url": "https://hrkoyama.github.io/rights/"
+  },
   "name": "Legendre modal basis / orthonormal scaling",
   "persistent_id": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#nma-method-legendre-basis",
+  "provider": {
+    "organization": "NaN — Numerical Methods Atlas",
+    "url": "https://hrkoyama.github.io/numerical-methods-atlas/"
+  },
   "relationships": [],
   "science": [
     "applied-mathematics",
@@ -375,7 +424,7 @@
 
 # Legendre modal basis / orthonormal scaling
 
-Metadata record describing an atlas method resource. Represent reference-interval functions in Legendre modes. The implementation tabulates P₀…Pₚ and derivatives, optionally normalizes them, and computes unweighted L2 projection and affine element matrices by Gauss quadrature.
+Metadata record describing an atlas method resource. Represent reference-interval functions in Legendre modes. The implementation tabulates P₀…Pₚ and derivatives, optionally normalizes them, and computes unweighted L2 projection and affine element matrices by Gauss quadrature. Educational tabulation for modest degrees, without high-degree stability/performance guarantees. Discontinuities limit single-polynomial approximation and quadrature. Do not confuse Chebyshev weights with the unit Legendre weight, or GLL quadrature's highest-mode mass with exact mass.
 
 ## Identity and scope
 

@@ -2,8 +2,21 @@
 {
   "atlas": {
     "description": {
-      "en": "Source-preserving metadata for chapter sparse-nonlinear. See the original record for evidence and limitations."
+      "en": "NaN metadata entry for the chapter \"Sparse and nonlinear systems: measure the actual residual\". Linked methods: Armijo-damped Newton; Automatic differentiation; Implicit differentiation and adjoint methods; Gradient and quasi-Newton optimization; Restarted GMRES; BiCGSTAB; Jacobi / diagonal preconditioning; Unpivoted ILU(0); Armijo-damped Newton; Armijo-damped Newton. Scope of linked resources: The common example solves the forward boundary-value problem with damped Newton. Related method pages lead to separate editions for automatic differentiation, sensitivities, adjoints and coefficient fitting. Sensitivity and inverse problems with one or two coefficients have separate inputs and acceptance checks; they are not added to the common forward execution entry. Linked equations: Bratu nonlinear boundary-value problem; Linear advection; Heat / diffusion equation; Bratu nonlinear boundary-value problem; This execution’s formulation and conditions. Scope of linked resources: The convention here is −u″=λ exp(u). Newton–Krylov checks cover residuals, refinement and inner-solver failures. Representative equations related to this problem. See the image/problem conditions and each execution example for initial conditions, boundary conditions and parameters. Linked references: One-dimensional Bratu boundary-value problem — references and comparison conditions; 1D Bratu: Newton–GMRES on the lower branch; Nonsymmetric advection-diffusion discrete manufactured system — references and comparison conditions; Damped Newton root of a cubic equation — references and comparison conditions; 1D Bratu: Newton–GMRES on the lower branch; 1D Bratu: Newton–GMRES on the lower branch — references and checks; 1D Bratu: Newton–GMRES on the lower branch. Scope of linked resources: Check a hyperbolic-function continuum solution on the lower branch and mesh refinement. Follow-on sensitivity/inverse examples validate derivatives and objectives separately. An analytic reference card now links the existing fixed inputs and saved results: formula, point/time/radial sampling, edition SHA and executable code. This metadata registration is not a new execution. Linked code: 1D Bratu: Newton–GMRES on the lower branch; One-dimensional Bratu boundary-value problem — code and validation status; Nonsymmetric advection-diffusion discrete manufactured system — code and validation status; Damped Newton root of a cubic equation — code and validation status. Scope of linked resources: Solve the lower branch of −u''=λexp(u), with β=1 and λ=2β²/cosh²(β/2), starting at zero. Check the analytic solution, recomputed nonlinear residual and second-order refinement on 31/63/127 interior nodes. Linked figures: One-dimensional Bratu boundary-value problem; Nonsymmetric advection-diffusion discrete manufactured system; Damped Newton root of a cubic equation. Scope of linked resources: Representative test-problem figure; the problem page records conditions and provenance."
     },
+    "discovery_description_sources": [
+      "/atlas/name",
+      "/atlas/records/0/resource_navigation/groups/methods",
+      "/atlas/records/0/resource_navigation/groups/methods",
+      "/atlas/records/0/resource_navigation/groups/equations",
+      "/atlas/records/0/resource_navigation/groups/equations",
+      "/atlas/records/0/resource_navigation/groups/references",
+      "/atlas/records/0/resource_navigation/groups/references",
+      "/atlas/records/0/resource_navigation/groups/code",
+      "/atlas/records/0/resource_navigation/groups/code",
+      "/atlas/records/0/resource_navigation/groups/figures",
+      "/atlas/records/0/resource_navigation/groups/figures"
+    ],
     "legacy_id": "sparse-nonlinear",
     "metadata_author_scope": "Authors/contact describe the atlas metadata, not authorship of third-party publications or software.",
     "missing_metadata": [
@@ -18,6 +31,9 @@
     "name": {
       "en": "Sparse and nonlinear systems: measure the actual residual",
       "ja": "疎行列・非線形方程式系：真の残差を測る"
+    },
+    "original_metadata_description": {
+      "en": "Source-preserving metadata for chapter sparse-nonlinear. See the original record for evidence and limitations."
     },
     "records": [
       {
@@ -637,7 +653,7 @@
     },
     "verification_scope": "Metadata conversion only. Saved results are inherited evidence; no new scientific execution or full-text review."
   },
-  "description": "Metadata record describing an atlas chapter resource. Source-preserving metadata for chapter sparse-nonlinear. See the original record for evidence and limitations.",
+  "description": "NaN metadata entry for the chapter \"Sparse and nonlinear systems: measure the actual residual\". Linked methods: Armijo-damped Newton; Automatic differentiation; Implicit differentiation and adjoint methods; Gradient and quasi-Newton optimization; Restarted GMRES; BiCGSTAB; Jacobi / diagonal preconditioning; Unpivoted ILU(0); Armijo-damped Newton; Armijo-damped Newton. Scope of linked resources: The common example solves the forward boundary-value problem with damped Newton. Related method pages lead to separate editions for automatic differentiation, sensitivities, adjoints and coefficient fitting. Sensitivity and inverse problems with one or two coefficients have separate inputs and acceptance checks; they are not added to the common forward execution entry. Linked equations: Bratu nonlinear boundary-value problem; Linear advection; Heat / diffusion equation; Bratu nonlinear boundary-value problem; This execution’s formulation and conditions. Scope of linked resources: The convention here is −u″=λ exp(u). Newton–Krylov checks cover residuals, refinement and inner-solver failures. Representative equations related to this problem. See the image/problem conditions and each execution example for initial conditions, boundary conditions and parameters. Linked references: One-dimensional Bratu boundary-value problem — references and comparison conditions; 1D Bratu: Newton–GMRES on the lower branch; Nonsymmetric advection-diffusion discrete manufactured system — references and comparison conditions; Damped Newton root of a cubic equation — references and comparison conditions; 1D Bratu: Newton–GMRES on the lower branch; 1D Bratu: Newton–GMRES on the lower branch — references and checks; 1D Bratu: Newton–GMRES on the lower branch. Scope of linked resources: Check a hyperbolic-function continuum solution on the lower branch and mesh refinement. Follow-on sensitivity/inverse examples validate derivatives and objectives separately. An analytic reference card now links the existing fixed inputs and saved results: formula, point/time/radial sampling, edition SHA and executable code. This metadata registration is not a new execution. Linked code: 1D Bratu: Newton–GMRES on the lower branch; One-dimensional Bratu boundary-value problem — code and validation status; Nonsymmetric advection-diffusion discrete manufactured system — code and validation status; Damped Newton root of a cubic equation — code and validation status. Scope of linked resources: Solve the lower branch of −u''=λexp(u), with β=1 and λ=2β²/cosh²(β/2), starting at zero. Check the analytic solution, recomputed nonlinear residual and second-order refinement on 31/63/127 interior nodes. Linked figures: One-dimensional Bratu boundary-value problem; Nonsymmetric advection-diffusion discrete manufactured system; Damped Newton root of a cubic equation. Scope of linked resources: Representative test-problem figure; the problem page records conditions and provenance.",
   "developed_by": [
     "Hiroshi Koyama (NaN metadata)"
   ],
@@ -650,6 +666,12 @@
         "access_level": "Open"
       }
     },
+    "citation": {
+      "scope": "Metadata entry; underlying sources retain their own authorship and citations.",
+      "title": "Sparse and nonlinear systems: measure the actual residual",
+      "url": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#nma-chapter-sparse-nonlinear"
+    },
+    "coverage": "Resource metadata for chapter sparse-nonlinear. Original Japanese/English records and scientific evidence scope are retained.",
     "discoverability": {
       "authors": [
         {
@@ -712,12 +734,13 @@
         "updated_date": "2026-12-21"
       },
       "dataset_description": {
-        "dataset_summary": "Metadata record for chapter sparse-nonlinear. Original scientific scope and rights are retained.",
+        "dataset_summary": "NaN metadata entry for the chapter \"Sparse and nonlinear systems: measure the actual residual\". Linked methods: Armijo-damped Newton; Automatic differentiation; Implicit differentiation and adjoint methods; Gradient and quasi-Newton optimization; Restarted GMRES; BiCGSTAB; Jacobi / diagonal preconditioning; Unpivoted ILU(0); Armijo-damped Newton; Armijo-damped Newton. Scope of linked resources: The common example solves the forward boundary-value problem with damped Newton. Related method pages lead to separate editions for automatic differentiation, sensitivities, adjoints and coefficient fitting. Sensitivity and inverse problems with one or two coefficients have separate inputs and acceptance checks; they are not added to the common forward execution entry. Linked equations: Bratu nonlinear boundary-value problem; Linear advection; Heat / diffusion equation; Bratu nonlinear boundary-value problem; This execution’s formulation and conditions. Scope of linked resources: The convention here is −u″=λ exp(u). Newton–Krylov checks cover residuals, refinement and inner-solver failures. Representative equations related to this problem. See the image/problem conditions and each execution example for initial conditions, boundary conditions and parameters. Linked references: One-dimensional Bratu boundary-value problem — references and comparison conditions; 1D Bratu: Newton–GMRES on the lower branch; Nonsymmetric advection-diffusion discrete manufactured system — references and comparison conditions; Damped Newton root of a cubic equation — references and comparison conditions; 1D Bratu: Newton–GMRES on the lower branch; 1D Bratu: Newton–GMRES on the lower branch — references and checks; 1D Bratu: Newton–GMRES on the lower branch. Scope of linked resources: Check a hyperbolic-function continuum solution on the lower branch and mesh refinement. Follow-on sensitivity/inverse examples validate derivatives and objectives separately. An analytic reference card now links the existing fixed inputs and saved results: formula, point/time/radial sampling, edition SHA and executable code. This metadata registration is not a new execution. Linked code: 1D Bratu: Newton–GMRES on the lower branch; One-dimensional Bratu boundary-value problem — code and validation status; Nonsymmetric advection-diffusion discrete manufactured system — code and validation status; Damped Newton root of a cubic equation — code and validation status. Scope of linked resources: Solve the lower branch of −u''=λexp(u), with β=1 and λ=2β²/cosh²(β/2), starting at zero. Check the analytic solution, recomputed nonlinear residual and second-order refinement on 31/63/127 interior nodes. Linked figures: One-dimensional Bratu boundary-value problem; Nonsymmetric advection-diffusion discrete manufactured system; Damped Newton root of a cubic equation. Scope of linked resources: Representative test-problem figure; the problem page records conditions and provenance.",
         "keywords": [
           "chapter",
           "sparse-nonlinear",
           "疎行列・非線形方程式系：真の残差を測る",
-          "Sparse and nonlinear systems: measure the actual residual"
+          "Sparse and nonlinear systems: measure the actual residual",
+          "nma-chapter-sparse-nonlinear"
         ]
       },
       "dataset_publisher": {
@@ -747,12 +770,36 @@
         "state": "Published"
       }
     },
+    "encoding": "UTF-8",
+    "formats": [
+      "JSON",
+      "Markdown"
+    ],
+    "product_type": "Data",
+    "schema_fields": [
+      "xCard",
+      "id",
+      "name",
+      "description",
+      "science",
+      "keywords",
+      "developed_by",
+      "persistent_id",
+      "relationships",
+      "io_contract",
+      "extension",
+      "atlas"
+    ],
     "supports_accessibility": "Yes",
     "supports_ai_usability": "No",
     "supports_discoverability": "Yes",
     "supports_governed_use": "No",
     "supports_interoperability": "No",
-    "supports_reusability": "No"
+    "supports_reusability": "No",
+    "use_governance": {
+      "policy_url": "https://hrkoyama.github.io/rights/",
+      "scope": "Consult original per-resource terms before reuse. No blanket permission for AI training or third-party redistribution is inferred."
+    }
   },
   "id": "nma-chapter-sparse-nonlinear",
   "io_contract": {
@@ -773,11 +820,21 @@
     "chapter",
     "sparse-nonlinear",
     "疎行列・非線形方程式系：真の残差を測る",
-    "Sparse and nonlinear systems: measure the actual residual"
+    "Sparse and nonlinear systems: measure the actual residual",
+    "nma-chapter-sparse-nonlinear"
   ],
   "last_updated": "2026-12-21",
+  "license": {
+    "name": "Per-resource terms; no blanket license asserted",
+    "spdx_id": "NOASSERTION",
+    "url": "https://hrkoyama.github.io/rights/"
+  },
   "name": "Sparse and nonlinear systems: measure the actual residual",
   "persistent_id": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#nma-chapter-sparse-nonlinear",
+  "provider": {
+    "organization": "NaN — Numerical Methods Atlas",
+    "url": "https://hrkoyama.github.io/numerical-methods-atlas/"
+  },
   "relationships": [],
   "science": [
     "applied-mathematics",
@@ -794,7 +851,7 @@
 
 # Sparse and nonlinear systems: measure the actual residual
 
-Metadata record describing an atlas chapter resource. Source-preserving metadata for chapter sparse-nonlinear. See the original record for evidence and limitations.
+NaN metadata entry for the chapter "Sparse and nonlinear systems: measure the actual residual". Linked methods: Armijo-damped Newton; Automatic differentiation; Implicit differentiation and adjoint methods; Gradient and quasi-Newton optimization; Restarted GMRES; BiCGSTAB; Jacobi / diagonal preconditioning; Unpivoted ILU(0); Armijo-damped Newton; Armijo-damped Newton. Scope of linked resources: The common example solves the forward boundary-value problem with damped Newton. Related method pages lead to separate editions for automatic differentiation, sensitivities, adjoints and coefficient fitting. Sensitivity and inverse problems with one or two coefficients have separate inputs and acceptance checks; they are not added to the common forward execution entry. Linked equations: Bratu nonlinear boundary-value problem; Linear advection; Heat / diffusion equation; Bratu nonlinear boundary-value problem; This execution’s formulation and conditions. Scope of linked resources: The convention here is −u″=λ exp(u). Newton–Krylov checks cover residuals, refinement and inner-solver failures. Representative equations related to this problem. See the image/problem conditions and each execution example for initial conditions, boundary conditions and parameters. Linked references: One-dimensional Bratu boundary-value problem — references and comparison conditions; 1D Bratu: Newton–GMRES on the lower branch; Nonsymmetric advection-diffusion discrete manufactured system — references and comparison conditions; Damped Newton root of a cubic equation — references and comparison conditions; 1D Bratu: Newton–GMRES on the lower branch; 1D Bratu: Newton–GMRES on the lower branch — references and checks; 1D Bratu: Newton–GMRES on the lower branch. Scope of linked resources: Check a hyperbolic-function continuum solution on the lower branch and mesh refinement. Follow-on sensitivity/inverse examples validate derivatives and objectives separately. An analytic reference card now links the existing fixed inputs and saved results: formula, point/time/radial sampling, edition SHA and executable code. This metadata registration is not a new execution. Linked code: 1D Bratu: Newton–GMRES on the lower branch; One-dimensional Bratu boundary-value problem — code and validation status; Nonsymmetric advection-diffusion discrete manufactured system — code and validation status; Damped Newton root of a cubic equation — code and validation status. Scope of linked resources: Solve the lower branch of −u''=λexp(u), with β=1 and λ=2β²/cosh²(β/2), starting at zero. Check the analytic solution, recomputed nonlinear residual and second-order refinement on 31/63/127 interior nodes. Linked figures: One-dimensional Bratu boundary-value problem; Nonsymmetric advection-diffusion discrete manufactured system; Damped Newton root of a cubic equation. Scope of linked resources: Representative test-problem figure; the problem page records conditions and provenance.
 
 ## Identity and scope
 

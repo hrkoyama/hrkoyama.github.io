@@ -2,8 +2,17 @@
 {
   "atlas": {
     "description": {
-      "en": "Source-preserving metadata for reference-solution cgrid-rotating-wave. See the original record for evidence and limitations."
+      "en": "NaN metadata entry for the reference solution \"C-grid: continuous Fourier solution and discrete-symbol exponential\". Linear f-plane,g=H=f=1, periodic unit square, mode(1,2),height amplitude.01,N16/32/64,T.5. Separate N16 time refinement, zero-mode and discrete geostrophic probes. Evolve eta0=.01cos[2pi(x+2y)],u0=v0=0 with separate continuous3x3 Fourier-operator and discrete3x3-symbol exponentials. The primary actually advances2D staggered fields. Analytic/linear-algebra references separate continuous-PDE spatial error from discrete-operator time error. Exponentiating the same discrete matrix is not a second spatial PDE engine. Zero-mode inertia and discrete geostrophic balance are separate diagnostics; no nonlinear, spherical or global Williamson claim. Reference type: analytic. Model identifier: linear-rotating-shallow-water. Reference formula: Q(t)=exp(t*L)Q0; ktilde=2*sin(k*h/2)/h; ltilde=2*sin(l*h/2)/h; C=cos(k*h/2)*cos(l*h/2); g=H=f=1. Published parameters: {\"coriolis\": 1, \"gravity\": 1, \"grids\": [16, 32, 64], \"height_amplitude\": 0.01, \"integer_mode\": [1, 2], \"mean_depth\": 1, \"time\": 0.5, \"time_probe_grid\": 16, \"time_probe_steps\": [16, 32, 64]}."
     },
+    "discovery_description_sources": [
+      "/atlas/name",
+      "/atlas/records/0/assumptions",
+      "/atlas/records/0/reference_scope",
+      "/atlas/records/0/kind",
+      "/atlas/records/0/model",
+      "/atlas/records/0/formula",
+      "/atlas/records/0/parameters"
+    ],
     "legacy_id": "cgrid-rotating-wave",
     "metadata_author_scope": "Authors/contact describe the atlas metadata, not authorship of third-party publications or software.",
     "missing_metadata": [
@@ -18,6 +27,9 @@
     "name": {
       "en": "C-grid: continuous Fourier solution and discrete-symbol exponential",
       "ja": "C-grid：連続Fourier解と離散記号の行列指数"
+    },
+    "original_metadata_description": {
+      "en": "Source-preserving metadata for reference-solution cgrid-rotating-wave. See the original record for evidence and limitations."
     },
     "records": [
       {
@@ -176,7 +188,7 @@
     },
     "verification_scope": "Metadata conversion only. Saved results are inherited evidence; no new scientific execution or full-text review."
   },
-  "description": "Metadata record describing an atlas reference-solution resource. Source-preserving metadata for reference-solution cgrid-rotating-wave. See the original record for evidence and limitations.",
+  "description": "NaN metadata entry for the reference solution \"C-grid: continuous Fourier solution and discrete-symbol exponential\". Linear f-plane,g=H=f=1, periodic unit square, mode(1,2),height amplitude.01,N16/32/64,T.5. Separate N16 time refinement, zero-mode and discrete geostrophic probes. Evolve eta0=.01cos[2pi(x+2y)],u0=v0=0 with separate continuous3x3 Fourier-operator and discrete3x3-symbol exponentials. The primary actually advances2D staggered fields. Analytic/linear-algebra references separate continuous-PDE spatial error from discrete-operator time error. Exponentiating the same discrete matrix is not a second spatial PDE engine. Zero-mode inertia and discrete geostrophic balance are separate diagnostics; no nonlinear, spherical or global Williamson claim. Reference type: analytic. Model identifier: linear-rotating-shallow-water. Reference formula: Q(t)=exp(t*L)Q0; ktilde=2*sin(k*h/2)/h; ltilde=2*sin(l*h/2)/h; C=cos(k*h/2)*cos(l*h/2); g=H=f=1. Published parameters: {\"coriolis\": 1, \"gravity\": 1, \"grids\": [16, 32, 64], \"height_amplitude\": 0.01, \"integer_mode\": [1, 2], \"mean_depth\": 1, \"time\": 0.5, \"time_probe_grid\": 16, \"time_probe_steps\": [16, 32, 64]}.",
   "developed_by": [
     "Hiroshi Koyama (NaN metadata)"
   ],
@@ -189,6 +201,12 @@
         "access_level": "Open"
       }
     },
+    "citation": {
+      "scope": "Metadata entry; underlying sources retain their own authorship and citations.",
+      "title": "C-grid: continuous Fourier solution and discrete-symbol exponential",
+      "url": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#nma-reference-solution-cgrid-rotating-wave"
+    },
+    "coverage": "Resource metadata for reference-solution cgrid-rotating-wave. Original Japanese/English records and scientific evidence scope are retained.",
     "discoverability": {
       "authors": [
         {
@@ -251,12 +269,13 @@
         "updated_date": "2026-12-21"
       },
       "dataset_description": {
-        "dataset_summary": "Metadata record for reference-solution cgrid-rotating-wave. Original scientific scope and rights are retained.",
+        "dataset_summary": "NaN metadata entry for the reference solution \"C-grid: continuous Fourier solution and discrete-symbol exponential\". Linear f-plane,g=H=f=1, periodic unit square, mode(1,2),height amplitude.01,N16/32/64,T.5. Separate N16 time refinement, zero-mode and discrete geostrophic probes. Evolve eta0=.01cos[2pi(x+2y)],u0=v0=0 with separate continuous3x3 Fourier-operator and discrete3x3-symbol exponentials. The primary actually advances2D staggered fields. Analytic/linear-algebra references separate continuous-PDE spatial error from discrete-operator time error. Exponentiating the same discrete matrix is not a second spatial PDE engine. Zero-mode inertia and discrete geostrophic balance are separate diagnostics; no nonlinear, spherical or global Williamson claim. Reference type: analytic. Model identifier: linear-rotating-shallow-water. Reference formula: Q(t)=exp(t*L)Q0; ktilde=2*sin(k*h/2)/h; ltilde=2*sin(l*h/2)/h; C=cos(k*h/2)*cos(l*h/2); g=H=f=1. Published parameters: {\"coriolis\": 1, \"gravity\": 1, \"grids\": [16, 32, 64], \"height_amplitude\": 0.01, \"integer_mode\": [1, 2], \"mean_depth\": 1, \"time\": 0.5, \"time_probe_grid\": 16, \"time_probe_steps\": [16, 32, 64]}.",
         "keywords": [
           "reference-solution",
           "cgrid-rotating-wave",
           "C-grid：連続Fourier解と離散記号の行列指数",
-          "C-grid: continuous Fourier solution and discrete-symbol exponential"
+          "C-grid: continuous Fourier solution and discrete-symbol exponential",
+          "nma-reference-solution-cgrid-rotating-wave"
         ]
       },
       "dataset_publisher": {
@@ -286,12 +305,36 @@
         "state": "Published"
       }
     },
+    "encoding": "UTF-8",
+    "formats": [
+      "JSON",
+      "Markdown"
+    ],
+    "product_type": "Data",
+    "schema_fields": [
+      "xCard",
+      "id",
+      "name",
+      "description",
+      "science",
+      "keywords",
+      "developed_by",
+      "persistent_id",
+      "relationships",
+      "io_contract",
+      "extension",
+      "atlas"
+    ],
     "supports_accessibility": "Yes",
     "supports_ai_usability": "No",
     "supports_discoverability": "Yes",
     "supports_governed_use": "No",
     "supports_interoperability": "No",
-    "supports_reusability": "No"
+    "supports_reusability": "No",
+    "use_governance": {
+      "policy_url": "https://hrkoyama.github.io/rights/",
+      "scope": "Consult original per-resource terms before reuse. No blanket permission for AI training or third-party redistribution is inferred."
+    }
   },
   "id": "nma-reference-solution-cgrid-rotating-wave",
   "io_contract": {
@@ -312,11 +355,21 @@
     "reference-solution",
     "cgrid-rotating-wave",
     "C-grid：連続Fourier解と離散記号の行列指数",
-    "C-grid: continuous Fourier solution and discrete-symbol exponential"
+    "C-grid: continuous Fourier solution and discrete-symbol exponential",
+    "nma-reference-solution-cgrid-rotating-wave"
   ],
   "last_updated": "2026-12-21",
+  "license": {
+    "name": "Per-resource terms; no blanket license asserted",
+    "spdx_id": "NOASSERTION",
+    "url": "https://hrkoyama.github.io/rights/"
+  },
   "name": "C-grid: continuous Fourier solution and discrete-symbol exponential",
   "persistent_id": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#nma-reference-solution-cgrid-rotating-wave",
+  "provider": {
+    "organization": "NaN — Numerical Methods Atlas",
+    "url": "https://hrkoyama.github.io/numerical-methods-atlas/"
+  },
   "relationships": [],
   "science": [
     "applied-mathematics",
@@ -333,7 +386,7 @@
 
 # C-grid: continuous Fourier solution and discrete-symbol exponential
 
-Metadata record describing an atlas reference-solution resource. Source-preserving metadata for reference-solution cgrid-rotating-wave. See the original record for evidence and limitations.
+NaN metadata entry for the reference solution "C-grid: continuous Fourier solution and discrete-symbol exponential". Linear f-plane,g=H=f=1, periodic unit square, mode(1,2),height amplitude.01,N16/32/64,T.5. Separate N16 time refinement, zero-mode and discrete geostrophic probes. Evolve eta0=.01cos[2pi(x+2y)],u0=v0=0 with separate continuous3x3 Fourier-operator and discrete3x3-symbol exponentials. The primary actually advances2D staggered fields. Analytic/linear-algebra references separate continuous-PDE spatial error from discrete-operator time error. Exponentiating the same discrete matrix is not a second spatial PDE engine. Zero-mode inertia and discrete geostrophic balance are separate diagnostics; no nonlinear, spherical or global Williamson claim. Reference type: analytic. Model identifier: linear-rotating-shallow-water. Reference formula: Q(t)=exp(t*L)Q0; ktilde=2*sin(k*h/2)/h; ltilde=2*sin(l*h/2)/h; C=cos(k*h/2)*cos(l*h/2); g=H=f=1. Published parameters: {"coriolis": 1, "gravity": 1, "grids": [16, 32, 64], "height_amplitude": 0.01, "integer_mode": [1, 2], "mean_depth": 1, "time": 0.5, "time_probe_grid": 16, "time_probe_steps": [16, 32, 64]}.
 
 ## Identity and scope
 

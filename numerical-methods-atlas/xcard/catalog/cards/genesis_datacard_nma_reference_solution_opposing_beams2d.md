@@ -2,8 +2,16 @@
 {
   "atlas": {
     "description": {
-      "en": "Source-preserving metadata for reference-solution opposing-beams2d. See the original record for evidence and limitations."
+      "en": "NaN metadata entry for the reference solution \"Counterpropagating packet characteristic reference\". 2Dspace with3Dangular measure,c1. Pure aligned rays; actual signed-angle transport and nonlinear closed M1 both evolved. The analytic characteristic reference applies to RTE/S_N,not to the entire M1 solution. Analytic characteristic transport with independently evaluated cell averages and finite quadrature qualification.191component checks jointly cover shadow/opposing/crossed packets,M1MMS forcing,3Dpressure and invalid states. This is NOT an exact full M1 shadow/opposing-beam solution. Actual M1numerics are verified by a separate varying-direction/magnitude manufactured solution using the same PDE solver and analytic forcing checked by independent complex step. At exact equal head-on meeting F0,angular Pxx=E while M1assigns E/3; report that information loss rather than imposing convergence to RTE. Pixelized opacity and finite transport errors remain distinct. No general angular convergence or relativistic radiation claim. For the special pure+xshadow invariant E=Fx,Fy0,continuous M1also reduces to the characteristic RTEbeam equation;that statement does not extend to generalM1shadow/opposing-beam solutions. Preserve the originalc1transverse-diffusion failure and use the separately qualified general directional local-LF redesign. Model identifier: static-grey-transfer. Reference formula: Iplus(x,y,t)=6G(x-t,y;.25); Iminus(x,y,t)=6G(x+t,y;.75); E=Gplus+Gminus,Fx=Gplus-Gminus,Fy=0; Pxx=E,Pyy=Pzz=0. Published parameters: {\"angular_dimensions\": 3, \"axis_weights\": \"1/6\", \"beam_nodal_intensity\": 6.0, \"c\": 1.0, \"directions\": \"six Cartesian axes\", \"final_time\": 0.5, \"main_grids\": [24, 48, 96], \"meeting_time\": 0.25, \"packet_exponent\": 16.0, \"reference_cell_quadratures\": [8, 16, 32]}."
     },
+    "discovery_description_sources": [
+      "/atlas/name",
+      "/atlas/records/0/assumptions",
+      "/atlas/records/0/reference_scope",
+      "/atlas/records/0/model",
+      "/atlas/records/0/formula",
+      "/atlas/records/0/parameters"
+    ],
     "legacy_id": "opposing-beams2d",
     "metadata_author_scope": "Authors/contact describe the atlas metadata, not authorship of third-party publications or software.",
     "missing_metadata": [
@@ -18,6 +26,9 @@
     "name": {
       "en": "Counterpropagating packet characteristic reference",
       "ja": "反向伝播packetの特性線参照"
+    },
+    "original_metadata_description": {
+      "en": "Source-preserving metadata for reference-solution opposing-beams2d. See the original record for evidence and limitations."
     },
     "records": [
       {
@@ -186,7 +197,7 @@
     },
     "verification_scope": "Metadata conversion only. Saved results are inherited evidence; no new scientific execution or full-text review."
   },
-  "description": "Metadata record describing an atlas reference-solution resource. Source-preserving metadata for reference-solution opposing-beams2d. See the original record for evidence and limitations.",
+  "description": "NaN metadata entry for the reference solution \"Counterpropagating packet characteristic reference\". 2Dspace with3Dangular measure,c1. Pure aligned rays; actual signed-angle transport and nonlinear closed M1 both evolved. The analytic characteristic reference applies to RTE/S_N,not to the entire M1 solution. Analytic characteristic transport with independently evaluated cell averages and finite quadrature qualification.191component checks jointly cover shadow/opposing/crossed packets,M1MMS forcing,3Dpressure and invalid states. This is NOT an exact full M1 shadow/opposing-beam solution. Actual M1numerics are verified by a separate varying-direction/magnitude manufactured solution using the same PDE solver and analytic forcing checked by independent complex step. At exact equal head-on meeting F0,angular Pxx=E while M1assigns E/3; report that information loss rather than imposing convergence to RTE. Pixelized opacity and finite transport errors remain distinct. No general angular convergence or relativistic radiation claim. For the special pure+xshadow invariant E=Fx,Fy0,continuous M1also reduces to the characteristic RTEbeam equation;that statement does not extend to generalM1shadow/opposing-beam solutions. Preserve the originalc1transverse-diffusion failure and use the separately qualified general directional local-LF redesign. Model identifier: static-grey-transfer. Reference formula: Iplus(x,y,t)=6G(x-t,y;.25); Iminus(x,y,t)=6G(x+t,y;.75); E=Gplus+Gminus,Fx=Gplus-Gminus,Fy=0; Pxx=E,Pyy=Pzz=0. Published parameters: {\"angular_dimensions\": 3, \"axis_weights\": \"1/6\", \"beam_nodal_intensity\": 6.0, \"c\": 1.0, \"directions\": \"six Cartesian axes\", \"final_time\": 0.5, \"main_grids\": [24, 48, 96], \"meeting_time\": 0.25, \"packet_exponent\": 16.0, \"reference_cell_quadratures\": [8, 16, 32]}.",
   "developed_by": [
     "Hiroshi Koyama (NaN metadata)"
   ],
@@ -199,6 +210,12 @@
         "access_level": "Open"
       }
     },
+    "citation": {
+      "scope": "Metadata entry; underlying sources retain their own authorship and citations.",
+      "title": "Counterpropagating packet characteristic reference",
+      "url": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#nma-reference-solution-opposing-beams2d"
+    },
+    "coverage": "Resource metadata for reference-solution opposing-beams2d. Original Japanese/English records and scientific evidence scope are retained.",
     "discoverability": {
       "authors": [
         {
@@ -261,12 +278,13 @@
         "updated_date": "2026-12-21"
       },
       "dataset_description": {
-        "dataset_summary": "Metadata record for reference-solution opposing-beams2d. Original scientific scope and rights are retained.",
+        "dataset_summary": "NaN metadata entry for the reference solution \"Counterpropagating packet characteristic reference\". 2Dspace with3Dangular measure,c1. Pure aligned rays; actual signed-angle transport and nonlinear closed M1 both evolved. The analytic characteristic reference applies to RTE/S_N,not to the entire M1 solution. Analytic characteristic transport with independently evaluated cell averages and finite quadrature qualification.191component checks jointly cover shadow/opposing/crossed packets,M1MMS forcing,3Dpressure and invalid states. This is NOT an exact full M1 shadow/opposing-beam solution. Actual M1numerics are verified by a separate varying-direction/magnitude manufactured solution using the same PDE solver and analytic forcing checked by independent complex step. At exact equal head-on meeting F0,angular Pxx=E while M1assigns E/3; report that information loss rather than imposing convergence to RTE. Pixelized opacity and finite transport errors remain distinct. No general angular convergence or relativistic radiation claim. For the special pure+xshadow invariant E=Fx,Fy0,continuous M1also reduces to the characteristic RTEbeam equation;that statement does not extend to generalM1shadow/opposing-beam solutions. Preserve the originalc1transverse-diffusion failure and use the separately qualified general directional local-LF redesign. Model identifier: static-grey-transfer. Reference formula: Iplus(x,y,t)=6G(x-t,y;.25); Iminus(x,y,t)=6G(x+t,y;.75); E=Gplus+Gminus,Fx=Gplus-Gminus,Fy=0; Pxx=E,Pyy=Pzz=0. Published parameters: {\"angular_dimensions\": 3, \"axis_weights\": \"1/6\", \"beam_nodal_intensity\": 6.0, \"c\": 1.0, \"directions\": \"six Cartesian axes\", \"final_time\": 0.5, \"main_grids\": [24, 48, 96], \"meeting_time\": 0.25, \"packet_exponent\": 16.0, \"reference_cell_quadratures\": [8, 16, 32]}.",
         "keywords": [
           "reference-solution",
           "opposing-beams2d",
           "反向伝播packetの特性線参照",
-          "Counterpropagating packet characteristic reference"
+          "Counterpropagating packet characteristic reference",
+          "nma-reference-solution-opposing-beams2d"
         ]
       },
       "dataset_publisher": {
@@ -296,12 +314,36 @@
         "state": "Published"
       }
     },
+    "encoding": "UTF-8",
+    "formats": [
+      "JSON",
+      "Markdown"
+    ],
+    "product_type": "Data",
+    "schema_fields": [
+      "xCard",
+      "id",
+      "name",
+      "description",
+      "science",
+      "keywords",
+      "developed_by",
+      "persistent_id",
+      "relationships",
+      "io_contract",
+      "extension",
+      "atlas"
+    ],
     "supports_accessibility": "Yes",
     "supports_ai_usability": "No",
     "supports_discoverability": "Yes",
     "supports_governed_use": "No",
     "supports_interoperability": "No",
-    "supports_reusability": "No"
+    "supports_reusability": "No",
+    "use_governance": {
+      "policy_url": "https://hrkoyama.github.io/rights/",
+      "scope": "Consult original per-resource terms before reuse. No blanket permission for AI training or third-party redistribution is inferred."
+    }
   },
   "id": "nma-reference-solution-opposing-beams2d",
   "io_contract": {
@@ -322,11 +364,21 @@
     "reference-solution",
     "opposing-beams2d",
     "反向伝播packetの特性線参照",
-    "Counterpropagating packet characteristic reference"
+    "Counterpropagating packet characteristic reference",
+    "nma-reference-solution-opposing-beams2d"
   ],
   "last_updated": "2026-12-21",
+  "license": {
+    "name": "Per-resource terms; no blanket license asserted",
+    "spdx_id": "NOASSERTION",
+    "url": "https://hrkoyama.github.io/rights/"
+  },
   "name": "Counterpropagating packet characteristic reference",
   "persistent_id": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#nma-reference-solution-opposing-beams2d",
+  "provider": {
+    "organization": "NaN — Numerical Methods Atlas",
+    "url": "https://hrkoyama.github.io/numerical-methods-atlas/"
+  },
   "relationships": [],
   "science": [
     "applied-mathematics",
@@ -343,7 +395,7 @@
 
 # Counterpropagating packet characteristic reference
 
-Metadata record describing an atlas reference-solution resource. Source-preserving metadata for reference-solution opposing-beams2d. See the original record for evidence and limitations.
+NaN metadata entry for the reference solution "Counterpropagating packet characteristic reference". 2Dspace with3Dangular measure,c1. Pure aligned rays; actual signed-angle transport and nonlinear closed M1 both evolved. The analytic characteristic reference applies to RTE/S_N,not to the entire M1 solution. Analytic characteristic transport with independently evaluated cell averages and finite quadrature qualification.191component checks jointly cover shadow/opposing/crossed packets,M1MMS forcing,3Dpressure and invalid states. This is NOT an exact full M1 shadow/opposing-beam solution. Actual M1numerics are verified by a separate varying-direction/magnitude manufactured solution using the same PDE solver and analytic forcing checked by independent complex step. At exact equal head-on meeting F0,angular Pxx=E while M1assigns E/3; report that information loss rather than imposing convergence to RTE. Pixelized opacity and finite transport errors remain distinct. No general angular convergence or relativistic radiation claim. For the special pure+xshadow invariant E=Fx,Fy0,continuous M1also reduces to the characteristic RTEbeam equation;that statement does not extend to generalM1shadow/opposing-beam solutions. Preserve the originalc1transverse-diffusion failure and use the separately qualified general directional local-LF redesign. Model identifier: static-grey-transfer. Reference formula: Iplus(x,y,t)=6G(x-t,y;.25); Iminus(x,y,t)=6G(x+t,y;.75); E=Gplus+Gminus,Fx=Gplus-Gminus,Fy=0; Pxx=E,Pyy=Pzz=0. Published parameters: {"angular_dimensions": 3, "axis_weights": "1/6", "beam_nodal_intensity": 6.0, "c": 1.0, "directions": "six Cartesian axes", "final_time": 0.5, "main_grids": [24, 48, 96], "meeting_time": 0.25, "packet_exponent": 16.0, "reference_cell_quadratures": [8, 16, 32]}.
 
 ## Identity and scope
 

@@ -2,8 +2,15 @@
 {
   "atlas": {
     "description": {
-      "en": "Source-preserving metadata for release-group guderley. See the original record for evidence and limitations."
+      "en": "NaN metadata entry for the release group \"Guderley converging shock: lightweight spherical-radial verification\". HLL plus Heun follows a Guderley shock into stationary zero-pressure upstream gas at gamma=1.4, r in [0,0.75], t=-1 to -0.85 on 128/256/512 shells. Initialize the similarity field with Rs(-1)=0.6 and compare the pre-collapse trajectory, conserved shell means and budgets with a semi-analytic reference. The figure is a 2D section display of 1D radial results. Published edition: 2026-11-23-r3. Fixed case identifiers: guderley-implosion. Tests reported by the existing release record: 33."
     },
+    "discovery_description_sources": [
+      "/atlas/name",
+      "/atlas/records/0/intro",
+      "/atlas/records/0/edition",
+      "/atlas/records/0/case_ids",
+      "/atlas/records/0/passed_tests"
+    ],
     "legacy_id": "guderley",
     "metadata_author_scope": "Authors/contact describe the atlas metadata, not authorship of third-party publications or software.",
     "missing_metadata": [
@@ -18,6 +25,9 @@
     "name": {
       "en": "Guderley converging shock: lightweight spherical-radial verification",
       "ja": "Guderley収束衝撃波：球対称の軽量検証"
+    },
+    "original_metadata_description": {
+      "en": "Source-preserving metadata for release-group guderley. See the original record for evidence and limitations."
     },
     "records": [
       {
@@ -60,7 +70,7 @@
     "urls": {},
     "verification_scope": "Metadata conversion only. Saved results are inherited evidence; no new scientific execution or full-text review."
   },
-  "description": "Metadata record describing an atlas release-group resource. Source-preserving metadata for release-group guderley. See the original record for evidence and limitations.",
+  "description": "NaN metadata entry for the release group \"Guderley converging shock: lightweight spherical-radial verification\". HLL plus Heun follows a Guderley shock into stationary zero-pressure upstream gas at gamma=1.4, r in [0,0.75], t=-1 to -0.85 on 128/256/512 shells. Initialize the similarity field with Rs(-1)=0.6 and compare the pre-collapse trajectory, conserved shell means and budgets with a semi-analytic reference. The figure is a 2D section display of 1D radial results. Published edition: 2026-11-23-r3. Fixed case identifiers: guderley-implosion. Tests reported by the existing release record: 33.",
   "developed_by": [
     "Hiroshi Koyama (NaN metadata)"
   ],
@@ -73,6 +83,12 @@
         "access_level": "Open"
       }
     },
+    "citation": {
+      "scope": "Metadata entry; underlying sources retain their own authorship and citations.",
+      "title": "Guderley converging shock: lightweight spherical-radial verification",
+      "url": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#nma-release-group-guderley"
+    },
+    "coverage": "Resource metadata for release-group guderley. Original Japanese/English records and scientific evidence scope are retained.",
     "discoverability": {
       "authors": [
         {
@@ -135,12 +151,13 @@
         "updated_date": "2026-12-21"
       },
       "dataset_description": {
-        "dataset_summary": "Metadata record for release-group guderley. Original scientific scope and rights are retained.",
+        "dataset_summary": "NaN metadata entry for the release group \"Guderley converging shock: lightweight spherical-radial verification\". HLL plus Heun follows a Guderley shock into stationary zero-pressure upstream gas at gamma=1.4, r in [0,0.75], t=-1 to -0.85 on 128/256/512 shells. Initialize the similarity field with Rs(-1)=0.6 and compare the pre-collapse trajectory, conserved shell means and budgets with a semi-analytic reference. The figure is a 2D section display of 1D radial results. Published edition: 2026-11-23-r3. Fixed case identifiers: guderley-implosion. Tests reported by the existing release record: 33.",
         "keywords": [
           "release-group",
           "guderley",
           "Guderley収束衝撃波：球対称の軽量検証",
-          "Guderley converging shock: lightweight spherical-radial verification"
+          "Guderley converging shock: lightweight spherical-radial verification",
+          "nma-release-group-guderley"
         ]
       },
       "dataset_publisher": {
@@ -170,12 +187,36 @@
         "state": "Published"
       }
     },
+    "encoding": "UTF-8",
+    "formats": [
+      "JSON",
+      "Markdown"
+    ],
+    "product_type": "Data",
+    "schema_fields": [
+      "xCard",
+      "id",
+      "name",
+      "description",
+      "science",
+      "keywords",
+      "developed_by",
+      "persistent_id",
+      "relationships",
+      "io_contract",
+      "extension",
+      "atlas"
+    ],
     "supports_accessibility": "Yes",
     "supports_ai_usability": "No",
     "supports_discoverability": "Yes",
     "supports_governed_use": "No",
     "supports_interoperability": "No",
-    "supports_reusability": "No"
+    "supports_reusability": "No",
+    "use_governance": {
+      "policy_url": "https://hrkoyama.github.io/rights/",
+      "scope": "Consult original per-resource terms before reuse. No blanket permission for AI training or third-party redistribution is inferred."
+    }
   },
   "id": "nma-release-group-guderley",
   "io_contract": {
@@ -196,11 +237,21 @@
     "release-group",
     "guderley",
     "Guderley収束衝撃波：球対称の軽量検証",
-    "Guderley converging shock: lightweight spherical-radial verification"
+    "Guderley converging shock: lightweight spherical-radial verification",
+    "nma-release-group-guderley"
   ],
   "last_updated": "2026-12-21",
+  "license": {
+    "name": "Per-resource terms; no blanket license asserted",
+    "spdx_id": "NOASSERTION",
+    "url": "https://hrkoyama.github.io/rights/"
+  },
   "name": "Guderley converging shock: lightweight spherical-radial verification",
   "persistent_id": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#nma-release-group-guderley",
+  "provider": {
+    "organization": "NaN — Numerical Methods Atlas",
+    "url": "https://hrkoyama.github.io/numerical-methods-atlas/"
+  },
   "relationships": [],
   "science": [
     "applied-mathematics",
@@ -217,7 +268,7 @@
 
 # Guderley converging shock: lightweight spherical-radial verification
 
-Metadata record describing an atlas release-group resource. Source-preserving metadata for release-group guderley. See the original record for evidence and limitations.
+NaN metadata entry for the release group "Guderley converging shock: lightweight spherical-radial verification". HLL plus Heun follows a Guderley shock into stationary zero-pressure upstream gas at gamma=1.4, r in [0,0.75], t=-1 to -0.85 on 128/256/512 shells. Initialize the similarity field with Rs(-1)=0.6 and compare the pre-collapse trajectory, conserved shell means and budgets with a semi-analytic reference. The figure is a 2D section display of 1D radial results. Published edition: 2026-11-23-r3. Fixed case identifiers: guderley-implosion. Tests reported by the existing release record: 33.
 
 ## Identity and scope
 

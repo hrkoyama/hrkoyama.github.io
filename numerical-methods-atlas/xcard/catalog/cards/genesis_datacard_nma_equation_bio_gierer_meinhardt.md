@@ -2,9 +2,12 @@
 {
   "atlas": {
     "description": {
-      "en": "A representative simplified short-range activation/long-range inhibition model. Source densities, saturation and baseline production vary across the model family. This simplified formula is not a verbatim transcription of every original variant. Literature-only.",
+      "en": "Metadata record describing an atlas equation resource. A representative simplified short-range activation/long-range inhibition model. Source densities, saturation and baseline production vary across the model family. This simplified formula is not a verbatim transcription of every original variant. Literature-only.",
       "ja": "短距離活性化・長距離抑制の簡略代表形。飽和項や基礎生成項には複数の変種があります。 文献解説のみ。"
     },
+    "discovery_description_sources": [
+      "/atlas/name"
+    ],
     "legacy_id": "bio-gierer-meinhardt",
     "metadata_author_scope": "Authors/contact describe the atlas metadata, not authorship of third-party publications or software.",
     "missing_metadata": [
@@ -19,6 +22,10 @@
     "name": {
       "en": "Gierer–Meinhardt activator–inhibitor",
       "ja": "Gierer–Meinhardt活性化・抑制"
+    },
+    "original_metadata_description": {
+      "en": "A representative simplified short-range activation/long-range inhibition model. Source densities, saturation and baseline production vary across the model family. This simplified formula is not a verbatim transcription of every original variant. Literature-only.",
+      "ja": "短距離活性化・長距離抑制の簡略代表形。飽和項や基礎生成項には複数の変種があります。 文献解説のみ。"
     },
     "records": [
       {
@@ -76,6 +83,12 @@
         "access_level": "Open"
       }
     },
+    "citation": {
+      "scope": "Metadata entry; underlying sources retain their own authorship and citations.",
+      "title": "Gierer–Meinhardt activator–inhibitor",
+      "url": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#nma-equation-bio-gierer-meinhardt"
+    },
+    "coverage": "Resource metadata for equation bio-gierer-meinhardt. Original Japanese/English records and scientific evidence scope are retained.",
     "discoverability": {
       "authors": [
         {
@@ -138,12 +151,13 @@
         "updated_date": "2026-12-21"
       },
       "dataset_description": {
-        "dataset_summary": "Metadata record for equation bio-gierer-meinhardt. Original scientific scope and rights are retained.",
+        "dataset_summary": "Metadata record describing an atlas equation resource. A representative simplified short-range activation/long-range inhibition model. Source densities, saturation and baseline production vary across the model family. This simplified formula is not a verbatim transcription of every original variant. Literature-only.",
         "keywords": [
           "equation",
           "bio-gierer-meinhardt",
           "Gierer–Meinhardt活性化・抑制",
-          "Gierer–Meinhardt activator–inhibitor"
+          "Gierer–Meinhardt activator–inhibitor",
+          "nma-equation-bio-gierer-meinhardt"
         ]
       },
       "dataset_publisher": {
@@ -173,12 +187,36 @@
         "state": "Published"
       }
     },
+    "encoding": "UTF-8",
+    "formats": [
+      "JSON",
+      "Markdown"
+    ],
+    "product_type": "Data",
+    "schema_fields": [
+      "xCard",
+      "id",
+      "name",
+      "description",
+      "science",
+      "keywords",
+      "developed_by",
+      "persistent_id",
+      "relationships",
+      "io_contract",
+      "extension",
+      "atlas"
+    ],
     "supports_accessibility": "Yes",
     "supports_ai_usability": "No",
     "supports_discoverability": "Yes",
     "supports_governed_use": "No",
     "supports_interoperability": "No",
-    "supports_reusability": "No"
+    "supports_reusability": "No",
+    "use_governance": {
+      "policy_url": "https://hrkoyama.github.io/rights/",
+      "scope": "Consult original per-resource terms before reuse. No blanket permission for AI training or third-party redistribution is inferred."
+    }
   },
   "id": "nma-equation-bio-gierer-meinhardt",
   "io_contract": {
@@ -199,11 +237,21 @@
     "equation",
     "bio-gierer-meinhardt",
     "Gierer–Meinhardt活性化・抑制",
-    "Gierer–Meinhardt activator–inhibitor"
+    "Gierer–Meinhardt activator–inhibitor",
+    "nma-equation-bio-gierer-meinhardt"
   ],
   "last_updated": "2026-12-21",
+  "license": {
+    "name": "Per-resource terms; no blanket license asserted",
+    "spdx_id": "NOASSERTION",
+    "url": "https://hrkoyama.github.io/rights/"
+  },
   "name": "Gierer–Meinhardt activator–inhibitor",
   "persistent_id": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#nma-equation-bio-gierer-meinhardt",
+  "provider": {
+    "organization": "NaN — Numerical Methods Atlas",
+    "url": "https://hrkoyama.github.io/numerical-methods-atlas/"
+  },
   "relationships": [],
   "science": [
     "applied-mathematics",

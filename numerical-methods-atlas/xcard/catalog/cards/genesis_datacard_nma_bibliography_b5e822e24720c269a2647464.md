@@ -3,8 +3,15 @@
   "atlas": {
     "bibliographic_key": "10.1007/s002110000226",
     "description": {
-      "en": "Distinguish theory conditional on weak approximation and related assumptions from observations on a small matrix family; no general anisotropy robustness claim."
+      "en": "Metadata record describing an atlas bibliography resource. Distinguish theory conditional on weak approximation and related assumptions from observations on a small matrix family; no general anisotropy robustness claim. Authors as recorded: P. Vaněk, M. Brezina, J. Mandel. Publication year: 2001. Publication venue: Numerische Mathematik. DOI: 10.1007/s002110000226. This is a bibliographic metadata record; it does not grant access or assert reproduction of the cited work."
     },
+    "discovery_description_sources": [
+      "/atlas/name",
+      "/atlas/records/0/author",
+      "/atlas/records/0/year",
+      "/atlas/records/0/journal",
+      "/atlas/records/0/doi"
+    ],
     "legacy_id": "b5e822e24720c269a2647464",
     "metadata_author_scope": "Authors/contact describe the atlas metadata, not authorship of third-party publications or software.",
     "missing_metadata": [
@@ -18,6 +25,9 @@
     },
     "name": {
       "en": "Convergence of algebraic multigrid based on smoothed aggregation"
+    },
+    "original_metadata_description": {
+      "en": "Distinguish theory conditional on weak approximation and related assumptions from observations on a small matrix family; no general anisotropy robustness claim."
     },
     "records": [
       {
@@ -78,7 +88,7 @@
     "urls": {},
     "verification_scope": "Metadata conversion only. Saved results are inherited evidence; no new scientific execution or full-text review."
   },
-  "description": "Metadata record describing an atlas bibliography resource. Distinguish theory conditional on weak approximation and related assumptions from observations on a small matrix family; no general anisotropy robustness claim.",
+  "description": "Metadata record describing an atlas bibliography resource. Distinguish theory conditional on weak approximation and related assumptions from observations on a small matrix family; no general anisotropy robustness claim. Authors as recorded: P. Vaněk, M. Brezina, J. Mandel. Publication year: 2001. Publication venue: Numerische Mathematik. DOI: 10.1007/s002110000226. This is a bibliographic metadata record; it does not grant access or assert reproduction of the cited work.",
   "developed_by": [
     "Hiroshi Koyama (NaN metadata)"
   ],
@@ -91,6 +101,12 @@
         "access_level": "Open"
       }
     },
+    "citation": {
+      "scope": "Metadata entry; underlying sources retain their own authorship and citations.",
+      "title": "Convergence of algebraic multigrid based on smoothed aggregation",
+      "url": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#nma-bibliography-b5e822e24720c269a2647464"
+    },
+    "coverage": "Resource metadata for bibliography b5e822e24720c269a2647464. Original Japanese/English records and scientific evidence scope are retained.",
     "discoverability": {
       "authors": [
         {
@@ -153,11 +169,12 @@
         "updated_date": "2026-12-21"
       },
       "dataset_description": {
-        "dataset_summary": "Metadata record for bibliography b5e822e24720c269a2647464. Original scientific scope and rights are retained.",
+        "dataset_summary": "Metadata record describing an atlas bibliography resource. Distinguish theory conditional on weak approximation and related assumptions from observations on a small matrix family; no general anisotropy robustness claim. Authors as recorded: P. Vaněk, M. Brezina, J. Mandel. Publication year: 2001. Publication venue: Numerische Mathematik. DOI: 10.1007/s002110000226. This is a bibliographic metadata record; it does not grant access or assert reproduction of the cited work.",
         "keywords": [
           "bibliography",
           "b5e822e24720c269a2647464",
-          "Convergence of algebraic multigrid based on smoothed aggregation"
+          "Convergence of algebraic multigrid based on smoothed aggregation",
+          "nma-bibliography-b5e822e24720c269a2647464"
         ]
       },
       "dataset_publisher": {
@@ -187,12 +204,36 @@
         "state": "Published"
       }
     },
+    "encoding": "UTF-8",
+    "formats": [
+      "JSON",
+      "Markdown"
+    ],
+    "product_type": "Data",
+    "schema_fields": [
+      "xCard",
+      "id",
+      "name",
+      "description",
+      "science",
+      "keywords",
+      "developed_by",
+      "persistent_id",
+      "relationships",
+      "io_contract",
+      "extension",
+      "atlas"
+    ],
     "supports_accessibility": "Yes",
     "supports_ai_usability": "No",
     "supports_discoverability": "Yes",
     "supports_governed_use": "No",
     "supports_interoperability": "No",
-    "supports_reusability": "No"
+    "supports_reusability": "No",
+    "use_governance": {
+      "policy_url": "https://hrkoyama.github.io/rights/",
+      "scope": "Consult original per-resource terms before reuse. No blanket permission for AI training or third-party redistribution is inferred."
+    }
   },
   "id": "nma-bibliography-b5e822e24720c269a2647464",
   "io_contract": {
@@ -212,11 +253,21 @@
   "keywords": [
     "bibliography",
     "b5e822e24720c269a2647464",
-    "Convergence of algebraic multigrid based on smoothed aggregation"
+    "Convergence of algebraic multigrid based on smoothed aggregation",
+    "nma-bibliography-b5e822e24720c269a2647464"
   ],
   "last_updated": "2026-12-21",
+  "license": {
+    "name": "Per-resource terms; no blanket license asserted",
+    "spdx_id": "NOASSERTION",
+    "url": "https://hrkoyama.github.io/rights/"
+  },
   "name": "Convergence of algebraic multigrid based on smoothed aggregation",
   "persistent_id": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#nma-bibliography-b5e822e24720c269a2647464",
+  "provider": {
+    "organization": "NaN — Numerical Methods Atlas",
+    "url": "https://hrkoyama.github.io/numerical-methods-atlas/"
+  },
   "relationships": [],
   "science": [
     "applied-mathematics",
@@ -233,7 +284,7 @@
 
 # Convergence of algebraic multigrid based on smoothed aggregation
 
-Metadata record describing an atlas bibliography resource. Distinguish theory conditional on weak approximation and related assumptions from observations on a small matrix family; no general anisotropy robustness claim.
+Metadata record describing an atlas bibliography resource. Distinguish theory conditional on weak approximation and related assumptions from observations on a small matrix family; no general anisotropy robustness claim. Authors as recorded: P. Vaněk, M. Brezina, J. Mandel. Publication year: 2001. Publication venue: Numerische Mathematik. DOI: 10.1007/s002110000226. This is a bibliographic metadata record; it does not grant access or assert reproduction of the cited work.
 
 ## Identity and scope
 

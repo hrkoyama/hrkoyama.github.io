@@ -3,8 +3,16 @@
   "atlas": {
     "bibliographic_key": "10.1016/0021-9991(84)90128-1",
     "description": {
-      "en": "Source-preserving metadata for bibliography 68aefe6772f6cb64a082c9ac. See the original record for evidence and limitations."
+      "en": "NaN metadata entry for the bibliography \"A spectral element method for fluid dynamics: Laminar flow in a channel expansion\". Authors as recorded: A. T. Patera. Publication year: 1984. Publication venue: Journal of Computational Physics. DOI: 10.1016/0021-9991(84)90128-1. Recorded source review scope: Bibliographic identity from the official Nek5000 reference list; publisher full text was not retrieved. No original-paper audit/reproduction. This example is a Legendre GLL variant. This is a bibliographic metadata record; it does not grant access or assert reproduction of the cited work."
     },
+    "discovery_description_sources": [
+      "/atlas/name",
+      "/atlas/records/0/author",
+      "/atlas/records/0/year",
+      "/atlas/records/0/journal",
+      "/atlas/records/0/doi",
+      "/atlas/records/0/source_review/scope"
+    ],
     "legacy_id": "68aefe6772f6cb64a082c9ac",
     "metadata_author_scope": "Authors/contact describe the atlas metadata, not authorship of third-party publications or software.",
     "missing_metadata": [
@@ -18,6 +26,9 @@
     },
     "name": {
       "en": "A spectral element method for fluid dynamics: Laminar flow in a channel expansion"
+    },
+    "original_metadata_description": {
+      "en": "Source-preserving metadata for bibliography 68aefe6772f6cb64a082c9ac. See the original record for evidence and limitations."
     },
     "records": [
       {
@@ -95,7 +106,7 @@
     "urls": {},
     "verification_scope": "Metadata conversion only. Saved results are inherited evidence; no new scientific execution or full-text review."
   },
-  "description": "Metadata record describing an atlas bibliography resource. Source-preserving metadata for bibliography 68aefe6772f6cb64a082c9ac. See the original record for evidence and limitations.",
+  "description": "NaN metadata entry for the bibliography \"A spectral element method for fluid dynamics: Laminar flow in a channel expansion\". Authors as recorded: A. T. Patera. Publication year: 1984. Publication venue: Journal of Computational Physics. DOI: 10.1016/0021-9991(84)90128-1. Recorded source review scope: Bibliographic identity from the official Nek5000 reference list; publisher full text was not retrieved. No original-paper audit/reproduction. This example is a Legendre GLL variant. This is a bibliographic metadata record; it does not grant access or assert reproduction of the cited work.",
   "developed_by": [
     "Hiroshi Koyama (NaN metadata)"
   ],
@@ -108,6 +119,12 @@
         "access_level": "Open"
       }
     },
+    "citation": {
+      "scope": "Metadata entry; underlying sources retain their own authorship and citations.",
+      "title": "A spectral element method for fluid dynamics: Laminar flow in a channel expansion",
+      "url": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#nma-bibliography-68aefe6772f6cb64a082c9ac"
+    },
+    "coverage": "Resource metadata for bibliography 68aefe6772f6cb64a082c9ac. Original Japanese/English records and scientific evidence scope are retained.",
     "discoverability": {
       "authors": [
         {
@@ -170,11 +187,12 @@
         "updated_date": "2026-12-21"
       },
       "dataset_description": {
-        "dataset_summary": "Metadata record for bibliography 68aefe6772f6cb64a082c9ac. Original scientific scope and rights are retained.",
+        "dataset_summary": "NaN metadata entry for the bibliography \"A spectral element method for fluid dynamics: Laminar flow in a channel expansion\". Authors as recorded: A. T. Patera. Publication year: 1984. Publication venue: Journal of Computational Physics. DOI: 10.1016/0021-9991(84)90128-1. Recorded source review scope: Bibliographic identity from the official Nek5000 reference list; publisher full text was not retrieved. No original-paper audit/reproduction. This example is a Legendre GLL variant. This is a bibliographic metadata record; it does not grant access or assert reproduction of the cited work.",
         "keywords": [
           "bibliography",
           "68aefe6772f6cb64a082c9ac",
-          "A spectral element method for fluid dynamics: Laminar flow in a channel expansion"
+          "A spectral element method for fluid dynamics: Laminar flow in a channel expansion",
+          "nma-bibliography-68aefe6772f6cb64a082c9ac"
         ]
       },
       "dataset_publisher": {
@@ -204,12 +222,36 @@
         "state": "Published"
       }
     },
+    "encoding": "UTF-8",
+    "formats": [
+      "JSON",
+      "Markdown"
+    ],
+    "product_type": "Data",
+    "schema_fields": [
+      "xCard",
+      "id",
+      "name",
+      "description",
+      "science",
+      "keywords",
+      "developed_by",
+      "persistent_id",
+      "relationships",
+      "io_contract",
+      "extension",
+      "atlas"
+    ],
     "supports_accessibility": "Yes",
     "supports_ai_usability": "No",
     "supports_discoverability": "Yes",
     "supports_governed_use": "No",
     "supports_interoperability": "No",
-    "supports_reusability": "No"
+    "supports_reusability": "No",
+    "use_governance": {
+      "policy_url": "https://hrkoyama.github.io/rights/",
+      "scope": "Consult original per-resource terms before reuse. No blanket permission for AI training or third-party redistribution is inferred."
+    }
   },
   "id": "nma-bibliography-68aefe6772f6cb64a082c9ac",
   "io_contract": {
@@ -229,11 +271,21 @@
   "keywords": [
     "bibliography",
     "68aefe6772f6cb64a082c9ac",
-    "A spectral element method for fluid dynamics: Laminar flow in a channel expansion"
+    "A spectral element method for fluid dynamics: Laminar flow in a channel expansion",
+    "nma-bibliography-68aefe6772f6cb64a082c9ac"
   ],
   "last_updated": "2026-12-21",
+  "license": {
+    "name": "Per-resource terms; no blanket license asserted",
+    "spdx_id": "NOASSERTION",
+    "url": "https://hrkoyama.github.io/rights/"
+  },
   "name": "A spectral element method for fluid dynamics: Laminar flow in a channel expansion",
   "persistent_id": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#nma-bibliography-68aefe6772f6cb64a082c9ac",
+  "provider": {
+    "organization": "NaN — Numerical Methods Atlas",
+    "url": "https://hrkoyama.github.io/numerical-methods-atlas/"
+  },
   "relationships": [],
   "science": [
     "applied-mathematics",
@@ -250,7 +302,7 @@
 
 # A spectral element method for fluid dynamics: Laminar flow in a channel expansion
 
-Metadata record describing an atlas bibliography resource. Source-preserving metadata for bibliography 68aefe6772f6cb64a082c9ac. See the original record for evidence and limitations.
+NaN metadata entry for the bibliography "A spectral element method for fluid dynamics: Laminar flow in a channel expansion". Authors as recorded: A. T. Patera. Publication year: 1984. Publication venue: Journal of Computational Physics. DOI: 10.1016/0021-9991(84)90128-1. Recorded source review scope: Bibliographic identity from the official Nek5000 reference list; publisher full text was not retrieved. No original-paper audit/reproduction. This example is a Legendre GLL variant. This is a bibliographic metadata record; it does not grant access or assert reproduction of the cited work.
 
 ## Identity and scope
 

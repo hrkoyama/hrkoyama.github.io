@@ -2,9 +2,14 @@
 {
   "atlas": {
     "description": {
-      "en": "Solve singular2D Poisson with compatibility/gauge and reject incompatible source.",
+      "en": "Metadata record describing an atlas case resource. Solve singular2D Poisson with compatibility/gauge and reject incompatible source. These additional validation supplements are managed separately from the common 22-example registry. Receipts cover independent ZIP extraction, tests and every fixed input within each group. Changes of settings, methods or step sizes do not add independent physical problems. Unit square N16/32/64, cell-centred point DOFs, cosine exact field, homogeneous Neumann; mean0 andN32 mean.25 probe.",
       "ja": "特異な2D Poissonを互換条件と指定平均込みで解き、不適合な外力を拒否します。"
     },
+    "discovery_description_sources": [
+      "/atlas/name",
+      "/atlas/records/0/scope",
+      "/atlas/records/0/assumptions"
+    ],
     "identity": {
       "current_revision": "00",
       "id": "NMA-C-000122",
@@ -83,6 +88,10 @@
     "name": {
       "en": "Pure Neumann compatibility and mean gauge",
       "ja": "純Neumannの互換条件と平均値ゲージ"
+    },
+    "original_metadata_description": {
+      "en": "Solve singular2D Poisson with compatibility/gauge and reject incompatible source.",
+      "ja": "特異な2D Poissonを互換条件と指定平均込みで解き、不適合な外力を拒否します。"
     },
     "records": [
       {
@@ -1388,7 +1397,7 @@
     },
     "verification_scope": "Metadata conversion only. Saved results are inherited evidence; no new scientific execution or full-text review."
   },
-  "description": "Metadata record describing an atlas case resource. Solve singular2D Poisson with compatibility/gauge and reject incompatible source.",
+  "description": "Metadata record describing an atlas case resource. Solve singular2D Poisson with compatibility/gauge and reject incompatible source. These additional validation supplements are managed separately from the common 22-example registry. Receipts cover independent ZIP extraction, tests and every fixed input within each group. Changes of settings, methods or step sizes do not add independent physical problems. Unit square N16/32/64, cell-centred point DOFs, cosine exact field, homogeneous Neumann; mean0 andN32 mean.25 probe.",
   "developed_by": [
     "Hiroshi Koyama (NaN metadata)"
   ],
@@ -1401,6 +1410,12 @@
         "access_level": "Open"
       }
     },
+    "citation": {
+      "scope": "Metadata entry; underlying sources retain their own authorship and citations.",
+      "title": "Pure Neumann compatibility and mean gauge",
+      "url": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#NMA-C-000122"
+    },
+    "coverage": "Resource metadata for case poisson-neumann. Original Japanese/English records and scientific evidence scope are retained.",
     "discoverability": {
       "authors": [
         {
@@ -1463,14 +1478,15 @@
         "updated_date": "2026-12-21"
       },
       "dataset_description": {
-        "dataset_summary": "Metadata record for case poisson-neumann. Original scientific scope and rights are retained.",
+        "dataset_summary": "Metadata record describing an atlas case resource. Solve singular2D Poisson with compatibility/gauge and reject incompatible source. These additional validation supplements are managed separately from the common 22-example registry. Receipts cover independent ZIP extraction, tests and every fixed input within each group. Changes of settings, methods or step sizes do not add independent physical problems. Unit square N16/32/64, cell-centred point DOFs, cosine exact field, homogeneous Neumann; mean0 andN32 mean.25 probe.",
         "keywords": [
           "case",
           "poisson-neumann",
           "純Neumannの互換条件と平均値ゲージ",
           "Pure Neumann compatibility and mean gauge",
           "centered-difference",
-          "cg"
+          "cg",
+          "NMA-C-000122"
         ]
       },
       "dataset_publisher": {
@@ -1500,12 +1516,36 @@
         "state": "Published"
       }
     },
+    "encoding": "UTF-8",
+    "formats": [
+      "JSON",
+      "Markdown"
+    ],
+    "product_type": "Data",
+    "schema_fields": [
+      "xCard",
+      "id",
+      "name",
+      "description",
+      "science",
+      "keywords",
+      "developed_by",
+      "persistent_id",
+      "relationships",
+      "io_contract",
+      "extension",
+      "atlas"
+    ],
     "supports_accessibility": "Yes",
     "supports_ai_usability": "No",
     "supports_discoverability": "Yes",
     "supports_governed_use": "No",
     "supports_interoperability": "No",
-    "supports_reusability": "No"
+    "supports_reusability": "No",
+    "use_governance": {
+      "policy_url": "https://hrkoyama.github.io/rights/",
+      "scope": "Consult original per-resource terms before reuse. No blanket permission for AI training or third-party redistribution is inferred."
+    }
   },
   "id": "NMA-C-000122",
   "io_contract": {
@@ -1528,11 +1568,21 @@
     "純Neumannの互換条件と平均値ゲージ",
     "Pure Neumann compatibility and mean gauge",
     "centered-difference",
-    "cg"
+    "cg",
+    "NMA-C-000122"
   ],
   "last_updated": "2026-12-21",
+  "license": {
+    "name": "Per-resource terms; no blanket license asserted",
+    "spdx_id": "NOASSERTION",
+    "url": "https://hrkoyama.github.io/rights/"
+  },
   "name": "Pure Neumann compatibility and mean gauge",
   "persistent_id": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#NMA-C-000122",
+  "provider": {
+    "organization": "NaN — Numerical Methods Atlas",
+    "url": "https://hrkoyama.github.io/numerical-methods-atlas/"
+  },
   "relationships": [
     {
       "target": "NMA-P-000122",
@@ -1570,7 +1620,7 @@
 
 # Pure Neumann compatibility and mean gauge
 
-Metadata record describing an atlas case resource. Solve singular2D Poisson with compatibility/gauge and reject incompatible source.
+Metadata record describing an atlas case resource. Solve singular2D Poisson with compatibility/gauge and reject incompatible source. These additional validation supplements are managed separately from the common 22-example registry. Receipts cover independent ZIP extraction, tests and every fixed input within each group. Changes of settings, methods or step sizes do not add independent physical problems. Unit square N16/32/64, cell-centred point DOFs, cosine exact field, homogeneous Neumann; mean0 andN32 mean.25 probe.
 
 ## Identity and scope
 

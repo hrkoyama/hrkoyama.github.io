@@ -2,8 +2,15 @@
 {
   "atlas": {
     "description": {
-      "en": "Source-preserving metadata for problem rotated-anisotropic-diffusion. See the original record for evidence and limitations."
+      "en": "NaN metadata entry for the problem \"Rotated diffusion: full-tensor Q1, MG and AMG\". Problem family: elliptic. Reading chapter: validation-coefficient-diffusion. Published availability label: saved-output. Related execution scope (not a general validation claim): Rotated diffusion: full-tensor Q1, MG and AMG: Retain nonzero Kxy in the Q1 weak form and compare analytic refinement with MG/AMG convergence for the same matrix."
     },
+    "discovery_description_sources": [
+      "/atlas/name",
+      "/atlas/records/0/group",
+      "/atlas/records/0/chapter",
+      "/atlas/records/0/availability",
+      "card:NMA-C-000139#/atlas/original_metadata_description/en"
+    ],
     "identity": {
       "current_revision": "00",
       "id": "NMA-P-000133",
@@ -45,6 +52,9 @@
     "name": {
       "en": "Rotated diffusion: full-tensor Q1, MG and AMG",
       "ja": "回転異方性拡散：完全テンソルQ1とMG・AMG"
+    },
+    "original_metadata_description": {
+      "en": "Source-preserving metadata for problem rotated-anisotropic-diffusion. See the original record for evidence and limitations."
     },
     "records": [
       {
@@ -111,7 +121,7 @@
     "urls": {},
     "verification_scope": "Metadata conversion only. Saved results are inherited evidence; no new scientific execution or full-text review."
   },
-  "description": "Metadata record describing an atlas problem resource. Source-preserving metadata for problem rotated-anisotropic-diffusion. See the original record for evidence and limitations.",
+  "description": "NaN metadata entry for the problem \"Rotated diffusion: full-tensor Q1, MG and AMG\". Problem family: elliptic. Reading chapter: validation-coefficient-diffusion. Published availability label: saved-output. Related execution scope (not a general validation claim): Rotated diffusion: full-tensor Q1, MG and AMG: Retain nonzero Kxy in the Q1 weak form and compare analytic refinement with MG/AMG convergence for the same matrix.",
   "developed_by": [
     "Hiroshi Koyama (NaN metadata)"
   ],
@@ -124,6 +134,12 @@
         "access_level": "Open"
       }
     },
+    "citation": {
+      "scope": "Metadata entry; underlying sources retain their own authorship and citations.",
+      "title": "Rotated diffusion: full-tensor Q1, MG and AMG",
+      "url": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#NMA-P-000133"
+    },
+    "coverage": "Resource metadata for problem rotated-anisotropic-diffusion. Original Japanese/English records and scientific evidence scope are retained.",
     "discoverability": {
       "authors": [
         {
@@ -186,12 +202,13 @@
         "updated_date": "2026-12-21"
       },
       "dataset_description": {
-        "dataset_summary": "Metadata record for problem rotated-anisotropic-diffusion. Original scientific scope and rights are retained.",
+        "dataset_summary": "NaN metadata entry for the problem \"Rotated diffusion: full-tensor Q1, MG and AMG\". Problem family: elliptic. Reading chapter: validation-coefficient-diffusion. Published availability label: saved-output. Related execution scope (not a general validation claim): Rotated diffusion: full-tensor Q1, MG and AMG: Retain nonzero Kxy in the Q1 weak form and compare analytic refinement with MG/AMG convergence for the same matrix.",
         "keywords": [
           "problem",
           "rotated-anisotropic-diffusion",
           "回転異方性拡散：完全テンソルQ1とMG・AMG",
-          "Rotated diffusion: full-tensor Q1, MG and AMG"
+          "Rotated diffusion: full-tensor Q1, MG and AMG",
+          "NMA-P-000133"
         ]
       },
       "dataset_publisher": {
@@ -221,12 +238,36 @@
         "state": "Published"
       }
     },
+    "encoding": "UTF-8",
+    "formats": [
+      "JSON",
+      "Markdown"
+    ],
+    "product_type": "Data",
+    "schema_fields": [
+      "xCard",
+      "id",
+      "name",
+      "description",
+      "science",
+      "keywords",
+      "developed_by",
+      "persistent_id",
+      "relationships",
+      "io_contract",
+      "extension",
+      "atlas"
+    ],
     "supports_accessibility": "Yes",
     "supports_ai_usability": "No",
     "supports_discoverability": "Yes",
     "supports_governed_use": "No",
     "supports_interoperability": "No",
-    "supports_reusability": "No"
+    "supports_reusability": "No",
+    "use_governance": {
+      "policy_url": "https://hrkoyama.github.io/rights/",
+      "scope": "Consult original per-resource terms before reuse. No blanket permission for AI training or third-party redistribution is inferred."
+    }
   },
   "id": "NMA-P-000133",
   "io_contract": {
@@ -247,11 +288,21 @@
     "problem",
     "rotated-anisotropic-diffusion",
     "回転異方性拡散：完全テンソルQ1とMG・AMG",
-    "Rotated diffusion: full-tensor Q1, MG and AMG"
+    "Rotated diffusion: full-tensor Q1, MG and AMG",
+    "NMA-P-000133"
   ],
   "last_updated": "2026-12-21",
+  "license": {
+    "name": "Per-resource terms; no blanket license asserted",
+    "spdx_id": "NOASSERTION",
+    "url": "https://hrkoyama.github.io/rights/"
+  },
   "name": "Rotated diffusion: full-tensor Q1, MG and AMG",
   "persistent_id": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#NMA-P-000133",
+  "provider": {
+    "organization": "NaN — Numerical Methods Atlas",
+    "url": "https://hrkoyama.github.io/numerical-methods-atlas/"
+  },
   "relationships": [
     {
       "target": "NMA-C-000139",
@@ -274,7 +325,7 @@
 
 # Rotated diffusion: full-tensor Q1, MG and AMG
 
-Metadata record describing an atlas problem resource. Source-preserving metadata for problem rotated-anisotropic-diffusion. See the original record for evidence and limitations.
+NaN metadata entry for the problem "Rotated diffusion: full-tensor Q1, MG and AMG". Problem family: elliptic. Reading chapter: validation-coefficient-diffusion. Published availability label: saved-output. Related execution scope (not a general validation claim): Rotated diffusion: full-tensor Q1, MG and AMG: Retain nonzero Kxy in the Q1 weak form and compare analytic refinement with MG/AMG convergence for the same matrix.
 
 ## Identity and scope
 

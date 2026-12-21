@@ -2,8 +2,17 @@
 {
   "atlas": {
     "description": {
-      "en": "Source-preserving metadata for reference-solution pic-independent-spatial. See the original record for evidence and limitations."
+      "en": "NaN metadata entry for the reference solution \"Independently coded PIC spatial pipeline\". Periodic[0,2pi],256particles,grids8/16/32,seeds35001/35002,dt.02,T.24. Uniform random positions,v=.2Normal+.1sin(x). Six pairs mean twelve separately evolved trajectories. Independent discrete spatial implementation; Independent coding check of discrete spatial operators. It does not change the time integrator/continuum model, establish continuum convergence, or reproduce the cold-plasma oscillation reference. A related supplement of cold-plasma-pic; the finite warm velocity spread is explicit. Reference type: numerical-reference. Model identifier: vlasov-poisson. Reference formula: rho=-.5cos(2x) => E=-.25sin(2x), electron a=+.25sin(2x); independent scalar CIC + dense DFT owns its self-consistent field every kick. Published parameters: {\"dt\": 0.02, \"final_time\": 0.24, \"grids\": [8, 16, 32], \"particles\": 256, \"seed_count\": 2, \"trajectories\": 12}."
     },
+    "discovery_description_sources": [
+      "/atlas/name",
+      "/atlas/records/0/assumptions",
+      "/atlas/records/0/reference_scope",
+      "/atlas/records/0/kind",
+      "/atlas/records/0/model",
+      "/atlas/records/0/formula",
+      "/atlas/records/0/parameters"
+    ],
     "legacy_id": "pic-independent-spatial",
     "metadata_author_scope": "Authors/contact describe the atlas metadata, not authorship of third-party publications or software.",
     "missing_metadata": [
@@ -18,6 +27,9 @@
     "name": {
       "en": "Independently coded PIC spatial pipeline",
       "ja": "PIC空間演算の独立実装照合"
+    },
+    "original_metadata_description": {
+      "en": "Source-preserving metadata for reference-solution pic-independent-spatial. See the original record for evidence and limitations."
     },
     "records": [
       {
@@ -207,7 +219,7 @@
     },
     "verification_scope": "Metadata conversion only. Saved results are inherited evidence; no new scientific execution or full-text review."
   },
-  "description": "Metadata record describing an atlas reference-solution resource. Source-preserving metadata for reference-solution pic-independent-spatial. See the original record for evidence and limitations.",
+  "description": "NaN metadata entry for the reference solution \"Independently coded PIC spatial pipeline\". Periodic[0,2pi],256particles,grids8/16/32,seeds35001/35002,dt.02,T.24. Uniform random positions,v=.2Normal+.1sin(x). Six pairs mean twelve separately evolved trajectories. Independent discrete spatial implementation; Independent coding check of discrete spatial operators. It does not change the time integrator/continuum model, establish continuum convergence, or reproduce the cold-plasma oscillation reference. A related supplement of cold-plasma-pic; the finite warm velocity spread is explicit. Reference type: numerical-reference. Model identifier: vlasov-poisson. Reference formula: rho=-.5cos(2x) => E=-.25sin(2x), electron a=+.25sin(2x); independent scalar CIC + dense DFT owns its self-consistent field every kick. Published parameters: {\"dt\": 0.02, \"final_time\": 0.24, \"grids\": [8, 16, 32], \"particles\": 256, \"seed_count\": 2, \"trajectories\": 12}.",
   "developed_by": [
     "Hiroshi Koyama (NaN metadata)"
   ],
@@ -220,6 +232,12 @@
         "access_level": "Open"
       }
     },
+    "citation": {
+      "scope": "Metadata entry; underlying sources retain their own authorship and citations.",
+      "title": "Independently coded PIC spatial pipeline",
+      "url": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#nma-reference-solution-pic-independent-spatial"
+    },
+    "coverage": "Resource metadata for reference-solution pic-independent-spatial. Original Japanese/English records and scientific evidence scope are retained.",
     "discoverability": {
       "authors": [
         {
@@ -282,12 +300,13 @@
         "updated_date": "2026-12-21"
       },
       "dataset_description": {
-        "dataset_summary": "Metadata record for reference-solution pic-independent-spatial. Original scientific scope and rights are retained.",
+        "dataset_summary": "NaN metadata entry for the reference solution \"Independently coded PIC spatial pipeline\". Periodic[0,2pi],256particles,grids8/16/32,seeds35001/35002,dt.02,T.24. Uniform random positions,v=.2Normal+.1sin(x). Six pairs mean twelve separately evolved trajectories. Independent discrete spatial implementation; Independent coding check of discrete spatial operators. It does not change the time integrator/continuum model, establish continuum convergence, or reproduce the cold-plasma oscillation reference. A related supplement of cold-plasma-pic; the finite warm velocity spread is explicit. Reference type: numerical-reference. Model identifier: vlasov-poisson. Reference formula: rho=-.5cos(2x) => E=-.25sin(2x), electron a=+.25sin(2x); independent scalar CIC + dense DFT owns its self-consistent field every kick. Published parameters: {\"dt\": 0.02, \"final_time\": 0.24, \"grids\": [8, 16, 32], \"particles\": 256, \"seed_count\": 2, \"trajectories\": 12}.",
         "keywords": [
           "reference-solution",
           "pic-independent-spatial",
           "PIC空間演算の独立実装照合",
-          "Independently coded PIC spatial pipeline"
+          "Independently coded PIC spatial pipeline",
+          "nma-reference-solution-pic-independent-spatial"
         ]
       },
       "dataset_publisher": {
@@ -317,12 +336,36 @@
         "state": "Published"
       }
     },
+    "encoding": "UTF-8",
+    "formats": [
+      "JSON",
+      "Markdown"
+    ],
+    "product_type": "Data",
+    "schema_fields": [
+      "xCard",
+      "id",
+      "name",
+      "description",
+      "science",
+      "keywords",
+      "developed_by",
+      "persistent_id",
+      "relationships",
+      "io_contract",
+      "extension",
+      "atlas"
+    ],
     "supports_accessibility": "Yes",
     "supports_ai_usability": "No",
     "supports_discoverability": "Yes",
     "supports_governed_use": "No",
     "supports_interoperability": "No",
-    "supports_reusability": "No"
+    "supports_reusability": "No",
+    "use_governance": {
+      "policy_url": "https://hrkoyama.github.io/rights/",
+      "scope": "Consult original per-resource terms before reuse. No blanket permission for AI training or third-party redistribution is inferred."
+    }
   },
   "id": "nma-reference-solution-pic-independent-spatial",
   "io_contract": {
@@ -343,11 +386,21 @@
     "reference-solution",
     "pic-independent-spatial",
     "PIC空間演算の独立実装照合",
-    "Independently coded PIC spatial pipeline"
+    "Independently coded PIC spatial pipeline",
+    "nma-reference-solution-pic-independent-spatial"
   ],
   "last_updated": "2026-12-21",
+  "license": {
+    "name": "Per-resource terms; no blanket license asserted",
+    "spdx_id": "NOASSERTION",
+    "url": "https://hrkoyama.github.io/rights/"
+  },
   "name": "Independently coded PIC spatial pipeline",
   "persistent_id": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#nma-reference-solution-pic-independent-spatial",
+  "provider": {
+    "organization": "NaN — Numerical Methods Atlas",
+    "url": "https://hrkoyama.github.io/numerical-methods-atlas/"
+  },
   "relationships": [],
   "science": [
     "applied-mathematics",
@@ -364,7 +417,7 @@
 
 # Independently coded PIC spatial pipeline
 
-Metadata record describing an atlas reference-solution resource. Source-preserving metadata for reference-solution pic-independent-spatial. See the original record for evidence and limitations.
+NaN metadata entry for the reference solution "Independently coded PIC spatial pipeline". Periodic[0,2pi],256particles,grids8/16/32,seeds35001/35002,dt.02,T.24. Uniform random positions,v=.2Normal+.1sin(x). Six pairs mean twelve separately evolved trajectories. Independent discrete spatial implementation; Independent coding check of discrete spatial operators. It does not change the time integrator/continuum model, establish continuum convergence, or reproduce the cold-plasma oscillation reference. A related supplement of cold-plasma-pic; the finite warm velocity spread is explicit. Reference type: numerical-reference. Model identifier: vlasov-poisson. Reference formula: rho=-.5cos(2x) => E=-.25sin(2x), electron a=+.25sin(2x); independent scalar CIC + dense DFT owns its self-consistent field every kick. Published parameters: {"dt": 0.02, "final_time": 0.24, "grids": [8, 16, 32], "particles": 256, "seed_count": 2, "trajectories": 12}.
 
 ## Identity and scope
 

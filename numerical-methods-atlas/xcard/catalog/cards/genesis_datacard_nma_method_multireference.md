@@ -2,9 +2,13 @@
 {
   "atlas": {
     "description": {
-      "en": "Map active spaces and systems beyond a single reference.",
+      "en": "Metadata record describing an atlas method resource. Map active spaces and systems beyond a single reference. Introductory bilingual reading, representative equations and primary references are available. No dedicated implementation or numerical verification result is provided yet. Active-space dependence is distinct from grid error. Track orbital character across geometries rather than only orbital indices.",
       "ja": "単一参照が不足する系と活性空間の選び方を整理する。"
     },
+    "discovery_description_sources": [
+      "/atlas/name",
+      "/atlas/records/0/limitations"
+    ],
     "legacy_id": "multireference",
     "metadata_author_scope": "Authors/contact describe the atlas metadata, not authorship of third-party publications or software.",
     "missing_metadata": [
@@ -19,6 +23,10 @@
     "name": {
       "en": "CASSCF and multireference methods",
       "ja": "CASSCF・多参照法"
+    },
+    "original_metadata_description": {
+      "en": "Map active spaces and systems beyond a single reference.",
+      "ja": "単一参照が不足する系と活性空間の選び方を整理する。"
     },
     "records": [
       {
@@ -111,7 +119,7 @@
     },
     "verification_scope": "Metadata conversion only. Saved results are inherited evidence; no new scientific execution or full-text review."
   },
-  "description": "Metadata record describing an atlas method resource. Map active spaces and systems beyond a single reference.",
+  "description": "Metadata record describing an atlas method resource. Map active spaces and systems beyond a single reference. Introductory bilingual reading, representative equations and primary references are available. No dedicated implementation or numerical verification result is provided yet. Active-space dependence is distinct from grid error. Track orbital character across geometries rather than only orbital indices.",
   "developed_by": [
     "Hiroshi Koyama (NaN metadata)"
   ],
@@ -124,6 +132,12 @@
         "access_level": "Open"
       }
     },
+    "citation": {
+      "scope": "Metadata entry; underlying sources retain their own authorship and citations.",
+      "title": "CASSCF and multireference methods",
+      "url": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#nma-method-multireference"
+    },
+    "coverage": "Resource metadata for method multireference. Original Japanese/English records and scientific evidence scope are retained.",
     "discoverability": {
       "authors": [
         {
@@ -186,7 +200,7 @@
         "updated_date": "2026-12-21"
       },
       "dataset_description": {
-        "dataset_summary": "Metadata record for method multireference. Original scientific scope and rights are retained.",
+        "dataset_summary": "Metadata record describing an atlas method resource. Map active spaces and systems beyond a single reference. Introductory bilingual reading, representative equations and primary references are available. No dedicated implementation or numerical verification result is provided yet. Active-space dependence is distinct from grid error. Track orbital character across geometries rather than only orbital indices.",
         "keywords": [
           "method",
           "multireference",
@@ -197,7 +211,8 @@
           "CASPT2",
           "NEVPT2",
           "多参照法",
-          "活性空間"
+          "活性空間",
+          "nma-method-multireference"
         ]
       },
       "dataset_publisher": {
@@ -227,12 +242,36 @@
         "state": "Published"
       }
     },
+    "encoding": "UTF-8",
+    "formats": [
+      "JSON",
+      "Markdown"
+    ],
+    "product_type": "Data",
+    "schema_fields": [
+      "xCard",
+      "id",
+      "name",
+      "description",
+      "science",
+      "keywords",
+      "developed_by",
+      "persistent_id",
+      "relationships",
+      "io_contract",
+      "extension",
+      "atlas"
+    ],
     "supports_accessibility": "Yes",
     "supports_ai_usability": "No",
     "supports_discoverability": "Yes",
     "supports_governed_use": "No",
     "supports_interoperability": "No",
-    "supports_reusability": "No"
+    "supports_reusability": "No",
+    "use_governance": {
+      "policy_url": "https://hrkoyama.github.io/rights/",
+      "scope": "Consult original per-resource terms before reuse. No blanket permission for AI training or third-party redistribution is inferred."
+    }
   },
   "id": "nma-method-multireference",
   "io_contract": {
@@ -259,11 +298,21 @@
     "CASPT2",
     "NEVPT2",
     "多参照法",
-    "活性空間"
+    "活性空間",
+    "nma-method-multireference"
   ],
   "last_updated": "2026-12-21",
+  "license": {
+    "name": "Per-resource terms; no blanket license asserted",
+    "spdx_id": "NOASSERTION",
+    "url": "https://hrkoyama.github.io/rights/"
+  },
   "name": "CASSCF and multireference methods",
   "persistent_id": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#nma-method-multireference",
+  "provider": {
+    "organization": "NaN — Numerical Methods Atlas",
+    "url": "https://hrkoyama.github.io/numerical-methods-atlas/"
+  },
   "relationships": [],
   "science": [
     "applied-mathematics",
@@ -280,7 +329,7 @@
 
 # CASSCF and multireference methods
 
-Metadata record describing an atlas method resource. Map active spaces and systems beyond a single reference.
+Metadata record describing an atlas method resource. Map active spaces and systems beyond a single reference. Introductory bilingual reading, representative equations and primary references are available. No dedicated implementation or numerical verification result is provided yet. Active-space dependence is distinct from grid error. Track orbital character across geometries rather than only orbital indices.
 
 ## Identity and scope
 

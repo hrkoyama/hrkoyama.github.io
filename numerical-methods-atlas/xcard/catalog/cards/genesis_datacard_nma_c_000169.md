@@ -2,9 +2,13 @@
 {
   "atlas": {
     "description": {
-      "en": "Use existing two-dimensional MAC projection, centered convection and explicit SSPRK2. Compare analytic decaying vortex on 16²/32²/64² grids and halve CFL on the finest grid.",
+      "en": "Metadata record describing an atlas case resource. Use existing two-dimensional MAC projection, centered convection and explicit SSPRK2. Compare analytic decaying vortex on 16²/32²/64² grids and halve CFL on the finest grid. Unit density, [0,2*pi)², nu=0.1 and T=0.5. u0=sin(x)cos(y), v0=-cos(x)sin(y). CFL=0.2 uses the solver's combined advection/diffusion stability estimate; temporal sensitivity uses 0.1.",
       "ja": "既存の2次元MAC投影法・中心対流項・明示SSPRK2を使用。16²/32²/64²で解析的減衰渦と比較し、最細格子はCFL半減でも確認。"
     },
+    "discovery_description_sources": [
+      "/atlas/name",
+      "/atlas/records/0/assumptions"
+    ],
     "identity": {
       "current_revision": "00",
       "id": "NMA-C-000169",
@@ -94,6 +98,10 @@
     "name": {
       "en": "Periodic Taylor–Green vortex: velocity, decay and divergence",
       "ja": "周期Taylor–Green渦：速度・散逸・発散"
+    },
+    "original_metadata_description": {
+      "en": "Use existing two-dimensional MAC projection, centered convection and explicit SSPRK2. Compare analytic decaying vortex on 16²/32²/64² grids and halve CFL on the finest grid.",
+      "ja": "既存の2次元MAC投影法・中心対流項・明示SSPRK2を使用。16²/32²/64²で解析的減衰渦と比較し、最細格子はCFL半減でも確認。"
     },
     "records": [
       {
@@ -382,7 +390,7 @@
     },
     "verification_scope": "Metadata conversion only. Saved results are inherited evidence; no new scientific execution or full-text review."
   },
-  "description": "Metadata record describing an atlas case resource. Use existing two-dimensional MAC projection, centered convection and explicit SSPRK2. Compare analytic decaying vortex on 16²/32²/64² grids and halve CFL on the finest grid.",
+  "description": "Metadata record describing an atlas case resource. Use existing two-dimensional MAC projection, centered convection and explicit SSPRK2. Compare analytic decaying vortex on 16²/32²/64² grids and halve CFL on the finest grid. Unit density, [0,2*pi)², nu=0.1 and T=0.5. u0=sin(x)cos(y), v0=-cos(x)sin(y). CFL=0.2 uses the solver's combined advection/diffusion stability estimate; temporal sensitivity uses 0.1.",
   "developed_by": [
     "Hiroshi Koyama (NaN metadata)"
   ],
@@ -395,6 +403,12 @@
         "access_level": "Open"
       }
     },
+    "citation": {
+      "scope": "Metadata entry; underlying sources retain their own authorship and citations.",
+      "title": "Periodic Taylor–Green vortex: velocity, decay and divergence",
+      "url": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#NMA-C-000169"
+    },
+    "coverage": "Resource metadata for case taylor-green. Original Japanese/English records and scientific evidence scope are retained.",
     "discoverability": {
       "authors": [
         {
@@ -457,13 +471,14 @@
         "updated_date": "2026-12-21"
       },
       "dataset_description": {
-        "dataset_summary": "Metadata record for case taylor-green. Original scientific scope and rights are retained.",
+        "dataset_summary": "Metadata record describing an atlas case resource. Use existing two-dimensional MAC projection, centered convection and explicit SSPRK2. Compare analytic decaying vortex on 16²/32²/64² grids and halve CFL on the finest grid. Unit density, [0,2*pi)², nu=0.1 and T=0.5. u0=sin(x)cos(y), v0=-cos(x)sin(y). CFL=0.2 uses the solver's combined advection/diffusion stability estimate; temporal sensitivity uses 0.1.",
         "keywords": [
           "case",
           "taylor-green",
           "周期Taylor–Green渦：速度・散逸・発散",
           "Periodic Taylor–Green vortex: velocity, decay and divergence",
-          "projection"
+          "projection",
+          "NMA-C-000169"
         ]
       },
       "dataset_publisher": {
@@ -493,12 +508,36 @@
         "state": "Published"
       }
     },
+    "encoding": "UTF-8",
+    "formats": [
+      "JSON",
+      "Markdown"
+    ],
+    "product_type": "Data",
+    "schema_fields": [
+      "xCard",
+      "id",
+      "name",
+      "description",
+      "science",
+      "keywords",
+      "developed_by",
+      "persistent_id",
+      "relationships",
+      "io_contract",
+      "extension",
+      "atlas"
+    ],
     "supports_accessibility": "Yes",
     "supports_ai_usability": "No",
     "supports_discoverability": "Yes",
     "supports_governed_use": "No",
     "supports_interoperability": "No",
-    "supports_reusability": "No"
+    "supports_reusability": "No",
+    "use_governance": {
+      "policy_url": "https://hrkoyama.github.io/rights/",
+      "scope": "Consult original per-resource terms before reuse. No blanket permission for AI training or third-party redistribution is inferred."
+    }
   },
   "id": "NMA-C-000169",
   "io_contract": {
@@ -520,11 +559,21 @@
     "taylor-green",
     "周期Taylor–Green渦：速度・散逸・発散",
     "Periodic Taylor–Green vortex: velocity, decay and divergence",
-    "projection"
+    "projection",
+    "NMA-C-000169"
   ],
   "last_updated": "2026-12-21",
+  "license": {
+    "name": "Per-resource terms; no blanket license asserted",
+    "spdx_id": "NOASSERTION",
+    "url": "https://hrkoyama.github.io/rights/"
+  },
   "name": "Periodic Taylor–Green vortex: velocity, decay and divergence",
   "persistent_id": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#NMA-C-000169",
+  "provider": {
+    "organization": "NaN — Numerical Methods Atlas",
+    "url": "https://hrkoyama.github.io/numerical-methods-atlas/"
+  },
   "relationships": [
     {
       "target": "NMA-P-000159",
@@ -557,7 +606,7 @@
 
 # Periodic Taylor–Green vortex: velocity, decay and divergence
 
-Metadata record describing an atlas case resource. Use existing two-dimensional MAC projection, centered convection and explicit SSPRK2. Compare analytic decaying vortex on 16²/32²/64² grids and halve CFL on the finest grid.
+Metadata record describing an atlas case resource. Use existing two-dimensional MAC projection, centered convection and explicit SSPRK2. Compare analytic decaying vortex on 16²/32²/64² grids and halve CFL on the finest grid. Unit density, [0,2*pi)², nu=0.1 and T=0.5. u0=sin(x)cos(y), v0=-cos(x)sin(y). CFL=0.2 uses the solver's combined advection/diffusion stability estimate; temporal sensitivity uses 0.1.
 
 ## Identity and scope
 

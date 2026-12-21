@@ -2,9 +2,14 @@
 {
   "atlas": {
     "description": {
-      "en": "Compare distributions,fluctuations and correlations as well as mean temperature on the same two-mode systems.",
+      "en": "Metadata record describing an atlas case resource. Compare distributions,fluctuations and correlations as well as mean temperature on the same two-mode systems. These additional validation supplements are managed separately from the common 22-example registry. Receipts cover independent ZIP extraction, tests and every fixed input within each group. Changes of settings, methods or step sizes do not add independent physical problems. Fix unit masses,kBT1,frequencies1/1.7 and quartic0/.2. Compare NH1,NHC3,Berendsen and fixed-speed baths at two couplings/two steps with256canonical and128heated replicas.",
       "ja": "同じ2モード系で、温度平均に加えて分布・揺らぎ・相関を比べます。"
     },
+    "discovery_description_sources": [
+      "/atlas/name",
+      "/atlas/records/0/scope",
+      "/atlas/records/0/assumptions"
+    ],
     "identity": {
       "current_revision": "00",
       "id": "NMA-C-000033",
@@ -98,6 +103,10 @@
     "name": {
       "en": "NH,chains,weak coupling and fixed-speed contrasts",
       "ja": "NH・chain・弱結合・速度固定の比較"
+    },
+    "original_metadata_description": {
+      "en": "Compare distributions,fluctuations and correlations as well as mean temperature on the same two-mode systems.",
+      "ja": "同じ2モード系で、温度平均に加えて分布・揺らぎ・相関を比べます。"
     },
     "records": [
       {
@@ -18621,7 +18630,7 @@
     },
     "verification_scope": "Metadata conversion only. Saved results are inherited evidence; no new scientific execution or full-text review."
   },
-  "description": "Metadata record describing an atlas case resource. Compare distributions,fluctuations and correlations as well as mean temperature on the same two-mode systems.",
+  "description": "Metadata record describing an atlas case resource. Compare distributions,fluctuations and correlations as well as mean temperature on the same two-mode systems. These additional validation supplements are managed separately from the common 22-example registry. Receipts cover independent ZIP extraction, tests and every fixed input within each group. Changes of settings, methods or step sizes do not add independent physical problems. Fix unit masses,kBT1,frequencies1/1.7 and quartic0/.2. Compare NH1,NHC3,Berendsen and fixed-speed baths at two couplings/two steps with256canonical and128heated replicas.",
   "developed_by": [
     "Hiroshi Koyama (NaN metadata)"
   ],
@@ -18634,6 +18643,12 @@
         "access_level": "Open"
       }
     },
+    "citation": {
+      "scope": "Metadata entry; underlying sources retain their own authorship and citations.",
+      "title": "NH,chains,weak coupling and fixed-speed contrasts",
+      "url": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#NMA-C-000033"
+    },
+    "coverage": "Resource metadata for case deterministic-thermostat-contrasts. Original Japanese/English records and scientific evidence scope are retained.",
     "discoverability": {
       "authors": [
         {
@@ -18696,7 +18711,7 @@
         "updated_date": "2026-12-21"
       },
       "dataset_description": {
-        "dataset_summary": "Metadata record for case deterministic-thermostat-contrasts. Original scientific scope and rights are retained.",
+        "dataset_summary": "Metadata record describing an atlas case resource. Compare distributions,fluctuations and correlations as well as mean temperature on the same two-mode systems. These additional validation supplements are managed separately from the common 22-example registry. Receipts cover independent ZIP extraction, tests and every fixed input within each group. Changes of settings, methods or step sizes do not add independent physical problems. Fix unit masses,kBT1,frequencies1/1.7 and quartic0/.2. Compare NH1,NHC3,Berendsen and fixed-speed baths at two couplings/two steps with256canonical and128heated replicas.",
         "keywords": [
           "case",
           "deterministic-thermostat-contrasts",
@@ -18705,7 +18720,8 @@
           "nose-hoover",
           "nose-hoover-chains",
           "berendsen-thermostat",
-          "velocity-rescaling"
+          "velocity-rescaling",
+          "NMA-C-000033"
         ]
       },
       "dataset_publisher": {
@@ -18735,12 +18751,36 @@
         "state": "Published"
       }
     },
+    "encoding": "UTF-8",
+    "formats": [
+      "JSON",
+      "Markdown"
+    ],
+    "product_type": "Data",
+    "schema_fields": [
+      "xCard",
+      "id",
+      "name",
+      "description",
+      "science",
+      "keywords",
+      "developed_by",
+      "persistent_id",
+      "relationships",
+      "io_contract",
+      "extension",
+      "atlas"
+    ],
     "supports_accessibility": "Yes",
     "supports_ai_usability": "No",
     "supports_discoverability": "Yes",
     "supports_governed_use": "No",
     "supports_interoperability": "No",
-    "supports_reusability": "No"
+    "supports_reusability": "No",
+    "use_governance": {
+      "policy_url": "https://hrkoyama.github.io/rights/",
+      "scope": "Consult original per-resource terms before reuse. No blanket permission for AI training or third-party redistribution is inferred."
+    }
   },
   "id": "NMA-C-000033",
   "io_contract": {
@@ -18765,11 +18805,21 @@
     "nose-hoover",
     "nose-hoover-chains",
     "berendsen-thermostat",
-    "velocity-rescaling"
+    "velocity-rescaling",
+    "NMA-C-000033"
   ],
   "last_updated": "2026-12-21",
+  "license": {
+    "name": "Per-resource terms; no blanket license asserted",
+    "spdx_id": "NOASSERTION",
+    "url": "https://hrkoyama.github.io/rights/"
+  },
   "name": "NH,chains,weak coupling and fixed-speed contrasts",
   "persistent_id": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#NMA-C-000033",
+  "provider": {
+    "organization": "NaN — Numerical Methods Atlas",
+    "url": "https://hrkoyama.github.io/numerical-methods-atlas/"
+  },
   "relationships": [
     {
       "target": "NMA-P-000163",
@@ -18817,7 +18867,7 @@
 
 # NH,chains,weak coupling and fixed-speed contrasts
 
-Metadata record describing an atlas case resource. Compare distributions,fluctuations and correlations as well as mean temperature on the same two-mode systems.
+Metadata record describing an atlas case resource. Compare distributions,fluctuations and correlations as well as mean temperature on the same two-mode systems. These additional validation supplements are managed separately from the common 22-example registry. Receipts cover independent ZIP extraction, tests and every fixed input within each group. Changes of settings, methods or step sizes do not add independent physical problems. Fix unit masses,kBT1,frequencies1/1.7 and quartic0/.2. Compare NH1,NHC3,Berendsen and fixed-speed baths at two couplings/two steps with256canonical and128heated replicas.
 
 ## Identity and scope
 

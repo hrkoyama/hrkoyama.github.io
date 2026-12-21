@@ -2,8 +2,14 @@
 {
   "atlas": {
     "description": {
-      "en": "Source-preserving metadata for release-group forward-step. See the original record for evidence and limitations."
+      "en": "NaN metadata entry for the release group \"Mach-3 forward-facing step: lightweight 2D verification\". Evolve uniform Mach-3 flow with gamma=1.4 to T=4 in [0,3]×[0,1] excluding the step x≥.6,y<.2. Piecewise-constant HLL plus Heun on 60×20,120×40 and240×80 grids compares actual boundary-flux budgets including the step faces, admissibility and shock structure. No corner entropy or enthalpy correction is applied. Published edition: 2026-11-23. Fixed case identifiers: forward-step-m3."
     },
+    "discovery_description_sources": [
+      "/atlas/name",
+      "/atlas/records/0/intro",
+      "/atlas/records/0/edition",
+      "/atlas/records/0/case_ids"
+    ],
     "legacy_id": "forward-step",
     "metadata_author_scope": "Authors/contact describe the atlas metadata, not authorship of third-party publications or software.",
     "missing_metadata": [
@@ -18,6 +24,9 @@
     "name": {
       "en": "Mach-3 forward-facing step: lightweight 2D verification",
       "ja": "Mach 3前向きステップ：軽量な2次元検証"
+    },
+    "original_metadata_description": {
+      "en": "Source-preserving metadata for release-group forward-step. See the original record for evidence and limitations."
     },
     "records": [
       {
@@ -60,7 +69,7 @@
     "urls": {},
     "verification_scope": "Metadata conversion only. Saved results are inherited evidence; no new scientific execution or full-text review."
   },
-  "description": "Metadata record describing an atlas release-group resource. Source-preserving metadata for release-group forward-step. See the original record for evidence and limitations.",
+  "description": "NaN metadata entry for the release group \"Mach-3 forward-facing step: lightweight 2D verification\". Evolve uniform Mach-3 flow with gamma=1.4 to T=4 in [0,3]×[0,1] excluding the step x≥.6,y<.2. Piecewise-constant HLL plus Heun on 60×20,120×40 and240×80 grids compares actual boundary-flux budgets including the step faces, admissibility and shock structure. No corner entropy or enthalpy correction is applied. Published edition: 2026-11-23. Fixed case identifiers: forward-step-m3.",
   "developed_by": [
     "Hiroshi Koyama (NaN metadata)"
   ],
@@ -73,6 +82,12 @@
         "access_level": "Open"
       }
     },
+    "citation": {
+      "scope": "Metadata entry; underlying sources retain their own authorship and citations.",
+      "title": "Mach-3 forward-facing step: lightweight 2D verification",
+      "url": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#nma-release-group-forward-step"
+    },
+    "coverage": "Resource metadata for release-group forward-step. Original Japanese/English records and scientific evidence scope are retained.",
     "discoverability": {
       "authors": [
         {
@@ -135,12 +150,13 @@
         "updated_date": "2026-12-21"
       },
       "dataset_description": {
-        "dataset_summary": "Metadata record for release-group forward-step. Original scientific scope and rights are retained.",
+        "dataset_summary": "NaN metadata entry for the release group \"Mach-3 forward-facing step: lightweight 2D verification\". Evolve uniform Mach-3 flow with gamma=1.4 to T=4 in [0,3]×[0,1] excluding the step x≥.6,y<.2. Piecewise-constant HLL plus Heun on 60×20,120×40 and240×80 grids compares actual boundary-flux budgets including the step faces, admissibility and shock structure. No corner entropy or enthalpy correction is applied. Published edition: 2026-11-23. Fixed case identifiers: forward-step-m3.",
         "keywords": [
           "release-group",
           "forward-step",
           "Mach 3前向きステップ：軽量な2次元検証",
-          "Mach-3 forward-facing step: lightweight 2D verification"
+          "Mach-3 forward-facing step: lightweight 2D verification",
+          "nma-release-group-forward-step"
         ]
       },
       "dataset_publisher": {
@@ -170,12 +186,36 @@
         "state": "Published"
       }
     },
+    "encoding": "UTF-8",
+    "formats": [
+      "JSON",
+      "Markdown"
+    ],
+    "product_type": "Data",
+    "schema_fields": [
+      "xCard",
+      "id",
+      "name",
+      "description",
+      "science",
+      "keywords",
+      "developed_by",
+      "persistent_id",
+      "relationships",
+      "io_contract",
+      "extension",
+      "atlas"
+    ],
     "supports_accessibility": "Yes",
     "supports_ai_usability": "No",
     "supports_discoverability": "Yes",
     "supports_governed_use": "No",
     "supports_interoperability": "No",
-    "supports_reusability": "No"
+    "supports_reusability": "No",
+    "use_governance": {
+      "policy_url": "https://hrkoyama.github.io/rights/",
+      "scope": "Consult original per-resource terms before reuse. No blanket permission for AI training or third-party redistribution is inferred."
+    }
   },
   "id": "nma-release-group-forward-step",
   "io_contract": {
@@ -196,11 +236,21 @@
     "release-group",
     "forward-step",
     "Mach 3前向きステップ：軽量な2次元検証",
-    "Mach-3 forward-facing step: lightweight 2D verification"
+    "Mach-3 forward-facing step: lightweight 2D verification",
+    "nma-release-group-forward-step"
   ],
   "last_updated": "2026-12-21",
+  "license": {
+    "name": "Per-resource terms; no blanket license asserted",
+    "spdx_id": "NOASSERTION",
+    "url": "https://hrkoyama.github.io/rights/"
+  },
   "name": "Mach-3 forward-facing step: lightweight 2D verification",
   "persistent_id": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#nma-release-group-forward-step",
+  "provider": {
+    "organization": "NaN — Numerical Methods Atlas",
+    "url": "https://hrkoyama.github.io/numerical-methods-atlas/"
+  },
   "relationships": [],
   "science": [
     "applied-mathematics",
@@ -217,7 +267,7 @@
 
 # Mach-3 forward-facing step: lightweight 2D verification
 
-Metadata record describing an atlas release-group resource. Source-preserving metadata for release-group forward-step. See the original record for evidence and limitations.
+NaN metadata entry for the release group "Mach-3 forward-facing step: lightweight 2D verification". Evolve uniform Mach-3 flow with gamma=1.4 to T=4 in [0,3]×[0,1] excluding the step x≥.6,y<.2. Piecewise-constant HLL plus Heun on 60×20,120×40 and240×80 grids compares actual boundary-flux budgets including the step faces, admissibility and shock structure. No corner entropy or enthalpy correction is applied. Published edition: 2026-11-23. Fixed case identifiers: forward-step-m3.
 
 ## Identity and scope
 

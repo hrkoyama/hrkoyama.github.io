@@ -2,8 +2,14 @@
 {
   "atlas": {
     "description": {
-      "en": "Source-preserving metadata for chapter approximation-quadrature-steps. See the original record for evidence and limitations."
+      "en": "NaN metadata entry for the chapter \"Interpolation, quadrature and transforms: construct coefficients and weights\". Linked methods: Spline interpolation; Gaussian and adaptive quadrature; Chebyshev approximation; Wavelets; Gauss–Kronrod G7/K15; Tanh–sinh double-exponential quadrature; Smolyak sparse-grid quadrature; PCHIP monotone cubic Hermite interpolation. Linked code: Natural and clamped splines versus PCHIP; Spline interpolation — code and checks; Gauss–Legendre and adaptive quadrature: exactness, error estimates and budgets; Quadrature: narrow peaks, cancellation, endpoints and estimator blind spots; QUADPACK dispatch and finite Simpson companions; G7/K15 and finite-interval tanh-sinh; Tensor and Smolyak controls in two to four dimensions; Gaussian and adaptive quadrature — code and checks; Runge interpolation: nodes, representation and rounding; Chebyshev approximation — code and checks; Haar multiresolution: boundaries, shifts and thresholds; Wavelets — code and checks; Gauss–Kronrod G7/K15 — code and checks; Tanh–sinh double-exponential quadrature — code and checks; Smolyak sparse-grid quadrature — code and checks; PCHIP monotone cubic Hermite interpolation — code and checks. Scope of linked resources: Compare C2 continuity and shape preservation on three fixed data sets: a monotone plateau, a cubic and a straight line."
     },
+    "discovery_description_sources": [
+      "/atlas/name",
+      "/atlas/records/0/resource_navigation/groups/methods",
+      "/atlas/records/0/resource_navigation/groups/code",
+      "/atlas/records/0/resource_navigation/groups/code"
+    ],
     "legacy_id": "approximation-quadrature-steps",
     "metadata_author_scope": "Authors/contact describe the atlas metadata, not authorship of third-party publications or software.",
     "missing_metadata": [
@@ -18,6 +24,9 @@
     "name": {
       "en": "Interpolation, quadrature and transforms: construct coefficients and weights",
       "ja": "補間・求積・変換：係数と重みを作る式"
+    },
+    "original_metadata_description": {
+      "en": "Source-preserving metadata for chapter approximation-quadrature-steps. See the original record for evidence and limitations."
     },
     "records": [
       {
@@ -526,7 +535,7 @@
     },
     "verification_scope": "Metadata conversion only. Saved results are inherited evidence; no new scientific execution or full-text review."
   },
-  "description": "Metadata record describing an atlas chapter resource. Source-preserving metadata for chapter approximation-quadrature-steps. See the original record for evidence and limitations.",
+  "description": "NaN metadata entry for the chapter \"Interpolation, quadrature and transforms: construct coefficients and weights\". Linked methods: Spline interpolation; Gaussian and adaptive quadrature; Chebyshev approximation; Wavelets; Gauss–Kronrod G7/K15; Tanh–sinh double-exponential quadrature; Smolyak sparse-grid quadrature; PCHIP monotone cubic Hermite interpolation. Linked code: Natural and clamped splines versus PCHIP; Spline interpolation — code and checks; Gauss–Legendre and adaptive quadrature: exactness, error estimates and budgets; Quadrature: narrow peaks, cancellation, endpoints and estimator blind spots; QUADPACK dispatch and finite Simpson companions; G7/K15 and finite-interval tanh-sinh; Tensor and Smolyak controls in two to four dimensions; Gaussian and adaptive quadrature — code and checks; Runge interpolation: nodes, representation and rounding; Chebyshev approximation — code and checks; Haar multiresolution: boundaries, shifts and thresholds; Wavelets — code and checks; Gauss–Kronrod G7/K15 — code and checks; Tanh–sinh double-exponential quadrature — code and checks; Smolyak sparse-grid quadrature — code and checks; PCHIP monotone cubic Hermite interpolation — code and checks. Scope of linked resources: Compare C2 continuity and shape preservation on three fixed data sets: a monotone plateau, a cubic and a straight line.",
   "developed_by": [
     "Hiroshi Koyama (NaN metadata)"
   ],
@@ -539,6 +548,12 @@
         "access_level": "Open"
       }
     },
+    "citation": {
+      "scope": "Metadata entry; underlying sources retain their own authorship and citations.",
+      "title": "Interpolation, quadrature and transforms: construct coefficients and weights",
+      "url": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#nma-chapter-approximation-quadrature-steps"
+    },
+    "coverage": "Resource metadata for chapter approximation-quadrature-steps. Original Japanese/English records and scientific evidence scope are retained.",
     "discoverability": {
       "authors": [
         {
@@ -601,12 +616,13 @@
         "updated_date": "2026-12-21"
       },
       "dataset_description": {
-        "dataset_summary": "Metadata record for chapter approximation-quadrature-steps. Original scientific scope and rights are retained.",
+        "dataset_summary": "NaN metadata entry for the chapter \"Interpolation, quadrature and transforms: construct coefficients and weights\". Linked methods: Spline interpolation; Gaussian and adaptive quadrature; Chebyshev approximation; Wavelets; Gauss–Kronrod G7/K15; Tanh–sinh double-exponential quadrature; Smolyak sparse-grid quadrature; PCHIP monotone cubic Hermite interpolation. Linked code: Natural and clamped splines versus PCHIP; Spline interpolation — code and checks; Gauss–Legendre and adaptive quadrature: exactness, error estimates and budgets; Quadrature: narrow peaks, cancellation, endpoints and estimator blind spots; QUADPACK dispatch and finite Simpson companions; G7/K15 and finite-interval tanh-sinh; Tensor and Smolyak controls in two to four dimensions; Gaussian and adaptive quadrature — code and checks; Runge interpolation: nodes, representation and rounding; Chebyshev approximation — code and checks; Haar multiresolution: boundaries, shifts and thresholds; Wavelets — code and checks; Gauss–Kronrod G7/K15 — code and checks; Tanh–sinh double-exponential quadrature — code and checks; Smolyak sparse-grid quadrature — code and checks; PCHIP monotone cubic Hermite interpolation — code and checks. Scope of linked resources: Compare C2 continuity and shape preservation on three fixed data sets: a monotone plateau, a cubic and a straight line.",
         "keywords": [
           "chapter",
           "approximation-quadrature-steps",
           "補間・求積・変換：係数と重みを作る式",
-          "Interpolation, quadrature and transforms: construct coefficients and weights"
+          "Interpolation, quadrature and transforms: construct coefficients and weights",
+          "nma-chapter-approximation-quadrature-steps"
         ]
       },
       "dataset_publisher": {
@@ -636,12 +652,36 @@
         "state": "Published"
       }
     },
+    "encoding": "UTF-8",
+    "formats": [
+      "JSON",
+      "Markdown"
+    ],
+    "product_type": "Data",
+    "schema_fields": [
+      "xCard",
+      "id",
+      "name",
+      "description",
+      "science",
+      "keywords",
+      "developed_by",
+      "persistent_id",
+      "relationships",
+      "io_contract",
+      "extension",
+      "atlas"
+    ],
     "supports_accessibility": "Yes",
     "supports_ai_usability": "No",
     "supports_discoverability": "Yes",
     "supports_governed_use": "No",
     "supports_interoperability": "No",
-    "supports_reusability": "No"
+    "supports_reusability": "No",
+    "use_governance": {
+      "policy_url": "https://hrkoyama.github.io/rights/",
+      "scope": "Consult original per-resource terms before reuse. No blanket permission for AI training or third-party redistribution is inferred."
+    }
   },
   "id": "nma-chapter-approximation-quadrature-steps",
   "io_contract": {
@@ -662,11 +702,21 @@
     "chapter",
     "approximation-quadrature-steps",
     "補間・求積・変換：係数と重みを作る式",
-    "Interpolation, quadrature and transforms: construct coefficients and weights"
+    "Interpolation, quadrature and transforms: construct coefficients and weights",
+    "nma-chapter-approximation-quadrature-steps"
   ],
   "last_updated": "2026-12-21",
+  "license": {
+    "name": "Per-resource terms; no blanket license asserted",
+    "spdx_id": "NOASSERTION",
+    "url": "https://hrkoyama.github.io/rights/"
+  },
   "name": "Interpolation, quadrature and transforms: construct coefficients and weights",
   "persistent_id": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#nma-chapter-approximation-quadrature-steps",
+  "provider": {
+    "organization": "NaN — Numerical Methods Atlas",
+    "url": "https://hrkoyama.github.io/numerical-methods-atlas/"
+  },
   "relationships": [],
   "science": [
     "applied-mathematics",
@@ -683,7 +733,7 @@
 
 # Interpolation, quadrature and transforms: construct coefficients and weights
 
-Metadata record describing an atlas chapter resource. Source-preserving metadata for chapter approximation-quadrature-steps. See the original record for evidence and limitations.
+NaN metadata entry for the chapter "Interpolation, quadrature and transforms: construct coefficients and weights". Linked methods: Spline interpolation; Gaussian and adaptive quadrature; Chebyshev approximation; Wavelets; Gauss–Kronrod G7/K15; Tanh–sinh double-exponential quadrature; Smolyak sparse-grid quadrature; PCHIP monotone cubic Hermite interpolation. Linked code: Natural and clamped splines versus PCHIP; Spline interpolation — code and checks; Gauss–Legendre and adaptive quadrature: exactness, error estimates and budgets; Quadrature: narrow peaks, cancellation, endpoints and estimator blind spots; QUADPACK dispatch and finite Simpson companions; G7/K15 and finite-interval tanh-sinh; Tensor and Smolyak controls in two to four dimensions; Gaussian and adaptive quadrature — code and checks; Runge interpolation: nodes, representation and rounding; Chebyshev approximation — code and checks; Haar multiresolution: boundaries, shifts and thresholds; Wavelets — code and checks; Gauss–Kronrod G7/K15 — code and checks; Tanh–sinh double-exponential quadrature — code and checks; Smolyak sparse-grid quadrature — code and checks; PCHIP monotone cubic Hermite interpolation — code and checks. Scope of linked resources: Compare C2 continuity and shape preservation on three fixed data sets: a monotone plateau, a cubic and a straight line.
 
 ## Identity and scope
 

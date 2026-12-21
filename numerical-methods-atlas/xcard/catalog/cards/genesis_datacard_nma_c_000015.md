@@ -2,9 +2,14 @@
 {
   "atlas": {
     "description": {
-      "en": "Seventeen fixed fits separate parameter scaling, weights, bounds and physical-coordinate stopping conditions.",
+      "en": "Metadata record describing an atlas case resource. Seventeen fixed fits separate parameter scaling, weights, bounds and physical-coordinate stopping conditions. These additional validation supplements are managed separately from the common 22-example registry. Receipts cover independent ZIP extraction, tests and every fixed input within each group. Changes of settings, methods or step sizes do not add independent physical problems. A dimensionless one-dimensional Bratu problem with 31 interior nodes and zero Dirichlet data. The existing two-coefficient extension and saved observations are reused; objective regularization gamma and LM damping mu are distinct.",
       "ja": "同じ観測からの17固定fitで、変数尺度・重み・境界と物理座標の停止条件を分けます。"
     },
+    "discovery_description_sources": [
+      "/atlas/name",
+      "/atlas/records/0/scope",
+      "/atlas/records/0/assumptions"
+    ],
     "identity": {
       "current_revision": "00",
       "id": "NMA-C-000015",
@@ -83,6 +88,10 @@
     "name": {
       "en": "Bratu comparisons of GN, LM and bounded least squares",
       "ja": "GN・LMと有界最小二乗のBratu比較"
+    },
+    "original_metadata_description": {
+      "en": "Seventeen fixed fits separate parameter scaling, weights, bounds and physical-coordinate stopping conditions.",
+      "ja": "同じ観測からの17固定fitで、変数尺度・重み・境界と物理座標の停止条件を分けます。"
     },
     "records": [
       {
@@ -2499,7 +2508,7 @@
     },
     "verification_scope": "Metadata conversion only. Saved results are inherited evidence; no new scientific execution or full-text review."
   },
-  "description": "Metadata record describing an atlas case resource. Seventeen fixed fits separate parameter scaling, weights, bounds and physical-coordinate stopping conditions.",
+  "description": "Metadata record describing an atlas case resource. Seventeen fixed fits separate parameter scaling, weights, bounds and physical-coordinate stopping conditions. These additional validation supplements are managed separately from the common 22-example registry. Receipts cover independent ZIP extraction, tests and every fixed input within each group. Changes of settings, methods or step sizes do not add independent physical problems. A dimensionless one-dimensional Bratu problem with 31 interior nodes and zero Dirichlet data. The existing two-coefficient extension and saved observations are reused; objective regularization gamma and LM damping mu are distinct.",
   "developed_by": [
     "Hiroshi Koyama (NaN metadata)"
   ],
@@ -2512,6 +2521,12 @@
         "access_level": "Open"
       }
     },
+    "citation": {
+      "scope": "Metadata entry; underlying sources retain their own authorship and citations.",
+      "title": "Bratu comparisons of GN, LM and bounded least squares",
+      "url": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#NMA-C-000015"
+    },
+    "coverage": "Resource metadata for case bratu-gn-lm-bounds. Original Japanese/English records and scientific evidence scope are retained.",
     "discoverability": {
       "authors": [
         {
@@ -2574,13 +2589,14 @@
         "updated_date": "2026-12-21"
       },
       "dataset_description": {
-        "dataset_summary": "Metadata record for case bratu-gn-lm-bounds. Original scientific scope and rights are retained.",
+        "dataset_summary": "Metadata record describing an atlas case resource. Seventeen fixed fits separate parameter scaling, weights, bounds and physical-coordinate stopping conditions. These additional validation supplements are managed separately from the common 22-example registry. Receipts cover independent ZIP extraction, tests and every fixed input within each group. Changes of settings, methods or step sizes do not add independent physical problems. A dimensionless one-dimensional Bratu problem with 31 interior nodes and zero Dirichlet data. The existing two-coefficient extension and saved observations are reused; objective regularization gamma and LM damping mu are distinct.",
         "keywords": [
           "case",
           "bratu-gn-lm-bounds",
           "GN・LMと有界最小二乗のBratu比較",
           "Bratu comparisons of GN, LM and bounded least squares",
-          "optimization"
+          "optimization",
+          "NMA-C-000015"
         ]
       },
       "dataset_publisher": {
@@ -2610,12 +2626,36 @@
         "state": "Published"
       }
     },
+    "encoding": "UTF-8",
+    "formats": [
+      "JSON",
+      "Markdown"
+    ],
+    "product_type": "Data",
+    "schema_fields": [
+      "xCard",
+      "id",
+      "name",
+      "description",
+      "science",
+      "keywords",
+      "developed_by",
+      "persistent_id",
+      "relationships",
+      "io_contract",
+      "extension",
+      "atlas"
+    ],
     "supports_accessibility": "Yes",
     "supports_ai_usability": "No",
     "supports_discoverability": "Yes",
     "supports_governed_use": "No",
     "supports_interoperability": "No",
-    "supports_reusability": "No"
+    "supports_reusability": "No",
+    "use_governance": {
+      "policy_url": "https://hrkoyama.github.io/rights/",
+      "scope": "Consult original per-resource terms before reuse. No blanket permission for AI training or third-party redistribution is inferred."
+    }
   },
   "id": "NMA-C-000015",
   "io_contract": {
@@ -2637,11 +2677,21 @@
     "bratu-gn-lm-bounds",
     "GN・LMと有界最小二乗のBratu比較",
     "Bratu comparisons of GN, LM and bounded least squares",
-    "optimization"
+    "optimization",
+    "NMA-C-000015"
   ],
   "last_updated": "2026-12-21",
+  "license": {
+    "name": "Per-resource terms; no blanket license asserted",
+    "spdx_id": "NOASSERTION",
+    "url": "https://hrkoyama.github.io/rights/"
+  },
   "name": "Bratu comparisons of GN, LM and bounded least squares",
   "persistent_id": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#NMA-C-000015",
+  "provider": {
+    "organization": "NaN — Numerical Methods Atlas",
+    "url": "https://hrkoyama.github.io/numerical-methods-atlas/"
+  },
   "relationships": [
     {
       "target": "NMA-P-000014",
@@ -2674,7 +2724,7 @@
 
 # Bratu comparisons of GN, LM and bounded least squares
 
-Metadata record describing an atlas case resource. Seventeen fixed fits separate parameter scaling, weights, bounds and physical-coordinate stopping conditions.
+Metadata record describing an atlas case resource. Seventeen fixed fits separate parameter scaling, weights, bounds and physical-coordinate stopping conditions. These additional validation supplements are managed separately from the common 22-example registry. Receipts cover independent ZIP extraction, tests and every fixed input within each group. Changes of settings, methods or step sizes do not add independent physical problems. A dimensionless one-dimensional Bratu problem with 31 interior nodes and zero Dirichlet data. The existing two-coefficient extension and saved observations are reused; objective regularization gamma and LM damping mu are distinct.
 
 ## Identity and scope
 

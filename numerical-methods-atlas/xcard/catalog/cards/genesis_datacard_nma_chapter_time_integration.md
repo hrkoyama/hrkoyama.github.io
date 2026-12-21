@@ -2,8 +2,20 @@
 {
   "atlas": {
     "description": {
-      "en": "Source-preserving metadata for chapter time-integration. See the original record for evidence and limitations."
+      "en": "NaN metadata entry for the chapter \"Time integration and leapfrog\". Linked methods: Two-step leapfrog; Velocity Verlet / particle leapfrog. Scope of linked resources: Methods explicitly bound to this problem by the common fixed-input execution example. Inspect its input for differences from the figure’s conditions. Linked equations: Hamiltonian systems and oscillators; Finite-dimensional linear evolution systems. Scope of linked resources: Canonical equations and a representative separable Hamiltonian. Harmonic and quartic oscillators distinguish energy error from symplecticity. Representative equations related to this problem. See the image/problem conditions and each execution example for initial conditions, boundary conditions and parameters. Linked references: Harmonic oscillator, including complex-ODE form — references and comparison conditions; Harmonic oscillator: Verlet phase error and energy. Scope of linked resources: Compare with analytic sine/cosine trajectories, including complex-ODE form, and distinguish phase, energy and geometric map properties. An analytic reference card now links the existing fixed inputs and saved results: formula, point/time/radial sampling, edition SHA and executable code. This metadata registration is not a new execution. The existing gallery shows t≤10; the common fixed input ends at20. Linked code: Mie scattering width of a two-dimensional dielectric cylinder; Oblique s/p incidence on a Lorentz-dispersive slab; Long-time grazing PML in a dispersive medium; Two-step leapfrog — code and checks; Harmonic oscillator: Verlet phase error and energy. Scope of linked resources: Evolve the actual two-dimensional scattered fields and compare closed-contour Poynting power with an independent cylindrical series. Scope of linked resources: Representative test-problem figure; the problem page records conditions and provenance."
     },
+    "discovery_description_sources": [
+      "/atlas/name",
+      "/atlas/records/0/resource_navigation/groups/methods",
+      "/atlas/records/0/resource_navigation/groups/methods",
+      "/atlas/records/0/resource_navigation/groups/equations",
+      "/atlas/records/0/resource_navigation/groups/equations",
+      "/atlas/records/0/resource_navigation/groups/references",
+      "/atlas/records/0/resource_navigation/groups/references",
+      "/atlas/records/0/resource_navigation/groups/code",
+      "/atlas/records/0/resource_navigation/groups/code",
+      "/atlas/records/0/resource_navigation/groups/figures"
+    ],
     "legacy_id": "time-integration",
     "metadata_author_scope": "Authors/contact describe the atlas metadata, not authorship of third-party publications or software.",
     "missing_metadata": [
@@ -18,6 +30,9 @@
     "name": {
       "en": "Time integration and leapfrog",
       "ja": "時間積分とleapfrog法"
+    },
+    "original_metadata_description": {
+      "en": "Source-preserving metadata for chapter time-integration. See the original record for evidence and limitations."
     },
     "records": [
       {
@@ -345,7 +360,7 @@
     },
     "verification_scope": "Metadata conversion only. Saved results are inherited evidence; no new scientific execution or full-text review."
   },
-  "description": "Metadata record describing an atlas chapter resource. Source-preserving metadata for chapter time-integration. See the original record for evidence and limitations.",
+  "description": "NaN metadata entry for the chapter \"Time integration and leapfrog\". Linked methods: Two-step leapfrog; Velocity Verlet / particle leapfrog. Scope of linked resources: Methods explicitly bound to this problem by the common fixed-input execution example. Inspect its input for differences from the figure’s conditions. Linked equations: Hamiltonian systems and oscillators; Finite-dimensional linear evolution systems. Scope of linked resources: Canonical equations and a representative separable Hamiltonian. Harmonic and quartic oscillators distinguish energy error from symplecticity. Representative equations related to this problem. See the image/problem conditions and each execution example for initial conditions, boundary conditions and parameters. Linked references: Harmonic oscillator, including complex-ODE form — references and comparison conditions; Harmonic oscillator: Verlet phase error and energy. Scope of linked resources: Compare with analytic sine/cosine trajectories, including complex-ODE form, and distinguish phase, energy and geometric map properties. An analytic reference card now links the existing fixed inputs and saved results: formula, point/time/radial sampling, edition SHA and executable code. This metadata registration is not a new execution. The existing gallery shows t≤10; the common fixed input ends at20. Linked code: Mie scattering width of a two-dimensional dielectric cylinder; Oblique s/p incidence on a Lorentz-dispersive slab; Long-time grazing PML in a dispersive medium; Two-step leapfrog — code and checks; Harmonic oscillator: Verlet phase error and energy. Scope of linked resources: Evolve the actual two-dimensional scattered fields and compare closed-contour Poynting power with an independent cylindrical series. Scope of linked resources: Representative test-problem figure; the problem page records conditions and provenance.",
   "developed_by": [
     "Hiroshi Koyama (NaN metadata)"
   ],
@@ -358,6 +373,12 @@
         "access_level": "Open"
       }
     },
+    "citation": {
+      "scope": "Metadata entry; underlying sources retain their own authorship and citations.",
+      "title": "Time integration and leapfrog",
+      "url": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#nma-chapter-time-integration"
+    },
+    "coverage": "Resource metadata for chapter time-integration. Original Japanese/English records and scientific evidence scope are retained.",
     "discoverability": {
       "authors": [
         {
@@ -420,12 +441,13 @@
         "updated_date": "2026-12-21"
       },
       "dataset_description": {
-        "dataset_summary": "Metadata record for chapter time-integration. Original scientific scope and rights are retained.",
+        "dataset_summary": "NaN metadata entry for the chapter \"Time integration and leapfrog\". Linked methods: Two-step leapfrog; Velocity Verlet / particle leapfrog. Scope of linked resources: Methods explicitly bound to this problem by the common fixed-input execution example. Inspect its input for differences from the figure’s conditions. Linked equations: Hamiltonian systems and oscillators; Finite-dimensional linear evolution systems. Scope of linked resources: Canonical equations and a representative separable Hamiltonian. Harmonic and quartic oscillators distinguish energy error from symplecticity. Representative equations related to this problem. See the image/problem conditions and each execution example for initial conditions, boundary conditions and parameters. Linked references: Harmonic oscillator, including complex-ODE form — references and comparison conditions; Harmonic oscillator: Verlet phase error and energy. Scope of linked resources: Compare with analytic sine/cosine trajectories, including complex-ODE form, and distinguish phase, energy and geometric map properties. An analytic reference card now links the existing fixed inputs and saved results: formula, point/time/radial sampling, edition SHA and executable code. This metadata registration is not a new execution. The existing gallery shows t≤10; the common fixed input ends at20. Linked code: Mie scattering width of a two-dimensional dielectric cylinder; Oblique s/p incidence on a Lorentz-dispersive slab; Long-time grazing PML in a dispersive medium; Two-step leapfrog — code and checks; Harmonic oscillator: Verlet phase error and energy. Scope of linked resources: Evolve the actual two-dimensional scattered fields and compare closed-contour Poynting power with an independent cylindrical series. Scope of linked resources: Representative test-problem figure; the problem page records conditions and provenance.",
         "keywords": [
           "chapter",
           "time-integration",
           "時間積分とleapfrog法",
-          "Time integration and leapfrog"
+          "Time integration and leapfrog",
+          "nma-chapter-time-integration"
         ]
       },
       "dataset_publisher": {
@@ -455,12 +477,36 @@
         "state": "Published"
       }
     },
+    "encoding": "UTF-8",
+    "formats": [
+      "JSON",
+      "Markdown"
+    ],
+    "product_type": "Data",
+    "schema_fields": [
+      "xCard",
+      "id",
+      "name",
+      "description",
+      "science",
+      "keywords",
+      "developed_by",
+      "persistent_id",
+      "relationships",
+      "io_contract",
+      "extension",
+      "atlas"
+    ],
     "supports_accessibility": "Yes",
     "supports_ai_usability": "No",
     "supports_discoverability": "Yes",
     "supports_governed_use": "No",
     "supports_interoperability": "No",
-    "supports_reusability": "No"
+    "supports_reusability": "No",
+    "use_governance": {
+      "policy_url": "https://hrkoyama.github.io/rights/",
+      "scope": "Consult original per-resource terms before reuse. No blanket permission for AI training or third-party redistribution is inferred."
+    }
   },
   "id": "nma-chapter-time-integration",
   "io_contract": {
@@ -481,11 +527,21 @@
     "chapter",
     "time-integration",
     "時間積分とleapfrog法",
-    "Time integration and leapfrog"
+    "Time integration and leapfrog",
+    "nma-chapter-time-integration"
   ],
   "last_updated": "2026-12-21",
+  "license": {
+    "name": "Per-resource terms; no blanket license asserted",
+    "spdx_id": "NOASSERTION",
+    "url": "https://hrkoyama.github.io/rights/"
+  },
   "name": "Time integration and leapfrog",
   "persistent_id": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#nma-chapter-time-integration",
+  "provider": {
+    "organization": "NaN — Numerical Methods Atlas",
+    "url": "https://hrkoyama.github.io/numerical-methods-atlas/"
+  },
   "relationships": [],
   "science": [
     "applied-mathematics",
@@ -502,7 +558,7 @@
 
 # Time integration and leapfrog
 
-Metadata record describing an atlas chapter resource. Source-preserving metadata for chapter time-integration. See the original record for evidence and limitations.
+NaN metadata entry for the chapter "Time integration and leapfrog". Linked methods: Two-step leapfrog; Velocity Verlet / particle leapfrog. Scope of linked resources: Methods explicitly bound to this problem by the common fixed-input execution example. Inspect its input for differences from the figure’s conditions. Linked equations: Hamiltonian systems and oscillators; Finite-dimensional linear evolution systems. Scope of linked resources: Canonical equations and a representative separable Hamiltonian. Harmonic and quartic oscillators distinguish energy error from symplecticity. Representative equations related to this problem. See the image/problem conditions and each execution example for initial conditions, boundary conditions and parameters. Linked references: Harmonic oscillator, including complex-ODE form — references and comparison conditions; Harmonic oscillator: Verlet phase error and energy. Scope of linked resources: Compare with analytic sine/cosine trajectories, including complex-ODE form, and distinguish phase, energy and geometric map properties. An analytic reference card now links the existing fixed inputs and saved results: formula, point/time/radial sampling, edition SHA and executable code. This metadata registration is not a new execution. The existing gallery shows t≤10; the common fixed input ends at20. Linked code: Mie scattering width of a two-dimensional dielectric cylinder; Oblique s/p incidence on a Lorentz-dispersive slab; Long-time grazing PML in a dispersive medium; Two-step leapfrog — code and checks; Harmonic oscillator: Verlet phase error and energy. Scope of linked resources: Evolve the actual two-dimensional scattered fields and compare closed-contour Poynting power with an independent cylindrical series. Scope of linked resources: Representative test-problem figure; the problem page records conditions and provenance.
 
 ## Identity and scope
 

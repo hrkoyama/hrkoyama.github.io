@@ -2,8 +2,15 @@
 {
   "atlas": {
     "description": {
-      "en": "Source-preserving metadata for problem gravity-plummer-short. See the original record for evidence and limitations."
+      "en": "NaN metadata entry for the problem \"Short-time32body dynamics from a cold Plummer-density sample\". Problem family: gravity. Reading chapter: validation-gravity-dynamics. Published availability label: saved-output. Related execution scope (not a general validation claim): Short-time32body dynamics from a cold Plummer-density sample: Separate time and tree-force errors for the same softened finite-N ODE with independent DOP853/direct-force references and budgets."
     },
+    "discovery_description_sources": [
+      "/atlas/name",
+      "/atlas/records/0/group",
+      "/atlas/records/0/chapter",
+      "/atlas/records/0/availability",
+      "card:NMA-C-000064#/atlas/original_metadata_description/en"
+    ],
     "identity": {
       "current_revision": "00",
       "id": "NMA-P-000052",
@@ -45,6 +52,9 @@
     "name": {
       "en": "Short-time32body dynamics from a cold Plummer-density sample",
       "ja": "冷たいPlummer密度由来32粒子の短時間力学"
+    },
+    "original_metadata_description": {
+      "en": "Source-preserving metadata for problem gravity-plummer-short. See the original record for evidence and limitations."
     },
     "records": [
       {
@@ -111,7 +121,7 @@
     "urls": {},
     "verification_scope": "Metadata conversion only. Saved results are inherited evidence; no new scientific execution or full-text review."
   },
-  "description": "Metadata record describing an atlas problem resource. Source-preserving metadata for problem gravity-plummer-short. See the original record for evidence and limitations.",
+  "description": "NaN metadata entry for the problem \"Short-time32body dynamics from a cold Plummer-density sample\". Problem family: gravity. Reading chapter: validation-gravity-dynamics. Published availability label: saved-output. Related execution scope (not a general validation claim): Short-time32body dynamics from a cold Plummer-density sample: Separate time and tree-force errors for the same softened finite-N ODE with independent DOP853/direct-force references and budgets.",
   "developed_by": [
     "Hiroshi Koyama (NaN metadata)"
   ],
@@ -124,6 +134,12 @@
         "access_level": "Open"
       }
     },
+    "citation": {
+      "scope": "Metadata entry; underlying sources retain their own authorship and citations.",
+      "title": "Short-time32body dynamics from a cold Plummer-density sample",
+      "url": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#NMA-P-000052"
+    },
+    "coverage": "Resource metadata for problem gravity-plummer-short. Original Japanese/English records and scientific evidence scope are retained.",
     "discoverability": {
       "authors": [
         {
@@ -186,12 +202,13 @@
         "updated_date": "2026-12-21"
       },
       "dataset_description": {
-        "dataset_summary": "Metadata record for problem gravity-plummer-short. Original scientific scope and rights are retained.",
+        "dataset_summary": "NaN metadata entry for the problem \"Short-time32body dynamics from a cold Plummer-density sample\". Problem family: gravity. Reading chapter: validation-gravity-dynamics. Published availability label: saved-output. Related execution scope (not a general validation claim): Short-time32body dynamics from a cold Plummer-density sample: Separate time and tree-force errors for the same softened finite-N ODE with independent DOP853/direct-force references and budgets.",
         "keywords": [
           "problem",
           "gravity-plummer-short",
           "冷たいPlummer密度由来32粒子の短時間力学",
-          "Short-time32body dynamics from a cold Plummer-density sample"
+          "Short-time32body dynamics from a cold Plummer-density sample",
+          "NMA-P-000052"
         ]
       },
       "dataset_publisher": {
@@ -221,12 +238,36 @@
         "state": "Published"
       }
     },
+    "encoding": "UTF-8",
+    "formats": [
+      "JSON",
+      "Markdown"
+    ],
+    "product_type": "Data",
+    "schema_fields": [
+      "xCard",
+      "id",
+      "name",
+      "description",
+      "science",
+      "keywords",
+      "developed_by",
+      "persistent_id",
+      "relationships",
+      "io_contract",
+      "extension",
+      "atlas"
+    ],
     "supports_accessibility": "Yes",
     "supports_ai_usability": "No",
     "supports_discoverability": "Yes",
     "supports_governed_use": "No",
     "supports_interoperability": "No",
-    "supports_reusability": "No"
+    "supports_reusability": "No",
+    "use_governance": {
+      "policy_url": "https://hrkoyama.github.io/rights/",
+      "scope": "Consult original per-resource terms before reuse. No blanket permission for AI training or third-party redistribution is inferred."
+    }
   },
   "id": "NMA-P-000052",
   "io_contract": {
@@ -247,11 +288,21 @@
     "problem",
     "gravity-plummer-short",
     "冷たいPlummer密度由来32粒子の短時間力学",
-    "Short-time32body dynamics from a cold Plummer-density sample"
+    "Short-time32body dynamics from a cold Plummer-density sample",
+    "NMA-P-000052"
   ],
   "last_updated": "2026-12-21",
+  "license": {
+    "name": "Per-resource terms; no blanket license asserted",
+    "spdx_id": "NOASSERTION",
+    "url": "https://hrkoyama.github.io/rights/"
+  },
   "name": "Short-time32body dynamics from a cold Plummer-density sample",
   "persistent_id": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#NMA-P-000052",
+  "provider": {
+    "organization": "NaN — Numerical Methods Atlas",
+    "url": "https://hrkoyama.github.io/numerical-methods-atlas/"
+  },
   "relationships": [
     {
       "target": "NMA-C-000064",
@@ -274,7 +325,7 @@
 
 # Short-time32body dynamics from a cold Plummer-density sample
 
-Metadata record describing an atlas problem resource. Source-preserving metadata for problem gravity-plummer-short. See the original record for evidence and limitations.
+NaN metadata entry for the problem "Short-time32body dynamics from a cold Plummer-density sample". Problem family: gravity. Reading chapter: validation-gravity-dynamics. Published availability label: saved-output. Related execution scope (not a general validation claim): Short-time32body dynamics from a cold Plummer-density sample: Separate time and tree-force errors for the same softened finite-N ODE with independent DOP853/direct-force references and budgets.
 
 ## Identity and scope
 

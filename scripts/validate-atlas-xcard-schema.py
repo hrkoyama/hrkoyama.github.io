@@ -8,7 +8,7 @@ from pathlib import Path
 import tarfile
 import jsonschema
 from referencing import Registry, Resource
-from atlas_xcard_contract import parse_document, MEDIA_TYPE
+from atlas_xcard_contract import parse_document, MEDIA_TYPE, genesis_projection
 
 
 def validate(root):
@@ -24,7 +24,7 @@ def validate(root):
     native=jsonschema.Draft202012Validator(spine,format_checker=jsonschema.FormatChecker())
     index=json.loads((folder/'catalog/index.json').read_bytes());ids={row['id']for row in index['cards']};edges=0
     for row in index['cards']:
-        card=json.loads((folder/'catalog'/row['url']).read_bytes());atlas.validate(card);extension.validate(card['extension']);native.validate(card)
+        card=json.loads((folder/'catalog'/row['url']).read_bytes());atlas.validate(card);extension.validate(genesis_projection(card['extension']));native.validate(card)
         md=(folder/'catalog'/row['markdown_url']).read_bytes();parsed,body=parse_document(md)
         assert parsed==card and hashlib.sha256(md).hexdigest()==row['markdown_sha256']and body.strip()
         assert row['media_type']==MEDIA_TYPE and row['registry_type']=='data_card'
@@ -33,7 +33,7 @@ def validate(root):
         assert len(card['keywords'])==len(set(card['keywords']))and not any(x.isdigit()for x in card['keywords'])
         edges+=len(card['relationships'])
     overview=json.loads((folder/'cards/genesis_datacard_nan_atlas_agent_resource_catalog.json').read_bytes())
-    native.validate(overview);extension.validate(overview['extension'])
+    native.validate(overview);extension.validate(genesis_projection(overview['extension']))
     assert parse_document((folder/'cards/genesis_datacard_nan_atlas_agent_resource_catalog.md').read_bytes())[0]==overview
     manifest=json.loads((folder/'catalog/native-manifest.json').read_bytes());assert manifest['count']==len(ids)+1==len(manifest['cards'])
     with tarfile.open(folder/'catalog/nan-modcon-xcards.tar.gz')as bundle:
@@ -46,10 +46,12 @@ def validate(root):
     bad=copy.deepcopy(card);bad['relationships'][0:]=[{'type':'invented','target':next(iter(ids))}]
     assert list(native.iter_errors(bad))
     bad=copy.deepcopy(card['extension']);bad['supports_discoverability']='perhaps'
-    assert list(extension.iter_errors(bad))
+    assert list(extension.iter_errors(genesis_projection(bad)))
+    bad=copy.deepcopy(card);bad['extension']['formats']='JSON';assert list(atlas.iter_errors(bad))
+    bad=copy.deepcopy(card['extension']);bad['unrecognized_native_field']='incorrect';assert list(extension.iter_errors(genesis_projection(bad)))
     return {'resource_cards':len(ids),'overview_cards':1,'native_documents':manifest['count'],'relationships':edges,
-            'native_spine':'passed','data_extension':'passed','atlas_profile':'passed','markdown_json_parity':'passed',
-            'archive_integrity':'passed','negative_checks':3,'registry_api':'not-run-by-static-validation','engine':'not-run-by-static-validation'}
+            'native_spine':'passed','data_extension':'passed-strict-genesis-projection','native_data_extension':'passed','atlas_profile':'passed','markdown_json_parity':'passed',
+            'archive_integrity':'passed','negative_checks':5,'registry_api':'not-run-by-static-validation','engine':'not-run-by-static-validation'}
 
 
 if __name__=='__main__':

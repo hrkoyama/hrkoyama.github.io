@@ -2,8 +2,20 @@
 {
   "atlas": {
     "description": {
-      "en": "Source-preserving metadata for chapter stability. See the original record for evidence and limitations."
+      "en": "NaN metadata entry for the chapter \"Differences, CFL, von Neumann analysis, and Lax\". Linked methods: Upwind finite differences; WENO5-JS; FD WENO5-Z; Classical RK4; Flux reconstruction (FR); Discontinuous Galerkin / Legendre; Upwind finite differences. Scope of linked resources: Methods explicitly bound to this problem by the common fixed-input execution example. Inspect its input for differences from the figure’s conditions. Compare critical-point reconstruction from cell means using WENO-JS/Z power-two weights and actual periodic scalar transport. Separate epsilon choices, analytic cell means versus point values, and spatial error versus time-step effects. p+1 Gauss solution points, upwind interface flux, Legendre Radau corrections and SSPRK(3,3). Match initial L2 projection, upwind flux and timestep policy to the unchanged published modal DG. Scaled Courant(2p+1)|a|dt/h<=.15; separately halve the timestep at p2/N32. Linked equations: Linear advection; Linear advection; This execution’s formulation and conditions. Scope of linked resources: Transport at constant speed a: translation, numerical diffusion and stability. Representative equations related to this problem. See the image/problem conditions and each execution example for initial conditions, boundary conditions and parameters. Linked references: Periodic sine-wave advection — references and comparison conditions; Advection / sine translation; WENO critical points: polynomial cell means and analytic periodic transport; FR/DG periodic sine advection: analytic reference at mean0.4 andT=.25; Periodic sine advection: upwind and analytic transport — references and checks; Advection / sine translation; WENO critical points: polynomial cell means and analytic periodic transport; FR/DG periodic sine advection: analytic reference at mean0.4 andT=.25. Scope of linked resources: Analytic translation of a periodic sine is the standard. The problem merges different amplitudes and representations; the reference-library amplitude 0.25 is not the input for every execution example. Integrate continuous L2 error at additional Gauss points and compare final polynomials with the actual published DG at common points. Check weighted mass at every RK stage and quadratic energy at each completed step. A matrix exponential of the same FR operator separately measures RK3 time error and its timestep-halving response. Linked code: Periodic sine advection: upwind and analytic transport; WENO-JS/Z: fixed critical-point and epsilon comparison; 1D periodic FR advection: Radau correction and published DG comparison. Scope of linked resources: Advance q_t+a q_x=0 for one period on a unit periodic interval. Compare first-order upwind on 64/128 points with an analytically translated sine, exporting computed, analytic and error values. Scope of linked resources: Representative test-problem figure; the problem page records conditions and provenance."
     },
+    "discovery_description_sources": [
+      "/atlas/name",
+      "/atlas/records/0/resource_navigation/groups/methods",
+      "/atlas/records/0/resource_navigation/groups/methods",
+      "/atlas/records/0/resource_navigation/groups/equations",
+      "/atlas/records/0/resource_navigation/groups/equations",
+      "/atlas/records/0/resource_navigation/groups/references",
+      "/atlas/records/0/resource_navigation/groups/references",
+      "/atlas/records/0/resource_navigation/groups/code",
+      "/atlas/records/0/resource_navigation/groups/code",
+      "/atlas/records/0/resource_navigation/groups/figures"
+    ],
     "legacy_id": "stability",
     "metadata_author_scope": "Authors/contact describe the atlas metadata, not authorship of third-party publications or software.",
     "missing_metadata": [
@@ -18,6 +30,9 @@
     "name": {
       "en": "Differences, CFL, von Neumann analysis, and Lax",
       "ja": "差分、CFL条件、von Neumann解析、Laxの定理"
+    },
+    "original_metadata_description": {
+      "en": "Source-preserving metadata for chapter stability. See the original record for evidence and limitations."
     },
     "records": [
       {
@@ -518,7 +533,7 @@
     },
     "verification_scope": "Metadata conversion only. Saved results are inherited evidence; no new scientific execution or full-text review."
   },
-  "description": "Metadata record describing an atlas chapter resource. Source-preserving metadata for chapter stability. See the original record for evidence and limitations.",
+  "description": "NaN metadata entry for the chapter \"Differences, CFL, von Neumann analysis, and Lax\". Linked methods: Upwind finite differences; WENO5-JS; FD WENO5-Z; Classical RK4; Flux reconstruction (FR); Discontinuous Galerkin / Legendre; Upwind finite differences. Scope of linked resources: Methods explicitly bound to this problem by the common fixed-input execution example. Inspect its input for differences from the figure’s conditions. Compare critical-point reconstruction from cell means using WENO-JS/Z power-two weights and actual periodic scalar transport. Separate epsilon choices, analytic cell means versus point values, and spatial error versus time-step effects. p+1 Gauss solution points, upwind interface flux, Legendre Radau corrections and SSPRK(3,3). Match initial L2 projection, upwind flux and timestep policy to the unchanged published modal DG. Scaled Courant(2p+1)|a|dt/h<=.15; separately halve the timestep at p2/N32. Linked equations: Linear advection; Linear advection; This execution’s formulation and conditions. Scope of linked resources: Transport at constant speed a: translation, numerical diffusion and stability. Representative equations related to this problem. See the image/problem conditions and each execution example for initial conditions, boundary conditions and parameters. Linked references: Periodic sine-wave advection — references and comparison conditions; Advection / sine translation; WENO critical points: polynomial cell means and analytic periodic transport; FR/DG periodic sine advection: analytic reference at mean0.4 andT=.25; Periodic sine advection: upwind and analytic transport — references and checks; Advection / sine translation; WENO critical points: polynomial cell means and analytic periodic transport; FR/DG periodic sine advection: analytic reference at mean0.4 andT=.25. Scope of linked resources: Analytic translation of a periodic sine is the standard. The problem merges different amplitudes and representations; the reference-library amplitude 0.25 is not the input for every execution example. Integrate continuous L2 error at additional Gauss points and compare final polynomials with the actual published DG at common points. Check weighted mass at every RK stage and quadratic energy at each completed step. A matrix exponential of the same FR operator separately measures RK3 time error and its timestep-halving response. Linked code: Periodic sine advection: upwind and analytic transport; WENO-JS/Z: fixed critical-point and epsilon comparison; 1D periodic FR advection: Radau correction and published DG comparison. Scope of linked resources: Advance q_t+a q_x=0 for one period on a unit periodic interval. Compare first-order upwind on 64/128 points with an analytically translated sine, exporting computed, analytic and error values. Scope of linked resources: Representative test-problem figure; the problem page records conditions and provenance.",
   "developed_by": [
     "Hiroshi Koyama (NaN metadata)"
   ],
@@ -531,6 +546,12 @@
         "access_level": "Open"
       }
     },
+    "citation": {
+      "scope": "Metadata entry; underlying sources retain their own authorship and citations.",
+      "title": "Differences, CFL, von Neumann analysis, and Lax",
+      "url": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#nma-chapter-stability"
+    },
+    "coverage": "Resource metadata for chapter stability. Original Japanese/English records and scientific evidence scope are retained.",
     "discoverability": {
       "authors": [
         {
@@ -593,12 +614,13 @@
         "updated_date": "2026-12-21"
       },
       "dataset_description": {
-        "dataset_summary": "Metadata record for chapter stability. Original scientific scope and rights are retained.",
+        "dataset_summary": "NaN metadata entry for the chapter \"Differences, CFL, von Neumann analysis, and Lax\". Linked methods: Upwind finite differences; WENO5-JS; FD WENO5-Z; Classical RK4; Flux reconstruction (FR); Discontinuous Galerkin / Legendre; Upwind finite differences. Scope of linked resources: Methods explicitly bound to this problem by the common fixed-input execution example. Inspect its input for differences from the figure’s conditions. Compare critical-point reconstruction from cell means using WENO-JS/Z power-two weights and actual periodic scalar transport. Separate epsilon choices, analytic cell means versus point values, and spatial error versus time-step effects. p+1 Gauss solution points, upwind interface flux, Legendre Radau corrections and SSPRK(3,3). Match initial L2 projection, upwind flux and timestep policy to the unchanged published modal DG. Scaled Courant(2p+1)|a|dt/h<=.15; separately halve the timestep at p2/N32. Linked equations: Linear advection; Linear advection; This execution’s formulation and conditions. Scope of linked resources: Transport at constant speed a: translation, numerical diffusion and stability. Representative equations related to this problem. See the image/problem conditions and each execution example for initial conditions, boundary conditions and parameters. Linked references: Periodic sine-wave advection — references and comparison conditions; Advection / sine translation; WENO critical points: polynomial cell means and analytic periodic transport; FR/DG periodic sine advection: analytic reference at mean0.4 andT=.25; Periodic sine advection: upwind and analytic transport — references and checks; Advection / sine translation; WENO critical points: polynomial cell means and analytic periodic transport; FR/DG periodic sine advection: analytic reference at mean0.4 andT=.25. Scope of linked resources: Analytic translation of a periodic sine is the standard. The problem merges different amplitudes and representations; the reference-library amplitude 0.25 is not the input for every execution example. Integrate continuous L2 error at additional Gauss points and compare final polynomials with the actual published DG at common points. Check weighted mass at every RK stage and quadratic energy at each completed step. A matrix exponential of the same FR operator separately measures RK3 time error and its timestep-halving response. Linked code: Periodic sine advection: upwind and analytic transport; WENO-JS/Z: fixed critical-point and epsilon comparison; 1D periodic FR advection: Radau correction and published DG comparison. Scope of linked resources: Advance q_t+a q_x=0 for one period on a unit periodic interval. Compare first-order upwind on 64/128 points with an analytically translated sine, exporting computed, analytic and error values. Scope of linked resources: Representative test-problem figure; the problem page records conditions and provenance.",
         "keywords": [
           "chapter",
           "stability",
           "差分、CFL条件、von Neumann解析、Laxの定理",
-          "Differences, CFL, von Neumann analysis, and Lax"
+          "Differences, CFL, von Neumann analysis, and Lax",
+          "nma-chapter-stability"
         ]
       },
       "dataset_publisher": {
@@ -628,12 +650,36 @@
         "state": "Published"
       }
     },
+    "encoding": "UTF-8",
+    "formats": [
+      "JSON",
+      "Markdown"
+    ],
+    "product_type": "Data",
+    "schema_fields": [
+      "xCard",
+      "id",
+      "name",
+      "description",
+      "science",
+      "keywords",
+      "developed_by",
+      "persistent_id",
+      "relationships",
+      "io_contract",
+      "extension",
+      "atlas"
+    ],
     "supports_accessibility": "Yes",
     "supports_ai_usability": "No",
     "supports_discoverability": "Yes",
     "supports_governed_use": "No",
     "supports_interoperability": "No",
-    "supports_reusability": "No"
+    "supports_reusability": "No",
+    "use_governance": {
+      "policy_url": "https://hrkoyama.github.io/rights/",
+      "scope": "Consult original per-resource terms before reuse. No blanket permission for AI training or third-party redistribution is inferred."
+    }
   },
   "id": "nma-chapter-stability",
   "io_contract": {
@@ -654,11 +700,21 @@
     "chapter",
     "stability",
     "差分、CFL条件、von Neumann解析、Laxの定理",
-    "Differences, CFL, von Neumann analysis, and Lax"
+    "Differences, CFL, von Neumann analysis, and Lax",
+    "nma-chapter-stability"
   ],
   "last_updated": "2026-12-21",
+  "license": {
+    "name": "Per-resource terms; no blanket license asserted",
+    "spdx_id": "NOASSERTION",
+    "url": "https://hrkoyama.github.io/rights/"
+  },
   "name": "Differences, CFL, von Neumann analysis, and Lax",
   "persistent_id": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#nma-chapter-stability",
+  "provider": {
+    "organization": "NaN — Numerical Methods Atlas",
+    "url": "https://hrkoyama.github.io/numerical-methods-atlas/"
+  },
   "relationships": [],
   "science": [
     "applied-mathematics",
@@ -675,7 +731,7 @@
 
 # Differences, CFL, von Neumann analysis, and Lax
 
-Metadata record describing an atlas chapter resource. Source-preserving metadata for chapter stability. See the original record for evidence and limitations.
+NaN metadata entry for the chapter "Differences, CFL, von Neumann analysis, and Lax". Linked methods: Upwind finite differences; WENO5-JS; FD WENO5-Z; Classical RK4; Flux reconstruction (FR); Discontinuous Galerkin / Legendre; Upwind finite differences. Scope of linked resources: Methods explicitly bound to this problem by the common fixed-input execution example. Inspect its input for differences from the figure’s conditions. Compare critical-point reconstruction from cell means using WENO-JS/Z power-two weights and actual periodic scalar transport. Separate epsilon choices, analytic cell means versus point values, and spatial error versus time-step effects. p+1 Gauss solution points, upwind interface flux, Legendre Radau corrections and SSPRK(3,3). Match initial L2 projection, upwind flux and timestep policy to the unchanged published modal DG. Scaled Courant(2p+1)|a|dt/h<=.15; separately halve the timestep at p2/N32. Linked equations: Linear advection; Linear advection; This execution’s formulation and conditions. Scope of linked resources: Transport at constant speed a: translation, numerical diffusion and stability. Representative equations related to this problem. See the image/problem conditions and each execution example for initial conditions, boundary conditions and parameters. Linked references: Periodic sine-wave advection — references and comparison conditions; Advection / sine translation; WENO critical points: polynomial cell means and analytic periodic transport; FR/DG periodic sine advection: analytic reference at mean0.4 andT=.25; Periodic sine advection: upwind and analytic transport — references and checks; Advection / sine translation; WENO critical points: polynomial cell means and analytic periodic transport; FR/DG periodic sine advection: analytic reference at mean0.4 andT=.25. Scope of linked resources: Analytic translation of a periodic sine is the standard. The problem merges different amplitudes and representations; the reference-library amplitude 0.25 is not the input for every execution example. Integrate continuous L2 error at additional Gauss points and compare final polynomials with the actual published DG at common points. Check weighted mass at every RK stage and quadratic energy at each completed step. A matrix exponential of the same FR operator separately measures RK3 time error and its timestep-halving response. Linked code: Periodic sine advection: upwind and analytic transport; WENO-JS/Z: fixed critical-point and epsilon comparison; 1D periodic FR advection: Radau correction and published DG comparison. Scope of linked resources: Advance q_t+a q_x=0 for one period on a unit periodic interval. Compare first-order upwind on 64/128 points with an analytically translated sine, exporting computed, analytic and error values. Scope of linked resources: Representative test-problem figure; the problem page records conditions and provenance.
 
 ## Identity and scope
 

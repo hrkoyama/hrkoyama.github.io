@@ -2,8 +2,17 @@
 {
   "atlas": {
     "description": {
-      "en": "Source-preserving metadata for reference-solution two-state-bo-cp-ou. See the original record for evidence and limitations."
+      "en": "NaN metadata entry for the reference solution \"A two-state BO / CP-type model with a short nuclear thermostat coupling\". Actual coupled normalized electronic angle and nuclear coordinate, short NVE plus one nuclear OU trajectory. No first-principles/long NVE/canonical sampling/production CPMD. BO and mu.04 state comparisons use fixed4096/8192 RK4 companions; mu.01 receives energy checks only. Authored dimensionless model units with M=20 and angular fictitious mass mu=.04/.01; these are not cp.x emass units. Check energy gradients, fixed4096/8192 RK4 sensitivity, extended energy, OU heat bookkeeping and conditional temperature variance. Long first-principles NVE, general multi-orbital orthonormality/SCF errors, general electronic/nuclear baths, canonical equilibration, adiabatic/ergodic certification and materials remain unverified. Reference type: semi-analytic. Model identifier: two-state-bo-cp-model. Reference formula: H(Q)=\\frac{kQ^2}{2}I+\\begin{pmatrix}-\\Delta&gQ\\\\gQ&\\Delta\\end{pmatrix},\\quad\\psi=(\\cos\\theta,\\sin\\theta)^T;\\quad E(Q,\\theta)=\\frac{kQ^2}{2}-\\Delta\\cos(2\\theta)+gQ\\sin(2\\theta),\\quad E_-(Q)=\\frac{kQ^2}{2}-\\sqrt{\\Delta^2+g^2Q^2};\\quad M\\ddot Q=-kQ-g\\sin(2\\theta),\\quad\\mu\\ddot\\theta=-2\\Delta\\sin(2\\theta)-2gQ\\cos(2\\theta);\\quad V^+=aV^-+\\sqrt{(T/M)(1-a^2)}\\,\\xi,\\quad a=e^{-\\gamma h},\\quad Q_{\\rm bath}=\\sum\\Delta K_{\\rm nuclear}. Published parameters: {\"case_id\": \"two-state-bo-cp-ou\", \"case_input_keys\": [\"md95\"], \"inputs_sha256\": \"36f9b4b9293e5b34d554014134fbce6c31ec11a09a50d1bb5179e9dcb1cee21a\", \"public_inputs\": {\"edition\": \"2026-11-25\", \"json_pointer\": \"/md95\", \"member\": \"inputs.json\", \"registry_group\": \"quantum-small\", \"sha256\": \"36f9b4b9293e5b34d554014134fbce6c31ec11a09a50d1bb5179e9dcb1cee21a\", \"url\": \"https://hrkoyama.github.io/code/validated-examples/2026-11-25/quantum-small/inputs.json\"}}."
     },
+    "discovery_description_sources": [
+      "/atlas/name",
+      "/atlas/records/0/assumptions",
+      "/atlas/records/0/reference_scope",
+      "/atlas/records/0/kind",
+      "/atlas/records/0/model",
+      "/atlas/records/0/formula",
+      "/atlas/records/0/parameters"
+    ],
     "legacy_id": "two-state-bo-cp-ou",
     "metadata_author_scope": "Authors/contact describe the atlas metadata, not authorship of third-party publications or software.",
     "missing_metadata": [
@@ -18,6 +27,9 @@
     "name": {
       "en": "A two-state BO / CP-type model with a short nuclear thermostat coupling",
       "ja": "2準位模型のBO/CP型連成と短い核熱浴"
+    },
+    "original_metadata_description": {
+      "en": "Source-preserving metadata for reference-solution two-state-bo-cp-ou. See the original record for evidence and limitations."
     },
     "records": [
       {
@@ -183,7 +195,7 @@
     },
     "verification_scope": "Metadata conversion only. Saved results are inherited evidence; no new scientific execution or full-text review."
   },
-  "description": "Metadata record describing an atlas reference-solution resource. Source-preserving metadata for reference-solution two-state-bo-cp-ou. See the original record for evidence and limitations.",
+  "description": "NaN metadata entry for the reference solution \"A two-state BO / CP-type model with a short nuclear thermostat coupling\". Actual coupled normalized electronic angle and nuclear coordinate, short NVE plus one nuclear OU trajectory. No first-principles/long NVE/canonical sampling/production CPMD. BO and mu.04 state comparisons use fixed4096/8192 RK4 companions; mu.01 receives energy checks only. Authored dimensionless model units with M=20 and angular fictitious mass mu=.04/.01; these are not cp.x emass units. Check energy gradients, fixed4096/8192 RK4 sensitivity, extended energy, OU heat bookkeeping and conditional temperature variance. Long first-principles NVE, general multi-orbital orthonormality/SCF errors, general electronic/nuclear baths, canonical equilibration, adiabatic/ergodic certification and materials remain unverified. Reference type: semi-analytic. Model identifier: two-state-bo-cp-model. Reference formula: H(Q)=\\frac{kQ^2}{2}I+\\begin{pmatrix}-\\Delta&gQ\\\\gQ&\\Delta\\end{pmatrix},\\quad\\psi=(\\cos\\theta,\\sin\\theta)^T;\\quad E(Q,\\theta)=\\frac{kQ^2}{2}-\\Delta\\cos(2\\theta)+gQ\\sin(2\\theta),\\quad E_-(Q)=\\frac{kQ^2}{2}-\\sqrt{\\Delta^2+g^2Q^2};\\quad M\\ddot Q=-kQ-g\\sin(2\\theta),\\quad\\mu\\ddot\\theta=-2\\Delta\\sin(2\\theta)-2gQ\\cos(2\\theta);\\quad V^+=aV^-+\\sqrt{(T/M)(1-a^2)}\\,\\xi,\\quad a=e^{-\\gamma h},\\quad Q_{\\rm bath}=\\sum\\Delta K_{\\rm nuclear}. Published parameters: {\"case_id\": \"two-state-bo-cp-ou\", \"case_input_keys\": [\"md95\"], \"inputs_sha256\": \"36f9b4b9293e5b34d554014134fbce6c31ec11a09a50d1bb5179e9dcb1cee21a\", \"public_inputs\": {\"edition\": \"2026-11-25\", \"json_pointer\": \"/md95\", \"member\": \"inputs.json\", \"registry_group\": \"quantum-small\", \"sha256\": \"36f9b4b9293e5b34d554014134fbce6c31ec11a09a50d1bb5179e9dcb1cee21a\", \"url\": \"https://hrkoyama.github.io/code/validated-examples/2026-11-25/quantum-small/inputs.json\"}}.",
   "developed_by": [
     "Hiroshi Koyama (NaN metadata)"
   ],
@@ -196,6 +208,12 @@
         "access_level": "Open"
       }
     },
+    "citation": {
+      "scope": "Metadata entry; underlying sources retain their own authorship and citations.",
+      "title": "A two-state BO / CP-type model with a short nuclear thermostat coupling",
+      "url": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#nma-reference-solution-two-state-bo-cp-ou"
+    },
+    "coverage": "Resource metadata for reference-solution two-state-bo-cp-ou. Original Japanese/English records and scientific evidence scope are retained.",
     "discoverability": {
       "authors": [
         {
@@ -258,12 +276,13 @@
         "updated_date": "2026-12-21"
       },
       "dataset_description": {
-        "dataset_summary": "Metadata record for reference-solution two-state-bo-cp-ou. Original scientific scope and rights are retained.",
+        "dataset_summary": "NaN metadata entry for the reference solution \"A two-state BO / CP-type model with a short nuclear thermostat coupling\". Actual coupled normalized electronic angle and nuclear coordinate, short NVE plus one nuclear OU trajectory. No first-principles/long NVE/canonical sampling/production CPMD. BO and mu.04 state comparisons use fixed4096/8192 RK4 companions; mu.01 receives energy checks only. Authored dimensionless model units with M=20 and angular fictitious mass mu=.04/.01; these are not cp.x emass units. Check energy gradients, fixed4096/8192 RK4 sensitivity, extended energy, OU heat bookkeeping and conditional temperature variance. Long first-principles NVE, general multi-orbital orthonormality/SCF errors, general electronic/nuclear baths, canonical equilibration, adiabatic/ergodic certification and materials remain unverified. Reference type: semi-analytic. Model identifier: two-state-bo-cp-model. Reference formula: H(Q)=\\frac{kQ^2}{2}I+\\begin{pmatrix}-\\Delta&gQ\\\\gQ&\\Delta\\end{pmatrix},\\quad\\psi=(\\cos\\theta,\\sin\\theta)^T;\\quad E(Q,\\theta)=\\frac{kQ^2}{2}-\\Delta\\cos(2\\theta)+gQ\\sin(2\\theta),\\quad E_-(Q)=\\frac{kQ^2}{2}-\\sqrt{\\Delta^2+g^2Q^2};\\quad M\\ddot Q=-kQ-g\\sin(2\\theta),\\quad\\mu\\ddot\\theta=-2\\Delta\\sin(2\\theta)-2gQ\\cos(2\\theta);\\quad V^+=aV^-+\\sqrt{(T/M)(1-a^2)}\\,\\xi,\\quad a=e^{-\\gamma h},\\quad Q_{\\rm bath}=\\sum\\Delta K_{\\rm nuclear}. Published parameters: {\"case_id\": \"two-state-bo-cp-ou\", \"case_input_keys\": [\"md95\"], \"inputs_sha256\": \"36f9b4b9293e5b34d554014134fbce6c31ec11a09a50d1bb5179e9dcb1cee21a\", \"public_inputs\": {\"edition\": \"2026-11-25\", \"json_pointer\": \"/md95\", \"member\": \"inputs.json\", \"registry_group\": \"quantum-small\", \"sha256\": \"36f9b4b9293e5b34d554014134fbce6c31ec11a09a50d1bb5179e9dcb1cee21a\", \"url\": \"https://hrkoyama.github.io/code/validated-examples/2026-11-25/quantum-small/inputs.json\"}}.",
         "keywords": [
           "reference-solution",
           "two-state-bo-cp-ou",
           "2準位模型のBO/CP型連成と短い核熱浴",
-          "A two-state BO / CP-type model with a short nuclear thermostat coupling"
+          "A two-state BO / CP-type model with a short nuclear thermostat coupling",
+          "nma-reference-solution-two-state-bo-cp-ou"
         ]
       },
       "dataset_publisher": {
@@ -293,12 +312,36 @@
         "state": "Published"
       }
     },
+    "encoding": "UTF-8",
+    "formats": [
+      "JSON",
+      "Markdown"
+    ],
+    "product_type": "Data",
+    "schema_fields": [
+      "xCard",
+      "id",
+      "name",
+      "description",
+      "science",
+      "keywords",
+      "developed_by",
+      "persistent_id",
+      "relationships",
+      "io_contract",
+      "extension",
+      "atlas"
+    ],
     "supports_accessibility": "Yes",
     "supports_ai_usability": "No",
     "supports_discoverability": "Yes",
     "supports_governed_use": "No",
     "supports_interoperability": "No",
-    "supports_reusability": "No"
+    "supports_reusability": "No",
+    "use_governance": {
+      "policy_url": "https://hrkoyama.github.io/rights/",
+      "scope": "Consult original per-resource terms before reuse. No blanket permission for AI training or third-party redistribution is inferred."
+    }
   },
   "id": "nma-reference-solution-two-state-bo-cp-ou",
   "io_contract": {
@@ -319,11 +362,21 @@
     "reference-solution",
     "two-state-bo-cp-ou",
     "2準位模型のBO/CP型連成と短い核熱浴",
-    "A two-state BO / CP-type model with a short nuclear thermostat coupling"
+    "A two-state BO / CP-type model with a short nuclear thermostat coupling",
+    "nma-reference-solution-two-state-bo-cp-ou"
   ],
   "last_updated": "2026-12-21",
+  "license": {
+    "name": "Per-resource terms; no blanket license asserted",
+    "spdx_id": "NOASSERTION",
+    "url": "https://hrkoyama.github.io/rights/"
+  },
   "name": "A two-state BO / CP-type model with a short nuclear thermostat coupling",
   "persistent_id": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#nma-reference-solution-two-state-bo-cp-ou",
+  "provider": {
+    "organization": "NaN — Numerical Methods Atlas",
+    "url": "https://hrkoyama.github.io/numerical-methods-atlas/"
+  },
   "relationships": [],
   "science": [
     "applied-mathematics",
@@ -340,7 +393,7 @@
 
 # A two-state BO / CP-type model with a short nuclear thermostat coupling
 
-Metadata record describing an atlas reference-solution resource. Source-preserving metadata for reference-solution two-state-bo-cp-ou. See the original record for evidence and limitations.
+NaN metadata entry for the reference solution "A two-state BO / CP-type model with a short nuclear thermostat coupling". Actual coupled normalized electronic angle and nuclear coordinate, short NVE plus one nuclear OU trajectory. No first-principles/long NVE/canonical sampling/production CPMD. BO and mu.04 state comparisons use fixed4096/8192 RK4 companions; mu.01 receives energy checks only. Authored dimensionless model units with M=20 and angular fictitious mass mu=.04/.01; these are not cp.x emass units. Check energy gradients, fixed4096/8192 RK4 sensitivity, extended energy, OU heat bookkeeping and conditional temperature variance. Long first-principles NVE, general multi-orbital orthonormality/SCF errors, general electronic/nuclear baths, canonical equilibration, adiabatic/ergodic certification and materials remain unverified. Reference type: semi-analytic. Model identifier: two-state-bo-cp-model. Reference formula: H(Q)=\frac{kQ^2}{2}I+\begin{pmatrix}-\Delta&gQ\\gQ&\Delta\end{pmatrix},\quad\psi=(\cos\theta,\sin\theta)^T;\quad E(Q,\theta)=\frac{kQ^2}{2}-\Delta\cos(2\theta)+gQ\sin(2\theta),\quad E_-(Q)=\frac{kQ^2}{2}-\sqrt{\Delta^2+g^2Q^2};\quad M\ddot Q=-kQ-g\sin(2\theta),\quad\mu\ddot\theta=-2\Delta\sin(2\theta)-2gQ\cos(2\theta);\quad V^+=aV^-+\sqrt{(T/M)(1-a^2)}\,\xi,\quad a=e^{-\gamma h},\quad Q_{\rm bath}=\sum\Delta K_{\rm nuclear}. Published parameters: {"case_id": "two-state-bo-cp-ou", "case_input_keys": ["md95"], "inputs_sha256": "36f9b4b9293e5b34d554014134fbce6c31ec11a09a50d1bb5179e9dcb1cee21a", "public_inputs": {"edition": "2026-11-25", "json_pointer": "/md95", "member": "inputs.json", "registry_group": "quantum-small", "sha256": "36f9b4b9293e5b34d554014134fbce6c31ec11a09a50d1bb5179e9dcb1cee21a", "url": "https://hrkoyama.github.io/code/validated-examples/2026-11-25/quantum-small/inputs.json"}}.
 
 ## Identity and scope
 

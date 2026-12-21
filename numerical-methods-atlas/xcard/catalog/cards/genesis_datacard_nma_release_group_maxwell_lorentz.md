@@ -2,8 +2,15 @@
 {
   "atlas": {
     "description": {
-      "en": "Source-preserving metadata for release-group maxwell-lorentz. See the original record for evidence and limitations."
+      "en": "NaN metadata entry for the release group \"Oblique s/p incidence on a Lorentz-dispersive slab\". Measure complex r/t, power fractions and direct dissipation from actual finite-pulse evolutions and compare them with complex Fresnel slab references. Published edition: 2026-11-24-r2. Fixed case identifiers: lorentz-oblique-sp. Tests reported by the existing release record: 15."
     },
+    "discovery_description_sources": [
+      "/atlas/name",
+      "/atlas/records/0/intro",
+      "/atlas/records/0/edition",
+      "/atlas/records/0/case_ids",
+      "/atlas/records/0/passed_tests"
+    ],
     "legacy_id": "maxwell-lorentz",
     "metadata_author_scope": "Authors/contact describe the atlas metadata, not authorship of third-party publications or software.",
     "missing_metadata": [
@@ -18,6 +25,9 @@
     "name": {
       "en": "Oblique s/p incidence on a Lorentz-dispersive slab",
       "ja": "Lorentz分散板へのs/p斜め入射"
+    },
+    "original_metadata_description": {
+      "en": "Source-preserving metadata for release-group maxwell-lorentz. See the original record for evidence and limitations."
     },
     "records": [
       {
@@ -60,7 +70,7 @@
     "urls": {},
     "verification_scope": "Metadata conversion only. Saved results are inherited evidence; no new scientific execution or full-text review."
   },
-  "description": "Metadata record describing an atlas release-group resource. Source-preserving metadata for release-group maxwell-lorentz. See the original record for evidence and limitations.",
+  "description": "NaN metadata entry for the release group \"Oblique s/p incidence on a Lorentz-dispersive slab\". Measure complex r/t, power fractions and direct dissipation from actual finite-pulse evolutions and compare them with complex Fresnel slab references. Published edition: 2026-11-24-r2. Fixed case identifiers: lorentz-oblique-sp. Tests reported by the existing release record: 15.",
   "developed_by": [
     "Hiroshi Koyama (NaN metadata)"
   ],
@@ -73,6 +83,12 @@
         "access_level": "Open"
       }
     },
+    "citation": {
+      "scope": "Metadata entry; underlying sources retain their own authorship and citations.",
+      "title": "Oblique s/p incidence on a Lorentz-dispersive slab",
+      "url": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#nma-release-group-maxwell-lorentz"
+    },
+    "coverage": "Resource metadata for release-group maxwell-lorentz. Original Japanese/English records and scientific evidence scope are retained.",
     "discoverability": {
       "authors": [
         {
@@ -135,12 +151,13 @@
         "updated_date": "2026-12-21"
       },
       "dataset_description": {
-        "dataset_summary": "Metadata record for release-group maxwell-lorentz. Original scientific scope and rights are retained.",
+        "dataset_summary": "NaN metadata entry for the release group \"Oblique s/p incidence on a Lorentz-dispersive slab\". Measure complex r/t, power fractions and direct dissipation from actual finite-pulse evolutions and compare them with complex Fresnel slab references. Published edition: 2026-11-24-r2. Fixed case identifiers: lorentz-oblique-sp. Tests reported by the existing release record: 15.",
         "keywords": [
           "release-group",
           "maxwell-lorentz",
           "Lorentz分散板へのs/p斜め入射",
-          "Oblique s/p incidence on a Lorentz-dispersive slab"
+          "Oblique s/p incidence on a Lorentz-dispersive slab",
+          "nma-release-group-maxwell-lorentz"
         ]
       },
       "dataset_publisher": {
@@ -170,12 +187,36 @@
         "state": "Published"
       }
     },
+    "encoding": "UTF-8",
+    "formats": [
+      "JSON",
+      "Markdown"
+    ],
+    "product_type": "Data",
+    "schema_fields": [
+      "xCard",
+      "id",
+      "name",
+      "description",
+      "science",
+      "keywords",
+      "developed_by",
+      "persistent_id",
+      "relationships",
+      "io_contract",
+      "extension",
+      "atlas"
+    ],
     "supports_accessibility": "Yes",
     "supports_ai_usability": "No",
     "supports_discoverability": "Yes",
     "supports_governed_use": "No",
     "supports_interoperability": "No",
-    "supports_reusability": "No"
+    "supports_reusability": "No",
+    "use_governance": {
+      "policy_url": "https://hrkoyama.github.io/rights/",
+      "scope": "Consult original per-resource terms before reuse. No blanket permission for AI training or third-party redistribution is inferred."
+    }
   },
   "id": "nma-release-group-maxwell-lorentz",
   "io_contract": {
@@ -196,11 +237,21 @@
     "release-group",
     "maxwell-lorentz",
     "Lorentz分散板へのs/p斜め入射",
-    "Oblique s/p incidence on a Lorentz-dispersive slab"
+    "Oblique s/p incidence on a Lorentz-dispersive slab",
+    "nma-release-group-maxwell-lorentz"
   ],
   "last_updated": "2026-12-21",
+  "license": {
+    "name": "Per-resource terms; no blanket license asserted",
+    "spdx_id": "NOASSERTION",
+    "url": "https://hrkoyama.github.io/rights/"
+  },
   "name": "Oblique s/p incidence on a Lorentz-dispersive slab",
   "persistent_id": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#nma-release-group-maxwell-lorentz",
+  "provider": {
+    "organization": "NaN — Numerical Methods Atlas",
+    "url": "https://hrkoyama.github.io/numerical-methods-atlas/"
+  },
   "relationships": [],
   "science": [
     "applied-mathematics",
@@ -217,7 +268,7 @@
 
 # Oblique s/p incidence on a Lorentz-dispersive slab
 
-Metadata record describing an atlas release-group resource. Source-preserving metadata for release-group maxwell-lorentz. See the original record for evidence and limitations.
+NaN metadata entry for the release group "Oblique s/p incidence on a Lorentz-dispersive slab". Measure complex r/t, power fractions and direct dissipation from actual finite-pulse evolutions and compare them with complex Fresnel slab references. Published edition: 2026-11-24-r2. Fixed case identifiers: lorentz-oblique-sp. Tests reported by the existing release record: 15.
 
 ## Identity and scope
 

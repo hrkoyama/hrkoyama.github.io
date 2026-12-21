@@ -2,9 +2,14 @@
 {
   "atlas": {
     "description": {
-      "en": "Map existing H/He formulas and saved finite-basis references to units, normalization and model limits.",
+      "en": "Metadata record describing an atlas case resource. Map existing H/He formulas and saved finite-basis references to units, normalization and model limits. These additional validation supplements are managed separately from the common 22-example registry. Receipts cover independent ZIP extraction, tests and every fixed input within each group. Changes of settings, methods or step sizes do not add independent physical problems. Three saved 40-function He reference rows, hydrogenic analytic equations, p versus n and finite-grid/basis/model limits. Energies in hartree, radius in bohr; u in bohr^-1/2, p in bohr^-1 and n in bohr^-3. Three saved rows each use40basis functions, not40computed rows.",
       "ja": "既存H/Heの式と保存参照を、単位・規格化・模型の限界とともに示します。"
     },
+    "discovery_description_sources": [
+      "/atlas/name",
+      "/atlas/records/0/scope",
+      "/atlas/records/0/assumptions"
+    ],
     "identity": {
       "current_revision": "00",
       "id": "NMA-C-000008",
@@ -103,6 +108,10 @@
     "name": {
       "en": "Hydrogenic formulas and immutable finite-basis helium reference cards",
       "ja": "H/Heの式・密度・固定参照カード"
+    },
+    "original_metadata_description": {
+      "en": "Map existing H/He formulas and saved finite-basis references to units, normalization and model limits.",
+      "ja": "既存H/Heの式と保存参照を、単位・規格化・模型の限界とともに示します。"
     },
     "records": [
       {
@@ -1395,7 +1404,7 @@
     },
     "verification_scope": "Metadata conversion only. Saved results are inherited evidence; no new scientific execution or full-text review."
   },
-  "description": "Metadata record describing an atlas case resource. Map existing H/He formulas and saved finite-basis references to units, normalization and model limits.",
+  "description": "Metadata record describing an atlas case resource. Map existing H/He formulas and saved finite-basis references to units, normalization and model limits. These additional validation supplements are managed separately from the common 22-example registry. Receipts cover independent ZIP extraction, tests and every fixed input within each group. Changes of settings, methods or step sizes do not add independent physical problems. Three saved 40-function He reference rows, hydrogenic analytic equations, p versus n and finite-grid/basis/model limits. Energies in hartree, radius in bohr; u in bohr^-1/2, p in bohr^-1 and n in bohr^-3. Three saved rows each use40basis functions, not40computed rows.",
   "developed_by": [
     "Hiroshi Koyama (NaN metadata)"
   ],
@@ -1408,6 +1417,12 @@
         "access_level": "Open"
       }
     },
+    "citation": {
+      "scope": "Metadata entry; underlying sources retain their own authorship and citations.",
+      "title": "Hydrogenic formulas and immutable finite-basis helium reference cards",
+      "url": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#NMA-C-000008"
+    },
+    "coverage": "Resource metadata for case atomic-reference-cards. Original Japanese/English records and scientific evidence scope are retained.",
     "discoverability": {
       "authors": [
         {
@@ -1470,7 +1485,7 @@
         "updated_date": "2026-12-21"
       },
       "dataset_description": {
-        "dataset_summary": "Metadata record for case atomic-reference-cards. Original scientific scope and rights are retained.",
+        "dataset_summary": "Metadata record describing an atlas case resource. Map existing H/He formulas and saved finite-basis references to units, normalization and model limits. These additional validation supplements are managed separately from the common 22-example registry. Receipts cover independent ZIP extraction, tests and every fixed input within each group. Changes of settings, methods or step sizes do not add independent physical problems. Three saved 40-function He reference rows, hydrogenic analytic equations, p versus n and finite-grid/basis/model limits. Energies in hartree, radius in bohr; u in bohr^-1/2, p in bohr^-1 and n in bohr^-3. Three saved rows each use40basis functions, not40computed rows.",
         "keywords": [
           "case",
           "atomic-reference-cards",
@@ -1478,7 +1493,8 @@
           "Hydrogenic formulas and immutable finite-basis helium reference cards",
           "schrodinger",
           "hartree-fock",
-          "kohn-sham-dft"
+          "kohn-sham-dft",
+          "NMA-C-000008"
         ]
       },
       "dataset_publisher": {
@@ -1508,12 +1524,36 @@
         "state": "Published"
       }
     },
+    "encoding": "UTF-8",
+    "formats": [
+      "JSON",
+      "Markdown"
+    ],
+    "product_type": "Data",
+    "schema_fields": [
+      "xCard",
+      "id",
+      "name",
+      "description",
+      "science",
+      "keywords",
+      "developed_by",
+      "persistent_id",
+      "relationships",
+      "io_contract",
+      "extension",
+      "atlas"
+    ],
     "supports_accessibility": "Yes",
     "supports_ai_usability": "No",
     "supports_discoverability": "Yes",
     "supports_governed_use": "No",
     "supports_interoperability": "No",
-    "supports_reusability": "No"
+    "supports_reusability": "No",
+    "use_governance": {
+      "policy_url": "https://hrkoyama.github.io/rights/",
+      "scope": "Consult original per-resource terms before reuse. No blanket permission for AI training or third-party redistribution is inferred."
+    }
   },
   "id": "NMA-C-000008",
   "io_contract": {
@@ -1537,11 +1577,21 @@
     "Hydrogenic formulas and immutable finite-basis helium reference cards",
     "schrodinger",
     "hartree-fock",
-    "kohn-sham-dft"
+    "kohn-sham-dft",
+    "NMA-C-000008"
   ],
   "last_updated": "2026-12-21",
+  "license": {
+    "name": "Per-resource terms; no blanket license asserted",
+    "spdx_id": "NOASSERTION",
+    "url": "https://hrkoyama.github.io/rights/"
+  },
   "name": "Hydrogenic formulas and immutable finite-basis helium reference cards",
   "persistent_id": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#NMA-C-000008",
+  "provider": {
+    "organization": "NaN — Numerical Methods Atlas",
+    "url": "https://hrkoyama.github.io/numerical-methods-atlas/"
+  },
   "relationships": [
     {
       "target": "NMA-P-000060",
@@ -1584,7 +1634,7 @@
 
 # Hydrogenic formulas and immutable finite-basis helium reference cards
 
-Metadata record describing an atlas case resource. Map existing H/He formulas and saved finite-basis references to units, normalization and model limits.
+Metadata record describing an atlas case resource. Map existing H/He formulas and saved finite-basis references to units, normalization and model limits. These additional validation supplements are managed separately from the common 22-example registry. Receipts cover independent ZIP extraction, tests and every fixed input within each group. Changes of settings, methods or step sizes do not add independent physical problems. Three saved 40-function He reference rows, hydrogenic analytic equations, p versus n and finite-grid/basis/model limits. Energies in hartree, radius in bohr; u in bohr^-1/2, p in bohr^-1 and n in bohr^-3. Three saved rows each use40basis functions, not40computed rows.
 
 ## Identity and scope
 

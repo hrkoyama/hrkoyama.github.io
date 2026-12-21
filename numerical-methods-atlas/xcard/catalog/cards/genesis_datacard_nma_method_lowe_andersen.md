@@ -2,9 +2,13 @@
 {
   "atlas": {
     "description": {
-      "en": "Stochastically redraw a component of a nearby pair’s relative velocity while preserving the pair’s center-of-mass momentum.",
+      "en": "Metadata record describing an atlas method resource. Stochastically redraw a component of a nearby pair’s relative velocity while preserving the pair’s center-of-mass momentum. Comparative reading is available. No dedicated implementation or numerical verification result is provided yet.",
       "ja": "近傍粒子対の相対速度の一成分を確率的に再抽選し、対の重心運動量を保つ衝突型の温度制御。"
     },
+    "discovery_description_sources": [
+      "/atlas/name",
+      "/atlas/records/0/limitations"
+    ],
     "legacy_id": "lowe-andersen",
     "metadata_author_scope": "Authors/contact describe the atlas metadata, not authorship of third-party publications or software.",
     "missing_metadata": [
@@ -19,6 +23,10 @@
     "name": {
       "en": "Lowe–Andersen thermostat",
       "ja": "Lowe–Andersenサーモスタット"
+    },
+    "original_metadata_description": {
+      "en": "Stochastically redraw a component of a nearby pair’s relative velocity while preserving the pair’s center-of-mass momentum.",
+      "ja": "近傍粒子対の相対速度の一成分を確率的に再抽選し、対の重心運動量を保つ衝突型の温度制御。"
     },
     "records": [
       {
@@ -98,7 +106,7 @@
     },
     "verification_scope": "Metadata conversion only. Saved results are inherited evidence; no new scientific execution or full-text review."
   },
-  "description": "Metadata record describing an atlas method resource. Stochastically redraw a component of a nearby pair’s relative velocity while preserving the pair’s center-of-mass momentum.",
+  "description": "Metadata record describing an atlas method resource. Stochastically redraw a component of a nearby pair’s relative velocity while preserving the pair’s center-of-mass momentum. Comparative reading is available. No dedicated implementation or numerical verification result is provided yet.",
   "developed_by": [
     "Hiroshi Koyama (NaN metadata)"
   ],
@@ -111,6 +119,12 @@
         "access_level": "Open"
       }
     },
+    "citation": {
+      "scope": "Metadata entry; underlying sources retain their own authorship and citations.",
+      "title": "Lowe–Andersen thermostat",
+      "url": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#nma-method-lowe-andersen"
+    },
+    "coverage": "Resource metadata for method lowe-andersen. Original Japanese/English records and scientific evidence scope are retained.",
     "discoverability": {
       "authors": [
         {
@@ -173,14 +187,15 @@
         "updated_date": "2026-12-21"
       },
       "dataset_description": {
-        "dataset_summary": "Metadata record for method lowe-andersen. Original scientific scope and rights are retained.",
+        "dataset_summary": "Metadata record describing an atlas method resource. Stochastically redraw a component of a nearby pair’s relative velocity while preserving the pair’s center-of-mass momentum. Comparative reading is available. No dedicated implementation or numerical verification result is provided yet.",
         "keywords": [
           "method",
           "lowe-andersen",
           "Lowe–Andersenサーモスタット",
           "Lowe–Andersen thermostat",
           "ロウ・アンダーセン",
-          "Lowe Andersen"
+          "Lowe Andersen",
+          "nma-method-lowe-andersen"
         ]
       },
       "dataset_publisher": {
@@ -210,12 +225,36 @@
         "state": "Published"
       }
     },
+    "encoding": "UTF-8",
+    "formats": [
+      "JSON",
+      "Markdown"
+    ],
+    "product_type": "Data",
+    "schema_fields": [
+      "xCard",
+      "id",
+      "name",
+      "description",
+      "science",
+      "keywords",
+      "developed_by",
+      "persistent_id",
+      "relationships",
+      "io_contract",
+      "extension",
+      "atlas"
+    ],
     "supports_accessibility": "Yes",
     "supports_ai_usability": "No",
     "supports_discoverability": "Yes",
     "supports_governed_use": "No",
     "supports_interoperability": "No",
-    "supports_reusability": "No"
+    "supports_reusability": "No",
+    "use_governance": {
+      "policy_url": "https://hrkoyama.github.io/rights/",
+      "scope": "Consult original per-resource terms before reuse. No blanket permission for AI training or third-party redistribution is inferred."
+    }
   },
   "id": "nma-method-lowe-andersen",
   "io_contract": {
@@ -238,11 +277,21 @@
     "Lowe–Andersenサーモスタット",
     "Lowe–Andersen thermostat",
     "ロウ・アンダーセン",
-    "Lowe Andersen"
+    "Lowe Andersen",
+    "nma-method-lowe-andersen"
   ],
   "last_updated": "2026-12-21",
+  "license": {
+    "name": "Per-resource terms; no blanket license asserted",
+    "spdx_id": "NOASSERTION",
+    "url": "https://hrkoyama.github.io/rights/"
+  },
   "name": "Lowe–Andersen thermostat",
   "persistent_id": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#nma-method-lowe-andersen",
+  "provider": {
+    "organization": "NaN — Numerical Methods Atlas",
+    "url": "https://hrkoyama.github.io/numerical-methods-atlas/"
+  },
   "relationships": [],
   "science": [
     "applied-mathematics",
@@ -259,7 +308,7 @@
 
 # Lowe–Andersen thermostat
 
-Metadata record describing an atlas method resource. Stochastically redraw a component of a nearby pair’s relative velocity while preserving the pair’s center-of-mass momentum.
+Metadata record describing an atlas method resource. Stochastically redraw a component of a nearby pair’s relative velocity while preserving the pair’s center-of-mass momentum. Comparative reading is available. No dedicated implementation or numerical verification result is provided yet.
 
 ## Identity and scope
 

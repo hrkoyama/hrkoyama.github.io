@@ -2,8 +2,15 @@
 {
   "atlas": {
     "description": {
-      "en": "Source-preserving metadata for release-group particle-transport. See the original record for evidence and limitations."
+      "en": "NaN metadata entry for the release group \"Particles and transport: independent references, conservation and statistical error\". Extend existing periodic-force, FMM, PIC, collision and radiation problems in a separate release. Separate deterministic discretization, conservation, finite-particle bias and statistical error. Published edition: 2026-11-22. Fixed case identifiers: ewald-convergence; spme-convergence; fmm-convergence; pic-conservation; dsmc-statistics; radiation-convergence. Tests reported by the existing release record: 75."
     },
+    "discovery_description_sources": [
+      "/atlas/name",
+      "/atlas/records/0/intro",
+      "/atlas/records/0/edition",
+      "/atlas/records/0/case_ids",
+      "/atlas/records/0/passed_tests"
+    ],
     "legacy_id": "particle-transport",
     "metadata_author_scope": "Authors/contact describe the atlas metadata, not authorship of third-party publications or software.",
     "missing_metadata": [
@@ -18,6 +25,9 @@
     "name": {
       "en": "Particles and transport: independent references, conservation and statistical error",
       "ja": "粒子・輸送：独立参照・保存則・統計誤差"
+    },
+    "original_metadata_description": {
+      "en": "Source-preserving metadata for release-group particle-transport. See the original record for evidence and limitations."
     },
     "records": [
       {
@@ -66,7 +76,7 @@
     "urls": {},
     "verification_scope": "Metadata conversion only. Saved results are inherited evidence; no new scientific execution or full-text review."
   },
-  "description": "Metadata record describing an atlas release-group resource. Source-preserving metadata for release-group particle-transport. See the original record for evidence and limitations.",
+  "description": "NaN metadata entry for the release group \"Particles and transport: independent references, conservation and statistical error\". Extend existing periodic-force, FMM, PIC, collision and radiation problems in a separate release. Separate deterministic discretization, conservation, finite-particle bias and statistical error. Published edition: 2026-11-22. Fixed case identifiers: ewald-convergence; spme-convergence; fmm-convergence; pic-conservation; dsmc-statistics; radiation-convergence. Tests reported by the existing release record: 75.",
   "developed_by": [
     "Hiroshi Koyama (NaN metadata)"
   ],
@@ -79,6 +89,12 @@
         "access_level": "Open"
       }
     },
+    "citation": {
+      "scope": "Metadata entry; underlying sources retain their own authorship and citations.",
+      "title": "Particles and transport: independent references, conservation and statistical error",
+      "url": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#nma-release-group-particle-transport"
+    },
+    "coverage": "Resource metadata for release-group particle-transport. Original Japanese/English records and scientific evidence scope are retained.",
     "discoverability": {
       "authors": [
         {
@@ -141,12 +157,13 @@
         "updated_date": "2026-12-21"
       },
       "dataset_description": {
-        "dataset_summary": "Metadata record for release-group particle-transport. Original scientific scope and rights are retained.",
+        "dataset_summary": "NaN metadata entry for the release group \"Particles and transport: independent references, conservation and statistical error\". Extend existing periodic-force, FMM, PIC, collision and radiation problems in a separate release. Separate deterministic discretization, conservation, finite-particle bias and statistical error. Published edition: 2026-11-22. Fixed case identifiers: ewald-convergence; spme-convergence; fmm-convergence; pic-conservation; dsmc-statistics; radiation-convergence. Tests reported by the existing release record: 75.",
         "keywords": [
           "release-group",
           "particle-transport",
           "粒子・輸送：独立参照・保存則・統計誤差",
-          "Particles and transport: independent references, conservation and statistical error"
+          "Particles and transport: independent references, conservation and statistical error",
+          "nma-release-group-particle-transport"
         ]
       },
       "dataset_publisher": {
@@ -176,12 +193,36 @@
         "state": "Published"
       }
     },
+    "encoding": "UTF-8",
+    "formats": [
+      "JSON",
+      "Markdown"
+    ],
+    "product_type": "Data",
+    "schema_fields": [
+      "xCard",
+      "id",
+      "name",
+      "description",
+      "science",
+      "keywords",
+      "developed_by",
+      "persistent_id",
+      "relationships",
+      "io_contract",
+      "extension",
+      "atlas"
+    ],
     "supports_accessibility": "Yes",
     "supports_ai_usability": "No",
     "supports_discoverability": "Yes",
     "supports_governed_use": "No",
     "supports_interoperability": "No",
-    "supports_reusability": "No"
+    "supports_reusability": "No",
+    "use_governance": {
+      "policy_url": "https://hrkoyama.github.io/rights/",
+      "scope": "Consult original per-resource terms before reuse. No blanket permission for AI training or third-party redistribution is inferred."
+    }
   },
   "id": "nma-release-group-particle-transport",
   "io_contract": {
@@ -202,11 +243,21 @@
     "release-group",
     "particle-transport",
     "粒子・輸送：独立参照・保存則・統計誤差",
-    "Particles and transport: independent references, conservation and statistical error"
+    "Particles and transport: independent references, conservation and statistical error",
+    "nma-release-group-particle-transport"
   ],
   "last_updated": "2026-12-21",
+  "license": {
+    "name": "Per-resource terms; no blanket license asserted",
+    "spdx_id": "NOASSERTION",
+    "url": "https://hrkoyama.github.io/rights/"
+  },
   "name": "Particles and transport: independent references, conservation and statistical error",
   "persistent_id": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#nma-release-group-particle-transport",
+  "provider": {
+    "organization": "NaN — Numerical Methods Atlas",
+    "url": "https://hrkoyama.github.io/numerical-methods-atlas/"
+  },
   "relationships": [],
   "science": [
     "applied-mathematics",
@@ -223,7 +274,7 @@
 
 # Particles and transport: independent references, conservation and statistical error
 
-Metadata record describing an atlas release-group resource. Source-preserving metadata for release-group particle-transport. See the original record for evidence and limitations.
+NaN metadata entry for the release group "Particles and transport: independent references, conservation and statistical error". Extend existing periodic-force, FMM, PIC, collision and radiation problems in a separate release. Separate deterministic discretization, conservation, finite-particle bias and statistical error. Published edition: 2026-11-22. Fixed case identifiers: ewald-convergence; spme-convergence; fmm-convergence; pic-conservation; dsmc-statistics; radiation-convergence. Tests reported by the existing release record: 75.
 
 ## Identity and scope
 

@@ -2,9 +2,13 @@
 {
   "atlas": {
     "description": {
-      "en": "Actual SciPy 1.14.1 LOBPCG computes the lowest three consistent-mass P1 string modes, compared with an original M-inner-product Krylov method, generalized LAPACK and closed discrete spectra.",
+      "en": "Metadata record describing an atlas method resource. Actual SciPy 1.14.1 LOBPCG computes the lowest three consistent-mass P1 string modes, compared with an original M-inner-product Krylov method, generalized LAPACK and closed discrete spectra. LOBPCG is implemented by SciPy, not authored here. This example covers a small 1D string; it does not expose unreturned internal histories or guarantee general clustered-spectrum or performance behavior.",
       "ja": "整合質量P1弦の最低3モードを実SciPy1.14.1 LOBPCGで解き、自作M内積Krylov・一般化LAPACK・独立離散スペクトルと比較します。"
     },
+    "discovery_description_sources": [
+      "/atlas/name",
+      "/atlas/records/0/limitations"
+    ],
     "legacy_id": "lobpcg",
     "metadata_author_scope": "Authors/contact describe the atlas metadata, not authorship of third-party publications or software.",
     "missing_metadata": [
@@ -19,6 +23,10 @@
     "name": {
       "en": "Generalized eigenpairs with SciPy LOBPCG",
       "ja": "SciPy LOBPCGによる一般化固有値比較"
+    },
+    "original_metadata_description": {
+      "en": "Actual SciPy 1.14.1 LOBPCG computes the lowest three consistent-mass P1 string modes, compared with an original M-inner-product Krylov method, generalized LAPACK and closed discrete spectra.",
+      "ja": "整合質量P1弦の最低3モードを実SciPy1.14.1 LOBPCGで解き、自作M内積Krylov・一般化LAPACK・独立離散スペクトルと比較します。"
     },
     "records": [
       {
@@ -137,7 +145,7 @@
     },
     "verification_scope": "Metadata conversion only. Saved results are inherited evidence; no new scientific execution or full-text review."
   },
-  "description": "Metadata record describing an atlas method resource. Actual SciPy 1.14.1 LOBPCG computes the lowest three consistent-mass P1 string modes, compared with an original M-inner-product Krylov method, generalized LAPACK and closed discrete spectra.",
+  "description": "Metadata record describing an atlas method resource. Actual SciPy 1.14.1 LOBPCG computes the lowest three consistent-mass P1 string modes, compared with an original M-inner-product Krylov method, generalized LAPACK and closed discrete spectra. LOBPCG is implemented by SciPy, not authored here. This example covers a small 1D string; it does not expose unreturned internal histories or guarantee general clustered-spectrum or performance behavior.",
   "developed_by": [
     "Hiroshi Koyama (NaN metadata)"
   ],
@@ -150,6 +158,12 @@
         "access_level": "Open"
       }
     },
+    "citation": {
+      "scope": "Metadata entry; underlying sources retain their own authorship and citations.",
+      "title": "Generalized eigenpairs with SciPy LOBPCG",
+      "url": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#nma-method-lobpcg"
+    },
+    "coverage": "Resource metadata for method lobpcg. Original Japanese/English records and scientific evidence scope are retained.",
     "discoverability": {
       "authors": [
         {
@@ -212,14 +226,15 @@
         "updated_date": "2026-12-21"
       },
       "dataset_description": {
-        "dataset_summary": "Metadata record for method lobpcg. Original scientific scope and rights are retained.",
+        "dataset_summary": "Metadata record describing an atlas method resource. Actual SciPy 1.14.1 LOBPCG computes the lowest three consistent-mass P1 string modes, compared with an original M-inner-product Krylov method, generalized LAPACK and closed discrete spectra. LOBPCG is implemented by SciPy, not authored here. This example covers a small 1D string; it does not expose unreturned internal histories or guarantee general clustered-spectrum or performance behavior.",
         "keywords": [
           "method",
           "lobpcg",
           "SciPy LOBPCGによる一般化固有値比較",
           "Generalized eigenpairs with SciPy LOBPCG",
           "局所最適ブロック前処理共役勾配法",
-          "Locally Optimal Block Preconditioned Conjugate Gradient"
+          "Locally Optimal Block Preconditioned Conjugate Gradient",
+          "nma-method-lobpcg"
         ]
       },
       "dataset_publisher": {
@@ -249,12 +264,36 @@
         "state": "Published"
       }
     },
+    "encoding": "UTF-8",
+    "formats": [
+      "JSON",
+      "Markdown"
+    ],
+    "product_type": "Data",
+    "schema_fields": [
+      "xCard",
+      "id",
+      "name",
+      "description",
+      "science",
+      "keywords",
+      "developed_by",
+      "persistent_id",
+      "relationships",
+      "io_contract",
+      "extension",
+      "atlas"
+    ],
     "supports_accessibility": "Yes",
     "supports_ai_usability": "No",
     "supports_discoverability": "Yes",
     "supports_governed_use": "No",
     "supports_interoperability": "No",
-    "supports_reusability": "No"
+    "supports_reusability": "No",
+    "use_governance": {
+      "policy_url": "https://hrkoyama.github.io/rights/",
+      "scope": "Consult original per-resource terms before reuse. No blanket permission for AI training or third-party redistribution is inferred."
+    }
   },
   "id": "nma-method-lobpcg",
   "io_contract": {
@@ -277,11 +316,21 @@
     "SciPy LOBPCGによる一般化固有値比較",
     "Generalized eigenpairs with SciPy LOBPCG",
     "局所最適ブロック前処理共役勾配法",
-    "Locally Optimal Block Preconditioned Conjugate Gradient"
+    "Locally Optimal Block Preconditioned Conjugate Gradient",
+    "nma-method-lobpcg"
   ],
   "last_updated": "2026-12-21",
+  "license": {
+    "name": "Per-resource terms; no blanket license asserted",
+    "spdx_id": "NOASSERTION",
+    "url": "https://hrkoyama.github.io/rights/"
+  },
   "name": "Generalized eigenpairs with SciPy LOBPCG",
   "persistent_id": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#nma-method-lobpcg",
+  "provider": {
+    "organization": "NaN — Numerical Methods Atlas",
+    "url": "https://hrkoyama.github.io/numerical-methods-atlas/"
+  },
   "relationships": [],
   "science": [
     "applied-mathematics",
@@ -298,7 +347,7 @@
 
 # Generalized eigenpairs with SciPy LOBPCG
 
-Metadata record describing an atlas method resource. Actual SciPy 1.14.1 LOBPCG computes the lowest three consistent-mass P1 string modes, compared with an original M-inner-product Krylov method, generalized LAPACK and closed discrete spectra.
+Metadata record describing an atlas method resource. Actual SciPy 1.14.1 LOBPCG computes the lowest three consistent-mass P1 string modes, compared with an original M-inner-product Krylov method, generalized LAPACK and closed discrete spectra. LOBPCG is implemented by SciPy, not authored here. This example covers a small 1D string; it does not expose unreturned internal histories or guarantee general clustered-spectrum or performance behavior.
 
 ## Identity and scope
 

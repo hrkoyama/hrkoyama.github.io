@@ -2,8 +2,20 @@
 {
   "atlas": {
     "description": {
-      "en": "Source-preserving metadata for chapter validation-zalesak. See the original record for evidence and limitations."
+      "en": "NaN metadata entry for the chapter \"Zalesak-type 2D rotation: conservation, bounds and shape error\". Linked methods: Upwind finite differences; MUSCL reconstruction; Minmod; SSPRK(3,3); Upwind finite differences; MUSCL reconstruction; Minmod; SSPRK(3,3). Scope of linked resources: Donor-cell upwinding and minmod MUSCL use the same prescribed rotation, periodic finite-volume grid and SSPRK(3,3). This does not claim implementation of Zalesak FCT. Linked equations: Two-dimensional rotational advection; Two-dimensional rotational advection; This execution’s formulation and conditions. Scope of linked resources: A two-dimensional scalar conservation law in a prescribed rigid rotation. The continuum field returns after one turn, enabling mass, bounds and slotted-shape error checks. This is scalar transport in a prescribed divergence-free rotation, not Euler-fluid evolution. It uses a Zalesak-type slotted-disk shape test without claiming implementation of Zalesak’s FCT algorithm. Pointwise indicator values and geometric conserved cell means are distinguished; numerical tails near periodic boundaries are also measured. Linked references: Zalesak-type slotted-disk rotation — references and comparison conditions; Zalesak-type slotted disk: rigid rotation and geometric cell means; Zalesak-type slotted disk: rigid rotation and geometric cell means; Zalesak-type 2D rotation: conservation, bounds and shape error — references and checks; Zalesak-type slotted disk: rigid rotation and geometric cell means. Scope of linked resources: The reference evaluates the initial indicator under inverse rigid rotation. The continuum field returns after one revolution; comparisons use geometric cell means on the same grid. Scope of linked resources: Rotate a slotted disk through one full turn with an actual 2D finite-volume solver, comparing donor-cell and minmod MUSCL. Eight runs combine three grids with half-cell-center and 45-degree-start probes; measure conservation, bounds at every SSP stage, shape error and slot filling. Linked figures: Zalesak-type slotted-disk rotation; Zalesak-type 2D rotation: conservation, bounds and shape error. Scope of linked resources: Representative test-problem figure; the problem page records conditions and provenance."
     },
+    "discovery_description_sources": [
+      "/atlas/name",
+      "/atlas/records/0/resource_navigation/groups/methods",
+      "/atlas/records/0/resource_navigation/groups/methods",
+      "/atlas/records/0/resource_navigation/groups/equations",
+      "/atlas/records/0/resource_navigation/groups/equations",
+      "/atlas/records/0/resource_navigation/groups/references",
+      "/atlas/records/0/resource_navigation/groups/references",
+      "/atlas/records/0/resource_navigation/groups/code",
+      "/atlas/records/0/resource_navigation/groups/figures",
+      "/atlas/records/0/resource_navigation/groups/figures"
+    ],
     "legacy_id": "validation-zalesak",
     "metadata_author_scope": "Authors/contact describe the atlas metadata, not authorship of third-party publications or software.",
     "missing_metadata": [
@@ -18,6 +30,9 @@
     "name": {
       "en": "Zalesak-type 2D rotation: conservation, bounds and shape error",
       "ja": "Zalesak型2D回転輸送：保存・有界性・形状誤差"
+    },
+    "original_metadata_description": {
+      "en": "Source-preserving metadata for chapter validation-zalesak. See the original record for evidence and limitations."
     },
     "records": [
       {
@@ -454,7 +469,7 @@
     },
     "verification_scope": "Metadata conversion only. Saved results are inherited evidence; no new scientific execution or full-text review."
   },
-  "description": "Metadata record describing an atlas chapter resource. Source-preserving metadata for chapter validation-zalesak. See the original record for evidence and limitations.",
+  "description": "NaN metadata entry for the chapter \"Zalesak-type 2D rotation: conservation, bounds and shape error\". Linked methods: Upwind finite differences; MUSCL reconstruction; Minmod; SSPRK(3,3); Upwind finite differences; MUSCL reconstruction; Minmod; SSPRK(3,3). Scope of linked resources: Donor-cell upwinding and minmod MUSCL use the same prescribed rotation, periodic finite-volume grid and SSPRK(3,3). This does not claim implementation of Zalesak FCT. Linked equations: Two-dimensional rotational advection; Two-dimensional rotational advection; This execution’s formulation and conditions. Scope of linked resources: A two-dimensional scalar conservation law in a prescribed rigid rotation. The continuum field returns after one turn, enabling mass, bounds and slotted-shape error checks. This is scalar transport in a prescribed divergence-free rotation, not Euler-fluid evolution. It uses a Zalesak-type slotted-disk shape test without claiming implementation of Zalesak’s FCT algorithm. Pointwise indicator values and geometric conserved cell means are distinguished; numerical tails near periodic boundaries are also measured. Linked references: Zalesak-type slotted-disk rotation — references and comparison conditions; Zalesak-type slotted disk: rigid rotation and geometric cell means; Zalesak-type slotted disk: rigid rotation and geometric cell means; Zalesak-type 2D rotation: conservation, bounds and shape error — references and checks; Zalesak-type slotted disk: rigid rotation and geometric cell means. Scope of linked resources: The reference evaluates the initial indicator under inverse rigid rotation. The continuum field returns after one revolution; comparisons use geometric cell means on the same grid. Scope of linked resources: Rotate a slotted disk through one full turn with an actual 2D finite-volume solver, comparing donor-cell and minmod MUSCL. Eight runs combine three grids with half-cell-center and 45-degree-start probes; measure conservation, bounds at every SSP stage, shape error and slot filling. Linked figures: Zalesak-type slotted-disk rotation; Zalesak-type 2D rotation: conservation, bounds and shape error. Scope of linked resources: Representative test-problem figure; the problem page records conditions and provenance.",
   "developed_by": [
     "Hiroshi Koyama (NaN metadata)"
   ],
@@ -467,6 +482,12 @@
         "access_level": "Open"
       }
     },
+    "citation": {
+      "scope": "Metadata entry; underlying sources retain their own authorship and citations.",
+      "title": "Zalesak-type 2D rotation: conservation, bounds and shape error",
+      "url": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#nma-chapter-validation-zalesak"
+    },
+    "coverage": "Resource metadata for chapter validation-zalesak. Original Japanese/English records and scientific evidence scope are retained.",
     "discoverability": {
       "authors": [
         {
@@ -529,12 +550,13 @@
         "updated_date": "2026-12-21"
       },
       "dataset_description": {
-        "dataset_summary": "Metadata record for chapter validation-zalesak. Original scientific scope and rights are retained.",
+        "dataset_summary": "NaN metadata entry for the chapter \"Zalesak-type 2D rotation: conservation, bounds and shape error\". Linked methods: Upwind finite differences; MUSCL reconstruction; Minmod; SSPRK(3,3); Upwind finite differences; MUSCL reconstruction; Minmod; SSPRK(3,3). Scope of linked resources: Donor-cell upwinding and minmod MUSCL use the same prescribed rotation, periodic finite-volume grid and SSPRK(3,3). This does not claim implementation of Zalesak FCT. Linked equations: Two-dimensional rotational advection; Two-dimensional rotational advection; This execution’s formulation and conditions. Scope of linked resources: A two-dimensional scalar conservation law in a prescribed rigid rotation. The continuum field returns after one turn, enabling mass, bounds and slotted-shape error checks. This is scalar transport in a prescribed divergence-free rotation, not Euler-fluid evolution. It uses a Zalesak-type slotted-disk shape test without claiming implementation of Zalesak’s FCT algorithm. Pointwise indicator values and geometric conserved cell means are distinguished; numerical tails near periodic boundaries are also measured. Linked references: Zalesak-type slotted-disk rotation — references and comparison conditions; Zalesak-type slotted disk: rigid rotation and geometric cell means; Zalesak-type slotted disk: rigid rotation and geometric cell means; Zalesak-type 2D rotation: conservation, bounds and shape error — references and checks; Zalesak-type slotted disk: rigid rotation and geometric cell means. Scope of linked resources: The reference evaluates the initial indicator under inverse rigid rotation. The continuum field returns after one revolution; comparisons use geometric cell means on the same grid. Scope of linked resources: Rotate a slotted disk through one full turn with an actual 2D finite-volume solver, comparing donor-cell and minmod MUSCL. Eight runs combine three grids with half-cell-center and 45-degree-start probes; measure conservation, bounds at every SSP stage, shape error and slot filling. Linked figures: Zalesak-type slotted-disk rotation; Zalesak-type 2D rotation: conservation, bounds and shape error. Scope of linked resources: Representative test-problem figure; the problem page records conditions and provenance.",
         "keywords": [
           "chapter",
           "validation-zalesak",
           "Zalesak型2D回転輸送：保存・有界性・形状誤差",
-          "Zalesak-type 2D rotation: conservation, bounds and shape error"
+          "Zalesak-type 2D rotation: conservation, bounds and shape error",
+          "nma-chapter-validation-zalesak"
         ]
       },
       "dataset_publisher": {
@@ -564,12 +586,36 @@
         "state": "Published"
       }
     },
+    "encoding": "UTF-8",
+    "formats": [
+      "JSON",
+      "Markdown"
+    ],
+    "product_type": "Data",
+    "schema_fields": [
+      "xCard",
+      "id",
+      "name",
+      "description",
+      "science",
+      "keywords",
+      "developed_by",
+      "persistent_id",
+      "relationships",
+      "io_contract",
+      "extension",
+      "atlas"
+    ],
     "supports_accessibility": "Yes",
     "supports_ai_usability": "No",
     "supports_discoverability": "Yes",
     "supports_governed_use": "No",
     "supports_interoperability": "No",
-    "supports_reusability": "No"
+    "supports_reusability": "No",
+    "use_governance": {
+      "policy_url": "https://hrkoyama.github.io/rights/",
+      "scope": "Consult original per-resource terms before reuse. No blanket permission for AI training or third-party redistribution is inferred."
+    }
   },
   "id": "nma-chapter-validation-zalesak",
   "io_contract": {
@@ -590,11 +636,21 @@
     "chapter",
     "validation-zalesak",
     "Zalesak型2D回転輸送：保存・有界性・形状誤差",
-    "Zalesak-type 2D rotation: conservation, bounds and shape error"
+    "Zalesak-type 2D rotation: conservation, bounds and shape error",
+    "nma-chapter-validation-zalesak"
   ],
   "last_updated": "2026-12-21",
+  "license": {
+    "name": "Per-resource terms; no blanket license asserted",
+    "spdx_id": "NOASSERTION",
+    "url": "https://hrkoyama.github.io/rights/"
+  },
   "name": "Zalesak-type 2D rotation: conservation, bounds and shape error",
   "persistent_id": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#nma-chapter-validation-zalesak",
+  "provider": {
+    "organization": "NaN — Numerical Methods Atlas",
+    "url": "https://hrkoyama.github.io/numerical-methods-atlas/"
+  },
   "relationships": [],
   "science": [
     "applied-mathematics",
@@ -611,7 +667,7 @@
 
 # Zalesak-type 2D rotation: conservation, bounds and shape error
 
-Metadata record describing an atlas chapter resource. Source-preserving metadata for chapter validation-zalesak. See the original record for evidence and limitations.
+NaN metadata entry for the chapter "Zalesak-type 2D rotation: conservation, bounds and shape error". Linked methods: Upwind finite differences; MUSCL reconstruction; Minmod; SSPRK(3,3); Upwind finite differences; MUSCL reconstruction; Minmod; SSPRK(3,3). Scope of linked resources: Donor-cell upwinding and minmod MUSCL use the same prescribed rotation, periodic finite-volume grid and SSPRK(3,3). This does not claim implementation of Zalesak FCT. Linked equations: Two-dimensional rotational advection; Two-dimensional rotational advection; This execution’s formulation and conditions. Scope of linked resources: A two-dimensional scalar conservation law in a prescribed rigid rotation. The continuum field returns after one turn, enabling mass, bounds and slotted-shape error checks. This is scalar transport in a prescribed divergence-free rotation, not Euler-fluid evolution. It uses a Zalesak-type slotted-disk shape test without claiming implementation of Zalesak’s FCT algorithm. Pointwise indicator values and geometric conserved cell means are distinguished; numerical tails near periodic boundaries are also measured. Linked references: Zalesak-type slotted-disk rotation — references and comparison conditions; Zalesak-type slotted disk: rigid rotation and geometric cell means; Zalesak-type slotted disk: rigid rotation and geometric cell means; Zalesak-type 2D rotation: conservation, bounds and shape error — references and checks; Zalesak-type slotted disk: rigid rotation and geometric cell means. Scope of linked resources: The reference evaluates the initial indicator under inverse rigid rotation. The continuum field returns after one revolution; comparisons use geometric cell means on the same grid. Scope of linked resources: Rotate a slotted disk through one full turn with an actual 2D finite-volume solver, comparing donor-cell and minmod MUSCL. Eight runs combine three grids with half-cell-center and 45-degree-start probes; measure conservation, bounds at every SSP stage, shape error and slot filling. Linked figures: Zalesak-type slotted-disk rotation; Zalesak-type 2D rotation: conservation, bounds and shape error. Scope of linked resources: Representative test-problem figure; the problem page records conditions and provenance.
 
 ## Identity and scope
 

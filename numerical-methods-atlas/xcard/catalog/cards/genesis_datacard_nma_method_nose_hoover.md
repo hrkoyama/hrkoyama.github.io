@@ -2,9 +2,13 @@
 {
   "atlas": {
     "description": {
-      "en": "A deterministic method with a dynamically adjusted heat-bath friction variable. The canonical distribution is invariant, but small systems can fail to explore it ergodically.",
+      "en": "Metadata record describing an atlas method resource. A deterministic method with a dynamically adjusted heat-bath friction variable. The canonical distribution is invariant, but small systems can fail to explore it ergodically. This authored splitting is not a full LAMMPS/MKT reproduction. Time20does not prove mixing/equilibration; correct mean temperature alone does not establish canonical sampling or general ergodicity.",
       "ja": "熱浴変数により摩擦係数を動的に調整する決定論的手法。正準分布を不変分布に持つが、小自由度系では十分に探索できない場合がある。"
     },
+    "discovery_description_sources": [
+      "/atlas/name",
+      "/atlas/records/0/limitations"
+    ],
     "legacy_id": "nose-hoover",
     "metadata_author_scope": "Authors/contact describe the atlas metadata, not authorship of third-party publications or software.",
     "missing_metadata": [
@@ -19,6 +23,10 @@
     "name": {
       "en": "Nosé–Hoover thermostat",
       "ja": "Nosé–Hooverサーモスタット"
+    },
+    "original_metadata_description": {
+      "en": "A deterministic method with a dynamically adjusted heat-bath friction variable. The canonical distribution is invariant, but small systems can fail to explore it ergodically.",
+      "ja": "熱浴変数により摩擦係数を動的に調整する決定論的手法。正準分布を不変分布に持つが、小自由度系では十分に探索できない場合がある。"
     },
     "records": [
       {
@@ -148,7 +156,7 @@
     },
     "verification_scope": "Metadata conversion only. Saved results are inherited evidence; no new scientific execution or full-text review."
   },
-  "description": "Metadata record describing an atlas method resource. A deterministic method with a dynamically adjusted heat-bath friction variable. The canonical distribution is invariant, but small systems can fail to explore it ergodically.",
+  "description": "Metadata record describing an atlas method resource. A deterministic method with a dynamically adjusted heat-bath friction variable. The canonical distribution is invariant, but small systems can fail to explore it ergodically. This authored splitting is not a full LAMMPS/MKT reproduction. Time20does not prove mixing/equilibration; correct mean temperature alone does not establish canonical sampling or general ergodicity.",
   "developed_by": [
     "Hiroshi Koyama (NaN metadata)"
   ],
@@ -161,6 +169,12 @@
         "access_level": "Open"
       }
     },
+    "citation": {
+      "scope": "Metadata entry; underlying sources retain their own authorship and citations.",
+      "title": "Nosé–Hoover thermostat",
+      "url": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#nma-method-nose-hoover"
+    },
+    "coverage": "Resource metadata for method nose-hoover. Original Japanese/English records and scientific evidence scope are retained.",
     "discoverability": {
       "authors": [
         {
@@ -223,7 +237,7 @@
         "updated_date": "2026-12-21"
       },
       "dataset_description": {
-        "dataset_summary": "Metadata record for method nose-hoover. Original scientific scope and rights are retained.",
+        "dataset_summary": "Metadata record describing an atlas method resource. A deterministic method with a dynamically adjusted heat-bath friction variable. The canonical distribution is invariant, but small systems can fail to explore it ergodically. This authored splitting is not a full LAMMPS/MKT reproduction. Time20does not prove mixing/equilibration; correct mean temperature alone does not establish canonical sampling or general ergodicity.",
         "keywords": [
           "method",
           "nose-hoover",
@@ -233,7 +247,8 @@
           "ノセフーバー",
           "ノセ・フーバー",
           "能勢・フーバー",
-          "Nose-Hoover"
+          "Nose-Hoover",
+          "nma-method-nose-hoover"
         ]
       },
       "dataset_publisher": {
@@ -263,12 +278,36 @@
         "state": "Published"
       }
     },
+    "encoding": "UTF-8",
+    "formats": [
+      "JSON",
+      "Markdown"
+    ],
+    "product_type": "Data",
+    "schema_fields": [
+      "xCard",
+      "id",
+      "name",
+      "description",
+      "science",
+      "keywords",
+      "developed_by",
+      "persistent_id",
+      "relationships",
+      "io_contract",
+      "extension",
+      "atlas"
+    ],
     "supports_accessibility": "Yes",
     "supports_ai_usability": "No",
     "supports_discoverability": "Yes",
     "supports_governed_use": "No",
     "supports_interoperability": "No",
-    "supports_reusability": "No"
+    "supports_reusability": "No",
+    "use_governance": {
+      "policy_url": "https://hrkoyama.github.io/rights/",
+      "scope": "Consult original per-resource terms before reuse. No blanket permission for AI training or third-party redistribution is inferred."
+    }
   },
   "id": "nma-method-nose-hoover",
   "io_contract": {
@@ -294,11 +333,21 @@
     "ノセフーバー",
     "ノセ・フーバー",
     "能勢・フーバー",
-    "Nose-Hoover"
+    "Nose-Hoover",
+    "nma-method-nose-hoover"
   ],
   "last_updated": "2026-12-21",
+  "license": {
+    "name": "Per-resource terms; no blanket license asserted",
+    "spdx_id": "NOASSERTION",
+    "url": "https://hrkoyama.github.io/rights/"
+  },
   "name": "Nosé–Hoover thermostat",
   "persistent_id": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#nma-method-nose-hoover",
+  "provider": {
+    "organization": "NaN — Numerical Methods Atlas",
+    "url": "https://hrkoyama.github.io/numerical-methods-atlas/"
+  },
   "relationships": [],
   "science": [
     "applied-mathematics",
@@ -315,7 +364,7 @@
 
 # Nosé–Hoover thermostat
 
-Metadata record describing an atlas method resource. A deterministic method with a dynamically adjusted heat-bath friction variable. The canonical distribution is invariant, but small systems can fail to explore it ergodically.
+Metadata record describing an atlas method resource. A deterministic method with a dynamically adjusted heat-bath friction variable. The canonical distribution is invariant, but small systems can fail to explore it ergodically. This authored splitting is not a full LAMMPS/MKT reproduction. Time20does not prove mixing/equilibration; correct mean temperature alone does not establish canonical sampling or general ergodicity.
 
 ## Identity and scope
 

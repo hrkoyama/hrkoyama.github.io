@@ -2,9 +2,14 @@
 {
   "atlas": {
     "description": {
-      "en": "Evolve all eight conserved variables and compare circular polarization, including nonzero Bz/vz, against analytic cell means.",
+      "en": "Metadata record describing an atlas case resource. Evolve all eight conserved variables and compare circular polarization, including nonzero Bz/vz, against analytic cell means. These additional validation supplements are managed separately from the common 22-example registry. Receipts cover independent ZIP extraction, tests and every fixed input within each group. Changes of settings, methods or step sizes do not add independent physical problems. gamma5/3, periodic[0,1], rho1,p.1,Bx1,amplitude.1, speed1,T1,32/64/128 cells. Initialize/reference conserved analytic cell means; pressure recovered from means differs from constant pointwise pressure.",
       "ja": "全8保存変数を進め、非零のBz・vzを含む円偏波を解析セル平均と比較します。"
     },
+    "discovery_description_sources": [
+      "/atlas/name",
+      "/atlas/records/0/scope",
+      "/atlas/records/0/assumptions"
+    ],
     "identity": {
       "current_revision": "00",
       "id": "NMA-C-000023",
@@ -83,6 +88,10 @@
     "name": {
       "en": "Circular Alfven wave: full-state refinement",
       "ja": "円偏波Alfvén波：全成分の格子収束"
+    },
+    "original_metadata_description": {
+      "en": "Evolve all eight conserved variables and compare circular polarization, including nonzero Bz/vz, against analytic cell means.",
+      "ja": "全8保存変数を進め、非零のBz・vzを含む円偏波を解析セル平均と比較します。"
     },
     "records": [
       {
@@ -1916,7 +1925,7 @@
     },
     "verification_scope": "Metadata conversion only. Saved results are inherited evidence; no new scientific execution or full-text review."
   },
-  "description": "Metadata record describing an atlas case resource. Evolve all eight conserved variables and compare circular polarization, including nonzero Bz/vz, against analytic cell means.",
+  "description": "Metadata record describing an atlas case resource. Evolve all eight conserved variables and compare circular polarization, including nonzero Bz/vz, against analytic cell means. These additional validation supplements are managed separately from the common 22-example registry. Receipts cover independent ZIP extraction, tests and every fixed input within each group. Changes of settings, methods or step sizes do not add independent physical problems. gamma5/3, periodic[0,1], rho1,p.1,Bx1,amplitude.1, speed1,T1,32/64/128 cells. Initialize/reference conserved analytic cell means; pressure recovered from means differs from constant pointwise pressure.",
   "developed_by": [
     "Hiroshi Koyama (NaN metadata)"
   ],
@@ -1929,6 +1938,12 @@
         "access_level": "Open"
       }
     },
+    "citation": {
+      "scope": "Metadata entry; underlying sources retain their own authorship and citations.",
+      "title": "Circular Alfven wave: full-state refinement",
+      "url": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#NMA-C-000023"
+    },
+    "coverage": "Resource metadata for case circular-alfven-refinement. Original Japanese/English records and scientific evidence scope are retained.",
     "discoverability": {
       "authors": [
         {
@@ -1991,7 +2006,7 @@
         "updated_date": "2026-12-21"
       },
       "dataset_description": {
-        "dataset_summary": "Metadata record for case circular-alfven-refinement. Original scientific scope and rights are retained.",
+        "dataset_summary": "Metadata record describing an atlas case resource. Evolve all eight conserved variables and compare circular polarization, including nonzero Bz/vz, against analytic cell means. These additional validation supplements are managed separately from the common 22-example registry. Receipts cover independent ZIP extraction, tests and every fixed input within each group. Changes of settings, methods or step sizes do not add independent physical problems. gamma5/3, periodic[0,1], rho1,p.1,Bx1,amplitude.1, speed1,T1,32/64/128 cells. Initialize/reference conserved analytic cell means; pressure recovered from means differs from constant pointwise pressure.",
         "keywords": [
           "case",
           "circular-alfven-refinement",
@@ -1999,7 +2014,8 @@
           "Circular Alfven wave: full-state refinement",
           "hlld",
           "muscl",
-          "heun"
+          "heun",
+          "NMA-C-000023"
         ]
       },
       "dataset_publisher": {
@@ -2029,12 +2045,36 @@
         "state": "Published"
       }
     },
+    "encoding": "UTF-8",
+    "formats": [
+      "JSON",
+      "Markdown"
+    ],
+    "product_type": "Data",
+    "schema_fields": [
+      "xCard",
+      "id",
+      "name",
+      "description",
+      "science",
+      "keywords",
+      "developed_by",
+      "persistent_id",
+      "relationships",
+      "io_contract",
+      "extension",
+      "atlas"
+    ],
     "supports_accessibility": "Yes",
     "supports_ai_usability": "No",
     "supports_discoverability": "Yes",
     "supports_governed_use": "No",
     "supports_interoperability": "No",
-    "supports_reusability": "No"
+    "supports_reusability": "No",
+    "use_governance": {
+      "policy_url": "https://hrkoyama.github.io/rights/",
+      "scope": "Consult original per-resource terms before reuse. No blanket permission for AI training or third-party redistribution is inferred."
+    }
   },
   "id": "NMA-C-000023",
   "io_contract": {
@@ -2058,11 +2098,21 @@
     "Circular Alfven wave: full-state refinement",
     "hlld",
     "muscl",
-    "heun"
+    "heun",
+    "NMA-C-000023"
   ],
   "last_updated": "2026-12-21",
+  "license": {
+    "name": "Per-resource terms; no blanket license asserted",
+    "spdx_id": "NOASSERTION",
+    "url": "https://hrkoyama.github.io/rights/"
+  },
   "name": "Circular Alfven wave: full-state refinement",
   "persistent_id": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#NMA-C-000023",
+  "provider": {
+    "organization": "NaN — Numerical Methods Atlas",
+    "url": "https://hrkoyama.github.io/numerical-methods-atlas/"
+  },
   "relationships": [
     {
       "target": "NMA-P-000023",
@@ -2105,7 +2155,7 @@
 
 # Circular Alfven wave: full-state refinement
 
-Metadata record describing an atlas case resource. Evolve all eight conserved variables and compare circular polarization, including nonzero Bz/vz, against analytic cell means.
+Metadata record describing an atlas case resource. Evolve all eight conserved variables and compare circular polarization, including nonzero Bz/vz, against analytic cell means. These additional validation supplements are managed separately from the common 22-example registry. Receipts cover independent ZIP extraction, tests and every fixed input within each group. Changes of settings, methods or step sizes do not add independent physical problems. gamma5/3, periodic[0,1], rho1,p.1,Bx1,amplitude.1, speed1,T1,32/64/128 cells. Initialize/reference conserved analytic cell means; pressure recovered from means differs from constant pointwise pressure.
 
 ## Identity and scope
 

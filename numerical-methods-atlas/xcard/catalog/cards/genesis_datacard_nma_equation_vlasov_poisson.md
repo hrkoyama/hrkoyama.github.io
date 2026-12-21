@@ -2,9 +2,12 @@
 {
   "atlas": {
     "description": {
-      "en": "1D1V electrons and fixed neutralizing background. Separate weighted full-f particle,mesh and time approximations from the linear-reference scope.",
+      "en": "Metadata record describing an atlas equation resource. 1D1V electrons and fixed neutralizing background. Separate weighted full-f particle,mesh and time approximations from the linear-reference scope.",
       "ja": "1D1V電子と固定中性化背景。重み付き全分布PICの粒子・格子・時間近似と、線形参照の範囲を分けます。"
     },
+    "discovery_description_sources": [
+      "/atlas/name"
+    ],
     "legacy_id": "vlasov-poisson",
     "metadata_author_scope": "Authors/contact describe the atlas metadata, not authorship of third-party publications or software.",
     "missing_metadata": [
@@ -19,6 +22,10 @@
     "name": {
       "en": "Electrostatic Vlasov–Poisson equations",
       "ja": "静電Vlasov–Poisson方程式"
+    },
+    "original_metadata_description": {
+      "en": "1D1V electrons and fixed neutralizing background. Separate weighted full-f particle,mesh and time approximations from the linear-reference scope.",
+      "ja": "1D1V電子と固定中性化背景。重み付き全分布PICの粒子・格子・時間近似と、線形参照の範囲を分けます。"
     },
     "records": [
       {
@@ -79,6 +86,12 @@
         "access_level": "Open"
       }
     },
+    "citation": {
+      "scope": "Metadata entry; underlying sources retain their own authorship and citations.",
+      "title": "Electrostatic Vlasov–Poisson equations",
+      "url": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#nma-equation-vlasov-poisson"
+    },
+    "coverage": "Resource metadata for equation vlasov-poisson. Original Japanese/English records and scientific evidence scope are retained.",
     "discoverability": {
       "authors": [
         {
@@ -141,12 +154,13 @@
         "updated_date": "2026-12-21"
       },
       "dataset_description": {
-        "dataset_summary": "Metadata record for equation vlasov-poisson. Original scientific scope and rights are retained.",
+        "dataset_summary": "Metadata record describing an atlas equation resource. 1D1V electrons and fixed neutralizing background. Separate weighted full-f particle,mesh and time approximations from the linear-reference scope.",
         "keywords": [
           "equation",
           "vlasov-poisson",
           "静電Vlasov–Poisson方程式",
-          "Electrostatic Vlasov–Poisson equations"
+          "Electrostatic Vlasov–Poisson equations",
+          "nma-equation-vlasov-poisson"
         ]
       },
       "dataset_publisher": {
@@ -176,12 +190,36 @@
         "state": "Published"
       }
     },
+    "encoding": "UTF-8",
+    "formats": [
+      "JSON",
+      "Markdown"
+    ],
+    "product_type": "Data",
+    "schema_fields": [
+      "xCard",
+      "id",
+      "name",
+      "description",
+      "science",
+      "keywords",
+      "developed_by",
+      "persistent_id",
+      "relationships",
+      "io_contract",
+      "extension",
+      "atlas"
+    ],
     "supports_accessibility": "Yes",
     "supports_ai_usability": "No",
     "supports_discoverability": "Yes",
     "supports_governed_use": "No",
     "supports_interoperability": "No",
-    "supports_reusability": "No"
+    "supports_reusability": "No",
+    "use_governance": {
+      "policy_url": "https://hrkoyama.github.io/rights/",
+      "scope": "Consult original per-resource terms before reuse. No blanket permission for AI training or third-party redistribution is inferred."
+    }
   },
   "id": "nma-equation-vlasov-poisson",
   "io_contract": {
@@ -202,11 +240,21 @@
     "equation",
     "vlasov-poisson",
     "静電Vlasov–Poisson方程式",
-    "Electrostatic Vlasov–Poisson equations"
+    "Electrostatic Vlasov–Poisson equations",
+    "nma-equation-vlasov-poisson"
   ],
   "last_updated": "2026-12-21",
+  "license": {
+    "name": "Per-resource terms; no blanket license asserted",
+    "spdx_id": "NOASSERTION",
+    "url": "https://hrkoyama.github.io/rights/"
+  },
   "name": "Electrostatic Vlasov–Poisson equations",
   "persistent_id": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#nma-equation-vlasov-poisson",
+  "provider": {
+    "organization": "NaN — Numerical Methods Atlas",
+    "url": "https://hrkoyama.github.io/numerical-methods-atlas/"
+  },
   "relationships": [
     {
       "target": "NMA-C-000117",

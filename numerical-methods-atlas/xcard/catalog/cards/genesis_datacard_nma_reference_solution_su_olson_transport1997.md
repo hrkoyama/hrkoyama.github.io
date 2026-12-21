@@ -2,8 +2,17 @@
 {
   "atlas": {
     "description": {
-      "en": "Source-preserving metadata for reference-solution su-olson-transport1997. See the original record for evidence and limitations."
+      "en": "NaN metadata entry for the reference solution \"Su–Olson transport: primary2023author-provided analytical benchmark data\". Infinite symmetric1D angular transport/material exchange,epsilon1,no elastic scattering,cold initial state. Source Q1 for |x|<.5 and0<tau<10. Primary half-domain uses reflecting left and distant incoming-vacuum right; comparison times precede boundary influence. A separate matched periodic cell-mean companion uses physical x in [0,2*pi), c=epsilon=1, kappa4/8/16, N128/512/2048, Q0, initial I=V=1+.1cos(x), and t=kappa*s for s=0,.0625,.125,.25. Its IC/BC/source differ from the source-driven1997 benchmark; the FV, continuum-angular and diffusion comparisons within this companion use matched inputs. Actual comparison uses independently published analytical benchmark tables from the pinned2023primary-author repository,not trained outputs and not the primary transport method. Five-decimal rounding,raw shape/hash,finite coordinates,causal/homogeneous limits and exact source/normalization matching were qualified in the54check reference study. Original1997full text/tables were not directly verified; transcription versus regeneration is unknown. No source-off/general-scattering/global-angular-order certification. A separately recorded matched periodic companion qualifies an independently assembled continuum-space angular matrix before any primary mode probes:141 fixed checks include GL64/128 finite moment sensitivity, capacity-weighted generator identities, exact homogeneous k=0 exchange for epsilon.25/1/2, and two full GL128 final-vector comparisons with a separately written DOP853 derivative. The primary uses the actual FV stencil recovered by real cosine/sine probes and reconstructs all cell means. Both new matrix-action paths share scipy.sparse.linalg.expm_multiply(csr_matrix(t*A),initial,traceA=t*trace(A)); this shared primitive is not an independent primary time engine, and DOP853 qualifies only the reference propagation. The analytic diffusion limit includes material capacity epsilon+1. Initial F0 versus nonzero Fick flux is retained; asymptotic gates use only final scaled time s=.25. N grows as kappa squared and resolves the mean free path, so neither fixed-grid AP behavior nor the primary SSPRK2 temporal accuracy is certified. This companion does not supply the unread original1997 tables or replace the1996 Marshak-boundary reference. Reference type: numerical-reference. Model identifier: static-grey-transfer. Reference formula: epsilon*I_tau+mu*I_x+I=V+Q; V_tau=E-V; E=.5*integral_-1^1 I dmu; I=2U of Crilly2023Appendix4.1; conserved total epsilon*E+V. Separate periodic companion: epsilon*I_t+mu*I_x=kappa*(V-I), V_t=kappa*(E-V); F approximately -E_x/(3*kappa), (epsilon+1)*E_t approximately E_xx/(3*kappa). For h=2*pi/N, A_N=.1*sin(h/2)/(h/2), E_diff=V_diff=1+A_N*exp[-s/(3*(epsilon+1))]*cos(x), t=kappa*s. Published parameters: {\"compared_x_limit\": 6.0, \"compared_x_points\": 13, \"data_commit\": \"3e4f636299d62bc03f7118cfc884230c756f9d87\", \"elastic_scattering\": 0.0, \"epsilon\": 1.0, \"matched_periodic_companion\": {\"boundary\": \"periodic\", \"c\": 1.0, \"cells\": [128, 512, 2048], \"different_from_source_driven_1997_benchmark\": true, \"edition\": \"2026-11-24-r2\", \"effective_diffusivity\": \"1/[3*kappa*(epsilon+1)]\", \"epsilon\": 1.0, \"final_time_only_asymptotic_gates\": true, \"initial\": \"actual cell means of I=V=1+.1*cos(x), initial F=0\", \"kappa\": [4, 8, 16], \"ordinates\": 32, \"physical_domain\": [0.0, \"2*pi\"], \"physical_times\": \"t=kappa*s\", \"radiation_diffusivity\": \"1/(3*kappa)\", \"reference_angular_rules\": [64, 128], \"reference_qualification_checks\": 141, \"scaled_times\": [0.0, 0.0625, 0.125, 0.25], \"source\": 0.0}, \"raw_table_shape\": [15, 7], \"reference_times\": [0.1, 1.0, 3.16228], \"source_amplitude\": 1.0, \"source_half_width\": 0.5, \"source_off\": 10.0}."
     },
+    "discovery_description_sources": [
+      "/atlas/name",
+      "/atlas/records/0/assumptions",
+      "/atlas/records/0/reference_scope",
+      "/atlas/records/0/kind",
+      "/atlas/records/0/model",
+      "/atlas/records/0/formula",
+      "/atlas/records/0/parameters"
+    ],
     "legacy_id": "su-olson-transport1997",
     "metadata_author_scope": "Authors/contact describe the atlas metadata, not authorship of third-party publications or software.",
     "missing_metadata": [
@@ -18,6 +27,9 @@
     "name": {
       "en": "Su–Olson transport: primary2023author-provided analytical benchmark data",
       "ja": "Su–Olson輸送：2023著者公開の独立解析ベンチマーク表"
+    },
+    "original_metadata_description": {
+      "en": "Source-preserving metadata for reference-solution su-olson-transport1997. See the original record for evidence and limitations."
     },
     "records": [
       {
@@ -243,7 +255,7 @@
     },
     "verification_scope": "Metadata conversion only. Saved results are inherited evidence; no new scientific execution or full-text review."
   },
-  "description": "Metadata record describing an atlas reference-solution resource. Source-preserving metadata for reference-solution su-olson-transport1997. See the original record for evidence and limitations.",
+  "description": "NaN metadata entry for the reference solution \"Su–Olson transport: primary2023author-provided analytical benchmark data\". Infinite symmetric1D angular transport/material exchange,epsilon1,no elastic scattering,cold initial state. Source Q1 for |x|<.5 and0<tau<10. Primary half-domain uses reflecting left and distant incoming-vacuum right; comparison times precede boundary influence. A separate matched periodic cell-mean companion uses physical x in [0,2*pi), c=epsilon=1, kappa4/8/16, N128/512/2048, Q0, initial I=V=1+.1cos(x), and t=kappa*s for s=0,.0625,.125,.25. Its IC/BC/source differ from the source-driven1997 benchmark; the FV, continuum-angular and diffusion comparisons within this companion use matched inputs. Actual comparison uses independently published analytical benchmark tables from the pinned2023primary-author repository,not trained outputs and not the primary transport method. Five-decimal rounding,raw shape/hash,finite coordinates,causal/homogeneous limits and exact source/normalization matching were qualified in the54check reference study. Original1997full text/tables were not directly verified; transcription versus regeneration is unknown. No source-off/general-scattering/global-angular-order certification. A separately recorded matched periodic companion qualifies an independently assembled continuum-space angular matrix before any primary mode probes:141 fixed checks include GL64/128 finite moment sensitivity, capacity-weighted generator identities, exact homogeneous k=0 exchange for epsilon.25/1/2, and two full GL128 final-vector comparisons with a separately written DOP853 derivative. The primary uses the actual FV stencil recovered by real cosine/sine probes and reconstructs all cell means. Both new matrix-action paths share scipy.sparse.linalg.expm_multiply(csr_matrix(t*A),initial,traceA=t*trace(A)); this shared primitive is not an independent primary time engine, and DOP853 qualifies only the reference propagation. The analytic diffusion limit includes material capacity epsilon+1. Initial F0 versus nonzero Fick flux is retained; asymptotic gates use only final scaled time s=.25. N grows as kappa squared and resolves the mean free path, so neither fixed-grid AP behavior nor the primary SSPRK2 temporal accuracy is certified. This companion does not supply the unread original1997 tables or replace the1996 Marshak-boundary reference. Reference type: numerical-reference. Model identifier: static-grey-transfer. Reference formula: epsilon*I_tau+mu*I_x+I=V+Q; V_tau=E-V; E=.5*integral_-1^1 I dmu; I=2U of Crilly2023Appendix4.1; conserved total epsilon*E+V. Separate periodic companion: epsilon*I_t+mu*I_x=kappa*(V-I), V_t=kappa*(E-V); F approximately -E_x/(3*kappa), (epsilon+1)*E_t approximately E_xx/(3*kappa). For h=2*pi/N, A_N=.1*sin(h/2)/(h/2), E_diff=V_diff=1+A_N*exp[-s/(3*(epsilon+1))]*cos(x), t=kappa*s. Published parameters: {\"compared_x_limit\": 6.0, \"compared_x_points\": 13, \"data_commit\": \"3e4f636299d62bc03f7118cfc884230c756f9d87\", \"elastic_scattering\": 0.0, \"epsilon\": 1.0, \"matched_periodic_companion\": {\"boundary\": \"periodic\", \"c\": 1.0, \"cells\": [128, 512, 2048], \"different_from_source_driven_1997_benchmark\": true, \"edition\": \"2026-11-24-r2\", \"effective_diffusivity\": \"1/[3*kappa*(epsilon+1)]\", \"epsilon\": 1.0, \"final_time_only_asymptotic_gates\": true, \"initial\": \"actual cell means of I=V=1+.1*cos(x), initial F=0\", \"kappa\": [4, 8, 16], \"ordinates\": 32, \"physical_domain\": [0.0, \"2*pi\"], \"physical_times\": \"t=kappa*s\", \"radiation_diffusivity\": \"1/(3*kappa)\", \"reference_angular_rules\": [64, 128], \"reference_qualification_checks\": 141, \"scaled_times\": [0.0, 0.0625, 0.125, 0.25], \"source\": 0.0}, \"raw_table_shape\": [15, 7], \"reference_times\": [0.1, 1.0, 3.16228], \"source_amplitude\": 1.0, \"source_half_width\": 0.5, \"source_off\": 10.0}.",
   "developed_by": [
     "Hiroshi Koyama (NaN metadata)"
   ],
@@ -256,6 +268,12 @@
         "access_level": "Open"
       }
     },
+    "citation": {
+      "scope": "Metadata entry; underlying sources retain their own authorship and citations.",
+      "title": "Su–Olson transport: primary2023author-provided analytical benchmark data",
+      "url": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#nma-reference-solution-su-olson-transport1997"
+    },
+    "coverage": "Resource metadata for reference-solution su-olson-transport1997. Original Japanese/English records and scientific evidence scope are retained.",
     "discoverability": {
       "authors": [
         {
@@ -318,12 +336,13 @@
         "updated_date": "2026-12-21"
       },
       "dataset_description": {
-        "dataset_summary": "Metadata record for reference-solution su-olson-transport1997. Original scientific scope and rights are retained.",
+        "dataset_summary": "NaN metadata entry for the reference solution \"Su–Olson transport: primary2023author-provided analytical benchmark data\". Infinite symmetric1D angular transport/material exchange,epsilon1,no elastic scattering,cold initial state. Source Q1 for |x|<.5 and0<tau<10. Primary half-domain uses reflecting left and distant incoming-vacuum right; comparison times precede boundary influence. A separate matched periodic cell-mean companion uses physical x in [0,2*pi), c=epsilon=1, kappa4/8/16, N128/512/2048, Q0, initial I=V=1+.1cos(x), and t=kappa*s for s=0,.0625,.125,.25. Its IC/BC/source differ from the source-driven1997 benchmark; the FV, continuum-angular and diffusion comparisons within this companion use matched inputs. Actual comparison uses independently published analytical benchmark tables from the pinned2023primary-author repository,not trained outputs and not the primary transport method. Five-decimal rounding,raw shape/hash,finite coordinates,causal/homogeneous limits and exact source/normalization matching were qualified in the54check reference study. Original1997full text/tables were not directly verified; transcription versus regeneration is unknown. No source-off/general-scattering/global-angular-order certification. A separately recorded matched periodic companion qualifies an independently assembled continuum-space angular matrix before any primary mode probes:141 fixed checks include GL64/128 finite moment sensitivity, capacity-weighted generator identities, exact homogeneous k=0 exchange for epsilon.25/1/2, and two full GL128 final-vector comparisons with a separately written DOP853 derivative. The primary uses the actual FV stencil recovered by real cosine/sine probes and reconstructs all cell means. Both new matrix-action paths share scipy.sparse.linalg.expm_multiply(csr_matrix(t*A),initial,traceA=t*trace(A)); this shared primitive is not an independent primary time engine, and DOP853 qualifies only the reference propagation. The analytic diffusion limit includes material capacity epsilon+1. Initial F0 versus nonzero Fick flux is retained; asymptotic gates use only final scaled time s=.25. N grows as kappa squared and resolves the mean free path, so neither fixed-grid AP behavior nor the primary SSPRK2 temporal accuracy is certified. This companion does not supply the unread original1997 tables or replace the1996 Marshak-boundary reference. Reference type: numerical-reference. Model identifier: static-grey-transfer. Reference formula: epsilon*I_tau+mu*I_x+I=V+Q; V_tau=E-V; E=.5*integral_-1^1 I dmu; I=2U of Crilly2023Appendix4.1; conserved total epsilon*E+V. Separate periodic companion: epsilon*I_t+mu*I_x=kappa*(V-I), V_t=kappa*(E-V); F approximately -E_x/(3*kappa), (epsilon+1)*E_t approximately E_xx/(3*kappa). For h=2*pi/N, A_N=.1*sin(h/2)/(h/2), E_diff=V_diff=1+A_N*exp[-s/(3*(epsilon+1))]*cos(x), t=kappa*s. Published parameters: {\"compared_x_limit\": 6.0, \"compared_x_points\": 13, \"data_commit\": \"3e4f636299d62bc03f7118cfc884230c756f9d87\", \"elastic_scattering\": 0.0, \"epsilon\": 1.0, \"matched_periodic_companion\": {\"boundary\": \"periodic\", \"c\": 1.0, \"cells\": [128, 512, 2048], \"different_from_source_driven_1997_benchmark\": true, \"edition\": \"2026-11-24-r2\", \"effective_diffusivity\": \"1/[3*kappa*(epsilon+1)]\", \"epsilon\": 1.0, \"final_time_only_asymptotic_gates\": true, \"initial\": \"actual cell means of I=V=1+.1*cos(x), initial F=0\", \"kappa\": [4, 8, 16], \"ordinates\": 32, \"physical_domain\": [0.0, \"2*pi\"], \"physical_times\": \"t=kappa*s\", \"radiation_diffusivity\": \"1/(3*kappa)\", \"reference_angular_rules\": [64, 128], \"reference_qualification_checks\": 141, \"scaled_times\": [0.0, 0.0625, 0.125, 0.25], \"source\": 0.0}, \"raw_table_shape\": [15, 7], \"reference_times\": [0.1, 1.0, 3.16228], \"source_amplitude\": 1.0, \"source_half_width\": 0.5, \"source_off\": 10.0}.",
         "keywords": [
           "reference-solution",
           "su-olson-transport1997",
           "Su–Olson輸送：2023著者公開の独立解析ベンチマーク表",
-          "Su–Olson transport: primary2023author-provided analytical benchmark data"
+          "Su–Olson transport: primary2023author-provided analytical benchmark data",
+          "nma-reference-solution-su-olson-transport1997"
         ]
       },
       "dataset_publisher": {
@@ -353,12 +372,36 @@
         "state": "Published"
       }
     },
+    "encoding": "UTF-8",
+    "formats": [
+      "JSON",
+      "Markdown"
+    ],
+    "product_type": "Data",
+    "schema_fields": [
+      "xCard",
+      "id",
+      "name",
+      "description",
+      "science",
+      "keywords",
+      "developed_by",
+      "persistent_id",
+      "relationships",
+      "io_contract",
+      "extension",
+      "atlas"
+    ],
     "supports_accessibility": "Yes",
     "supports_ai_usability": "No",
     "supports_discoverability": "Yes",
     "supports_governed_use": "No",
     "supports_interoperability": "No",
-    "supports_reusability": "No"
+    "supports_reusability": "No",
+    "use_governance": {
+      "policy_url": "https://hrkoyama.github.io/rights/",
+      "scope": "Consult original per-resource terms before reuse. No blanket permission for AI training or third-party redistribution is inferred."
+    }
   },
   "id": "nma-reference-solution-su-olson-transport1997",
   "io_contract": {
@@ -379,11 +422,21 @@
     "reference-solution",
     "su-olson-transport1997",
     "Su–Olson輸送：2023著者公開の独立解析ベンチマーク表",
-    "Su–Olson transport: primary2023author-provided analytical benchmark data"
+    "Su–Olson transport: primary2023author-provided analytical benchmark data",
+    "nma-reference-solution-su-olson-transport1997"
   ],
   "last_updated": "2026-12-21",
+  "license": {
+    "name": "Per-resource terms; no blanket license asserted",
+    "spdx_id": "NOASSERTION",
+    "url": "https://hrkoyama.github.io/rights/"
+  },
   "name": "Su–Olson transport: primary2023author-provided analytical benchmark data",
   "persistent_id": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#nma-reference-solution-su-olson-transport1997",
+  "provider": {
+    "organization": "NaN — Numerical Methods Atlas",
+    "url": "https://hrkoyama.github.io/numerical-methods-atlas/"
+  },
   "relationships": [],
   "science": [
     "applied-mathematics",
@@ -400,7 +453,7 @@
 
 # Su–Olson transport: primary2023author-provided analytical benchmark data
 
-Metadata record describing an atlas reference-solution resource. Source-preserving metadata for reference-solution su-olson-transport1997. See the original record for evidence and limitations.
+NaN metadata entry for the reference solution "Su–Olson transport: primary2023author-provided analytical benchmark data". Infinite symmetric1D angular transport/material exchange,epsilon1,no elastic scattering,cold initial state. Source Q1 for |x|<.5 and0<tau<10. Primary half-domain uses reflecting left and distant incoming-vacuum right; comparison times precede boundary influence. A separate matched periodic cell-mean companion uses physical x in [0,2*pi), c=epsilon=1, kappa4/8/16, N128/512/2048, Q0, initial I=V=1+.1cos(x), and t=kappa*s for s=0,.0625,.125,.25. Its IC/BC/source differ from the source-driven1997 benchmark; the FV, continuum-angular and diffusion comparisons within this companion use matched inputs. Actual comparison uses independently published analytical benchmark tables from the pinned2023primary-author repository,not trained outputs and not the primary transport method. Five-decimal rounding,raw shape/hash,finite coordinates,causal/homogeneous limits and exact source/normalization matching were qualified in the54check reference study. Original1997full text/tables were not directly verified; transcription versus regeneration is unknown. No source-off/general-scattering/global-angular-order certification. A separately recorded matched periodic companion qualifies an independently assembled continuum-space angular matrix before any primary mode probes:141 fixed checks include GL64/128 finite moment sensitivity, capacity-weighted generator identities, exact homogeneous k=0 exchange for epsilon.25/1/2, and two full GL128 final-vector comparisons with a separately written DOP853 derivative. The primary uses the actual FV stencil recovered by real cosine/sine probes and reconstructs all cell means. Both new matrix-action paths share scipy.sparse.linalg.expm_multiply(csr_matrix(t*A),initial,traceA=t*trace(A)); this shared primitive is not an independent primary time engine, and DOP853 qualifies only the reference propagation. The analytic diffusion limit includes material capacity epsilon+1. Initial F0 versus nonzero Fick flux is retained; asymptotic gates use only final scaled time s=.25. N grows as kappa squared and resolves the mean free path, so neither fixed-grid AP behavior nor the primary SSPRK2 temporal accuracy is certified. This companion does not supply the unread original1997 tables or replace the1996 Marshak-boundary reference. Reference type: numerical-reference. Model identifier: static-grey-transfer. Reference formula: epsilon*I_tau+mu*I_x+I=V+Q; V_tau=E-V; E=.5*integral_-1^1 I dmu; I=2U of Crilly2023Appendix4.1; conserved total epsilon*E+V. Separate periodic companion: epsilon*I_t+mu*I_x=kappa*(V-I), V_t=kappa*(E-V); F approximately -E_x/(3*kappa), (epsilon+1)*E_t approximately E_xx/(3*kappa). For h=2*pi/N, A_N=.1*sin(h/2)/(h/2), E_diff=V_diff=1+A_N*exp[-s/(3*(epsilon+1))]*cos(x), t=kappa*s. Published parameters: {"compared_x_limit": 6.0, "compared_x_points": 13, "data_commit": "3e4f636299d62bc03f7118cfc884230c756f9d87", "elastic_scattering": 0.0, "epsilon": 1.0, "matched_periodic_companion": {"boundary": "periodic", "c": 1.0, "cells": [128, 512, 2048], "different_from_source_driven_1997_benchmark": true, "edition": "2026-11-24-r2", "effective_diffusivity": "1/[3*kappa*(epsilon+1)]", "epsilon": 1.0, "final_time_only_asymptotic_gates": true, "initial": "actual cell means of I=V=1+.1*cos(x), initial F=0", "kappa": [4, 8, 16], "ordinates": 32, "physical_domain": [0.0, "2*pi"], "physical_times": "t=kappa*s", "radiation_diffusivity": "1/(3*kappa)", "reference_angular_rules": [64, 128], "reference_qualification_checks": 141, "scaled_times": [0.0, 0.0625, 0.125, 0.25], "source": 0.0}, "raw_table_shape": [15, 7], "reference_times": [0.1, 1.0, 3.16228], "source_amplitude": 1.0, "source_half_width": 0.5, "source_off": 10.0}.
 
 ## Identity and scope
 

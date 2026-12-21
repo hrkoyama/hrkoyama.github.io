@@ -3,8 +3,13 @@
   "atlas": {
     "bibliographic_key": "https://arxiv.org/abs/1705.02274v2",
     "description": {
-      "en": "Research preprint arXiv:1705.02274v2, revised 22 July 2017. Related journal DOI 10.1109/TAP.2018.2869617; journal full text not inspected."
+      "en": "Metadata record describing an atlas bibliography resource. Research preprint arXiv:1705.02274v2, revised 22 July 2017. Related journal DOI 10.1109/TAP.2018.2869617; journal full text not inspected. Authors as recorded: Fadime Bekmambetova and Xinyue Zhang and Piero Triverio. Recorded source review scope: Research preprint v2, selected full-text sections III A–B, energy equation (26), strict CFL equation (35), and PEC boundary discussion. Applied here to the source-free 2D TMz reduction; no subgridding implementation. This is a bibliographic metadata record; it does not grant access or assert reproduction of the cited work."
     },
+    "discovery_description_sources": [
+      "/atlas/name",
+      "/atlas/records/0/author",
+      "/atlas/records/0/source_review/scope"
+    ],
     "legacy_id": "b479066a554d22f3eb326e62",
     "metadata_author_scope": "Authors/contact describe the atlas metadata, not authorship of third-party publications or software.",
     "missing_metadata": [
@@ -18,6 +23,9 @@
     },
     "name": {
       "en": "A Dissipation Theory for Three-Dimensional FDTD with Application to Stability Analysis and Subgridding"
+    },
+    "original_metadata_description": {
+      "en": "Research preprint arXiv:1705.02274v2, revised 22 July 2017. Related journal DOI 10.1109/TAP.2018.2869617; journal full text not inspected."
     },
     "records": [
       {
@@ -77,7 +85,7 @@
     "urls": {},
     "verification_scope": "Metadata conversion only. Saved results are inherited evidence; no new scientific execution or full-text review."
   },
-  "description": "Metadata record describing an atlas bibliography resource. Research preprint arXiv:1705.02274v2, revised 22 July 2017. Related journal DOI 10.1109/TAP.2018.2869617; journal full text not inspected.",
+  "description": "Metadata record describing an atlas bibliography resource. Research preprint arXiv:1705.02274v2, revised 22 July 2017. Related journal DOI 10.1109/TAP.2018.2869617; journal full text not inspected. Authors as recorded: Fadime Bekmambetova and Xinyue Zhang and Piero Triverio. Recorded source review scope: Research preprint v2, selected full-text sections III A–B, energy equation (26), strict CFL equation (35), and PEC boundary discussion. Applied here to the source-free 2D TMz reduction; no subgridding implementation. This is a bibliographic metadata record; it does not grant access or assert reproduction of the cited work.",
   "developed_by": [
     "Hiroshi Koyama (NaN metadata)"
   ],
@@ -90,6 +98,12 @@
         "access_level": "Open"
       }
     },
+    "citation": {
+      "scope": "Metadata entry; underlying sources retain their own authorship and citations.",
+      "title": "A Dissipation Theory for Three-Dimensional FDTD with Application to Stability Analysis and Subgridding",
+      "url": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#nma-bibliography-b479066a554d22f3eb326e62"
+    },
+    "coverage": "Resource metadata for bibliography b479066a554d22f3eb326e62. Original Japanese/English records and scientific evidence scope are retained.",
     "discoverability": {
       "authors": [
         {
@@ -152,11 +166,12 @@
         "updated_date": "2026-12-21"
       },
       "dataset_description": {
-        "dataset_summary": "Metadata record for bibliography b479066a554d22f3eb326e62. Original scientific scope and rights are retained.",
+        "dataset_summary": "Metadata record describing an atlas bibliography resource. Research preprint arXiv:1705.02274v2, revised 22 July 2017. Related journal DOI 10.1109/TAP.2018.2869617; journal full text not inspected. Authors as recorded: Fadime Bekmambetova and Xinyue Zhang and Piero Triverio. Recorded source review scope: Research preprint v2, selected full-text sections III A–B, energy equation (26), strict CFL equation (35), and PEC boundary discussion. Applied here to the source-free 2D TMz reduction; no subgridding implementation. This is a bibliographic metadata record; it does not grant access or assert reproduction of the cited work.",
         "keywords": [
           "bibliography",
           "b479066a554d22f3eb326e62",
-          "A Dissipation Theory for Three-Dimensional FDTD with Application to Stability Analysis and Subgridding"
+          "A Dissipation Theory for Three-Dimensional FDTD with Application to Stability Analysis and Subgridding",
+          "nma-bibliography-b479066a554d22f3eb326e62"
         ]
       },
       "dataset_publisher": {
@@ -186,12 +201,36 @@
         "state": "Published"
       }
     },
+    "encoding": "UTF-8",
+    "formats": [
+      "JSON",
+      "Markdown"
+    ],
+    "product_type": "Data",
+    "schema_fields": [
+      "xCard",
+      "id",
+      "name",
+      "description",
+      "science",
+      "keywords",
+      "developed_by",
+      "persistent_id",
+      "relationships",
+      "io_contract",
+      "extension",
+      "atlas"
+    ],
     "supports_accessibility": "Yes",
     "supports_ai_usability": "No",
     "supports_discoverability": "Yes",
     "supports_governed_use": "No",
     "supports_interoperability": "No",
-    "supports_reusability": "No"
+    "supports_reusability": "No",
+    "use_governance": {
+      "policy_url": "https://hrkoyama.github.io/rights/",
+      "scope": "Consult original per-resource terms before reuse. No blanket permission for AI training or third-party redistribution is inferred."
+    }
   },
   "id": "nma-bibliography-b479066a554d22f3eb326e62",
   "io_contract": {
@@ -211,11 +250,21 @@
   "keywords": [
     "bibliography",
     "b479066a554d22f3eb326e62",
-    "A Dissipation Theory for Three-Dimensional FDTD with Application to Stability Analysis and Subgridding"
+    "A Dissipation Theory for Three-Dimensional FDTD with Application to Stability Analysis and Subgridding",
+    "nma-bibliography-b479066a554d22f3eb326e62"
   ],
   "last_updated": "2026-12-21",
+  "license": {
+    "name": "Per-resource terms; no blanket license asserted",
+    "spdx_id": "NOASSERTION",
+    "url": "https://hrkoyama.github.io/rights/"
+  },
   "name": "A Dissipation Theory for Three-Dimensional FDTD with Application to Stability Analysis and Subgridding",
   "persistent_id": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#nma-bibliography-b479066a554d22f3eb326e62",
+  "provider": {
+    "organization": "NaN — Numerical Methods Atlas",
+    "url": "https://hrkoyama.github.io/numerical-methods-atlas/"
+  },
   "relationships": [],
   "science": [
     "applied-mathematics",
@@ -232,7 +281,7 @@
 
 # A Dissipation Theory for Three-Dimensional FDTD with Application to Stability Analysis and Subgridding
 
-Metadata record describing an atlas bibliography resource. Research preprint arXiv:1705.02274v2, revised 22 July 2017. Related journal DOI 10.1109/TAP.2018.2869617; journal full text not inspected.
+Metadata record describing an atlas bibliography resource. Research preprint arXiv:1705.02274v2, revised 22 July 2017. Related journal DOI 10.1109/TAP.2018.2869617; journal full text not inspected. Authors as recorded: Fadime Bekmambetova and Xinyue Zhang and Piero Triverio. Recorded source review scope: Research preprint v2, selected full-text sections III A–B, energy equation (26), strict CFL equation (35), and PEC boundary discussion. Applied here to the source-free 2D TMz reduction; no subgridding implementation. This is a bibliographic metadata record; it does not grant access or assert reproduction of the cited work.
 
 ## Identity and scope
 

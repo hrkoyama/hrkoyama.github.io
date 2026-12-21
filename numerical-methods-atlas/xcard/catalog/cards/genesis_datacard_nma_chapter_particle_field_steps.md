@@ -2,8 +2,14 @@
 {
   "atlas": {
     "description": {
-      "en": "Source-preserving metadata for chapter particle-field-steps. See the original record for evidence and limitations."
+      "en": "NaN metadata entry for the chapter \"Particles and long-range fields: assignment, kernels and translations\". Linked methods: Cloud-in-cell assignment and interpolation; FFT particle–mesh forces; Barnes–Hut octree; Monopole and second-moment expansion; P³M short-range correction; TreePM force splitting; Fast multipole translations; Particle mesh Ewald / PME; Smooth particle mesh Ewald / SPME. Linked code: Periodic PM particles: mass, internal force and mesh field; Independently coded PIC spatial pipeline; Warm PIC linear Landau damping; Warm PIC two-stream initial growth; Cloud-in-cell assignment and interpolation — code and checks; FFT particle–mesh forces — code and checks; Barnes–Hut: 192 particles against direct summation; Short-time32body dynamics from a cold Plummer-density sample; Barnes–Hut octree — code and checks; Monopole and second-moment expansion — code and checks; 2D logarithmic FMM with M2M, M2L and L2L; FMM: direct and analytic references, order and tree depth; Actual3D1/r FMM: multilevel translations, force and ownership; Fast multipole translations — code and checks; Mesh/order convergence of B-spline smooth PME; SPME: mesh, interpolation order, mesh phase and conservation; Particle mesh Ewald / PME — code and checks; Smooth particle mesh Ewald / SPME — code and checks. Scope of linked resources: Periodic CIC–FFT–CIC calculation for 19 particles stored explicitly in input JSON. Check mass, net internal force, single-particle self-force and integer-box translation; separately compare a sinusoidal density with analytic periodic Poisson fields."
     },
+    "discovery_description_sources": [
+      "/atlas/name",
+      "/atlas/records/0/resource_navigation/groups/methods",
+      "/atlas/records/0/resource_navigation/groups/code",
+      "/atlas/records/0/resource_navigation/groups/code"
+    ],
     "legacy_id": "particle-field-steps",
     "metadata_author_scope": "Authors/contact describe the atlas metadata, not authorship of third-party publications or software.",
     "missing_metadata": [
@@ -18,6 +24,9 @@
     "name": {
       "en": "Particles and long-range fields: assignment, kernels and translations",
       "ja": "粒子と遠距離場：割当て・核・展開移動"
+    },
+    "original_metadata_description": {
+      "en": "Source-preserving metadata for chapter particle-field-steps. See the original record for evidence and limitations."
     },
     "records": [
       {
@@ -582,7 +591,7 @@
     },
     "verification_scope": "Metadata conversion only. Saved results are inherited evidence; no new scientific execution or full-text review."
   },
-  "description": "Metadata record describing an atlas chapter resource. Source-preserving metadata for chapter particle-field-steps. See the original record for evidence and limitations.",
+  "description": "NaN metadata entry for the chapter \"Particles and long-range fields: assignment, kernels and translations\". Linked methods: Cloud-in-cell assignment and interpolation; FFT particle–mesh forces; Barnes–Hut octree; Monopole and second-moment expansion; P³M short-range correction; TreePM force splitting; Fast multipole translations; Particle mesh Ewald / PME; Smooth particle mesh Ewald / SPME. Linked code: Periodic PM particles: mass, internal force and mesh field; Independently coded PIC spatial pipeline; Warm PIC linear Landau damping; Warm PIC two-stream initial growth; Cloud-in-cell assignment and interpolation — code and checks; FFT particle–mesh forces — code and checks; Barnes–Hut: 192 particles against direct summation; Short-time32body dynamics from a cold Plummer-density sample; Barnes–Hut octree — code and checks; Monopole and second-moment expansion — code and checks; 2D logarithmic FMM with M2M, M2L and L2L; FMM: direct and analytic references, order and tree depth; Actual3D1/r FMM: multilevel translations, force and ownership; Fast multipole translations — code and checks; Mesh/order convergence of B-spline smooth PME; SPME: mesh, interpolation order, mesh phase and conservation; Particle mesh Ewald / PME — code and checks; Smooth particle mesh Ewald / SPME — code and checks. Scope of linked resources: Periodic CIC–FFT–CIC calculation for 19 particles stored explicitly in input JSON. Check mass, net internal force, single-particle self-force and integer-box translation; separately compare a sinusoidal density with analytic periodic Poisson fields.",
   "developed_by": [
     "Hiroshi Koyama (NaN metadata)"
   ],
@@ -595,6 +604,12 @@
         "access_level": "Open"
       }
     },
+    "citation": {
+      "scope": "Metadata entry; underlying sources retain their own authorship and citations.",
+      "title": "Particles and long-range fields: assignment, kernels and translations",
+      "url": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#nma-chapter-particle-field-steps"
+    },
+    "coverage": "Resource metadata for chapter particle-field-steps. Original Japanese/English records and scientific evidence scope are retained.",
     "discoverability": {
       "authors": [
         {
@@ -657,12 +672,13 @@
         "updated_date": "2026-12-21"
       },
       "dataset_description": {
-        "dataset_summary": "Metadata record for chapter particle-field-steps. Original scientific scope and rights are retained.",
+        "dataset_summary": "NaN metadata entry for the chapter \"Particles and long-range fields: assignment, kernels and translations\". Linked methods: Cloud-in-cell assignment and interpolation; FFT particle–mesh forces; Barnes–Hut octree; Monopole and second-moment expansion; P³M short-range correction; TreePM force splitting; Fast multipole translations; Particle mesh Ewald / PME; Smooth particle mesh Ewald / SPME. Linked code: Periodic PM particles: mass, internal force and mesh field; Independently coded PIC spatial pipeline; Warm PIC linear Landau damping; Warm PIC two-stream initial growth; Cloud-in-cell assignment and interpolation — code and checks; FFT particle–mesh forces — code and checks; Barnes–Hut: 192 particles against direct summation; Short-time32body dynamics from a cold Plummer-density sample; Barnes–Hut octree — code and checks; Monopole and second-moment expansion — code and checks; 2D logarithmic FMM with M2M, M2L and L2L; FMM: direct and analytic references, order and tree depth; Actual3D1/r FMM: multilevel translations, force and ownership; Fast multipole translations — code and checks; Mesh/order convergence of B-spline smooth PME; SPME: mesh, interpolation order, mesh phase and conservation; Particle mesh Ewald / PME — code and checks; Smooth particle mesh Ewald / SPME — code and checks. Scope of linked resources: Periodic CIC–FFT–CIC calculation for 19 particles stored explicitly in input JSON. Check mass, net internal force, single-particle self-force and integer-box translation; separately compare a sinusoidal density with analytic periodic Poisson fields.",
         "keywords": [
           "chapter",
           "particle-field-steps",
           "粒子と遠距離場：割当て・核・展開移動",
-          "Particles and long-range fields: assignment, kernels and translations"
+          "Particles and long-range fields: assignment, kernels and translations",
+          "nma-chapter-particle-field-steps"
         ]
       },
       "dataset_publisher": {
@@ -692,12 +708,36 @@
         "state": "Published"
       }
     },
+    "encoding": "UTF-8",
+    "formats": [
+      "JSON",
+      "Markdown"
+    ],
+    "product_type": "Data",
+    "schema_fields": [
+      "xCard",
+      "id",
+      "name",
+      "description",
+      "science",
+      "keywords",
+      "developed_by",
+      "persistent_id",
+      "relationships",
+      "io_contract",
+      "extension",
+      "atlas"
+    ],
     "supports_accessibility": "Yes",
     "supports_ai_usability": "No",
     "supports_discoverability": "Yes",
     "supports_governed_use": "No",
     "supports_interoperability": "No",
-    "supports_reusability": "No"
+    "supports_reusability": "No",
+    "use_governance": {
+      "policy_url": "https://hrkoyama.github.io/rights/",
+      "scope": "Consult original per-resource terms before reuse. No blanket permission for AI training or third-party redistribution is inferred."
+    }
   },
   "id": "nma-chapter-particle-field-steps",
   "io_contract": {
@@ -718,11 +758,21 @@
     "chapter",
     "particle-field-steps",
     "粒子と遠距離場：割当て・核・展開移動",
-    "Particles and long-range fields: assignment, kernels and translations"
+    "Particles and long-range fields: assignment, kernels and translations",
+    "nma-chapter-particle-field-steps"
   ],
   "last_updated": "2026-12-21",
+  "license": {
+    "name": "Per-resource terms; no blanket license asserted",
+    "spdx_id": "NOASSERTION",
+    "url": "https://hrkoyama.github.io/rights/"
+  },
   "name": "Particles and long-range fields: assignment, kernels and translations",
   "persistent_id": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#nma-chapter-particle-field-steps",
+  "provider": {
+    "organization": "NaN — Numerical Methods Atlas",
+    "url": "https://hrkoyama.github.io/numerical-methods-atlas/"
+  },
   "relationships": [],
   "science": [
     "applied-mathematics",
@@ -739,7 +789,7 @@
 
 # Particles and long-range fields: assignment, kernels and translations
 
-Metadata record describing an atlas chapter resource. Source-preserving metadata for chapter particle-field-steps. See the original record for evidence and limitations.
+NaN metadata entry for the chapter "Particles and long-range fields: assignment, kernels and translations". Linked methods: Cloud-in-cell assignment and interpolation; FFT particle–mesh forces; Barnes–Hut octree; Monopole and second-moment expansion; P³M short-range correction; TreePM force splitting; Fast multipole translations; Particle mesh Ewald / PME; Smooth particle mesh Ewald / SPME. Linked code: Periodic PM particles: mass, internal force and mesh field; Independently coded PIC spatial pipeline; Warm PIC linear Landau damping; Warm PIC two-stream initial growth; Cloud-in-cell assignment and interpolation — code and checks; FFT particle–mesh forces — code and checks; Barnes–Hut: 192 particles against direct summation; Short-time32body dynamics from a cold Plummer-density sample; Barnes–Hut octree — code and checks; Monopole and second-moment expansion — code and checks; 2D logarithmic FMM with M2M, M2L and L2L; FMM: direct and analytic references, order and tree depth; Actual3D1/r FMM: multilevel translations, force and ownership; Fast multipole translations — code and checks; Mesh/order convergence of B-spline smooth PME; SPME: mesh, interpolation order, mesh phase and conservation; Particle mesh Ewald / PME — code and checks; Smooth particle mesh Ewald / SPME — code and checks. Scope of linked resources: Periodic CIC–FFT–CIC calculation for 19 particles stored explicitly in input JSON. Check mass, net internal force, single-particle self-force and integer-box translation; separately compare a sinusoidal density with analytic periodic Poisson fields.
 
 ## Identity and scope
 

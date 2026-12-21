@@ -2,8 +2,15 @@
 {
   "atlas": {
     "description": {
-      "en": "Source-preserving metadata for release-group lbm-taylor-green. See the original record for evidence and limitations."
+      "en": "NaN metadata entry for the release group \"LBM Taylor–Green vortex and finite-Mach errors\". Use the exact periodic vortex to examine coupled grid/time/Mach errors and amplitude effects. Published edition: 2026-11-24. Fixed case identifiers: lbm-taylor-green. Tests reported by the existing release record: 22."
     },
+    "discovery_description_sources": [
+      "/atlas/name",
+      "/atlas/records/0/intro",
+      "/atlas/records/0/edition",
+      "/atlas/records/0/case_ids",
+      "/atlas/records/0/passed_tests"
+    ],
     "legacy_id": "lbm-taylor-green",
     "metadata_author_scope": "Authors/contact describe the atlas metadata, not authorship of third-party publications or software.",
     "missing_metadata": [
@@ -18,6 +25,9 @@
     "name": {
       "en": "LBM Taylor–Green vortex and finite-Mach errors",
       "ja": "LBMのTaylor–Green渦と低Mach誤差"
+    },
+    "original_metadata_description": {
+      "en": "Source-preserving metadata for release-group lbm-taylor-green. See the original record for evidence and limitations."
     },
     "records": [
       {
@@ -60,7 +70,7 @@
     "urls": {},
     "verification_scope": "Metadata conversion only. Saved results are inherited evidence; no new scientific execution or full-text review."
   },
-  "description": "Metadata record describing an atlas release-group resource. Source-preserving metadata for release-group lbm-taylor-green. See the original record for evidence and limitations.",
+  "description": "NaN metadata entry for the release group \"LBM Taylor–Green vortex and finite-Mach errors\". Use the exact periodic vortex to examine coupled grid/time/Mach errors and amplitude effects. Published edition: 2026-11-24. Fixed case identifiers: lbm-taylor-green. Tests reported by the existing release record: 22.",
   "developed_by": [
     "Hiroshi Koyama (NaN metadata)"
   ],
@@ -73,6 +83,12 @@
         "access_level": "Open"
       }
     },
+    "citation": {
+      "scope": "Metadata entry; underlying sources retain their own authorship and citations.",
+      "title": "LBM Taylor–Green vortex and finite-Mach errors",
+      "url": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#nma-release-group-lbm-taylor-green"
+    },
+    "coverage": "Resource metadata for release-group lbm-taylor-green. Original Japanese/English records and scientific evidence scope are retained.",
     "discoverability": {
       "authors": [
         {
@@ -135,12 +151,13 @@
         "updated_date": "2026-12-21"
       },
       "dataset_description": {
-        "dataset_summary": "Metadata record for release-group lbm-taylor-green. Original scientific scope and rights are retained.",
+        "dataset_summary": "NaN metadata entry for the release group \"LBM Taylor–Green vortex and finite-Mach errors\". Use the exact periodic vortex to examine coupled grid/time/Mach errors and amplitude effects. Published edition: 2026-11-24. Fixed case identifiers: lbm-taylor-green. Tests reported by the existing release record: 22.",
         "keywords": [
           "release-group",
           "lbm-taylor-green",
           "LBMのTaylor–Green渦と低Mach誤差",
-          "LBM Taylor–Green vortex and finite-Mach errors"
+          "LBM Taylor–Green vortex and finite-Mach errors",
+          "nma-release-group-lbm-taylor-green"
         ]
       },
       "dataset_publisher": {
@@ -170,12 +187,36 @@
         "state": "Published"
       }
     },
+    "encoding": "UTF-8",
+    "formats": [
+      "JSON",
+      "Markdown"
+    ],
+    "product_type": "Data",
+    "schema_fields": [
+      "xCard",
+      "id",
+      "name",
+      "description",
+      "science",
+      "keywords",
+      "developed_by",
+      "persistent_id",
+      "relationships",
+      "io_contract",
+      "extension",
+      "atlas"
+    ],
     "supports_accessibility": "Yes",
     "supports_ai_usability": "No",
     "supports_discoverability": "Yes",
     "supports_governed_use": "No",
     "supports_interoperability": "No",
-    "supports_reusability": "No"
+    "supports_reusability": "No",
+    "use_governance": {
+      "policy_url": "https://hrkoyama.github.io/rights/",
+      "scope": "Consult original per-resource terms before reuse. No blanket permission for AI training or third-party redistribution is inferred."
+    }
   },
   "id": "nma-release-group-lbm-taylor-green",
   "io_contract": {
@@ -196,11 +237,21 @@
     "release-group",
     "lbm-taylor-green",
     "LBMのTaylor–Green渦と低Mach誤差",
-    "LBM Taylor–Green vortex and finite-Mach errors"
+    "LBM Taylor–Green vortex and finite-Mach errors",
+    "nma-release-group-lbm-taylor-green"
   ],
   "last_updated": "2026-12-21",
+  "license": {
+    "name": "Per-resource terms; no blanket license asserted",
+    "spdx_id": "NOASSERTION",
+    "url": "https://hrkoyama.github.io/rights/"
+  },
   "name": "LBM Taylor–Green vortex and finite-Mach errors",
   "persistent_id": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#nma-release-group-lbm-taylor-green",
+  "provider": {
+    "organization": "NaN — Numerical Methods Atlas",
+    "url": "https://hrkoyama.github.io/numerical-methods-atlas/"
+  },
   "relationships": [],
   "science": [
     "applied-mathematics",
@@ -217,7 +268,7 @@
 
 # LBM Taylor–Green vortex and finite-Mach errors
 
-Metadata record describing an atlas release-group resource. Source-preserving metadata for release-group lbm-taylor-green. See the original record for evidence and limitations.
+NaN metadata entry for the release group "LBM Taylor–Green vortex and finite-Mach errors". Use the exact periodic vortex to examine coupled grid/time/Mach errors and amplitude effects. Published edition: 2026-11-24. Fixed case identifiers: lbm-taylor-green. Tests reported by the existing release record: 22.
 
 ## Identity and scope
 

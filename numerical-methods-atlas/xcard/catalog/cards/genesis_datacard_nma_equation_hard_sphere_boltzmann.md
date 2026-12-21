@@ -2,9 +2,12 @@
 {
   "atlas": {
     "description": {
-      "en": "1D space,3D velocity monatomic gas. Physical-time speed-dependent hard-sphere collisions,wall flux distributions and open reservoirs.",
+      "en": "Metadata record describing an atlas equation resource. 1D space,3D velocity monatomic gas. Physical-time speed-dependent hard-sphere collisions,wall flux distributions and open reservoirs.",
       "ja": "1D空間・3D速度の単原子気体。速度依存の剛体球衝突、壁の流束分布と開境界を実時間で扱います。"
     },
+    "discovery_description_sources": [
+      "/atlas/name"
+    ],
     "legacy_id": "hard-sphere-boltzmann",
     "metadata_author_scope": "Authors/contact describe the atlas metadata, not authorship of third-party publications or software.",
     "missing_metadata": [
@@ -19,6 +22,10 @@
     "name": {
       "en": "Hard-sphere Boltzmann transport,walls and reservoirs",
       "ja": "剛体球Boltzmann輸送と壁・流入出"
+    },
+    "original_metadata_description": {
+      "en": "1D space,3D velocity monatomic gas. Physical-time speed-dependent hard-sphere collisions,wall flux distributions and open reservoirs.",
+      "ja": "1D空間・3D速度の単原子気体。速度依存の剛体球衝突、壁の流束分布と開境界を実時間で扱います。"
     },
     "records": [
       {
@@ -79,6 +86,12 @@
         "access_level": "Open"
       }
     },
+    "citation": {
+      "scope": "Metadata entry; underlying sources retain their own authorship and citations.",
+      "title": "Hard-sphere Boltzmann transport,walls and reservoirs",
+      "url": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#nma-equation-hard-sphere-boltzmann"
+    },
+    "coverage": "Resource metadata for equation hard-sphere-boltzmann. Original Japanese/English records and scientific evidence scope are retained.",
     "discoverability": {
       "authors": [
         {
@@ -141,12 +154,13 @@
         "updated_date": "2026-12-21"
       },
       "dataset_description": {
-        "dataset_summary": "Metadata record for equation hard-sphere-boltzmann. Original scientific scope and rights are retained.",
+        "dataset_summary": "Metadata record describing an atlas equation resource. 1D space,3D velocity monatomic gas. Physical-time speed-dependent hard-sphere collisions,wall flux distributions and open reservoirs.",
         "keywords": [
           "equation",
           "hard-sphere-boltzmann",
           "剛体球Boltzmann輸送と壁・流入出",
-          "Hard-sphere Boltzmann transport,walls and reservoirs"
+          "Hard-sphere Boltzmann transport,walls and reservoirs",
+          "nma-equation-hard-sphere-boltzmann"
         ]
       },
       "dataset_publisher": {
@@ -176,12 +190,36 @@
         "state": "Published"
       }
     },
+    "encoding": "UTF-8",
+    "formats": [
+      "JSON",
+      "Markdown"
+    ],
+    "product_type": "Data",
+    "schema_fields": [
+      "xCard",
+      "id",
+      "name",
+      "description",
+      "science",
+      "keywords",
+      "developed_by",
+      "persistent_id",
+      "relationships",
+      "io_contract",
+      "extension",
+      "atlas"
+    ],
     "supports_accessibility": "Yes",
     "supports_ai_usability": "No",
     "supports_discoverability": "Yes",
     "supports_governed_use": "No",
     "supports_interoperability": "No",
-    "supports_reusability": "No"
+    "supports_reusability": "No",
+    "use_governance": {
+      "policy_url": "https://hrkoyama.github.io/rights/",
+      "scope": "Consult original per-resource terms before reuse. No blanket permission for AI training or third-party redistribution is inferred."
+    }
   },
   "id": "nma-equation-hard-sphere-boltzmann",
   "io_contract": {
@@ -202,11 +240,21 @@
     "equation",
     "hard-sphere-boltzmann",
     "剛体球Boltzmann輸送と壁・流入出",
-    "Hard-sphere Boltzmann transport,walls and reservoirs"
+    "Hard-sphere Boltzmann transport,walls and reservoirs",
+    "nma-equation-hard-sphere-boltzmann"
   ],
   "last_updated": "2026-12-21",
+  "license": {
+    "name": "Per-resource terms; no blanket license asserted",
+    "spdx_id": "NOASSERTION",
+    "url": "https://hrkoyama.github.io/rights/"
+  },
   "name": "Hard-sphere Boltzmann transport,walls and reservoirs",
   "persistent_id": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#nma-equation-hard-sphere-boltzmann",
+  "provider": {
+    "organization": "NaN — Numerical Methods Atlas",
+    "url": "https://hrkoyama.github.io/numerical-methods-atlas/"
+  },
   "relationships": [
     {
       "target": "NMA-C-000039",

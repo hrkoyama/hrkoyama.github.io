@@ -2,8 +2,15 @@
 {
   "atlas": {
     "description": {
-      "en": "Source-preserving metadata for release-group mcmc. See the original record for evidence and limitations."
+      "en": "NaN metadata entry for the release group \"Multimodal MCMC: independent checks of poor mixing and convergence diagnostics\". Compare local trapping and between-mode movement on a bimodal target. Check autocorrelation, effective sample size and convergence diagnostics against an independent implementation, and expose missed exploration that diagnostics alone cannot detect. Published edition: 2026-11-22. Fixed case identifiers: mcmc-multimodal-mixing; mcmc-diagnostic-reference. Tests reported by the existing release record: 39."
     },
+    "discovery_description_sources": [
+      "/atlas/name",
+      "/atlas/records/0/intro",
+      "/atlas/records/0/edition",
+      "/atlas/records/0/case_ids",
+      "/atlas/records/0/passed_tests"
+    ],
     "legacy_id": "mcmc",
     "metadata_author_scope": "Authors/contact describe the atlas metadata, not authorship of third-party publications or software.",
     "missing_metadata": [
@@ -18,6 +25,9 @@
     "name": {
       "en": "Multimodal MCMC: independent checks of poor mixing and convergence diagnostics",
       "ja": "多峰性MCMC：混合不良と収束診断の独立検証"
+    },
+    "original_metadata_description": {
+      "en": "Source-preserving metadata for release-group mcmc. See the original record for evidence and limitations."
     },
     "records": [
       {
@@ -61,7 +71,7 @@
     "urls": {},
     "verification_scope": "Metadata conversion only. Saved results are inherited evidence; no new scientific execution or full-text review."
   },
-  "description": "Metadata record describing an atlas release-group resource. Source-preserving metadata for release-group mcmc. See the original record for evidence and limitations.",
+  "description": "NaN metadata entry for the release group \"Multimodal MCMC: independent checks of poor mixing and convergence diagnostics\". Compare local trapping and between-mode movement on a bimodal target. Check autocorrelation, effective sample size and convergence diagnostics against an independent implementation, and expose missed exploration that diagnostics alone cannot detect. Published edition: 2026-11-22. Fixed case identifiers: mcmc-multimodal-mixing; mcmc-diagnostic-reference. Tests reported by the existing release record: 39.",
   "developed_by": [
     "Hiroshi Koyama (NaN metadata)"
   ],
@@ -74,6 +84,12 @@
         "access_level": "Open"
       }
     },
+    "citation": {
+      "scope": "Metadata entry; underlying sources retain their own authorship and citations.",
+      "title": "Multimodal MCMC: independent checks of poor mixing and convergence diagnostics",
+      "url": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#nma-release-group-mcmc"
+    },
+    "coverage": "Resource metadata for release-group mcmc. Original Japanese/English records and scientific evidence scope are retained.",
     "discoverability": {
       "authors": [
         {
@@ -136,12 +152,13 @@
         "updated_date": "2026-12-21"
       },
       "dataset_description": {
-        "dataset_summary": "Metadata record for release-group mcmc. Original scientific scope and rights are retained.",
+        "dataset_summary": "NaN metadata entry for the release group \"Multimodal MCMC: independent checks of poor mixing and convergence diagnostics\". Compare local trapping and between-mode movement on a bimodal target. Check autocorrelation, effective sample size and convergence diagnostics against an independent implementation, and expose missed exploration that diagnostics alone cannot detect. Published edition: 2026-11-22. Fixed case identifiers: mcmc-multimodal-mixing; mcmc-diagnostic-reference. Tests reported by the existing release record: 39.",
         "keywords": [
           "release-group",
           "mcmc",
           "多峰性MCMC：混合不良と収束診断の独立検証",
-          "Multimodal MCMC: independent checks of poor mixing and convergence diagnostics"
+          "Multimodal MCMC: independent checks of poor mixing and convergence diagnostics",
+          "nma-release-group-mcmc"
         ]
       },
       "dataset_publisher": {
@@ -171,12 +188,36 @@
         "state": "Published"
       }
     },
+    "encoding": "UTF-8",
+    "formats": [
+      "JSON",
+      "Markdown"
+    ],
+    "product_type": "Data",
+    "schema_fields": [
+      "xCard",
+      "id",
+      "name",
+      "description",
+      "science",
+      "keywords",
+      "developed_by",
+      "persistent_id",
+      "relationships",
+      "io_contract",
+      "extension",
+      "atlas"
+    ],
     "supports_accessibility": "Yes",
     "supports_ai_usability": "No",
     "supports_discoverability": "Yes",
     "supports_governed_use": "No",
     "supports_interoperability": "No",
-    "supports_reusability": "No"
+    "supports_reusability": "No",
+    "use_governance": {
+      "policy_url": "https://hrkoyama.github.io/rights/",
+      "scope": "Consult original per-resource terms before reuse. No blanket permission for AI training or third-party redistribution is inferred."
+    }
   },
   "id": "nma-release-group-mcmc",
   "io_contract": {
@@ -197,11 +238,21 @@
     "release-group",
     "mcmc",
     "多峰性MCMC：混合不良と収束診断の独立検証",
-    "Multimodal MCMC: independent checks of poor mixing and convergence diagnostics"
+    "Multimodal MCMC: independent checks of poor mixing and convergence diagnostics",
+    "nma-release-group-mcmc"
   ],
   "last_updated": "2026-12-21",
+  "license": {
+    "name": "Per-resource terms; no blanket license asserted",
+    "spdx_id": "NOASSERTION",
+    "url": "https://hrkoyama.github.io/rights/"
+  },
   "name": "Multimodal MCMC: independent checks of poor mixing and convergence diagnostics",
   "persistent_id": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#nma-release-group-mcmc",
+  "provider": {
+    "organization": "NaN — Numerical Methods Atlas",
+    "url": "https://hrkoyama.github.io/numerical-methods-atlas/"
+  },
   "relationships": [],
   "science": [
     "applied-mathematics",
@@ -218,7 +269,7 @@
 
 # Multimodal MCMC: independent checks of poor mixing and convergence diagnostics
 
-Metadata record describing an atlas release-group resource. Source-preserving metadata for release-group mcmc. See the original record for evidence and limitations.
+NaN metadata entry for the release group "Multimodal MCMC: independent checks of poor mixing and convergence diagnostics". Compare local trapping and between-mode movement on a bimodal target. Check autocorrelation, effective sample size and convergence diagnostics against an independent implementation, and expose missed exploration that diagnostics alone cannot detect. Published edition: 2026-11-22. Fixed case identifiers: mcmc-multimodal-mixing; mcmc-diagnostic-reference. Tests reported by the existing release record: 39.
 
 ## Identity and scope
 

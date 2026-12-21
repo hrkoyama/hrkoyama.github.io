@@ -2,8 +2,15 @@
 {
   "atlas": {
     "description": {
-      "en": "Source-preserving metadata for release-group low-mach. See the original record for evidence and limitations."
+      "en": "NaN metadata entry for the release group \"Low-Mach isentropic vortex: preconditioned Roe flux verification\". The same 2D Euler isentropic-vortex family is evolved at background Mach numbers .1 and .01 on 16², 32² and 64² grids to T=.1. Both Roe variants use unlimited central primitive-variable MUSCL reconstruction and SSPRK(3,3); one preconditions numerical dissipation with a Miczek-type matrix. Physical time and acoustic CFL=.2 are retained. Published edition: 2026-11-23. Fixed case identifiers: low-mach-vortex. Tests reported by the existing release record: 35."
     },
+    "discovery_description_sources": [
+      "/atlas/name",
+      "/atlas/records/0/intro",
+      "/atlas/records/0/edition",
+      "/atlas/records/0/case_ids",
+      "/atlas/records/0/passed_tests"
+    ],
     "legacy_id": "low-mach",
     "metadata_author_scope": "Authors/contact describe the atlas metadata, not authorship of third-party publications or software.",
     "missing_metadata": [
@@ -18,6 +25,9 @@
     "name": {
       "en": "Low-Mach isentropic vortex: preconditioned Roe flux verification",
       "ja": "低Mach等エントロピー渦：前処理Roe流束の軽量検証"
+    },
+    "original_metadata_description": {
+      "en": "Source-preserving metadata for release-group low-mach. See the original record for evidence and limitations."
     },
     "records": [
       {
@@ -60,7 +70,7 @@
     "urls": {},
     "verification_scope": "Metadata conversion only. Saved results are inherited evidence; no new scientific execution or full-text review."
   },
-  "description": "Metadata record describing an atlas release-group resource. Source-preserving metadata for release-group low-mach. See the original record for evidence and limitations.",
+  "description": "NaN metadata entry for the release group \"Low-Mach isentropic vortex: preconditioned Roe flux verification\". The same 2D Euler isentropic-vortex family is evolved at background Mach numbers .1 and .01 on 16², 32² and 64² grids to T=.1. Both Roe variants use unlimited central primitive-variable MUSCL reconstruction and SSPRK(3,3); one preconditions numerical dissipation with a Miczek-type matrix. Physical time and acoustic CFL=.2 are retained. Published edition: 2026-11-23. Fixed case identifiers: low-mach-vortex. Tests reported by the existing release record: 35.",
   "developed_by": [
     "Hiroshi Koyama (NaN metadata)"
   ],
@@ -73,6 +83,12 @@
         "access_level": "Open"
       }
     },
+    "citation": {
+      "scope": "Metadata entry; underlying sources retain their own authorship and citations.",
+      "title": "Low-Mach isentropic vortex: preconditioned Roe flux verification",
+      "url": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#nma-release-group-low-mach"
+    },
+    "coverage": "Resource metadata for release-group low-mach. Original Japanese/English records and scientific evidence scope are retained.",
     "discoverability": {
       "authors": [
         {
@@ -135,12 +151,13 @@
         "updated_date": "2026-12-21"
       },
       "dataset_description": {
-        "dataset_summary": "Metadata record for release-group low-mach. Original scientific scope and rights are retained.",
+        "dataset_summary": "NaN metadata entry for the release group \"Low-Mach isentropic vortex: preconditioned Roe flux verification\". The same 2D Euler isentropic-vortex family is evolved at background Mach numbers .1 and .01 on 16², 32² and 64² grids to T=.1. Both Roe variants use unlimited central primitive-variable MUSCL reconstruction and SSPRK(3,3); one preconditions numerical dissipation with a Miczek-type matrix. Physical time and acoustic CFL=.2 are retained. Published edition: 2026-11-23. Fixed case identifiers: low-mach-vortex. Tests reported by the existing release record: 35.",
         "keywords": [
           "release-group",
           "low-mach",
           "低Mach等エントロピー渦：前処理Roe流束の軽量検証",
-          "Low-Mach isentropic vortex: preconditioned Roe flux verification"
+          "Low-Mach isentropic vortex: preconditioned Roe flux verification",
+          "nma-release-group-low-mach"
         ]
       },
       "dataset_publisher": {
@@ -170,12 +187,36 @@
         "state": "Published"
       }
     },
+    "encoding": "UTF-8",
+    "formats": [
+      "JSON",
+      "Markdown"
+    ],
+    "product_type": "Data",
+    "schema_fields": [
+      "xCard",
+      "id",
+      "name",
+      "description",
+      "science",
+      "keywords",
+      "developed_by",
+      "persistent_id",
+      "relationships",
+      "io_contract",
+      "extension",
+      "atlas"
+    ],
     "supports_accessibility": "Yes",
     "supports_ai_usability": "No",
     "supports_discoverability": "Yes",
     "supports_governed_use": "No",
     "supports_interoperability": "No",
-    "supports_reusability": "No"
+    "supports_reusability": "No",
+    "use_governance": {
+      "policy_url": "https://hrkoyama.github.io/rights/",
+      "scope": "Consult original per-resource terms before reuse. No blanket permission for AI training or third-party redistribution is inferred."
+    }
   },
   "id": "nma-release-group-low-mach",
   "io_contract": {
@@ -196,11 +237,21 @@
     "release-group",
     "low-mach",
     "低Mach等エントロピー渦：前処理Roe流束の軽量検証",
-    "Low-Mach isentropic vortex: preconditioned Roe flux verification"
+    "Low-Mach isentropic vortex: preconditioned Roe flux verification",
+    "nma-release-group-low-mach"
   ],
   "last_updated": "2026-12-21",
+  "license": {
+    "name": "Per-resource terms; no blanket license asserted",
+    "spdx_id": "NOASSERTION",
+    "url": "https://hrkoyama.github.io/rights/"
+  },
   "name": "Low-Mach isentropic vortex: preconditioned Roe flux verification",
   "persistent_id": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#nma-release-group-low-mach",
+  "provider": {
+    "organization": "NaN — Numerical Methods Atlas",
+    "url": "https://hrkoyama.github.io/numerical-methods-atlas/"
+  },
   "relationships": [],
   "science": [
     "applied-mathematics",
@@ -217,7 +268,7 @@
 
 # Low-Mach isentropic vortex: preconditioned Roe flux verification
 
-Metadata record describing an atlas release-group resource. Source-preserving metadata for release-group low-mach. See the original record for evidence and limitations.
+NaN metadata entry for the release group "Low-Mach isentropic vortex: preconditioned Roe flux verification". The same 2D Euler isentropic-vortex family is evolved at background Mach numbers .1 and .01 on 16², 32² and 64² grids to T=.1. Both Roe variants use unlimited central primitive-variable MUSCL reconstruction and SSPRK(3,3); one preconditions numerical dissipation with a Miczek-type matrix. Physical time and acoustic CFL=.2 are retained. Published edition: 2026-11-23. Fixed case identifiers: low-mach-vortex. Tests reported by the existing release record: 35.
 
 ## Identity and scope
 

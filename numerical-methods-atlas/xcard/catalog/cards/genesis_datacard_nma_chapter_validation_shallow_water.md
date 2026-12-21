@@ -2,8 +2,21 @@
 {
   "atlas": {
     "description": {
-      "en": "Source-preserving metadata for chapter validation-shallow-water. See the original record for evidence and limitations."
+      "en": "NaN metadata entry for the chapter \"Shallow water: topography, lakes and dry beds\". Linked methods: Godunov-type finite volumes; HLL; Forward Euler; Godunov-type finite volumes; HLL; Forward Euler; Godunov-type finite volumes; HLL; Forward Euler. Scope of linked resources: Hydrostatic reconstruction, shared HLL flux and left/right pressure corrections discretize the bed source; forward Euler and face CFL .4. Lakes use reflecting walls. Moving subcritical boundaries impose upstream q and downstream h, extrapolating the other datum. No state floors, clipping or retries. Algebraically factor HLL updates into nonnegative water packets; advected momentum uses those same rounded masses, without a small-depth threshold or subsequent repair. Linked equations: Shallow-water equations with bed source; Shallow-water equations; Shallow-water equations with bed source; This execution’s formulation and conditions; This execution’s formulation and conditions; Shallow-water equations. Scope of linked resources: One-dimensional frictionless Saint–Venant flow without rainfall. Distinguish the continuous topography from represented piecewise-constant bed means when checking hydrostatic balance. At a genuinely dry state h=q=0, define the advective momentum flux q²/h as0. 1D, g=9.81, L=25m, compact parabolic bed z=.2-.05(x-10)^2 on8<x<12. Lakes at surface .5/.1m use200 cells. Moving flow q=4.42m2/s, downstream h=2m uses100/200/400 cells to2s. Initialize the steady branch, not the published rest-to-steady transient. Linked references: SWASHES lakes and steady shallow flow over topography — references and comparison conditions; Lake at rest: wet and emerged equilibrium over represented bed; SWASHES steady flow: subcritical Bernoulli root; Ritter dam break onto a dry bed — references and comparison conditions; Ritter dry-bed dam break: dedicated g9.81 cell-mean reference; Shallow water / dry-bed fan; Lake at rest: wet and emerged equilibrium over represented bed; SWASHES steady flow: subcritical Bernoulli root; Ritter dry-bed dam break: dedicated g9.81 cell-mean reference; SWASHES topographic flow: lakes and nonzero steady discharge — references and checks; Lake at rest: wet and emerged equilibrium over represented bed; SWASHES steady flow: subcritical Bernoulli root; Dry-bed dam break: actual wetting and dry states — references and checks; Ritter dry-bed dam break: dedicated g9.81 cell-mean reference; Shallow water / dry-bed fan. Scope of linked resources: Freeze31 unit checks and eight group runs. Record lake drift, every FE minimum depth, shared-flux/bed-impulse budgets, conservative-mean L1 errors and three-grid ratios. Qualify an independent Bernoulli bisection by energy and branch checks. Linked code: SWASHES topographic flow: lakes and nonzero steady discharge; Dry-bed dam break: actual wetting and dry states. Scope of linked resources: Check two lake equilibria separately from nonzero subcritical flow, distinguishing lake preservation from moving-flow discretization error. Linked figures: SWASHES lakes and steady shallow flow over topography; Ritter dam break onto a dry bed; SWASHES topographic flow: lakes and nonzero steady discharge; Dry-bed dam break: actual wetting and dry states. Scope of linked resources: Representative test-problem figure; the problem page records conditions and provenance."
     },
+    "discovery_description_sources": [
+      "/atlas/name",
+      "/atlas/records/0/resource_navigation/groups/methods",
+      "/atlas/records/0/resource_navigation/groups/methods",
+      "/atlas/records/0/resource_navigation/groups/equations",
+      "/atlas/records/0/resource_navigation/groups/equations",
+      "/atlas/records/0/resource_navigation/groups/references",
+      "/atlas/records/0/resource_navigation/groups/references",
+      "/atlas/records/0/resource_navigation/groups/code",
+      "/atlas/records/0/resource_navigation/groups/code",
+      "/atlas/records/0/resource_navigation/groups/figures",
+      "/atlas/records/0/resource_navigation/groups/figures"
+    ],
     "legacy_id": "validation-shallow-water",
     "metadata_author_scope": "Authors/contact describe the atlas metadata, not authorship of third-party publications or software.",
     "missing_metadata": [
@@ -18,6 +31,9 @@
     "name": {
       "en": "Shallow water: topography, lakes and dry beds",
       "ja": "浅水流：地形・静止湖・乾燥床"
+    },
+    "original_metadata_description": {
+      "en": "Source-preserving metadata for chapter validation-shallow-water. See the original record for evidence and limitations."
     },
     "records": [
       {
@@ -768,7 +784,7 @@
     },
     "verification_scope": "Metadata conversion only. Saved results are inherited evidence; no new scientific execution or full-text review."
   },
-  "description": "Metadata record describing an atlas chapter resource. Source-preserving metadata for chapter validation-shallow-water. See the original record for evidence and limitations.",
+  "description": "NaN metadata entry for the chapter \"Shallow water: topography, lakes and dry beds\". Linked methods: Godunov-type finite volumes; HLL; Forward Euler; Godunov-type finite volumes; HLL; Forward Euler; Godunov-type finite volumes; HLL; Forward Euler. Scope of linked resources: Hydrostatic reconstruction, shared HLL flux and left/right pressure corrections discretize the bed source; forward Euler and face CFL .4. Lakes use reflecting walls. Moving subcritical boundaries impose upstream q and downstream h, extrapolating the other datum. No state floors, clipping or retries. Algebraically factor HLL updates into nonnegative water packets; advected momentum uses those same rounded masses, without a small-depth threshold or subsequent repair. Linked equations: Shallow-water equations with bed source; Shallow-water equations; Shallow-water equations with bed source; This execution’s formulation and conditions; This execution’s formulation and conditions; Shallow-water equations. Scope of linked resources: One-dimensional frictionless Saint–Venant flow without rainfall. Distinguish the continuous topography from represented piecewise-constant bed means when checking hydrostatic balance. At a genuinely dry state h=q=0, define the advective momentum flux q²/h as0. 1D, g=9.81, L=25m, compact parabolic bed z=.2-.05(x-10)^2 on8<x<12. Lakes at surface .5/.1m use200 cells. Moving flow q=4.42m2/s, downstream h=2m uses100/200/400 cells to2s. Initialize the steady branch, not the published rest-to-steady transient. Linked references: SWASHES lakes and steady shallow flow over topography — references and comparison conditions; Lake at rest: wet and emerged equilibrium over represented bed; SWASHES steady flow: subcritical Bernoulli root; Ritter dam break onto a dry bed — references and comparison conditions; Ritter dry-bed dam break: dedicated g9.81 cell-mean reference; Shallow water / dry-bed fan; Lake at rest: wet and emerged equilibrium over represented bed; SWASHES steady flow: subcritical Bernoulli root; Ritter dry-bed dam break: dedicated g9.81 cell-mean reference; SWASHES topographic flow: lakes and nonzero steady discharge — references and checks; Lake at rest: wet and emerged equilibrium over represented bed; SWASHES steady flow: subcritical Bernoulli root; Dry-bed dam break: actual wetting and dry states — references and checks; Ritter dry-bed dam break: dedicated g9.81 cell-mean reference; Shallow water / dry-bed fan. Scope of linked resources: Freeze31 unit checks and eight group runs. Record lake drift, every FE minimum depth, shared-flux/bed-impulse budgets, conservative-mean L1 errors and three-grid ratios. Qualify an independent Bernoulli bisection by energy and branch checks. Linked code: SWASHES topographic flow: lakes and nonzero steady discharge; Dry-bed dam break: actual wetting and dry states. Scope of linked resources: Check two lake equilibria separately from nonzero subcritical flow, distinguishing lake preservation from moving-flow discretization error. Linked figures: SWASHES lakes and steady shallow flow over topography; Ritter dam break onto a dry bed; SWASHES topographic flow: lakes and nonzero steady discharge; Dry-bed dam break: actual wetting and dry states. Scope of linked resources: Representative test-problem figure; the problem page records conditions and provenance.",
   "developed_by": [
     "Hiroshi Koyama (NaN metadata)"
   ],
@@ -781,6 +797,12 @@
         "access_level": "Open"
       }
     },
+    "citation": {
+      "scope": "Metadata entry; underlying sources retain their own authorship and citations.",
+      "title": "Shallow water: topography, lakes and dry beds",
+      "url": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#nma-chapter-validation-shallow-water"
+    },
+    "coverage": "Resource metadata for chapter validation-shallow-water. Original Japanese/English records and scientific evidence scope are retained.",
     "discoverability": {
       "authors": [
         {
@@ -843,12 +865,13 @@
         "updated_date": "2026-12-21"
       },
       "dataset_description": {
-        "dataset_summary": "Metadata record for chapter validation-shallow-water. Original scientific scope and rights are retained.",
+        "dataset_summary": "NaN metadata entry for the chapter \"Shallow water: topography, lakes and dry beds\". Linked methods: Godunov-type finite volumes; HLL; Forward Euler; Godunov-type finite volumes; HLL; Forward Euler; Godunov-type finite volumes; HLL; Forward Euler. Scope of linked resources: Hydrostatic reconstruction, shared HLL flux and left/right pressure corrections discretize the bed source; forward Euler and face CFL .4. Lakes use reflecting walls. Moving subcritical boundaries impose upstream q and downstream h, extrapolating the other datum. No state floors, clipping or retries. Algebraically factor HLL updates into nonnegative water packets; advected momentum uses those same rounded masses, without a small-depth threshold or subsequent repair. Linked equations: Shallow-water equations with bed source; Shallow-water equations; Shallow-water equations with bed source; This execution’s formulation and conditions; This execution’s formulation and conditions; Shallow-water equations. Scope of linked resources: One-dimensional frictionless Saint–Venant flow without rainfall. Distinguish the continuous topography from represented piecewise-constant bed means when checking hydrostatic balance. At a genuinely dry state h=q=0, define the advective momentum flux q²/h as0. 1D, g=9.81, L=25m, compact parabolic bed z=.2-.05(x-10)^2 on8<x<12. Lakes at surface .5/.1m use200 cells. Moving flow q=4.42m2/s, downstream h=2m uses100/200/400 cells to2s. Initialize the steady branch, not the published rest-to-steady transient. Linked references: SWASHES lakes and steady shallow flow over topography — references and comparison conditions; Lake at rest: wet and emerged equilibrium over represented bed; SWASHES steady flow: subcritical Bernoulli root; Ritter dam break onto a dry bed — references and comparison conditions; Ritter dry-bed dam break: dedicated g9.81 cell-mean reference; Shallow water / dry-bed fan; Lake at rest: wet and emerged equilibrium over represented bed; SWASHES steady flow: subcritical Bernoulli root; Ritter dry-bed dam break: dedicated g9.81 cell-mean reference; SWASHES topographic flow: lakes and nonzero steady discharge — references and checks; Lake at rest: wet and emerged equilibrium over represented bed; SWASHES steady flow: subcritical Bernoulli root; Dry-bed dam break: actual wetting and dry states — references and checks; Ritter dry-bed dam break: dedicated g9.81 cell-mean reference; Shallow water / dry-bed fan. Scope of linked resources: Freeze31 unit checks and eight group runs. Record lake drift, every FE minimum depth, shared-flux/bed-impulse budgets, conservative-mean L1 errors and three-grid ratios. Qualify an independent Bernoulli bisection by energy and branch checks. Linked code: SWASHES topographic flow: lakes and nonzero steady discharge; Dry-bed dam break: actual wetting and dry states. Scope of linked resources: Check two lake equilibria separately from nonzero subcritical flow, distinguishing lake preservation from moving-flow discretization error. Linked figures: SWASHES lakes and steady shallow flow over topography; Ritter dam break onto a dry bed; SWASHES topographic flow: lakes and nonzero steady discharge; Dry-bed dam break: actual wetting and dry states. Scope of linked resources: Representative test-problem figure; the problem page records conditions and provenance.",
         "keywords": [
           "chapter",
           "validation-shallow-water",
           "浅水流：地形・静止湖・乾燥床",
-          "Shallow water: topography, lakes and dry beds"
+          "Shallow water: topography, lakes and dry beds",
+          "nma-chapter-validation-shallow-water"
         ]
       },
       "dataset_publisher": {
@@ -878,12 +901,36 @@
         "state": "Published"
       }
     },
+    "encoding": "UTF-8",
+    "formats": [
+      "JSON",
+      "Markdown"
+    ],
+    "product_type": "Data",
+    "schema_fields": [
+      "xCard",
+      "id",
+      "name",
+      "description",
+      "science",
+      "keywords",
+      "developed_by",
+      "persistent_id",
+      "relationships",
+      "io_contract",
+      "extension",
+      "atlas"
+    ],
     "supports_accessibility": "Yes",
     "supports_ai_usability": "No",
     "supports_discoverability": "Yes",
     "supports_governed_use": "No",
     "supports_interoperability": "No",
-    "supports_reusability": "No"
+    "supports_reusability": "No",
+    "use_governance": {
+      "policy_url": "https://hrkoyama.github.io/rights/",
+      "scope": "Consult original per-resource terms before reuse. No blanket permission for AI training or third-party redistribution is inferred."
+    }
   },
   "id": "nma-chapter-validation-shallow-water",
   "io_contract": {
@@ -904,11 +951,21 @@
     "chapter",
     "validation-shallow-water",
     "浅水流：地形・静止湖・乾燥床",
-    "Shallow water: topography, lakes and dry beds"
+    "Shallow water: topography, lakes and dry beds",
+    "nma-chapter-validation-shallow-water"
   ],
   "last_updated": "2026-12-21",
+  "license": {
+    "name": "Per-resource terms; no blanket license asserted",
+    "spdx_id": "NOASSERTION",
+    "url": "https://hrkoyama.github.io/rights/"
+  },
   "name": "Shallow water: topography, lakes and dry beds",
   "persistent_id": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#nma-chapter-validation-shallow-water",
+  "provider": {
+    "organization": "NaN — Numerical Methods Atlas",
+    "url": "https://hrkoyama.github.io/numerical-methods-atlas/"
+  },
   "relationships": [],
   "science": [
     "applied-mathematics",
@@ -925,7 +982,7 @@
 
 # Shallow water: topography, lakes and dry beds
 
-Metadata record describing an atlas chapter resource. Source-preserving metadata for chapter validation-shallow-water. See the original record for evidence and limitations.
+NaN metadata entry for the chapter "Shallow water: topography, lakes and dry beds". Linked methods: Godunov-type finite volumes; HLL; Forward Euler; Godunov-type finite volumes; HLL; Forward Euler; Godunov-type finite volumes; HLL; Forward Euler. Scope of linked resources: Hydrostatic reconstruction, shared HLL flux and left/right pressure corrections discretize the bed source; forward Euler and face CFL .4. Lakes use reflecting walls. Moving subcritical boundaries impose upstream q and downstream h, extrapolating the other datum. No state floors, clipping or retries. Algebraically factor HLL updates into nonnegative water packets; advected momentum uses those same rounded masses, without a small-depth threshold or subsequent repair. Linked equations: Shallow-water equations with bed source; Shallow-water equations; Shallow-water equations with bed source; This execution’s formulation and conditions; This execution’s formulation and conditions; Shallow-water equations. Scope of linked resources: One-dimensional frictionless Saint–Venant flow without rainfall. Distinguish the continuous topography from represented piecewise-constant bed means when checking hydrostatic balance. At a genuinely dry state h=q=0, define the advective momentum flux q²/h as0. 1D, g=9.81, L=25m, compact parabolic bed z=.2-.05(x-10)^2 on8<x<12. Lakes at surface .5/.1m use200 cells. Moving flow q=4.42m2/s, downstream h=2m uses100/200/400 cells to2s. Initialize the steady branch, not the published rest-to-steady transient. Linked references: SWASHES lakes and steady shallow flow over topography — references and comparison conditions; Lake at rest: wet and emerged equilibrium over represented bed; SWASHES steady flow: subcritical Bernoulli root; Ritter dam break onto a dry bed — references and comparison conditions; Ritter dry-bed dam break: dedicated g9.81 cell-mean reference; Shallow water / dry-bed fan; Lake at rest: wet and emerged equilibrium over represented bed; SWASHES steady flow: subcritical Bernoulli root; Ritter dry-bed dam break: dedicated g9.81 cell-mean reference; SWASHES topographic flow: lakes and nonzero steady discharge — references and checks; Lake at rest: wet and emerged equilibrium over represented bed; SWASHES steady flow: subcritical Bernoulli root; Dry-bed dam break: actual wetting and dry states — references and checks; Ritter dry-bed dam break: dedicated g9.81 cell-mean reference; Shallow water / dry-bed fan. Scope of linked resources: Freeze31 unit checks and eight group runs. Record lake drift, every FE minimum depth, shared-flux/bed-impulse budgets, conservative-mean L1 errors and three-grid ratios. Qualify an independent Bernoulli bisection by energy and branch checks. Linked code: SWASHES topographic flow: lakes and nonzero steady discharge; Dry-bed dam break: actual wetting and dry states. Scope of linked resources: Check two lake equilibria separately from nonzero subcritical flow, distinguishing lake preservation from moving-flow discretization error. Linked figures: SWASHES lakes and steady shallow flow over topography; Ritter dam break onto a dry bed; SWASHES topographic flow: lakes and nonzero steady discharge; Dry-bed dam break: actual wetting and dry states. Scope of linked resources: Representative test-problem figure; the problem page records conditions and provenance.
 
 ## Identity and scope
 

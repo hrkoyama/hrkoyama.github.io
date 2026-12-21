@@ -2,8 +2,21 @@
 {
   "atlas": {
     "description": {
-      "en": "Source-preserving metadata for chapter validation-radiation-geometry. See the original record for evidence and limitations."
+      "en": "NaN metadata entry for the chapter \"2D shadows,beams and M1 closure\". Linked methods: Radiation transport and moment methods; Upwind finite differences; Heun / SSPRK(2,2); Rusanov / local Lax–Friedrichs flux; Radiation transport and moment methods; Upwind finite differences; Heun / SSPRK(2,2); Rusanov / local Lax–Friedrichs flux; Radiation transport and moment methods; Upwind finite differences; Heun / SSPRK(2,2); Rusanov / local Lax–Friedrichs flux. Scope of linked resources: Conservative upwind angular finite volumes or M1 Rusanov fluxes with SSPRK2; exponential absorption with a separate deposited-energy ledger. Six axis directions have weight1/6; a unit beam has nodal intensity6. Retain Pzz and the full3D trace. No positive floor or cone projection. The revised general directional local-LF coefficient is the maximum of endpoint spectral radii,an independently derived cone-splitting bound,and normal reduced flux. Use the same face rule on all ghost boundaries and in the ledger. Explicit speed-only vacuum/allowed-roundoff extension1 is counted; no U/P projection or special beam branch. Preserve the original c1 transverse-diffusion failure. Linked equations: Static grey radiative transfer,scattering and linear exchange; Static grey M1 moments in flat spacetime; Static grey radiative transfer,scattering and linear exchange; Static grey M1 moments in flat spacetime; Static grey M1 moments in flat spacetime; This execution’s formulation and conditions; Static grey radiative transfer,scattering and linear exchange; This execution’s formulation and conditions. Scope of linked resources: Use a normalized angular mean. Material exchange is evolved in the1997 transport example and periodic Fourier controls. The1997 optical coordinates give a unit exchange coefficient; physical-coordinate controls multiply both exchange terms by kappa. Two spatial dimensions, a three-dimensional angular measure, c=1 and static absorption. Evolve the actual signed-angle and nonlinear M1 equations on24/48/96grids. Same-solver controls retain a varying-direction manufactured solution and crossed x/y packets. Linked references: Two-dimensional absorber shadow and M1 transport — references and comparison conditions; Circular-absorber characteristic reference; Opposing beams and information loss in the M1 closure — references and comparison conditions; Counterpropagating packet characteristic reference; Circular-absorber characteristic reference; Counterpropagating packet characteristic reference; Two-dimensional absorber shadow and M1 transport — references and checks; Circular-absorber characteristic reference; Opposing beams and information loss in the M1 closure — references and checks; Counterpropagating packet characteristic reference. Scope of linked resources: The independent characteristic cell averages and manufactured M1 forcing passed191reference/component checks before any PDE main. Check all-step budgets, realizability and positivity, spatial refinement, a separate half-step probe, and actual x/y evolution. Opposing-beam closure error is distinguished from numerical error. The new general flux passed762fixed component checks before this revised PDE main. Retain the17old tests and add5directional regressions=22tests; all24fixed runs and166scientific gates remain unchanged under the same120second limit. Linked code: Two-dimensional absorber shadow and M1 transport; Opposing beams and information loss in the M1 closure. Scope of linked resources: Compare the actual evolved circular-absorber shadow with characteristic chord attenuation, signed-angle transport and nonlinear M1. Linked figures: Two-dimensional absorber shadow and M1 transport; Opposing beams and information loss in the M1 closure; Two-dimensional absorber shadow and M1 transport; Opposing beams and information loss in the M1 closure. Scope of linked resources: Representative test-problem figure; the problem page records conditions and provenance."
     },
+    "discovery_description_sources": [
+      "/atlas/name",
+      "/atlas/records/0/resource_navigation/groups/methods",
+      "/atlas/records/0/resource_navigation/groups/methods",
+      "/atlas/records/0/resource_navigation/groups/equations",
+      "/atlas/records/0/resource_navigation/groups/equations",
+      "/atlas/records/0/resource_navigation/groups/references",
+      "/atlas/records/0/resource_navigation/groups/references",
+      "/atlas/records/0/resource_navigation/groups/code",
+      "/atlas/records/0/resource_navigation/groups/code",
+      "/atlas/records/0/resource_navigation/groups/figures",
+      "/atlas/records/0/resource_navigation/groups/figures"
+    ],
     "legacy_id": "validation-radiation-geometry",
     "metadata_author_scope": "Authors/contact describe the atlas metadata, not authorship of third-party publications or software.",
     "missing_metadata": [
@@ -18,6 +31,9 @@
     "name": {
       "en": "2D shadows,beams and M1 closure",
       "ja": "2Dの影・ビームとM1閉包"
+    },
+    "original_metadata_description": {
+      "en": "Source-preserving metadata for chapter validation-radiation-geometry. See the original record for evidence and limitations."
     },
     "records": [
       {
@@ -763,7 +779,7 @@
     },
     "verification_scope": "Metadata conversion only. Saved results are inherited evidence; no new scientific execution or full-text review."
   },
-  "description": "Metadata record describing an atlas chapter resource. Source-preserving metadata for chapter validation-radiation-geometry. See the original record for evidence and limitations.",
+  "description": "NaN metadata entry for the chapter \"2D shadows,beams and M1 closure\". Linked methods: Radiation transport and moment methods; Upwind finite differences; Heun / SSPRK(2,2); Rusanov / local Lax–Friedrichs flux; Radiation transport and moment methods; Upwind finite differences; Heun / SSPRK(2,2); Rusanov / local Lax–Friedrichs flux; Radiation transport and moment methods; Upwind finite differences; Heun / SSPRK(2,2); Rusanov / local Lax–Friedrichs flux. Scope of linked resources: Conservative upwind angular finite volumes or M1 Rusanov fluxes with SSPRK2; exponential absorption with a separate deposited-energy ledger. Six axis directions have weight1/6; a unit beam has nodal intensity6. Retain Pzz and the full3D trace. No positive floor or cone projection. The revised general directional local-LF coefficient is the maximum of endpoint spectral radii,an independently derived cone-splitting bound,and normal reduced flux. Use the same face rule on all ghost boundaries and in the ledger. Explicit speed-only vacuum/allowed-roundoff extension1 is counted; no U/P projection or special beam branch. Preserve the original c1 transverse-diffusion failure. Linked equations: Static grey radiative transfer,scattering and linear exchange; Static grey M1 moments in flat spacetime; Static grey radiative transfer,scattering and linear exchange; Static grey M1 moments in flat spacetime; Static grey M1 moments in flat spacetime; This execution’s formulation and conditions; Static grey radiative transfer,scattering and linear exchange; This execution’s formulation and conditions. Scope of linked resources: Use a normalized angular mean. Material exchange is evolved in the1997 transport example and periodic Fourier controls. The1997 optical coordinates give a unit exchange coefficient; physical-coordinate controls multiply both exchange terms by kappa. Two spatial dimensions, a three-dimensional angular measure, c=1 and static absorption. Evolve the actual signed-angle and nonlinear M1 equations on24/48/96grids. Same-solver controls retain a varying-direction manufactured solution and crossed x/y packets. Linked references: Two-dimensional absorber shadow and M1 transport — references and comparison conditions; Circular-absorber characteristic reference; Opposing beams and information loss in the M1 closure — references and comparison conditions; Counterpropagating packet characteristic reference; Circular-absorber characteristic reference; Counterpropagating packet characteristic reference; Two-dimensional absorber shadow and M1 transport — references and checks; Circular-absorber characteristic reference; Opposing beams and information loss in the M1 closure — references and checks; Counterpropagating packet characteristic reference. Scope of linked resources: The independent characteristic cell averages and manufactured M1 forcing passed191reference/component checks before any PDE main. Check all-step budgets, realizability and positivity, spatial refinement, a separate half-step probe, and actual x/y evolution. Opposing-beam closure error is distinguished from numerical error. The new general flux passed762fixed component checks before this revised PDE main. Retain the17old tests and add5directional regressions=22tests; all24fixed runs and166scientific gates remain unchanged under the same120second limit. Linked code: Two-dimensional absorber shadow and M1 transport; Opposing beams and information loss in the M1 closure. Scope of linked resources: Compare the actual evolved circular-absorber shadow with characteristic chord attenuation, signed-angle transport and nonlinear M1. Linked figures: Two-dimensional absorber shadow and M1 transport; Opposing beams and information loss in the M1 closure; Two-dimensional absorber shadow and M1 transport; Opposing beams and information loss in the M1 closure. Scope of linked resources: Representative test-problem figure; the problem page records conditions and provenance.",
   "developed_by": [
     "Hiroshi Koyama (NaN metadata)"
   ],
@@ -776,6 +792,12 @@
         "access_level": "Open"
       }
     },
+    "citation": {
+      "scope": "Metadata entry; underlying sources retain their own authorship and citations.",
+      "title": "2D shadows,beams and M1 closure",
+      "url": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#nma-chapter-validation-radiation-geometry"
+    },
+    "coverage": "Resource metadata for chapter validation-radiation-geometry. Original Japanese/English records and scientific evidence scope are retained.",
     "discoverability": {
       "authors": [
         {
@@ -838,12 +860,13 @@
         "updated_date": "2026-12-21"
       },
       "dataset_description": {
-        "dataset_summary": "Metadata record for chapter validation-radiation-geometry. Original scientific scope and rights are retained.",
+        "dataset_summary": "NaN metadata entry for the chapter \"2D shadows,beams and M1 closure\". Linked methods: Radiation transport and moment methods; Upwind finite differences; Heun / SSPRK(2,2); Rusanov / local Lax–Friedrichs flux; Radiation transport and moment methods; Upwind finite differences; Heun / SSPRK(2,2); Rusanov / local Lax–Friedrichs flux; Radiation transport and moment methods; Upwind finite differences; Heun / SSPRK(2,2); Rusanov / local Lax–Friedrichs flux. Scope of linked resources: Conservative upwind angular finite volumes or M1 Rusanov fluxes with SSPRK2; exponential absorption with a separate deposited-energy ledger. Six axis directions have weight1/6; a unit beam has nodal intensity6. Retain Pzz and the full3D trace. No positive floor or cone projection. The revised general directional local-LF coefficient is the maximum of endpoint spectral radii,an independently derived cone-splitting bound,and normal reduced flux. Use the same face rule on all ghost boundaries and in the ledger. Explicit speed-only vacuum/allowed-roundoff extension1 is counted; no U/P projection or special beam branch. Preserve the original c1 transverse-diffusion failure. Linked equations: Static grey radiative transfer,scattering and linear exchange; Static grey M1 moments in flat spacetime; Static grey radiative transfer,scattering and linear exchange; Static grey M1 moments in flat spacetime; Static grey M1 moments in flat spacetime; This execution’s formulation and conditions; Static grey radiative transfer,scattering and linear exchange; This execution’s formulation and conditions. Scope of linked resources: Use a normalized angular mean. Material exchange is evolved in the1997 transport example and periodic Fourier controls. The1997 optical coordinates give a unit exchange coefficient; physical-coordinate controls multiply both exchange terms by kappa. Two spatial dimensions, a three-dimensional angular measure, c=1 and static absorption. Evolve the actual signed-angle and nonlinear M1 equations on24/48/96grids. Same-solver controls retain a varying-direction manufactured solution and crossed x/y packets. Linked references: Two-dimensional absorber shadow and M1 transport — references and comparison conditions; Circular-absorber characteristic reference; Opposing beams and information loss in the M1 closure — references and comparison conditions; Counterpropagating packet characteristic reference; Circular-absorber characteristic reference; Counterpropagating packet characteristic reference; Two-dimensional absorber shadow and M1 transport — references and checks; Circular-absorber characteristic reference; Opposing beams and information loss in the M1 closure — references and checks; Counterpropagating packet characteristic reference. Scope of linked resources: The independent characteristic cell averages and manufactured M1 forcing passed191reference/component checks before any PDE main. Check all-step budgets, realizability and positivity, spatial refinement, a separate half-step probe, and actual x/y evolution. Opposing-beam closure error is distinguished from numerical error. The new general flux passed762fixed component checks before this revised PDE main. Retain the17old tests and add5directional regressions=22tests; all24fixed runs and166scientific gates remain unchanged under the same120second limit. Linked code: Two-dimensional absorber shadow and M1 transport; Opposing beams and information loss in the M1 closure. Scope of linked resources: Compare the actual evolved circular-absorber shadow with characteristic chord attenuation, signed-angle transport and nonlinear M1. Linked figures: Two-dimensional absorber shadow and M1 transport; Opposing beams and information loss in the M1 closure; Two-dimensional absorber shadow and M1 transport; Opposing beams and information loss in the M1 closure. Scope of linked resources: Representative test-problem figure; the problem page records conditions and provenance.",
         "keywords": [
           "chapter",
           "validation-radiation-geometry",
           "2Dの影・ビームとM1閉包",
-          "2D shadows,beams and M1 closure"
+          "2D shadows,beams and M1 closure",
+          "nma-chapter-validation-radiation-geometry"
         ]
       },
       "dataset_publisher": {
@@ -873,12 +896,36 @@
         "state": "Published"
       }
     },
+    "encoding": "UTF-8",
+    "formats": [
+      "JSON",
+      "Markdown"
+    ],
+    "product_type": "Data",
+    "schema_fields": [
+      "xCard",
+      "id",
+      "name",
+      "description",
+      "science",
+      "keywords",
+      "developed_by",
+      "persistent_id",
+      "relationships",
+      "io_contract",
+      "extension",
+      "atlas"
+    ],
     "supports_accessibility": "Yes",
     "supports_ai_usability": "No",
     "supports_discoverability": "Yes",
     "supports_governed_use": "No",
     "supports_interoperability": "No",
-    "supports_reusability": "No"
+    "supports_reusability": "No",
+    "use_governance": {
+      "policy_url": "https://hrkoyama.github.io/rights/",
+      "scope": "Consult original per-resource terms before reuse. No blanket permission for AI training or third-party redistribution is inferred."
+    }
   },
   "id": "nma-chapter-validation-radiation-geometry",
   "io_contract": {
@@ -899,11 +946,21 @@
     "chapter",
     "validation-radiation-geometry",
     "2Dの影・ビームとM1閉包",
-    "2D shadows,beams and M1 closure"
+    "2D shadows,beams and M1 closure",
+    "nma-chapter-validation-radiation-geometry"
   ],
   "last_updated": "2026-12-21",
+  "license": {
+    "name": "Per-resource terms; no blanket license asserted",
+    "spdx_id": "NOASSERTION",
+    "url": "https://hrkoyama.github.io/rights/"
+  },
   "name": "2D shadows,beams and M1 closure",
   "persistent_id": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#nma-chapter-validation-radiation-geometry",
+  "provider": {
+    "organization": "NaN — Numerical Methods Atlas",
+    "url": "https://hrkoyama.github.io/numerical-methods-atlas/"
+  },
   "relationships": [],
   "science": [
     "applied-mathematics",
@@ -920,7 +977,7 @@
 
 # 2D shadows,beams and M1 closure
 
-Metadata record describing an atlas chapter resource. Source-preserving metadata for chapter validation-radiation-geometry. See the original record for evidence and limitations.
+NaN metadata entry for the chapter "2D shadows,beams and M1 closure". Linked methods: Radiation transport and moment methods; Upwind finite differences; Heun / SSPRK(2,2); Rusanov / local Lax–Friedrichs flux; Radiation transport and moment methods; Upwind finite differences; Heun / SSPRK(2,2); Rusanov / local Lax–Friedrichs flux; Radiation transport and moment methods; Upwind finite differences; Heun / SSPRK(2,2); Rusanov / local Lax–Friedrichs flux. Scope of linked resources: Conservative upwind angular finite volumes or M1 Rusanov fluxes with SSPRK2; exponential absorption with a separate deposited-energy ledger. Six axis directions have weight1/6; a unit beam has nodal intensity6. Retain Pzz and the full3D trace. No positive floor or cone projection. The revised general directional local-LF coefficient is the maximum of endpoint spectral radii,an independently derived cone-splitting bound,and normal reduced flux. Use the same face rule on all ghost boundaries and in the ledger. Explicit speed-only vacuum/allowed-roundoff extension1 is counted; no U/P projection or special beam branch. Preserve the original c1 transverse-diffusion failure. Linked equations: Static grey radiative transfer,scattering and linear exchange; Static grey M1 moments in flat spacetime; Static grey radiative transfer,scattering and linear exchange; Static grey M1 moments in flat spacetime; Static grey M1 moments in flat spacetime; This execution’s formulation and conditions; Static grey radiative transfer,scattering and linear exchange; This execution’s formulation and conditions. Scope of linked resources: Use a normalized angular mean. Material exchange is evolved in the1997 transport example and periodic Fourier controls. The1997 optical coordinates give a unit exchange coefficient; physical-coordinate controls multiply both exchange terms by kappa. Two spatial dimensions, a three-dimensional angular measure, c=1 and static absorption. Evolve the actual signed-angle and nonlinear M1 equations on24/48/96grids. Same-solver controls retain a varying-direction manufactured solution and crossed x/y packets. Linked references: Two-dimensional absorber shadow and M1 transport — references and comparison conditions; Circular-absorber characteristic reference; Opposing beams and information loss in the M1 closure — references and comparison conditions; Counterpropagating packet characteristic reference; Circular-absorber characteristic reference; Counterpropagating packet characteristic reference; Two-dimensional absorber shadow and M1 transport — references and checks; Circular-absorber characteristic reference; Opposing beams and information loss in the M1 closure — references and checks; Counterpropagating packet characteristic reference. Scope of linked resources: The independent characteristic cell averages and manufactured M1 forcing passed191reference/component checks before any PDE main. Check all-step budgets, realizability and positivity, spatial refinement, a separate half-step probe, and actual x/y evolution. Opposing-beam closure error is distinguished from numerical error. The new general flux passed762fixed component checks before this revised PDE main. Retain the17old tests and add5directional regressions=22tests; all24fixed runs and166scientific gates remain unchanged under the same120second limit. Linked code: Two-dimensional absorber shadow and M1 transport; Opposing beams and information loss in the M1 closure. Scope of linked resources: Compare the actual evolved circular-absorber shadow with characteristic chord attenuation, signed-angle transport and nonlinear M1. Linked figures: Two-dimensional absorber shadow and M1 transport; Opposing beams and information loss in the M1 closure; Two-dimensional absorber shadow and M1 transport; Opposing beams and information loss in the M1 closure. Scope of linked resources: Representative test-problem figure; the problem page records conditions and provenance.
 
 ## Identity and scope
 

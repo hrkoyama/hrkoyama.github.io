@@ -2,9 +2,13 @@
 {
   "atlas": {
     "description": {
-      "en": "Use memory kernels and colored noise, or auxiliary variables representing them, to tailor the frequency response of a heat bath.",
+      "en": "Metadata record describing an atlas method resource. Use memory kernels and colored noise, or auxiliary variables representing them, to tailor the frequency response of a heat bath. Comparative reading is available. No dedicated implementation or numerical verification result is provided yet.",
       "ja": "記憶核と有色雑音、またはそれを表す補助変数を使い、周波数ごとの熱浴応答を設計する。"
     },
+    "discovery_description_sources": [
+      "/atlas/name",
+      "/atlas/records/0/limitations"
+    ],
     "legacy_id": "generalized-langevin",
     "metadata_author_scope": "Authors/contact describe the atlas metadata, not authorship of third-party publications or software.",
     "missing_metadata": [
@@ -19,6 +23,10 @@
     "name": {
       "en": "Generalized Langevin equation (GLE)",
       "ja": "一般化Langevin・GLE"
+    },
+    "original_metadata_description": {
+      "en": "Use memory kernels and colored noise, or auxiliary variables representing them, to tailor the frequency response of a heat bath.",
+      "ja": "記憶核と有色雑音、またはそれを表す補助変数を使い、周波数ごとの熱浴応答を設計する。"
     },
     "records": [
       {
@@ -105,7 +113,7 @@
     },
     "verification_scope": "Metadata conversion only. Saved results are inherited evidence; no new scientific execution or full-text review."
   },
-  "description": "Metadata record describing an atlas method resource. Use memory kernels and colored noise, or auxiliary variables representing them, to tailor the frequency response of a heat bath.",
+  "description": "Metadata record describing an atlas method resource. Use memory kernels and colored noise, or auxiliary variables representing them, to tailor the frequency response of a heat bath. Comparative reading is available. No dedicated implementation or numerical verification result is provided yet.",
   "developed_by": [
     "Hiroshi Koyama (NaN metadata)"
   ],
@@ -118,6 +126,12 @@
         "access_level": "Open"
       }
     },
+    "citation": {
+      "scope": "Metadata entry; underlying sources retain their own authorship and citations.",
+      "title": "Generalized Langevin equation (GLE)",
+      "url": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#nma-method-generalized-langevin"
+    },
+    "coverage": "Resource metadata for method generalized-langevin. Original Japanese/English records and scientific evidence scope are retained.",
     "discoverability": {
       "authors": [
         {
@@ -180,7 +194,7 @@
         "updated_date": "2026-12-21"
       },
       "dataset_description": {
-        "dataset_summary": "Metadata record for method generalized-langevin. Original scientific scope and rights are retained.",
+        "dataset_summary": "Metadata record describing an atlas method resource. Use memory kernels and colored noise, or auxiliary variables representing them, to tailor the frequency response of a heat bath. Comparative reading is available. No dedicated implementation or numerical verification result is provided yet.",
         "keywords": [
           "method",
           "generalized-langevin",
@@ -188,7 +202,8 @@
           "Generalized Langevin equation (GLE)",
           "一般化ランジュバン",
           "colored-noise thermostat",
-          "有色雑音"
+          "有色雑音",
+          "nma-method-generalized-langevin"
         ]
       },
       "dataset_publisher": {
@@ -218,12 +233,36 @@
         "state": "Published"
       }
     },
+    "encoding": "UTF-8",
+    "formats": [
+      "JSON",
+      "Markdown"
+    ],
+    "product_type": "Data",
+    "schema_fields": [
+      "xCard",
+      "id",
+      "name",
+      "description",
+      "science",
+      "keywords",
+      "developed_by",
+      "persistent_id",
+      "relationships",
+      "io_contract",
+      "extension",
+      "atlas"
+    ],
     "supports_accessibility": "Yes",
     "supports_ai_usability": "No",
     "supports_discoverability": "Yes",
     "supports_governed_use": "No",
     "supports_interoperability": "No",
-    "supports_reusability": "No"
+    "supports_reusability": "No",
+    "use_governance": {
+      "policy_url": "https://hrkoyama.github.io/rights/",
+      "scope": "Consult original per-resource terms before reuse. No blanket permission for AI training or third-party redistribution is inferred."
+    }
   },
   "id": "nma-method-generalized-langevin",
   "io_contract": {
@@ -247,11 +286,21 @@
     "Generalized Langevin equation (GLE)",
     "一般化ランジュバン",
     "colored-noise thermostat",
-    "有色雑音"
+    "有色雑音",
+    "nma-method-generalized-langevin"
   ],
   "last_updated": "2026-12-21",
+  "license": {
+    "name": "Per-resource terms; no blanket license asserted",
+    "spdx_id": "NOASSERTION",
+    "url": "https://hrkoyama.github.io/rights/"
+  },
   "name": "Generalized Langevin equation (GLE)",
   "persistent_id": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#nma-method-generalized-langevin",
+  "provider": {
+    "organization": "NaN — Numerical Methods Atlas",
+    "url": "https://hrkoyama.github.io/numerical-methods-atlas/"
+  },
   "relationships": [],
   "science": [
     "applied-mathematics",
@@ -268,7 +317,7 @@
 
 # Generalized Langevin equation (GLE)
 
-Metadata record describing an atlas method resource. Use memory kernels and colored noise, or auxiliary variables representing them, to tailor the frequency response of a heat bath.
+Metadata record describing an atlas method resource. Use memory kernels and colored noise, or auxiliary variables representing them, to tailor the frequency response of a heat bath. Comparative reading is available. No dedicated implementation or numerical verification result is provided yet.
 
 ## Identity and scope
 

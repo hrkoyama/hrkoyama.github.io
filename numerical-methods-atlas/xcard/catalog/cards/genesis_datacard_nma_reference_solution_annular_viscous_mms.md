@@ -2,8 +2,17 @@
 {
   "atlas": {
     "description": {
-      "en": "Source-preserving metadata for reference-solution annular-viscous-mms. See the original record for evidence and limitations."
+      "en": "NaN metadata entry for the reference solution \"Annular vector-viscous MMS: force qualified by independent stress differentiation\". 1≤r≤2, periodic angle, mu=1+.2r², lambda0 and zero velocity on both circles. A(s)=(s−1)(4−s), u=(A(1+xy),A(x²−y²)/2). Nr8/16/32,Ntheta2Nr. Derive stress/force from the Cartesian vector field with s=x²+y²,A=(s-1)(4-s), then qualify force by separate Cartesian stress finite differentiation. Also check independent integrated body force(756pi/5,0). Manufactured solution with independent analytic/finite-difference force checks, not an executed MFEM reference. Separate radial weights, physical circular traction, reactions and dissipation/work. This annular linear vector BVP has no pressure/incompressibility constraint and excludes the axis. Reference type: manufactured. Model identifier: variable-viscosity-vector. Reference formula: s=x*x+y*y; A=(s-1)*(4-s); u=(A*(1+x*y),A*(x*x-y*y)/2); mu=1+.2*s; f=-div(2*mu*epsilon(u)). Published parameters: {\"angle_period\": 6.283185307179586, \"angular_factor\": 2, \"axis_included\": false, \"excluded_region\": \"r<1 or r>2\", \"integrated_body_force\": [\"756*pi/5\", 0], \"lambda\": 0, \"mu\": \"1+.2*r^2\", \"radial_bounds\": [1, 2], \"radial_grids\": [8, 16, 32]}."
     },
+    "discovery_description_sources": [
+      "/atlas/name",
+      "/atlas/records/0/assumptions",
+      "/atlas/records/0/reference_scope",
+      "/atlas/records/0/kind",
+      "/atlas/records/0/model",
+      "/atlas/records/0/formula",
+      "/atlas/records/0/parameters"
+    ],
     "legacy_id": "annular-viscous-mms",
     "metadata_author_scope": "Authors/contact describe the atlas metadata, not authorship of third-party publications or software.",
     "missing_metadata": [
@@ -18,6 +27,9 @@
     "name": {
       "en": "Annular vector-viscous MMS: force qualified by independent stress differentiation",
       "ja": "環状粘性ベクトルMMS：独立応力微分で外力を確認"
+    },
+    "original_metadata_description": {
+      "en": "Source-preserving metadata for reference-solution annular-viscous-mms. See the original record for evidence and limitations."
     },
     "records": [
       {
@@ -175,7 +187,7 @@
     },
     "verification_scope": "Metadata conversion only. Saved results are inherited evidence; no new scientific execution or full-text review."
   },
-  "description": "Metadata record describing an atlas reference-solution resource. Source-preserving metadata for reference-solution annular-viscous-mms. See the original record for evidence and limitations.",
+  "description": "NaN metadata entry for the reference solution \"Annular vector-viscous MMS: force qualified by independent stress differentiation\". 1≤r≤2, periodic angle, mu=1+.2r², lambda0 and zero velocity on both circles. A(s)=(s−1)(4−s), u=(A(1+xy),A(x²−y²)/2). Nr8/16/32,Ntheta2Nr. Derive stress/force from the Cartesian vector field with s=x²+y²,A=(s-1)(4-s), then qualify force by separate Cartesian stress finite differentiation. Also check independent integrated body force(756pi/5,0). Manufactured solution with independent analytic/finite-difference force checks, not an executed MFEM reference. Separate radial weights, physical circular traction, reactions and dissipation/work. This annular linear vector BVP has no pressure/incompressibility constraint and excludes the axis. Reference type: manufactured. Model identifier: variable-viscosity-vector. Reference formula: s=x*x+y*y; A=(s-1)*(4-s); u=(A*(1+x*y),A*(x*x-y*y)/2); mu=1+.2*s; f=-div(2*mu*epsilon(u)). Published parameters: {\"angle_period\": 6.283185307179586, \"angular_factor\": 2, \"axis_included\": false, \"excluded_region\": \"r<1 or r>2\", \"integrated_body_force\": [\"756*pi/5\", 0], \"lambda\": 0, \"mu\": \"1+.2*r^2\", \"radial_bounds\": [1, 2], \"radial_grids\": [8, 16, 32]}.",
   "developed_by": [
     "Hiroshi Koyama (NaN metadata)"
   ],
@@ -188,6 +200,12 @@
         "access_level": "Open"
       }
     },
+    "citation": {
+      "scope": "Metadata entry; underlying sources retain their own authorship and citations.",
+      "title": "Annular vector-viscous MMS: force qualified by independent stress differentiation",
+      "url": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#nma-reference-solution-annular-viscous-mms"
+    },
+    "coverage": "Resource metadata for reference-solution annular-viscous-mms. Original Japanese/English records and scientific evidence scope are retained.",
     "discoverability": {
       "authors": [
         {
@@ -250,12 +268,13 @@
         "updated_date": "2026-12-21"
       },
       "dataset_description": {
-        "dataset_summary": "Metadata record for reference-solution annular-viscous-mms. Original scientific scope and rights are retained.",
+        "dataset_summary": "NaN metadata entry for the reference solution \"Annular vector-viscous MMS: force qualified by independent stress differentiation\". 1≤r≤2, periodic angle, mu=1+.2r², lambda0 and zero velocity on both circles. A(s)=(s−1)(4−s), u=(A(1+xy),A(x²−y²)/2). Nr8/16/32,Ntheta2Nr. Derive stress/force from the Cartesian vector field with s=x²+y²,A=(s-1)(4-s), then qualify force by separate Cartesian stress finite differentiation. Also check independent integrated body force(756pi/5,0). Manufactured solution with independent analytic/finite-difference force checks, not an executed MFEM reference. Separate radial weights, physical circular traction, reactions and dissipation/work. This annular linear vector BVP has no pressure/incompressibility constraint and excludes the axis. Reference type: manufactured. Model identifier: variable-viscosity-vector. Reference formula: s=x*x+y*y; A=(s-1)*(4-s); u=(A*(1+x*y),A*(x*x-y*y)/2); mu=1+.2*s; f=-div(2*mu*epsilon(u)). Published parameters: {\"angle_period\": 6.283185307179586, \"angular_factor\": 2, \"axis_included\": false, \"excluded_region\": \"r<1 or r>2\", \"integrated_body_force\": [\"756*pi/5\", 0], \"lambda\": 0, \"mu\": \"1+.2*r^2\", \"radial_bounds\": [1, 2], \"radial_grids\": [8, 16, 32]}.",
         "keywords": [
           "reference-solution",
           "annular-viscous-mms",
           "環状粘性ベクトルMMS：独立応力微分で外力を確認",
-          "Annular vector-viscous MMS: force qualified by independent stress differentiation"
+          "Annular vector-viscous MMS: force qualified by independent stress differentiation",
+          "nma-reference-solution-annular-viscous-mms"
         ]
       },
       "dataset_publisher": {
@@ -285,12 +304,36 @@
         "state": "Published"
       }
     },
+    "encoding": "UTF-8",
+    "formats": [
+      "JSON",
+      "Markdown"
+    ],
+    "product_type": "Data",
+    "schema_fields": [
+      "xCard",
+      "id",
+      "name",
+      "description",
+      "science",
+      "keywords",
+      "developed_by",
+      "persistent_id",
+      "relationships",
+      "io_contract",
+      "extension",
+      "atlas"
+    ],
     "supports_accessibility": "Yes",
     "supports_ai_usability": "No",
     "supports_discoverability": "Yes",
     "supports_governed_use": "No",
     "supports_interoperability": "No",
-    "supports_reusability": "No"
+    "supports_reusability": "No",
+    "use_governance": {
+      "policy_url": "https://hrkoyama.github.io/rights/",
+      "scope": "Consult original per-resource terms before reuse. No blanket permission for AI training or third-party redistribution is inferred."
+    }
   },
   "id": "nma-reference-solution-annular-viscous-mms",
   "io_contract": {
@@ -311,11 +354,21 @@
     "reference-solution",
     "annular-viscous-mms",
     "環状粘性ベクトルMMS：独立応力微分で外力を確認",
-    "Annular vector-viscous MMS: force qualified by independent stress differentiation"
+    "Annular vector-viscous MMS: force qualified by independent stress differentiation",
+    "nma-reference-solution-annular-viscous-mms"
   ],
   "last_updated": "2026-12-21",
+  "license": {
+    "name": "Per-resource terms; no blanket license asserted",
+    "spdx_id": "NOASSERTION",
+    "url": "https://hrkoyama.github.io/rights/"
+  },
   "name": "Annular vector-viscous MMS: force qualified by independent stress differentiation",
   "persistent_id": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#nma-reference-solution-annular-viscous-mms",
+  "provider": {
+    "organization": "NaN — Numerical Methods Atlas",
+    "url": "https://hrkoyama.github.io/numerical-methods-atlas/"
+  },
   "relationships": [],
   "science": [
     "applied-mathematics",
@@ -332,7 +385,7 @@
 
 # Annular vector-viscous MMS: force qualified by independent stress differentiation
 
-Metadata record describing an atlas reference-solution resource. Source-preserving metadata for reference-solution annular-viscous-mms. See the original record for evidence and limitations.
+NaN metadata entry for the reference solution "Annular vector-viscous MMS: force qualified by independent stress differentiation". 1≤r≤2, periodic angle, mu=1+.2r², lambda0 and zero velocity on both circles. A(s)=(s−1)(4−s), u=(A(1+xy),A(x²−y²)/2). Nr8/16/32,Ntheta2Nr. Derive stress/force from the Cartesian vector field with s=x²+y²,A=(s-1)(4-s), then qualify force by separate Cartesian stress finite differentiation. Also check independent integrated body force(756pi/5,0). Manufactured solution with independent analytic/finite-difference force checks, not an executed MFEM reference. Separate radial weights, physical circular traction, reactions and dissipation/work. This annular linear vector BVP has no pressure/incompressibility constraint and excludes the axis. Reference type: manufactured. Model identifier: variable-viscosity-vector. Reference formula: s=x*x+y*y; A=(s-1)*(4-s); u=(A*(1+x*y),A*(x*x-y*y)/2); mu=1+.2*s; f=-div(2*mu*epsilon(u)). Published parameters: {"angle_period": 6.283185307179586, "angular_factor": 2, "axis_included": false, "excluded_region": "r<1 or r>2", "integrated_body_force": ["756*pi/5", 0], "lambda": 0, "mu": "1+.2*r^2", "radial_bounds": [1, 2], "radial_grids": [8, 16, 32]}.
 
 ## Identity and scope
 

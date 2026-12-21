@@ -2,8 +2,14 @@
 {
   "atlas": {
     "description": {
-      "en": "Source-preserving metadata for release-group particles. See the original record for evidence and limitations."
+      "en": "NaN metadata entry for the release group \"Particles, electrostatics, kinetic and radiative transport\". Published edition: 2026-11-22. Fixed case identifiers: ewald; spme; fmm; pic; dsmc; radiation-transport. Tests reported by the existing release record: 27."
     },
+    "discovery_description_sources": [
+      "/atlas/name",
+      "/atlas/records/0/edition",
+      "/atlas/records/0/case_ids",
+      "/atlas/records/0/passed_tests"
+    ],
     "legacy_id": "particles",
     "metadata_author_scope": "Authors/contact describe the atlas metadata, not authorship of third-party publications or software.",
     "missing_metadata": [
@@ -18,6 +24,9 @@
     "name": {
       "en": "Particles, electrostatics, kinetic and radiative transport",
       "ja": "粒子・静電場・運動論・輻射輸送"
+    },
+    "original_metadata_description": {
+      "en": "Source-preserving metadata for release-group particles. See the original record for evidence and limitations."
     },
     "records": [
       {
@@ -62,7 +71,7 @@
     "urls": {},
     "verification_scope": "Metadata conversion only. Saved results are inherited evidence; no new scientific execution or full-text review."
   },
-  "description": "Metadata record describing an atlas release-group resource. Source-preserving metadata for release-group particles. See the original record for evidence and limitations.",
+  "description": "NaN metadata entry for the release group \"Particles, electrostatics, kinetic and radiative transport\". Published edition: 2026-11-22. Fixed case identifiers: ewald; spme; fmm; pic; dsmc; radiation-transport. Tests reported by the existing release record: 27.",
   "developed_by": [
     "Hiroshi Koyama (NaN metadata)"
   ],
@@ -75,6 +84,12 @@
         "access_level": "Open"
       }
     },
+    "citation": {
+      "scope": "Metadata entry; underlying sources retain their own authorship and citations.",
+      "title": "Particles, electrostatics, kinetic and radiative transport",
+      "url": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#nma-release-group-particles"
+    },
+    "coverage": "Resource metadata for release-group particles. Original Japanese/English records and scientific evidence scope are retained.",
     "discoverability": {
       "authors": [
         {
@@ -137,12 +152,13 @@
         "updated_date": "2026-12-21"
       },
       "dataset_description": {
-        "dataset_summary": "Metadata record for release-group particles. Original scientific scope and rights are retained.",
+        "dataset_summary": "NaN metadata entry for the release group \"Particles, electrostatics, kinetic and radiative transport\". Published edition: 2026-11-22. Fixed case identifiers: ewald; spme; fmm; pic; dsmc; radiation-transport. Tests reported by the existing release record: 27.",
         "keywords": [
           "release-group",
           "particles",
           "粒子・静電場・運動論・輻射輸送",
-          "Particles, electrostatics, kinetic and radiative transport"
+          "Particles, electrostatics, kinetic and radiative transport",
+          "nma-release-group-particles"
         ]
       },
       "dataset_publisher": {
@@ -172,12 +188,36 @@
         "state": "Published"
       }
     },
+    "encoding": "UTF-8",
+    "formats": [
+      "JSON",
+      "Markdown"
+    ],
+    "product_type": "Data",
+    "schema_fields": [
+      "xCard",
+      "id",
+      "name",
+      "description",
+      "science",
+      "keywords",
+      "developed_by",
+      "persistent_id",
+      "relationships",
+      "io_contract",
+      "extension",
+      "atlas"
+    ],
     "supports_accessibility": "Yes",
     "supports_ai_usability": "No",
     "supports_discoverability": "Yes",
     "supports_governed_use": "No",
     "supports_interoperability": "No",
-    "supports_reusability": "No"
+    "supports_reusability": "No",
+    "use_governance": {
+      "policy_url": "https://hrkoyama.github.io/rights/",
+      "scope": "Consult original per-resource terms before reuse. No blanket permission for AI training or third-party redistribution is inferred."
+    }
   },
   "id": "nma-release-group-particles",
   "io_contract": {
@@ -198,11 +238,21 @@
     "release-group",
     "particles",
     "粒子・静電場・運動論・輻射輸送",
-    "Particles, electrostatics, kinetic and radiative transport"
+    "Particles, electrostatics, kinetic and radiative transport",
+    "nma-release-group-particles"
   ],
   "last_updated": "2026-12-21",
+  "license": {
+    "name": "Per-resource terms; no blanket license asserted",
+    "spdx_id": "NOASSERTION",
+    "url": "https://hrkoyama.github.io/rights/"
+  },
   "name": "Particles, electrostatics, kinetic and radiative transport",
   "persistent_id": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#nma-release-group-particles",
+  "provider": {
+    "organization": "NaN — Numerical Methods Atlas",
+    "url": "https://hrkoyama.github.io/numerical-methods-atlas/"
+  },
   "relationships": [],
   "science": [
     "applied-mathematics",
@@ -219,7 +269,7 @@
 
 # Particles, electrostatics, kinetic and radiative transport
 
-Metadata record describing an atlas release-group resource. Source-preserving metadata for release-group particles. See the original record for evidence and limitations.
+NaN metadata entry for the release group "Particles, electrostatics, kinetic and radiative transport". Published edition: 2026-11-22. Fixed case identifiers: ewald; spme; fmm; pic; dsmc; radiation-transport. Tests reported by the existing release record: 27.
 
 ## Identity and scope
 

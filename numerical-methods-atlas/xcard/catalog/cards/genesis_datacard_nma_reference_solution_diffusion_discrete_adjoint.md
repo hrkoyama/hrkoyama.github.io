@@ -2,8 +2,17 @@
 {
   "atlas": {
     "description": {
-      "en": "Source-preserving metadata for reference-solution diffusion-discrete-adjoint. See the original record for evidence and limitations."
+      "en": "NaN metadata entry for the reference solution \"Backward-Euler discrete modes and time-exact semidiscrete diffusion references\". Dimensionless x in [0,1] with zero Dirichlet data, kappa = .1, theta = .2 and T = .1. Use 7/15 interior nodes and 64/128/256 time steps. The objective has an h-weighted terminal error and specified quadratic penalties. Analytic references are scalar modal solutions and parameter derivatives of the same finite backward-Euler map. A separate time-exact semidiscrete exponential measures temporal error only and never substitutes continuum spatial eigenvalues. Checkpoint replay follows that same discrete reverse map; it is not CVODES or an optimal schedule. Qualification, primary execution and final packet evidence remain separate receipts. Reference type: analytic. Model identifier: heat. Reference formula: \\lambda_{\\ell,h}=4h^{-2}\\sin^2(\\ell\\pi h/2),\\quad a_{\\ell,k+1}=\\frac{a_{\\ell,k}+\\Delta t\\,\\theta\\beta_\\ell}{1+\\Delta t\\,\\kappa\\lambda_{\\ell,h}};\\quad a_{\\ell}^{\\rm sd}(T)=a_{\\ell,0}e^{-\\kappa\\lambda_{\\ell,h}T}+\\frac{\\theta\\beta_\\ell}{\\kappa\\lambda_{\\ell,h}}(1-e^{-\\kappa\\lambda_{\\ell,h}T}). Published parameters: {\"T\": 0.1, \"case_id\": \"diffusion-discrete-adjoint\", \"inputs_sha256\": \"d50b4ccd1559cae3830dd6496bfe5fade4f3587b5c5782bcc0003615c35045f7\", \"interior_nodes\": [7, 15], \"kappa\": 0.1, \"public_inputs\": {\"edition\": \"2026-11-24\", \"json_pointer\": \"/cases/diffusion-discrete-adjoint\", \"member\": \"inputs.json\", \"registry_group\": \"adjoint\", \"sha256\": \"d50b4ccd1559cae3830dd6496bfe5fade4f3587b5c5782bcc0003615c35045f7\", \"url\": \"https://hrkoyama.github.io/code/validated-examples/2026-11-24/adjoint/inputs.json\"}, \"theta\": 0.2, \"time_steps\": [64, 128, 256]}."
     },
+    "discovery_description_sources": [
+      "/atlas/name",
+      "/atlas/records/0/assumptions",
+      "/atlas/records/0/reference_scope",
+      "/atlas/records/0/kind",
+      "/atlas/records/0/model",
+      "/atlas/records/0/formula",
+      "/atlas/records/0/parameters"
+    ],
     "legacy_id": "diffusion-discrete-adjoint",
     "metadata_author_scope": "Authors/contact describe the atlas metadata, not authorship of third-party publications or software.",
     "missing_metadata": [
@@ -18,6 +27,9 @@
     "name": {
       "en": "Backward-Euler discrete modes and time-exact semidiscrete diffusion references",
       "ja": "後退Euler離散モードと時間厳密半離散拡散の参照"
+    },
+    "original_metadata_description": {
+      "en": "Source-preserving metadata for reference-solution diffusion-discrete-adjoint. See the original record for evidence and limitations."
     },
     "records": [
       {
@@ -200,7 +212,7 @@
     },
     "verification_scope": "Metadata conversion only. Saved results are inherited evidence; no new scientific execution or full-text review."
   },
-  "description": "Metadata record describing an atlas reference-solution resource. Source-preserving metadata for reference-solution diffusion-discrete-adjoint. See the original record for evidence and limitations.",
+  "description": "NaN metadata entry for the reference solution \"Backward-Euler discrete modes and time-exact semidiscrete diffusion references\". Dimensionless x in [0,1] with zero Dirichlet data, kappa = .1, theta = .2 and T = .1. Use 7/15 interior nodes and 64/128/256 time steps. The objective has an h-weighted terminal error and specified quadratic penalties. Analytic references are scalar modal solutions and parameter derivatives of the same finite backward-Euler map. A separate time-exact semidiscrete exponential measures temporal error only and never substitutes continuum spatial eigenvalues. Checkpoint replay follows that same discrete reverse map; it is not CVODES or an optimal schedule. Qualification, primary execution and final packet evidence remain separate receipts. Reference type: analytic. Model identifier: heat. Reference formula: \\lambda_{\\ell,h}=4h^{-2}\\sin^2(\\ell\\pi h/2),\\quad a_{\\ell,k+1}=\\frac{a_{\\ell,k}+\\Delta t\\,\\theta\\beta_\\ell}{1+\\Delta t\\,\\kappa\\lambda_{\\ell,h}};\\quad a_{\\ell}^{\\rm sd}(T)=a_{\\ell,0}e^{-\\kappa\\lambda_{\\ell,h}T}+\\frac{\\theta\\beta_\\ell}{\\kappa\\lambda_{\\ell,h}}(1-e^{-\\kappa\\lambda_{\\ell,h}T}). Published parameters: {\"T\": 0.1, \"case_id\": \"diffusion-discrete-adjoint\", \"inputs_sha256\": \"d50b4ccd1559cae3830dd6496bfe5fade4f3587b5c5782bcc0003615c35045f7\", \"interior_nodes\": [7, 15], \"kappa\": 0.1, \"public_inputs\": {\"edition\": \"2026-11-24\", \"json_pointer\": \"/cases/diffusion-discrete-adjoint\", \"member\": \"inputs.json\", \"registry_group\": \"adjoint\", \"sha256\": \"d50b4ccd1559cae3830dd6496bfe5fade4f3587b5c5782bcc0003615c35045f7\", \"url\": \"https://hrkoyama.github.io/code/validated-examples/2026-11-24/adjoint/inputs.json\"}, \"theta\": 0.2, \"time_steps\": [64, 128, 256]}.",
   "developed_by": [
     "Hiroshi Koyama (NaN metadata)"
   ],
@@ -213,6 +225,12 @@
         "access_level": "Open"
       }
     },
+    "citation": {
+      "scope": "Metadata entry; underlying sources retain their own authorship and citations.",
+      "title": "Backward-Euler discrete modes and time-exact semidiscrete diffusion references",
+      "url": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#nma-reference-solution-diffusion-discrete-adjoint"
+    },
+    "coverage": "Resource metadata for reference-solution diffusion-discrete-adjoint. Original Japanese/English records and scientific evidence scope are retained.",
     "discoverability": {
       "authors": [
         {
@@ -275,12 +293,13 @@
         "updated_date": "2026-12-21"
       },
       "dataset_description": {
-        "dataset_summary": "Metadata record for reference-solution diffusion-discrete-adjoint. Original scientific scope and rights are retained.",
+        "dataset_summary": "NaN metadata entry for the reference solution \"Backward-Euler discrete modes and time-exact semidiscrete diffusion references\". Dimensionless x in [0,1] with zero Dirichlet data, kappa = .1, theta = .2 and T = .1. Use 7/15 interior nodes and 64/128/256 time steps. The objective has an h-weighted terminal error and specified quadratic penalties. Analytic references are scalar modal solutions and parameter derivatives of the same finite backward-Euler map. A separate time-exact semidiscrete exponential measures temporal error only and never substitutes continuum spatial eigenvalues. Checkpoint replay follows that same discrete reverse map; it is not CVODES or an optimal schedule. Qualification, primary execution and final packet evidence remain separate receipts. Reference type: analytic. Model identifier: heat. Reference formula: \\lambda_{\\ell,h}=4h^{-2}\\sin^2(\\ell\\pi h/2),\\quad a_{\\ell,k+1}=\\frac{a_{\\ell,k}+\\Delta t\\,\\theta\\beta_\\ell}{1+\\Delta t\\,\\kappa\\lambda_{\\ell,h}};\\quad a_{\\ell}^{\\rm sd}(T)=a_{\\ell,0}e^{-\\kappa\\lambda_{\\ell,h}T}+\\frac{\\theta\\beta_\\ell}{\\kappa\\lambda_{\\ell,h}}(1-e^{-\\kappa\\lambda_{\\ell,h}T}). Published parameters: {\"T\": 0.1, \"case_id\": \"diffusion-discrete-adjoint\", \"inputs_sha256\": \"d50b4ccd1559cae3830dd6496bfe5fade4f3587b5c5782bcc0003615c35045f7\", \"interior_nodes\": [7, 15], \"kappa\": 0.1, \"public_inputs\": {\"edition\": \"2026-11-24\", \"json_pointer\": \"/cases/diffusion-discrete-adjoint\", \"member\": \"inputs.json\", \"registry_group\": \"adjoint\", \"sha256\": \"d50b4ccd1559cae3830dd6496bfe5fade4f3587b5c5782bcc0003615c35045f7\", \"url\": \"https://hrkoyama.github.io/code/validated-examples/2026-11-24/adjoint/inputs.json\"}, \"theta\": 0.2, \"time_steps\": [64, 128, 256]}.",
         "keywords": [
           "reference-solution",
           "diffusion-discrete-adjoint",
           "後退Euler離散モードと時間厳密半離散拡散の参照",
-          "Backward-Euler discrete modes and time-exact semidiscrete diffusion references"
+          "Backward-Euler discrete modes and time-exact semidiscrete diffusion references",
+          "nma-reference-solution-diffusion-discrete-adjoint"
         ]
       },
       "dataset_publisher": {
@@ -310,12 +329,36 @@
         "state": "Published"
       }
     },
+    "encoding": "UTF-8",
+    "formats": [
+      "JSON",
+      "Markdown"
+    ],
+    "product_type": "Data",
+    "schema_fields": [
+      "xCard",
+      "id",
+      "name",
+      "description",
+      "science",
+      "keywords",
+      "developed_by",
+      "persistent_id",
+      "relationships",
+      "io_contract",
+      "extension",
+      "atlas"
+    ],
     "supports_accessibility": "Yes",
     "supports_ai_usability": "No",
     "supports_discoverability": "Yes",
     "supports_governed_use": "No",
     "supports_interoperability": "No",
-    "supports_reusability": "No"
+    "supports_reusability": "No",
+    "use_governance": {
+      "policy_url": "https://hrkoyama.github.io/rights/",
+      "scope": "Consult original per-resource terms before reuse. No blanket permission for AI training or third-party redistribution is inferred."
+    }
   },
   "id": "nma-reference-solution-diffusion-discrete-adjoint",
   "io_contract": {
@@ -336,11 +379,21 @@
     "reference-solution",
     "diffusion-discrete-adjoint",
     "後退Euler離散モードと時間厳密半離散拡散の参照",
-    "Backward-Euler discrete modes and time-exact semidiscrete diffusion references"
+    "Backward-Euler discrete modes and time-exact semidiscrete diffusion references",
+    "nma-reference-solution-diffusion-discrete-adjoint"
   ],
   "last_updated": "2026-12-21",
+  "license": {
+    "name": "Per-resource terms; no blanket license asserted",
+    "spdx_id": "NOASSERTION",
+    "url": "https://hrkoyama.github.io/rights/"
+  },
   "name": "Backward-Euler discrete modes and time-exact semidiscrete diffusion references",
   "persistent_id": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#nma-reference-solution-diffusion-discrete-adjoint",
+  "provider": {
+    "organization": "NaN — Numerical Methods Atlas",
+    "url": "https://hrkoyama.github.io/numerical-methods-atlas/"
+  },
   "relationships": [],
   "science": [
     "applied-mathematics",
@@ -357,7 +410,7 @@
 
 # Backward-Euler discrete modes and time-exact semidiscrete diffusion references
 
-Metadata record describing an atlas reference-solution resource. Source-preserving metadata for reference-solution diffusion-discrete-adjoint. See the original record for evidence and limitations.
+NaN metadata entry for the reference solution "Backward-Euler discrete modes and time-exact semidiscrete diffusion references". Dimensionless x in [0,1] with zero Dirichlet data, kappa = .1, theta = .2 and T = .1. Use 7/15 interior nodes and 64/128/256 time steps. The objective has an h-weighted terminal error and specified quadratic penalties. Analytic references are scalar modal solutions and parameter derivatives of the same finite backward-Euler map. A separate time-exact semidiscrete exponential measures temporal error only and never substitutes continuum spatial eigenvalues. Checkpoint replay follows that same discrete reverse map; it is not CVODES or an optimal schedule. Qualification, primary execution and final packet evidence remain separate receipts. Reference type: analytic. Model identifier: heat. Reference formula: \lambda_{\ell,h}=4h^{-2}\sin^2(\ell\pi h/2),\quad a_{\ell,k+1}=\frac{a_{\ell,k}+\Delta t\,\theta\beta_\ell}{1+\Delta t\,\kappa\lambda_{\ell,h}};\quad a_{\ell}^{\rm sd}(T)=a_{\ell,0}e^{-\kappa\lambda_{\ell,h}T}+\frac{\theta\beta_\ell}{\kappa\lambda_{\ell,h}}(1-e^{-\kappa\lambda_{\ell,h}T}). Published parameters: {"T": 0.1, "case_id": "diffusion-discrete-adjoint", "inputs_sha256": "d50b4ccd1559cae3830dd6496bfe5fade4f3587b5c5782bcc0003615c35045f7", "interior_nodes": [7, 15], "kappa": 0.1, "public_inputs": {"edition": "2026-11-24", "json_pointer": "/cases/diffusion-discrete-adjoint", "member": "inputs.json", "registry_group": "adjoint", "sha256": "d50b4ccd1559cae3830dd6496bfe5fade4f3587b5c5782bcc0003615c35045f7", "url": "https://hrkoyama.github.io/code/validated-examples/2026-11-24/adjoint/inputs.json"}, "theta": 0.2, "time_steps": [64, 128, 256]}.
 
 ## Identity and scope
 

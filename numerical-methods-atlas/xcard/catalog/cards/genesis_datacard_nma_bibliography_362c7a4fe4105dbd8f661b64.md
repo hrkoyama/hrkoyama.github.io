@@ -3,8 +3,12 @@
   "atlas": {
     "bibliographic_key": "10.1016/j.jcp.2010.08.016",
     "description": {
-      "en": "Source-preserving metadata for bibliography 362c7a4fe4105dbd8f661b64. See the original record for evidence and limitations."
+      "en": "NaN metadata entry for the bibliography \"Zhang & Shu (2010)\". DOI: 10.1016/j.jcp.2010.08.016. This is a bibliographic metadata record; it does not grant access or assert reproduction of the cited work."
     },
+    "discovery_description_sources": [
+      "/atlas/name",
+      "/atlas/records/0/doi"
+    ],
     "legacy_id": "362c7a4fe4105dbd8f661b64",
     "metadata_author_scope": "Authors/contact describe the atlas metadata, not authorship of third-party publications or software.",
     "missing_metadata": [
@@ -18,6 +22,9 @@
     },
     "name": {
       "en": "Zhang & Shu (2010)"
+    },
+    "original_metadata_description": {
+      "en": "Source-preserving metadata for bibliography 362c7a4fe4105dbd8f661b64. See the original record for evidence and limitations."
     },
     "records": [
       {
@@ -42,7 +49,7 @@
     "urls": {},
     "verification_scope": "Metadata conversion only. Saved results are inherited evidence; no new scientific execution or full-text review."
   },
-  "description": "Metadata record describing an atlas bibliography resource. Source-preserving metadata for bibliography 362c7a4fe4105dbd8f661b64. See the original record for evidence and limitations.",
+  "description": "NaN metadata entry for the bibliography \"Zhang & Shu (2010)\". DOI: 10.1016/j.jcp.2010.08.016. This is a bibliographic metadata record; it does not grant access or assert reproduction of the cited work.",
   "developed_by": [
     "Hiroshi Koyama (NaN metadata)"
   ],
@@ -55,6 +62,12 @@
         "access_level": "Open"
       }
     },
+    "citation": {
+      "scope": "Metadata entry; underlying sources retain their own authorship and citations.",
+      "title": "Zhang & Shu (2010)",
+      "url": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#nma-bibliography-362c7a4fe4105dbd8f661b64"
+    },
+    "coverage": "Resource metadata for bibliography 362c7a4fe4105dbd8f661b64. Original Japanese/English records and scientific evidence scope are retained.",
     "discoverability": {
       "authors": [
         {
@@ -117,11 +130,12 @@
         "updated_date": "2026-12-21"
       },
       "dataset_description": {
-        "dataset_summary": "Metadata record for bibliography 362c7a4fe4105dbd8f661b64. Original scientific scope and rights are retained.",
+        "dataset_summary": "NaN metadata entry for the bibliography \"Zhang & Shu (2010)\". DOI: 10.1016/j.jcp.2010.08.016. This is a bibliographic metadata record; it does not grant access or assert reproduction of the cited work.",
         "keywords": [
           "bibliography",
           "362c7a4fe4105dbd8f661b64",
-          "Zhang & Shu (2010)"
+          "Zhang & Shu (2010)",
+          "nma-bibliography-362c7a4fe4105dbd8f661b64"
         ]
       },
       "dataset_publisher": {
@@ -151,12 +165,36 @@
         "state": "Published"
       }
     },
+    "encoding": "UTF-8",
+    "formats": [
+      "JSON",
+      "Markdown"
+    ],
+    "product_type": "Data",
+    "schema_fields": [
+      "xCard",
+      "id",
+      "name",
+      "description",
+      "science",
+      "keywords",
+      "developed_by",
+      "persistent_id",
+      "relationships",
+      "io_contract",
+      "extension",
+      "atlas"
+    ],
     "supports_accessibility": "Yes",
     "supports_ai_usability": "No",
     "supports_discoverability": "Yes",
     "supports_governed_use": "No",
     "supports_interoperability": "No",
-    "supports_reusability": "No"
+    "supports_reusability": "No",
+    "use_governance": {
+      "policy_url": "https://hrkoyama.github.io/rights/",
+      "scope": "Consult original per-resource terms before reuse. No blanket permission for AI training or third-party redistribution is inferred."
+    }
   },
   "id": "nma-bibliography-362c7a4fe4105dbd8f661b64",
   "io_contract": {
@@ -176,11 +214,21 @@
   "keywords": [
     "bibliography",
     "362c7a4fe4105dbd8f661b64",
-    "Zhang & Shu (2010)"
+    "Zhang & Shu (2010)",
+    "nma-bibliography-362c7a4fe4105dbd8f661b64"
   ],
   "last_updated": "2026-12-21",
+  "license": {
+    "name": "Per-resource terms; no blanket license asserted",
+    "spdx_id": "NOASSERTION",
+    "url": "https://hrkoyama.github.io/rights/"
+  },
   "name": "Zhang & Shu (2010)",
   "persistent_id": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#nma-bibliography-362c7a4fe4105dbd8f661b64",
+  "provider": {
+    "organization": "NaN — Numerical Methods Atlas",
+    "url": "https://hrkoyama.github.io/numerical-methods-atlas/"
+  },
   "relationships": [],
   "science": [
     "applied-mathematics",
@@ -197,7 +245,7 @@
 
 # Zhang & Shu (2010)
 
-Metadata record describing an atlas bibliography resource. Source-preserving metadata for bibliography 362c7a4fe4105dbd8f661b64. See the original record for evidence and limitations.
+NaN metadata entry for the bibliography "Zhang & Shu (2010)". DOI: 10.1016/j.jcp.2010.08.016. This is a bibliographic metadata record; it does not grant access or assert reproduction of the cited work.
 
 ## Identity and scope
 

@@ -2,8 +2,14 @@
 {
   "atlas": {
     "description": {
-      "en": "Source-preserving metadata for catalog atlas-gallery. See the original record for evidence and limitations."
+      "en": "NaN metadata entry for the catalog \"atlas-gallery\". Authoritative public JSON registry: catalog/atlas-gallery.json. One explicitly mapped visual per atlas test problem. Existing shared figures are identified. Derived plots use stored numerical values; computed previews record fixed inputs and numerical checks. Structured registry sections: items. The exact source bytes and original registry structure remain available through the recorded path and SHA-256."
     },
+    "discovery_description_sources": [
+      "/atlas/name",
+      "/atlas/records/0/path",
+      "source:catalog/atlas-gallery.json#/scope",
+      "source:catalog/atlas-gallery.json#"
+    ],
     "legacy_id": "atlas-gallery",
     "metadata_author_scope": "Authors/contact describe the atlas metadata, not authorship of third-party publications or software.",
     "missing_metadata": [
@@ -18,6 +24,9 @@
     "name": {
       "en": "atlas-gallery",
       "ja": "atlas-gallery"
+    },
+    "original_metadata_description": {
+      "en": "Source-preserving metadata for catalog atlas-gallery. See the original record for evidence and limitations."
     },
     "records": [
       {
@@ -42,7 +51,7 @@
     "urls": {},
     "verification_scope": "Metadata conversion only. Saved results are inherited evidence; no new scientific execution or full-text review."
   },
-  "description": "Metadata record describing an atlas catalog resource. Source-preserving metadata for catalog atlas-gallery. See the original record for evidence and limitations.",
+  "description": "NaN metadata entry for the catalog \"atlas-gallery\". Authoritative public JSON registry: catalog/atlas-gallery.json. One explicitly mapped visual per atlas test problem. Existing shared figures are identified. Derived plots use stored numerical values; computed previews record fixed inputs and numerical checks. Structured registry sections: items. The exact source bytes and original registry structure remain available through the recorded path and SHA-256.",
   "developed_by": [
     "Hiroshi Koyama (NaN metadata)"
   ],
@@ -55,6 +64,12 @@
         "access_level": "Open"
       }
     },
+    "citation": {
+      "scope": "Metadata entry; underlying sources retain their own authorship and citations.",
+      "title": "atlas-gallery",
+      "url": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#nma-catalog-atlas-gallery"
+    },
+    "coverage": "Resource metadata for catalog atlas-gallery. Original Japanese/English records and scientific evidence scope are retained.",
     "discoverability": {
       "authors": [
         {
@@ -117,10 +132,11 @@
         "updated_date": "2026-12-21"
       },
       "dataset_description": {
-        "dataset_summary": "Metadata record for catalog atlas-gallery. Original scientific scope and rights are retained.",
+        "dataset_summary": "NaN metadata entry for the catalog \"atlas-gallery\". Authoritative public JSON registry: catalog/atlas-gallery.json. One explicitly mapped visual per atlas test problem. Existing shared figures are identified. Derived plots use stored numerical values; computed previews record fixed inputs and numerical checks. Structured registry sections: items. The exact source bytes and original registry structure remain available through the recorded path and SHA-256.",
         "keywords": [
           "catalog",
-          "atlas-gallery"
+          "atlas-gallery",
+          "nma-catalog-atlas-gallery"
         ]
       },
       "dataset_publisher": {
@@ -150,12 +166,36 @@
         "state": "Published"
       }
     },
+    "encoding": "UTF-8",
+    "formats": [
+      "JSON",
+      "Markdown"
+    ],
+    "product_type": "Data",
+    "schema_fields": [
+      "xCard",
+      "id",
+      "name",
+      "description",
+      "science",
+      "keywords",
+      "developed_by",
+      "persistent_id",
+      "relationships",
+      "io_contract",
+      "extension",
+      "atlas"
+    ],
     "supports_accessibility": "Yes",
     "supports_ai_usability": "No",
     "supports_discoverability": "Yes",
     "supports_governed_use": "No",
     "supports_interoperability": "No",
-    "supports_reusability": "No"
+    "supports_reusability": "No",
+    "use_governance": {
+      "policy_url": "https://hrkoyama.github.io/rights/",
+      "scope": "Consult original per-resource terms before reuse. No blanket permission for AI training or third-party redistribution is inferred."
+    }
   },
   "id": "nma-catalog-atlas-gallery",
   "io_contract": {
@@ -174,11 +214,21 @@
   },
   "keywords": [
     "catalog",
-    "atlas-gallery"
+    "atlas-gallery",
+    "nma-catalog-atlas-gallery"
   ],
   "last_updated": "2026-12-21",
+  "license": {
+    "name": "Per-resource terms; no blanket license asserted",
+    "spdx_id": "NOASSERTION",
+    "url": "https://hrkoyama.github.io/rights/"
+  },
   "name": "atlas-gallery",
   "persistent_id": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#nma-catalog-atlas-gallery",
+  "provider": {
+    "organization": "NaN — Numerical Methods Atlas",
+    "url": "https://hrkoyama.github.io/numerical-methods-atlas/"
+  },
   "relationships": [],
   "science": [
     "applied-mathematics",
@@ -195,7 +245,7 @@
 
 # atlas-gallery
 
-Metadata record describing an atlas catalog resource. Source-preserving metadata for catalog atlas-gallery. See the original record for evidence and limitations.
+NaN metadata entry for the catalog "atlas-gallery". Authoritative public JSON registry: catalog/atlas-gallery.json. One explicitly mapped visual per atlas test problem. Existing shared figures are identified. Derived plots use stored numerical values; computed previews record fixed inputs and numerical checks. Structured registry sections: items. The exact source bytes and original registry structure remain available through the recorded path and SHA-256.
 
 ## Identity and scope
 

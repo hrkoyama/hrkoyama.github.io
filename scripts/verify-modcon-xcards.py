@@ -45,9 +45,12 @@ def main():
             assert card.id==row['id']and card.title and card.card_type.value=='dataset'
             assert card.sensitivity.value=='general'and card.developed_by and card.io_contract
             assert set(card.io_contract.output_modes)>={'application/json'}and not card.io_contract.input_modes
-            assert card.relationships==tuple(card.relationships)
+            assert card.data_ext.formats==('JSON','Markdown')and card.data_ext.encoding=='UTF-8'
+            assert set(card.data_ext.schema_fields)>={'id','name','description'}and card.data_ext.coverage
+            assert card.data_ext.citation['url']==card.documentation_url==card.frontmatter['persistent_id']
+            assert card.license_id=='NOASSERTION'and card.provider and card.provider.url
             assert {r.target_id for r in card.relationships}=={r['target']for r in card.frontmatter.get('relationships',[])}
-            searchable=module.searchable_text(card);assert card.title in searchable and card.description in searchable and len(searchable)>=80
+            searchable=module.searchable_text(card);assert card.title in searchable and card.description in searchable and card.id in searchable and len(searchable)>=80
             headers={'Content-Type':row['content_type'],'x-amsc-user':'nan-compatibility-test','Idempotency-Key':'nan-'+hashlib.sha256(raw).hexdigest()}
             response=client.post('/api/current/registry/'+row['registry_type'],content=raw,headers=headers)
             if response.status_code!=201:raise AssertionError((row['id'],response.status_code,response.text[:1500]))
@@ -64,7 +67,7 @@ def main():
         rejected=client.post('/api/current/registry/data_card',content=bad,headers=bad_headers);assert rejected.status_code==422
         wrong=client.post('/api/current/registry/agent_card',content=raw,headers={**headers,'Content-Type':'text/vnd.genesis.agent-card+markdown','Idempotency-Key':'nan-negative-wrong-card-type'});assert wrong.status_code==422
         missing=client.post('/api/current/registry/data_card',content=b'# No front matter',headers={**headers,'Idempotency-Key':'nan-negative-no-front-matter'});assert missing.status_code==422
-    report={'passed':True,'documents':created,'resource_cards':manifest['resource_cards'],'overview_cards':manifest['overview_cards'],'registry_api_post_read':'passed','idempotent_retry':'passed','registry_storage':'upstream in-memory test repository','external_registry_writes':False,'engine_parse_schema':'passed','engine_indexable_text':'passed','native_relationships':edges,'all_relationship_targets_resolved':True,'negative_api_checks':3,'registry_image':lock['registry_image'],'engine_image':lock['engine_image'],'spine_schema_sha256':lock['spine_schema_sha256'],'semantic_model_or_opensearch_execution':'not-performed'}
+    report={'passed':True,'documents':created,'resource_cards':manifest['resource_cards'],'overview_cards':manifest['overview_cards'],'registry_api_post_read':'passed','idempotent_retry':'passed','registry_storage':'upstream in-memory test repository','external_registry_writes':False,'engine_parse_schema':'passed','engine_indexable_text':'passed','native_data_extension':'passed','license_provider_persistent_url':'passed','stable_id_search_text':'passed','native_relationships':edges,'all_relationship_targets_resolved':True,'negative_api_checks':3,'registry_image':lock['registry_image'],'engine_image':lock['engine_image'],'spine_schema_sha256':lock['spine_schema_sha256'],'semantic_model_or_opensearch_execution':'not-performed'}
     args.report.parent.mkdir(parents=True,exist_ok=True);args.report.write_text(json.dumps(report,indent=2)+'\n');print(json.dumps(report))
 
 

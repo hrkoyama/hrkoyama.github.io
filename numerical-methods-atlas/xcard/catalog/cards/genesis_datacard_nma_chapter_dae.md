@@ -2,8 +2,15 @@
 {
   "atlas": {
     "description": {
-      "en": "Source-preserving metadata for chapter dae. See the original record for evidence and limitations."
+      "en": "NaN metadata entry for the chapter \"Differential-algebraic equations / DAE\". Linked equations: Semi-explicit index-one DAE; Constrained planar pendulum. Scope of linked resources: Small fixed examples expose consistent initialization and separate differential/algebraic residuals; this is not a general-purpose DAE solver. Linked code: Robertson conservation DAE and stored official IDA values; Consistent initialization and discrete residuals for an index-one DAE; Index reduction, constraint drift and explicit stabilization for a pendulum; Differential-algebraic equations / DAE — code and checks. Scope of linked resources: Compare the Robertson conservation DAE and full ODE on the same fixed time grids, with a separate check of stored official IDA values. The first retained run missed four original time-accuracy and refinement goals."
     },
+    "discovery_description_sources": [
+      "/atlas/name",
+      "/atlas/records/0/resource_navigation/groups/equations",
+      "/atlas/records/0/resource_navigation/groups/equations",
+      "/atlas/records/0/resource_navigation/groups/code",
+      "/atlas/records/0/resource_navigation/groups/code"
+    ],
     "legacy_id": "dae",
     "metadata_author_scope": "Authors/contact describe the atlas metadata, not authorship of third-party publications or software.",
     "missing_metadata": [
@@ -18,6 +25,9 @@
     "name": {
       "en": "Differential-algebraic equations / DAE",
       "ja": "微分代数方程式（DAE）"
+    },
+    "original_metadata_description": {
+      "en": "Source-preserving metadata for chapter dae. See the original record for evidence and limitations."
     },
     "records": [
       {
@@ -246,7 +256,7 @@
     },
     "verification_scope": "Metadata conversion only. Saved results are inherited evidence; no new scientific execution or full-text review."
   },
-  "description": "Metadata record describing an atlas chapter resource. Source-preserving metadata for chapter dae. See the original record for evidence and limitations.",
+  "description": "NaN metadata entry for the chapter \"Differential-algebraic equations / DAE\". Linked equations: Semi-explicit index-one DAE; Constrained planar pendulum. Scope of linked resources: Small fixed examples expose consistent initialization and separate differential/algebraic residuals; this is not a general-purpose DAE solver. Linked code: Robertson conservation DAE and stored official IDA values; Consistent initialization and discrete residuals for an index-one DAE; Index reduction, constraint drift and explicit stabilization for a pendulum; Differential-algebraic equations / DAE — code and checks. Scope of linked resources: Compare the Robertson conservation DAE and full ODE on the same fixed time grids, with a separate check of stored official IDA values. The first retained run missed four original time-accuracy and refinement goals.",
   "developed_by": [
     "Hiroshi Koyama (NaN metadata)"
   ],
@@ -259,6 +269,12 @@
         "access_level": "Open"
       }
     },
+    "citation": {
+      "scope": "Metadata entry; underlying sources retain their own authorship and citations.",
+      "title": "Differential-algebraic equations / DAE",
+      "url": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#nma-chapter-dae"
+    },
+    "coverage": "Resource metadata for chapter dae. Original Japanese/English records and scientific evidence scope are retained.",
     "discoverability": {
       "authors": [
         {
@@ -321,12 +337,13 @@
         "updated_date": "2026-12-21"
       },
       "dataset_description": {
-        "dataset_summary": "Metadata record for chapter dae. Original scientific scope and rights are retained.",
+        "dataset_summary": "NaN metadata entry for the chapter \"Differential-algebraic equations / DAE\". Linked equations: Semi-explicit index-one DAE; Constrained planar pendulum. Scope of linked resources: Small fixed examples expose consistent initialization and separate differential/algebraic residuals; this is not a general-purpose DAE solver. Linked code: Robertson conservation DAE and stored official IDA values; Consistent initialization and discrete residuals for an index-one DAE; Index reduction, constraint drift and explicit stabilization for a pendulum; Differential-algebraic equations / DAE — code and checks. Scope of linked resources: Compare the Robertson conservation DAE and full ODE on the same fixed time grids, with a separate check of stored official IDA values. The first retained run missed four original time-accuracy and refinement goals.",
         "keywords": [
           "chapter",
           "dae",
           "微分代数方程式（DAE）",
-          "Differential-algebraic equations / DAE"
+          "Differential-algebraic equations / DAE",
+          "nma-chapter-dae"
         ]
       },
       "dataset_publisher": {
@@ -356,12 +373,36 @@
         "state": "Published"
       }
     },
+    "encoding": "UTF-8",
+    "formats": [
+      "JSON",
+      "Markdown"
+    ],
+    "product_type": "Data",
+    "schema_fields": [
+      "xCard",
+      "id",
+      "name",
+      "description",
+      "science",
+      "keywords",
+      "developed_by",
+      "persistent_id",
+      "relationships",
+      "io_contract",
+      "extension",
+      "atlas"
+    ],
     "supports_accessibility": "Yes",
     "supports_ai_usability": "No",
     "supports_discoverability": "Yes",
     "supports_governed_use": "No",
     "supports_interoperability": "No",
-    "supports_reusability": "No"
+    "supports_reusability": "No",
+    "use_governance": {
+      "policy_url": "https://hrkoyama.github.io/rights/",
+      "scope": "Consult original per-resource terms before reuse. No blanket permission for AI training or third-party redistribution is inferred."
+    }
   },
   "id": "nma-chapter-dae",
   "io_contract": {
@@ -382,11 +423,21 @@
     "chapter",
     "dae",
     "微分代数方程式（DAE）",
-    "Differential-algebraic equations / DAE"
+    "Differential-algebraic equations / DAE",
+    "nma-chapter-dae"
   ],
   "last_updated": "2026-12-21",
+  "license": {
+    "name": "Per-resource terms; no blanket license asserted",
+    "spdx_id": "NOASSERTION",
+    "url": "https://hrkoyama.github.io/rights/"
+  },
   "name": "Differential-algebraic equations / DAE",
   "persistent_id": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#nma-chapter-dae",
+  "provider": {
+    "organization": "NaN — Numerical Methods Atlas",
+    "url": "https://hrkoyama.github.io/numerical-methods-atlas/"
+  },
   "relationships": [],
   "science": [
     "applied-mathematics",
@@ -403,7 +454,7 @@
 
 # Differential-algebraic equations / DAE
 
-Metadata record describing an atlas chapter resource. Source-preserving metadata for chapter dae. See the original record for evidence and limitations.
+NaN metadata entry for the chapter "Differential-algebraic equations / DAE". Linked equations: Semi-explicit index-one DAE; Constrained planar pendulum. Scope of linked resources: Small fixed examples expose consistent initialization and separate differential/algebraic residuals; this is not a general-purpose DAE solver. Linked code: Robertson conservation DAE and stored official IDA values; Consistent initialization and discrete residuals for an index-one DAE; Index reduction, constraint drift and explicit stabilization for a pendulum; Differential-algebraic equations / DAE — code and checks. Scope of linked resources: Compare the Robertson conservation DAE and full ODE on the same fixed time grids, with a separate check of stored official IDA values. The first retained run missed four original time-accuracy and refinement goals.
 
 ## Identity and scope
 

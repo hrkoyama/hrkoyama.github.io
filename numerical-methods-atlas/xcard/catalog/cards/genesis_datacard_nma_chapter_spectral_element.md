@@ -2,8 +2,20 @@
 {
   "atlas": {
     "description": {
-      "en": "Source-preserving metadata for chapter spectral-element. See the original record for evidence and limitations."
+      "en": "NaN metadata entry for the chapter \"Spectral elements: high-order finite elements and 2D Poisson\". Linked methods: Spectral element method (SEM); Continuous P1 Galerkin FEM; Discontinuous Galerkin / Legendre. Linked equations: Poisson / Laplace equations; This execution’s formulation and conditions. Scope of linked resources: Explicitly connects the newly executed fixed inputs to methods, equations, existing physical problems, analytic/manufactured references and release code. It does not validate related external software. Elliptic boundary-value problems: check sign conventions, iterative solvers, sparse matrices and boundaries. Linked references: 2D Poisson sine manufactured solution: shared SEM/P1 FEM reference; 2D Poisson / single sine mode, including FEM — references and comparison conditions; Poisson / manufactured sine; 2D Poisson sine manufactured solution: shared SEM/P1 FEM reference; 2D spectral-element Poisson: P1 FEM comparison and h/p refinement — references and checks; Poisson / manufactured sine; 2D Poisson sine manufactured solution: shared SEM/P1 FEM reference. Scope of linked resources: Manufactured solution Dimensionless: -Laplacian u=2pi²sin(pi x)sin(pi y) on[0,1]², u=0 on the boundary. Constant coefficient; affine Cartesian squares for SEM and the existing regular triangle mesh for P1 FEM. Linked code: 2D spectral-element Poisson: P1 FEM comparison and h/p refinement; Spectral element method (SEM) — code and checks. Scope of linked resources: Solve a sine manufactured solution on the unit square with GLL spectral elements and the existing triangle P1 FEM. Compare matched free-unknown counts under h refinement and p=1..6 at fixed elements. Linked figures: 2D Poisson / single sine mode, including FEM; 2D spectral-element Poisson: P1 FEM comparison and h/p refinement. Scope of linked resources: Explicitly connects the newly executed fixed inputs to methods, equations, existing physical problems, analytic/manufactured references and release code. It does not validate related external software. Representative test-problem figure; the problem page records conditions and provenance."
     },
+    "discovery_description_sources": [
+      "/atlas/name",
+      "/atlas/records/0/resource_navigation/groups/methods",
+      "/atlas/records/0/resource_navigation/groups/equations",
+      "/atlas/records/0/resource_navigation/groups/equations",
+      "/atlas/records/0/resource_navigation/groups/references",
+      "/atlas/records/0/resource_navigation/groups/references",
+      "/atlas/records/0/resource_navigation/groups/code",
+      "/atlas/records/0/resource_navigation/groups/code",
+      "/atlas/records/0/resource_navigation/groups/figures",
+      "/atlas/records/0/resource_navigation/groups/figures"
+    ],
     "legacy_id": "spectral-element",
     "metadata_author_scope": "Authors/contact describe the atlas metadata, not authorship of third-party publications or software.",
     "missing_metadata": [
@@ -18,6 +30,9 @@
     "name": {
       "en": "Spectral elements: high-order finite elements and 2D Poisson",
       "ja": "スペクトル要素法：高次の有限要素と2D Poisson"
+    },
+    "original_metadata_description": {
+      "en": "Source-preserving metadata for chapter spectral-element. See the original record for evidence and limitations."
     },
     "records": [
       {
@@ -423,7 +438,7 @@
     },
     "verification_scope": "Metadata conversion only. Saved results are inherited evidence; no new scientific execution or full-text review."
   },
-  "description": "Metadata record describing an atlas chapter resource. Source-preserving metadata for chapter spectral-element. See the original record for evidence and limitations.",
+  "description": "NaN metadata entry for the chapter \"Spectral elements: high-order finite elements and 2D Poisson\". Linked methods: Spectral element method (SEM); Continuous P1 Galerkin FEM; Discontinuous Galerkin / Legendre. Linked equations: Poisson / Laplace equations; This execution’s formulation and conditions. Scope of linked resources: Explicitly connects the newly executed fixed inputs to methods, equations, existing physical problems, analytic/manufactured references and release code. It does not validate related external software. Elliptic boundary-value problems: check sign conventions, iterative solvers, sparse matrices and boundaries. Linked references: 2D Poisson sine manufactured solution: shared SEM/P1 FEM reference; 2D Poisson / single sine mode, including FEM — references and comparison conditions; Poisson / manufactured sine; 2D Poisson sine manufactured solution: shared SEM/P1 FEM reference; 2D spectral-element Poisson: P1 FEM comparison and h/p refinement — references and checks; Poisson / manufactured sine; 2D Poisson sine manufactured solution: shared SEM/P1 FEM reference. Scope of linked resources: Manufactured solution Dimensionless: -Laplacian u=2pi²sin(pi x)sin(pi y) on[0,1]², u=0 on the boundary. Constant coefficient; affine Cartesian squares for SEM and the existing regular triangle mesh for P1 FEM. Linked code: 2D spectral-element Poisson: P1 FEM comparison and h/p refinement; Spectral element method (SEM) — code and checks. Scope of linked resources: Solve a sine manufactured solution on the unit square with GLL spectral elements and the existing triangle P1 FEM. Compare matched free-unknown counts under h refinement and p=1..6 at fixed elements. Linked figures: 2D Poisson / single sine mode, including FEM; 2D spectral-element Poisson: P1 FEM comparison and h/p refinement. Scope of linked resources: Explicitly connects the newly executed fixed inputs to methods, equations, existing physical problems, analytic/manufactured references and release code. It does not validate related external software. Representative test-problem figure; the problem page records conditions and provenance.",
   "developed_by": [
     "Hiroshi Koyama (NaN metadata)"
   ],
@@ -436,6 +451,12 @@
         "access_level": "Open"
       }
     },
+    "citation": {
+      "scope": "Metadata entry; underlying sources retain their own authorship and citations.",
+      "title": "Spectral elements: high-order finite elements and 2D Poisson",
+      "url": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#nma-chapter-spectral-element"
+    },
+    "coverage": "Resource metadata for chapter spectral-element. Original Japanese/English records and scientific evidence scope are retained.",
     "discoverability": {
       "authors": [
         {
@@ -498,12 +519,13 @@
         "updated_date": "2026-12-21"
       },
       "dataset_description": {
-        "dataset_summary": "Metadata record for chapter spectral-element. Original scientific scope and rights are retained.",
+        "dataset_summary": "NaN metadata entry for the chapter \"Spectral elements: high-order finite elements and 2D Poisson\". Linked methods: Spectral element method (SEM); Continuous P1 Galerkin FEM; Discontinuous Galerkin / Legendre. Linked equations: Poisson / Laplace equations; This execution’s formulation and conditions. Scope of linked resources: Explicitly connects the newly executed fixed inputs to methods, equations, existing physical problems, analytic/manufactured references and release code. It does not validate related external software. Elliptic boundary-value problems: check sign conventions, iterative solvers, sparse matrices and boundaries. Linked references: 2D Poisson sine manufactured solution: shared SEM/P1 FEM reference; 2D Poisson / single sine mode, including FEM — references and comparison conditions; Poisson / manufactured sine; 2D Poisson sine manufactured solution: shared SEM/P1 FEM reference; 2D spectral-element Poisson: P1 FEM comparison and h/p refinement — references and checks; Poisson / manufactured sine; 2D Poisson sine manufactured solution: shared SEM/P1 FEM reference. Scope of linked resources: Manufactured solution Dimensionless: -Laplacian u=2pi²sin(pi x)sin(pi y) on[0,1]², u=0 on the boundary. Constant coefficient; affine Cartesian squares for SEM and the existing regular triangle mesh for P1 FEM. Linked code: 2D spectral-element Poisson: P1 FEM comparison and h/p refinement; Spectral element method (SEM) — code and checks. Scope of linked resources: Solve a sine manufactured solution on the unit square with GLL spectral elements and the existing triangle P1 FEM. Compare matched free-unknown counts under h refinement and p=1..6 at fixed elements. Linked figures: 2D Poisson / single sine mode, including FEM; 2D spectral-element Poisson: P1 FEM comparison and h/p refinement. Scope of linked resources: Explicitly connects the newly executed fixed inputs to methods, equations, existing physical problems, analytic/manufactured references and release code. It does not validate related external software. Representative test-problem figure; the problem page records conditions and provenance.",
         "keywords": [
           "chapter",
           "spectral-element",
           "スペクトル要素法：高次の有限要素と2D Poisson",
-          "Spectral elements: high-order finite elements and 2D Poisson"
+          "Spectral elements: high-order finite elements and 2D Poisson",
+          "nma-chapter-spectral-element"
         ]
       },
       "dataset_publisher": {
@@ -533,12 +555,36 @@
         "state": "Published"
       }
     },
+    "encoding": "UTF-8",
+    "formats": [
+      "JSON",
+      "Markdown"
+    ],
+    "product_type": "Data",
+    "schema_fields": [
+      "xCard",
+      "id",
+      "name",
+      "description",
+      "science",
+      "keywords",
+      "developed_by",
+      "persistent_id",
+      "relationships",
+      "io_contract",
+      "extension",
+      "atlas"
+    ],
     "supports_accessibility": "Yes",
     "supports_ai_usability": "No",
     "supports_discoverability": "Yes",
     "supports_governed_use": "No",
     "supports_interoperability": "No",
-    "supports_reusability": "No"
+    "supports_reusability": "No",
+    "use_governance": {
+      "policy_url": "https://hrkoyama.github.io/rights/",
+      "scope": "Consult original per-resource terms before reuse. No blanket permission for AI training or third-party redistribution is inferred."
+    }
   },
   "id": "nma-chapter-spectral-element",
   "io_contract": {
@@ -559,11 +605,21 @@
     "chapter",
     "spectral-element",
     "スペクトル要素法：高次の有限要素と2D Poisson",
-    "Spectral elements: high-order finite elements and 2D Poisson"
+    "Spectral elements: high-order finite elements and 2D Poisson",
+    "nma-chapter-spectral-element"
   ],
   "last_updated": "2026-12-21",
+  "license": {
+    "name": "Per-resource terms; no blanket license asserted",
+    "spdx_id": "NOASSERTION",
+    "url": "https://hrkoyama.github.io/rights/"
+  },
   "name": "Spectral elements: high-order finite elements and 2D Poisson",
   "persistent_id": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#nma-chapter-spectral-element",
+  "provider": {
+    "organization": "NaN — Numerical Methods Atlas",
+    "url": "https://hrkoyama.github.io/numerical-methods-atlas/"
+  },
   "relationships": [],
   "science": [
     "applied-mathematics",
@@ -580,7 +636,7 @@
 
 # Spectral elements: high-order finite elements and 2D Poisson
 
-Metadata record describing an atlas chapter resource. Source-preserving metadata for chapter spectral-element. See the original record for evidence and limitations.
+NaN metadata entry for the chapter "Spectral elements: high-order finite elements and 2D Poisson". Linked methods: Spectral element method (SEM); Continuous P1 Galerkin FEM; Discontinuous Galerkin / Legendre. Linked equations: Poisson / Laplace equations; This execution’s formulation and conditions. Scope of linked resources: Explicitly connects the newly executed fixed inputs to methods, equations, existing physical problems, analytic/manufactured references and release code. It does not validate related external software. Elliptic boundary-value problems: check sign conventions, iterative solvers, sparse matrices and boundaries. Linked references: 2D Poisson sine manufactured solution: shared SEM/P1 FEM reference; 2D Poisson / single sine mode, including FEM — references and comparison conditions; Poisson / manufactured sine; 2D Poisson sine manufactured solution: shared SEM/P1 FEM reference; 2D spectral-element Poisson: P1 FEM comparison and h/p refinement — references and checks; Poisson / manufactured sine; 2D Poisson sine manufactured solution: shared SEM/P1 FEM reference. Scope of linked resources: Manufactured solution Dimensionless: -Laplacian u=2pi²sin(pi x)sin(pi y) on[0,1]², u=0 on the boundary. Constant coefficient; affine Cartesian squares for SEM and the existing regular triangle mesh for P1 FEM. Linked code: 2D spectral-element Poisson: P1 FEM comparison and h/p refinement; Spectral element method (SEM) — code and checks. Scope of linked resources: Solve a sine manufactured solution on the unit square with GLL spectral elements and the existing triangle P1 FEM. Compare matched free-unknown counts under h refinement and p=1..6 at fixed elements. Linked figures: 2D Poisson / single sine mode, including FEM; 2D spectral-element Poisson: P1 FEM comparison and h/p refinement. Scope of linked resources: Explicitly connects the newly executed fixed inputs to methods, equations, existing physical problems, analytic/manufactured references and release code. It does not validate related external software. Representative test-problem figure; the problem page records conditions and provenance.
 
 ## Identity and scope
 

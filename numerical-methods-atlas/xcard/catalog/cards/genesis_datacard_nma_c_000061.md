@@ -2,9 +2,14 @@
 {
   "atlas": {
     "description": {
-      "en": "Compare a longitudinal magnetic Fourier mode of GLM cleaning with the continuous linear matrix-exponential solution.",
+      "en": "Metadata record describing an atlas case resource. Compare a longitudinal magnetic Fourier mode of GLM cleaning with the continuous linear matrix-exponential solution. These additional validation supplements are managed separately from the common 22-example registry. Receipts cover independent ZIP extraction, tests and every fixed input within each group. Changes of settings, methods or step sizes do not add independent physical problems. Periodic [0,1], Bx=cos2pix, psi=0, ch=1, damping kappa=2, t=1. This linear diagnostic omits fluid coupling.",
       "ja": "GLM cleaning単独の縦磁場Fourierモードを、連続線形方程式の行列指数解と比較します。"
     },
+    "discovery_description_sources": [
+      "/atlas/name",
+      "/atlas/records/0/scope",
+      "/atlas/records/0/assumptions"
+    ],
     "identity": {
       "current_revision": "00",
       "id": "NMA-C-000061",
@@ -81,6 +86,10 @@
     "name": {
       "en": "GLM longitudinal mode: analytic damping",
       "ja": "GLMの磁気単極子モード：解析的減衰"
+    },
+    "original_metadata_description": {
+      "en": "Compare a longitudinal magnetic Fourier mode of GLM cleaning with the continuous linear matrix-exponential solution.",
+      "ja": "GLM cleaning単独の縦磁場Fourierモードを、連続線形方程式の行列指数解と比較します。"
     },
     "records": [
       {
@@ -1171,7 +1180,7 @@
     },
     "verification_scope": "Metadata conversion only. Saved results are inherited evidence; no new scientific execution or full-text review."
   },
-  "description": "Metadata record describing an atlas case resource. Compare a longitudinal magnetic Fourier mode of GLM cleaning with the continuous linear matrix-exponential solution.",
+  "description": "Metadata record describing an atlas case resource. Compare a longitudinal magnetic Fourier mode of GLM cleaning with the continuous linear matrix-exponential solution. These additional validation supplements are managed separately from the common 22-example registry. Receipts cover independent ZIP extraction, tests and every fixed input within each group. Changes of settings, methods or step sizes do not add independent physical problems. Periodic [0,1], Bx=cos2pix, psi=0, ch=1, damping kappa=2, t=1. This linear diagnostic omits fluid coupling.",
   "developed_by": [
     "Hiroshi Koyama (NaN metadata)"
   ],
@@ -1184,6 +1193,12 @@
         "access_level": "Open"
       }
     },
+    "citation": {
+      "scope": "Metadata entry; underlying sources retain their own authorship and citations.",
+      "title": "GLM longitudinal mode: analytic damping",
+      "url": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#NMA-C-000061"
+    },
+    "coverage": "Resource metadata for case glm-fourier-mode. Original Japanese/English records and scientific evidence scope are retained.",
     "discoverability": {
       "authors": [
         {
@@ -1246,13 +1261,14 @@
         "updated_date": "2026-12-21"
       },
       "dataset_description": {
-        "dataset_summary": "Metadata record for case glm-fourier-mode. Original scientific scope and rights are retained.",
+        "dataset_summary": "Metadata record describing an atlas case resource. Compare a longitudinal magnetic Fourier mode of GLM cleaning with the continuous linear matrix-exponential solution. These additional validation supplements are managed separately from the common 22-example registry. Receipts cover independent ZIP extraction, tests and every fixed input within each group. Changes of settings, methods or step sizes do not add independent physical problems. Periodic [0,1], Bx=cos2pix, psi=0, ch=1, damping kappa=2, t=1. This linear diagnostic omits fluid coupling.",
         "keywords": [
           "case",
           "glm-fourier-mode",
           "GLMの磁気単極子モード：解析的減衰",
           "GLM longitudinal mode: analytic damping",
-          "glm"
+          "glm",
+          "NMA-C-000061"
         ]
       },
       "dataset_publisher": {
@@ -1282,12 +1298,36 @@
         "state": "Published"
       }
     },
+    "encoding": "UTF-8",
+    "formats": [
+      "JSON",
+      "Markdown"
+    ],
+    "product_type": "Data",
+    "schema_fields": [
+      "xCard",
+      "id",
+      "name",
+      "description",
+      "science",
+      "keywords",
+      "developed_by",
+      "persistent_id",
+      "relationships",
+      "io_contract",
+      "extension",
+      "atlas"
+    ],
     "supports_accessibility": "Yes",
     "supports_ai_usability": "No",
     "supports_discoverability": "Yes",
     "supports_governed_use": "No",
     "supports_interoperability": "No",
-    "supports_reusability": "No"
+    "supports_reusability": "No",
+    "use_governance": {
+      "policy_url": "https://hrkoyama.github.io/rights/",
+      "scope": "Consult original per-resource terms before reuse. No blanket permission for AI training or third-party redistribution is inferred."
+    }
   },
   "id": "NMA-C-000061",
   "io_contract": {
@@ -1309,11 +1349,21 @@
     "glm-fourier-mode",
     "GLMの磁気単極子モード：解析的減衰",
     "GLM longitudinal mode: analytic damping",
-    "glm"
+    "glm",
+    "NMA-C-000061"
   ],
   "last_updated": "2026-12-21",
+  "license": {
+    "name": "Per-resource terms; no blanket license asserted",
+    "spdx_id": "NOASSERTION",
+    "url": "https://hrkoyama.github.io/rights/"
+  },
   "name": "GLM longitudinal mode: analytic damping",
   "persistent_id": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#NMA-C-000061",
+  "provider": {
+    "organization": "NaN — Numerical Methods Atlas",
+    "url": "https://hrkoyama.github.io/numerical-methods-atlas/"
+  },
   "relationships": [
     {
       "target": "NMA-S-000053",
@@ -1341,7 +1391,7 @@
 
 # GLM longitudinal mode: analytic damping
 
-Metadata record describing an atlas case resource. Compare a longitudinal magnetic Fourier mode of GLM cleaning with the continuous linear matrix-exponential solution.
+Metadata record describing an atlas case resource. Compare a longitudinal magnetic Fourier mode of GLM cleaning with the continuous linear matrix-exponential solution. These additional validation supplements are managed separately from the common 22-example registry. Receipts cover independent ZIP extraction, tests and every fixed input within each group. Changes of settings, methods or step sizes do not add independent physical problems. Periodic [0,1], Bx=cos2pix, psi=0, ch=1, damping kappa=2, t=1. This linear diagnostic omits fluid coupling.
 
 ## Identity and scope
 

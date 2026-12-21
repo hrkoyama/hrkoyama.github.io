@@ -2,8 +2,20 @@
 {
   "atlas": {
     "description": {
-      "en": "Source-preserving metadata for chapter validation-quantum-small. See the original record for evidence and limitations."
+      "en": "NaN metadata entry for the chapter \"Small quantum models and saved-reference cards\". Linked methods: Born–Oppenheimer molecular dynamics / BOMD; Car–Parrinello molecular dynamics / CPMD; Langevin thermostat; Velocity Verlet / particle leapfrog; Schrodinger eigenproblems; Hartree–Fock; MP2 perturbation theory; Configuration interaction / CI; Self-consistent field iteration / SCF; Schrodinger eigenproblems; Pseudopotentials and PAW; Born–Oppenheimer molecular dynamics / BOMD; Car–Parrinello molecular dynamics / CPMD; Langevin thermostat; Velocity Verlet / particle leapfrog; Schrodinger eigenproblems; Hartree–Fock; Kohn–Sham density functional theory / DFT; Configuration interaction / CI; Self-consistent field iteration / SCF; MP2 perturbation theory; Pseudopotentials and PAW. Scope of linked resources: Use analytic BO forces and the declared CP-type action with Verlet/BAOAB; record nuclear heat and fictitious electronic kinetic energy separately. Linked equations: Two-state electronic-angle/nuclear BO and CP-type model; Stationary electronic Schrödinger equation; Stationary electronic Schrödinger equation; Closed-shell Hartree–Fock equations; Three-wave nonlocal kernel and mean Fermi occupations; Two-state electronic-angle/nuclear BO and CP-type model; Unrestricted HF in a minimal two-electron model; Three-wave nonlocal kernel and mean Fermi occupations; This execution’s formulation and conditions; This execution’s formulation and conditions; Stationary electronic Schrödinger equation; Closed-shell Hartree–Fock equations; Local Kohn–Sham DFT; This execution’s formulation and conditions; This execution’s formulation and conditions; This execution’s formulation and conditions; This execution’s formulation and conditions; This execution’s formulation and conditions. Scope of linked resources: Long first-principles NVE, general multi-orbital orthonormality/SCF errors, general electronic/nuclear baths, canonical equilibration, adiabatic/ergodic certification and materials remain unverified. Actual coupled normalized electronic angle and nuclear coordinate, short NVE plus one nuclear OU trajectory. No first-principles/long NVE/canonical sampling/production CPMD. BO and mu.04 state comparisons use fixed4096/8192 RK4 companions; mu.01 receives energy checks only. Authored dimensionless model units with M=20 and angular fictitious mass mu=.04/.01; these are not cp.x emass units. Scope of linked resources: Check energy gradients, fixed4096/8192 RK4 sensitivity, extended energy, OU heat bookkeeping and conditional temperature variance. Linked code: A two-state BO / CP-type model with a short nuclear thermostat coupling; Small 1D box and quantum harmonic-oscillator eigenpairs; A tiny three-center H3+ RHF / MP2 / FCI example; A three-wave periodic projector and Fermi-occupation model; Hydrogenic formulas and immutable finite-basis helium reference cards; Minimal-basis H2: RHF, broken-spin UHF and finite-basis FCI; Immutable periodic-helium energy and force reference audit; Helium ground state: closed-shell HF and exchange-only LDA — code and validation status; H₂ molecular RHF: independent reference, SCF and s-basis refinement — code and validation status; Periodic-He₂ forces: analytic derivatives, finite differences and BOMD interface — code and validation status. Scope of linked resources: Compare a normalized two-state electronic degree of freedom coupled to a nuclear coordinate, short NVE and one nuclear OU bath. Linked figures: A two-state BO / CP-type model with a short nuclear thermostat coupling; Small 1D box and quantum harmonic-oscillator eigenpairs; A tiny three-center H3+ RHF / MP2 / FCI example; A three-wave periodic projector and Fermi-occupation model; A two-state BO / CP-type model with a short nuclear thermostat coupling; Hydrogenic formulas and immutable finite-basis helium reference cards; Small 1D box and quantum harmonic-oscillator eigenpairs; Minimal-basis H2: RHF, broken-spin UHF and finite-basis FCI; A tiny three-center H3+ RHF / MP2 / FCI example; Immutable periodic-helium energy and force reference audit; A three-wave periodic projector and Fermi-occupation model; Helium ground state: closed-shell HF and exchange-only LDA; Hydrogenic radial eigenproblems; H₂ molecular RHF: independent reference, SCF and s-basis refinement; Periodic-He₂ forces: analytic derivatives, finite differences and BOMD interface; Periodic-He KS-LDA: Gamma, k meshes, basis and SCF. Scope of linked resources: Representative test-problem figure; the problem page records conditions and provenance."
     },
+    "discovery_description_sources": [
+      "/atlas/name",
+      "/atlas/records/0/resource_navigation/groups/methods",
+      "/atlas/records/0/resource_navigation/groups/methods",
+      "/atlas/records/0/resource_navigation/groups/equations",
+      "/atlas/records/0/resource_navigation/groups/equations",
+      "/atlas/records/0/resource_navigation/groups/references",
+      "/atlas/records/0/resource_navigation/groups/code",
+      "/atlas/records/0/resource_navigation/groups/code",
+      "/atlas/records/0/resource_navigation/groups/figures",
+      "/atlas/records/0/resource_navigation/groups/figures"
+    ],
     "legacy_id": "validation-quantum-small",
     "metadata_author_scope": "Authors/contact describe the atlas metadata, not authorship of third-party publications or software.",
     "missing_metadata": [
@@ -18,6 +30,9 @@
     "name": {
       "en": "Small quantum models and saved-reference cards",
       "ja": "小さな量子模型と保存参照カード"
+    },
+    "original_metadata_description": {
+      "en": "Source-preserving metadata for chapter validation-quantum-small. See the original record for evidence and limitations."
     },
     "records": [
       {
@@ -2067,7 +2082,7 @@
     },
     "verification_scope": "Metadata conversion only. Saved results are inherited evidence; no new scientific execution or full-text review."
   },
-  "description": "Metadata record describing an atlas chapter resource. Source-preserving metadata for chapter validation-quantum-small. See the original record for evidence and limitations.",
+  "description": "NaN metadata entry for the chapter \"Small quantum models and saved-reference cards\". Linked methods: Born–Oppenheimer molecular dynamics / BOMD; Car–Parrinello molecular dynamics / CPMD; Langevin thermostat; Velocity Verlet / particle leapfrog; Schrodinger eigenproblems; Hartree–Fock; MP2 perturbation theory; Configuration interaction / CI; Self-consistent field iteration / SCF; Schrodinger eigenproblems; Pseudopotentials and PAW; Born–Oppenheimer molecular dynamics / BOMD; Car–Parrinello molecular dynamics / CPMD; Langevin thermostat; Velocity Verlet / particle leapfrog; Schrodinger eigenproblems; Hartree–Fock; Kohn–Sham density functional theory / DFT; Configuration interaction / CI; Self-consistent field iteration / SCF; MP2 perturbation theory; Pseudopotentials and PAW. Scope of linked resources: Use analytic BO forces and the declared CP-type action with Verlet/BAOAB; record nuclear heat and fictitious electronic kinetic energy separately. Linked equations: Two-state electronic-angle/nuclear BO and CP-type model; Stationary electronic Schrödinger equation; Stationary electronic Schrödinger equation; Closed-shell Hartree–Fock equations; Three-wave nonlocal kernel and mean Fermi occupations; Two-state electronic-angle/nuclear BO and CP-type model; Unrestricted HF in a minimal two-electron model; Three-wave nonlocal kernel and mean Fermi occupations; This execution’s formulation and conditions; This execution’s formulation and conditions; Stationary electronic Schrödinger equation; Closed-shell Hartree–Fock equations; Local Kohn–Sham DFT; This execution’s formulation and conditions; This execution’s formulation and conditions; This execution’s formulation and conditions; This execution’s formulation and conditions; This execution’s formulation and conditions. Scope of linked resources: Long first-principles NVE, general multi-orbital orthonormality/SCF errors, general electronic/nuclear baths, canonical equilibration, adiabatic/ergodic certification and materials remain unverified. Actual coupled normalized electronic angle and nuclear coordinate, short NVE plus one nuclear OU trajectory. No first-principles/long NVE/canonical sampling/production CPMD. BO and mu.04 state comparisons use fixed4096/8192 RK4 companions; mu.01 receives energy checks only. Authored dimensionless model units with M=20 and angular fictitious mass mu=.04/.01; these are not cp.x emass units. Scope of linked resources: Check energy gradients, fixed4096/8192 RK4 sensitivity, extended energy, OU heat bookkeeping and conditional temperature variance. Linked code: A two-state BO / CP-type model with a short nuclear thermostat coupling; Small 1D box and quantum harmonic-oscillator eigenpairs; A tiny three-center H3+ RHF / MP2 / FCI example; A three-wave periodic projector and Fermi-occupation model; Hydrogenic formulas and immutable finite-basis helium reference cards; Minimal-basis H2: RHF, broken-spin UHF and finite-basis FCI; Immutable periodic-helium energy and force reference audit; Helium ground state: closed-shell HF and exchange-only LDA — code and validation status; H₂ molecular RHF: independent reference, SCF and s-basis refinement — code and validation status; Periodic-He₂ forces: analytic derivatives, finite differences and BOMD interface — code and validation status. Scope of linked resources: Compare a normalized two-state electronic degree of freedom coupled to a nuclear coordinate, short NVE and one nuclear OU bath. Linked figures: A two-state BO / CP-type model with a short nuclear thermostat coupling; Small 1D box and quantum harmonic-oscillator eigenpairs; A tiny three-center H3+ RHF / MP2 / FCI example; A three-wave periodic projector and Fermi-occupation model; A two-state BO / CP-type model with a short nuclear thermostat coupling; Hydrogenic formulas and immutable finite-basis helium reference cards; Small 1D box and quantum harmonic-oscillator eigenpairs; Minimal-basis H2: RHF, broken-spin UHF and finite-basis FCI; A tiny three-center H3+ RHF / MP2 / FCI example; Immutable periodic-helium energy and force reference audit; A three-wave periodic projector and Fermi-occupation model; Helium ground state: closed-shell HF and exchange-only LDA; Hydrogenic radial eigenproblems; H₂ molecular RHF: independent reference, SCF and s-basis refinement; Periodic-He₂ forces: analytic derivatives, finite differences and BOMD interface; Periodic-He KS-LDA: Gamma, k meshes, basis and SCF. Scope of linked resources: Representative test-problem figure; the problem page records conditions and provenance.",
   "developed_by": [
     "Hiroshi Koyama (NaN metadata)"
   ],
@@ -2080,6 +2095,12 @@
         "access_level": "Open"
       }
     },
+    "citation": {
+      "scope": "Metadata entry; underlying sources retain their own authorship and citations.",
+      "title": "Small quantum models and saved-reference cards",
+      "url": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#nma-chapter-validation-quantum-small"
+    },
+    "coverage": "Resource metadata for chapter validation-quantum-small. Original Japanese/English records and scientific evidence scope are retained.",
     "discoverability": {
       "authors": [
         {
@@ -2142,12 +2163,13 @@
         "updated_date": "2026-12-21"
       },
       "dataset_description": {
-        "dataset_summary": "Metadata record for chapter validation-quantum-small. Original scientific scope and rights are retained.",
+        "dataset_summary": "NaN metadata entry for the chapter \"Small quantum models and saved-reference cards\". Linked methods: Born–Oppenheimer molecular dynamics / BOMD; Car–Parrinello molecular dynamics / CPMD; Langevin thermostat; Velocity Verlet / particle leapfrog; Schrodinger eigenproblems; Hartree–Fock; MP2 perturbation theory; Configuration interaction / CI; Self-consistent field iteration / SCF; Schrodinger eigenproblems; Pseudopotentials and PAW; Born–Oppenheimer molecular dynamics / BOMD; Car–Parrinello molecular dynamics / CPMD; Langevin thermostat; Velocity Verlet / particle leapfrog; Schrodinger eigenproblems; Hartree–Fock; Kohn–Sham density functional theory / DFT; Configuration interaction / CI; Self-consistent field iteration / SCF; MP2 perturbation theory; Pseudopotentials and PAW. Scope of linked resources: Use analytic BO forces and the declared CP-type action with Verlet/BAOAB; record nuclear heat and fictitious electronic kinetic energy separately. Linked equations: Two-state electronic-angle/nuclear BO and CP-type model; Stationary electronic Schrödinger equation; Stationary electronic Schrödinger equation; Closed-shell Hartree–Fock equations; Three-wave nonlocal kernel and mean Fermi occupations; Two-state electronic-angle/nuclear BO and CP-type model; Unrestricted HF in a minimal two-electron model; Three-wave nonlocal kernel and mean Fermi occupations; This execution’s formulation and conditions; This execution’s formulation and conditions; Stationary electronic Schrödinger equation; Closed-shell Hartree–Fock equations; Local Kohn–Sham DFT; This execution’s formulation and conditions; This execution’s formulation and conditions; This execution’s formulation and conditions; This execution’s formulation and conditions; This execution’s formulation and conditions. Scope of linked resources: Long first-principles NVE, general multi-orbital orthonormality/SCF errors, general electronic/nuclear baths, canonical equilibration, adiabatic/ergodic certification and materials remain unverified. Actual coupled normalized electronic angle and nuclear coordinate, short NVE plus one nuclear OU trajectory. No first-principles/long NVE/canonical sampling/production CPMD. BO and mu.04 state comparisons use fixed4096/8192 RK4 companions; mu.01 receives energy checks only. Authored dimensionless model units with M=20 and angular fictitious mass mu=.04/.01; these are not cp.x emass units. Scope of linked resources: Check energy gradients, fixed4096/8192 RK4 sensitivity, extended energy, OU heat bookkeeping and conditional temperature variance. Linked code: A two-state BO / CP-type model with a short nuclear thermostat coupling; Small 1D box and quantum harmonic-oscillator eigenpairs; A tiny three-center H3+ RHF / MP2 / FCI example; A three-wave periodic projector and Fermi-occupation model; Hydrogenic formulas and immutable finite-basis helium reference cards; Minimal-basis H2: RHF, broken-spin UHF and finite-basis FCI; Immutable periodic-helium energy and force reference audit; Helium ground state: closed-shell HF and exchange-only LDA — code and validation status; H₂ molecular RHF: independent reference, SCF and s-basis refinement — code and validation status; Periodic-He₂ forces: analytic derivatives, finite differences and BOMD interface — code and validation status. Scope of linked resources: Compare a normalized two-state electronic degree of freedom coupled to a nuclear coordinate, short NVE and one nuclear OU bath. Linked figures: A two-state BO / CP-type model with a short nuclear thermostat coupling; Small 1D box and quantum harmonic-oscillator eigenpairs; A tiny three-center H3+ RHF / MP2 / FCI example; A three-wave periodic projector and Fermi-occupation model; A two-state BO / CP-type model with a short nuclear thermostat coupling; Hydrogenic formulas and immutable finite-basis helium reference cards; Small 1D box and quantum harmonic-oscillator eigenpairs; Minimal-basis H2: RHF, broken-spin UHF and finite-basis FCI; A tiny three-center H3+ RHF / MP2 / FCI example; Immutable periodic-helium energy and force reference audit; A three-wave periodic projector and Fermi-occupation model; Helium ground state: closed-shell HF and exchange-only LDA; Hydrogenic radial eigenproblems; H₂ molecular RHF: independent reference, SCF and s-basis refinement; Periodic-He₂ forces: analytic derivatives, finite differences and BOMD interface; Periodic-He KS-LDA: Gamma, k meshes, basis and SCF. Scope of linked resources: Representative test-problem figure; the problem page records conditions and provenance.",
         "keywords": [
           "chapter",
           "validation-quantum-small",
           "小さな量子模型と保存参照カード",
-          "Small quantum models and saved-reference cards"
+          "Small quantum models and saved-reference cards",
+          "nma-chapter-validation-quantum-small"
         ]
       },
       "dataset_publisher": {
@@ -2177,12 +2199,36 @@
         "state": "Published"
       }
     },
+    "encoding": "UTF-8",
+    "formats": [
+      "JSON",
+      "Markdown"
+    ],
+    "product_type": "Data",
+    "schema_fields": [
+      "xCard",
+      "id",
+      "name",
+      "description",
+      "science",
+      "keywords",
+      "developed_by",
+      "persistent_id",
+      "relationships",
+      "io_contract",
+      "extension",
+      "atlas"
+    ],
     "supports_accessibility": "Yes",
     "supports_ai_usability": "No",
     "supports_discoverability": "Yes",
     "supports_governed_use": "No",
     "supports_interoperability": "No",
-    "supports_reusability": "No"
+    "supports_reusability": "No",
+    "use_governance": {
+      "policy_url": "https://hrkoyama.github.io/rights/",
+      "scope": "Consult original per-resource terms before reuse. No blanket permission for AI training or third-party redistribution is inferred."
+    }
   },
   "id": "nma-chapter-validation-quantum-small",
   "io_contract": {
@@ -2203,11 +2249,21 @@
     "chapter",
     "validation-quantum-small",
     "小さな量子模型と保存参照カード",
-    "Small quantum models and saved-reference cards"
+    "Small quantum models and saved-reference cards",
+    "nma-chapter-validation-quantum-small"
   ],
   "last_updated": "2026-12-21",
+  "license": {
+    "name": "Per-resource terms; no blanket license asserted",
+    "spdx_id": "NOASSERTION",
+    "url": "https://hrkoyama.github.io/rights/"
+  },
   "name": "Small quantum models and saved-reference cards",
   "persistent_id": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#nma-chapter-validation-quantum-small",
+  "provider": {
+    "organization": "NaN — Numerical Methods Atlas",
+    "url": "https://hrkoyama.github.io/numerical-methods-atlas/"
+  },
   "relationships": [],
   "science": [
     "applied-mathematics",
@@ -2224,7 +2280,7 @@
 
 # Small quantum models and saved-reference cards
 
-Metadata record describing an atlas chapter resource. Source-preserving metadata for chapter validation-quantum-small. See the original record for evidence and limitations.
+NaN metadata entry for the chapter "Small quantum models and saved-reference cards". Linked methods: Born–Oppenheimer molecular dynamics / BOMD; Car–Parrinello molecular dynamics / CPMD; Langevin thermostat; Velocity Verlet / particle leapfrog; Schrodinger eigenproblems; Hartree–Fock; MP2 perturbation theory; Configuration interaction / CI; Self-consistent field iteration / SCF; Schrodinger eigenproblems; Pseudopotentials and PAW; Born–Oppenheimer molecular dynamics / BOMD; Car–Parrinello molecular dynamics / CPMD; Langevin thermostat; Velocity Verlet / particle leapfrog; Schrodinger eigenproblems; Hartree–Fock; Kohn–Sham density functional theory / DFT; Configuration interaction / CI; Self-consistent field iteration / SCF; MP2 perturbation theory; Pseudopotentials and PAW. Scope of linked resources: Use analytic BO forces and the declared CP-type action with Verlet/BAOAB; record nuclear heat and fictitious electronic kinetic energy separately. Linked equations: Two-state electronic-angle/nuclear BO and CP-type model; Stationary electronic Schrödinger equation; Stationary electronic Schrödinger equation; Closed-shell Hartree–Fock equations; Three-wave nonlocal kernel and mean Fermi occupations; Two-state electronic-angle/nuclear BO and CP-type model; Unrestricted HF in a minimal two-electron model; Three-wave nonlocal kernel and mean Fermi occupations; This execution’s formulation and conditions; This execution’s formulation and conditions; Stationary electronic Schrödinger equation; Closed-shell Hartree–Fock equations; Local Kohn–Sham DFT; This execution’s formulation and conditions; This execution’s formulation and conditions; This execution’s formulation and conditions; This execution’s formulation and conditions; This execution’s formulation and conditions. Scope of linked resources: Long first-principles NVE, general multi-orbital orthonormality/SCF errors, general electronic/nuclear baths, canonical equilibration, adiabatic/ergodic certification and materials remain unverified. Actual coupled normalized electronic angle and nuclear coordinate, short NVE plus one nuclear OU trajectory. No first-principles/long NVE/canonical sampling/production CPMD. BO and mu.04 state comparisons use fixed4096/8192 RK4 companions; mu.01 receives energy checks only. Authored dimensionless model units with M=20 and angular fictitious mass mu=.04/.01; these are not cp.x emass units. Scope of linked resources: Check energy gradients, fixed4096/8192 RK4 sensitivity, extended energy, OU heat bookkeeping and conditional temperature variance. Linked code: A two-state BO / CP-type model with a short nuclear thermostat coupling; Small 1D box and quantum harmonic-oscillator eigenpairs; A tiny three-center H3+ RHF / MP2 / FCI example; A three-wave periodic projector and Fermi-occupation model; Hydrogenic formulas and immutable finite-basis helium reference cards; Minimal-basis H2: RHF, broken-spin UHF and finite-basis FCI; Immutable periodic-helium energy and force reference audit; Helium ground state: closed-shell HF and exchange-only LDA — code and validation status; H₂ molecular RHF: independent reference, SCF and s-basis refinement — code and validation status; Periodic-He₂ forces: analytic derivatives, finite differences and BOMD interface — code and validation status. Scope of linked resources: Compare a normalized two-state electronic degree of freedom coupled to a nuclear coordinate, short NVE and one nuclear OU bath. Linked figures: A two-state BO / CP-type model with a short nuclear thermostat coupling; Small 1D box and quantum harmonic-oscillator eigenpairs; A tiny three-center H3+ RHF / MP2 / FCI example; A three-wave periodic projector and Fermi-occupation model; A two-state BO / CP-type model with a short nuclear thermostat coupling; Hydrogenic formulas and immutable finite-basis helium reference cards; Small 1D box and quantum harmonic-oscillator eigenpairs; Minimal-basis H2: RHF, broken-spin UHF and finite-basis FCI; A tiny three-center H3+ RHF / MP2 / FCI example; Immutable periodic-helium energy and force reference audit; A three-wave periodic projector and Fermi-occupation model; Helium ground state: closed-shell HF and exchange-only LDA; Hydrogenic radial eigenproblems; H₂ molecular RHF: independent reference, SCF and s-basis refinement; Periodic-He₂ forces: analytic derivatives, finite differences and BOMD interface; Periodic-He KS-LDA: Gamma, k meshes, basis and SCF. Scope of linked resources: Representative test-problem figure; the problem page records conditions and provenance.
 
 ## Identity and scope
 

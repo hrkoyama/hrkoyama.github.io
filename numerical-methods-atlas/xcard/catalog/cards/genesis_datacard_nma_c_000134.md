@@ -2,9 +2,14 @@
 {
   "atlas": {
     "description": {
-      "en": "Explicit restarting and shift-invert are compared using original eigenproblem residuals and counted operator actions.",
+      "en": "Metadata record describing an atlas case resource. Explicit restarting and shift-invert are compared using original eigenproblem residuals and counted operator actions. These additional validation supplements are managed separately from the common 22-example registry. Receipts cover independent ZIP extraction, tests and every fixed input within each group. Changes of settings, methods or step sizes do not add independent physical problems. A fixed Dirichlet Laplacian of size 31, restart lengths 8 and 16, and at most 40 cycles. Compare the untransformed problem with shifts 0 and 950.",
       "ja": "固定長の明示的再始動とshift-invertを、元の固有値問題の残差と作用回数で比較します。"
     },
+    "discovery_description_sources": [
+      "/atlas/name",
+      "/atlas/records/0/scope",
+      "/atlas/records/0/assumptions"
+    ],
     "identity": {
       "current_revision": "00",
       "id": "NMA-C-000134",
@@ -83,6 +88,10 @@
     "name": {
       "en": "Explicitly restarted Krylov and interior eigenvalues",
       "ja": "明示的再始動Krylovと内部固有値"
+    },
+    "original_metadata_description": {
+      "en": "Explicit restarting and shift-invert are compared using original eigenproblem residuals and counted operator actions.",
+      "ja": "固定長の明示的再始動とshift-invertを、元の固有値問題の残差と作用回数で比較します。"
     },
     "records": [
       {
@@ -1645,7 +1654,7 @@
     },
     "verification_scope": "Metadata conversion only. Saved results are inherited evidence; no new scientific execution or full-text review."
   },
-  "description": "Metadata record describing an atlas case resource. Explicit restarting and shift-invert are compared using original eigenproblem residuals and counted operator actions.",
+  "description": "Metadata record describing an atlas case resource. Explicit restarting and shift-invert are compared using original eigenproblem residuals and counted operator actions. These additional validation supplements are managed separately from the common 22-example registry. Receipts cover independent ZIP extraction, tests and every fixed input within each group. Changes of settings, methods or step sizes do not add independent physical problems. A fixed Dirichlet Laplacian of size 31, restart lengths 8 and 16, and at most 40 cycles. Compare the untransformed problem with shifts 0 and 950.",
   "developed_by": [
     "Hiroshi Koyama (NaN metadata)"
   ],
@@ -1658,6 +1667,12 @@
         "access_level": "Open"
       }
     },
+    "citation": {
+      "scope": "Metadata entry; underlying sources retain their own authorship and citations.",
+      "title": "Explicitly restarted Krylov and interior eigenvalues",
+      "url": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#NMA-C-000134"
+    },
+    "coverage": "Resource metadata for case restarted-shift-invert. Original Japanese/English records and scientific evidence scope are retained.",
     "discoverability": {
       "authors": [
         {
@@ -1720,13 +1735,14 @@
         "updated_date": "2026-12-21"
       },
       "dataset_description": {
-        "dataset_summary": "Metadata record for case restarted-shift-invert. Original scientific scope and rights are retained.",
+        "dataset_summary": "Metadata record describing an atlas case resource. Explicit restarting and shift-invert are compared using original eigenproblem residuals and counted operator actions. These additional validation supplements are managed separately from the common 22-example registry. Receipts cover independent ZIP extraction, tests and every fixed input within each group. Changes of settings, methods or step sizes do not add independent physical problems. A fixed Dirichlet Laplacian of size 31, restart lengths 8 and 16, and at most 40 cycles. Compare the untransformed problem with shifts 0 and 950.",
         "keywords": [
           "case",
           "restarted-shift-invert",
           "明示的再始動Krylovと内部固有値",
           "Explicitly restarted Krylov and interior eigenvalues",
-          "eigensolvers"
+          "eigensolvers",
+          "NMA-C-000134"
         ]
       },
       "dataset_publisher": {
@@ -1756,12 +1772,36 @@
         "state": "Published"
       }
     },
+    "encoding": "UTF-8",
+    "formats": [
+      "JSON",
+      "Markdown"
+    ],
+    "product_type": "Data",
+    "schema_fields": [
+      "xCard",
+      "id",
+      "name",
+      "description",
+      "science",
+      "keywords",
+      "developed_by",
+      "persistent_id",
+      "relationships",
+      "io_contract",
+      "extension",
+      "atlas"
+    ],
     "supports_accessibility": "Yes",
     "supports_ai_usability": "No",
     "supports_discoverability": "Yes",
     "supports_governed_use": "No",
     "supports_interoperability": "No",
-    "supports_reusability": "No"
+    "supports_reusability": "No",
+    "use_governance": {
+      "policy_url": "https://hrkoyama.github.io/rights/",
+      "scope": "Consult original per-resource terms before reuse. No blanket permission for AI training or third-party redistribution is inferred."
+    }
   },
   "id": "NMA-C-000134",
   "io_contract": {
@@ -1783,11 +1823,21 @@
     "restarted-shift-invert",
     "明示的再始動Krylovと内部固有値",
     "Explicitly restarted Krylov and interior eigenvalues",
-    "eigensolvers"
+    "eigensolvers",
+    "NMA-C-000134"
   ],
   "last_updated": "2026-12-21",
+  "license": {
+    "name": "Per-resource terms; no blanket license asserted",
+    "spdx_id": "NOASSERTION",
+    "url": "https://hrkoyama.github.io/rights/"
+  },
   "name": "Explicitly restarted Krylov and interior eigenvalues",
   "persistent_id": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#NMA-C-000134",
+  "provider": {
+    "organization": "NaN — Numerical Methods Atlas",
+    "url": "https://hrkoyama.github.io/numerical-methods-atlas/"
+  },
   "relationships": [
     {
       "target": "NMA-P-000129",
@@ -1820,7 +1870,7 @@
 
 # Explicitly restarted Krylov and interior eigenvalues
 
-Metadata record describing an atlas case resource. Explicit restarting and shift-invert are compared using original eigenproblem residuals and counted operator actions.
+Metadata record describing an atlas case resource. Explicit restarting and shift-invert are compared using original eigenproblem residuals and counted operator actions. These additional validation supplements are managed separately from the common 22-example registry. Receipts cover independent ZIP extraction, tests and every fixed input within each group. Changes of settings, methods or step sizes do not add independent physical problems. A fixed Dirichlet Laplacian of size 31, restart lengths 8 and 16, and at most 40 cycles. Compare the untransformed problem with shifts 0 and 950.
 
 ## Identity and scope
 

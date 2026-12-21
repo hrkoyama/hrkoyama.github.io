@@ -2,9 +2,14 @@
 {
   "atlas": {
     "description": {
-      "en": "Exact-rational comparisons separate conditioning, forward and backward error, and pivot growth.",
+      "en": "Metadata record describing an atlas case resource. Exact-rational comparisons separate conditioning, forward and backward error, and pivot growth. These additional validation supplements are managed separately from the common 22-example registry. Receipts cover independent ZIP extraction, tests and every fixed input within each group. Changes of settings, methods or step sizes do not add independent physical problems. Fixed SPD matrix of size 12, a nearly singular rank-one matrix of size 8, Hilbert matrix of size 5 and Wilkinson matrix of size 12. Factors and triangular corrections use binary32; residuals use binary64, with five updates.",
       "ja": "独立の厳密有理数解と比較し、条件数・前進誤差・後退誤差・ピボット増大を分けます。"
     },
+    "discovery_description_sources": [
+      "/atlas/name",
+      "/atlas/records/0/scope",
+      "/atlas/records/0/assumptions"
+    ],
     "identity": {
       "current_revision": "00",
       "id": "NMA-C-000119",
@@ -83,6 +88,10 @@
     "name": {
       "en": "Pivoted LU, Cholesky and iterative refinement",
       "ja": "部分ピボットLU・Choleskyと反復改良"
+    },
+    "original_metadata_description": {
+      "en": "Exact-rational comparisons separate conditioning, forward and backward error, and pivot growth.",
+      "ja": "独立の厳密有理数解と比較し、条件数・前進誤差・後退誤差・ピボット増大を分けます。"
     },
     "records": [
       {
@@ -1781,7 +1790,7 @@
     },
     "verification_scope": "Metadata conversion only. Saved results are inherited evidence; no new scientific execution or full-text review."
   },
-  "description": "Metadata record describing an atlas case resource. Exact-rational comparisons separate conditioning, forward and backward error, and pivot growth.",
+  "description": "Metadata record describing an atlas case resource. Exact-rational comparisons separate conditioning, forward and backward error, and pivot growth. These additional validation supplements are managed separately from the common 22-example registry. Receipts cover independent ZIP extraction, tests and every fixed input within each group. Changes of settings, methods or step sizes do not add independent physical problems. Fixed SPD matrix of size 12, a nearly singular rank-one matrix of size 8, Hilbert matrix of size 5 and Wilkinson matrix of size 12. Factors and triangular corrections use binary32; residuals use binary64, with five updates.",
   "developed_by": [
     "Hiroshi Koyama (NaN metadata)"
   ],
@@ -1794,6 +1803,12 @@
         "access_level": "Open"
       }
     },
+    "citation": {
+      "scope": "Metadata entry; underlying sources retain their own authorship and citations.",
+      "title": "Pivoted LU, Cholesky and iterative refinement",
+      "url": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#NMA-C-000119"
+    },
+    "coverage": "Resource metadata for case pivoted-direct-refinement. Original Japanese/English records and scientific evidence scope are retained.",
     "discoverability": {
       "authors": [
         {
@@ -1856,14 +1871,15 @@
         "updated_date": "2026-12-21"
       },
       "dataset_description": {
-        "dataset_summary": "Metadata record for case pivoted-direct-refinement. Original scientific scope and rights are retained.",
+        "dataset_summary": "Metadata record describing an atlas case resource. Exact-rational comparisons separate conditioning, forward and backward error, and pivot growth. These additional validation supplements are managed separately from the common 22-example registry. Receipts cover independent ZIP extraction, tests and every fixed input within each group. Changes of settings, methods or step sizes do not add independent physical problems. Fixed SPD matrix of size 12, a nearly singular rank-one matrix of size 8, Hilbert matrix of size 5 and Wilkinson matrix of size 12. Factors and triangular corrections use binary32; residuals use binary64, with five updates.",
         "keywords": [
           "case",
           "pivoted-direct-refinement",
           "部分ピボットLU・Choleskyと反復改良",
           "Pivoted LU, Cholesky and iterative refinement",
           "lu-partial-pivoting",
-          "cholesky"
+          "cholesky",
+          "NMA-C-000119"
         ]
       },
       "dataset_publisher": {
@@ -1893,12 +1909,36 @@
         "state": "Published"
       }
     },
+    "encoding": "UTF-8",
+    "formats": [
+      "JSON",
+      "Markdown"
+    ],
+    "product_type": "Data",
+    "schema_fields": [
+      "xCard",
+      "id",
+      "name",
+      "description",
+      "science",
+      "keywords",
+      "developed_by",
+      "persistent_id",
+      "relationships",
+      "io_contract",
+      "extension",
+      "atlas"
+    ],
     "supports_accessibility": "Yes",
     "supports_ai_usability": "No",
     "supports_discoverability": "Yes",
     "supports_governed_use": "No",
     "supports_interoperability": "No",
-    "supports_reusability": "No"
+    "supports_reusability": "No",
+    "use_governance": {
+      "policy_url": "https://hrkoyama.github.io/rights/",
+      "scope": "Consult original per-resource terms before reuse. No blanket permission for AI training or third-party redistribution is inferred."
+    }
   },
   "id": "NMA-C-000119",
   "io_contract": {
@@ -1921,11 +1961,21 @@
     "部分ピボットLU・Choleskyと反復改良",
     "Pivoted LU, Cholesky and iterative refinement",
     "lu-partial-pivoting",
-    "cholesky"
+    "cholesky",
+    "NMA-C-000119"
   ],
   "last_updated": "2026-12-21",
+  "license": {
+    "name": "Per-resource terms; no blanket license asserted",
+    "spdx_id": "NOASSERTION",
+    "url": "https://hrkoyama.github.io/rights/"
+  },
   "name": "Pivoted LU, Cholesky and iterative refinement",
   "persistent_id": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#NMA-C-000119",
+  "provider": {
+    "organization": "NaN — Numerical Methods Atlas",
+    "url": "https://hrkoyama.github.io/numerical-methods-atlas/"
+  },
   "relationships": [
     {
       "target": "NMA-P-000111",
@@ -1963,7 +2013,7 @@
 
 # Pivoted LU, Cholesky and iterative refinement
 
-Metadata record describing an atlas case resource. Exact-rational comparisons separate conditioning, forward and backward error, and pivot growth.
+Metadata record describing an atlas case resource. Exact-rational comparisons separate conditioning, forward and backward error, and pivot growth. These additional validation supplements are managed separately from the common 22-example registry. Receipts cover independent ZIP extraction, tests and every fixed input within each group. Changes of settings, methods or step sizes do not add independent physical problems. Fixed SPD matrix of size 12, a nearly singular rank-one matrix of size 8, Hilbert matrix of size 5 and Wilkinson matrix of size 12. Factors and triangular corrections use binary32; residuals use binary64, with five updates.
 
 ## Identity and scope
 

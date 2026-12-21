@@ -2,8 +2,17 @@
 {
   "atlas": {
     "description": {
-      "en": "Source-preserving metadata for reference-solution lbm-cavity-re100. See the original record for evidence and limitations."
+      "en": "NaN metadata entry for the reference solution \"LBM Re100 cavity: actual2D fields and Ghia centerlines\". Physical unit square, lid1, viscosity.01, Re100; N24/32/48, lattice lid.04, dt=.04/N. Three stationary walls/rightward lid; stationary side owns a simultaneous top/side link. Initialrho1/rest. Independent finite-resolution incompressible NS tables,not exact discrete-kinetic populations. Existing audited transcription/prior primary-page reading preserved; no newly reacquired original PDF is claimed. Reference type: numerical-reference. Model identifier: navier-stokes. Reference formula: Ghia1982Re100 centerline tables and primary-vortex location; these are rounded numerical data,not an exact whole-field solution. Published parameters: {\"cavity\": {\"N\": [24, 32, 48], \"Re\": 100, \"checkpoints\": [90, 95, 100], \"convective_T\": 100, \"lid_lattice\": 0.04}, \"group\": \"lbm-cavity\", \"schema_version\": 1}."
     },
+    "discovery_description_sources": [
+      "/atlas/name",
+      "/atlas/records/0/assumptions",
+      "/atlas/records/0/reference_scope",
+      "/atlas/records/0/kind",
+      "/atlas/records/0/model",
+      "/atlas/records/0/formula",
+      "/atlas/records/0/parameters"
+    ],
     "legacy_id": "lbm-cavity-re100",
     "metadata_author_scope": "Authors/contact describe the atlas metadata, not authorship of third-party publications or software.",
     "missing_metadata": [
@@ -18,6 +27,9 @@
     "name": {
       "en": "LBM Re100 cavity: actual2D fields and Ghia centerlines",
       "ja": "LBMのRe100キャビティ：実2D場とGhia中心線"
+    },
+    "original_metadata_description": {
+      "en": "Source-preserving metadata for reference-solution lbm-cavity-re100. See the original record for evidence and limitations."
     },
     "records": [
       {
@@ -209,7 +221,7 @@
     },
     "verification_scope": "Metadata conversion only. Saved results are inherited evidence; no new scientific execution or full-text review."
   },
-  "description": "Metadata record describing an atlas reference-solution resource. Source-preserving metadata for reference-solution lbm-cavity-re100. See the original record for evidence and limitations.",
+  "description": "NaN metadata entry for the reference solution \"LBM Re100 cavity: actual2D fields and Ghia centerlines\". Physical unit square, lid1, viscosity.01, Re100; N24/32/48, lattice lid.04, dt=.04/N. Three stationary walls/rightward lid; stationary side owns a simultaneous top/side link. Initialrho1/rest. Independent finite-resolution incompressible NS tables,not exact discrete-kinetic populations. Existing audited transcription/prior primary-page reading preserved; no newly reacquired original PDF is claimed. Reference type: numerical-reference. Model identifier: navier-stokes. Reference formula: Ghia1982Re100 centerline tables and primary-vortex location; these are rounded numerical data,not an exact whole-field solution. Published parameters: {\"cavity\": {\"N\": [24, 32, 48], \"Re\": 100, \"checkpoints\": [90, 95, 100], \"convective_T\": 100, \"lid_lattice\": 0.04}, \"group\": \"lbm-cavity\", \"schema_version\": 1}.",
   "developed_by": [
     "Hiroshi Koyama (NaN metadata)"
   ],
@@ -222,6 +234,12 @@
         "access_level": "Open"
       }
     },
+    "citation": {
+      "scope": "Metadata entry; underlying sources retain their own authorship and citations.",
+      "title": "LBM Re100 cavity: actual2D fields and Ghia centerlines",
+      "url": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#nma-reference-solution-lbm-cavity-re100"
+    },
+    "coverage": "Resource metadata for reference-solution lbm-cavity-re100. Original Japanese/English records and scientific evidence scope are retained.",
     "discoverability": {
       "authors": [
         {
@@ -284,12 +302,13 @@
         "updated_date": "2026-12-21"
       },
       "dataset_description": {
-        "dataset_summary": "Metadata record for reference-solution lbm-cavity-re100. Original scientific scope and rights are retained.",
+        "dataset_summary": "NaN metadata entry for the reference solution \"LBM Re100 cavity: actual2D fields and Ghia centerlines\". Physical unit square, lid1, viscosity.01, Re100; N24/32/48, lattice lid.04, dt=.04/N. Three stationary walls/rightward lid; stationary side owns a simultaneous top/side link. Initialrho1/rest. Independent finite-resolution incompressible NS tables,not exact discrete-kinetic populations. Existing audited transcription/prior primary-page reading preserved; no newly reacquired original PDF is claimed. Reference type: numerical-reference. Model identifier: navier-stokes. Reference formula: Ghia1982Re100 centerline tables and primary-vortex location; these are rounded numerical data,not an exact whole-field solution. Published parameters: {\"cavity\": {\"N\": [24, 32, 48], \"Re\": 100, \"checkpoints\": [90, 95, 100], \"convective_T\": 100, \"lid_lattice\": 0.04}, \"group\": \"lbm-cavity\", \"schema_version\": 1}.",
         "keywords": [
           "reference-solution",
           "lbm-cavity-re100",
           "LBMのRe100キャビティ：実2D場とGhia中心線",
-          "LBM Re100 cavity: actual2D fields and Ghia centerlines"
+          "LBM Re100 cavity: actual2D fields and Ghia centerlines",
+          "nma-reference-solution-lbm-cavity-re100"
         ]
       },
       "dataset_publisher": {
@@ -319,12 +338,36 @@
         "state": "Published"
       }
     },
+    "encoding": "UTF-8",
+    "formats": [
+      "JSON",
+      "Markdown"
+    ],
+    "product_type": "Data",
+    "schema_fields": [
+      "xCard",
+      "id",
+      "name",
+      "description",
+      "science",
+      "keywords",
+      "developed_by",
+      "persistent_id",
+      "relationships",
+      "io_contract",
+      "extension",
+      "atlas"
+    ],
     "supports_accessibility": "Yes",
     "supports_ai_usability": "No",
     "supports_discoverability": "Yes",
     "supports_governed_use": "No",
     "supports_interoperability": "No",
-    "supports_reusability": "No"
+    "supports_reusability": "No",
+    "use_governance": {
+      "policy_url": "https://hrkoyama.github.io/rights/",
+      "scope": "Consult original per-resource terms before reuse. No blanket permission for AI training or third-party redistribution is inferred."
+    }
   },
   "id": "nma-reference-solution-lbm-cavity-re100",
   "io_contract": {
@@ -345,11 +388,21 @@
     "reference-solution",
     "lbm-cavity-re100",
     "LBMのRe100キャビティ：実2D場とGhia中心線",
-    "LBM Re100 cavity: actual2D fields and Ghia centerlines"
+    "LBM Re100 cavity: actual2D fields and Ghia centerlines",
+    "nma-reference-solution-lbm-cavity-re100"
   ],
   "last_updated": "2026-12-21",
+  "license": {
+    "name": "Per-resource terms; no blanket license asserted",
+    "spdx_id": "NOASSERTION",
+    "url": "https://hrkoyama.github.io/rights/"
+  },
   "name": "LBM Re100 cavity: actual2D fields and Ghia centerlines",
   "persistent_id": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#nma-reference-solution-lbm-cavity-re100",
+  "provider": {
+    "organization": "NaN — Numerical Methods Atlas",
+    "url": "https://hrkoyama.github.io/numerical-methods-atlas/"
+  },
   "relationships": [],
   "science": [
     "applied-mathematics",
@@ -366,7 +419,7 @@
 
 # LBM Re100 cavity: actual2D fields and Ghia centerlines
 
-Metadata record describing an atlas reference-solution resource. Source-preserving metadata for reference-solution lbm-cavity-re100. See the original record for evidence and limitations.
+NaN metadata entry for the reference solution "LBM Re100 cavity: actual2D fields and Ghia centerlines". Physical unit square, lid1, viscosity.01, Re100; N24/32/48, lattice lid.04, dt=.04/N. Three stationary walls/rightward lid; stationary side owns a simultaneous top/side link. Initialrho1/rest. Independent finite-resolution incompressible NS tables,not exact discrete-kinetic populations. Existing audited transcription/prior primary-page reading preserved; no newly reacquired original PDF is claimed. Reference type: numerical-reference. Model identifier: navier-stokes. Reference formula: Ghia1982Re100 centerline tables and primary-vortex location; these are rounded numerical data,not an exact whole-field solution. Published parameters: {"cavity": {"N": [24, 32, 48], "Re": 100, "checkpoints": [90, 95, 100], "convective_T": 100, "lid_lattice": 0.04}, "group": "lbm-cavity", "schema_version": 1}.
 
 ## Identity and scope
 

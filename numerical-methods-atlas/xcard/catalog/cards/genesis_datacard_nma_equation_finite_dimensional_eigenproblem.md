@@ -2,9 +2,12 @@
 {
   "atlas": {
     "description": {
-      "en": "The primary case is a fixed 31 x 31 symmetric standard eigenproblem. Its discrete spectrum provides the reference; continuum PDE spatial convergence is not claimed.",
+      "en": "Metadata record describing an atlas equation resource. The primary case is a fixed 31 x 31 symmetric standard eigenproblem. Its discrete spectrum provides the reference; continuum PDE spatial convergence is not claimed.",
       "ja": "主対象は31×31の固定対称行列の標準固有値問題です。行列の離散スペクトルを参照し、連続PDEの空間収束を検査したとはしません。"
     },
+    "discovery_description_sources": [
+      "/atlas/name"
+    ],
     "legacy_id": "finite-dimensional-eigenproblem",
     "metadata_author_scope": "Authors/contact describe the atlas metadata, not authorship of third-party publications or software.",
     "missing_metadata": [
@@ -19,6 +22,10 @@
     "name": {
       "en": "Finite-dimensional matrix eigenproblems",
       "ja": "有限次元の行列固有値問題"
+    },
+    "original_metadata_description": {
+      "en": "The primary case is a fixed 31 x 31 symmetric standard eigenproblem. Its discrete spectrum provides the reference; continuum PDE spatial convergence is not claimed.",
+      "ja": "主対象は31×31の固定対称行列の標準固有値問題です。行列の離散スペクトルを参照し、連続PDEの空間収束を検査したとはしません。"
     },
     "records": [
       {
@@ -81,6 +88,12 @@
         "access_level": "Open"
       }
     },
+    "citation": {
+      "scope": "Metadata entry; underlying sources retain their own authorship and citations.",
+      "title": "Finite-dimensional matrix eigenproblems",
+      "url": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#nma-equation-finite-dimensional-eigenproblem"
+    },
+    "coverage": "Resource metadata for equation finite-dimensional-eigenproblem. Original Japanese/English records and scientific evidence scope are retained.",
     "discoverability": {
       "authors": [
         {
@@ -143,12 +156,13 @@
         "updated_date": "2026-12-21"
       },
       "dataset_description": {
-        "dataset_summary": "Metadata record for equation finite-dimensional-eigenproblem. Original scientific scope and rights are retained.",
+        "dataset_summary": "Metadata record describing an atlas equation resource. The primary case is a fixed 31 x 31 symmetric standard eigenproblem. Its discrete spectrum provides the reference; continuum PDE spatial convergence is not claimed.",
         "keywords": [
           "equation",
           "finite-dimensional-eigenproblem",
           "有限次元の行列固有値問題",
-          "Finite-dimensional matrix eigenproblems"
+          "Finite-dimensional matrix eigenproblems",
+          "nma-equation-finite-dimensional-eigenproblem"
         ]
       },
       "dataset_publisher": {
@@ -178,12 +192,36 @@
         "state": "Published"
       }
     },
+    "encoding": "UTF-8",
+    "formats": [
+      "JSON",
+      "Markdown"
+    ],
+    "product_type": "Data",
+    "schema_fields": [
+      "xCard",
+      "id",
+      "name",
+      "description",
+      "science",
+      "keywords",
+      "developed_by",
+      "persistent_id",
+      "relationships",
+      "io_contract",
+      "extension",
+      "atlas"
+    ],
     "supports_accessibility": "Yes",
     "supports_ai_usability": "No",
     "supports_discoverability": "Yes",
     "supports_governed_use": "No",
     "supports_interoperability": "No",
-    "supports_reusability": "No"
+    "supports_reusability": "No",
+    "use_governance": {
+      "policy_url": "https://hrkoyama.github.io/rights/",
+      "scope": "Consult original per-resource terms before reuse. No blanket permission for AI training or third-party redistribution is inferred."
+    }
   },
   "id": "nma-equation-finite-dimensional-eigenproblem",
   "io_contract": {
@@ -204,11 +242,21 @@
     "equation",
     "finite-dimensional-eigenproblem",
     "有限次元の行列固有値問題",
-    "Finite-dimensional matrix eigenproblems"
+    "Finite-dimensional matrix eigenproblems",
+    "nma-equation-finite-dimensional-eigenproblem"
   ],
   "last_updated": "2026-12-21",
+  "license": {
+    "name": "Per-resource terms; no blanket license asserted",
+    "spdx_id": "NOASSERTION",
+    "url": "https://hrkoyama.github.io/rights/"
+  },
   "name": "Finite-dimensional matrix eigenproblems",
   "persistent_id": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#nma-equation-finite-dimensional-eigenproblem",
+  "provider": {
+    "organization": "NaN — Numerical Methods Atlas",
+    "url": "https://hrkoyama.github.io/numerical-methods-atlas/"
+  },
   "relationships": [
     {
       "target": "NMA-C-000134",

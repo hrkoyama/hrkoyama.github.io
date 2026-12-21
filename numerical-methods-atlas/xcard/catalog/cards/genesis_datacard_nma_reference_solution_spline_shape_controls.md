@@ -2,8 +2,17 @@
 {
   "atlas": {
     "description": {
-      "en": "Source-preserving metadata for reference-solution spline-shape-controls. See the original record for evidence and limitations."
+      "en": "NaN metadata entry for the reference solution \"Natural and clamped splines versus PCHIP\". Use actual binary64 knots and values. Natural conditions set both endpoint second derivatives to zero; clamped conditions prescribe the first derivatives from the input. Compare with exact rational second-derivative systems, rational PCHIP and SciPy 1.14.1. Fifteen endpoint records contain sixteen scalar outputs from thirteen distinct inputs. Independent Fraction formulas show plateau undershoot for the actual binary64 data. PCHIP is generally C1, not necessarily C2. Best approximation, extrapolation and noise smoothing are outside scope. A SciPy comparison does not substitute for reading the original papers. Reference type: analytic. Model identifier: cubic-spline-pchip. Reference formula: S_i(s)=a_i+b_is+c_is^2+d_is^3,\\quad d_k=\\frac{w_1+w_2}{w_1/m_{k-1}+w_2/m_k};\\quad S_{\\rm nat}(3/2)=a-\\frac9{88}(b-a),\\quad S_{\\rm clamp}(3/2)=a-\\frac{15}{152}(b-a). Published parameters: {\"case_id\": \"spline-shape-controls\", \"dataset_domains\": {\"cubic\": [-1, 1], \"linear\": [-1, 1], \"plateau\": [0, 5]}, \"endpoint_distinct_datasets\": 13, \"endpoint_fixture_records\": 15, \"endpoint_scalar_outputs\": 16, \"inputs_sha256\": \"1b25d6d4161e19c1208819b010042eb568f68549e513a14a500884f630745217\", \"primary_figure_dataset\": \"plateau\", \"public_inputs\": {\"edition\": \"2026-11-25\", \"json_pointer\": \"/cases/spline-shape-controls\", \"member\": \"inputs.json\", \"registry_group\": \"approximation-controls\", \"sha256\": \"1b25d6d4161e19c1208819b010042eb568f68549e513a14a500884f630745217\", \"url\": \"https://hrkoyama.github.io/code/validated-examples/2026-11-25/approximation-controls/inputs.json\"}}."
     },
+    "discovery_description_sources": [
+      "/atlas/name",
+      "/atlas/records/0/assumptions",
+      "/atlas/records/0/reference_scope",
+      "/atlas/records/0/kind",
+      "/atlas/records/0/model",
+      "/atlas/records/0/formula",
+      "/atlas/records/0/parameters"
+    ],
     "legacy_id": "spline-shape-controls",
     "metadata_author_scope": "Authors/contact describe the atlas metadata, not authorship of third-party publications or software.",
     "missing_metadata": [
@@ -18,6 +27,9 @@
     "name": {
       "en": "Natural and clamped splines versus PCHIP",
       "ja": "自然・端点微分指定スプラインとPCHIP"
+    },
+    "original_metadata_description": {
+      "en": "Source-preserving metadata for reference-solution spline-shape-controls. See the original record for evidence and limitations."
     },
     "records": [
       {
@@ -201,7 +213,7 @@
     },
     "verification_scope": "Metadata conversion only. Saved results are inherited evidence; no new scientific execution or full-text review."
   },
-  "description": "Metadata record describing an atlas reference-solution resource. Source-preserving metadata for reference-solution spline-shape-controls. See the original record for evidence and limitations.",
+  "description": "NaN metadata entry for the reference solution \"Natural and clamped splines versus PCHIP\". Use actual binary64 knots and values. Natural conditions set both endpoint second derivatives to zero; clamped conditions prescribe the first derivatives from the input. Compare with exact rational second-derivative systems, rational PCHIP and SciPy 1.14.1. Fifteen endpoint records contain sixteen scalar outputs from thirteen distinct inputs. Independent Fraction formulas show plateau undershoot for the actual binary64 data. PCHIP is generally C1, not necessarily C2. Best approximation, extrapolation and noise smoothing are outside scope. A SciPy comparison does not substitute for reading the original papers. Reference type: analytic. Model identifier: cubic-spline-pchip. Reference formula: S_i(s)=a_i+b_is+c_is^2+d_is^3,\\quad d_k=\\frac{w_1+w_2}{w_1/m_{k-1}+w_2/m_k};\\quad S_{\\rm nat}(3/2)=a-\\frac9{88}(b-a),\\quad S_{\\rm clamp}(3/2)=a-\\frac{15}{152}(b-a). Published parameters: {\"case_id\": \"spline-shape-controls\", \"dataset_domains\": {\"cubic\": [-1, 1], \"linear\": [-1, 1], \"plateau\": [0, 5]}, \"endpoint_distinct_datasets\": 13, \"endpoint_fixture_records\": 15, \"endpoint_scalar_outputs\": 16, \"inputs_sha256\": \"1b25d6d4161e19c1208819b010042eb568f68549e513a14a500884f630745217\", \"primary_figure_dataset\": \"plateau\", \"public_inputs\": {\"edition\": \"2026-11-25\", \"json_pointer\": \"/cases/spline-shape-controls\", \"member\": \"inputs.json\", \"registry_group\": \"approximation-controls\", \"sha256\": \"1b25d6d4161e19c1208819b010042eb568f68549e513a14a500884f630745217\", \"url\": \"https://hrkoyama.github.io/code/validated-examples/2026-11-25/approximation-controls/inputs.json\"}}.",
   "developed_by": [
     "Hiroshi Koyama (NaN metadata)"
   ],
@@ -214,6 +226,12 @@
         "access_level": "Open"
       }
     },
+    "citation": {
+      "scope": "Metadata entry; underlying sources retain their own authorship and citations.",
+      "title": "Natural and clamped splines versus PCHIP",
+      "url": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#nma-reference-solution-spline-shape-controls"
+    },
+    "coverage": "Resource metadata for reference-solution spline-shape-controls. Original Japanese/English records and scientific evidence scope are retained.",
     "discoverability": {
       "authors": [
         {
@@ -276,12 +294,13 @@
         "updated_date": "2026-12-21"
       },
       "dataset_description": {
-        "dataset_summary": "Metadata record for reference-solution spline-shape-controls. Original scientific scope and rights are retained.",
+        "dataset_summary": "NaN metadata entry for the reference solution \"Natural and clamped splines versus PCHIP\". Use actual binary64 knots and values. Natural conditions set both endpoint second derivatives to zero; clamped conditions prescribe the first derivatives from the input. Compare with exact rational second-derivative systems, rational PCHIP and SciPy 1.14.1. Fifteen endpoint records contain sixteen scalar outputs from thirteen distinct inputs. Independent Fraction formulas show plateau undershoot for the actual binary64 data. PCHIP is generally C1, not necessarily C2. Best approximation, extrapolation and noise smoothing are outside scope. A SciPy comparison does not substitute for reading the original papers. Reference type: analytic. Model identifier: cubic-spline-pchip. Reference formula: S_i(s)=a_i+b_is+c_is^2+d_is^3,\\quad d_k=\\frac{w_1+w_2}{w_1/m_{k-1}+w_2/m_k};\\quad S_{\\rm nat}(3/2)=a-\\frac9{88}(b-a),\\quad S_{\\rm clamp}(3/2)=a-\\frac{15}{152}(b-a). Published parameters: {\"case_id\": \"spline-shape-controls\", \"dataset_domains\": {\"cubic\": [-1, 1], \"linear\": [-1, 1], \"plateau\": [0, 5]}, \"endpoint_distinct_datasets\": 13, \"endpoint_fixture_records\": 15, \"endpoint_scalar_outputs\": 16, \"inputs_sha256\": \"1b25d6d4161e19c1208819b010042eb568f68549e513a14a500884f630745217\", \"primary_figure_dataset\": \"plateau\", \"public_inputs\": {\"edition\": \"2026-11-25\", \"json_pointer\": \"/cases/spline-shape-controls\", \"member\": \"inputs.json\", \"registry_group\": \"approximation-controls\", \"sha256\": \"1b25d6d4161e19c1208819b010042eb568f68549e513a14a500884f630745217\", \"url\": \"https://hrkoyama.github.io/code/validated-examples/2026-11-25/approximation-controls/inputs.json\"}}.",
         "keywords": [
           "reference-solution",
           "spline-shape-controls",
           "自然・端点微分指定スプラインとPCHIP",
-          "Natural and clamped splines versus PCHIP"
+          "Natural and clamped splines versus PCHIP",
+          "nma-reference-solution-spline-shape-controls"
         ]
       },
       "dataset_publisher": {
@@ -311,12 +330,36 @@
         "state": "Published"
       }
     },
+    "encoding": "UTF-8",
+    "formats": [
+      "JSON",
+      "Markdown"
+    ],
+    "product_type": "Data",
+    "schema_fields": [
+      "xCard",
+      "id",
+      "name",
+      "description",
+      "science",
+      "keywords",
+      "developed_by",
+      "persistent_id",
+      "relationships",
+      "io_contract",
+      "extension",
+      "atlas"
+    ],
     "supports_accessibility": "Yes",
     "supports_ai_usability": "No",
     "supports_discoverability": "Yes",
     "supports_governed_use": "No",
     "supports_interoperability": "No",
-    "supports_reusability": "No"
+    "supports_reusability": "No",
+    "use_governance": {
+      "policy_url": "https://hrkoyama.github.io/rights/",
+      "scope": "Consult original per-resource terms before reuse. No blanket permission for AI training or third-party redistribution is inferred."
+    }
   },
   "id": "nma-reference-solution-spline-shape-controls",
   "io_contract": {
@@ -337,11 +380,21 @@
     "reference-solution",
     "spline-shape-controls",
     "自然・端点微分指定スプラインとPCHIP",
-    "Natural and clamped splines versus PCHIP"
+    "Natural and clamped splines versus PCHIP",
+    "nma-reference-solution-spline-shape-controls"
   ],
   "last_updated": "2026-12-21",
+  "license": {
+    "name": "Per-resource terms; no blanket license asserted",
+    "spdx_id": "NOASSERTION",
+    "url": "https://hrkoyama.github.io/rights/"
+  },
   "name": "Natural and clamped splines versus PCHIP",
   "persistent_id": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#nma-reference-solution-spline-shape-controls",
+  "provider": {
+    "organization": "NaN — Numerical Methods Atlas",
+    "url": "https://hrkoyama.github.io/numerical-methods-atlas/"
+  },
   "relationships": [],
   "science": [
     "applied-mathematics",
@@ -358,7 +411,7 @@
 
 # Natural and clamped splines versus PCHIP
 
-Metadata record describing an atlas reference-solution resource. Source-preserving metadata for reference-solution spline-shape-controls. See the original record for evidence and limitations.
+NaN metadata entry for the reference solution "Natural and clamped splines versus PCHIP". Use actual binary64 knots and values. Natural conditions set both endpoint second derivatives to zero; clamped conditions prescribe the first derivatives from the input. Compare with exact rational second-derivative systems, rational PCHIP and SciPy 1.14.1. Fifteen endpoint records contain sixteen scalar outputs from thirteen distinct inputs. Independent Fraction formulas show plateau undershoot for the actual binary64 data. PCHIP is generally C1, not necessarily C2. Best approximation, extrapolation and noise smoothing are outside scope. A SciPy comparison does not substitute for reading the original papers. Reference type: analytic. Model identifier: cubic-spline-pchip. Reference formula: S_i(s)=a_i+b_is+c_is^2+d_is^3,\quad d_k=\frac{w_1+w_2}{w_1/m_{k-1}+w_2/m_k};\quad S_{\rm nat}(3/2)=a-\frac9{88}(b-a),\quad S_{\rm clamp}(3/2)=a-\frac{15}{152}(b-a). Published parameters: {"case_id": "spline-shape-controls", "dataset_domains": {"cubic": [-1, 1], "linear": [-1, 1], "plateau": [0, 5]}, "endpoint_distinct_datasets": 13, "endpoint_fixture_records": 15, "endpoint_scalar_outputs": 16, "inputs_sha256": "1b25d6d4161e19c1208819b010042eb568f68549e513a14a500884f630745217", "primary_figure_dataset": "plateau", "public_inputs": {"edition": "2026-11-25", "json_pointer": "/cases/spline-shape-controls", "member": "inputs.json", "registry_group": "approximation-controls", "sha256": "1b25d6d4161e19c1208819b010042eb568f68549e513a14a500884f630745217", "url": "https://hrkoyama.github.io/code/validated-examples/2026-11-25/approximation-controls/inputs.json"}}.
 
 ## Identity and scope
 

@@ -2,8 +2,17 @@
 {
   "atlas": {
     "description": {
-      "en": "Source-preserving metadata for reference-solution bratu-gn-lm-bounds. See the original record for evidence and limitations."
+      "en": "NaN metadata entry for the reference solution \"Independent Thomas-based local references for Bratu inverse least squares\". A two-coefficient inverse problem uses 31 interior nodes and five observations of the one-dimensional zero-Dirichlet Bratu model. Reuse existing synthetic data; the physical box is a in[1,2.8],b in[-.5,.5]. Objective regularization gamma, LM damping mu and variable scaling are distinct. Use separate Thomas state/sensitivity evaluations and small local optimizer references. Some optimizer infrastructure is shared with a companion, so independence is not claimed at every layer. A common reference for unbounded GN/LM must be interior and unbounded-stationary. Bounded solutions, truth recovery and global minima are distinct; plotted a,b planes are coefficient space. Reference type: numerical-reference. Model identifier: bratu. Reference formula: F_h(u,a,b)=A_hu-(a+b(2x-1))\\odot e^u=0,\\quad \\mathcal L=\\tfrac12\\|Hu-d\\|_W^2+\\tfrac\\gamma2\\|\\theta-\\theta_0\\|^2,\\quad K=-HF_u^{-1}F_\\theta. Published parameters: {\"case_id\": \"bratu-gn-lm-bounds\", \"fixed_fits\": 17, \"inputs_sha256\": \"dca8cf2a84355ebbb881bc17232923c5fa0ee16f34c7d2a8a8c58da702e9b3b1\", \"interior_nodes\": 31, \"observations\": 5, \"physical_box_lower\": [1, -0.5], \"physical_box_upper\": [2.8, 0.5], \"prior\": [2, 0], \"public_inputs\": {\"edition\": \"2026-11-24\", \"json_pointer\": \"/case65\", \"member\": \"inputs.json\", \"registry_group\": \"inverse-optimization\", \"sha256\": \"dca8cf2a84355ebbb881bc17232923c5fa0ee16f34c7d2a8a8c58da702e9b3b1\", \"url\": \"https://hrkoyama.github.io/code/validated-examples/2026-11-24/inverse-optimization/inputs.json\"}, \"truth\": [2.2, 0.35]}."
     },
+    "discovery_description_sources": [
+      "/atlas/name",
+      "/atlas/records/0/assumptions",
+      "/atlas/records/0/reference_scope",
+      "/atlas/records/0/kind",
+      "/atlas/records/0/model",
+      "/atlas/records/0/formula",
+      "/atlas/records/0/parameters"
+    ],
     "legacy_id": "bratu-gn-lm-bounds",
     "metadata_author_scope": "Authors/contact describe the atlas metadata, not authorship of third-party publications or software.",
     "missing_metadata": [
@@ -18,6 +27,9 @@
     "name": {
       "en": "Independent Thomas-based local references for Bratu inverse least squares",
       "ja": "Bratu逆最小二乗の独立Thomas局所参照"
+    },
+    "original_metadata_description": {
+      "en": "Source-preserving metadata for reference-solution bratu-gn-lm-bounds. See the original record for evidence and limitations."
     },
     "records": [
       {
@@ -186,7 +198,7 @@
     },
     "verification_scope": "Metadata conversion only. Saved results are inherited evidence; no new scientific execution or full-text review."
   },
-  "description": "Metadata record describing an atlas reference-solution resource. Source-preserving metadata for reference-solution bratu-gn-lm-bounds. See the original record for evidence and limitations.",
+  "description": "NaN metadata entry for the reference solution \"Independent Thomas-based local references for Bratu inverse least squares\". A two-coefficient inverse problem uses 31 interior nodes and five observations of the one-dimensional zero-Dirichlet Bratu model. Reuse existing synthetic data; the physical box is a in[1,2.8],b in[-.5,.5]. Objective regularization gamma, LM damping mu and variable scaling are distinct. Use separate Thomas state/sensitivity evaluations and small local optimizer references. Some optimizer infrastructure is shared with a companion, so independence is not claimed at every layer. A common reference for unbounded GN/LM must be interior and unbounded-stationary. Bounded solutions, truth recovery and global minima are distinct; plotted a,b planes are coefficient space. Reference type: numerical-reference. Model identifier: bratu. Reference formula: F_h(u,a,b)=A_hu-(a+b(2x-1))\\odot e^u=0,\\quad \\mathcal L=\\tfrac12\\|Hu-d\\|_W^2+\\tfrac\\gamma2\\|\\theta-\\theta_0\\|^2,\\quad K=-HF_u^{-1}F_\\theta. Published parameters: {\"case_id\": \"bratu-gn-lm-bounds\", \"fixed_fits\": 17, \"inputs_sha256\": \"dca8cf2a84355ebbb881bc17232923c5fa0ee16f34c7d2a8a8c58da702e9b3b1\", \"interior_nodes\": 31, \"observations\": 5, \"physical_box_lower\": [1, -0.5], \"physical_box_upper\": [2.8, 0.5], \"prior\": [2, 0], \"public_inputs\": {\"edition\": \"2026-11-24\", \"json_pointer\": \"/case65\", \"member\": \"inputs.json\", \"registry_group\": \"inverse-optimization\", \"sha256\": \"dca8cf2a84355ebbb881bc17232923c5fa0ee16f34c7d2a8a8c58da702e9b3b1\", \"url\": \"https://hrkoyama.github.io/code/validated-examples/2026-11-24/inverse-optimization/inputs.json\"}, \"truth\": [2.2, 0.35]}.",
   "developed_by": [
     "Hiroshi Koyama (NaN metadata)"
   ],
@@ -199,6 +211,12 @@
         "access_level": "Open"
       }
     },
+    "citation": {
+      "scope": "Metadata entry; underlying sources retain their own authorship and citations.",
+      "title": "Independent Thomas-based local references for Bratu inverse least squares",
+      "url": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#nma-reference-solution-bratu-gn-lm-bounds"
+    },
+    "coverage": "Resource metadata for reference-solution bratu-gn-lm-bounds. Original Japanese/English records and scientific evidence scope are retained.",
     "discoverability": {
       "authors": [
         {
@@ -261,12 +279,13 @@
         "updated_date": "2026-12-21"
       },
       "dataset_description": {
-        "dataset_summary": "Metadata record for reference-solution bratu-gn-lm-bounds. Original scientific scope and rights are retained.",
+        "dataset_summary": "NaN metadata entry for the reference solution \"Independent Thomas-based local references for Bratu inverse least squares\". A two-coefficient inverse problem uses 31 interior nodes and five observations of the one-dimensional zero-Dirichlet Bratu model. Reuse existing synthetic data; the physical box is a in[1,2.8],b in[-.5,.5]. Objective regularization gamma, LM damping mu and variable scaling are distinct. Use separate Thomas state/sensitivity evaluations and small local optimizer references. Some optimizer infrastructure is shared with a companion, so independence is not claimed at every layer. A common reference for unbounded GN/LM must be interior and unbounded-stationary. Bounded solutions, truth recovery and global minima are distinct; plotted a,b planes are coefficient space. Reference type: numerical-reference. Model identifier: bratu. Reference formula: F_h(u,a,b)=A_hu-(a+b(2x-1))\\odot e^u=0,\\quad \\mathcal L=\\tfrac12\\|Hu-d\\|_W^2+\\tfrac\\gamma2\\|\\theta-\\theta_0\\|^2,\\quad K=-HF_u^{-1}F_\\theta. Published parameters: {\"case_id\": \"bratu-gn-lm-bounds\", \"fixed_fits\": 17, \"inputs_sha256\": \"dca8cf2a84355ebbb881bc17232923c5fa0ee16f34c7d2a8a8c58da702e9b3b1\", \"interior_nodes\": 31, \"observations\": 5, \"physical_box_lower\": [1, -0.5], \"physical_box_upper\": [2.8, 0.5], \"prior\": [2, 0], \"public_inputs\": {\"edition\": \"2026-11-24\", \"json_pointer\": \"/case65\", \"member\": \"inputs.json\", \"registry_group\": \"inverse-optimization\", \"sha256\": \"dca8cf2a84355ebbb881bc17232923c5fa0ee16f34c7d2a8a8c58da702e9b3b1\", \"url\": \"https://hrkoyama.github.io/code/validated-examples/2026-11-24/inverse-optimization/inputs.json\"}, \"truth\": [2.2, 0.35]}.",
         "keywords": [
           "reference-solution",
           "bratu-gn-lm-bounds",
           "Bratu逆最小二乗の独立Thomas局所参照",
-          "Independent Thomas-based local references for Bratu inverse least squares"
+          "Independent Thomas-based local references for Bratu inverse least squares",
+          "nma-reference-solution-bratu-gn-lm-bounds"
         ]
       },
       "dataset_publisher": {
@@ -296,12 +315,36 @@
         "state": "Published"
       }
     },
+    "encoding": "UTF-8",
+    "formats": [
+      "JSON",
+      "Markdown"
+    ],
+    "product_type": "Data",
+    "schema_fields": [
+      "xCard",
+      "id",
+      "name",
+      "description",
+      "science",
+      "keywords",
+      "developed_by",
+      "persistent_id",
+      "relationships",
+      "io_contract",
+      "extension",
+      "atlas"
+    ],
     "supports_accessibility": "Yes",
     "supports_ai_usability": "No",
     "supports_discoverability": "Yes",
     "supports_governed_use": "No",
     "supports_interoperability": "No",
-    "supports_reusability": "No"
+    "supports_reusability": "No",
+    "use_governance": {
+      "policy_url": "https://hrkoyama.github.io/rights/",
+      "scope": "Consult original per-resource terms before reuse. No blanket permission for AI training or third-party redistribution is inferred."
+    }
   },
   "id": "nma-reference-solution-bratu-gn-lm-bounds",
   "io_contract": {
@@ -322,11 +365,21 @@
     "reference-solution",
     "bratu-gn-lm-bounds",
     "Bratu逆最小二乗の独立Thomas局所参照",
-    "Independent Thomas-based local references for Bratu inverse least squares"
+    "Independent Thomas-based local references for Bratu inverse least squares",
+    "nma-reference-solution-bratu-gn-lm-bounds"
   ],
   "last_updated": "2026-12-21",
+  "license": {
+    "name": "Per-resource terms; no blanket license asserted",
+    "spdx_id": "NOASSERTION",
+    "url": "https://hrkoyama.github.io/rights/"
+  },
   "name": "Independent Thomas-based local references for Bratu inverse least squares",
   "persistent_id": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#nma-reference-solution-bratu-gn-lm-bounds",
+  "provider": {
+    "organization": "NaN — Numerical Methods Atlas",
+    "url": "https://hrkoyama.github.io/numerical-methods-atlas/"
+  },
   "relationships": [],
   "science": [
     "applied-mathematics",
@@ -343,7 +396,7 @@
 
 # Independent Thomas-based local references for Bratu inverse least squares
 
-Metadata record describing an atlas reference-solution resource. Source-preserving metadata for reference-solution bratu-gn-lm-bounds. See the original record for evidence and limitations.
+NaN metadata entry for the reference solution "Independent Thomas-based local references for Bratu inverse least squares". A two-coefficient inverse problem uses 31 interior nodes and five observations of the one-dimensional zero-Dirichlet Bratu model. Reuse existing synthetic data; the physical box is a in[1,2.8],b in[-.5,.5]. Objective regularization gamma, LM damping mu and variable scaling are distinct. Use separate Thomas state/sensitivity evaluations and small local optimizer references. Some optimizer infrastructure is shared with a companion, so independence is not claimed at every layer. A common reference for unbounded GN/LM must be interior and unbounded-stationary. Bounded solutions, truth recovery and global minima are distinct; plotted a,b planes are coefficient space. Reference type: numerical-reference. Model identifier: bratu. Reference formula: F_h(u,a,b)=A_hu-(a+b(2x-1))\odot e^u=0,\quad \mathcal L=\tfrac12\|Hu-d\|_W^2+\tfrac\gamma2\|\theta-\theta_0\|^2,\quad K=-HF_u^{-1}F_\theta. Published parameters: {"case_id": "bratu-gn-lm-bounds", "fixed_fits": 17, "inputs_sha256": "dca8cf2a84355ebbb881bc17232923c5fa0ee16f34c7d2a8a8c58da702e9b3b1", "interior_nodes": 31, "observations": 5, "physical_box_lower": [1, -0.5], "physical_box_upper": [2.8, 0.5], "prior": [2, 0], "public_inputs": {"edition": "2026-11-24", "json_pointer": "/case65", "member": "inputs.json", "registry_group": "inverse-optimization", "sha256": "dca8cf2a84355ebbb881bc17232923c5fa0ee16f34c7d2a8a8c58da702e9b3b1", "url": "https://hrkoyama.github.io/code/validated-examples/2026-11-24/inverse-optimization/inputs.json"}, "truth": [2.2, 0.35]}.
 
 ## Identity and scope
 

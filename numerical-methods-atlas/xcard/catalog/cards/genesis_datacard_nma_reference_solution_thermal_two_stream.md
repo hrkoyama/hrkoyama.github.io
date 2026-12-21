@@ -2,8 +2,17 @@
 {
   "atlas": {
     "description": {
-      "en": "Source-preserving metadata for reference-solution thermal-two-stream. See the original record for evidence and limitations."
+      "en": "NaN metadata entry for the reference solution \"Warm PIC two-stream initial growth\". Each stream thermal speed1,drifts±3,k.2,L10pi,alpha1e-5,grid32,64spatial strata×128total velocity nodes,dt.05,T40,fit[12,20],seeds34001–34004. Small fixed1D1V collisionless electrons with fixed ions. Every positive-weight Gauss-velocity full-f carrier moves. Seed SE/t intervals are conditional on quiet spatial shifts, not iid particle noise or N^(-1/2) convergence. Velocity-quadrature bias has a separate doubling probe. The independent reference is a derived linear continuum IVP, not a second nonlinear Vlasov engine. Late two-stream behavior is diagnostic; no saturation-value gate. Even-grid Nyquist charge is separately reported rather than included in a full-spectrum Gauss claim. Four-shift Student-t intervals are nominal conditional summaries; neither coverage of the exact rate nor total error is established. Compare mean growth.273111 over[12,20] with the same-window IVP.273678. The reference itself has3.807%transient bias versus the asymptotic pole.284510, separately gated. The actualT40phase response is diagnostic, without a saturation-accuracy claim. Reference type: semi-analytic. Model identifier: vlasov-poisson. Reference formula: D(omega,k)=1+sum_s a_s[1+zeta_s Z(zeta_s)]/k²=0; e(t)=Phi(t)-integral_0^t s Phi(s)e(t-s)ds; Phi=exp[-(kt)²/2]cos(kut). Published parameters: {\"actual_mean_rate\": 0.27311134290987144, \"amplitude\": 1e-05, \"drift\": 3, \"dt\": 0.05, \"final_time\": 40, \"fit_window\": [12, 20], \"grid\": 32, \"k\": 0.2, \"reference_dt\": 0.01, \"seeds\": [34001, 34002, 34003, 34004], \"spatial_strata\": 64, \"velocity_nodes\": 128}."
     },
+    "discovery_description_sources": [
+      "/atlas/name",
+      "/atlas/records/0/assumptions",
+      "/atlas/records/0/reference_scope",
+      "/atlas/records/0/kind",
+      "/atlas/records/0/model",
+      "/atlas/records/0/formula",
+      "/atlas/records/0/parameters"
+    ],
     "legacy_id": "thermal-two-stream",
     "metadata_author_scope": "Authors/contact describe the atlas metadata, not authorship of third-party publications or software.",
     "missing_metadata": [
@@ -18,6 +27,9 @@
     "name": {
       "en": "Warm PIC two-stream initial growth",
       "ja": "温かいPICの二流初期成長"
+    },
+    "original_metadata_description": {
+      "en": "Source-preserving metadata for reference-solution thermal-two-stream. See the original record for evidence and limitations."
     },
     "records": [
       {
@@ -187,7 +199,7 @@
     },
     "verification_scope": "Metadata conversion only. Saved results are inherited evidence; no new scientific execution or full-text review."
   },
-  "description": "Metadata record describing an atlas reference-solution resource. Source-preserving metadata for reference-solution thermal-two-stream. See the original record for evidence and limitations.",
+  "description": "NaN metadata entry for the reference solution \"Warm PIC two-stream initial growth\". Each stream thermal speed1,drifts±3,k.2,L10pi,alpha1e-5,grid32,64spatial strata×128total velocity nodes,dt.05,T40,fit[12,20],seeds34001–34004. Small fixed1D1V collisionless electrons with fixed ions. Every positive-weight Gauss-velocity full-f carrier moves. Seed SE/t intervals are conditional on quiet spatial shifts, not iid particle noise or N^(-1/2) convergence. Velocity-quadrature bias has a separate doubling probe. The independent reference is a derived linear continuum IVP, not a second nonlinear Vlasov engine. Late two-stream behavior is diagnostic; no saturation-value gate. Even-grid Nyquist charge is separately reported rather than included in a full-spectrum Gauss claim. Four-shift Student-t intervals are nominal conditional summaries; neither coverage of the exact rate nor total error is established. Compare mean growth.273111 over[12,20] with the same-window IVP.273678. The reference itself has3.807%transient bias versus the asymptotic pole.284510, separately gated. The actualT40phase response is diagnostic, without a saturation-accuracy claim. Reference type: semi-analytic. Model identifier: vlasov-poisson. Reference formula: D(omega,k)=1+sum_s a_s[1+zeta_s Z(zeta_s)]/k²=0; e(t)=Phi(t)-integral_0^t s Phi(s)e(t-s)ds; Phi=exp[-(kt)²/2]cos(kut). Published parameters: {\"actual_mean_rate\": 0.27311134290987144, \"amplitude\": 1e-05, \"drift\": 3, \"dt\": 0.05, \"final_time\": 40, \"fit_window\": [12, 20], \"grid\": 32, \"k\": 0.2, \"reference_dt\": 0.01, \"seeds\": [34001, 34002, 34003, 34004], \"spatial_strata\": 64, \"velocity_nodes\": 128}.",
   "developed_by": [
     "Hiroshi Koyama (NaN metadata)"
   ],
@@ -200,6 +212,12 @@
         "access_level": "Open"
       }
     },
+    "citation": {
+      "scope": "Metadata entry; underlying sources retain their own authorship and citations.",
+      "title": "Warm PIC two-stream initial growth",
+      "url": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#nma-reference-solution-thermal-two-stream"
+    },
+    "coverage": "Resource metadata for reference-solution thermal-two-stream. Original Japanese/English records and scientific evidence scope are retained.",
     "discoverability": {
       "authors": [
         {
@@ -262,12 +280,13 @@
         "updated_date": "2026-12-21"
       },
       "dataset_description": {
-        "dataset_summary": "Metadata record for reference-solution thermal-two-stream. Original scientific scope and rights are retained.",
+        "dataset_summary": "NaN metadata entry for the reference solution \"Warm PIC two-stream initial growth\". Each stream thermal speed1,drifts±3,k.2,L10pi,alpha1e-5,grid32,64spatial strata×128total velocity nodes,dt.05,T40,fit[12,20],seeds34001–34004. Small fixed1D1V collisionless electrons with fixed ions. Every positive-weight Gauss-velocity full-f carrier moves. Seed SE/t intervals are conditional on quiet spatial shifts, not iid particle noise or N^(-1/2) convergence. Velocity-quadrature bias has a separate doubling probe. The independent reference is a derived linear continuum IVP, not a second nonlinear Vlasov engine. Late two-stream behavior is diagnostic; no saturation-value gate. Even-grid Nyquist charge is separately reported rather than included in a full-spectrum Gauss claim. Four-shift Student-t intervals are nominal conditional summaries; neither coverage of the exact rate nor total error is established. Compare mean growth.273111 over[12,20] with the same-window IVP.273678. The reference itself has3.807%transient bias versus the asymptotic pole.284510, separately gated. The actualT40phase response is diagnostic, without a saturation-accuracy claim. Reference type: semi-analytic. Model identifier: vlasov-poisson. Reference formula: D(omega,k)=1+sum_s a_s[1+zeta_s Z(zeta_s)]/k²=0; e(t)=Phi(t)-integral_0^t s Phi(s)e(t-s)ds; Phi=exp[-(kt)²/2]cos(kut). Published parameters: {\"actual_mean_rate\": 0.27311134290987144, \"amplitude\": 1e-05, \"drift\": 3, \"dt\": 0.05, \"final_time\": 40, \"fit_window\": [12, 20], \"grid\": 32, \"k\": 0.2, \"reference_dt\": 0.01, \"seeds\": [34001, 34002, 34003, 34004], \"spatial_strata\": 64, \"velocity_nodes\": 128}.",
         "keywords": [
           "reference-solution",
           "thermal-two-stream",
           "温かいPICの二流初期成長",
-          "Warm PIC two-stream initial growth"
+          "Warm PIC two-stream initial growth",
+          "nma-reference-solution-thermal-two-stream"
         ]
       },
       "dataset_publisher": {
@@ -297,12 +316,36 @@
         "state": "Published"
       }
     },
+    "encoding": "UTF-8",
+    "formats": [
+      "JSON",
+      "Markdown"
+    ],
+    "product_type": "Data",
+    "schema_fields": [
+      "xCard",
+      "id",
+      "name",
+      "description",
+      "science",
+      "keywords",
+      "developed_by",
+      "persistent_id",
+      "relationships",
+      "io_contract",
+      "extension",
+      "atlas"
+    ],
     "supports_accessibility": "Yes",
     "supports_ai_usability": "No",
     "supports_discoverability": "Yes",
     "supports_governed_use": "No",
     "supports_interoperability": "No",
-    "supports_reusability": "No"
+    "supports_reusability": "No",
+    "use_governance": {
+      "policy_url": "https://hrkoyama.github.io/rights/",
+      "scope": "Consult original per-resource terms before reuse. No blanket permission for AI training or third-party redistribution is inferred."
+    }
   },
   "id": "nma-reference-solution-thermal-two-stream",
   "io_contract": {
@@ -323,11 +366,21 @@
     "reference-solution",
     "thermal-two-stream",
     "温かいPICの二流初期成長",
-    "Warm PIC two-stream initial growth"
+    "Warm PIC two-stream initial growth",
+    "nma-reference-solution-thermal-two-stream"
   ],
   "last_updated": "2026-12-21",
+  "license": {
+    "name": "Per-resource terms; no blanket license asserted",
+    "spdx_id": "NOASSERTION",
+    "url": "https://hrkoyama.github.io/rights/"
+  },
   "name": "Warm PIC two-stream initial growth",
   "persistent_id": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#nma-reference-solution-thermal-two-stream",
+  "provider": {
+    "organization": "NaN — Numerical Methods Atlas",
+    "url": "https://hrkoyama.github.io/numerical-methods-atlas/"
+  },
   "relationships": [],
   "science": [
     "applied-mathematics",
@@ -344,7 +397,7 @@
 
 # Warm PIC two-stream initial growth
 
-Metadata record describing an atlas reference-solution resource. Source-preserving metadata for reference-solution thermal-two-stream. See the original record for evidence and limitations.
+NaN metadata entry for the reference solution "Warm PIC two-stream initial growth". Each stream thermal speed1,drifts±3,k.2,L10pi,alpha1e-5,grid32,64spatial strata×128total velocity nodes,dt.05,T40,fit[12,20],seeds34001–34004. Small fixed1D1V collisionless electrons with fixed ions. Every positive-weight Gauss-velocity full-f carrier moves. Seed SE/t intervals are conditional on quiet spatial shifts, not iid particle noise or N^(-1/2) convergence. Velocity-quadrature bias has a separate doubling probe. The independent reference is a derived linear continuum IVP, not a second nonlinear Vlasov engine. Late two-stream behavior is diagnostic; no saturation-value gate. Even-grid Nyquist charge is separately reported rather than included in a full-spectrum Gauss claim. Four-shift Student-t intervals are nominal conditional summaries; neither coverage of the exact rate nor total error is established. Compare mean growth.273111 over[12,20] with the same-window IVP.273678. The reference itself has3.807%transient bias versus the asymptotic pole.284510, separately gated. The actualT40phase response is diagnostic, without a saturation-accuracy claim. Reference type: semi-analytic. Model identifier: vlasov-poisson. Reference formula: D(omega,k)=1+sum_s a_s[1+zeta_s Z(zeta_s)]/k²=0; e(t)=Phi(t)-integral_0^t s Phi(s)e(t-s)ds; Phi=exp[-(kt)²/2]cos(kut). Published parameters: {"actual_mean_rate": 0.27311134290987144, "amplitude": 1e-05, "drift": 3, "dt": 0.05, "final_time": 40, "fit_window": [12, 20], "grid": 32, "k": 0.2, "reference_dt": 0.01, "seeds": [34001, 34002, 34003, 34004], "spatial_strata": 64, "velocity_nodes": 128}.
 
 ## Identity and scope
 

@@ -2,9 +2,13 @@
 {
   "atlas": {
     "description": {
-      "en": "Read about Mean-preserving positive-state scaling, follow the original references and inspect related educational code and checks.",
+      "en": "Metadata record describing an atlas method resource. Read about Mean-preserving positive-state scaling, follow the original references and inspect related educational code and checks. Distinguish the earlier standalone helper checks from the new scoped one-dimensional MUSCL/Lax–Friedrichs/SSPRK(3,3) update. Its stage positivity is checked under the stated CFL/wave-speed conditions and fixed inputs, without certifying all existing Euler, WENO, DG or MHD updates.",
       "ja": "「平均を保つ正値状態スケーリング」の考え方と適用範囲を、解説章・一次文献・関連する教育用コードからたどります。"
     },
+    "discovery_description_sources": [
+      "/atlas/name",
+      "/atlas/records/0/limitations"
+    ],
     "legacy_id": "positive-scaling",
     "metadata_author_scope": "Authors/contact describe the atlas metadata, not authorship of third-party publications or software.",
     "missing_metadata": [
@@ -19,6 +23,10 @@
     "name": {
       "en": "Mean-preserving positive-state scaling",
       "ja": "平均を保つ正値状態スケーリング"
+    },
+    "original_metadata_description": {
+      "en": "Read about Mean-preserving positive-state scaling, follow the original references and inspect related educational code and checks.",
+      "ja": "「平均を保つ正値状態スケーリング」の考え方と適用範囲を、解説章・一次文献・関連する教育用コードからたどります。"
     },
     "records": [
       {
@@ -112,7 +120,7 @@
     },
     "verification_scope": "Metadata conversion only. Saved results are inherited evidence; no new scientific execution or full-text review."
   },
-  "description": "Metadata record describing an atlas method resource. Read about Mean-preserving positive-state scaling, follow the original references and inspect related educational code and checks.",
+  "description": "Metadata record describing an atlas method resource. Read about Mean-preserving positive-state scaling, follow the original references and inspect related educational code and checks. Distinguish the earlier standalone helper checks from the new scoped one-dimensional MUSCL/Lax–Friedrichs/SSPRK(3,3) update. Its stage positivity is checked under the stated CFL/wave-speed conditions and fixed inputs, without certifying all existing Euler, WENO, DG or MHD updates.",
   "developed_by": [
     "Hiroshi Koyama (NaN metadata)"
   ],
@@ -125,6 +133,12 @@
         "access_level": "Open"
       }
     },
+    "citation": {
+      "scope": "Metadata entry; underlying sources retain their own authorship and citations.",
+      "title": "Mean-preserving positive-state scaling",
+      "url": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#nma-method-positive-scaling"
+    },
+    "coverage": "Resource metadata for method positive-scaling. Original Japanese/English records and scientific evidence scope are retained.",
     "discoverability": {
       "authors": [
         {
@@ -187,7 +201,7 @@
         "updated_date": "2026-12-21"
       },
       "dataset_description": {
-        "dataset_summary": "Metadata record for method positive-scaling. Original scientific scope and rights are retained.",
+        "dataset_summary": "Metadata record describing an atlas method resource. Read about Mean-preserving positive-state scaling, follow the original references and inspect related educational code and checks. Distinguish the earlier standalone helper checks from the new scoped one-dimensional MUSCL/Lax–Friedrichs/SSPRK(3,3) update. Its stage positivity is checked under the stated CFL/wave-speed conditions and fixed inputs, without certifying all existing Euler, WENO, DG or MHD updates.",
         "keywords": [
           "method",
           "positive-scaling",
@@ -196,7 +210,8 @@
           "正値性スケーリング",
           "正値性保持スケーリング",
           "positive state scaling",
-          "mean preserving scaling"
+          "mean preserving scaling",
+          "nma-method-positive-scaling"
         ]
       },
       "dataset_publisher": {
@@ -226,12 +241,36 @@
         "state": "Published"
       }
     },
+    "encoding": "UTF-8",
+    "formats": [
+      "JSON",
+      "Markdown"
+    ],
+    "product_type": "Data",
+    "schema_fields": [
+      "xCard",
+      "id",
+      "name",
+      "description",
+      "science",
+      "keywords",
+      "developed_by",
+      "persistent_id",
+      "relationships",
+      "io_contract",
+      "extension",
+      "atlas"
+    ],
     "supports_accessibility": "Yes",
     "supports_ai_usability": "No",
     "supports_discoverability": "Yes",
     "supports_governed_use": "No",
     "supports_interoperability": "No",
-    "supports_reusability": "No"
+    "supports_reusability": "No",
+    "use_governance": {
+      "policy_url": "https://hrkoyama.github.io/rights/",
+      "scope": "Consult original per-resource terms before reuse. No blanket permission for AI training or third-party redistribution is inferred."
+    }
   },
   "id": "nma-method-positive-scaling",
   "io_contract": {
@@ -256,11 +295,21 @@
     "正値性スケーリング",
     "正値性保持スケーリング",
     "positive state scaling",
-    "mean preserving scaling"
+    "mean preserving scaling",
+    "nma-method-positive-scaling"
   ],
   "last_updated": "2026-12-21",
+  "license": {
+    "name": "Per-resource terms; no blanket license asserted",
+    "spdx_id": "NOASSERTION",
+    "url": "https://hrkoyama.github.io/rights/"
+  },
   "name": "Mean-preserving positive-state scaling",
   "persistent_id": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#nma-method-positive-scaling",
+  "provider": {
+    "organization": "NaN — Numerical Methods Atlas",
+    "url": "https://hrkoyama.github.io/numerical-methods-atlas/"
+  },
   "relationships": [],
   "science": [
     "applied-mathematics",
@@ -277,7 +326,7 @@
 
 # Mean-preserving positive-state scaling
 
-Metadata record describing an atlas method resource. Read about Mean-preserving positive-state scaling, follow the original references and inspect related educational code and checks.
+Metadata record describing an atlas method resource. Read about Mean-preserving positive-state scaling, follow the original references and inspect related educational code and checks. Distinguish the earlier standalone helper checks from the new scoped one-dimensional MUSCL/Lax–Friedrichs/SSPRK(3,3) update. Its stage positivity is checked under the stated CFL/wave-speed conditions and fixed inputs, without certifying all existing Euler, WENO, DG or MHD updates.
 
 ## Identity and scope
 

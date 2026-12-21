@@ -2,9 +2,12 @@
 {
   "atlas": {
     "description": {
-      "en": "A representative constant-diffusivity form: mode decay, time integration and boundaries.",
+      "en": "Metadata record describing an atlas equation resource. A representative constant-diffusivity form: mode decay, time integration and boundaries.",
       "ja": "一定拡散係数νの代表形。モードの減衰、時間積分、境界条件へ。"
     },
+    "discovery_description_sources": [
+      "/atlas/name"
+    ],
     "legacy_id": "heat",
     "metadata_author_scope": "Authors/contact describe the atlas metadata, not authorship of third-party publications or software.",
     "missing_metadata": [
@@ -19,6 +22,10 @@
     "name": {
       "en": "Heat / diffusion equation",
       "ja": "熱・拡散方程式"
+    },
+    "original_metadata_description": {
+      "en": "A representative constant-diffusivity form: mode decay, time integration and boundaries.",
+      "ja": "一定拡散係数νの代表形。モードの減衰、時間積分、境界条件へ。"
     },
     "records": [
       {
@@ -84,6 +91,12 @@
         "access_level": "Open"
       }
     },
+    "citation": {
+      "scope": "Metadata entry; underlying sources retain their own authorship and citations.",
+      "title": "Heat / diffusion equation",
+      "url": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#nma-equation-heat"
+    },
+    "coverage": "Resource metadata for equation heat. Original Japanese/English records and scientific evidence scope are retained.",
     "discoverability": {
       "authors": [
         {
@@ -146,12 +159,13 @@
         "updated_date": "2026-12-21"
       },
       "dataset_description": {
-        "dataset_summary": "Metadata record for equation heat. Original scientific scope and rights are retained.",
+        "dataset_summary": "Metadata record describing an atlas equation resource. A representative constant-diffusivity form: mode decay, time integration and boundaries.",
         "keywords": [
           "equation",
           "heat",
           "熱・拡散方程式",
-          "Heat / diffusion equation"
+          "Heat / diffusion equation",
+          "nma-equation-heat"
         ]
       },
       "dataset_publisher": {
@@ -181,12 +195,36 @@
         "state": "Published"
       }
     },
+    "encoding": "UTF-8",
+    "formats": [
+      "JSON",
+      "Markdown"
+    ],
+    "product_type": "Data",
+    "schema_fields": [
+      "xCard",
+      "id",
+      "name",
+      "description",
+      "science",
+      "keywords",
+      "developed_by",
+      "persistent_id",
+      "relationships",
+      "io_contract",
+      "extension",
+      "atlas"
+    ],
     "supports_accessibility": "Yes",
     "supports_ai_usability": "No",
     "supports_discoverability": "Yes",
     "supports_governed_use": "No",
     "supports_interoperability": "No",
-    "supports_reusability": "No"
+    "supports_reusability": "No",
+    "use_governance": {
+      "policy_url": "https://hrkoyama.github.io/rights/",
+      "scope": "Consult original per-resource terms before reuse. No blanket permission for AI training or third-party redistribution is inferred."
+    }
   },
   "id": "nma-equation-heat",
   "io_contract": {
@@ -207,11 +245,21 @@
     "equation",
     "heat",
     "熱・拡散方程式",
-    "Heat / diffusion equation"
+    "Heat / diffusion equation",
+    "nma-equation-heat"
   ],
   "last_updated": "2026-12-21",
+  "license": {
+    "name": "Per-resource terms; no blanket license asserted",
+    "spdx_id": "NOASSERTION",
+    "url": "https://hrkoyama.github.io/rights/"
+  },
   "name": "Heat / diffusion equation",
   "persistent_id": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#nma-equation-heat",
+  "provider": {
+    "organization": "NaN — Numerical Methods Atlas",
+    "url": "https://hrkoyama.github.io/numerical-methods-atlas/"
+  },
   "relationships": [
     {
       "target": "NMA-C-000034",

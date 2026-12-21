@@ -2,8 +2,21 @@
 {
   "atlas": {
     "description": {
-      "en": "Source-preserving metadata for chapter validation-radiation-matter. See the original record for evidence and limitations."
+      "en": "NaN metadata entry for the chapter \"Non-equilibrium radiation: distinct diffusion and transport\". Linked methods: Radiation transport and moment methods; Backward Euler; Radiation transport and moment methods; Upwind finite differences; Heun / SSPRK(2,2); Radiation transport and moment methods; Backward Euler; Upwind finite differences; Heun / SSPRK(2,2). Scope of linked resources: Conservative FV/backwardEuler with opposite exchange sources coupled by a shared Schur complement and Robin half-cell resistance beta+h/2. Analytic nonunitepsilon.25/2controls exercise the same exchange operators. Linked equations: Su–Olson1996 non-equilibrium diffusion and material exchange; Static grey radiative transfer,scattering and linear exchange; Heat / diffusion equation; Static grey radiative transfer,scattering and linear exchange; Su–Olson1996 non-equilibrium diffusion and material exchange; This execution’s formulation and conditions; This execution’s formulation and conditions; Heat / diffusion equation. Scope of linked resources: x=sqrt(3)kappa*z,distinct from x=kappa*z in1997 transport. Boundary data and references remain separate; non-unit-epsilon closed cells are separate controls. Nondimensionalepsilon1,x0..16,initialu=v0,leftRobin inflow/right0;128/256/512cells plus half-step/domain24probes. Linked references: Su–Olson1996 non-equilibrium diffusion — references and comparison conditions; Su–Olson1996 diffusion: pinned independent integral evaluator; Su–Olson transport with an independently published analytical table — references and comparison conditions; Su–Olson transport: primary2023author-provided analytical benchmark data; Su–Olson1996 diffusion: pinned independent integral evaluator; Su–Olson transport: primary2023author-provided analytical benchmark data; Su–Olson1996 non-equilibrium diffusion — references and checks; Su–Olson1996 diffusion: pinned independent integral evaluator; Su–Olson transport with an independently published analytical table — references and checks; Su–Olson transport: primary2023author-provided analytical benchmark data. Scope of linked resources: The independent54check reference study is shared with transport. Five primary runs separate u/vreferenceerror,all-step capacity-weighted budgets/positivity,time and finite-domain sensitivity. Linked code: Su–Olson1996 non-equilibrium diffusion; Su–Olson transport with an independently published analytical table. Scope of linked resources: Advance actual radiation/material fields with the Marshak boundary and compare with independently qualified pinned ExactPack integrals. Linked figures: Su–Olson1996 non-equilibrium diffusion; Su–Olson transport with an independently published analytical table; Su–Olson1996 non-equilibrium diffusion; Su–Olson transport with an independently published analytical table. Scope of linked resources: Representative test-problem figure; the problem page records conditions and provenance."
     },
+    "discovery_description_sources": [
+      "/atlas/name",
+      "/atlas/records/0/resource_navigation/groups/methods",
+      "/atlas/records/0/resource_navigation/groups/methods",
+      "/atlas/records/0/resource_navigation/groups/equations",
+      "/atlas/records/0/resource_navigation/groups/equations",
+      "/atlas/records/0/resource_navigation/groups/references",
+      "/atlas/records/0/resource_navigation/groups/references",
+      "/atlas/records/0/resource_navigation/groups/code",
+      "/atlas/records/0/resource_navigation/groups/code",
+      "/atlas/records/0/resource_navigation/groups/figures",
+      "/atlas/records/0/resource_navigation/groups/figures"
+    ],
     "legacy_id": "validation-radiation-matter",
     "metadata_author_scope": "Authors/contact describe the atlas metadata, not authorship of third-party publications or software.",
     "missing_metadata": [
@@ -18,6 +31,9 @@
     "name": {
       "en": "Non-equilibrium radiation: distinct diffusion and transport",
       "ja": "非平衡輻射：拡散と輸送を分ける"
+    },
+    "original_metadata_description": {
+      "en": "Source-preserving metadata for chapter validation-radiation-matter. See the original record for evidence and limitations."
     },
     "records": [
       {
@@ -705,7 +721,7 @@
     },
     "verification_scope": "Metadata conversion only. Saved results are inherited evidence; no new scientific execution or full-text review."
   },
-  "description": "Metadata record describing an atlas chapter resource. Source-preserving metadata for chapter validation-radiation-matter. See the original record for evidence and limitations.",
+  "description": "NaN metadata entry for the chapter \"Non-equilibrium radiation: distinct diffusion and transport\". Linked methods: Radiation transport and moment methods; Backward Euler; Radiation transport and moment methods; Upwind finite differences; Heun / SSPRK(2,2); Radiation transport and moment methods; Backward Euler; Upwind finite differences; Heun / SSPRK(2,2). Scope of linked resources: Conservative FV/backwardEuler with opposite exchange sources coupled by a shared Schur complement and Robin half-cell resistance beta+h/2. Analytic nonunitepsilon.25/2controls exercise the same exchange operators. Linked equations: Su–Olson1996 non-equilibrium diffusion and material exchange; Static grey radiative transfer,scattering and linear exchange; Heat / diffusion equation; Static grey radiative transfer,scattering and linear exchange; Su–Olson1996 non-equilibrium diffusion and material exchange; This execution’s formulation and conditions; This execution’s formulation and conditions; Heat / diffusion equation. Scope of linked resources: x=sqrt(3)kappa*z,distinct from x=kappa*z in1997 transport. Boundary data and references remain separate; non-unit-epsilon closed cells are separate controls. Nondimensionalepsilon1,x0..16,initialu=v0,leftRobin inflow/right0;128/256/512cells plus half-step/domain24probes. Linked references: Su–Olson1996 non-equilibrium diffusion — references and comparison conditions; Su–Olson1996 diffusion: pinned independent integral evaluator; Su–Olson transport with an independently published analytical table — references and comparison conditions; Su–Olson transport: primary2023author-provided analytical benchmark data; Su–Olson1996 diffusion: pinned independent integral evaluator; Su–Olson transport: primary2023author-provided analytical benchmark data; Su–Olson1996 non-equilibrium diffusion — references and checks; Su–Olson1996 diffusion: pinned independent integral evaluator; Su–Olson transport with an independently published analytical table — references and checks; Su–Olson transport: primary2023author-provided analytical benchmark data. Scope of linked resources: The independent54check reference study is shared with transport. Five primary runs separate u/vreferenceerror,all-step capacity-weighted budgets/positivity,time and finite-domain sensitivity. Linked code: Su–Olson1996 non-equilibrium diffusion; Su–Olson transport with an independently published analytical table. Scope of linked resources: Advance actual radiation/material fields with the Marshak boundary and compare with independently qualified pinned ExactPack integrals. Linked figures: Su–Olson1996 non-equilibrium diffusion; Su–Olson transport with an independently published analytical table; Su–Olson1996 non-equilibrium diffusion; Su–Olson transport with an independently published analytical table. Scope of linked resources: Representative test-problem figure; the problem page records conditions and provenance.",
   "developed_by": [
     "Hiroshi Koyama (NaN metadata)"
   ],
@@ -718,6 +734,12 @@
         "access_level": "Open"
       }
     },
+    "citation": {
+      "scope": "Metadata entry; underlying sources retain their own authorship and citations.",
+      "title": "Non-equilibrium radiation: distinct diffusion and transport",
+      "url": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#nma-chapter-validation-radiation-matter"
+    },
+    "coverage": "Resource metadata for chapter validation-radiation-matter. Original Japanese/English records and scientific evidence scope are retained.",
     "discoverability": {
       "authors": [
         {
@@ -780,12 +802,13 @@
         "updated_date": "2026-12-21"
       },
       "dataset_description": {
-        "dataset_summary": "Metadata record for chapter validation-radiation-matter. Original scientific scope and rights are retained.",
+        "dataset_summary": "NaN metadata entry for the chapter \"Non-equilibrium radiation: distinct diffusion and transport\". Linked methods: Radiation transport and moment methods; Backward Euler; Radiation transport and moment methods; Upwind finite differences; Heun / SSPRK(2,2); Radiation transport and moment methods; Backward Euler; Upwind finite differences; Heun / SSPRK(2,2). Scope of linked resources: Conservative FV/backwardEuler with opposite exchange sources coupled by a shared Schur complement and Robin half-cell resistance beta+h/2. Analytic nonunitepsilon.25/2controls exercise the same exchange operators. Linked equations: Su–Olson1996 non-equilibrium diffusion and material exchange; Static grey radiative transfer,scattering and linear exchange; Heat / diffusion equation; Static grey radiative transfer,scattering and linear exchange; Su–Olson1996 non-equilibrium diffusion and material exchange; This execution’s formulation and conditions; This execution’s formulation and conditions; Heat / diffusion equation. Scope of linked resources: x=sqrt(3)kappa*z,distinct from x=kappa*z in1997 transport. Boundary data and references remain separate; non-unit-epsilon closed cells are separate controls. Nondimensionalepsilon1,x0..16,initialu=v0,leftRobin inflow/right0;128/256/512cells plus half-step/domain24probes. Linked references: Su–Olson1996 non-equilibrium diffusion — references and comparison conditions; Su–Olson1996 diffusion: pinned independent integral evaluator; Su–Olson transport with an independently published analytical table — references and comparison conditions; Su–Olson transport: primary2023author-provided analytical benchmark data; Su–Olson1996 diffusion: pinned independent integral evaluator; Su–Olson transport: primary2023author-provided analytical benchmark data; Su–Olson1996 non-equilibrium diffusion — references and checks; Su–Olson1996 diffusion: pinned independent integral evaluator; Su–Olson transport with an independently published analytical table — references and checks; Su–Olson transport: primary2023author-provided analytical benchmark data. Scope of linked resources: The independent54check reference study is shared with transport. Five primary runs separate u/vreferenceerror,all-step capacity-weighted budgets/positivity,time and finite-domain sensitivity. Linked code: Su–Olson1996 non-equilibrium diffusion; Su–Olson transport with an independently published analytical table. Scope of linked resources: Advance actual radiation/material fields with the Marshak boundary and compare with independently qualified pinned ExactPack integrals. Linked figures: Su–Olson1996 non-equilibrium diffusion; Su–Olson transport with an independently published analytical table; Su–Olson1996 non-equilibrium diffusion; Su–Olson transport with an independently published analytical table. Scope of linked resources: Representative test-problem figure; the problem page records conditions and provenance.",
         "keywords": [
           "chapter",
           "validation-radiation-matter",
           "非平衡輻射：拡散と輸送を分ける",
-          "Non-equilibrium radiation: distinct diffusion and transport"
+          "Non-equilibrium radiation: distinct diffusion and transport",
+          "nma-chapter-validation-radiation-matter"
         ]
       },
       "dataset_publisher": {
@@ -815,12 +838,36 @@
         "state": "Published"
       }
     },
+    "encoding": "UTF-8",
+    "formats": [
+      "JSON",
+      "Markdown"
+    ],
+    "product_type": "Data",
+    "schema_fields": [
+      "xCard",
+      "id",
+      "name",
+      "description",
+      "science",
+      "keywords",
+      "developed_by",
+      "persistent_id",
+      "relationships",
+      "io_contract",
+      "extension",
+      "atlas"
+    ],
     "supports_accessibility": "Yes",
     "supports_ai_usability": "No",
     "supports_discoverability": "Yes",
     "supports_governed_use": "No",
     "supports_interoperability": "No",
-    "supports_reusability": "No"
+    "supports_reusability": "No",
+    "use_governance": {
+      "policy_url": "https://hrkoyama.github.io/rights/",
+      "scope": "Consult original per-resource terms before reuse. No blanket permission for AI training or third-party redistribution is inferred."
+    }
   },
   "id": "nma-chapter-validation-radiation-matter",
   "io_contract": {
@@ -841,11 +888,21 @@
     "chapter",
     "validation-radiation-matter",
     "非平衡輻射：拡散と輸送を分ける",
-    "Non-equilibrium radiation: distinct diffusion and transport"
+    "Non-equilibrium radiation: distinct diffusion and transport",
+    "nma-chapter-validation-radiation-matter"
   ],
   "last_updated": "2026-12-21",
+  "license": {
+    "name": "Per-resource terms; no blanket license asserted",
+    "spdx_id": "NOASSERTION",
+    "url": "https://hrkoyama.github.io/rights/"
+  },
   "name": "Non-equilibrium radiation: distinct diffusion and transport",
   "persistent_id": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#nma-chapter-validation-radiation-matter",
+  "provider": {
+    "organization": "NaN — Numerical Methods Atlas",
+    "url": "https://hrkoyama.github.io/numerical-methods-atlas/"
+  },
   "relationships": [],
   "science": [
     "applied-mathematics",
@@ -862,7 +919,7 @@
 
 # Non-equilibrium radiation: distinct diffusion and transport
 
-Metadata record describing an atlas chapter resource. Source-preserving metadata for chapter validation-radiation-matter. See the original record for evidence and limitations.
+NaN metadata entry for the chapter "Non-equilibrium radiation: distinct diffusion and transport". Linked methods: Radiation transport and moment methods; Backward Euler; Radiation transport and moment methods; Upwind finite differences; Heun / SSPRK(2,2); Radiation transport and moment methods; Backward Euler; Upwind finite differences; Heun / SSPRK(2,2). Scope of linked resources: Conservative FV/backwardEuler with opposite exchange sources coupled by a shared Schur complement and Robin half-cell resistance beta+h/2. Analytic nonunitepsilon.25/2controls exercise the same exchange operators. Linked equations: Su–Olson1996 non-equilibrium diffusion and material exchange; Static grey radiative transfer,scattering and linear exchange; Heat / diffusion equation; Static grey radiative transfer,scattering and linear exchange; Su–Olson1996 non-equilibrium diffusion and material exchange; This execution’s formulation and conditions; This execution’s formulation and conditions; Heat / diffusion equation. Scope of linked resources: x=sqrt(3)kappa*z,distinct from x=kappa*z in1997 transport. Boundary data and references remain separate; non-unit-epsilon closed cells are separate controls. Nondimensionalepsilon1,x0..16,initialu=v0,leftRobin inflow/right0;128/256/512cells plus half-step/domain24probes. Linked references: Su–Olson1996 non-equilibrium diffusion — references and comparison conditions; Su–Olson1996 diffusion: pinned independent integral evaluator; Su–Olson transport with an independently published analytical table — references and comparison conditions; Su–Olson transport: primary2023author-provided analytical benchmark data; Su–Olson1996 diffusion: pinned independent integral evaluator; Su–Olson transport: primary2023author-provided analytical benchmark data; Su–Olson1996 non-equilibrium diffusion — references and checks; Su–Olson1996 diffusion: pinned independent integral evaluator; Su–Olson transport with an independently published analytical table — references and checks; Su–Olson transport: primary2023author-provided analytical benchmark data. Scope of linked resources: The independent54check reference study is shared with transport. Five primary runs separate u/vreferenceerror,all-step capacity-weighted budgets/positivity,time and finite-domain sensitivity. Linked code: Su–Olson1996 non-equilibrium diffusion; Su–Olson transport with an independently published analytical table. Scope of linked resources: Advance actual radiation/material fields with the Marshak boundary and compare with independently qualified pinned ExactPack integrals. Linked figures: Su–Olson1996 non-equilibrium diffusion; Su–Olson transport with an independently published analytical table; Su–Olson1996 non-equilibrium diffusion; Su–Olson transport with an independently published analytical table. Scope of linked resources: Representative test-problem figure; the problem page records conditions and provenance.
 
 ## Identity and scope
 

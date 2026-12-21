@@ -2,9 +2,14 @@
 {
   "atlas": {
     "description": {
-      "en": "The same nonlinear 2D Euler vortex is evolved to T=0.1 on N=16/32/64 at background Mach 0.1/0.01, comparing ordinary Roe with Miczek spatial flux preconditioning. Twelve fixed runs retain velocity and dynamically scaled pressure errors, conserved budgets, acoustic steps and actual stage states.",
+      "en": "Metadata record describing an atlas case resource. The same nonlinear 2D Euler vortex is evolved to T=0.1 on N=16/32/64 at background Mach 0.1/0.01, comparing ordinary Roe with Miczek spatial flux preconditioning. Twelve fixed runs retain velocity and dynamically scaled pressure errors, conserved budgets, acoustic steps and actual stage states. These additional validation supplements are managed separately from the common 22-example registry. Receipts cover independent ZIP extraction, tests and every fixed input within each group. Changes of settings, methods or step sizes do not add independent physical problems. Periodic [-10,10]^2, gamma=1.4, beta=3, background density 1 and velocity (1,0.5). Set p_infinity=|U_infinity|^2/(gamma M_infinity^2), retaining the same flow and vortex strengths. Background Mach is not maximum local Mach. A whole-plane translating isentropic vortex is evaluated with minimum-image coordinates and a separately qualified Gaussian seam. Conserved cell means use eight-point tensor Gauss quadrature, checked against order 16; they are not closed-form exact means or a generic exactly periodic nonlinear vortex.",
       "ja": "同じ非線形2次元Euler渦をN=16/32/64、背景Mach数.1/.01でT=.1まで進め、通常RoeとMiczek型の空間流束前処理を比較します。全12計算で、速度・動圧スケールの圧力誤差、保存収支、音響刻み、実段状態を調べます。"
     },
+    "discovery_description_sources": [
+      "/atlas/name",
+      "/atlas/records/0/scope",
+      "/atlas/records/0/assumptions"
+    ],
     "identity": {
       "current_revision": "00",
       "id": "NMA-C-000097",
@@ -83,6 +88,10 @@
     "name": {
       "en": "Low-Mach isentropic vortex: preconditioned Roe flux verification",
       "ja": "低Mach等エントロピー渦：前処理Roe流束の軽量検証"
+    },
+    "original_metadata_description": {
+      "en": "The same nonlinear 2D Euler vortex is evolved to T=0.1 on N=16/32/64 at background Mach 0.1/0.01, comparing ordinary Roe with Miczek spatial flux preconditioning. Twelve fixed runs retain velocity and dynamically scaled pressure errors, conserved budgets, acoustic steps and actual stage states.",
+      "ja": "同じ非線形2次元Euler渦をN=16/32/64、背景Mach数.1/.01でT=.1まで進め、通常RoeとMiczek型の空間流束前処理を比較します。全12計算で、速度・動圧スケールの圧力誤差、保存収支、音響刻み、実段状態を調べます。"
     },
     "records": [
       {
@@ -3244,7 +3253,7 @@
     },
     "verification_scope": "Metadata conversion only. Saved results are inherited evidence; no new scientific execution or full-text review."
   },
-  "description": "Metadata record describing an atlas case resource. The same nonlinear 2D Euler vortex is evolved to T=0.1 on N=16/32/64 at background Mach 0.1/0.01, comparing ordinary Roe with Miczek spatial flux preconditioning. Twelve fixed runs retain velocity and dynamically scaled pressure errors, conserved budgets, acoustic steps and actual stage states.",
+  "description": "Metadata record describing an atlas case resource. The same nonlinear 2D Euler vortex is evolved to T=0.1 on N=16/32/64 at background Mach 0.1/0.01, comparing ordinary Roe with Miczek spatial flux preconditioning. Twelve fixed runs retain velocity and dynamically scaled pressure errors, conserved budgets, acoustic steps and actual stage states. These additional validation supplements are managed separately from the common 22-example registry. Receipts cover independent ZIP extraction, tests and every fixed input within each group. Changes of settings, methods or step sizes do not add independent physical problems. Periodic [-10,10]^2, gamma=1.4, beta=3, background density 1 and velocity (1,0.5). Set p_infinity=|U_infinity|^2/(gamma M_infinity^2), retaining the same flow and vortex strengths. Background Mach is not maximum local Mach. A whole-plane translating isentropic vortex is evaluated with minimum-image coordinates and a separately qualified Gaussian seam. Conserved cell means use eight-point tensor Gauss quadrature, checked against order 16; they are not closed-form exact means or a generic exactly periodic nonlinear vortex.",
   "developed_by": [
     "Hiroshi Koyama (NaN metadata)"
   ],
@@ -3257,6 +3266,12 @@
         "access_level": "Open"
       }
     },
+    "citation": {
+      "scope": "Metadata entry; underlying sources retain their own authorship and citations.",
+      "title": "Low-Mach isentropic vortex: preconditioned Roe flux verification",
+      "url": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#NMA-C-000097"
+    },
+    "coverage": "Resource metadata for case low-mach-vortex. Original Japanese/English records and scientific evidence scope are retained.",
     "discoverability": {
       "authors": [
         {
@@ -3319,7 +3334,7 @@
         "updated_date": "2026-12-21"
       },
       "dataset_description": {
-        "dataset_summary": "Metadata record for case low-mach-vortex. Original scientific scope and rights are retained.",
+        "dataset_summary": "Metadata record describing an atlas case resource. The same nonlinear 2D Euler vortex is evolved to T=0.1 on N=16/32/64 at background Mach 0.1/0.01, comparing ordinary Roe with Miczek spatial flux preconditioning. Twelve fixed runs retain velocity and dynamically scaled pressure errors, conserved budgets, acoustic steps and actual stage states. These additional validation supplements are managed separately from the common 22-example registry. Receipts cover independent ZIP extraction, tests and every fixed input within each group. Changes of settings, methods or step sizes do not add independent physical problems. Periodic [-10,10]^2, gamma=1.4, beta=3, background density 1 and velocity (1,0.5). Set p_infinity=|U_infinity|^2/(gamma M_infinity^2), retaining the same flow and vortex strengths. Background Mach is not maximum local Mach. A whole-plane translating isentropic vortex is evaluated with minimum-image coordinates and a separately qualified Gaussian seam. Conserved cell means use eight-point tensor Gauss quadrature, checked against order 16; they are not closed-form exact means or a generic exactly periodic nonlinear vortex.",
         "keywords": [
           "case",
           "low-mach-vortex",
@@ -3328,7 +3343,8 @@
           "roe",
           "low-mach-preconditioning",
           "muscl",
-          "ssprk33"
+          "ssprk33",
+          "NMA-C-000097"
         ]
       },
       "dataset_publisher": {
@@ -3358,12 +3374,36 @@
         "state": "Published"
       }
     },
+    "encoding": "UTF-8",
+    "formats": [
+      "JSON",
+      "Markdown"
+    ],
+    "product_type": "Data",
+    "schema_fields": [
+      "xCard",
+      "id",
+      "name",
+      "description",
+      "science",
+      "keywords",
+      "developed_by",
+      "persistent_id",
+      "relationships",
+      "io_contract",
+      "extension",
+      "atlas"
+    ],
     "supports_accessibility": "Yes",
     "supports_ai_usability": "No",
     "supports_discoverability": "Yes",
     "supports_governed_use": "No",
     "supports_interoperability": "No",
-    "supports_reusability": "No"
+    "supports_reusability": "No",
+    "use_governance": {
+      "policy_url": "https://hrkoyama.github.io/rights/",
+      "scope": "Consult original per-resource terms before reuse. No blanket permission for AI training or third-party redistribution is inferred."
+    }
   },
   "id": "NMA-C-000097",
   "io_contract": {
@@ -3388,11 +3428,21 @@
     "roe",
     "low-mach-preconditioning",
     "muscl",
-    "ssprk33"
+    "ssprk33",
+    "NMA-C-000097"
   ],
   "last_updated": "2026-12-21",
+  "license": {
+    "name": "Per-resource terms; no blanket license asserted",
+    "spdx_id": "NOASSERTION",
+    "url": "https://hrkoyama.github.io/rights/"
+  },
   "name": "Low-Mach isentropic vortex: preconditioned Roe flux verification",
   "persistent_id": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#NMA-C-000097",
+  "provider": {
+    "organization": "NaN — Numerical Methods Atlas",
+    "url": "https://hrkoyama.github.io/numerical-methods-atlas/"
+  },
   "relationships": [
     {
       "target": "NMA-P-000067",
@@ -3440,7 +3490,7 @@
 
 # Low-Mach isentropic vortex: preconditioned Roe flux verification
 
-Metadata record describing an atlas case resource. The same nonlinear 2D Euler vortex is evolved to T=0.1 on N=16/32/64 at background Mach 0.1/0.01, comparing ordinary Roe with Miczek spatial flux preconditioning. Twelve fixed runs retain velocity and dynamically scaled pressure errors, conserved budgets, acoustic steps and actual stage states.
+Metadata record describing an atlas case resource. The same nonlinear 2D Euler vortex is evolved to T=0.1 on N=16/32/64 at background Mach 0.1/0.01, comparing ordinary Roe with Miczek spatial flux preconditioning. Twelve fixed runs retain velocity and dynamically scaled pressure errors, conserved budgets, acoustic steps and actual stage states. These additional validation supplements are managed separately from the common 22-example registry. Receipts cover independent ZIP extraction, tests and every fixed input within each group. Changes of settings, methods or step sizes do not add independent physical problems. Periodic [-10,10]^2, gamma=1.4, beta=3, background density 1 and velocity (1,0.5). Set p_infinity=|U_infinity|^2/(gamma M_infinity^2), retaining the same flow and vortex strengths. Background Mach is not maximum local Mach. A whole-plane translating isentropic vortex is evaluated with minimum-image coordinates and a separately qualified Gaussian seam. Conserved cell means use eight-point tensor Gauss quadrature, checked against order 16; they are not closed-form exact means or a generic exactly periodic nonlinear vortex.
 
 ## Identity and scope
 

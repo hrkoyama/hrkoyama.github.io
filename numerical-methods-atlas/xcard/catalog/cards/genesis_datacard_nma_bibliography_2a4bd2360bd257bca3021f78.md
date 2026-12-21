@@ -3,8 +3,15 @@
   "atlas": {
     "bibliographic_key": "10.1016/j.softx.2023.101560",
     "description": {
-      "en": "Cite ExactPack as reference software separately from the original physical problem. LANL/OSTI publication checked; actual Noh evaluator, fixed commit and comparison receipt are recorded in the Atlas Noh edition."
+      "en": "Metadata record describing an atlas bibliography resource. Cite ExactPack as reference software separately from the original physical problem. LANL/OSTI publication checked; actual Noh evaluator, fixed commit and comparison receipt are recorded in the Atlas Noh edition. Authors as recorded: Thrussell, Jasper and Ferguson, Jim Michael. Publication year: 2023. Publication venue: SoftwareX. DOI: 10.1016/j.softx.2023.101560. This is a bibliographic metadata record; it does not grant access or assert reproduction of the cited work."
     },
+    "discovery_description_sources": [
+      "/atlas/name",
+      "/atlas/records/0/author",
+      "/atlas/records/0/year",
+      "/atlas/records/0/journal",
+      "/atlas/records/0/doi"
+    ],
     "legacy_id": "2a4bd2360bd257bca3021f78",
     "metadata_author_scope": "Authors/contact describe the atlas metadata, not authorship of third-party publications or software.",
     "missing_metadata": [
@@ -18,6 +25,9 @@
     },
     "name": {
       "en": "ExactPack: A python library of exact analytic solutions"
+    },
+    "original_metadata_description": {
+      "en": "Cite ExactPack as reference software separately from the original physical problem. LANL/OSTI publication checked; actual Noh evaluator, fixed commit and comparison receipt are recorded in the Atlas Noh edition."
     },
     "records": [
       {
@@ -83,7 +93,7 @@
     "urls": {},
     "verification_scope": "Metadata conversion only. Saved results are inherited evidence; no new scientific execution or full-text review."
   },
-  "description": "Metadata record describing an atlas bibliography resource. Cite ExactPack as reference software separately from the original physical problem. LANL/OSTI publication checked; actual Noh evaluator, fixed commit and comparison receipt are recorded in the Atlas Noh edition.",
+  "description": "Metadata record describing an atlas bibliography resource. Cite ExactPack as reference software separately from the original physical problem. LANL/OSTI publication checked; actual Noh evaluator, fixed commit and comparison receipt are recorded in the Atlas Noh edition. Authors as recorded: Thrussell, Jasper and Ferguson, Jim Michael. Publication year: 2023. Publication venue: SoftwareX. DOI: 10.1016/j.softx.2023.101560. This is a bibliographic metadata record; it does not grant access or assert reproduction of the cited work.",
   "developed_by": [
     "Hiroshi Koyama (NaN metadata)"
   ],
@@ -96,6 +106,12 @@
         "access_level": "Open"
       }
     },
+    "citation": {
+      "scope": "Metadata entry; underlying sources retain their own authorship and citations.",
+      "title": "ExactPack: A python library of exact analytic solutions",
+      "url": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#nma-bibliography-2a4bd2360bd257bca3021f78"
+    },
+    "coverage": "Resource metadata for bibliography 2a4bd2360bd257bca3021f78. Original Japanese/English records and scientific evidence scope are retained.",
     "discoverability": {
       "authors": [
         {
@@ -158,11 +174,12 @@
         "updated_date": "2026-12-21"
       },
       "dataset_description": {
-        "dataset_summary": "Metadata record for bibliography 2a4bd2360bd257bca3021f78. Original scientific scope and rights are retained.",
+        "dataset_summary": "Metadata record describing an atlas bibliography resource. Cite ExactPack as reference software separately from the original physical problem. LANL/OSTI publication checked; actual Noh evaluator, fixed commit and comparison receipt are recorded in the Atlas Noh edition. Authors as recorded: Thrussell, Jasper and Ferguson, Jim Michael. Publication year: 2023. Publication venue: SoftwareX. DOI: 10.1016/j.softx.2023.101560. This is a bibliographic metadata record; it does not grant access or assert reproduction of the cited work.",
         "keywords": [
           "bibliography",
           "2a4bd2360bd257bca3021f78",
-          "ExactPack: A python library of exact analytic solutions"
+          "ExactPack: A python library of exact analytic solutions",
+          "nma-bibliography-2a4bd2360bd257bca3021f78"
         ]
       },
       "dataset_publisher": {
@@ -192,12 +209,36 @@
         "state": "Published"
       }
     },
+    "encoding": "UTF-8",
+    "formats": [
+      "JSON",
+      "Markdown"
+    ],
+    "product_type": "Data",
+    "schema_fields": [
+      "xCard",
+      "id",
+      "name",
+      "description",
+      "science",
+      "keywords",
+      "developed_by",
+      "persistent_id",
+      "relationships",
+      "io_contract",
+      "extension",
+      "atlas"
+    ],
     "supports_accessibility": "Yes",
     "supports_ai_usability": "No",
     "supports_discoverability": "Yes",
     "supports_governed_use": "No",
     "supports_interoperability": "No",
-    "supports_reusability": "No"
+    "supports_reusability": "No",
+    "use_governance": {
+      "policy_url": "https://hrkoyama.github.io/rights/",
+      "scope": "Consult original per-resource terms before reuse. No blanket permission for AI training or third-party redistribution is inferred."
+    }
   },
   "id": "nma-bibliography-2a4bd2360bd257bca3021f78",
   "io_contract": {
@@ -217,11 +258,21 @@
   "keywords": [
     "bibliography",
     "2a4bd2360bd257bca3021f78",
-    "ExactPack: A python library of exact analytic solutions"
+    "ExactPack: A python library of exact analytic solutions",
+    "nma-bibliography-2a4bd2360bd257bca3021f78"
   ],
   "last_updated": "2026-12-21",
+  "license": {
+    "name": "Per-resource terms; no blanket license asserted",
+    "spdx_id": "NOASSERTION",
+    "url": "https://hrkoyama.github.io/rights/"
+  },
   "name": "ExactPack: A python library of exact analytic solutions",
   "persistent_id": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#nma-bibliography-2a4bd2360bd257bca3021f78",
+  "provider": {
+    "organization": "NaN — Numerical Methods Atlas",
+    "url": "https://hrkoyama.github.io/numerical-methods-atlas/"
+  },
   "relationships": [],
   "science": [
     "applied-mathematics",
@@ -238,7 +289,7 @@
 
 # ExactPack: A python library of exact analytic solutions
 
-Metadata record describing an atlas bibliography resource. Cite ExactPack as reference software separately from the original physical problem. LANL/OSTI publication checked; actual Noh evaluator, fixed commit and comparison receipt are recorded in the Atlas Noh edition.
+Metadata record describing an atlas bibliography resource. Cite ExactPack as reference software separately from the original physical problem. LANL/OSTI publication checked; actual Noh evaluator, fixed commit and comparison receipt are recorded in the Atlas Noh edition. Authors as recorded: Thrussell, Jasper and Ferguson, Jim Michael. Publication year: 2023. Publication venue: SoftwareX. DOI: 10.1016/j.softx.2023.101560. This is a bibliographic metadata record; it does not grant access or assert reproduction of the cited work.
 
 ## Identity and scope
 

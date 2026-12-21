@@ -2,8 +2,21 @@
 {
   "atlas": {
     "description": {
-      "en": "Source-preserving metadata for chapter validation-foundations. See the original record for evidence and limitations."
+      "en": "NaN metadata entry for the chapter \"AMG, factorizations, eigenvalues and quadrature\". Linked methods: QR, SVD and least squares; Krylov eigenvalue solvers; Gaussian and adaptive quadrature; Algebraic multigrid / AMG; QR, SVD and least squares; Krylov eigenvalue solvers; Gaussian and adaptive quadrature. Scope of linked resources: Methods from explicitly bound supplementary examples and, where present, the common execution example. No release for a different problem is borrowed. Linked equations: This execution’s formulation and conditions; This execution’s formulation and conditions; This execution’s formulation and conditions; This execution’s formulation and conditions. Scope of linked resources: A graph based on row-relative off-diagonal strength supplies greedy star aggregates; leftover nodes attach to adjacent aggregates. Smooth tentative T via P=(I−ωD⁻¹A)T with ω=4/(3ρ̄), where ρ̄ bounds the absolute row sums of D⁻¹A. Coarse operators are PᵀAP. V-cycles use two pre/post Jacobi sweeps and a terminal dense direct solve. This is a small adopted SA variant, not every construction or convergence theorem in the original paper. Linked references: Householder QR and one-sided Jacobi SVD: orthogonality, rank and least squares — references and comparison conditions; Lanczos and Arnoldi: convergence of Ritz values and eigenpair residuals — references and comparison conditions; Gauss–Legendre and adaptive quadrature: exactness, error estimates and budgets — references and comparison conditions; Matrix-based AMG: distinguish residual and solution error — references and checks; Poisson / manufactured sine; 2D Poisson sine manufactured solution: shared SEM/P1 FEM reference; Householder QR and one-sided Jacobi SVD: orthogonality, rank and least squares — references and checks; Lanczos and Arnoldi: convergence of Ritz values and eigenpair residuals — references and checks; Gauss–Legendre and adaptive quadrature: exactness, error estimates and budgets — references and checks. Scope of linked resources: Check independent NumPy/SciPy references, reconstruction, orthogonality, singular values, rank and least-squares residuals. This is linear-algebra validation rather than a PDE reference-solution card. A separate release varies conditioning, right-hand-side perturbations and numerical-rank thresholds while separating residual from coefficient forward error. Distinguish LAPACK from high-precision references built from actual binary input; no general QR/SVD or arbitrary ill-conditioned-matrix guarantee is implied. Linked code: Householder QR and one-sided Jacobi SVD: orthogonality, rank and least squares; QR/SVD: prescribed spectra, perturbation gain and numerical rank; Lanczos and Arnoldi: convergence of Ritz values and eigenpair residuals; Krylov eigenvalues: cluster subspaces and nonnormal sensitivity; Gauss–Legendre and adaptive quadrature: exactness, error estimates and budgets; Quadrature: narrow peaks, cancellation, endpoints and estimator blind spots; Matrix-based AMG: distinguish residual and solution error. Scope of linked resources: Original Householder QR and one-sided Jacobi SVD for real tall matrices are checked on ordinary, 10⁶-column-scaled and rank-deficient inputs, against separate LAPACK singular values and minimum-norm least-squares solutions. Linked figures: Householder QR and one-sided Jacobi SVD: orthogonality, rank and least squares; Lanczos and Arnoldi: convergence of Ritz values and eigenpair residuals; Gauss–Legendre and adaptive quadrature: exactness, error estimates and budgets; Matrix-based AMG: distinguish residual and solution error; Householder QR and one-sided Jacobi SVD: orthogonality, rank and least squares; Lanczos and Arnoldi: convergence of Ritz values and eigenpair residuals; Gauss–Legendre and adaptive quadrature: exactness, error estimates and budgets. Scope of linked resources: Representative test-problem figure; the problem page records conditions and provenance."
     },
+    "discovery_description_sources": [
+      "/atlas/name",
+      "/atlas/records/0/resource_navigation/groups/methods",
+      "/atlas/records/0/resource_navigation/groups/methods",
+      "/atlas/records/0/resource_navigation/groups/equations",
+      "/atlas/records/0/resource_navigation/groups/equations",
+      "/atlas/records/0/resource_navigation/groups/references",
+      "/atlas/records/0/resource_navigation/groups/references",
+      "/atlas/records/0/resource_navigation/groups/code",
+      "/atlas/records/0/resource_navigation/groups/code",
+      "/atlas/records/0/resource_navigation/groups/figures",
+      "/atlas/records/0/resource_navigation/groups/figures"
+    ],
     "legacy_id": "validation-foundations",
     "metadata_author_scope": "Authors/contact describe the atlas metadata, not authorship of third-party publications or software.",
     "missing_metadata": [
@@ -18,6 +31,9 @@
     "name": {
       "en": "AMG, factorizations, eigenvalues and quadrature",
       "ja": "AMG・行列分解・固有値・求積"
+    },
+    "original_metadata_description": {
+      "en": "Source-preserving metadata for chapter validation-foundations. See the original record for evidence and limitations."
     },
     "records": [
       {
@@ -759,7 +775,7 @@
     },
     "verification_scope": "Metadata conversion only. Saved results are inherited evidence; no new scientific execution or full-text review."
   },
-  "description": "Metadata record describing an atlas chapter resource. Source-preserving metadata for chapter validation-foundations. See the original record for evidence and limitations.",
+  "description": "NaN metadata entry for the chapter \"AMG, factorizations, eigenvalues and quadrature\". Linked methods: QR, SVD and least squares; Krylov eigenvalue solvers; Gaussian and adaptive quadrature; Algebraic multigrid / AMG; QR, SVD and least squares; Krylov eigenvalue solvers; Gaussian and adaptive quadrature. Scope of linked resources: Methods from explicitly bound supplementary examples and, where present, the common execution example. No release for a different problem is borrowed. Linked equations: This execution’s formulation and conditions; This execution’s formulation and conditions; This execution’s formulation and conditions; This execution’s formulation and conditions. Scope of linked resources: A graph based on row-relative off-diagonal strength supplies greedy star aggregates; leftover nodes attach to adjacent aggregates. Smooth tentative T via P=(I−ωD⁻¹A)T with ω=4/(3ρ̄), where ρ̄ bounds the absolute row sums of D⁻¹A. Coarse operators are PᵀAP. V-cycles use two pre/post Jacobi sweeps and a terminal dense direct solve. This is a small adopted SA variant, not every construction or convergence theorem in the original paper. Linked references: Householder QR and one-sided Jacobi SVD: orthogonality, rank and least squares — references and comparison conditions; Lanczos and Arnoldi: convergence of Ritz values and eigenpair residuals — references and comparison conditions; Gauss–Legendre and adaptive quadrature: exactness, error estimates and budgets — references and comparison conditions; Matrix-based AMG: distinguish residual and solution error — references and checks; Poisson / manufactured sine; 2D Poisson sine manufactured solution: shared SEM/P1 FEM reference; Householder QR and one-sided Jacobi SVD: orthogonality, rank and least squares — references and checks; Lanczos and Arnoldi: convergence of Ritz values and eigenpair residuals — references and checks; Gauss–Legendre and adaptive quadrature: exactness, error estimates and budgets — references and checks. Scope of linked resources: Check independent NumPy/SciPy references, reconstruction, orthogonality, singular values, rank and least-squares residuals. This is linear-algebra validation rather than a PDE reference-solution card. A separate release varies conditioning, right-hand-side perturbations and numerical-rank thresholds while separating residual from coefficient forward error. Distinguish LAPACK from high-precision references built from actual binary input; no general QR/SVD or arbitrary ill-conditioned-matrix guarantee is implied. Linked code: Householder QR and one-sided Jacobi SVD: orthogonality, rank and least squares; QR/SVD: prescribed spectra, perturbation gain and numerical rank; Lanczos and Arnoldi: convergence of Ritz values and eigenpair residuals; Krylov eigenvalues: cluster subspaces and nonnormal sensitivity; Gauss–Legendre and adaptive quadrature: exactness, error estimates and budgets; Quadrature: narrow peaks, cancellation, endpoints and estimator blind spots; Matrix-based AMG: distinguish residual and solution error. Scope of linked resources: Original Householder QR and one-sided Jacobi SVD for real tall matrices are checked on ordinary, 10⁶-column-scaled and rank-deficient inputs, against separate LAPACK singular values and minimum-norm least-squares solutions. Linked figures: Householder QR and one-sided Jacobi SVD: orthogonality, rank and least squares; Lanczos and Arnoldi: convergence of Ritz values and eigenpair residuals; Gauss–Legendre and adaptive quadrature: exactness, error estimates and budgets; Matrix-based AMG: distinguish residual and solution error; Householder QR and one-sided Jacobi SVD: orthogonality, rank and least squares; Lanczos and Arnoldi: convergence of Ritz values and eigenpair residuals; Gauss–Legendre and adaptive quadrature: exactness, error estimates and budgets. Scope of linked resources: Representative test-problem figure; the problem page records conditions and provenance.",
   "developed_by": [
     "Hiroshi Koyama (NaN metadata)"
   ],
@@ -772,6 +788,12 @@
         "access_level": "Open"
       }
     },
+    "citation": {
+      "scope": "Metadata entry; underlying sources retain their own authorship and citations.",
+      "title": "AMG, factorizations, eigenvalues and quadrature",
+      "url": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#nma-chapter-validation-foundations"
+    },
+    "coverage": "Resource metadata for chapter validation-foundations. Original Japanese/English records and scientific evidence scope are retained.",
     "discoverability": {
       "authors": [
         {
@@ -834,12 +856,13 @@
         "updated_date": "2026-12-21"
       },
       "dataset_description": {
-        "dataset_summary": "Metadata record for chapter validation-foundations. Original scientific scope and rights are retained.",
+        "dataset_summary": "NaN metadata entry for the chapter \"AMG, factorizations, eigenvalues and quadrature\". Linked methods: QR, SVD and least squares; Krylov eigenvalue solvers; Gaussian and adaptive quadrature; Algebraic multigrid / AMG; QR, SVD and least squares; Krylov eigenvalue solvers; Gaussian and adaptive quadrature. Scope of linked resources: Methods from explicitly bound supplementary examples and, where present, the common execution example. No release for a different problem is borrowed. Linked equations: This execution’s formulation and conditions; This execution’s formulation and conditions; This execution’s formulation and conditions; This execution’s formulation and conditions. Scope of linked resources: A graph based on row-relative off-diagonal strength supplies greedy star aggregates; leftover nodes attach to adjacent aggregates. Smooth tentative T via P=(I−ωD⁻¹A)T with ω=4/(3ρ̄), where ρ̄ bounds the absolute row sums of D⁻¹A. Coarse operators are PᵀAP. V-cycles use two pre/post Jacobi sweeps and a terminal dense direct solve. This is a small adopted SA variant, not every construction or convergence theorem in the original paper. Linked references: Householder QR and one-sided Jacobi SVD: orthogonality, rank and least squares — references and comparison conditions; Lanczos and Arnoldi: convergence of Ritz values and eigenpair residuals — references and comparison conditions; Gauss–Legendre and adaptive quadrature: exactness, error estimates and budgets — references and comparison conditions; Matrix-based AMG: distinguish residual and solution error — references and checks; Poisson / manufactured sine; 2D Poisson sine manufactured solution: shared SEM/P1 FEM reference; Householder QR and one-sided Jacobi SVD: orthogonality, rank and least squares — references and checks; Lanczos and Arnoldi: convergence of Ritz values and eigenpair residuals — references and checks; Gauss–Legendre and adaptive quadrature: exactness, error estimates and budgets — references and checks. Scope of linked resources: Check independent NumPy/SciPy references, reconstruction, orthogonality, singular values, rank and least-squares residuals. This is linear-algebra validation rather than a PDE reference-solution card. A separate release varies conditioning, right-hand-side perturbations and numerical-rank thresholds while separating residual from coefficient forward error. Distinguish LAPACK from high-precision references built from actual binary input; no general QR/SVD or arbitrary ill-conditioned-matrix guarantee is implied. Linked code: Householder QR and one-sided Jacobi SVD: orthogonality, rank and least squares; QR/SVD: prescribed spectra, perturbation gain and numerical rank; Lanczos and Arnoldi: convergence of Ritz values and eigenpair residuals; Krylov eigenvalues: cluster subspaces and nonnormal sensitivity; Gauss–Legendre and adaptive quadrature: exactness, error estimates and budgets; Quadrature: narrow peaks, cancellation, endpoints and estimator blind spots; Matrix-based AMG: distinguish residual and solution error. Scope of linked resources: Original Householder QR and one-sided Jacobi SVD for real tall matrices are checked on ordinary, 10⁶-column-scaled and rank-deficient inputs, against separate LAPACK singular values and minimum-norm least-squares solutions. Linked figures: Householder QR and one-sided Jacobi SVD: orthogonality, rank and least squares; Lanczos and Arnoldi: convergence of Ritz values and eigenpair residuals; Gauss–Legendre and adaptive quadrature: exactness, error estimates and budgets; Matrix-based AMG: distinguish residual and solution error; Householder QR and one-sided Jacobi SVD: orthogonality, rank and least squares; Lanczos and Arnoldi: convergence of Ritz values and eigenpair residuals; Gauss–Legendre and adaptive quadrature: exactness, error estimates and budgets. Scope of linked resources: Representative test-problem figure; the problem page records conditions and provenance.",
         "keywords": [
           "chapter",
           "validation-foundations",
           "AMG・行列分解・固有値・求積",
-          "AMG, factorizations, eigenvalues and quadrature"
+          "AMG, factorizations, eigenvalues and quadrature",
+          "nma-chapter-validation-foundations"
         ]
       },
       "dataset_publisher": {
@@ -869,12 +892,36 @@
         "state": "Published"
       }
     },
+    "encoding": "UTF-8",
+    "formats": [
+      "JSON",
+      "Markdown"
+    ],
+    "product_type": "Data",
+    "schema_fields": [
+      "xCard",
+      "id",
+      "name",
+      "description",
+      "science",
+      "keywords",
+      "developed_by",
+      "persistent_id",
+      "relationships",
+      "io_contract",
+      "extension",
+      "atlas"
+    ],
     "supports_accessibility": "Yes",
     "supports_ai_usability": "No",
     "supports_discoverability": "Yes",
     "supports_governed_use": "No",
     "supports_interoperability": "No",
-    "supports_reusability": "No"
+    "supports_reusability": "No",
+    "use_governance": {
+      "policy_url": "https://hrkoyama.github.io/rights/",
+      "scope": "Consult original per-resource terms before reuse. No blanket permission for AI training or third-party redistribution is inferred."
+    }
   },
   "id": "nma-chapter-validation-foundations",
   "io_contract": {
@@ -895,11 +942,21 @@
     "chapter",
     "validation-foundations",
     "AMG・行列分解・固有値・求積",
-    "AMG, factorizations, eigenvalues and quadrature"
+    "AMG, factorizations, eigenvalues and quadrature",
+    "nma-chapter-validation-foundations"
   ],
   "last_updated": "2026-12-21",
+  "license": {
+    "name": "Per-resource terms; no blanket license asserted",
+    "spdx_id": "NOASSERTION",
+    "url": "https://hrkoyama.github.io/rights/"
+  },
   "name": "AMG, factorizations, eigenvalues and quadrature",
   "persistent_id": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#nma-chapter-validation-foundations",
+  "provider": {
+    "organization": "NaN — Numerical Methods Atlas",
+    "url": "https://hrkoyama.github.io/numerical-methods-atlas/"
+  },
   "relationships": [],
   "science": [
     "applied-mathematics",
@@ -916,7 +973,7 @@
 
 # AMG, factorizations, eigenvalues and quadrature
 
-Metadata record describing an atlas chapter resource. Source-preserving metadata for chapter validation-foundations. See the original record for evidence and limitations.
+NaN metadata entry for the chapter "AMG, factorizations, eigenvalues and quadrature". Linked methods: QR, SVD and least squares; Krylov eigenvalue solvers; Gaussian and adaptive quadrature; Algebraic multigrid / AMG; QR, SVD and least squares; Krylov eigenvalue solvers; Gaussian and adaptive quadrature. Scope of linked resources: Methods from explicitly bound supplementary examples and, where present, the common execution example. No release for a different problem is borrowed. Linked equations: This execution’s formulation and conditions; This execution’s formulation and conditions; This execution’s formulation and conditions; This execution’s formulation and conditions. Scope of linked resources: A graph based on row-relative off-diagonal strength supplies greedy star aggregates; leftover nodes attach to adjacent aggregates. Smooth tentative T via P=(I−ωD⁻¹A)T with ω=4/(3ρ̄), where ρ̄ bounds the absolute row sums of D⁻¹A. Coarse operators are PᵀAP. V-cycles use two pre/post Jacobi sweeps and a terminal dense direct solve. This is a small adopted SA variant, not every construction or convergence theorem in the original paper. Linked references: Householder QR and one-sided Jacobi SVD: orthogonality, rank and least squares — references and comparison conditions; Lanczos and Arnoldi: convergence of Ritz values and eigenpair residuals — references and comparison conditions; Gauss–Legendre and adaptive quadrature: exactness, error estimates and budgets — references and comparison conditions; Matrix-based AMG: distinguish residual and solution error — references and checks; Poisson / manufactured sine; 2D Poisson sine manufactured solution: shared SEM/P1 FEM reference; Householder QR and one-sided Jacobi SVD: orthogonality, rank and least squares — references and checks; Lanczos and Arnoldi: convergence of Ritz values and eigenpair residuals — references and checks; Gauss–Legendre and adaptive quadrature: exactness, error estimates and budgets — references and checks. Scope of linked resources: Check independent NumPy/SciPy references, reconstruction, orthogonality, singular values, rank and least-squares residuals. This is linear-algebra validation rather than a PDE reference-solution card. A separate release varies conditioning, right-hand-side perturbations and numerical-rank thresholds while separating residual from coefficient forward error. Distinguish LAPACK from high-precision references built from actual binary input; no general QR/SVD or arbitrary ill-conditioned-matrix guarantee is implied. Linked code: Householder QR and one-sided Jacobi SVD: orthogonality, rank and least squares; QR/SVD: prescribed spectra, perturbation gain and numerical rank; Lanczos and Arnoldi: convergence of Ritz values and eigenpair residuals; Krylov eigenvalues: cluster subspaces and nonnormal sensitivity; Gauss–Legendre and adaptive quadrature: exactness, error estimates and budgets; Quadrature: narrow peaks, cancellation, endpoints and estimator blind spots; Matrix-based AMG: distinguish residual and solution error. Scope of linked resources: Original Householder QR and one-sided Jacobi SVD for real tall matrices are checked on ordinary, 10⁶-column-scaled and rank-deficient inputs, against separate LAPACK singular values and minimum-norm least-squares solutions. Linked figures: Householder QR and one-sided Jacobi SVD: orthogonality, rank and least squares; Lanczos and Arnoldi: convergence of Ritz values and eigenpair residuals; Gauss–Legendre and adaptive quadrature: exactness, error estimates and budgets; Matrix-based AMG: distinguish residual and solution error; Householder QR and one-sided Jacobi SVD: orthogonality, rank and least squares; Lanczos and Arnoldi: convergence of Ritz values and eigenpair residuals; Gauss–Legendre and adaptive quadrature: exactness, error estimates and budgets. Scope of linked resources: Representative test-problem figure; the problem page records conditions and provenance.
 
 ## Identity and scope
 

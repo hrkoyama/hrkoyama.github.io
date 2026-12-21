@@ -2,8 +2,16 @@
 {
   "atlas": {
     "description": {
-      "en": "Source-preserving metadata for reference-solution hydrogenic-coulomb-reference. See the original record for evidence and limitations."
+      "en": "NaN metadata entry for the reference solution \"Hydrogenic atoms: analytic references and grid refinement\". Nonrelativistic infinite-mass point nucleus, Z=1,2. Reduced radial orbitals use second-order central differences on a uniform mesh. Registration linking existing fixed inputs, analytic references, figures and verification records; no new scientific run. Finite-grid and finite-domain errors remain distinct from exact continuous solutions. Model identifier: stationary-schrodinger. Reference formula: E_n=-Z^2/(2n^2) hartree; normalized hydrogenic radial functions on r>=0. Published parameters: {\"charges\": [1, 2], \"domain_radii\": [4, 8, 16, 32], \"domain_step\": 0.01, \"r_max\": 60, \"states\": [[1, 0], [2, 0], [2, 1], [3, 2]], \"steps\": [0.04, 0.02, 0.01]}."
     },
+    "discovery_description_sources": [
+      "/atlas/name",
+      "/atlas/records/0/assumptions",
+      "/atlas/records/0/reference_scope",
+      "/atlas/records/0/model",
+      "/atlas/records/0/formula",
+      "/atlas/records/0/parameters"
+    ],
     "legacy_id": "hydrogenic-coulomb-reference",
     "metadata_author_scope": "Authors/contact describe the atlas metadata, not authorship of third-party publications or software.",
     "missing_metadata": [
@@ -18,6 +26,9 @@
     "name": {
       "en": "Hydrogenic atoms: analytic references and grid refinement",
       "ja": "水素型原子：解析解と格子収束"
+    },
+    "original_metadata_description": {
+      "en": "Source-preserving metadata for reference-solution hydrogenic-coulomb-reference. See the original record for evidence and limitations."
     },
     "records": [
       {
@@ -302,7 +313,7 @@
     },
     "verification_scope": "Metadata conversion only. Saved results are inherited evidence; no new scientific execution or full-text review."
   },
-  "description": "Metadata record describing an atlas reference-solution resource. Source-preserving metadata for reference-solution hydrogenic-coulomb-reference. See the original record for evidence and limitations.",
+  "description": "NaN metadata entry for the reference solution \"Hydrogenic atoms: analytic references and grid refinement\". Nonrelativistic infinite-mass point nucleus, Z=1,2. Reduced radial orbitals use second-order central differences on a uniform mesh. Registration linking existing fixed inputs, analytic references, figures and verification records; no new scientific run. Finite-grid and finite-domain errors remain distinct from exact continuous solutions. Model identifier: stationary-schrodinger. Reference formula: E_n=-Z^2/(2n^2) hartree; normalized hydrogenic radial functions on r>=0. Published parameters: {\"charges\": [1, 2], \"domain_radii\": [4, 8, 16, 32], \"domain_step\": 0.01, \"r_max\": 60, \"states\": [[1, 0], [2, 0], [2, 1], [3, 2]], \"steps\": [0.04, 0.02, 0.01]}.",
   "developed_by": [
     "Hiroshi Koyama (NaN metadata)"
   ],
@@ -315,6 +326,12 @@
         "access_level": "Open"
       }
     },
+    "citation": {
+      "scope": "Metadata entry; underlying sources retain their own authorship and citations.",
+      "title": "Hydrogenic atoms: analytic references and grid refinement",
+      "url": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#nma-reference-solution-hydrogenic-coulomb-reference"
+    },
+    "coverage": "Resource metadata for reference-solution hydrogenic-coulomb-reference. Original Japanese/English records and scientific evidence scope are retained.",
     "discoverability": {
       "authors": [
         {
@@ -377,12 +394,13 @@
         "updated_date": "2026-12-21"
       },
       "dataset_description": {
-        "dataset_summary": "Metadata record for reference-solution hydrogenic-coulomb-reference. Original scientific scope and rights are retained.",
+        "dataset_summary": "NaN metadata entry for the reference solution \"Hydrogenic atoms: analytic references and grid refinement\". Nonrelativistic infinite-mass point nucleus, Z=1,2. Reduced radial orbitals use second-order central differences on a uniform mesh. Registration linking existing fixed inputs, analytic references, figures and verification records; no new scientific run. Finite-grid and finite-domain errors remain distinct from exact continuous solutions. Model identifier: stationary-schrodinger. Reference formula: E_n=-Z^2/(2n^2) hartree; normalized hydrogenic radial functions on r>=0. Published parameters: {\"charges\": [1, 2], \"domain_radii\": [4, 8, 16, 32], \"domain_step\": 0.01, \"r_max\": 60, \"states\": [[1, 0], [2, 0], [2, 1], [3, 2]], \"steps\": [0.04, 0.02, 0.01]}.",
         "keywords": [
           "reference-solution",
           "hydrogenic-coulomb-reference",
           "水素型原子：解析解と格子収束",
-          "Hydrogenic atoms: analytic references and grid refinement"
+          "Hydrogenic atoms: analytic references and grid refinement",
+          "nma-reference-solution-hydrogenic-coulomb-reference"
         ]
       },
       "dataset_publisher": {
@@ -412,12 +430,36 @@
         "state": "Published"
       }
     },
+    "encoding": "UTF-8",
+    "formats": [
+      "JSON",
+      "Markdown"
+    ],
+    "product_type": "Data",
+    "schema_fields": [
+      "xCard",
+      "id",
+      "name",
+      "description",
+      "science",
+      "keywords",
+      "developed_by",
+      "persistent_id",
+      "relationships",
+      "io_contract",
+      "extension",
+      "atlas"
+    ],
     "supports_accessibility": "Yes",
     "supports_ai_usability": "No",
     "supports_discoverability": "Yes",
     "supports_governed_use": "No",
     "supports_interoperability": "No",
-    "supports_reusability": "No"
+    "supports_reusability": "No",
+    "use_governance": {
+      "policy_url": "https://hrkoyama.github.io/rights/",
+      "scope": "Consult original per-resource terms before reuse. No blanket permission for AI training or third-party redistribution is inferred."
+    }
   },
   "id": "nma-reference-solution-hydrogenic-coulomb-reference",
   "io_contract": {
@@ -438,11 +480,21 @@
     "reference-solution",
     "hydrogenic-coulomb-reference",
     "水素型原子：解析解と格子収束",
-    "Hydrogenic atoms: analytic references and grid refinement"
+    "Hydrogenic atoms: analytic references and grid refinement",
+    "nma-reference-solution-hydrogenic-coulomb-reference"
   ],
   "last_updated": "2026-12-21",
+  "license": {
+    "name": "Per-resource terms; no blanket license asserted",
+    "spdx_id": "NOASSERTION",
+    "url": "https://hrkoyama.github.io/rights/"
+  },
   "name": "Hydrogenic atoms: analytic references and grid refinement",
   "persistent_id": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#nma-reference-solution-hydrogenic-coulomb-reference",
+  "provider": {
+    "organization": "NaN — Numerical Methods Atlas",
+    "url": "https://hrkoyama.github.io/numerical-methods-atlas/"
+  },
   "relationships": [],
   "science": [
     "applied-mathematics",
@@ -459,7 +511,7 @@
 
 # Hydrogenic atoms: analytic references and grid refinement
 
-Metadata record describing an atlas reference-solution resource. Source-preserving metadata for reference-solution hydrogenic-coulomb-reference. See the original record for evidence and limitations.
+NaN metadata entry for the reference solution "Hydrogenic atoms: analytic references and grid refinement". Nonrelativistic infinite-mass point nucleus, Z=1,2. Reduced radial orbitals use second-order central differences on a uniform mesh. Registration linking existing fixed inputs, analytic references, figures and verification records; no new scientific run. Finite-grid and finite-domain errors remain distinct from exact continuous solutions. Model identifier: stationary-schrodinger. Reference formula: E_n=-Z^2/(2n^2) hartree; normalized hydrogenic radial functions on r>=0. Published parameters: {"charges": [1, 2], "domain_radii": [4, 8, 16, 32], "domain_step": 0.01, "r_max": 60, "states": [[1, 0], [2, 0], [2, 1], [3, 2]], "steps": [0.04, 0.02, 0.01]}.
 
 ## Identity and scope
 

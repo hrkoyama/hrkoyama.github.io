@@ -2,8 +2,17 @@
 {
   "atlas": {
     "description": {
-      "en": "Source-preserving metadata for reference-solution bratu-fold-sensitivity. See the original record for evidence and limitations."
+      "en": "NaN metadata entry for the reference solution \"Discrete Bratu shooting, tangent and adjoint references near a fold\". One-dimensional Dirichlet Bratu with 31/63 interior nodes. Fixed gaps .1/.01/.001 below the discrete-fold anchor use lower-branch states. Each lambda string is converted once to binary64 and that exact value is passed to the high-precision reference. The primary reference is independent high-precision discrete shooting/fold evaluation with zero-start Thomas Newton. The continuum cosh family is a separate shape/discretization diagnostic, not the exact discrete fold or state. Same-fixed-state residual identities are separate from state error and include the cross term for an approximate adjoint. Error/conditioning plot axes are not a two-dimensional physical domain. The displayed finite-reference identity retains both direct-reference residuals and does not assume the banded solves are exact. Reference type: numerical-reference. Model identifier: bratu. Reference formula: F_h=A_hu-\\lambda e^u=0,\\quad J_hs=e^u,\\quad J_h^\\top p=h u,\\quad g=0.05\\lambda+p^Te^u;\\quad q^T(s_D-\\widehat s)=p_D^T(r_s-r_D)+r_{pD}^T(s_D-\\widehat s),\\quad b=e^u,\\ q=hu,\\ r_s=b-J_h\\widehat s,\\ r_D=b-J_hs_D,\\ r_{pD}=q-J_h^Tp_D. Published parameters: {\"branch\": \"lower\", \"case_id\": \"bratu-fold-sensitivity\", \"gaps_below_discrete_fold\": [0.1, 0.01, 0.001], \"inputs_sha256\": \"d50b4ccd1559cae3830dd6496bfe5fade4f3587b5c5782bcc0003615c35045f7\", \"interior_nodes\": [31, 63], \"public_inputs\": {\"edition\": \"2026-11-24\", \"json_pointer\": \"/cases/bratu-fold-sensitivity\", \"member\": \"inputs.json\", \"registry_group\": \"adjoint\", \"sha256\": \"d50b4ccd1559cae3830dd6496bfe5fade4f3587b5c5782bcc0003615c35045f7\", \"url\": \"https://hrkoyama.github.io/code/validated-examples/2026-11-24/adjoint/inputs.json\"}}."
     },
+    "discovery_description_sources": [
+      "/atlas/name",
+      "/atlas/records/0/assumptions",
+      "/atlas/records/0/reference_scope",
+      "/atlas/records/0/kind",
+      "/atlas/records/0/model",
+      "/atlas/records/0/formula",
+      "/atlas/records/0/parameters"
+    ],
     "legacy_id": "bratu-fold-sensitivity",
     "metadata_author_scope": "Authors/contact describe the atlas metadata, not authorship of third-party publications or software.",
     "missing_metadata": [
@@ -18,6 +27,9 @@
     "name": {
       "en": "Discrete Bratu shooting, tangent and adjoint references near a fold",
       "ja": "離散fold近傍のBratu shooting・接線・随伴参照"
+    },
+    "original_metadata_description": {
+      "en": "Source-preserving metadata for reference-solution bratu-fold-sensitivity. See the original record for evidence and limitations."
     },
     "records": [
       {
@@ -201,7 +213,7 @@
     },
     "verification_scope": "Metadata conversion only. Saved results are inherited evidence; no new scientific execution or full-text review."
   },
-  "description": "Metadata record describing an atlas reference-solution resource. Source-preserving metadata for reference-solution bratu-fold-sensitivity. See the original record for evidence and limitations.",
+  "description": "NaN metadata entry for the reference solution \"Discrete Bratu shooting, tangent and adjoint references near a fold\". One-dimensional Dirichlet Bratu with 31/63 interior nodes. Fixed gaps .1/.01/.001 below the discrete-fold anchor use lower-branch states. Each lambda string is converted once to binary64 and that exact value is passed to the high-precision reference. The primary reference is independent high-precision discrete shooting/fold evaluation with zero-start Thomas Newton. The continuum cosh family is a separate shape/discretization diagnostic, not the exact discrete fold or state. Same-fixed-state residual identities are separate from state error and include the cross term for an approximate adjoint. Error/conditioning plot axes are not a two-dimensional physical domain. The displayed finite-reference identity retains both direct-reference residuals and does not assume the banded solves are exact. Reference type: numerical-reference. Model identifier: bratu. Reference formula: F_h=A_hu-\\lambda e^u=0,\\quad J_hs=e^u,\\quad J_h^\\top p=h u,\\quad g=0.05\\lambda+p^Te^u;\\quad q^T(s_D-\\widehat s)=p_D^T(r_s-r_D)+r_{pD}^T(s_D-\\widehat s),\\quad b=e^u,\\ q=hu,\\ r_s=b-J_h\\widehat s,\\ r_D=b-J_hs_D,\\ r_{pD}=q-J_h^Tp_D. Published parameters: {\"branch\": \"lower\", \"case_id\": \"bratu-fold-sensitivity\", \"gaps_below_discrete_fold\": [0.1, 0.01, 0.001], \"inputs_sha256\": \"d50b4ccd1559cae3830dd6496bfe5fade4f3587b5c5782bcc0003615c35045f7\", \"interior_nodes\": [31, 63], \"public_inputs\": {\"edition\": \"2026-11-24\", \"json_pointer\": \"/cases/bratu-fold-sensitivity\", \"member\": \"inputs.json\", \"registry_group\": \"adjoint\", \"sha256\": \"d50b4ccd1559cae3830dd6496bfe5fade4f3587b5c5782bcc0003615c35045f7\", \"url\": \"https://hrkoyama.github.io/code/validated-examples/2026-11-24/adjoint/inputs.json\"}}.",
   "developed_by": [
     "Hiroshi Koyama (NaN metadata)"
   ],
@@ -214,6 +226,12 @@
         "access_level": "Open"
       }
     },
+    "citation": {
+      "scope": "Metadata entry; underlying sources retain their own authorship and citations.",
+      "title": "Discrete Bratu shooting, tangent and adjoint references near a fold",
+      "url": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#nma-reference-solution-bratu-fold-sensitivity"
+    },
+    "coverage": "Resource metadata for reference-solution bratu-fold-sensitivity. Original Japanese/English records and scientific evidence scope are retained.",
     "discoverability": {
       "authors": [
         {
@@ -276,12 +294,13 @@
         "updated_date": "2026-12-21"
       },
       "dataset_description": {
-        "dataset_summary": "Metadata record for reference-solution bratu-fold-sensitivity. Original scientific scope and rights are retained.",
+        "dataset_summary": "NaN metadata entry for the reference solution \"Discrete Bratu shooting, tangent and adjoint references near a fold\". One-dimensional Dirichlet Bratu with 31/63 interior nodes. Fixed gaps .1/.01/.001 below the discrete-fold anchor use lower-branch states. Each lambda string is converted once to binary64 and that exact value is passed to the high-precision reference. The primary reference is independent high-precision discrete shooting/fold evaluation with zero-start Thomas Newton. The continuum cosh family is a separate shape/discretization diagnostic, not the exact discrete fold or state. Same-fixed-state residual identities are separate from state error and include the cross term for an approximate adjoint. Error/conditioning plot axes are not a two-dimensional physical domain. The displayed finite-reference identity retains both direct-reference residuals and does not assume the banded solves are exact. Reference type: numerical-reference. Model identifier: bratu. Reference formula: F_h=A_hu-\\lambda e^u=0,\\quad J_hs=e^u,\\quad J_h^\\top p=h u,\\quad g=0.05\\lambda+p^Te^u;\\quad q^T(s_D-\\widehat s)=p_D^T(r_s-r_D)+r_{pD}^T(s_D-\\widehat s),\\quad b=e^u,\\ q=hu,\\ r_s=b-J_h\\widehat s,\\ r_D=b-J_hs_D,\\ r_{pD}=q-J_h^Tp_D. Published parameters: {\"branch\": \"lower\", \"case_id\": \"bratu-fold-sensitivity\", \"gaps_below_discrete_fold\": [0.1, 0.01, 0.001], \"inputs_sha256\": \"d50b4ccd1559cae3830dd6496bfe5fade4f3587b5c5782bcc0003615c35045f7\", \"interior_nodes\": [31, 63], \"public_inputs\": {\"edition\": \"2026-11-24\", \"json_pointer\": \"/cases/bratu-fold-sensitivity\", \"member\": \"inputs.json\", \"registry_group\": \"adjoint\", \"sha256\": \"d50b4ccd1559cae3830dd6496bfe5fade4f3587b5c5782bcc0003615c35045f7\", \"url\": \"https://hrkoyama.github.io/code/validated-examples/2026-11-24/adjoint/inputs.json\"}}.",
         "keywords": [
           "reference-solution",
           "bratu-fold-sensitivity",
           "離散fold近傍のBratu shooting・接線・随伴参照",
-          "Discrete Bratu shooting, tangent and adjoint references near a fold"
+          "Discrete Bratu shooting, tangent and adjoint references near a fold",
+          "nma-reference-solution-bratu-fold-sensitivity"
         ]
       },
       "dataset_publisher": {
@@ -311,12 +330,36 @@
         "state": "Published"
       }
     },
+    "encoding": "UTF-8",
+    "formats": [
+      "JSON",
+      "Markdown"
+    ],
+    "product_type": "Data",
+    "schema_fields": [
+      "xCard",
+      "id",
+      "name",
+      "description",
+      "science",
+      "keywords",
+      "developed_by",
+      "persistent_id",
+      "relationships",
+      "io_contract",
+      "extension",
+      "atlas"
+    ],
     "supports_accessibility": "Yes",
     "supports_ai_usability": "No",
     "supports_discoverability": "Yes",
     "supports_governed_use": "No",
     "supports_interoperability": "No",
-    "supports_reusability": "No"
+    "supports_reusability": "No",
+    "use_governance": {
+      "policy_url": "https://hrkoyama.github.io/rights/",
+      "scope": "Consult original per-resource terms before reuse. No blanket permission for AI training or third-party redistribution is inferred."
+    }
   },
   "id": "nma-reference-solution-bratu-fold-sensitivity",
   "io_contract": {
@@ -337,11 +380,21 @@
     "reference-solution",
     "bratu-fold-sensitivity",
     "離散fold近傍のBratu shooting・接線・随伴参照",
-    "Discrete Bratu shooting, tangent and adjoint references near a fold"
+    "Discrete Bratu shooting, tangent and adjoint references near a fold",
+    "nma-reference-solution-bratu-fold-sensitivity"
   ],
   "last_updated": "2026-12-21",
+  "license": {
+    "name": "Per-resource terms; no blanket license asserted",
+    "spdx_id": "NOASSERTION",
+    "url": "https://hrkoyama.github.io/rights/"
+  },
   "name": "Discrete Bratu shooting, tangent and adjoint references near a fold",
   "persistent_id": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#nma-reference-solution-bratu-fold-sensitivity",
+  "provider": {
+    "organization": "NaN — Numerical Methods Atlas",
+    "url": "https://hrkoyama.github.io/numerical-methods-atlas/"
+  },
   "relationships": [],
   "science": [
     "applied-mathematics",
@@ -358,7 +411,7 @@
 
 # Discrete Bratu shooting, tangent and adjoint references near a fold
 
-Metadata record describing an atlas reference-solution resource. Source-preserving metadata for reference-solution bratu-fold-sensitivity. See the original record for evidence and limitations.
+NaN metadata entry for the reference solution "Discrete Bratu shooting, tangent and adjoint references near a fold". One-dimensional Dirichlet Bratu with 31/63 interior nodes. Fixed gaps .1/.01/.001 below the discrete-fold anchor use lower-branch states. Each lambda string is converted once to binary64 and that exact value is passed to the high-precision reference. The primary reference is independent high-precision discrete shooting/fold evaluation with zero-start Thomas Newton. The continuum cosh family is a separate shape/discretization diagnostic, not the exact discrete fold or state. Same-fixed-state residual identities are separate from state error and include the cross term for an approximate adjoint. Error/conditioning plot axes are not a two-dimensional physical domain. The displayed finite-reference identity retains both direct-reference residuals and does not assume the banded solves are exact. Reference type: numerical-reference. Model identifier: bratu. Reference formula: F_h=A_hu-\lambda e^u=0,\quad J_hs=e^u,\quad J_h^\top p=h u,\quad g=0.05\lambda+p^Te^u;\quad q^T(s_D-\widehat s)=p_D^T(r_s-r_D)+r_{pD}^T(s_D-\widehat s),\quad b=e^u,\ q=hu,\ r_s=b-J_h\widehat s,\ r_D=b-J_hs_D,\ r_{pD}=q-J_h^Tp_D. Published parameters: {"branch": "lower", "case_id": "bratu-fold-sensitivity", "gaps_below_discrete_fold": [0.1, 0.01, 0.001], "inputs_sha256": "d50b4ccd1559cae3830dd6496bfe5fade4f3587b5c5782bcc0003615c35045f7", "interior_nodes": [31, 63], "public_inputs": {"edition": "2026-11-24", "json_pointer": "/cases/bratu-fold-sensitivity", "member": "inputs.json", "registry_group": "adjoint", "sha256": "d50b4ccd1559cae3830dd6496bfe5fade4f3587b5c5782bcc0003615c35045f7", "url": "https://hrkoyama.github.io/code/validated-examples/2026-11-24/adjoint/inputs.json"}}.
 
 ## Identity and scope
 

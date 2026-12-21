@@ -2,8 +2,21 @@
 {
   "atlas": {
     "description": {
-      "en": "Source-preserving metadata for chapter benchmarks. See the original record for evidence and limitations."
+      "en": "NaN metadata entry for the chapter \"Benchmark library\". Linked methods: Godunov-type finite volumes; HLLC; Godunov SPH / GSPH; SPH kernel reconstruction; MUSCL reconstruction; HLLC; Godunov-type finite volumes; HLLE / Einfeldt wave speeds; MUSCL reconstruction; Lax–Friedrichs; Mean-preserving positive-state scaling; SSPRK(3,3); MUSCL reconstruction; Minmod; SSPRK(3,3); HLL; MUSCL reconstruction; Minmod; SSPRK(3,3); HLL; Godunov-type finite volumes; HLLC. Scope of linked resources: Methods explicitly bound to this problem by the common fixed-input execution example. Inspect its input for differences from the figure’s conditions. Linked equations: Compressible Euler equations; Compressible Euler equations; Compressible Euler equations; Shallow-water equations; Isothermal flow equations; Compressible Euler equations; Isothermal flow equations; This execution’s formulation and conditions. Scope of linked resources: The one-dimensional conservative form. Consult each test for its equation of state, initial data and boundaries. Representative equations related to this problem. See the image/problem conditions and each execution example for initial conditions, boundary conditions and parameters. Linked references: Sod shock tube — references and comparison conditions; Euler / Sod; Sod-type particle shock tube with Gaussian-convolution GSPH; Lax shock tube — references and comparison conditions; Euler / Lax; Euler double rarefaction — references and comparison conditions; Euler / double rarefaction; Wet-bed dam break — references and comparison conditions; Shallow water / wet dam break; Isothermal density jump — references and comparison conditions; Isothermal / density jump; Sod shock tube: Godunov-type update and self-similar reference — references and checks; Euler / Sod; Sod-type particle shock tube with Gaussian-convolution GSPH. Scope of linked resources: Use the semi-analytic Riemann solution for standard Sod data with γ=1.4. A matching problem does not imply identical point/cell-average sampling, grid or error norm. Linked code: Sod shock tube: Godunov-type update and self-similar reference; Sod-type particle shock tube with Gaussian-convolution GSPH; Lax shock tube — code and validation status; Euler double rarefaction: positivity at every stage; Euler double rarefaction — code and validation status; Wet-bed dam break — code and validation status; Isothermal density jump — code and validation status. Scope of linked resources: Standard γ=1.4 Sod tube with left/right (ρ,u,p)=(1,0,1)/(0.125,0,0.1), initial jump x=0.5 and t=0.2. Compare 80/160-cell piecewise-constant Godunov-type/HLLC/SSPRK3 updates with a self-similar Euler solution. Linked figures: Sod shock tube; Lax shock tube; Euler double rarefaction; Wet-bed dam break; Isothermal density jump. Scope of linked resources: Representative test-problem figure; the problem page records conditions and provenance."
     },
+    "discovery_description_sources": [
+      "/atlas/name",
+      "/atlas/records/0/resource_navigation/groups/methods",
+      "/atlas/records/0/resource_navigation/groups/methods",
+      "/atlas/records/0/resource_navigation/groups/equations",
+      "/atlas/records/0/resource_navigation/groups/equations",
+      "/atlas/records/0/resource_navigation/groups/references",
+      "/atlas/records/0/resource_navigation/groups/references",
+      "/atlas/records/0/resource_navigation/groups/code",
+      "/atlas/records/0/resource_navigation/groups/code",
+      "/atlas/records/0/resource_navigation/groups/figures",
+      "/atlas/records/0/resource_navigation/groups/figures"
+    ],
     "legacy_id": "benchmarks",
     "metadata_author_scope": "Authors/contact describe the atlas metadata, not authorship of third-party publications or software.",
     "missing_metadata": [
@@ -18,6 +31,9 @@
     "name": {
       "en": "Benchmark library",
       "ja": "テスト計算ライブラリ"
+    },
+    "original_metadata_description": {
+      "en": "Source-preserving metadata for chapter benchmarks. See the original record for evidence and limitations."
     },
     "records": [
       {
@@ -1128,7 +1144,7 @@
     },
     "verification_scope": "Metadata conversion only. Saved results are inherited evidence; no new scientific execution or full-text review."
   },
-  "description": "Metadata record describing an atlas chapter resource. Source-preserving metadata for chapter benchmarks. See the original record for evidence and limitations.",
+  "description": "NaN metadata entry for the chapter \"Benchmark library\". Linked methods: Godunov-type finite volumes; HLLC; Godunov SPH / GSPH; SPH kernel reconstruction; MUSCL reconstruction; HLLC; Godunov-type finite volumes; HLLE / Einfeldt wave speeds; MUSCL reconstruction; Lax–Friedrichs; Mean-preserving positive-state scaling; SSPRK(3,3); MUSCL reconstruction; Minmod; SSPRK(3,3); HLL; MUSCL reconstruction; Minmod; SSPRK(3,3); HLL; Godunov-type finite volumes; HLLC. Scope of linked resources: Methods explicitly bound to this problem by the common fixed-input execution example. Inspect its input for differences from the figure’s conditions. Linked equations: Compressible Euler equations; Compressible Euler equations; Compressible Euler equations; Shallow-water equations; Isothermal flow equations; Compressible Euler equations; Isothermal flow equations; This execution’s formulation and conditions. Scope of linked resources: The one-dimensional conservative form. Consult each test for its equation of state, initial data and boundaries. Representative equations related to this problem. See the image/problem conditions and each execution example for initial conditions, boundary conditions and parameters. Linked references: Sod shock tube — references and comparison conditions; Euler / Sod; Sod-type particle shock tube with Gaussian-convolution GSPH; Lax shock tube — references and comparison conditions; Euler / Lax; Euler double rarefaction — references and comparison conditions; Euler / double rarefaction; Wet-bed dam break — references and comparison conditions; Shallow water / wet dam break; Isothermal density jump — references and comparison conditions; Isothermal / density jump; Sod shock tube: Godunov-type update and self-similar reference — references and checks; Euler / Sod; Sod-type particle shock tube with Gaussian-convolution GSPH. Scope of linked resources: Use the semi-analytic Riemann solution for standard Sod data with γ=1.4. A matching problem does not imply identical point/cell-average sampling, grid or error norm. Linked code: Sod shock tube: Godunov-type update and self-similar reference; Sod-type particle shock tube with Gaussian-convolution GSPH; Lax shock tube — code and validation status; Euler double rarefaction: positivity at every stage; Euler double rarefaction — code and validation status; Wet-bed dam break — code and validation status; Isothermal density jump — code and validation status. Scope of linked resources: Standard γ=1.4 Sod tube with left/right (ρ,u,p)=(1,0,1)/(0.125,0,0.1), initial jump x=0.5 and t=0.2. Compare 80/160-cell piecewise-constant Godunov-type/HLLC/SSPRK3 updates with a self-similar Euler solution. Linked figures: Sod shock tube; Lax shock tube; Euler double rarefaction; Wet-bed dam break; Isothermal density jump. Scope of linked resources: Representative test-problem figure; the problem page records conditions and provenance.",
   "developed_by": [
     "Hiroshi Koyama (NaN metadata)"
   ],
@@ -1141,6 +1157,12 @@
         "access_level": "Open"
       }
     },
+    "citation": {
+      "scope": "Metadata entry; underlying sources retain their own authorship and citations.",
+      "title": "Benchmark library",
+      "url": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#nma-chapter-benchmarks"
+    },
+    "coverage": "Resource metadata for chapter benchmarks. Original Japanese/English records and scientific evidence scope are retained.",
     "discoverability": {
       "authors": [
         {
@@ -1203,12 +1225,13 @@
         "updated_date": "2026-12-21"
       },
       "dataset_description": {
-        "dataset_summary": "Metadata record for chapter benchmarks. Original scientific scope and rights are retained.",
+        "dataset_summary": "NaN metadata entry for the chapter \"Benchmark library\". Linked methods: Godunov-type finite volumes; HLLC; Godunov SPH / GSPH; SPH kernel reconstruction; MUSCL reconstruction; HLLC; Godunov-type finite volumes; HLLE / Einfeldt wave speeds; MUSCL reconstruction; Lax–Friedrichs; Mean-preserving positive-state scaling; SSPRK(3,3); MUSCL reconstruction; Minmod; SSPRK(3,3); HLL; MUSCL reconstruction; Minmod; SSPRK(3,3); HLL; Godunov-type finite volumes; HLLC. Scope of linked resources: Methods explicitly bound to this problem by the common fixed-input execution example. Inspect its input for differences from the figure’s conditions. Linked equations: Compressible Euler equations; Compressible Euler equations; Compressible Euler equations; Shallow-water equations; Isothermal flow equations; Compressible Euler equations; Isothermal flow equations; This execution’s formulation and conditions. Scope of linked resources: The one-dimensional conservative form. Consult each test for its equation of state, initial data and boundaries. Representative equations related to this problem. See the image/problem conditions and each execution example for initial conditions, boundary conditions and parameters. Linked references: Sod shock tube — references and comparison conditions; Euler / Sod; Sod-type particle shock tube with Gaussian-convolution GSPH; Lax shock tube — references and comparison conditions; Euler / Lax; Euler double rarefaction — references and comparison conditions; Euler / double rarefaction; Wet-bed dam break — references and comparison conditions; Shallow water / wet dam break; Isothermal density jump — references and comparison conditions; Isothermal / density jump; Sod shock tube: Godunov-type update and self-similar reference — references and checks; Euler / Sod; Sod-type particle shock tube with Gaussian-convolution GSPH. Scope of linked resources: Use the semi-analytic Riemann solution for standard Sod data with γ=1.4. A matching problem does not imply identical point/cell-average sampling, grid or error norm. Linked code: Sod shock tube: Godunov-type update and self-similar reference; Sod-type particle shock tube with Gaussian-convolution GSPH; Lax shock tube — code and validation status; Euler double rarefaction: positivity at every stage; Euler double rarefaction — code and validation status; Wet-bed dam break — code and validation status; Isothermal density jump — code and validation status. Scope of linked resources: Standard γ=1.4 Sod tube with left/right (ρ,u,p)=(1,0,1)/(0.125,0,0.1), initial jump x=0.5 and t=0.2. Compare 80/160-cell piecewise-constant Godunov-type/HLLC/SSPRK3 updates with a self-similar Euler solution. Linked figures: Sod shock tube; Lax shock tube; Euler double rarefaction; Wet-bed dam break; Isothermal density jump. Scope of linked resources: Representative test-problem figure; the problem page records conditions and provenance.",
         "keywords": [
           "chapter",
           "benchmarks",
           "テスト計算ライブラリ",
-          "Benchmark library"
+          "Benchmark library",
+          "nma-chapter-benchmarks"
         ]
       },
       "dataset_publisher": {
@@ -1238,12 +1261,36 @@
         "state": "Published"
       }
     },
+    "encoding": "UTF-8",
+    "formats": [
+      "JSON",
+      "Markdown"
+    ],
+    "product_type": "Data",
+    "schema_fields": [
+      "xCard",
+      "id",
+      "name",
+      "description",
+      "science",
+      "keywords",
+      "developed_by",
+      "persistent_id",
+      "relationships",
+      "io_contract",
+      "extension",
+      "atlas"
+    ],
     "supports_accessibility": "Yes",
     "supports_ai_usability": "No",
     "supports_discoverability": "Yes",
     "supports_governed_use": "No",
     "supports_interoperability": "No",
-    "supports_reusability": "No"
+    "supports_reusability": "No",
+    "use_governance": {
+      "policy_url": "https://hrkoyama.github.io/rights/",
+      "scope": "Consult original per-resource terms before reuse. No blanket permission for AI training or third-party redistribution is inferred."
+    }
   },
   "id": "nma-chapter-benchmarks",
   "io_contract": {
@@ -1264,11 +1311,21 @@
     "chapter",
     "benchmarks",
     "テスト計算ライブラリ",
-    "Benchmark library"
+    "Benchmark library",
+    "nma-chapter-benchmarks"
   ],
   "last_updated": "2026-12-21",
+  "license": {
+    "name": "Per-resource terms; no blanket license asserted",
+    "spdx_id": "NOASSERTION",
+    "url": "https://hrkoyama.github.io/rights/"
+  },
   "name": "Benchmark library",
   "persistent_id": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#nma-chapter-benchmarks",
+  "provider": {
+    "organization": "NaN — Numerical Methods Atlas",
+    "url": "https://hrkoyama.github.io/numerical-methods-atlas/"
+  },
   "relationships": [],
   "science": [
     "applied-mathematics",
@@ -1285,7 +1342,7 @@
 
 # Benchmark library
 
-Metadata record describing an atlas chapter resource. Source-preserving metadata for chapter benchmarks. See the original record for evidence and limitations.
+NaN metadata entry for the chapter "Benchmark library". Linked methods: Godunov-type finite volumes; HLLC; Godunov SPH / GSPH; SPH kernel reconstruction; MUSCL reconstruction; HLLC; Godunov-type finite volumes; HLLE / Einfeldt wave speeds; MUSCL reconstruction; Lax–Friedrichs; Mean-preserving positive-state scaling; SSPRK(3,3); MUSCL reconstruction; Minmod; SSPRK(3,3); HLL; MUSCL reconstruction; Minmod; SSPRK(3,3); HLL; Godunov-type finite volumes; HLLC. Scope of linked resources: Methods explicitly bound to this problem by the common fixed-input execution example. Inspect its input for differences from the figure’s conditions. Linked equations: Compressible Euler equations; Compressible Euler equations; Compressible Euler equations; Shallow-water equations; Isothermal flow equations; Compressible Euler equations; Isothermal flow equations; This execution’s formulation and conditions. Scope of linked resources: The one-dimensional conservative form. Consult each test for its equation of state, initial data and boundaries. Representative equations related to this problem. See the image/problem conditions and each execution example for initial conditions, boundary conditions and parameters. Linked references: Sod shock tube — references and comparison conditions; Euler / Sod; Sod-type particle shock tube with Gaussian-convolution GSPH; Lax shock tube — references and comparison conditions; Euler / Lax; Euler double rarefaction — references and comparison conditions; Euler / double rarefaction; Wet-bed dam break — references and comparison conditions; Shallow water / wet dam break; Isothermal density jump — references and comparison conditions; Isothermal / density jump; Sod shock tube: Godunov-type update and self-similar reference — references and checks; Euler / Sod; Sod-type particle shock tube with Gaussian-convolution GSPH. Scope of linked resources: Use the semi-analytic Riemann solution for standard Sod data with γ=1.4. A matching problem does not imply identical point/cell-average sampling, grid or error norm. Linked code: Sod shock tube: Godunov-type update and self-similar reference; Sod-type particle shock tube with Gaussian-convolution GSPH; Lax shock tube — code and validation status; Euler double rarefaction: positivity at every stage; Euler double rarefaction — code and validation status; Wet-bed dam break — code and validation status; Isothermal density jump — code and validation status. Scope of linked resources: Standard γ=1.4 Sod tube with left/right (ρ,u,p)=(1,0,1)/(0.125,0,0.1), initial jump x=0.5 and t=0.2. Compare 80/160-cell piecewise-constant Godunov-type/HLLC/SSPRK3 updates with a self-similar Euler solution. Linked figures: Sod shock tube; Lax shock tube; Euler double rarefaction; Wet-bed dam break; Isothermal density jump. Scope of linked resources: Representative test-problem figure; the problem page records conditions and provenance.
 
 ## Identity and scope
 

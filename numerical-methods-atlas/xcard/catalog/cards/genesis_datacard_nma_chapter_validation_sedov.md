@@ -2,8 +2,20 @@
 {
   "atlas": {
     "description": {
-      "en": "Source-preserving metadata for chapter validation-sedov. See the original record for evidence and limitations."
+      "en": "NaN metadata entry for the chapter \"Sedov–Taylor point blast: lightweight spherical-radial validation\". Linked methods: Rusanov / local Lax–Friedrichs flux; Heun / SSPRK(2,2); Rusanov / local Lax–Friedrichs flux; Heun / SSPRK(2,2). Scope of linked resources: A scoped spherical-radial example using piecewise-constant Rusanov finite-volume fluxes and SSPRK2/Heun. Linked equations: Compressible Euler equations; This execution’s formulation and conditions; Compressible Euler equations. Scope of linked resources: The one-dimensional conservative form. Consult each test for its equation of state, initial data and boundaries. Nondimensional spherical-radial Euler flow, evolving radial density, momentum and total energy with volume weighting. Linked references: Sedov–Taylor point blast — references and comparison conditions; Sedov–Taylor point blast: energy-normalized spherical similarity solution; Sedov–Taylor point blast: energy-normalized spherical similarity solution; Sedov–Taylor point blast: lightweight spherical-radial validation — references and checks; Sedov–Taylor point blast: energy-normalized spherical similarity solution. Scope of linked resources: An energy-normalized spherical similarity reference. Numerical integration of similarity ODEs and shell quadrature make this semi-analytic, not closed-form exact cell means. Finite-radius deposition is distinct from the singular ideal point-blast initial data. At fixed finite deposition radius, comparison with the point-source similarity reference includes deposition-model discrepancy; its refinement slope is not a pure spatial order. Changing deposition radius on the same finest grid is a sensitivity diagnostic, not a complete separation of continuum deposition and PDE-discretization errors. Scope of linked resources: A lightweight spherical-radial Euler finite-volume example deposits unit energy inside fixed radius0.03. Three grids of128/256/512 radial cells measure differences from a point-blast similarity reference and conservation budgets. The picture is a section display of1D spherical data, not a2D Cartesian calculation. Linked figures: Sedov–Taylor point blast; Sedov–Taylor point blast: lightweight spherical-radial validation. Scope of linked resources: Representative test-problem figure; the problem page records conditions and provenance."
     },
+    "discovery_description_sources": [
+      "/atlas/name",
+      "/atlas/records/0/resource_navigation/groups/methods",
+      "/atlas/records/0/resource_navigation/groups/methods",
+      "/atlas/records/0/resource_navigation/groups/equations",
+      "/atlas/records/0/resource_navigation/groups/equations",
+      "/atlas/records/0/resource_navigation/groups/references",
+      "/atlas/records/0/resource_navigation/groups/references",
+      "/atlas/records/0/resource_navigation/groups/code",
+      "/atlas/records/0/resource_navigation/groups/figures",
+      "/atlas/records/0/resource_navigation/groups/figures"
+    ],
     "legacy_id": "validation-sedov",
     "metadata_author_scope": "Authors/contact describe the atlas metadata, not authorship of third-party publications or software.",
     "missing_metadata": [
@@ -18,6 +30,9 @@
     "name": {
       "en": "Sedov–Taylor point blast: lightweight spherical-radial validation",
       "ja": "Sedov–Taylor点爆発：球対称の軽量検証"
+    },
+    "original_metadata_description": {
+      "en": "Source-preserving metadata for chapter validation-sedov. See the original record for evidence and limitations."
     },
     "records": [
       {
@@ -390,7 +405,7 @@
     },
     "verification_scope": "Metadata conversion only. Saved results are inherited evidence; no new scientific execution or full-text review."
   },
-  "description": "Metadata record describing an atlas chapter resource. Source-preserving metadata for chapter validation-sedov. See the original record for evidence and limitations.",
+  "description": "NaN metadata entry for the chapter \"Sedov–Taylor point blast: lightweight spherical-radial validation\". Linked methods: Rusanov / local Lax–Friedrichs flux; Heun / SSPRK(2,2); Rusanov / local Lax–Friedrichs flux; Heun / SSPRK(2,2). Scope of linked resources: A scoped spherical-radial example using piecewise-constant Rusanov finite-volume fluxes and SSPRK2/Heun. Linked equations: Compressible Euler equations; This execution’s formulation and conditions; Compressible Euler equations. Scope of linked resources: The one-dimensional conservative form. Consult each test for its equation of state, initial data and boundaries. Nondimensional spherical-radial Euler flow, evolving radial density, momentum and total energy with volume weighting. Linked references: Sedov–Taylor point blast — references and comparison conditions; Sedov–Taylor point blast: energy-normalized spherical similarity solution; Sedov–Taylor point blast: energy-normalized spherical similarity solution; Sedov–Taylor point blast: lightweight spherical-radial validation — references and checks; Sedov–Taylor point blast: energy-normalized spherical similarity solution. Scope of linked resources: An energy-normalized spherical similarity reference. Numerical integration of similarity ODEs and shell quadrature make this semi-analytic, not closed-form exact cell means. Finite-radius deposition is distinct from the singular ideal point-blast initial data. At fixed finite deposition radius, comparison with the point-source similarity reference includes deposition-model discrepancy; its refinement slope is not a pure spatial order. Changing deposition radius on the same finest grid is a sensitivity diagnostic, not a complete separation of continuum deposition and PDE-discretization errors. Scope of linked resources: A lightweight spherical-radial Euler finite-volume example deposits unit energy inside fixed radius0.03. Three grids of128/256/512 radial cells measure differences from a point-blast similarity reference and conservation budgets. The picture is a section display of1D spherical data, not a2D Cartesian calculation. Linked figures: Sedov–Taylor point blast; Sedov–Taylor point blast: lightweight spherical-radial validation. Scope of linked resources: Representative test-problem figure; the problem page records conditions and provenance.",
   "developed_by": [
     "Hiroshi Koyama (NaN metadata)"
   ],
@@ -403,6 +418,12 @@
         "access_level": "Open"
       }
     },
+    "citation": {
+      "scope": "Metadata entry; underlying sources retain their own authorship and citations.",
+      "title": "Sedov–Taylor point blast: lightweight spherical-radial validation",
+      "url": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#nma-chapter-validation-sedov"
+    },
+    "coverage": "Resource metadata for chapter validation-sedov. Original Japanese/English records and scientific evidence scope are retained.",
     "discoverability": {
       "authors": [
         {
@@ -465,12 +486,13 @@
         "updated_date": "2026-12-21"
       },
       "dataset_description": {
-        "dataset_summary": "Metadata record for chapter validation-sedov. Original scientific scope and rights are retained.",
+        "dataset_summary": "NaN metadata entry for the chapter \"Sedov–Taylor point blast: lightweight spherical-radial validation\". Linked methods: Rusanov / local Lax–Friedrichs flux; Heun / SSPRK(2,2); Rusanov / local Lax–Friedrichs flux; Heun / SSPRK(2,2). Scope of linked resources: A scoped spherical-radial example using piecewise-constant Rusanov finite-volume fluxes and SSPRK2/Heun. Linked equations: Compressible Euler equations; This execution’s formulation and conditions; Compressible Euler equations. Scope of linked resources: The one-dimensional conservative form. Consult each test for its equation of state, initial data and boundaries. Nondimensional spherical-radial Euler flow, evolving radial density, momentum and total energy with volume weighting. Linked references: Sedov–Taylor point blast — references and comparison conditions; Sedov–Taylor point blast: energy-normalized spherical similarity solution; Sedov–Taylor point blast: energy-normalized spherical similarity solution; Sedov–Taylor point blast: lightweight spherical-radial validation — references and checks; Sedov–Taylor point blast: energy-normalized spherical similarity solution. Scope of linked resources: An energy-normalized spherical similarity reference. Numerical integration of similarity ODEs and shell quadrature make this semi-analytic, not closed-form exact cell means. Finite-radius deposition is distinct from the singular ideal point-blast initial data. At fixed finite deposition radius, comparison with the point-source similarity reference includes deposition-model discrepancy; its refinement slope is not a pure spatial order. Changing deposition radius on the same finest grid is a sensitivity diagnostic, not a complete separation of continuum deposition and PDE-discretization errors. Scope of linked resources: A lightweight spherical-radial Euler finite-volume example deposits unit energy inside fixed radius0.03. Three grids of128/256/512 radial cells measure differences from a point-blast similarity reference and conservation budgets. The picture is a section display of1D spherical data, not a2D Cartesian calculation. Linked figures: Sedov–Taylor point blast; Sedov–Taylor point blast: lightweight spherical-radial validation. Scope of linked resources: Representative test-problem figure; the problem page records conditions and provenance.",
         "keywords": [
           "chapter",
           "validation-sedov",
           "Sedov–Taylor点爆発：球対称の軽量検証",
-          "Sedov–Taylor point blast: lightweight spherical-radial validation"
+          "Sedov–Taylor point blast: lightweight spherical-radial validation",
+          "nma-chapter-validation-sedov"
         ]
       },
       "dataset_publisher": {
@@ -500,12 +522,36 @@
         "state": "Published"
       }
     },
+    "encoding": "UTF-8",
+    "formats": [
+      "JSON",
+      "Markdown"
+    ],
+    "product_type": "Data",
+    "schema_fields": [
+      "xCard",
+      "id",
+      "name",
+      "description",
+      "science",
+      "keywords",
+      "developed_by",
+      "persistent_id",
+      "relationships",
+      "io_contract",
+      "extension",
+      "atlas"
+    ],
     "supports_accessibility": "Yes",
     "supports_ai_usability": "No",
     "supports_discoverability": "Yes",
     "supports_governed_use": "No",
     "supports_interoperability": "No",
-    "supports_reusability": "No"
+    "supports_reusability": "No",
+    "use_governance": {
+      "policy_url": "https://hrkoyama.github.io/rights/",
+      "scope": "Consult original per-resource terms before reuse. No blanket permission for AI training or third-party redistribution is inferred."
+    }
   },
   "id": "nma-chapter-validation-sedov",
   "io_contract": {
@@ -526,11 +572,21 @@
     "chapter",
     "validation-sedov",
     "Sedov–Taylor点爆発：球対称の軽量検証",
-    "Sedov–Taylor point blast: lightweight spherical-radial validation"
+    "Sedov–Taylor point blast: lightweight spherical-radial validation",
+    "nma-chapter-validation-sedov"
   ],
   "last_updated": "2026-12-21",
+  "license": {
+    "name": "Per-resource terms; no blanket license asserted",
+    "spdx_id": "NOASSERTION",
+    "url": "https://hrkoyama.github.io/rights/"
+  },
   "name": "Sedov–Taylor point blast: lightweight spherical-radial validation",
   "persistent_id": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#nma-chapter-validation-sedov",
+  "provider": {
+    "organization": "NaN — Numerical Methods Atlas",
+    "url": "https://hrkoyama.github.io/numerical-methods-atlas/"
+  },
   "relationships": [],
   "science": [
     "applied-mathematics",
@@ -547,7 +603,7 @@
 
 # Sedov–Taylor point blast: lightweight spherical-radial validation
 
-Metadata record describing an atlas chapter resource. Source-preserving metadata for chapter validation-sedov. See the original record for evidence and limitations.
+NaN metadata entry for the chapter "Sedov–Taylor point blast: lightweight spherical-radial validation". Linked methods: Rusanov / local Lax–Friedrichs flux; Heun / SSPRK(2,2); Rusanov / local Lax–Friedrichs flux; Heun / SSPRK(2,2). Scope of linked resources: A scoped spherical-radial example using piecewise-constant Rusanov finite-volume fluxes and SSPRK2/Heun. Linked equations: Compressible Euler equations; This execution’s formulation and conditions; Compressible Euler equations. Scope of linked resources: The one-dimensional conservative form. Consult each test for its equation of state, initial data and boundaries. Nondimensional spherical-radial Euler flow, evolving radial density, momentum and total energy with volume weighting. Linked references: Sedov–Taylor point blast — references and comparison conditions; Sedov–Taylor point blast: energy-normalized spherical similarity solution; Sedov–Taylor point blast: energy-normalized spherical similarity solution; Sedov–Taylor point blast: lightweight spherical-radial validation — references and checks; Sedov–Taylor point blast: energy-normalized spherical similarity solution. Scope of linked resources: An energy-normalized spherical similarity reference. Numerical integration of similarity ODEs and shell quadrature make this semi-analytic, not closed-form exact cell means. Finite-radius deposition is distinct from the singular ideal point-blast initial data. At fixed finite deposition radius, comparison with the point-source similarity reference includes deposition-model discrepancy; its refinement slope is not a pure spatial order. Changing deposition radius on the same finest grid is a sensitivity diagnostic, not a complete separation of continuum deposition and PDE-discretization errors. Scope of linked resources: A lightweight spherical-radial Euler finite-volume example deposits unit energy inside fixed radius0.03. Three grids of128/256/512 radial cells measure differences from a point-blast similarity reference and conservation budgets. The picture is a section display of1D spherical data, not a2D Cartesian calculation. Linked figures: Sedov–Taylor point blast; Sedov–Taylor point blast: lightweight spherical-radial validation. Scope of linked resources: Representative test-problem figure; the problem page records conditions and provenance.
 
 ## Identity and scope
 

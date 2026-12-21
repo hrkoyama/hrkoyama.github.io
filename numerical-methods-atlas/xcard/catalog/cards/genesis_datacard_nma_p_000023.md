@@ -2,8 +2,15 @@
 {
   "atlas": {
     "description": {
-      "en": "Source-preserving metadata for problem circular-alfven. See the original record for evidence and limitations."
+      "en": "NaN metadata entry for the problem \"Circularly polarized Alfvén wave\". Problem family: mhd. Published availability label: saved-output. Related fixed execution: Circular Alfven wave: full-state refinement. Related execution scope (not a general validation claim): Circular Alfven wave: full-state refinement: Evolve all eight conserved variables and compare circular polarization, including nonzero Bz/vz, against analytic cell means."
     },
+    "discovery_description_sources": [
+      "/atlas/name",
+      "/atlas/records/0/group",
+      "/atlas/records/0/availability",
+      "/atlas/records/0/supplemental_examples/0/name",
+      "card:NMA-C-000023#/atlas/original_metadata_description/en"
+    ],
     "identity": {
       "current_revision": "00",
       "id": "NMA-P-000023",
@@ -45,6 +52,9 @@
     "name": {
       "en": "Circularly polarized Alfvén wave",
       "ja": "円偏波Alfvén波"
+    },
+    "original_metadata_description": {
+      "en": "Source-preserving metadata for problem circular-alfven. See the original record for evidence and limitations."
     },
     "records": [
       {
@@ -93,7 +103,7 @@
     "urls": {},
     "verification_scope": "Metadata conversion only. Saved results are inherited evidence; no new scientific execution or full-text review."
   },
-  "description": "Metadata record describing an atlas problem resource. Source-preserving metadata for problem circular-alfven. See the original record for evidence and limitations.",
+  "description": "NaN metadata entry for the problem \"Circularly polarized Alfvén wave\". Problem family: mhd. Published availability label: saved-output. Related fixed execution: Circular Alfven wave: full-state refinement. Related execution scope (not a general validation claim): Circular Alfven wave: full-state refinement: Evolve all eight conserved variables and compare circular polarization, including nonzero Bz/vz, against analytic cell means.",
   "developed_by": [
     "Hiroshi Koyama (NaN metadata)"
   ],
@@ -106,6 +116,12 @@
         "access_level": "Open"
       }
     },
+    "citation": {
+      "scope": "Metadata entry; underlying sources retain their own authorship and citations.",
+      "title": "Circularly polarized Alfvén wave",
+      "url": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#NMA-P-000023"
+    },
+    "coverage": "Resource metadata for problem circular-alfven. Original Japanese/English records and scientific evidence scope are retained.",
     "discoverability": {
       "authors": [
         {
@@ -168,12 +184,13 @@
         "updated_date": "2026-12-21"
       },
       "dataset_description": {
-        "dataset_summary": "Metadata record for problem circular-alfven. Original scientific scope and rights are retained.",
+        "dataset_summary": "NaN metadata entry for the problem \"Circularly polarized Alfvén wave\". Problem family: mhd. Published availability label: saved-output. Related fixed execution: Circular Alfven wave: full-state refinement. Related execution scope (not a general validation claim): Circular Alfven wave: full-state refinement: Evolve all eight conserved variables and compare circular polarization, including nonzero Bz/vz, against analytic cell means.",
         "keywords": [
           "problem",
           "circular-alfven",
           "円偏波Alfvén波",
-          "Circularly polarized Alfvén wave"
+          "Circularly polarized Alfvén wave",
+          "NMA-P-000023"
         ]
       },
       "dataset_publisher": {
@@ -203,12 +220,36 @@
         "state": "Published"
       }
     },
+    "encoding": "UTF-8",
+    "formats": [
+      "JSON",
+      "Markdown"
+    ],
+    "product_type": "Data",
+    "schema_fields": [
+      "xCard",
+      "id",
+      "name",
+      "description",
+      "science",
+      "keywords",
+      "developed_by",
+      "persistent_id",
+      "relationships",
+      "io_contract",
+      "extension",
+      "atlas"
+    ],
     "supports_accessibility": "Yes",
     "supports_ai_usability": "No",
     "supports_discoverability": "Yes",
     "supports_governed_use": "No",
     "supports_interoperability": "No",
-    "supports_reusability": "No"
+    "supports_reusability": "No",
+    "use_governance": {
+      "policy_url": "https://hrkoyama.github.io/rights/",
+      "scope": "Consult original per-resource terms before reuse. No blanket permission for AI training or third-party redistribution is inferred."
+    }
   },
   "id": "NMA-P-000023",
   "io_contract": {
@@ -229,11 +270,21 @@
     "problem",
     "circular-alfven",
     "円偏波Alfvén波",
-    "Circularly polarized Alfvén wave"
+    "Circularly polarized Alfvén wave",
+    "NMA-P-000023"
   ],
   "last_updated": "2026-12-21",
+  "license": {
+    "name": "Per-resource terms; no blanket license asserted",
+    "spdx_id": "NOASSERTION",
+    "url": "https://hrkoyama.github.io/rights/"
+  },
   "name": "Circularly polarized Alfvén wave",
   "persistent_id": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#NMA-P-000023",
+  "provider": {
+    "organization": "NaN — Numerical Methods Atlas",
+    "url": "https://hrkoyama.github.io/numerical-methods-atlas/"
+  },
   "relationships": [
     {
       "target": "NMA-C-000023",
@@ -256,7 +307,7 @@
 
 # Circularly polarized Alfvén wave
 
-Metadata record describing an atlas problem resource. Source-preserving metadata for problem circular-alfven. See the original record for evidence and limitations.
+NaN metadata entry for the problem "Circularly polarized Alfvén wave". Problem family: mhd. Published availability label: saved-output. Related fixed execution: Circular Alfven wave: full-state refinement. Related execution scope (not a general validation claim): Circular Alfven wave: full-state refinement: Evolve all eight conserved variables and compare circular polarization, including nonzero Bz/vz, against analytic cell means.
 
 ## Identity and scope
 

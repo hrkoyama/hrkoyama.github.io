@@ -2,9 +2,14 @@
 {
   "atlas": {
     "description": {
-      "en": "Compare analytic clamp gates and a four-state system with segment-owned current.",
+      "en": "Metadata record describing an atlas case resource. Compare analytic clamp gates and a four-state system with segment-owned current. These additional validation supplements are managed separately from the common 22-example registry. Receipts cover independent ZIP extraction, tests and every fixed input within each group. Changes of settings, methods or step sizes do not add independent physical problems. Fix6.3°C and the NEURON8.2.6 analytic absolute-voltage convention in ms/mV/µA cm⁻². Use four clamp voltages, three steps, a20ms rest and a10–11ms pulse.",
       "ja": "固定電位の解析ゲート解と、区分電流下の4状態系を照合します。"
     },
+    "discovery_description_sources": [
+      "/atlas/name",
+      "/atlas/records/0/scope",
+      "/atlas/records/0/assumptions"
+    ],
     "identity": {
       "current_revision": "00",
       "id": "NMA-C-000075",
@@ -98,6 +103,10 @@
     "name": {
       "en": "Hodgkin–Huxley: clamps, rest and firing",
       "ja": "Hodgkin–Huxley：電位固定・静止平衡・発火"
+    },
+    "original_metadata_description": {
+      "en": "Compare analytic clamp gates and a four-state system with segment-owned current.",
+      "ja": "固定電位の解析ゲート解と、区分電流下の4状態系を照合します。"
     },
     "records": [
       {
@@ -2253,7 +2262,7 @@
     },
     "verification_scope": "Metadata conversion only. Saved results are inherited evidence; no new scientific execution or full-text review."
   },
-  "description": "Metadata record describing an atlas case resource. Compare analytic clamp gates and a four-state system with segment-owned current.",
+  "description": "Metadata record describing an atlas case resource. Compare analytic clamp gates and a four-state system with segment-owned current. These additional validation supplements are managed separately from the common 22-example registry. Receipts cover independent ZIP extraction, tests and every fixed input within each group. Changes of settings, methods or step sizes do not add independent physical problems. Fix6.3°C and the NEURON8.2.6 analytic absolute-voltage convention in ms/mV/µA cm⁻². Use four clamp voltages, three steps, a20ms rest and a10–11ms pulse.",
   "developed_by": [
     "Hiroshi Koyama (NaN metadata)"
   ],
@@ -2266,6 +2275,12 @@
         "access_level": "Open"
       }
     },
+    "citation": {
+      "scope": "Metadata entry; underlying sources retain their own authorship and citations.",
+      "title": "Hodgkin–Huxley: clamps, rest and firing",
+      "url": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#NMA-C-000075"
+    },
+    "coverage": "Resource metadata for case hodgkin-huxley-controls. Original Japanese/English records and scientific evidence scope are retained.",
     "discoverability": {
       "authors": [
         {
@@ -2328,14 +2343,15 @@
         "updated_date": "2026-12-21"
       },
       "dataset_description": {
-        "dataset_summary": "Metadata record for case hodgkin-huxley-controls. Original scientific scope and rights are retained.",
+        "dataset_summary": "Metadata record describing an atlas case resource. Compare analytic clamp gates and a four-state system with segment-owned current. These additional validation supplements are managed separately from the common 22-example registry. Receipts cover independent ZIP extraction, tests and every fixed input within each group. Changes of settings, methods or step sizes do not add independent physical problems. Fix6.3°C and the NEURON8.2.6 analytic absolute-voltage convention in ms/mV/µA cm⁻². Use four clamp voltages, three steps, a20ms rest and a10–11ms pulse.",
         "keywords": [
           "case",
           "hodgkin-huxley-controls",
           "Hodgkin–Huxley：電位固定・静止平衡・発火",
           "Hodgkin–Huxley: clamps, rest and firing",
           "rk4",
-          "rk45"
+          "rk45",
+          "NMA-C-000075"
         ]
       },
       "dataset_publisher": {
@@ -2365,12 +2381,36 @@
         "state": "Published"
       }
     },
+    "encoding": "UTF-8",
+    "formats": [
+      "JSON",
+      "Markdown"
+    ],
+    "product_type": "Data",
+    "schema_fields": [
+      "xCard",
+      "id",
+      "name",
+      "description",
+      "science",
+      "keywords",
+      "developed_by",
+      "persistent_id",
+      "relationships",
+      "io_contract",
+      "extension",
+      "atlas"
+    ],
     "supports_accessibility": "Yes",
     "supports_ai_usability": "No",
     "supports_discoverability": "Yes",
     "supports_governed_use": "No",
     "supports_interoperability": "No",
-    "supports_reusability": "No"
+    "supports_reusability": "No",
+    "use_governance": {
+      "policy_url": "https://hrkoyama.github.io/rights/",
+      "scope": "Consult original per-resource terms before reuse. No blanket permission for AI training or third-party redistribution is inferred."
+    }
   },
   "id": "NMA-C-000075",
   "io_contract": {
@@ -2393,11 +2433,21 @@
     "Hodgkin–Huxley：電位固定・静止平衡・発火",
     "Hodgkin–Huxley: clamps, rest and firing",
     "rk4",
-    "rk45"
+    "rk45",
+    "NMA-C-000075"
   ],
   "last_updated": "2026-12-21",
+  "license": {
+    "name": "Per-resource terms; no blanket license asserted",
+    "spdx_id": "NOASSERTION",
+    "url": "https://hrkoyama.github.io/rights/"
+  },
   "name": "Hodgkin–Huxley: clamps, rest and firing",
   "persistent_id": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#NMA-C-000075",
+  "provider": {
+    "organization": "NaN — Numerical Methods Atlas",
+    "url": "https://hrkoyama.github.io/numerical-methods-atlas/"
+  },
   "relationships": [
     {
       "target": "NMA-P-000063",
@@ -2435,7 +2485,7 @@
 
 # Hodgkin–Huxley: clamps, rest and firing
 
-Metadata record describing an atlas case resource. Compare analytic clamp gates and a four-state system with segment-owned current.
+Metadata record describing an atlas case resource. Compare analytic clamp gates and a four-state system with segment-owned current. These additional validation supplements are managed separately from the common 22-example registry. Receipts cover independent ZIP extraction, tests and every fixed input within each group. Changes of settings, methods or step sizes do not add independent physical problems. Fix6.3°C and the NEURON8.2.6 analytic absolute-voltage convention in ms/mV/µA cm⁻². Use four clamp voltages, three steps, a20ms rest and a10–11ms pulse.
 
 ## Identity and scope
 

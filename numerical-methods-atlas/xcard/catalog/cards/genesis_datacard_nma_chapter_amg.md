@@ -2,8 +2,13 @@
 {
   "atlas": {
     "description": {
-      "en": "Source-preserving metadata for chapter amg. See the original record for evidence and limitations."
+      "en": "NaN metadata entry for the chapter \"Algebraic multigrid / AMG\". Linked code: Matrix-based AMG: distinguish residual and solution error; Checkerboard diffusion: shared flux, MG and AMG; Rotated diffusion: full-tensor Q1, MG and AMG; Algebraic multigrid / AMG — code and checks. Scope of linked resources: Build a smoothed-aggregation hierarchy from an SPD matrix alone and run V-cycles. Problems with 7², 15² and 31² unknowns distinguish independent sparse direct solutions, analytic discrete sine modes and second-order convergence to the continuum solution."
     },
+    "discovery_description_sources": [
+      "/atlas/name",
+      "/atlas/records/0/resource_navigation/groups/code",
+      "/atlas/records/0/resource_navigation/groups/code"
+    ],
     "legacy_id": "amg",
     "metadata_author_scope": "Authors/contact describe the atlas metadata, not authorship of third-party publications or software.",
     "missing_metadata": [
@@ -18,6 +23,9 @@
     "name": {
       "en": "Algebraic multigrid / AMG",
       "ja": "代数的マルチグリッド（AMG）"
+    },
+    "original_metadata_description": {
+      "en": "Source-preserving metadata for chapter amg. See the original record for evidence and limitations."
     },
     "records": [
       {
@@ -215,7 +223,7 @@
     },
     "verification_scope": "Metadata conversion only. Saved results are inherited evidence; no new scientific execution or full-text review."
   },
-  "description": "Metadata record describing an atlas chapter resource. Source-preserving metadata for chapter amg. See the original record for evidence and limitations.",
+  "description": "NaN metadata entry for the chapter \"Algebraic multigrid / AMG\". Linked code: Matrix-based AMG: distinguish residual and solution error; Checkerboard diffusion: shared flux, MG and AMG; Rotated diffusion: full-tensor Q1, MG and AMG; Algebraic multigrid / AMG — code and checks. Scope of linked resources: Build a smoothed-aggregation hierarchy from an SPD matrix alone and run V-cycles. Problems with 7², 15² and 31² unknowns distinguish independent sparse direct solutions, analytic discrete sine modes and second-order convergence to the continuum solution.",
   "developed_by": [
     "Hiroshi Koyama (NaN metadata)"
   ],
@@ -228,6 +236,12 @@
         "access_level": "Open"
       }
     },
+    "citation": {
+      "scope": "Metadata entry; underlying sources retain their own authorship and citations.",
+      "title": "Algebraic multigrid / AMG",
+      "url": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#nma-chapter-amg"
+    },
+    "coverage": "Resource metadata for chapter amg. Original Japanese/English records and scientific evidence scope are retained.",
     "discoverability": {
       "authors": [
         {
@@ -290,12 +304,13 @@
         "updated_date": "2026-12-21"
       },
       "dataset_description": {
-        "dataset_summary": "Metadata record for chapter amg. Original scientific scope and rights are retained.",
+        "dataset_summary": "NaN metadata entry for the chapter \"Algebraic multigrid / AMG\". Linked code: Matrix-based AMG: distinguish residual and solution error; Checkerboard diffusion: shared flux, MG and AMG; Rotated diffusion: full-tensor Q1, MG and AMG; Algebraic multigrid / AMG — code and checks. Scope of linked resources: Build a smoothed-aggregation hierarchy from an SPD matrix alone and run V-cycles. Problems with 7², 15² and 31² unknowns distinguish independent sparse direct solutions, analytic discrete sine modes and second-order convergence to the continuum solution.",
         "keywords": [
           "chapter",
           "amg",
           "代数的マルチグリッド（AMG）",
-          "Algebraic multigrid / AMG"
+          "Algebraic multigrid / AMG",
+          "nma-chapter-amg"
         ]
       },
       "dataset_publisher": {
@@ -325,12 +340,36 @@
         "state": "Published"
       }
     },
+    "encoding": "UTF-8",
+    "formats": [
+      "JSON",
+      "Markdown"
+    ],
+    "product_type": "Data",
+    "schema_fields": [
+      "xCard",
+      "id",
+      "name",
+      "description",
+      "science",
+      "keywords",
+      "developed_by",
+      "persistent_id",
+      "relationships",
+      "io_contract",
+      "extension",
+      "atlas"
+    ],
     "supports_accessibility": "Yes",
     "supports_ai_usability": "No",
     "supports_discoverability": "Yes",
     "supports_governed_use": "No",
     "supports_interoperability": "No",
-    "supports_reusability": "No"
+    "supports_reusability": "No",
+    "use_governance": {
+      "policy_url": "https://hrkoyama.github.io/rights/",
+      "scope": "Consult original per-resource terms before reuse. No blanket permission for AI training or third-party redistribution is inferred."
+    }
   },
   "id": "nma-chapter-amg",
   "io_contract": {
@@ -351,11 +390,21 @@
     "chapter",
     "amg",
     "代数的マルチグリッド（AMG）",
-    "Algebraic multigrid / AMG"
+    "Algebraic multigrid / AMG",
+    "nma-chapter-amg"
   ],
   "last_updated": "2026-12-21",
+  "license": {
+    "name": "Per-resource terms; no blanket license asserted",
+    "spdx_id": "NOASSERTION",
+    "url": "https://hrkoyama.github.io/rights/"
+  },
   "name": "Algebraic multigrid / AMG",
   "persistent_id": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#nma-chapter-amg",
+  "provider": {
+    "organization": "NaN — Numerical Methods Atlas",
+    "url": "https://hrkoyama.github.io/numerical-methods-atlas/"
+  },
   "relationships": [],
   "science": [
     "applied-mathematics",
@@ -372,7 +421,7 @@
 
 # Algebraic multigrid / AMG
 
-Metadata record describing an atlas chapter resource. Source-preserving metadata for chapter amg. See the original record for evidence and limitations.
+NaN metadata entry for the chapter "Algebraic multigrid / AMG". Linked code: Matrix-based AMG: distinguish residual and solution error; Checkerboard diffusion: shared flux, MG and AMG; Rotated diffusion: full-tensor Q1, MG and AMG; Algebraic multigrid / AMG — code and checks. Scope of linked resources: Build a smoothed-aggregation hierarchy from an SPD matrix alone and run V-cycles. Problems with 7², 15² and 31² unknowns distinguish independent sparse direct solutions, analytic discrete sine modes and second-order convergence to the continuum solution.
 
 ## Identity and scope
 

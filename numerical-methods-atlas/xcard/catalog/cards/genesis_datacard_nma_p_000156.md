@@ -2,8 +2,14 @@
 {
   "atlas": {
     "description": {
-      "en": "Source-preserving metadata for problem su-olson-transport1997. See the original record for evidence and limitations."
+      "en": "NaN metadata entry for the problem \"Su–Olson transport with an independently published analytical table\". Reading chapter: validation-radiation-matter. Published availability label: saved-output. Related execution scope (not a general validation claim): Su–Olson transport with an independently published analytical table: Evolve actual signed-angle transport/material exchange and compare with pinned analytical benchmark tables provided by the2023primary author."
     },
+    "discovery_description_sources": [
+      "/atlas/name",
+      "/atlas/records/0/chapter",
+      "/atlas/records/0/availability",
+      "card:NMA-C-000166#/atlas/original_metadata_description/en"
+    ],
     "identity": {
       "current_revision": "00",
       "id": "NMA-P-000156",
@@ -45,6 +51,9 @@
     "name": {
       "en": "Su–Olson transport with an independently published analytical table",
       "ja": "Su–Olson1997角度輸送の独立公開表比較"
+    },
+    "original_metadata_description": {
+      "en": "Source-preserving metadata for problem su-olson-transport1997. See the original record for evidence and limitations."
     },
     "records": [
       {
@@ -111,7 +120,7 @@
     "urls": {},
     "verification_scope": "Metadata conversion only. Saved results are inherited evidence; no new scientific execution or full-text review."
   },
-  "description": "Metadata record describing an atlas problem resource. Source-preserving metadata for problem su-olson-transport1997. See the original record for evidence and limitations.",
+  "description": "NaN metadata entry for the problem \"Su–Olson transport with an independently published analytical table\". Reading chapter: validation-radiation-matter. Published availability label: saved-output. Related execution scope (not a general validation claim): Su–Olson transport with an independently published analytical table: Evolve actual signed-angle transport/material exchange and compare with pinned analytical benchmark tables provided by the2023primary author.",
   "developed_by": [
     "Hiroshi Koyama (NaN metadata)"
   ],
@@ -124,6 +133,12 @@
         "access_level": "Open"
       }
     },
+    "citation": {
+      "scope": "Metadata entry; underlying sources retain their own authorship and citations.",
+      "title": "Su–Olson transport with an independently published analytical table",
+      "url": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#NMA-P-000156"
+    },
+    "coverage": "Resource metadata for problem su-olson-transport1997. Original Japanese/English records and scientific evidence scope are retained.",
     "discoverability": {
       "authors": [
         {
@@ -186,12 +201,13 @@
         "updated_date": "2026-12-21"
       },
       "dataset_description": {
-        "dataset_summary": "Metadata record for problem su-olson-transport1997. Original scientific scope and rights are retained.",
+        "dataset_summary": "NaN metadata entry for the problem \"Su–Olson transport with an independently published analytical table\". Reading chapter: validation-radiation-matter. Published availability label: saved-output. Related execution scope (not a general validation claim): Su–Olson transport with an independently published analytical table: Evolve actual signed-angle transport/material exchange and compare with pinned analytical benchmark tables provided by the2023primary author.",
         "keywords": [
           "problem",
           "su-olson-transport1997",
           "Su–Olson1997角度輸送の独立公開表比較",
-          "Su–Olson transport with an independently published analytical table"
+          "Su–Olson transport with an independently published analytical table",
+          "NMA-P-000156"
         ]
       },
       "dataset_publisher": {
@@ -221,12 +237,36 @@
         "state": "Published"
       }
     },
+    "encoding": "UTF-8",
+    "formats": [
+      "JSON",
+      "Markdown"
+    ],
+    "product_type": "Data",
+    "schema_fields": [
+      "xCard",
+      "id",
+      "name",
+      "description",
+      "science",
+      "keywords",
+      "developed_by",
+      "persistent_id",
+      "relationships",
+      "io_contract",
+      "extension",
+      "atlas"
+    ],
     "supports_accessibility": "Yes",
     "supports_ai_usability": "No",
     "supports_discoverability": "Yes",
     "supports_governed_use": "No",
     "supports_interoperability": "No",
-    "supports_reusability": "No"
+    "supports_reusability": "No",
+    "use_governance": {
+      "policy_url": "https://hrkoyama.github.io/rights/",
+      "scope": "Consult original per-resource terms before reuse. No blanket permission for AI training or third-party redistribution is inferred."
+    }
   },
   "id": "NMA-P-000156",
   "io_contract": {
@@ -247,11 +287,21 @@
     "problem",
     "su-olson-transport1997",
     "Su–Olson1997角度輸送の独立公開表比較",
-    "Su–Olson transport with an independently published analytical table"
+    "Su–Olson transport with an independently published analytical table",
+    "NMA-P-000156"
   ],
   "last_updated": "2026-12-21",
+  "license": {
+    "name": "Per-resource terms; no blanket license asserted",
+    "spdx_id": "NOASSERTION",
+    "url": "https://hrkoyama.github.io/rights/"
+  },
   "name": "Su–Olson transport with an independently published analytical table",
   "persistent_id": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#NMA-P-000156",
+  "provider": {
+    "organization": "NaN — Numerical Methods Atlas",
+    "url": "https://hrkoyama.github.io/numerical-methods-atlas/"
+  },
   "relationships": [
     {
       "target": "NMA-C-000166",
@@ -274,7 +324,7 @@
 
 # Su–Olson transport with an independently published analytical table
 
-Metadata record describing an atlas problem resource. Source-preserving metadata for problem su-olson-transport1997. See the original record for evidence and limitations.
+NaN metadata entry for the problem "Su–Olson transport with an independently published analytical table". Reading chapter: validation-radiation-matter. Published availability label: saved-output. Related execution scope (not a general validation claim): Su–Olson transport with an independently published analytical table: Evolve actual signed-angle transport/material exchange and compare with pinned analytical benchmark tables provided by the2023primary author.
 
 ## Identity and scope
 

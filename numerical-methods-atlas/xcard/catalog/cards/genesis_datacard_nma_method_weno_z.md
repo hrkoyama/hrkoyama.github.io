@@ -2,9 +2,13 @@
 {
   "atlas": {
     "description": {
-      "en": "A WENO method targeting fifth-order spatial accuracy in smooth regions while adapting stencil weights near discontinuities. The released Euler example is pointwise finite-difference WENO-Z with global Lax–Friedrichs flux splitting and SSPRK3.",
+      "en": "Metadata record describing an atlas method resource. A WENO method targeting fifth-order spatial accuracy in smooth regions while adapting stencil weights near discontinuities. The released Euler example is pointwise finite-difference WENO-Z with global Lax–Friedrichs flux splitting and SSPRK3. Fifth order refers to smooth-region spatial accuracy; time accuracy is third order. The same order is not expected near discontinuities, and ε, scaling and basis matter. Invalid stages trigger step halving and retries, which do not constitute a positivity theorem. The WENO branch uses neither HLLC nor the positive-reconstruction scaling used by the finite-volume PPM/MUSCL branch.",
       "ja": "滑らかな領域では5次の空間近似を狙い、不連続付近では非線形重みでステンシルの寄与を調整するWENO法。公開Euler例は点値の有限差分WENO-Zで、大域LF流束分割とSSPRK3を用いる。"
     },
+    "discovery_description_sources": [
+      "/atlas/name",
+      "/atlas/records/0/limitations"
+    ],
     "legacy_id": "weno-z",
     "metadata_author_scope": "Authors/contact describe the atlas metadata, not authorship of third-party publications or software.",
     "missing_metadata": [
@@ -19,6 +23,10 @@
     "name": {
       "en": "FD WENO5-Z",
       "ja": "有限差分WENO5-Z"
+    },
+    "original_metadata_description": {
+      "en": "A WENO method targeting fifth-order spatial accuracy in smooth regions while adapting stencil weights near discontinuities. The released Euler example is pointwise finite-difference WENO-Z with global Lax–Friedrichs flux splitting and SSPRK3.",
+      "ja": "滑らかな領域では5次の空間近似を狙い、不連続付近では非線形重みでステンシルの寄与を調整するWENO法。公開Euler例は点値の有限差分WENO-Zで、大域LF流束分割とSSPRK3を用いる。"
     },
     "records": [
       {
@@ -261,7 +269,7 @@
     },
     "verification_scope": "Metadata conversion only. Saved results are inherited evidence; no new scientific execution or full-text review."
   },
-  "description": "Metadata record describing an atlas method resource. A WENO method targeting fifth-order spatial accuracy in smooth regions while adapting stencil weights near discontinuities. The released Euler example is pointwise finite-difference WENO-Z with global Lax–Friedrichs flux splitting and SSPRK3.",
+  "description": "Metadata record describing an atlas method resource. A WENO method targeting fifth-order spatial accuracy in smooth regions while adapting stencil weights near discontinuities. The released Euler example is pointwise finite-difference WENO-Z with global Lax–Friedrichs flux splitting and SSPRK3. Fifth order refers to smooth-region spatial accuracy; time accuracy is third order. The same order is not expected near discontinuities, and ε, scaling and basis matter. Invalid stages trigger step halving and retries, which do not constitute a positivity theorem. The WENO branch uses neither HLLC nor the positive-reconstruction scaling used by the finite-volume PPM/MUSCL branch.",
   "developed_by": [
     "Hiroshi Koyama (NaN metadata)"
   ],
@@ -274,6 +282,12 @@
         "access_level": "Open"
       }
     },
+    "citation": {
+      "scope": "Metadata entry; underlying sources retain their own authorship and citations.",
+      "title": "FD WENO5-Z",
+      "url": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#nma-method-weno-z"
+    },
+    "coverage": "Resource metadata for method weno-z. Original Japanese/English records and scientific evidence scope are retained.",
     "discoverability": {
       "authors": [
         {
@@ -336,7 +350,7 @@
         "updated_date": "2026-12-21"
       },
       "dataset_description": {
-        "dataset_summary": "Metadata record for method weno-z. Original scientific scope and rights are retained.",
+        "dataset_summary": "Metadata record describing an atlas method resource. A WENO method targeting fifth-order spatial accuracy in smooth regions while adapting stencil weights near discontinuities. The released Euler example is pointwise finite-difference WENO-Z with global Lax–Friedrichs flux splitting and SSPRK3. Fifth order refers to smooth-region spatial accuracy; time accuracy is third order. The same order is not expected near discontinuities, and ε, scaling and basis matter. Invalid stages trigger step halving and retries, which do not constitute a positivity theorem. The WENO branch uses neither HLLC nor the positive-reconstruction scaling used by the finite-volume PPM/MUSCL branch.",
         "keywords": [
           "method",
           "weno-z",
@@ -347,7 +361,8 @@
           "WENO-Z法",
           "WENO",
           "WENO法",
-          "WENOスキーム"
+          "WENOスキーム",
+          "nma-method-weno-z"
         ]
       },
       "dataset_publisher": {
@@ -377,12 +392,36 @@
         "state": "Published"
       }
     },
+    "encoding": "UTF-8",
+    "formats": [
+      "JSON",
+      "Markdown"
+    ],
+    "product_type": "Data",
+    "schema_fields": [
+      "xCard",
+      "id",
+      "name",
+      "description",
+      "science",
+      "keywords",
+      "developed_by",
+      "persistent_id",
+      "relationships",
+      "io_contract",
+      "extension",
+      "atlas"
+    ],
     "supports_accessibility": "Yes",
     "supports_ai_usability": "No",
     "supports_discoverability": "Yes",
     "supports_governed_use": "No",
     "supports_interoperability": "No",
-    "supports_reusability": "No"
+    "supports_reusability": "No",
+    "use_governance": {
+      "policy_url": "https://hrkoyama.github.io/rights/",
+      "scope": "Consult original per-resource terms before reuse. No blanket permission for AI training or third-party redistribution is inferred."
+    }
   },
   "id": "nma-method-weno-z",
   "io_contract": {
@@ -409,11 +448,21 @@
     "WENO-Z法",
     "WENO",
     "WENO法",
-    "WENOスキーム"
+    "WENOスキーム",
+    "nma-method-weno-z"
   ],
   "last_updated": "2026-12-21",
+  "license": {
+    "name": "Per-resource terms; no blanket license asserted",
+    "spdx_id": "NOASSERTION",
+    "url": "https://hrkoyama.github.io/rights/"
+  },
   "name": "FD WENO5-Z",
   "persistent_id": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#nma-method-weno-z",
+  "provider": {
+    "organization": "NaN — Numerical Methods Atlas",
+    "url": "https://hrkoyama.github.io/numerical-methods-atlas/"
+  },
   "relationships": [],
   "science": [
     "applied-mathematics",
@@ -430,7 +479,7 @@
 
 # FD WENO5-Z
 
-Metadata record describing an atlas method resource. A WENO method targeting fifth-order spatial accuracy in smooth regions while adapting stencil weights near discontinuities. The released Euler example is pointwise finite-difference WENO-Z with global Lax–Friedrichs flux splitting and SSPRK3.
+Metadata record describing an atlas method resource. A WENO method targeting fifth-order spatial accuracy in smooth regions while adapting stencil weights near discontinuities. The released Euler example is pointwise finite-difference WENO-Z with global Lax–Friedrichs flux splitting and SSPRK3. Fifth order refers to smooth-region spatial accuracy; time accuracy is third order. The same order is not expected near discontinuities, and ε, scaling and basis matter. Invalid stages trigger step halving and retries, which do not constitute a positivity theorem. The WENO branch uses neither HLLC nor the positive-reconstruction scaling used by the finite-volume PPM/MUSCL branch.
 
 ## Identity and scope
 

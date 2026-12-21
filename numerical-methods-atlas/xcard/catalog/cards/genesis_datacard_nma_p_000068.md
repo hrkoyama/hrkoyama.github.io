@@ -2,8 +2,14 @@
 {
   "atlas": {
     "description": {
-      "en": "Source-preserving metadata for problem isolated-convolution. See the original record for evidence and limitations."
+      "en": "NaN metadata entry for the problem \"Isolated FFT versus direct nonperiodic convolution\". Problem family: gravity. Reading chapter: gravity-boundaries. Published availability label: saved-output."
     },
+    "discovery_description_sources": [
+      "/atlas/name",
+      "/atlas/records/0/group",
+      "/atlas/records/0/chapter",
+      "/atlas/records/0/availability"
+    ],
     "identity": {
       "current_revision": "00",
       "id": "NMA-P-000068",
@@ -46,6 +52,9 @@
       "en": "Isolated FFT versus direct nonperiodic convolution",
       "ja": "孤立FFTと非周期直接畳み込み"
     },
+    "original_metadata_description": {
+      "en": "Source-preserving metadata for problem isolated-convolution. See the original record for evidence and limitations."
+    },
     "records": [
       {
         "availability": "saved-output",
@@ -85,7 +94,7 @@
     "urls": {},
     "verification_scope": "Metadata conversion only. Saved results are inherited evidence; no new scientific execution or full-text review."
   },
-  "description": "Metadata record describing an atlas problem resource. Source-preserving metadata for problem isolated-convolution. See the original record for evidence and limitations.",
+  "description": "NaN metadata entry for the problem \"Isolated FFT versus direct nonperiodic convolution\". Problem family: gravity. Reading chapter: gravity-boundaries. Published availability label: saved-output.",
   "developed_by": [
     "Hiroshi Koyama (NaN metadata)"
   ],
@@ -98,6 +107,12 @@
         "access_level": "Open"
       }
     },
+    "citation": {
+      "scope": "Metadata entry; underlying sources retain their own authorship and citations.",
+      "title": "Isolated FFT versus direct nonperiodic convolution",
+      "url": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#NMA-P-000068"
+    },
+    "coverage": "Resource metadata for problem isolated-convolution. Original Japanese/English records and scientific evidence scope are retained.",
     "discoverability": {
       "authors": [
         {
@@ -160,12 +175,13 @@
         "updated_date": "2026-12-21"
       },
       "dataset_description": {
-        "dataset_summary": "Metadata record for problem isolated-convolution. Original scientific scope and rights are retained.",
+        "dataset_summary": "NaN metadata entry for the problem \"Isolated FFT versus direct nonperiodic convolution\". Problem family: gravity. Reading chapter: gravity-boundaries. Published availability label: saved-output.",
         "keywords": [
           "problem",
           "isolated-convolution",
           "孤立FFTと非周期直接畳み込み",
-          "Isolated FFT versus direct nonperiodic convolution"
+          "Isolated FFT versus direct nonperiodic convolution",
+          "NMA-P-000068"
         ]
       },
       "dataset_publisher": {
@@ -195,12 +211,36 @@
         "state": "Published"
       }
     },
+    "encoding": "UTF-8",
+    "formats": [
+      "JSON",
+      "Markdown"
+    ],
+    "product_type": "Data",
+    "schema_fields": [
+      "xCard",
+      "id",
+      "name",
+      "description",
+      "science",
+      "keywords",
+      "developed_by",
+      "persistent_id",
+      "relationships",
+      "io_contract",
+      "extension",
+      "atlas"
+    ],
     "supports_accessibility": "Yes",
     "supports_ai_usability": "No",
     "supports_discoverability": "Yes",
     "supports_governed_use": "No",
     "supports_interoperability": "No",
-    "supports_reusability": "No"
+    "supports_reusability": "No",
+    "use_governance": {
+      "policy_url": "https://hrkoyama.github.io/rights/",
+      "scope": "Consult original per-resource terms before reuse. No blanket permission for AI training or third-party redistribution is inferred."
+    }
   },
   "id": "NMA-P-000068",
   "io_contract": {
@@ -221,11 +261,21 @@
     "problem",
     "isolated-convolution",
     "孤立FFTと非周期直接畳み込み",
-    "Isolated FFT versus direct nonperiodic convolution"
+    "Isolated FFT versus direct nonperiodic convolution",
+    "NMA-P-000068"
   ],
   "last_updated": "2026-12-21",
+  "license": {
+    "name": "Per-resource terms; no blanket license asserted",
+    "spdx_id": "NOASSERTION",
+    "url": "https://hrkoyama.github.io/rights/"
+  },
   "name": "Isolated FFT versus direct nonperiodic convolution",
   "persistent_id": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#NMA-P-000068",
+  "provider": {
+    "organization": "NaN — Numerical Methods Atlas",
+    "url": "https://hrkoyama.github.io/numerical-methods-atlas/"
+  },
   "relationships": [],
   "science": [
     "applied-mathematics",
@@ -242,7 +292,7 @@
 
 # Isolated FFT versus direct nonperiodic convolution
 
-Metadata record describing an atlas problem resource. Source-preserving metadata for problem isolated-convolution. See the original record for evidence and limitations.
+NaN metadata entry for the problem "Isolated FFT versus direct nonperiodic convolution". Problem family: gravity. Reading chapter: gravity-boundaries. Published availability label: saved-output.
 
 ## Identity and scope
 

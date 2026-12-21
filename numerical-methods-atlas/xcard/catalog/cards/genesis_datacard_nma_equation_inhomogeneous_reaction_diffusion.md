@@ -2,9 +2,12 @@
 {
   "atlas": {
     "description": {
-      "en": "Separate temporal errors relative to the same nonperiodic finite-difference system from spatial errors relative to the continuous exact family.",
+      "en": "Metadata record describing an atlas equation resource. Separate temporal errors relative to the same nonperiodic finite-difference system from spatial errors relative to the continuous exact family.",
       "ja": "同じ非周期有限差分系に対する時間誤差と、連続厳密解に対する空間誤差を分けます。"
     },
+    "discovery_description_sources": [
+      "/atlas/name"
+    ],
     "legacy_id": "inhomogeneous-reaction-diffusion",
     "metadata_author_scope": "Authors/contact describe the atlas metadata, not authorship of third-party publications or software.",
     "missing_metadata": [
@@ -19,6 +22,10 @@
     "name": {
       "en": "Linear reaction-diffusion with inhomogeneous boundaries",
       "ja": "非同次境界を持つ線形反応拡散"
+    },
+    "original_metadata_description": {
+      "en": "Separate temporal errors relative to the same nonperiodic finite-difference system from spatial errors relative to the continuous exact family.",
+      "ja": "同じ非周期有限差分系に対する時間誤差と、連続厳密解に対する空間誤差を分けます。"
     },
     "records": [
       {
@@ -75,6 +82,12 @@
         "access_level": "Open"
       }
     },
+    "citation": {
+      "scope": "Metadata entry; underlying sources retain their own authorship and citations.",
+      "title": "Linear reaction-diffusion with inhomogeneous boundaries",
+      "url": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#nma-equation-inhomogeneous-reaction-diffusion"
+    },
+    "coverage": "Resource metadata for equation inhomogeneous-reaction-diffusion. Original Japanese/English records and scientific evidence scope are retained.",
     "discoverability": {
       "authors": [
         {
@@ -137,12 +150,13 @@
         "updated_date": "2026-12-21"
       },
       "dataset_description": {
-        "dataset_summary": "Metadata record for equation inhomogeneous-reaction-diffusion. Original scientific scope and rights are retained.",
+        "dataset_summary": "Metadata record describing an atlas equation resource. Separate temporal errors relative to the same nonperiodic finite-difference system from spatial errors relative to the continuous exact family.",
         "keywords": [
           "equation",
           "inhomogeneous-reaction-diffusion",
           "非同次境界を持つ線形反応拡散",
-          "Linear reaction-diffusion with inhomogeneous boundaries"
+          "Linear reaction-diffusion with inhomogeneous boundaries",
+          "nma-equation-inhomogeneous-reaction-diffusion"
         ]
       },
       "dataset_publisher": {
@@ -172,12 +186,36 @@
         "state": "Published"
       }
     },
+    "encoding": "UTF-8",
+    "formats": [
+      "JSON",
+      "Markdown"
+    ],
+    "product_type": "Data",
+    "schema_fields": [
+      "xCard",
+      "id",
+      "name",
+      "description",
+      "science",
+      "keywords",
+      "developed_by",
+      "persistent_id",
+      "relationships",
+      "io_contract",
+      "extension",
+      "atlas"
+    ],
     "supports_accessibility": "Yes",
     "supports_ai_usability": "No",
     "supports_discoverability": "Yes",
     "supports_governed_use": "No",
     "supports_interoperability": "No",
-    "supports_reusability": "No"
+    "supports_reusability": "No",
+    "use_governance": {
+      "policy_url": "https://hrkoyama.github.io/rights/",
+      "scope": "Consult original per-resource terms before reuse. No blanket permission for AI training or third-party redistribution is inferred."
+    }
   },
   "id": "nma-equation-inhomogeneous-reaction-diffusion",
   "io_contract": {
@@ -198,11 +236,21 @@
     "equation",
     "inhomogeneous-reaction-diffusion",
     "非同次境界を持つ線形反応拡散",
-    "Linear reaction-diffusion with inhomogeneous boundaries"
+    "Linear reaction-diffusion with inhomogeneous boundaries",
+    "nma-equation-inhomogeneous-reaction-diffusion"
   ],
   "last_updated": "2026-12-21",
+  "license": {
+    "name": "Per-resource terms; no blanket license asserted",
+    "spdx_id": "NOASSERTION",
+    "url": "https://hrkoyama.github.io/rights/"
+  },
   "name": "Linear reaction-diffusion with inhomogeneous boundaries",
   "persistent_id": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#nma-equation-inhomogeneous-reaction-diffusion",
+  "provider": {
+    "organization": "NaN — Numerical Methods Atlas",
+    "url": "https://hrkoyama.github.io/numerical-methods-atlas/"
+  },
   "relationships": [
     {
       "target": "NMA-C-000164",

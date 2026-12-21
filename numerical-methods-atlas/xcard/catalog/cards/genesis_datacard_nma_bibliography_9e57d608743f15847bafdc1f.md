@@ -3,8 +3,14 @@
   "atlas": {
     "bibliographic_key": "10.1021/j100540a008",
     "description": {
-      "en": "Selected original article pp2343–2345, section III A–C, equations8–21 and algorithm0–3. Full paper and earlier1976 derivation unread. Numerical evidence is restricted to the immigration–death case."
+      "en": "Metadata record describing an atlas bibliography resource. Selected original article pp2343–2345, section III A–C, equations8–21 and algorithm0–3. Full paper and earlier1976 derivation unread. Numerical evidence is restricted to the immigration–death case. Authors as recorded: Daniel T. Gillespie. Publication year: 1977. DOI: 10.1021/j100540a008. This is a bibliographic metadata record; it does not grant access or assert reproduction of the cited work."
     },
+    "discovery_description_sources": [
+      "/atlas/name",
+      "/atlas/records/0/author",
+      "/atlas/records/0/year",
+      "/atlas/records/0/doi"
+    ],
     "legacy_id": "9e57d608743f15847bafdc1f",
     "metadata_author_scope": "Authors/contact describe the atlas metadata, not authorship of third-party publications or software.",
     "missing_metadata": [
@@ -18,6 +24,9 @@
     },
     "name": {
       "en": "Exact stochastic simulation of coupled chemical reactions"
+    },
+    "original_metadata_description": {
+      "en": "Selected original article pp2343–2345, section III A–C, equations8–21 and algorithm0–3. Full paper and earlier1976 derivation unread. Numerical evidence is restricted to the immigration–death case."
     },
     "records": [
       {
@@ -48,7 +57,7 @@
     "urls": {},
     "verification_scope": "Metadata conversion only. Saved results are inherited evidence; no new scientific execution or full-text review."
   },
-  "description": "Metadata record describing an atlas bibliography resource. Selected original article pp2343–2345, section III A–C, equations8–21 and algorithm0–3. Full paper and earlier1976 derivation unread. Numerical evidence is restricted to the immigration–death case.",
+  "description": "Metadata record describing an atlas bibliography resource. Selected original article pp2343–2345, section III A–C, equations8–21 and algorithm0–3. Full paper and earlier1976 derivation unread. Numerical evidence is restricted to the immigration–death case. Authors as recorded: Daniel T. Gillespie. Publication year: 1977. DOI: 10.1021/j100540a008. This is a bibliographic metadata record; it does not grant access or assert reproduction of the cited work.",
   "developed_by": [
     "Hiroshi Koyama (NaN metadata)"
   ],
@@ -61,6 +70,12 @@
         "access_level": "Open"
       }
     },
+    "citation": {
+      "scope": "Metadata entry; underlying sources retain their own authorship and citations.",
+      "title": "Exact stochastic simulation of coupled chemical reactions",
+      "url": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#nma-bibliography-9e57d608743f15847bafdc1f"
+    },
+    "coverage": "Resource metadata for bibliography 9e57d608743f15847bafdc1f. Original Japanese/English records and scientific evidence scope are retained.",
     "discoverability": {
       "authors": [
         {
@@ -123,11 +138,12 @@
         "updated_date": "2026-12-21"
       },
       "dataset_description": {
-        "dataset_summary": "Metadata record for bibliography 9e57d608743f15847bafdc1f. Original scientific scope and rights are retained.",
+        "dataset_summary": "Metadata record describing an atlas bibliography resource. Selected original article pp2343–2345, section III A–C, equations8–21 and algorithm0–3. Full paper and earlier1976 derivation unread. Numerical evidence is restricted to the immigration–death case. Authors as recorded: Daniel T. Gillespie. Publication year: 1977. DOI: 10.1021/j100540a008. This is a bibliographic metadata record; it does not grant access or assert reproduction of the cited work.",
         "keywords": [
           "bibliography",
           "9e57d608743f15847bafdc1f",
-          "Exact stochastic simulation of coupled chemical reactions"
+          "Exact stochastic simulation of coupled chemical reactions",
+          "nma-bibliography-9e57d608743f15847bafdc1f"
         ]
       },
       "dataset_publisher": {
@@ -157,12 +173,36 @@
         "state": "Published"
       }
     },
+    "encoding": "UTF-8",
+    "formats": [
+      "JSON",
+      "Markdown"
+    ],
+    "product_type": "Data",
+    "schema_fields": [
+      "xCard",
+      "id",
+      "name",
+      "description",
+      "science",
+      "keywords",
+      "developed_by",
+      "persistent_id",
+      "relationships",
+      "io_contract",
+      "extension",
+      "atlas"
+    ],
     "supports_accessibility": "Yes",
     "supports_ai_usability": "No",
     "supports_discoverability": "Yes",
     "supports_governed_use": "No",
     "supports_interoperability": "No",
-    "supports_reusability": "No"
+    "supports_reusability": "No",
+    "use_governance": {
+      "policy_url": "https://hrkoyama.github.io/rights/",
+      "scope": "Consult original per-resource terms before reuse. No blanket permission for AI training or third-party redistribution is inferred."
+    }
   },
   "id": "nma-bibliography-9e57d608743f15847bafdc1f",
   "io_contract": {
@@ -182,11 +222,21 @@
   "keywords": [
     "bibliography",
     "9e57d608743f15847bafdc1f",
-    "Exact stochastic simulation of coupled chemical reactions"
+    "Exact stochastic simulation of coupled chemical reactions",
+    "nma-bibliography-9e57d608743f15847bafdc1f"
   ],
   "last_updated": "2026-12-21",
+  "license": {
+    "name": "Per-resource terms; no blanket license asserted",
+    "spdx_id": "NOASSERTION",
+    "url": "https://hrkoyama.github.io/rights/"
+  },
   "name": "Exact stochastic simulation of coupled chemical reactions",
   "persistent_id": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#nma-bibliography-9e57d608743f15847bafdc1f",
+  "provider": {
+    "organization": "NaN — Numerical Methods Atlas",
+    "url": "https://hrkoyama.github.io/numerical-methods-atlas/"
+  },
   "relationships": [],
   "science": [
     "applied-mathematics",
@@ -203,7 +253,7 @@
 
 # Exact stochastic simulation of coupled chemical reactions
 
-Metadata record describing an atlas bibliography resource. Selected original article pp2343–2345, section III A–C, equations8–21 and algorithm0–3. Full paper and earlier1976 derivation unread. Numerical evidence is restricted to the immigration–death case.
+Metadata record describing an atlas bibliography resource. Selected original article pp2343–2345, section III A–C, equations8–21 and algorithm0–3. Full paper and earlier1976 derivation unread. Numerical evidence is restricted to the immigration–death case. Authors as recorded: Daniel T. Gillespie. Publication year: 1977. DOI: 10.1021/j100540a008. This is a bibliographic metadata record; it does not grant access or assert reproduction of the cited work.
 
 ## Identity and scope
 

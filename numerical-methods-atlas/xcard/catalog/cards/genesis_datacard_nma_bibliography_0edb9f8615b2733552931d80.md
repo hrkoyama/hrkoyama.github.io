@@ -3,8 +3,14 @@
   "atlas": {
     "bibliographic_key": "https://www.astro.phys.s.chiba-u.ac.jp/cans/doc/riemann.html",
     "description": {
-      "en": "Source-preserving metadata for bibliography 0edb9f8615b2733552931d80. See the original record for evidence and limitations."
+      "en": "NaN metadata entry for the bibliography \"CANS+ 1.4: approximate Riemann solvers for MHD, HLLD section\". Authors as recorded: T. Miyoshi, T. Minoshima and Y. Matsumoto. Publication year: 2026. Recorded source review scope: Publication year is unverified;2026 is the consultation year. Consulted official author equations(14),(18),(45)–(75) on states, coupling, four intermediate states and flux selection. The chapter derives a vector-tangential form in the local code’s eight-component ordering; no full-paper audit or CANS computation. This is a bibliographic metadata record; it does not grant access or assert reproduction of the cited work."
     },
+    "discovery_description_sources": [
+      "/atlas/name",
+      "/atlas/records/0/author",
+      "/atlas/records/0/year",
+      "/atlas/records/0/source_review/scope"
+    ],
     "legacy_id": "0edb9f8615b2733552931d80",
     "metadata_author_scope": "Authors/contact describe the atlas metadata, not authorship of third-party publications or software.",
     "missing_metadata": [
@@ -18,6 +24,9 @@
     },
     "name": {
       "en": "CANS+ 1.4: approximate Riemann solvers for MHD, HLLD section"
+    },
+    "original_metadata_description": {
+      "en": "Source-preserving metadata for bibliography 0edb9f8615b2733552931d80. See the original record for evidence and limitations."
     },
     "records": [
       {
@@ -55,7 +64,7 @@
     "urls": {},
     "verification_scope": "Metadata conversion only. Saved results are inherited evidence; no new scientific execution or full-text review."
   },
-  "description": "Metadata record describing an atlas bibliography resource. Source-preserving metadata for bibliography 0edb9f8615b2733552931d80. See the original record for evidence and limitations.",
+  "description": "NaN metadata entry for the bibliography \"CANS+ 1.4: approximate Riemann solvers for MHD, HLLD section\". Authors as recorded: T. Miyoshi, T. Minoshima and Y. Matsumoto. Publication year: 2026. Recorded source review scope: Publication year is unverified;2026 is the consultation year. Consulted official author equations(14),(18),(45)–(75) on states, coupling, four intermediate states and flux selection. The chapter derives a vector-tangential form in the local code’s eight-component ordering; no full-paper audit or CANS computation. This is a bibliographic metadata record; it does not grant access or assert reproduction of the cited work.",
   "developed_by": [
     "Hiroshi Koyama (NaN metadata)"
   ],
@@ -68,6 +77,12 @@
         "access_level": "Open"
       }
     },
+    "citation": {
+      "scope": "Metadata entry; underlying sources retain their own authorship and citations.",
+      "title": "CANS+ 1.4: approximate Riemann solvers for MHD, HLLD section",
+      "url": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#nma-bibliography-0edb9f8615b2733552931d80"
+    },
+    "coverage": "Resource metadata for bibliography 0edb9f8615b2733552931d80. Original Japanese/English records and scientific evidence scope are retained.",
     "discoverability": {
       "authors": [
         {
@@ -130,11 +145,12 @@
         "updated_date": "2026-12-21"
       },
       "dataset_description": {
-        "dataset_summary": "Metadata record for bibliography 0edb9f8615b2733552931d80. Original scientific scope and rights are retained.",
+        "dataset_summary": "NaN metadata entry for the bibliography \"CANS+ 1.4: approximate Riemann solvers for MHD, HLLD section\". Authors as recorded: T. Miyoshi, T. Minoshima and Y. Matsumoto. Publication year: 2026. Recorded source review scope: Publication year is unverified;2026 is the consultation year. Consulted official author equations(14),(18),(45)–(75) on states, coupling, four intermediate states and flux selection. The chapter derives a vector-tangential form in the local code’s eight-component ordering; no full-paper audit or CANS computation. This is a bibliographic metadata record; it does not grant access or assert reproduction of the cited work.",
         "keywords": [
           "bibliography",
           "0edb9f8615b2733552931d80",
-          "CANS+ 1.4: approximate Riemann solvers for MHD, HLLD section"
+          "CANS+ 1.4: approximate Riemann solvers for MHD, HLLD section",
+          "nma-bibliography-0edb9f8615b2733552931d80"
         ]
       },
       "dataset_publisher": {
@@ -164,12 +180,36 @@
         "state": "Published"
       }
     },
+    "encoding": "UTF-8",
+    "formats": [
+      "JSON",
+      "Markdown"
+    ],
+    "product_type": "Data",
+    "schema_fields": [
+      "xCard",
+      "id",
+      "name",
+      "description",
+      "science",
+      "keywords",
+      "developed_by",
+      "persistent_id",
+      "relationships",
+      "io_contract",
+      "extension",
+      "atlas"
+    ],
     "supports_accessibility": "Yes",
     "supports_ai_usability": "No",
     "supports_discoverability": "Yes",
     "supports_governed_use": "No",
     "supports_interoperability": "No",
-    "supports_reusability": "No"
+    "supports_reusability": "No",
+    "use_governance": {
+      "policy_url": "https://hrkoyama.github.io/rights/",
+      "scope": "Consult original per-resource terms before reuse. No blanket permission for AI training or third-party redistribution is inferred."
+    }
   },
   "id": "nma-bibliography-0edb9f8615b2733552931d80",
   "io_contract": {
@@ -189,11 +229,21 @@
   "keywords": [
     "bibliography",
     "0edb9f8615b2733552931d80",
-    "CANS+ 1.4: approximate Riemann solvers for MHD, HLLD section"
+    "CANS+ 1.4: approximate Riemann solvers for MHD, HLLD section",
+    "nma-bibliography-0edb9f8615b2733552931d80"
   ],
   "last_updated": "2026-12-21",
+  "license": {
+    "name": "Per-resource terms; no blanket license asserted",
+    "spdx_id": "NOASSERTION",
+    "url": "https://hrkoyama.github.io/rights/"
+  },
   "name": "CANS+ 1.4: approximate Riemann solvers for MHD, HLLD section",
   "persistent_id": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#nma-bibliography-0edb9f8615b2733552931d80",
+  "provider": {
+    "organization": "NaN — Numerical Methods Atlas",
+    "url": "https://hrkoyama.github.io/numerical-methods-atlas/"
+  },
   "relationships": [],
   "science": [
     "applied-mathematics",
@@ -210,7 +260,7 @@
 
 # CANS+ 1.4: approximate Riemann solvers for MHD, HLLD section
 
-Metadata record describing an atlas bibliography resource. Source-preserving metadata for bibliography 0edb9f8615b2733552931d80. See the original record for evidence and limitations.
+NaN metadata entry for the bibliography "CANS+ 1.4: approximate Riemann solvers for MHD, HLLD section". Authors as recorded: T. Miyoshi, T. Minoshima and Y. Matsumoto. Publication year: 2026. Recorded source review scope: Publication year is unverified;2026 is the consultation year. Consulted official author equations(14),(18),(45)–(75) on states, coupling, four intermediate states and flux selection. The chapter derives a vector-tangential form in the local code’s eight-component ordering; no full-paper audit or CANS computation. This is a bibliographic metadata record; it does not grant access or assert reproduction of the cited work.
 
 ## Identity and scope
 

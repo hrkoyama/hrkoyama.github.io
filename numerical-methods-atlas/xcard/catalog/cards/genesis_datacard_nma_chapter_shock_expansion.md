@@ -2,8 +2,19 @@
 {
   "atlas": {
     "description": {
-      "en": "Source-preserving metadata for chapter shock-expansion. See the original record for evidence and limitations."
+      "en": "NaN metadata entry for the chapter \"Traced PPM, AUSM variants and curved bow shocks\". Linked methods: Limited PPM reconstruction; HLLC; HLLE / Einfeldt wave speeds; AUSM-family flux splitting; Roe; HLLE / Einfeldt wave speeds; AUSM-family flux splitting; Rotated-hybrid Riemann solver. Scope of linked resources: Methods used by this problem’s stored comparison data or corresponding public checks, rather than added solely for general applicability. Linked equations: Compressible Euler equations; Compressible Euler equations. Scope of linked resources: The one-dimensional conservative form. Consult each test for its equation of state, initial data and boundaries. Representative equations related to this problem. See the image/problem conditions and each execution example for initial conditions, boundary conditions and parameters. Linked references: One-dimensional strong pressure jump — references and comparison conditions; Cylinder-forebody bow shock — references and comparison conditions. Scope of linked resources: A semi-analytic Riemann reference is stored for this strong pressure jump. Its initial states differ from the library's standard Sod problem. Linked figures: One-dimensional strong pressure jump; Cylinder-forebody bow shock. Scope of linked resources: Representative test-problem figure; the problem page records conditions and provenance."
     },
+    "discovery_description_sources": [
+      "/atlas/name",
+      "/atlas/records/0/resource_navigation/groups/methods",
+      "/atlas/records/0/resource_navigation/groups/methods",
+      "/atlas/records/0/resource_navigation/groups/equations",
+      "/atlas/records/0/resource_navigation/groups/equations",
+      "/atlas/records/0/resource_navigation/groups/references",
+      "/atlas/records/0/resource_navigation/groups/references",
+      "/atlas/records/0/resource_navigation/groups/figures",
+      "/atlas/records/0/resource_navigation/groups/figures"
+    ],
     "legacy_id": "shock-expansion",
     "metadata_author_scope": "Authors/contact describe the atlas metadata, not authorship of third-party publications or software.",
     "missing_metadata": [
@@ -18,6 +29,9 @@
     "name": {
       "en": "Traced PPM, AUSM variants and curved bow shocks",
       "ja": "波追跡PPM、AUSM系と曲面前方の衝撃波"
+    },
+    "original_metadata_description": {
+      "en": "Source-preserving metadata for chapter shock-expansion. See the original record for evidence and limitations."
     },
     "records": [
       {
@@ -382,7 +396,7 @@
     },
     "verification_scope": "Metadata conversion only. Saved results are inherited evidence; no new scientific execution or full-text review."
   },
-  "description": "Metadata record describing an atlas chapter resource. Source-preserving metadata for chapter shock-expansion. See the original record for evidence and limitations.",
+  "description": "NaN metadata entry for the chapter \"Traced PPM, AUSM variants and curved bow shocks\". Linked methods: Limited PPM reconstruction; HLLC; HLLE / Einfeldt wave speeds; AUSM-family flux splitting; Roe; HLLE / Einfeldt wave speeds; AUSM-family flux splitting; Rotated-hybrid Riemann solver. Scope of linked resources: Methods used by this problem’s stored comparison data or corresponding public checks, rather than added solely for general applicability. Linked equations: Compressible Euler equations; Compressible Euler equations. Scope of linked resources: The one-dimensional conservative form. Consult each test for its equation of state, initial data and boundaries. Representative equations related to this problem. See the image/problem conditions and each execution example for initial conditions, boundary conditions and parameters. Linked references: One-dimensional strong pressure jump — references and comparison conditions; Cylinder-forebody bow shock — references and comparison conditions. Scope of linked resources: A semi-analytic Riemann reference is stored for this strong pressure jump. Its initial states differ from the library's standard Sod problem. Linked figures: One-dimensional strong pressure jump; Cylinder-forebody bow shock. Scope of linked resources: Representative test-problem figure; the problem page records conditions and provenance.",
   "developed_by": [
     "Hiroshi Koyama (NaN metadata)"
   ],
@@ -395,6 +409,12 @@
         "access_level": "Open"
       }
     },
+    "citation": {
+      "scope": "Metadata entry; underlying sources retain their own authorship and citations.",
+      "title": "Traced PPM, AUSM variants and curved bow shocks",
+      "url": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#nma-chapter-shock-expansion"
+    },
+    "coverage": "Resource metadata for chapter shock-expansion. Original Japanese/English records and scientific evidence scope are retained.",
     "discoverability": {
       "authors": [
         {
@@ -457,12 +477,13 @@
         "updated_date": "2026-12-21"
       },
       "dataset_description": {
-        "dataset_summary": "Metadata record for chapter shock-expansion. Original scientific scope and rights are retained.",
+        "dataset_summary": "NaN metadata entry for the chapter \"Traced PPM, AUSM variants and curved bow shocks\". Linked methods: Limited PPM reconstruction; HLLC; HLLE / Einfeldt wave speeds; AUSM-family flux splitting; Roe; HLLE / Einfeldt wave speeds; AUSM-family flux splitting; Rotated-hybrid Riemann solver. Scope of linked resources: Methods used by this problem’s stored comparison data or corresponding public checks, rather than added solely for general applicability. Linked equations: Compressible Euler equations; Compressible Euler equations. Scope of linked resources: The one-dimensional conservative form. Consult each test for its equation of state, initial data and boundaries. Representative equations related to this problem. See the image/problem conditions and each execution example for initial conditions, boundary conditions and parameters. Linked references: One-dimensional strong pressure jump — references and comparison conditions; Cylinder-forebody bow shock — references and comparison conditions. Scope of linked resources: A semi-analytic Riemann reference is stored for this strong pressure jump. Its initial states differ from the library's standard Sod problem. Linked figures: One-dimensional strong pressure jump; Cylinder-forebody bow shock. Scope of linked resources: Representative test-problem figure; the problem page records conditions and provenance.",
         "keywords": [
           "chapter",
           "shock-expansion",
           "波追跡PPM、AUSM系と曲面前方の衝撃波",
-          "Traced PPM, AUSM variants and curved bow shocks"
+          "Traced PPM, AUSM variants and curved bow shocks",
+          "nma-chapter-shock-expansion"
         ]
       },
       "dataset_publisher": {
@@ -492,12 +513,36 @@
         "state": "Published"
       }
     },
+    "encoding": "UTF-8",
+    "formats": [
+      "JSON",
+      "Markdown"
+    ],
+    "product_type": "Data",
+    "schema_fields": [
+      "xCard",
+      "id",
+      "name",
+      "description",
+      "science",
+      "keywords",
+      "developed_by",
+      "persistent_id",
+      "relationships",
+      "io_contract",
+      "extension",
+      "atlas"
+    ],
     "supports_accessibility": "Yes",
     "supports_ai_usability": "No",
     "supports_discoverability": "Yes",
     "supports_governed_use": "No",
     "supports_interoperability": "No",
-    "supports_reusability": "No"
+    "supports_reusability": "No",
+    "use_governance": {
+      "policy_url": "https://hrkoyama.github.io/rights/",
+      "scope": "Consult original per-resource terms before reuse. No blanket permission for AI training or third-party redistribution is inferred."
+    }
   },
   "id": "nma-chapter-shock-expansion",
   "io_contract": {
@@ -518,11 +563,21 @@
     "chapter",
     "shock-expansion",
     "波追跡PPM、AUSM系と曲面前方の衝撃波",
-    "Traced PPM, AUSM variants and curved bow shocks"
+    "Traced PPM, AUSM variants and curved bow shocks",
+    "nma-chapter-shock-expansion"
   ],
   "last_updated": "2026-12-21",
+  "license": {
+    "name": "Per-resource terms; no blanket license asserted",
+    "spdx_id": "NOASSERTION",
+    "url": "https://hrkoyama.github.io/rights/"
+  },
   "name": "Traced PPM, AUSM variants and curved bow shocks",
   "persistent_id": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#nma-chapter-shock-expansion",
+  "provider": {
+    "organization": "NaN — Numerical Methods Atlas",
+    "url": "https://hrkoyama.github.io/numerical-methods-atlas/"
+  },
   "relationships": [],
   "science": [
     "applied-mathematics",
@@ -539,7 +594,7 @@
 
 # Traced PPM, AUSM variants and curved bow shocks
 
-Metadata record describing an atlas chapter resource. Source-preserving metadata for chapter shock-expansion. See the original record for evidence and limitations.
+NaN metadata entry for the chapter "Traced PPM, AUSM variants and curved bow shocks". Linked methods: Limited PPM reconstruction; HLLC; HLLE / Einfeldt wave speeds; AUSM-family flux splitting; Roe; HLLE / Einfeldt wave speeds; AUSM-family flux splitting; Rotated-hybrid Riemann solver. Scope of linked resources: Methods used by this problem’s stored comparison data or corresponding public checks, rather than added solely for general applicability. Linked equations: Compressible Euler equations; Compressible Euler equations. Scope of linked resources: The one-dimensional conservative form. Consult each test for its equation of state, initial data and boundaries. Representative equations related to this problem. See the image/problem conditions and each execution example for initial conditions, boundary conditions and parameters. Linked references: One-dimensional strong pressure jump — references and comparison conditions; Cylinder-forebody bow shock — references and comparison conditions. Scope of linked resources: A semi-analytic Riemann reference is stored for this strong pressure jump. Its initial states differ from the library's standard Sod problem. Linked figures: One-dimensional strong pressure jump; Cylinder-forebody bow shock. Scope of linked resources: Representative test-problem figure; the problem page records conditions and provenance.
 
 ## Identity and scope
 

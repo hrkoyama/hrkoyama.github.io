@@ -2,9 +2,13 @@
 {
   "atlas": {
     "description": {
-      "en": "Evaluate stable transformed products with a finite full-endpoint trapezoidal sum.",
+      "en": "Metadata record describing an atlas method resource. Evaluate stable transformed products with a finite full-endpoint trapezoidal sum. Distinguish continuous finite-window tails from finite-sum errors. No bound on an omitted infinite-grid sum is claimed.",
       "ja": "安定な変換積を有限の全端点重み台形和で評価します。"
     },
+    "discovery_description_sources": [
+      "/atlas/name",
+      "/atlas/records/0/limitations"
+    ],
     "legacy_id": "tanh-sinh",
     "metadata_author_scope": "Authors/contact describe the atlas metadata, not authorship of third-party publications or software.",
     "missing_metadata": [
@@ -19,6 +23,10 @@
     "name": {
       "en": "Tanh–sinh double-exponential quadrature",
       "ja": "tanh–sinh二重指数求積"
+    },
+    "original_metadata_description": {
+      "en": "Evaluate stable transformed products with a finite full-endpoint trapezoidal sum.",
+      "ja": "安定な変換積を有限の全端点重み台形和で評価します。"
     },
     "records": [
       {
@@ -141,7 +149,7 @@
     },
     "verification_scope": "Metadata conversion only. Saved results are inherited evidence; no new scientific execution or full-text review."
   },
-  "description": "Metadata record describing an atlas method resource. Evaluate stable transformed products with a finite full-endpoint trapezoidal sum.",
+  "description": "Metadata record describing an atlas method resource. Evaluate stable transformed products with a finite full-endpoint trapezoidal sum. Distinguish continuous finite-window tails from finite-sum errors. No bound on an omitted infinite-grid sum is claimed.",
   "developed_by": [
     "Hiroshi Koyama (NaN metadata)"
   ],
@@ -154,6 +162,12 @@
         "access_level": "Open"
       }
     },
+    "citation": {
+      "scope": "Metadata entry; underlying sources retain their own authorship and citations.",
+      "title": "Tanh–sinh double-exponential quadrature",
+      "url": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#nma-method-tanh-sinh"
+    },
+    "coverage": "Resource metadata for method tanh-sinh. Original Japanese/English records and scientific evidence scope are retained.",
     "discoverability": {
       "authors": [
         {
@@ -216,12 +230,13 @@
         "updated_date": "2026-12-21"
       },
       "dataset_description": {
-        "dataset_summary": "Metadata record for method tanh-sinh. Original scientific scope and rights are retained.",
+        "dataset_summary": "Metadata record describing an atlas method resource. Evaluate stable transformed products with a finite full-endpoint trapezoidal sum. Distinguish continuous finite-window tails from finite-sum errors. No bound on an omitted infinite-grid sum is claimed.",
         "keywords": [
           "method",
           "tanh-sinh",
           "tanh–sinh二重指数求積",
-          "Tanh–sinh double-exponential quadrature"
+          "Tanh–sinh double-exponential quadrature",
+          "nma-method-tanh-sinh"
         ]
       },
       "dataset_publisher": {
@@ -251,12 +266,36 @@
         "state": "Published"
       }
     },
+    "encoding": "UTF-8",
+    "formats": [
+      "JSON",
+      "Markdown"
+    ],
+    "product_type": "Data",
+    "schema_fields": [
+      "xCard",
+      "id",
+      "name",
+      "description",
+      "science",
+      "keywords",
+      "developed_by",
+      "persistent_id",
+      "relationships",
+      "io_contract",
+      "extension",
+      "atlas"
+    ],
     "supports_accessibility": "Yes",
     "supports_ai_usability": "No",
     "supports_discoverability": "Yes",
     "supports_governed_use": "No",
     "supports_interoperability": "No",
-    "supports_reusability": "No"
+    "supports_reusability": "No",
+    "use_governance": {
+      "policy_url": "https://hrkoyama.github.io/rights/",
+      "scope": "Consult original per-resource terms before reuse. No blanket permission for AI training or third-party redistribution is inferred."
+    }
   },
   "id": "nma-method-tanh-sinh",
   "io_contract": {
@@ -277,11 +316,21 @@
     "method",
     "tanh-sinh",
     "tanh–sinh二重指数求積",
-    "Tanh–sinh double-exponential quadrature"
+    "Tanh–sinh double-exponential quadrature",
+    "nma-method-tanh-sinh"
   ],
   "last_updated": "2026-12-21",
+  "license": {
+    "name": "Per-resource terms; no blanket license asserted",
+    "spdx_id": "NOASSERTION",
+    "url": "https://hrkoyama.github.io/rights/"
+  },
   "name": "Tanh–sinh double-exponential quadrature",
   "persistent_id": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#nma-method-tanh-sinh",
+  "provider": {
+    "organization": "NaN — Numerical Methods Atlas",
+    "url": "https://hrkoyama.github.io/numerical-methods-atlas/"
+  },
   "relationships": [],
   "science": [
     "applied-mathematics",
@@ -298,7 +347,7 @@
 
 # Tanh–sinh double-exponential quadrature
 
-Metadata record describing an atlas method resource. Evaluate stable transformed products with a finite full-endpoint trapezoidal sum.
+Metadata record describing an atlas method resource. Evaluate stable transformed products with a finite full-endpoint trapezoidal sum. Distinguish continuous finite-window tails from finite-sum errors. No bound on an omitted infinite-grid sum is claimed.
 
 ## Identity and scope
 

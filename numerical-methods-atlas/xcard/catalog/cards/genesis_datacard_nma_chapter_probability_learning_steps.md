@@ -2,8 +2,14 @@
 {
   "atlas": {
     "description": {
-      "en": "Source-preserving metadata for chapter probability-learning-steps. See the original record for evidence and limitations."
+      "en": "NaN metadata entry for the chapter \"Stochastic processes and learning: transitions, losses and updates\". Linked methods: PINNs and neural operators; Gillespie direct stochastic simulation (SSA). Linked code: Tiny FNO on held-out heat problems; Poisson PINN: independent grid error; PINNs and neural operators — code and checks; Immigration–death SSA: exact transient laws; Gillespie direct stochastic simulation (SSA) — code and checks. Scope of linked resources: Evaluate the same learned weights on 32/64-point grids, held-out functions and separate OOD inputs."
     },
+    "discovery_description_sources": [
+      "/atlas/name",
+      "/atlas/records/0/resource_navigation/groups/methods",
+      "/atlas/records/0/resource_navigation/groups/code",
+      "/atlas/records/0/resource_navigation/groups/code"
+    ],
     "legacy_id": "probability-learning-steps",
     "metadata_author_scope": "Authors/contact describe the atlas metadata, not authorship of third-party publications or software.",
     "missing_metadata": [
@@ -18,6 +24,9 @@
     "name": {
       "en": "Stochastic processes and learning: transitions, losses and updates",
       "ja": "確率過程と学習：遷移則・損失・更新を明示する"
+    },
+    "original_metadata_description": {
+      "en": "Source-preserving metadata for chapter probability-learning-steps. See the original record for evidence and limitations."
     },
     "records": [
       {
@@ -242,7 +251,7 @@
     },
     "verification_scope": "Metadata conversion only. Saved results are inherited evidence; no new scientific execution or full-text review."
   },
-  "description": "Metadata record describing an atlas chapter resource. Source-preserving metadata for chapter probability-learning-steps. See the original record for evidence and limitations.",
+  "description": "NaN metadata entry for the chapter \"Stochastic processes and learning: transitions, losses and updates\". Linked methods: PINNs and neural operators; Gillespie direct stochastic simulation (SSA). Linked code: Tiny FNO on held-out heat problems; Poisson PINN: independent grid error; PINNs and neural operators — code and checks; Immigration–death SSA: exact transient laws; Gillespie direct stochastic simulation (SSA) — code and checks. Scope of linked resources: Evaluate the same learned weights on 32/64-point grids, held-out functions and separate OOD inputs.",
   "developed_by": [
     "Hiroshi Koyama (NaN metadata)"
   ],
@@ -255,6 +264,12 @@
         "access_level": "Open"
       }
     },
+    "citation": {
+      "scope": "Metadata entry; underlying sources retain their own authorship and citations.",
+      "title": "Stochastic processes and learning: transitions, losses and updates",
+      "url": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#nma-chapter-probability-learning-steps"
+    },
+    "coverage": "Resource metadata for chapter probability-learning-steps. Original Japanese/English records and scientific evidence scope are retained.",
     "discoverability": {
       "authors": [
         {
@@ -317,12 +332,13 @@
         "updated_date": "2026-12-21"
       },
       "dataset_description": {
-        "dataset_summary": "Metadata record for chapter probability-learning-steps. Original scientific scope and rights are retained.",
+        "dataset_summary": "NaN metadata entry for the chapter \"Stochastic processes and learning: transitions, losses and updates\". Linked methods: PINNs and neural operators; Gillespie direct stochastic simulation (SSA). Linked code: Tiny FNO on held-out heat problems; Poisson PINN: independent grid error; PINNs and neural operators — code and checks; Immigration–death SSA: exact transient laws; Gillespie direct stochastic simulation (SSA) — code and checks. Scope of linked resources: Evaluate the same learned weights on 32/64-point grids, held-out functions and separate OOD inputs.",
         "keywords": [
           "chapter",
           "probability-learning-steps",
           "確率過程と学習：遷移則・損失・更新を明示する",
-          "Stochastic processes and learning: transitions, losses and updates"
+          "Stochastic processes and learning: transitions, losses and updates",
+          "nma-chapter-probability-learning-steps"
         ]
       },
       "dataset_publisher": {
@@ -352,12 +368,36 @@
         "state": "Published"
       }
     },
+    "encoding": "UTF-8",
+    "formats": [
+      "JSON",
+      "Markdown"
+    ],
+    "product_type": "Data",
+    "schema_fields": [
+      "xCard",
+      "id",
+      "name",
+      "description",
+      "science",
+      "keywords",
+      "developed_by",
+      "persistent_id",
+      "relationships",
+      "io_contract",
+      "extension",
+      "atlas"
+    ],
     "supports_accessibility": "Yes",
     "supports_ai_usability": "No",
     "supports_discoverability": "Yes",
     "supports_governed_use": "No",
     "supports_interoperability": "No",
-    "supports_reusability": "No"
+    "supports_reusability": "No",
+    "use_governance": {
+      "policy_url": "https://hrkoyama.github.io/rights/",
+      "scope": "Consult original per-resource terms before reuse. No blanket permission for AI training or third-party redistribution is inferred."
+    }
   },
   "id": "nma-chapter-probability-learning-steps",
   "io_contract": {
@@ -378,11 +418,21 @@
     "chapter",
     "probability-learning-steps",
     "確率過程と学習：遷移則・損失・更新を明示する",
-    "Stochastic processes and learning: transitions, losses and updates"
+    "Stochastic processes and learning: transitions, losses and updates",
+    "nma-chapter-probability-learning-steps"
   ],
   "last_updated": "2026-12-21",
+  "license": {
+    "name": "Per-resource terms; no blanket license asserted",
+    "spdx_id": "NOASSERTION",
+    "url": "https://hrkoyama.github.io/rights/"
+  },
   "name": "Stochastic processes and learning: transitions, losses and updates",
   "persistent_id": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#nma-chapter-probability-learning-steps",
+  "provider": {
+    "organization": "NaN — Numerical Methods Atlas",
+    "url": "https://hrkoyama.github.io/numerical-methods-atlas/"
+  },
   "relationships": [],
   "science": [
     "applied-mathematics",
@@ -399,7 +449,7 @@
 
 # Stochastic processes and learning: transitions, losses and updates
 
-Metadata record describing an atlas chapter resource. Source-preserving metadata for chapter probability-learning-steps. See the original record for evidence and limitations.
+NaN metadata entry for the chapter "Stochastic processes and learning: transitions, losses and updates". Linked methods: PINNs and neural operators; Gillespie direct stochastic simulation (SSA). Linked code: Tiny FNO on held-out heat problems; Poisson PINN: independent grid error; PINNs and neural operators — code and checks; Immigration–death SSA: exact transient laws; Gillespie direct stochastic simulation (SSA) — code and checks. Scope of linked resources: Evaluate the same learned weights on 32/64-point grids, held-out functions and separate OOD inputs.
 
 ## Identity and scope
 

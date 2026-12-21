@@ -2,8 +2,15 @@
 {
   "atlas": {
     "description": {
-      "en": "Source-preserving metadata for release-group mhd-convergence. See the original record for evidence and limitations."
+      "en": "NaN metadata entry for the release group \"CT and GLM: matched controls, independent checks and grid/time convergence\". Compare CT and GLM discretizations with a matched flux family, LLF coefficient, time steps and fixed physical damping. Use a constructed smooth exact solution and independent Athena++ results to separate spatial, time-integration and reference differences. Published edition: 2026-11-22. Fixed case identifiers: ct-glm-smooth-convergence; ct-glm-ot-convergence; ct-glm-constraint-control. Tests reported by the existing release record: 46."
     },
+    "discovery_description_sources": [
+      "/atlas/name",
+      "/atlas/records/0/intro",
+      "/atlas/records/0/edition",
+      "/atlas/records/0/case_ids",
+      "/atlas/records/0/passed_tests"
+    ],
     "legacy_id": "mhd-convergence",
     "metadata_author_scope": "Authors/contact describe the atlas metadata, not authorship of third-party publications or software.",
     "missing_metadata": [
@@ -18,6 +25,9 @@
     "name": {
       "en": "CT and GLM: matched controls, independent checks and grid/time convergence",
       "ja": "CTとGLM：同条件の独立照合・格子・時間収束"
+    },
+    "original_metadata_description": {
+      "en": "Source-preserving metadata for release-group mhd-convergence. See the original record for evidence and limitations."
     },
     "records": [
       {
@@ -63,7 +73,7 @@
     "urls": {},
     "verification_scope": "Metadata conversion only. Saved results are inherited evidence; no new scientific execution or full-text review."
   },
-  "description": "Metadata record describing an atlas release-group resource. Source-preserving metadata for release-group mhd-convergence. See the original record for evidence and limitations.",
+  "description": "NaN metadata entry for the release group \"CT and GLM: matched controls, independent checks and grid/time convergence\". Compare CT and GLM discretizations with a matched flux family, LLF coefficient, time steps and fixed physical damping. Use a constructed smooth exact solution and independent Athena++ results to separate spatial, time-integration and reference differences. Published edition: 2026-11-22. Fixed case identifiers: ct-glm-smooth-convergence; ct-glm-ot-convergence; ct-glm-constraint-control. Tests reported by the existing release record: 46.",
   "developed_by": [
     "Hiroshi Koyama (NaN metadata)"
   ],
@@ -76,6 +86,12 @@
         "access_level": "Open"
       }
     },
+    "citation": {
+      "scope": "Metadata entry; underlying sources retain their own authorship and citations.",
+      "title": "CT and GLM: matched controls, independent checks and grid/time convergence",
+      "url": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#nma-release-group-mhd-convergence"
+    },
+    "coverage": "Resource metadata for release-group mhd-convergence. Original Japanese/English records and scientific evidence scope are retained.",
     "discoverability": {
       "authors": [
         {
@@ -138,12 +154,13 @@
         "updated_date": "2026-12-21"
       },
       "dataset_description": {
-        "dataset_summary": "Metadata record for release-group mhd-convergence. Original scientific scope and rights are retained.",
+        "dataset_summary": "NaN metadata entry for the release group \"CT and GLM: matched controls, independent checks and grid/time convergence\". Compare CT and GLM discretizations with a matched flux family, LLF coefficient, time steps and fixed physical damping. Use a constructed smooth exact solution and independent Athena++ results to separate spatial, time-integration and reference differences. Published edition: 2026-11-22. Fixed case identifiers: ct-glm-smooth-convergence; ct-glm-ot-convergence; ct-glm-constraint-control. Tests reported by the existing release record: 46.",
         "keywords": [
           "release-group",
           "mhd-convergence",
           "CTとGLM：同条件の独立照合・格子・時間収束",
-          "CT and GLM: matched controls, independent checks and grid/time convergence"
+          "CT and GLM: matched controls, independent checks and grid/time convergence",
+          "nma-release-group-mhd-convergence"
         ]
       },
       "dataset_publisher": {
@@ -173,12 +190,36 @@
         "state": "Published"
       }
     },
+    "encoding": "UTF-8",
+    "formats": [
+      "JSON",
+      "Markdown"
+    ],
+    "product_type": "Data",
+    "schema_fields": [
+      "xCard",
+      "id",
+      "name",
+      "description",
+      "science",
+      "keywords",
+      "developed_by",
+      "persistent_id",
+      "relationships",
+      "io_contract",
+      "extension",
+      "atlas"
+    ],
     "supports_accessibility": "Yes",
     "supports_ai_usability": "No",
     "supports_discoverability": "Yes",
     "supports_governed_use": "No",
     "supports_interoperability": "No",
-    "supports_reusability": "No"
+    "supports_reusability": "No",
+    "use_governance": {
+      "policy_url": "https://hrkoyama.github.io/rights/",
+      "scope": "Consult original per-resource terms before reuse. No blanket permission for AI training or third-party redistribution is inferred."
+    }
   },
   "id": "nma-release-group-mhd-convergence",
   "io_contract": {
@@ -199,11 +240,21 @@
     "release-group",
     "mhd-convergence",
     "CTとGLM：同条件の独立照合・格子・時間収束",
-    "CT and GLM: matched controls, independent checks and grid/time convergence"
+    "CT and GLM: matched controls, independent checks and grid/time convergence",
+    "nma-release-group-mhd-convergence"
   ],
   "last_updated": "2026-12-21",
+  "license": {
+    "name": "Per-resource terms; no blanket license asserted",
+    "spdx_id": "NOASSERTION",
+    "url": "https://hrkoyama.github.io/rights/"
+  },
   "name": "CT and GLM: matched controls, independent checks and grid/time convergence",
   "persistent_id": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#nma-release-group-mhd-convergence",
+  "provider": {
+    "organization": "NaN — Numerical Methods Atlas",
+    "url": "https://hrkoyama.github.io/numerical-methods-atlas/"
+  },
   "relationships": [],
   "science": [
     "applied-mathematics",
@@ -220,7 +271,7 @@
 
 # CT and GLM: matched controls, independent checks and grid/time convergence
 
-Metadata record describing an atlas release-group resource. Source-preserving metadata for release-group mhd-convergence. See the original record for evidence and limitations.
+NaN metadata entry for the release group "CT and GLM: matched controls, independent checks and grid/time convergence". Compare CT and GLM discretizations with a matched flux family, LLF coefficient, time steps and fixed physical damping. Use a constructed smooth exact solution and independent Athena++ results to separate spatial, time-integration and reference differences. Published edition: 2026-11-22. Fixed case identifiers: ct-glm-smooth-convergence; ct-glm-ot-convergence; ct-glm-constraint-control. Tests reported by the existing release record: 46.
 
 ## Identity and scope
 

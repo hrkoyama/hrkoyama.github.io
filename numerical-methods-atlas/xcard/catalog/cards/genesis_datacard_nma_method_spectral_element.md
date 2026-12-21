@@ -2,9 +2,14 @@
 {
   "atlas": {
     "description": {
-      "en": "Continuous Galerkin elements with high-order local polynomials and GLL quadrature. A small2D Poisson example compares h/p refinement with the existing P1 FEM; related implementations include Nek5000 and nekRS.",
+      "en": "Metadata record describing an atlas method resource. Continuous Galerkin elements with high-order local polynomials and GLL quadrature. A small2D Poisson example compares h/p refinement with the existing P1 FEM; related implementations include Nek5000 and nekRS. Dimensionless: -Laplacian u=2pi²sin(pi x)sin(pi y) on[0,1]², u=0 on the boundary. Constant coefficient; affine Cartesian squares for SEM and the existing regular triangle mesh for P1 FEM. One smooth fixed problem only. Meshes, quadrature and algebraic solvers differ: no speed, complexity or universal-accuracy ranking. The diagonal GLL quadrature mass is not the exactly integrated mass of every product. No curved mesh, singular solution, incompressible flow or Nek5000/nekRS run.",
       "ja": "要素内の高次多項式とGLL求積を用いる連続Galerkin型の方法。2D Poissonのh/p収束と既存P1 FEMを軽量例で比較する。Nek5000・nekRSを関連実装として紹介。"
     },
+    "discovery_description_sources": [
+      "/atlas/name",
+      "/atlas/records/0/assumptions",
+      "/atlas/records/0/limitations"
+    ],
     "legacy_id": "spectral-element",
     "metadata_author_scope": "Authors/contact describe the atlas metadata, not authorship of third-party publications or software.",
     "missing_metadata": [
@@ -19,6 +24,10 @@
     "name": {
       "en": "Spectral element method (SEM)",
       "ja": "スペクトル要素法（SEM）"
+    },
+    "original_metadata_description": {
+      "en": "Continuous Galerkin elements with high-order local polynomials and GLL quadrature. A small2D Poisson example compares h/p refinement with the existing P1 FEM; related implementations include Nek5000 and nekRS.",
+      "ja": "要素内の高次多項式とGLL求積を用いる連続Galerkin型の方法。2D Poissonのh/p収束と既存P1 FEMを軽量例で比較する。Nek5000・nekRSを関連実装として紹介。"
     },
     "records": [
       {
@@ -156,7 +165,7 @@
     },
     "verification_scope": "Metadata conversion only. Saved results are inherited evidence; no new scientific execution or full-text review."
   },
-  "description": "Metadata record describing an atlas method resource. Continuous Galerkin elements with high-order local polynomials and GLL quadrature. A small2D Poisson example compares h/p refinement with the existing P1 FEM; related implementations include Nek5000 and nekRS.",
+  "description": "Metadata record describing an atlas method resource. Continuous Galerkin elements with high-order local polynomials and GLL quadrature. A small2D Poisson example compares h/p refinement with the existing P1 FEM; related implementations include Nek5000 and nekRS. Dimensionless: -Laplacian u=2pi²sin(pi x)sin(pi y) on[0,1]², u=0 on the boundary. Constant coefficient; affine Cartesian squares for SEM and the existing regular triangle mesh for P1 FEM. One smooth fixed problem only. Meshes, quadrature and algebraic solvers differ: no speed, complexity or universal-accuracy ranking. The diagonal GLL quadrature mass is not the exactly integrated mass of every product. No curved mesh, singular solution, incompressible flow or Nek5000/nekRS run.",
   "developed_by": [
     "Hiroshi Koyama (NaN metadata)"
   ],
@@ -169,6 +178,12 @@
         "access_level": "Open"
       }
     },
+    "citation": {
+      "scope": "Metadata entry; underlying sources retain their own authorship and citations.",
+      "title": "Spectral element method (SEM)",
+      "url": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#nma-method-spectral-element"
+    },
+    "coverage": "Resource metadata for method spectral-element. Original Japanese/English records and scientific evidence scope are retained.",
     "discoverability": {
       "authors": [
         {
@@ -231,7 +246,7 @@
         "updated_date": "2026-12-21"
       },
       "dataset_description": {
-        "dataset_summary": "Metadata record for method spectral-element. Original scientific scope and rights are retained.",
+        "dataset_summary": "Metadata record describing an atlas method resource. Continuous Galerkin elements with high-order local polynomials and GLL quadrature. A small2D Poisson example compares h/p refinement with the existing P1 FEM; related implementations include Nek5000 and nekRS. Dimensionless: -Laplacian u=2pi²sin(pi x)sin(pi y) on[0,1]², u=0 on the boundary. Constant coefficient; affine Cartesian squares for SEM and the existing regular triangle mesh for P1 FEM. One smooth fixed problem only. Meshes, quadrature and algebraic solvers differ: no speed, complexity or universal-accuracy ranking. The diagonal GLL quadrature mass is not the exactly integrated mass of every product. No curved mesh, singular solution, incompressible flow or Nek5000/nekRS run.",
         "keywords": [
           "method",
           "spectral-element",
@@ -242,7 +257,8 @@
           "スペクトルエレメント法",
           "spectral element",
           "spectral-element method",
-          "spectral element method"
+          "spectral element method",
+          "nma-method-spectral-element"
         ]
       },
       "dataset_publisher": {
@@ -272,12 +288,36 @@
         "state": "Published"
       }
     },
+    "encoding": "UTF-8",
+    "formats": [
+      "JSON",
+      "Markdown"
+    ],
+    "product_type": "Data",
+    "schema_fields": [
+      "xCard",
+      "id",
+      "name",
+      "description",
+      "science",
+      "keywords",
+      "developed_by",
+      "persistent_id",
+      "relationships",
+      "io_contract",
+      "extension",
+      "atlas"
+    ],
     "supports_accessibility": "Yes",
     "supports_ai_usability": "No",
     "supports_discoverability": "Yes",
     "supports_governed_use": "No",
     "supports_interoperability": "No",
-    "supports_reusability": "No"
+    "supports_reusability": "No",
+    "use_governance": {
+      "policy_url": "https://hrkoyama.github.io/rights/",
+      "scope": "Consult original per-resource terms before reuse. No blanket permission for AI training or third-party redistribution is inferred."
+    }
   },
   "id": "nma-method-spectral-element",
   "io_contract": {
@@ -304,11 +344,21 @@
     "スペクトルエレメント法",
     "spectral element",
     "spectral-element method",
-    "spectral element method"
+    "spectral element method",
+    "nma-method-spectral-element"
   ],
   "last_updated": "2026-12-21",
+  "license": {
+    "name": "Per-resource terms; no blanket license asserted",
+    "spdx_id": "NOASSERTION",
+    "url": "https://hrkoyama.github.io/rights/"
+  },
   "name": "Spectral element method (SEM)",
   "persistent_id": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#nma-method-spectral-element",
+  "provider": {
+    "organization": "NaN — Numerical Methods Atlas",
+    "url": "https://hrkoyama.github.io/numerical-methods-atlas/"
+  },
   "relationships": [],
   "science": [
     "applied-mathematics",
@@ -325,7 +375,7 @@
 
 # Spectral element method (SEM)
 
-Metadata record describing an atlas method resource. Continuous Galerkin elements with high-order local polynomials and GLL quadrature. A small2D Poisson example compares h/p refinement with the existing P1 FEM; related implementations include Nek5000 and nekRS.
+Metadata record describing an atlas method resource. Continuous Galerkin elements with high-order local polynomials and GLL quadrature. A small2D Poisson example compares h/p refinement with the existing P1 FEM; related implementations include Nek5000 and nekRS. Dimensionless: -Laplacian u=2pi²sin(pi x)sin(pi y) on[0,1]², u=0 on the boundary. Constant coefficient; affine Cartesian squares for SEM and the existing regular triangle mesh for P1 FEM. One smooth fixed problem only. Meshes, quadrature and algebraic solvers differ: no speed, complexity or universal-accuracy ranking. The diagonal GLL quadrature mass is not the exactly integrated mass of every product. No curved mesh, singular solution, incompressible flow or Nek5000/nekRS run.
 
 ## Identity and scope
 

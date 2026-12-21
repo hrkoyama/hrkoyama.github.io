@@ -3,8 +3,15 @@
   "atlas": {
     "bibliographic_key": "10.1063/1.464397",
     "description": {
-      "en": "Reviewed as a source for priority-method metadata. The individual method records distinguish reference roles, relevant full-text passages, abstracts and bibliographic checks; this does not imply a new numerical validation."
+      "en": "Metadata record describing an atlas bibliography resource. Reviewed as a source for priority-method metadata. The individual method records distinguish reference roles, relevant full-text passages, abstracts and bibliographic checks; this does not imply a new numerical validation. Authors as recorded: Darden, Tom and York, Darrin and Pedersen, Lee. Publication year: 1993. Publication venue: The Journal of Chemical Physics. DOI: 10.1063/1.464397. This is a bibliographic metadata record; it does not grant access or assert reproduction of the cited work."
     },
+    "discovery_description_sources": [
+      "/atlas/name",
+      "/atlas/records/0/author",
+      "/atlas/records/0/year",
+      "/atlas/records/0/journal",
+      "/atlas/records/0/doi"
+    ],
     "legacy_id": "671809a90fd4f52edbed7e8e",
     "metadata_author_scope": "Authors/contact describe the atlas metadata, not authorship of third-party publications or software.",
     "missing_metadata": [
@@ -18,6 +25,9 @@
     },
     "name": {
       "en": "Particle mesh Ewald: An N log(N) method for Ewald sums in large systems"
+    },
+    "original_metadata_description": {
+      "en": "Reviewed as a source for priority-method metadata. The individual method records distinguish reference roles, relevant full-text passages, abstracts and bibliographic checks; this does not imply a new numerical validation."
     },
     "records": [
       {
@@ -80,7 +90,7 @@
     "urls": {},
     "verification_scope": "Metadata conversion only. Saved results are inherited evidence; no new scientific execution or full-text review."
   },
-  "description": "Metadata record describing an atlas bibliography resource. Reviewed as a source for priority-method metadata. The individual method records distinguish reference roles, relevant full-text passages, abstracts and bibliographic checks; this does not imply a new numerical validation.",
+  "description": "Metadata record describing an atlas bibliography resource. Reviewed as a source for priority-method metadata. The individual method records distinguish reference roles, relevant full-text passages, abstracts and bibliographic checks; this does not imply a new numerical validation. Authors as recorded: Darden, Tom and York, Darrin and Pedersen, Lee. Publication year: 1993. Publication venue: The Journal of Chemical Physics. DOI: 10.1063/1.464397. This is a bibliographic metadata record; it does not grant access or assert reproduction of the cited work.",
   "developed_by": [
     "Hiroshi Koyama (NaN metadata)"
   ],
@@ -93,6 +103,12 @@
         "access_level": "Open"
       }
     },
+    "citation": {
+      "scope": "Metadata entry; underlying sources retain their own authorship and citations.",
+      "title": "Particle mesh Ewald: An N log(N) method for Ewald sums in large systems",
+      "url": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#nma-bibliography-671809a90fd4f52edbed7e8e"
+    },
+    "coverage": "Resource metadata for bibliography 671809a90fd4f52edbed7e8e. Original Japanese/English records and scientific evidence scope are retained.",
     "discoverability": {
       "authors": [
         {
@@ -155,11 +171,12 @@
         "updated_date": "2026-12-21"
       },
       "dataset_description": {
-        "dataset_summary": "Metadata record for bibliography 671809a90fd4f52edbed7e8e. Original scientific scope and rights are retained.",
+        "dataset_summary": "Metadata record describing an atlas bibliography resource. Reviewed as a source for priority-method metadata. The individual method records distinguish reference roles, relevant full-text passages, abstracts and bibliographic checks; this does not imply a new numerical validation. Authors as recorded: Darden, Tom and York, Darrin and Pedersen, Lee. Publication year: 1993. Publication venue: The Journal of Chemical Physics. DOI: 10.1063/1.464397. This is a bibliographic metadata record; it does not grant access or assert reproduction of the cited work.",
         "keywords": [
           "bibliography",
           "671809a90fd4f52edbed7e8e",
-          "Particle mesh Ewald: An N log(N) method for Ewald sums in large systems"
+          "Particle mesh Ewald: An N log(N) method for Ewald sums in large systems",
+          "nma-bibliography-671809a90fd4f52edbed7e8e"
         ]
       },
       "dataset_publisher": {
@@ -189,12 +206,36 @@
         "state": "Published"
       }
     },
+    "encoding": "UTF-8",
+    "formats": [
+      "JSON",
+      "Markdown"
+    ],
+    "product_type": "Data",
+    "schema_fields": [
+      "xCard",
+      "id",
+      "name",
+      "description",
+      "science",
+      "keywords",
+      "developed_by",
+      "persistent_id",
+      "relationships",
+      "io_contract",
+      "extension",
+      "atlas"
+    ],
     "supports_accessibility": "Yes",
     "supports_ai_usability": "No",
     "supports_discoverability": "Yes",
     "supports_governed_use": "No",
     "supports_interoperability": "No",
-    "supports_reusability": "No"
+    "supports_reusability": "No",
+    "use_governance": {
+      "policy_url": "https://hrkoyama.github.io/rights/",
+      "scope": "Consult original per-resource terms before reuse. No blanket permission for AI training or third-party redistribution is inferred."
+    }
   },
   "id": "nma-bibliography-671809a90fd4f52edbed7e8e",
   "io_contract": {
@@ -214,11 +255,21 @@
   "keywords": [
     "bibliography",
     "671809a90fd4f52edbed7e8e",
-    "Particle mesh Ewald: An N log(N) method for Ewald sums in large systems"
+    "Particle mesh Ewald: An N log(N) method for Ewald sums in large systems",
+    "nma-bibliography-671809a90fd4f52edbed7e8e"
   ],
   "last_updated": "2026-12-21",
+  "license": {
+    "name": "Per-resource terms; no blanket license asserted",
+    "spdx_id": "NOASSERTION",
+    "url": "https://hrkoyama.github.io/rights/"
+  },
   "name": "Particle mesh Ewald: An N log(N) method for Ewald sums in large systems",
   "persistent_id": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#nma-bibliography-671809a90fd4f52edbed7e8e",
+  "provider": {
+    "organization": "NaN — Numerical Methods Atlas",
+    "url": "https://hrkoyama.github.io/numerical-methods-atlas/"
+  },
   "relationships": [],
   "science": [
     "applied-mathematics",
@@ -235,7 +286,7 @@
 
 # Particle mesh Ewald: An N log(N) method for Ewald sums in large systems
 
-Metadata record describing an atlas bibliography resource. Reviewed as a source for priority-method metadata. The individual method records distinguish reference roles, relevant full-text passages, abstracts and bibliographic checks; this does not imply a new numerical validation.
+Metadata record describing an atlas bibliography resource. Reviewed as a source for priority-method metadata. The individual method records distinguish reference roles, relevant full-text passages, abstracts and bibliographic checks; this does not imply a new numerical validation. Authors as recorded: Darden, Tom and York, Darrin and Pedersen, Lee. Publication year: 1993. Publication venue: The Journal of Chemical Physics. DOI: 10.1063/1.464397. This is a bibliographic metadata record; it does not grant access or assert reproduction of the cited work.
 
 ## Identity and scope
 

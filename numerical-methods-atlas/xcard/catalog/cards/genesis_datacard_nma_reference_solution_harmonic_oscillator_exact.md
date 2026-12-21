@@ -2,8 +2,16 @@
 {
   "atlas": {
     "description": {
-      "en": "Source-preserving metadata for reference-solution harmonic-oscillator-exact. See the original record for evidence and limitations."
+      "en": "NaN metadata entry for the reference solution \"Harmonic oscillator: Verlet phase error and energy\". H=(q²+p²)/2 and (q0,p0)=(1,0.2); one nondissipative degree of freedom, fixed steps. Inputs explicitly provide initial state, final time and counts. Largest h=0.1 lies in h*omega<2. Registration linking existing fixed inputs, analytic references, figures and verification records; no new scientific run. Finite-grid and finite-domain errors remain distinct from exact continuous solutions. Model identifier: harmonic-oscillator. Reference formula: q(t)=q0 cos(t)+p0 sin(t),p(t)=p0 cos(t)-q0 sin(t). Published parameters: {\"final_time\": 20.0, \"initial\": [1.0, 0.2], \"method\": \"verlet\", \"step_counts\": [200, 400, 800], \"system\": \"harmonic\"}."
     },
+    "discovery_description_sources": [
+      "/atlas/name",
+      "/atlas/records/0/assumptions",
+      "/atlas/records/0/reference_scope",
+      "/atlas/records/0/model",
+      "/atlas/records/0/formula",
+      "/atlas/records/0/parameters"
+    ],
     "legacy_id": "harmonic-oscillator-exact",
     "metadata_author_scope": "Authors/contact describe the atlas metadata, not authorship of third-party publications or software.",
     "missing_metadata": [
@@ -18,6 +26,9 @@
     "name": {
       "en": "Harmonic oscillator: Verlet phase error and energy",
       "ja": "調和振動子：Verletの位相誤差とエネルギー"
+    },
+    "original_metadata_description": {
+      "en": "Source-preserving metadata for reference-solution harmonic-oscillator-exact. See the original record for evidence and limitations."
     },
     "records": [
       {
@@ -240,7 +251,7 @@
     },
     "verification_scope": "Metadata conversion only. Saved results are inherited evidence; no new scientific execution or full-text review."
   },
-  "description": "Metadata record describing an atlas reference-solution resource. Source-preserving metadata for reference-solution harmonic-oscillator-exact. See the original record for evidence and limitations.",
+  "description": "NaN metadata entry for the reference solution \"Harmonic oscillator: Verlet phase error and energy\". H=(q²+p²)/2 and (q0,p0)=(1,0.2); one nondissipative degree of freedom, fixed steps. Inputs explicitly provide initial state, final time and counts. Largest h=0.1 lies in h*omega<2. Registration linking existing fixed inputs, analytic references, figures and verification records; no new scientific run. Finite-grid and finite-domain errors remain distinct from exact continuous solutions. Model identifier: harmonic-oscillator. Reference formula: q(t)=q0 cos(t)+p0 sin(t),p(t)=p0 cos(t)-q0 sin(t). Published parameters: {\"final_time\": 20.0, \"initial\": [1.0, 0.2], \"method\": \"verlet\", \"step_counts\": [200, 400, 800], \"system\": \"harmonic\"}.",
   "developed_by": [
     "Hiroshi Koyama (NaN metadata)"
   ],
@@ -253,6 +264,12 @@
         "access_level": "Open"
       }
     },
+    "citation": {
+      "scope": "Metadata entry; underlying sources retain their own authorship and citations.",
+      "title": "Harmonic oscillator: Verlet phase error and energy",
+      "url": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#nma-reference-solution-harmonic-oscillator-exact"
+    },
+    "coverage": "Resource metadata for reference-solution harmonic-oscillator-exact. Original Japanese/English records and scientific evidence scope are retained.",
     "discoverability": {
       "authors": [
         {
@@ -315,12 +332,13 @@
         "updated_date": "2026-12-21"
       },
       "dataset_description": {
-        "dataset_summary": "Metadata record for reference-solution harmonic-oscillator-exact. Original scientific scope and rights are retained.",
+        "dataset_summary": "NaN metadata entry for the reference solution \"Harmonic oscillator: Verlet phase error and energy\". H=(q²+p²)/2 and (q0,p0)=(1,0.2); one nondissipative degree of freedom, fixed steps. Inputs explicitly provide initial state, final time and counts. Largest h=0.1 lies in h*omega<2. Registration linking existing fixed inputs, analytic references, figures and verification records; no new scientific run. Finite-grid and finite-domain errors remain distinct from exact continuous solutions. Model identifier: harmonic-oscillator. Reference formula: q(t)=q0 cos(t)+p0 sin(t),p(t)=p0 cos(t)-q0 sin(t). Published parameters: {\"final_time\": 20.0, \"initial\": [1.0, 0.2], \"method\": \"verlet\", \"step_counts\": [200, 400, 800], \"system\": \"harmonic\"}.",
         "keywords": [
           "reference-solution",
           "harmonic-oscillator-exact",
           "調和振動子：Verletの位相誤差とエネルギー",
-          "Harmonic oscillator: Verlet phase error and energy"
+          "Harmonic oscillator: Verlet phase error and energy",
+          "nma-reference-solution-harmonic-oscillator-exact"
         ]
       },
       "dataset_publisher": {
@@ -350,12 +368,36 @@
         "state": "Published"
       }
     },
+    "encoding": "UTF-8",
+    "formats": [
+      "JSON",
+      "Markdown"
+    ],
+    "product_type": "Data",
+    "schema_fields": [
+      "xCard",
+      "id",
+      "name",
+      "description",
+      "science",
+      "keywords",
+      "developed_by",
+      "persistent_id",
+      "relationships",
+      "io_contract",
+      "extension",
+      "atlas"
+    ],
     "supports_accessibility": "Yes",
     "supports_ai_usability": "No",
     "supports_discoverability": "Yes",
     "supports_governed_use": "No",
     "supports_interoperability": "No",
-    "supports_reusability": "No"
+    "supports_reusability": "No",
+    "use_governance": {
+      "policy_url": "https://hrkoyama.github.io/rights/",
+      "scope": "Consult original per-resource terms before reuse. No blanket permission for AI training or third-party redistribution is inferred."
+    }
   },
   "id": "nma-reference-solution-harmonic-oscillator-exact",
   "io_contract": {
@@ -376,11 +418,21 @@
     "reference-solution",
     "harmonic-oscillator-exact",
     "調和振動子：Verletの位相誤差とエネルギー",
-    "Harmonic oscillator: Verlet phase error and energy"
+    "Harmonic oscillator: Verlet phase error and energy",
+    "nma-reference-solution-harmonic-oscillator-exact"
   ],
   "last_updated": "2026-12-21",
+  "license": {
+    "name": "Per-resource terms; no blanket license asserted",
+    "spdx_id": "NOASSERTION",
+    "url": "https://hrkoyama.github.io/rights/"
+  },
   "name": "Harmonic oscillator: Verlet phase error and energy",
   "persistent_id": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#nma-reference-solution-harmonic-oscillator-exact",
+  "provider": {
+    "organization": "NaN — Numerical Methods Atlas",
+    "url": "https://hrkoyama.github.io/numerical-methods-atlas/"
+  },
   "relationships": [],
   "science": [
     "applied-mathematics",
@@ -397,7 +449,7 @@
 
 # Harmonic oscillator: Verlet phase error and energy
 
-Metadata record describing an atlas reference-solution resource. Source-preserving metadata for reference-solution harmonic-oscillator-exact. See the original record for evidence and limitations.
+NaN metadata entry for the reference solution "Harmonic oscillator: Verlet phase error and energy". H=(q²+p²)/2 and (q0,p0)=(1,0.2); one nondissipative degree of freedom, fixed steps. Inputs explicitly provide initial state, final time and counts. Largest h=0.1 lies in h*omega<2. Registration linking existing fixed inputs, analytic references, figures and verification records; no new scientific run. Finite-grid and finite-domain errors remain distinct from exact continuous solutions. Model identifier: harmonic-oscillator. Reference formula: q(t)=q0 cos(t)+p0 sin(t),p(t)=p0 cos(t)-q0 sin(t). Published parameters: {"final_time": 20.0, "initial": [1.0, 0.2], "method": "verlet", "step_counts": [200, 400, 800], "system": "harmonic"}.
 
 ## Identity and scope
 

@@ -2,8 +2,17 @@
 {
   "atlas": {
     "description": {
-      "en": "Source-preserving metadata for reference-solution h3plus-mp2-fci. See the original record for evidence and limitations."
+      "en": "NaN metadata entry for the reference solution \"A tiny three-center H3+ RHF / MP2 / FCI example\". Two electrons/3 explicit s orbitals, one fixed non-symmetric triangle. Molecular DFT, CC and general multireference/large molecules remain unimplemented tails. One H3+ geometry[(0,0,0),(1.5,0,0),(.5,1.5,0)]bohr, charge+1,2electrons/3s orbitals; energies in hartree. Check independent signed-fermion assembly, determinant perturbation MP2, electron number, SCF stationarity and FCI variational ordering. Independent operator assembly and two-electron RS2 identity qualify this fixed toy. No fresh external PySCF scalar. General molecular DFT, CC, multireference methods, precision energetics, geometry optimization and chemical accuracy remain unimplemented/unverified. MP2 is not variational. Reference type: numerical-reference. Model identifier: stationary-schrodinger. Reference formula: H_{pq,rs}=h_{pr}\\delta_{qs}+h_{qs}\\delta_{pr}+(pr|qs);\\quad E_{\\rm MP2}=E_{\\rm RHF}+\\sum_{a,b\\in\\mathrm{virt}}\\frac{(0a|0b)^2}{2\\varepsilon_0-\\varepsilon_a-\\varepsilon_b},\\quad E_{\\rm FCI}=\\lambda_{\\min}(H)+E_{NN}. Published parameters: {\"case_id\": \"h3plus-mp2-fci\", \"case_input_keys\": [\"molecule99\"], \"inputs_sha256\": \"36f9b4b9293e5b34d554014134fbce6c31ec11a09a50d1bb5179e9dcb1cee21a\", \"public_inputs\": {\"edition\": \"2026-11-25\", \"json_pointer\": \"/molecule99\", \"member\": \"inputs.json\", \"registry_group\": \"quantum-small\", \"sha256\": \"36f9b4b9293e5b34d554014134fbce6c31ec11a09a50d1bb5179e9dcb1cee21a\", \"url\": \"https://hrkoyama.github.io/code/validated-examples/2026-11-25/quantum-small/inputs.json\"}}."
     },
+    "discovery_description_sources": [
+      "/atlas/name",
+      "/atlas/records/0/assumptions",
+      "/atlas/records/0/reference_scope",
+      "/atlas/records/0/kind",
+      "/atlas/records/0/model",
+      "/atlas/records/0/formula",
+      "/atlas/records/0/parameters"
+    ],
     "legacy_id": "h3plus-mp2-fci",
     "metadata_author_scope": "Authors/contact describe the atlas metadata, not authorship of third-party publications or software.",
     "missing_metadata": [
@@ -18,6 +27,9 @@
     "name": {
       "en": "A tiny three-center H3+ RHF / MP2 / FCI example",
       "ja": "3中心H3+の小RHF/MP2/FCI模型"
+    },
+    "original_metadata_description": {
+      "en": "Source-preserving metadata for reference-solution h3plus-mp2-fci. See the original record for evidence and limitations."
     },
     "records": [
       {
@@ -208,7 +220,7 @@
     },
     "verification_scope": "Metadata conversion only. Saved results are inherited evidence; no new scientific execution or full-text review."
   },
-  "description": "Metadata record describing an atlas reference-solution resource. Source-preserving metadata for reference-solution h3plus-mp2-fci. See the original record for evidence and limitations.",
+  "description": "NaN metadata entry for the reference solution \"A tiny three-center H3+ RHF / MP2 / FCI example\". Two electrons/3 explicit s orbitals, one fixed non-symmetric triangle. Molecular DFT, CC and general multireference/large molecules remain unimplemented tails. One H3+ geometry[(0,0,0),(1.5,0,0),(.5,1.5,0)]bohr, charge+1,2electrons/3s orbitals; energies in hartree. Check independent signed-fermion assembly, determinant perturbation MP2, electron number, SCF stationarity and FCI variational ordering. Independent operator assembly and two-electron RS2 identity qualify this fixed toy. No fresh external PySCF scalar. General molecular DFT, CC, multireference methods, precision energetics, geometry optimization and chemical accuracy remain unimplemented/unverified. MP2 is not variational. Reference type: numerical-reference. Model identifier: stationary-schrodinger. Reference formula: H_{pq,rs}=h_{pr}\\delta_{qs}+h_{qs}\\delta_{pr}+(pr|qs);\\quad E_{\\rm MP2}=E_{\\rm RHF}+\\sum_{a,b\\in\\mathrm{virt}}\\frac{(0a|0b)^2}{2\\varepsilon_0-\\varepsilon_a-\\varepsilon_b},\\quad E_{\\rm FCI}=\\lambda_{\\min}(H)+E_{NN}. Published parameters: {\"case_id\": \"h3plus-mp2-fci\", \"case_input_keys\": [\"molecule99\"], \"inputs_sha256\": \"36f9b4b9293e5b34d554014134fbce6c31ec11a09a50d1bb5179e9dcb1cee21a\", \"public_inputs\": {\"edition\": \"2026-11-25\", \"json_pointer\": \"/molecule99\", \"member\": \"inputs.json\", \"registry_group\": \"quantum-small\", \"sha256\": \"36f9b4b9293e5b34d554014134fbce6c31ec11a09a50d1bb5179e9dcb1cee21a\", \"url\": \"https://hrkoyama.github.io/code/validated-examples/2026-11-25/quantum-small/inputs.json\"}}.",
   "developed_by": [
     "Hiroshi Koyama (NaN metadata)"
   ],
@@ -221,6 +233,12 @@
         "access_level": "Open"
       }
     },
+    "citation": {
+      "scope": "Metadata entry; underlying sources retain their own authorship and citations.",
+      "title": "A tiny three-center H3+ RHF / MP2 / FCI example",
+      "url": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#nma-reference-solution-h3plus-mp2-fci"
+    },
+    "coverage": "Resource metadata for reference-solution h3plus-mp2-fci. Original Japanese/English records and scientific evidence scope are retained.",
     "discoverability": {
       "authors": [
         {
@@ -283,12 +301,13 @@
         "updated_date": "2026-12-21"
       },
       "dataset_description": {
-        "dataset_summary": "Metadata record for reference-solution h3plus-mp2-fci. Original scientific scope and rights are retained.",
+        "dataset_summary": "NaN metadata entry for the reference solution \"A tiny three-center H3+ RHF / MP2 / FCI example\". Two electrons/3 explicit s orbitals, one fixed non-symmetric triangle. Molecular DFT, CC and general multireference/large molecules remain unimplemented tails. One H3+ geometry[(0,0,0),(1.5,0,0),(.5,1.5,0)]bohr, charge+1,2electrons/3s orbitals; energies in hartree. Check independent signed-fermion assembly, determinant perturbation MP2, electron number, SCF stationarity and FCI variational ordering. Independent operator assembly and two-electron RS2 identity qualify this fixed toy. No fresh external PySCF scalar. General molecular DFT, CC, multireference methods, precision energetics, geometry optimization and chemical accuracy remain unimplemented/unverified. MP2 is not variational. Reference type: numerical-reference. Model identifier: stationary-schrodinger. Reference formula: H_{pq,rs}=h_{pr}\\delta_{qs}+h_{qs}\\delta_{pr}+(pr|qs);\\quad E_{\\rm MP2}=E_{\\rm RHF}+\\sum_{a,b\\in\\mathrm{virt}}\\frac{(0a|0b)^2}{2\\varepsilon_0-\\varepsilon_a-\\varepsilon_b},\\quad E_{\\rm FCI}=\\lambda_{\\min}(H)+E_{NN}. Published parameters: {\"case_id\": \"h3plus-mp2-fci\", \"case_input_keys\": [\"molecule99\"], \"inputs_sha256\": \"36f9b4b9293e5b34d554014134fbce6c31ec11a09a50d1bb5179e9dcb1cee21a\", \"public_inputs\": {\"edition\": \"2026-11-25\", \"json_pointer\": \"/molecule99\", \"member\": \"inputs.json\", \"registry_group\": \"quantum-small\", \"sha256\": \"36f9b4b9293e5b34d554014134fbce6c31ec11a09a50d1bb5179e9dcb1cee21a\", \"url\": \"https://hrkoyama.github.io/code/validated-examples/2026-11-25/quantum-small/inputs.json\"}}.",
         "keywords": [
           "reference-solution",
           "h3plus-mp2-fci",
           "3中心H3+の小RHF/MP2/FCI模型",
-          "A tiny three-center H3+ RHF / MP2 / FCI example"
+          "A tiny three-center H3+ RHF / MP2 / FCI example",
+          "nma-reference-solution-h3plus-mp2-fci"
         ]
       },
       "dataset_publisher": {
@@ -318,12 +337,36 @@
         "state": "Published"
       }
     },
+    "encoding": "UTF-8",
+    "formats": [
+      "JSON",
+      "Markdown"
+    ],
+    "product_type": "Data",
+    "schema_fields": [
+      "xCard",
+      "id",
+      "name",
+      "description",
+      "science",
+      "keywords",
+      "developed_by",
+      "persistent_id",
+      "relationships",
+      "io_contract",
+      "extension",
+      "atlas"
+    ],
     "supports_accessibility": "Yes",
     "supports_ai_usability": "No",
     "supports_discoverability": "Yes",
     "supports_governed_use": "No",
     "supports_interoperability": "No",
-    "supports_reusability": "No"
+    "supports_reusability": "No",
+    "use_governance": {
+      "policy_url": "https://hrkoyama.github.io/rights/",
+      "scope": "Consult original per-resource terms before reuse. No blanket permission for AI training or third-party redistribution is inferred."
+    }
   },
   "id": "nma-reference-solution-h3plus-mp2-fci",
   "io_contract": {
@@ -344,11 +387,21 @@
     "reference-solution",
     "h3plus-mp2-fci",
     "3中心H3+の小RHF/MP2/FCI模型",
-    "A tiny three-center H3+ RHF / MP2 / FCI example"
+    "A tiny three-center H3+ RHF / MP2 / FCI example",
+    "nma-reference-solution-h3plus-mp2-fci"
   ],
   "last_updated": "2026-12-21",
+  "license": {
+    "name": "Per-resource terms; no blanket license asserted",
+    "spdx_id": "NOASSERTION",
+    "url": "https://hrkoyama.github.io/rights/"
+  },
   "name": "A tiny three-center H3+ RHF / MP2 / FCI example",
   "persistent_id": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#nma-reference-solution-h3plus-mp2-fci",
+  "provider": {
+    "organization": "NaN — Numerical Methods Atlas",
+    "url": "https://hrkoyama.github.io/numerical-methods-atlas/"
+  },
   "relationships": [],
   "science": [
     "applied-mathematics",
@@ -365,7 +418,7 @@
 
 # A tiny three-center H3+ RHF / MP2 / FCI example
 
-Metadata record describing an atlas reference-solution resource. Source-preserving metadata for reference-solution h3plus-mp2-fci. See the original record for evidence and limitations.
+NaN metadata entry for the reference solution "A tiny three-center H3+ RHF / MP2 / FCI example". Two electrons/3 explicit s orbitals, one fixed non-symmetric triangle. Molecular DFT, CC and general multireference/large molecules remain unimplemented tails. One H3+ geometry[(0,0,0),(1.5,0,0),(.5,1.5,0)]bohr, charge+1,2electrons/3s orbitals; energies in hartree. Check independent signed-fermion assembly, determinant perturbation MP2, electron number, SCF stationarity and FCI variational ordering. Independent operator assembly and two-electron RS2 identity qualify this fixed toy. No fresh external PySCF scalar. General molecular DFT, CC, multireference methods, precision energetics, geometry optimization and chemical accuracy remain unimplemented/unverified. MP2 is not variational. Reference type: numerical-reference. Model identifier: stationary-schrodinger. Reference formula: H_{pq,rs}=h_{pr}\delta_{qs}+h_{qs}\delta_{pr}+(pr|qs);\quad E_{\rm MP2}=E_{\rm RHF}+\sum_{a,b\in\mathrm{virt}}\frac{(0a|0b)^2}{2\varepsilon_0-\varepsilon_a-\varepsilon_b},\quad E_{\rm FCI}=\lambda_{\min}(H)+E_{NN}. Published parameters: {"case_id": "h3plus-mp2-fci", "case_input_keys": ["molecule99"], "inputs_sha256": "36f9b4b9293e5b34d554014134fbce6c31ec11a09a50d1bb5179e9dcb1cee21a", "public_inputs": {"edition": "2026-11-25", "json_pointer": "/molecule99", "member": "inputs.json", "registry_group": "quantum-small", "sha256": "36f9b4b9293e5b34d554014134fbce6c31ec11a09a50d1bb5179e9dcb1cee21a", "url": "https://hrkoyama.github.io/code/validated-examples/2026-11-25/quantum-small/inputs.json"}}.
 
 ## Identity and scope
 

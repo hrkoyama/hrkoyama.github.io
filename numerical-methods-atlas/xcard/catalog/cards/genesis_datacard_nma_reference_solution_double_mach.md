@@ -2,8 +2,17 @@
 {
   "atlas": {
     "description": {
-      "en": "Source-preserving metadata for reference-solution double-mach. See the original record for evidence and limitations."
+      "en": "NaN metadata entry for the reference solution \"Double Mach reflection: saved independent finite-grid numerical reference\". Two-dimensional ideal-gas Euler flow on [0,4] × [0,1], with gamma = 1.4, a Mach-10 incident shock at 60 degrees, initial shock foot x = 1/6 and final time T = 0.2. The saved reference uses a separately written, unsplit primitive MUSCL/HLL/Heun finite-volume code on 256 × 64 and 512 × 128 cells. Its generalized-minmod slope parameter is theta = 1.5 (MC-type, rather than canonical MC with theta = 2). The primary and reference codes share the HLL flux family and Heun time-integration equations, while their spatial reconstruction and implementations are separate. Conservative restriction produces comparison cell means. Previously executed source, data and receipts are reused from the immutable RKDG2D kit; no reference PDE, Athena or LAVA was executed anew for this addition. Reference grid differences indicate finite-resolution sensitivity, not rigorous error bounds. This is not an analytic 2D solution or a convergence test for the thin wall jet and vortex pattern. The incident discontinuity is classified at cell centers, rather than initialized from exact cut-cell averages. Previously independently executed finite-volume reference data and source, copied with hashes and the MIT license from the immutable RKDG2D kit. The HLL flux family and Heun equations are shared, while spatial reconstruction and implementation are separate. No new reference PDE or external Athena/LAVA execution. Finite-grid and wall-jet resolution limits remain explicit. Reference type: numerical-reference. Model identifier: euler. Reference formula: partial_t U + partial_x F(U) + partial_y G(U) = 0; Uref_C = sum_f(|C_f| Uref_f)/|C| (conservative restriction of saved finite-grid data). Published parameters: {\"gamma\": 1.4, \"incident_mach\": 10.0, \"initial_shock_foot_x\": 0.16666666666666666, \"reference_grids\": [[256, 64], [512, 128]], \"shock_angle_degrees\": 60.0, \"time\": 0.2}."
     },
+    "discovery_description_sources": [
+      "/atlas/name",
+      "/atlas/records/0/assumptions",
+      "/atlas/records/0/reference_scope",
+      "/atlas/records/0/kind",
+      "/atlas/records/0/model",
+      "/atlas/records/0/formula",
+      "/atlas/records/0/parameters"
+    ],
     "legacy_id": "double-mach",
     "metadata_author_scope": "Authors/contact describe the atlas metadata, not authorship of third-party publications or software.",
     "missing_metadata": [
@@ -18,6 +27,9 @@
     "name": {
       "en": "Double Mach reflection: saved independent finite-grid numerical reference",
       "ja": "Double Mach反射：保存済み独立有限格子数値参照"
+    },
+    "original_metadata_description": {
+      "en": "Source-preserving metadata for reference-solution double-mach. See the original record for evidence and limitations."
     },
     "records": [
       {
@@ -186,7 +198,7 @@
     },
     "verification_scope": "Metadata conversion only. Saved results are inherited evidence; no new scientific execution or full-text review."
   },
-  "description": "Metadata record describing an atlas reference-solution resource. Source-preserving metadata for reference-solution double-mach. See the original record for evidence and limitations.",
+  "description": "NaN metadata entry for the reference solution \"Double Mach reflection: saved independent finite-grid numerical reference\". Two-dimensional ideal-gas Euler flow on [0,4] × [0,1], with gamma = 1.4, a Mach-10 incident shock at 60 degrees, initial shock foot x = 1/6 and final time T = 0.2. The saved reference uses a separately written, unsplit primitive MUSCL/HLL/Heun finite-volume code on 256 × 64 and 512 × 128 cells. Its generalized-minmod slope parameter is theta = 1.5 (MC-type, rather than canonical MC with theta = 2). The primary and reference codes share the HLL flux family and Heun time-integration equations, while their spatial reconstruction and implementations are separate. Conservative restriction produces comparison cell means. Previously executed source, data and receipts are reused from the immutable RKDG2D kit; no reference PDE, Athena or LAVA was executed anew for this addition. Reference grid differences indicate finite-resolution sensitivity, not rigorous error bounds. This is not an analytic 2D solution or a convergence test for the thin wall jet and vortex pattern. The incident discontinuity is classified at cell centers, rather than initialized from exact cut-cell averages. Previously independently executed finite-volume reference data and source, copied with hashes and the MIT license from the immutable RKDG2D kit. The HLL flux family and Heun equations are shared, while spatial reconstruction and implementation are separate. No new reference PDE or external Athena/LAVA execution. Finite-grid and wall-jet resolution limits remain explicit. Reference type: numerical-reference. Model identifier: euler. Reference formula: partial_t U + partial_x F(U) + partial_y G(U) = 0; Uref_C = sum_f(|C_f| Uref_f)/|C| (conservative restriction of saved finite-grid data). Published parameters: {\"gamma\": 1.4, \"incident_mach\": 10.0, \"initial_shock_foot_x\": 0.16666666666666666, \"reference_grids\": [[256, 64], [512, 128]], \"shock_angle_degrees\": 60.0, \"time\": 0.2}.",
   "developed_by": [
     "Hiroshi Koyama (NaN metadata)"
   ],
@@ -199,6 +211,12 @@
         "access_level": "Open"
       }
     },
+    "citation": {
+      "scope": "Metadata entry; underlying sources retain their own authorship and citations.",
+      "title": "Double Mach reflection: saved independent finite-grid numerical reference",
+      "url": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#nma-reference-solution-double-mach"
+    },
+    "coverage": "Resource metadata for reference-solution double-mach. Original Japanese/English records and scientific evidence scope are retained.",
     "discoverability": {
       "authors": [
         {
@@ -261,12 +279,13 @@
         "updated_date": "2026-12-21"
       },
       "dataset_description": {
-        "dataset_summary": "Metadata record for reference-solution double-mach. Original scientific scope and rights are retained.",
+        "dataset_summary": "NaN metadata entry for the reference solution \"Double Mach reflection: saved independent finite-grid numerical reference\". Two-dimensional ideal-gas Euler flow on [0,4] × [0,1], with gamma = 1.4, a Mach-10 incident shock at 60 degrees, initial shock foot x = 1/6 and final time T = 0.2. The saved reference uses a separately written, unsplit primitive MUSCL/HLL/Heun finite-volume code on 256 × 64 and 512 × 128 cells. Its generalized-minmod slope parameter is theta = 1.5 (MC-type, rather than canonical MC with theta = 2). The primary and reference codes share the HLL flux family and Heun time-integration equations, while their spatial reconstruction and implementations are separate. Conservative restriction produces comparison cell means. Previously executed source, data and receipts are reused from the immutable RKDG2D kit; no reference PDE, Athena or LAVA was executed anew for this addition. Reference grid differences indicate finite-resolution sensitivity, not rigorous error bounds. This is not an analytic 2D solution or a convergence test for the thin wall jet and vortex pattern. The incident discontinuity is classified at cell centers, rather than initialized from exact cut-cell averages. Previously independently executed finite-volume reference data and source, copied with hashes and the MIT license from the immutable RKDG2D kit. The HLL flux family and Heun equations are shared, while spatial reconstruction and implementation are separate. No new reference PDE or external Athena/LAVA execution. Finite-grid and wall-jet resolution limits remain explicit. Reference type: numerical-reference. Model identifier: euler. Reference formula: partial_t U + partial_x F(U) + partial_y G(U) = 0; Uref_C = sum_f(|C_f| Uref_f)/|C| (conservative restriction of saved finite-grid data). Published parameters: {\"gamma\": 1.4, \"incident_mach\": 10.0, \"initial_shock_foot_x\": 0.16666666666666666, \"reference_grids\": [[256, 64], [512, 128]], \"shock_angle_degrees\": 60.0, \"time\": 0.2}.",
         "keywords": [
           "reference-solution",
           "double-mach",
           "Double Mach反射：保存済み独立有限格子数値参照",
-          "Double Mach reflection: saved independent finite-grid numerical reference"
+          "Double Mach reflection: saved independent finite-grid numerical reference",
+          "nma-reference-solution-double-mach"
         ]
       },
       "dataset_publisher": {
@@ -296,12 +315,36 @@
         "state": "Published"
       }
     },
+    "encoding": "UTF-8",
+    "formats": [
+      "JSON",
+      "Markdown"
+    ],
+    "product_type": "Data",
+    "schema_fields": [
+      "xCard",
+      "id",
+      "name",
+      "description",
+      "science",
+      "keywords",
+      "developed_by",
+      "persistent_id",
+      "relationships",
+      "io_contract",
+      "extension",
+      "atlas"
+    ],
     "supports_accessibility": "Yes",
     "supports_ai_usability": "No",
     "supports_discoverability": "Yes",
     "supports_governed_use": "No",
     "supports_interoperability": "No",
-    "supports_reusability": "No"
+    "supports_reusability": "No",
+    "use_governance": {
+      "policy_url": "https://hrkoyama.github.io/rights/",
+      "scope": "Consult original per-resource terms before reuse. No blanket permission for AI training or third-party redistribution is inferred."
+    }
   },
   "id": "nma-reference-solution-double-mach",
   "io_contract": {
@@ -322,11 +365,21 @@
     "reference-solution",
     "double-mach",
     "Double Mach反射：保存済み独立有限格子数値参照",
-    "Double Mach reflection: saved independent finite-grid numerical reference"
+    "Double Mach reflection: saved independent finite-grid numerical reference",
+    "nma-reference-solution-double-mach"
   ],
   "last_updated": "2026-12-21",
+  "license": {
+    "name": "Per-resource terms; no blanket license asserted",
+    "spdx_id": "NOASSERTION",
+    "url": "https://hrkoyama.github.io/rights/"
+  },
   "name": "Double Mach reflection: saved independent finite-grid numerical reference",
   "persistent_id": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#nma-reference-solution-double-mach",
+  "provider": {
+    "organization": "NaN — Numerical Methods Atlas",
+    "url": "https://hrkoyama.github.io/numerical-methods-atlas/"
+  },
   "relationships": [],
   "science": [
     "applied-mathematics",
@@ -343,7 +396,7 @@
 
 # Double Mach reflection: saved independent finite-grid numerical reference
 
-Metadata record describing an atlas reference-solution resource. Source-preserving metadata for reference-solution double-mach. See the original record for evidence and limitations.
+NaN metadata entry for the reference solution "Double Mach reflection: saved independent finite-grid numerical reference". Two-dimensional ideal-gas Euler flow on [0,4] × [0,1], with gamma = 1.4, a Mach-10 incident shock at 60 degrees, initial shock foot x = 1/6 and final time T = 0.2. The saved reference uses a separately written, unsplit primitive MUSCL/HLL/Heun finite-volume code on 256 × 64 and 512 × 128 cells. Its generalized-minmod slope parameter is theta = 1.5 (MC-type, rather than canonical MC with theta = 2). The primary and reference codes share the HLL flux family and Heun time-integration equations, while their spatial reconstruction and implementations are separate. Conservative restriction produces comparison cell means. Previously executed source, data and receipts are reused from the immutable RKDG2D kit; no reference PDE, Athena or LAVA was executed anew for this addition. Reference grid differences indicate finite-resolution sensitivity, not rigorous error bounds. This is not an analytic 2D solution or a convergence test for the thin wall jet and vortex pattern. The incident discontinuity is classified at cell centers, rather than initialized from exact cut-cell averages. Previously independently executed finite-volume reference data and source, copied with hashes and the MIT license from the immutable RKDG2D kit. The HLL flux family and Heun equations are shared, while spatial reconstruction and implementation are separate. No new reference PDE or external Athena/LAVA execution. Finite-grid and wall-jet resolution limits remain explicit. Reference type: numerical-reference. Model identifier: euler. Reference formula: partial_t U + partial_x F(U) + partial_y G(U) = 0; Uref_C = sum_f(|C_f| Uref_f)/|C| (conservative restriction of saved finite-grid data). Published parameters: {"gamma": 1.4, "incident_mach": 10.0, "initial_shock_foot_x": 0.16666666666666666, "reference_grids": [[256, 64], [512, 128]], "shock_angle_degrees": 60.0, "time": 0.2}.
 
 ## Identity and scope
 

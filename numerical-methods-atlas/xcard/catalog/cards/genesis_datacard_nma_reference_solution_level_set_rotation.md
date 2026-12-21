@@ -2,8 +2,16 @@
 {
   "atlas": {
     "description": {
-      "en": "Source-preserving metadata for reference-solution level-set-rotation. See the original record for evidence and limitations."
+      "en": "NaN metadata entry for the reference solution \"2D rigid rotation of an off-center level-set circle: analytic signed-distance reference\". All quantities are nondimensional on[0,1]², with phi<0 inside. The prescribed divergence-free rigid motion keeps the circle away from the boundary. Two exterior ghost layers receive analytic data at each RK stage; this is not a periodic boundary. Every interior value is numerically advanced. Observe0/.25/.5/.75/1; max(|u|+|v|)dt/dx<=.35. Analytic center motion and signed distance provide the reference. Take worst errors over the four positive common observation times. Interface error samples linearly interpolated grid-edge zeros; area comes from the negative portion of a piecewise-linear triangulation between grid centers, retaining initial geometric bias. Also record phi error and distance-gradient quality in|phi_exact|<=2dx, each redistancing area jump and a separateN64 CFL-halving sensitivity. Geometry is analytic and sampled; no independent numerical PDE engine is executed. Model identifier: level-set-advection. Reference formula: phi(x,y,t)=sqrt((x-cx(t))^2+(y-cy(t))^2)-0.15; c(t)=(0.5,0.5)+R(2*pi*t)(0.18,0). Published parameters: {\"acceptance\": {\"area_relative_max\": 0.15, \"interface_max\": 0.015, \"order_max\": 3.2, \"order_min\": 0.7, \"redistance_area_relative_max\": 0.25, \"redistance_interface_max\": 0.025, \"time_sensitivity_max\": 0.002}, \"center\": [0.68, 0.5], \"cfl\": 0.35, \"grids\": [32, 64, 128], \"motion\": \"rotation\", \"omega\": 6.283185307179586, \"pivot\": [0.5, 0.5], \"pseudo_cfl\": 0.3, \"pseudo_steps\": 5, \"radius\": 0.15, \"reinit_interval\": 0.1, \"snapshots\": [0, 0.25, 0.5, 0.75, 1], \"time\": 1.0, \"velocity\": [0.0, 0.0]}."
     },
+    "discovery_description_sources": [
+      "/atlas/name",
+      "/atlas/records/0/assumptions",
+      "/atlas/records/0/reference_scope",
+      "/atlas/records/0/model",
+      "/atlas/records/0/formula",
+      "/atlas/records/0/parameters"
+    ],
     "legacy_id": "level-set-rotation",
     "metadata_author_scope": "Authors/contact describe the atlas metadata, not authorship of third-party publications or software.",
     "missing_metadata": [
@@ -18,6 +26,9 @@
     "name": {
       "en": "2D rigid rotation of an off-center level-set circle: analytic signed-distance reference",
       "ja": "偏心したレベルセット円の2D剛体回転：解析的符号付き距離参照"
+    },
+    "original_metadata_description": {
+      "en": "Source-preserving metadata for reference-solution level-set-rotation. See the original record for evidence and limitations."
     },
     "records": [
       {
@@ -237,7 +248,7 @@
     },
     "verification_scope": "Metadata conversion only. Saved results are inherited evidence; no new scientific execution or full-text review."
   },
-  "description": "Metadata record describing an atlas reference-solution resource. Source-preserving metadata for reference-solution level-set-rotation. See the original record for evidence and limitations.",
+  "description": "NaN metadata entry for the reference solution \"2D rigid rotation of an off-center level-set circle: analytic signed-distance reference\". All quantities are nondimensional on[0,1]², with phi<0 inside. The prescribed divergence-free rigid motion keeps the circle away from the boundary. Two exterior ghost layers receive analytic data at each RK stage; this is not a periodic boundary. Every interior value is numerically advanced. Observe0/.25/.5/.75/1; max(|u|+|v|)dt/dx<=.35. Analytic center motion and signed distance provide the reference. Take worst errors over the four positive common observation times. Interface error samples linearly interpolated grid-edge zeros; area comes from the negative portion of a piecewise-linear triangulation between grid centers, retaining initial geometric bias. Also record phi error and distance-gradient quality in|phi_exact|<=2dx, each redistancing area jump and a separateN64 CFL-halving sensitivity. Geometry is analytic and sampled; no independent numerical PDE engine is executed. Model identifier: level-set-advection. Reference formula: phi(x,y,t)=sqrt((x-cx(t))^2+(y-cy(t))^2)-0.15; c(t)=(0.5,0.5)+R(2*pi*t)(0.18,0). Published parameters: {\"acceptance\": {\"area_relative_max\": 0.15, \"interface_max\": 0.015, \"order_max\": 3.2, \"order_min\": 0.7, \"redistance_area_relative_max\": 0.25, \"redistance_interface_max\": 0.025, \"time_sensitivity_max\": 0.002}, \"center\": [0.68, 0.5], \"cfl\": 0.35, \"grids\": [32, 64, 128], \"motion\": \"rotation\", \"omega\": 6.283185307179586, \"pivot\": [0.5, 0.5], \"pseudo_cfl\": 0.3, \"pseudo_steps\": 5, \"radius\": 0.15, \"reinit_interval\": 0.1, \"snapshots\": [0, 0.25, 0.5, 0.75, 1], \"time\": 1.0, \"velocity\": [0.0, 0.0]}.",
   "developed_by": [
     "Hiroshi Koyama (NaN metadata)"
   ],
@@ -250,6 +261,12 @@
         "access_level": "Open"
       }
     },
+    "citation": {
+      "scope": "Metadata entry; underlying sources retain their own authorship and citations.",
+      "title": "2D rigid rotation of an off-center level-set circle: analytic signed-distance reference",
+      "url": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#nma-reference-solution-level-set-rotation"
+    },
+    "coverage": "Resource metadata for reference-solution level-set-rotation. Original Japanese/English records and scientific evidence scope are retained.",
     "discoverability": {
       "authors": [
         {
@@ -312,12 +329,13 @@
         "updated_date": "2026-12-21"
       },
       "dataset_description": {
-        "dataset_summary": "Metadata record for reference-solution level-set-rotation. Original scientific scope and rights are retained.",
+        "dataset_summary": "NaN metadata entry for the reference solution \"2D rigid rotation of an off-center level-set circle: analytic signed-distance reference\". All quantities are nondimensional on[0,1]², with phi<0 inside. The prescribed divergence-free rigid motion keeps the circle away from the boundary. Two exterior ghost layers receive analytic data at each RK stage; this is not a periodic boundary. Every interior value is numerically advanced. Observe0/.25/.5/.75/1; max(|u|+|v|)dt/dx<=.35. Analytic center motion and signed distance provide the reference. Take worst errors over the four positive common observation times. Interface error samples linearly interpolated grid-edge zeros; area comes from the negative portion of a piecewise-linear triangulation between grid centers, retaining initial geometric bias. Also record phi error and distance-gradient quality in|phi_exact|<=2dx, each redistancing area jump and a separateN64 CFL-halving sensitivity. Geometry is analytic and sampled; no independent numerical PDE engine is executed. Model identifier: level-set-advection. Reference formula: phi(x,y,t)=sqrt((x-cx(t))^2+(y-cy(t))^2)-0.15; c(t)=(0.5,0.5)+R(2*pi*t)(0.18,0). Published parameters: {\"acceptance\": {\"area_relative_max\": 0.15, \"interface_max\": 0.015, \"order_max\": 3.2, \"order_min\": 0.7, \"redistance_area_relative_max\": 0.25, \"redistance_interface_max\": 0.025, \"time_sensitivity_max\": 0.002}, \"center\": [0.68, 0.5], \"cfl\": 0.35, \"grids\": [32, 64, 128], \"motion\": \"rotation\", \"omega\": 6.283185307179586, \"pivot\": [0.5, 0.5], \"pseudo_cfl\": 0.3, \"pseudo_steps\": 5, \"radius\": 0.15, \"reinit_interval\": 0.1, \"snapshots\": [0, 0.25, 0.5, 0.75, 1], \"time\": 1.0, \"velocity\": [0.0, 0.0]}.",
         "keywords": [
           "reference-solution",
           "level-set-rotation",
           "偏心したレベルセット円の2D剛体回転：解析的符号付き距離参照",
-          "2D rigid rotation of an off-center level-set circle: analytic signed-distance reference"
+          "2D rigid rotation of an off-center level-set circle: analytic signed-distance reference",
+          "nma-reference-solution-level-set-rotation"
         ]
       },
       "dataset_publisher": {
@@ -347,12 +365,36 @@
         "state": "Published"
       }
     },
+    "encoding": "UTF-8",
+    "formats": [
+      "JSON",
+      "Markdown"
+    ],
+    "product_type": "Data",
+    "schema_fields": [
+      "xCard",
+      "id",
+      "name",
+      "description",
+      "science",
+      "keywords",
+      "developed_by",
+      "persistent_id",
+      "relationships",
+      "io_contract",
+      "extension",
+      "atlas"
+    ],
     "supports_accessibility": "Yes",
     "supports_ai_usability": "No",
     "supports_discoverability": "Yes",
     "supports_governed_use": "No",
     "supports_interoperability": "No",
-    "supports_reusability": "No"
+    "supports_reusability": "No",
+    "use_governance": {
+      "policy_url": "https://hrkoyama.github.io/rights/",
+      "scope": "Consult original per-resource terms before reuse. No blanket permission for AI training or third-party redistribution is inferred."
+    }
   },
   "id": "nma-reference-solution-level-set-rotation",
   "io_contract": {
@@ -373,11 +415,21 @@
     "reference-solution",
     "level-set-rotation",
     "偏心したレベルセット円の2D剛体回転：解析的符号付き距離参照",
-    "2D rigid rotation of an off-center level-set circle: analytic signed-distance reference"
+    "2D rigid rotation of an off-center level-set circle: analytic signed-distance reference",
+    "nma-reference-solution-level-set-rotation"
   ],
   "last_updated": "2026-12-21",
+  "license": {
+    "name": "Per-resource terms; no blanket license asserted",
+    "spdx_id": "NOASSERTION",
+    "url": "https://hrkoyama.github.io/rights/"
+  },
   "name": "2D rigid rotation of an off-center level-set circle: analytic signed-distance reference",
   "persistent_id": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#nma-reference-solution-level-set-rotation",
+  "provider": {
+    "organization": "NaN — Numerical Methods Atlas",
+    "url": "https://hrkoyama.github.io/numerical-methods-atlas/"
+  },
   "relationships": [],
   "science": [
     "applied-mathematics",
@@ -394,7 +446,7 @@
 
 # 2D rigid rotation of an off-center level-set circle: analytic signed-distance reference
 
-Metadata record describing an atlas reference-solution resource. Source-preserving metadata for reference-solution level-set-rotation. See the original record for evidence and limitations.
+NaN metadata entry for the reference solution "2D rigid rotation of an off-center level-set circle: analytic signed-distance reference". All quantities are nondimensional on[0,1]², with phi<0 inside. The prescribed divergence-free rigid motion keeps the circle away from the boundary. Two exterior ghost layers receive analytic data at each RK stage; this is not a periodic boundary. Every interior value is numerically advanced. Observe0/.25/.5/.75/1; max(|u|+|v|)dt/dx<=.35. Analytic center motion and signed distance provide the reference. Take worst errors over the four positive common observation times. Interface error samples linearly interpolated grid-edge zeros; area comes from the negative portion of a piecewise-linear triangulation between grid centers, retaining initial geometric bias. Also record phi error and distance-gradient quality in|phi_exact|<=2dx, each redistancing area jump and a separateN64 CFL-halving sensitivity. Geometry is analytic and sampled; no independent numerical PDE engine is executed. Model identifier: level-set-advection. Reference formula: phi(x,y,t)=sqrt((x-cx(t))^2+(y-cy(t))^2)-0.15; c(t)=(0.5,0.5)+R(2*pi*t)(0.18,0). Published parameters: {"acceptance": {"area_relative_max": 0.15, "interface_max": 0.015, "order_max": 3.2, "order_min": 0.7, "redistance_area_relative_max": 0.25, "redistance_interface_max": 0.025, "time_sensitivity_max": 0.002}, "center": [0.68, 0.5], "cfl": 0.35, "grids": [32, 64, 128], "motion": "rotation", "omega": 6.283185307179586, "pivot": [0.5, 0.5], "pseudo_cfl": 0.3, "pseudo_steps": 5, "radius": 0.15, "reinit_interval": 0.1, "snapshots": [0, 0.25, 0.5, 0.75, 1], "time": 1.0, "velocity": [0.0, 0.0]}.
 
 ## Identity and scope
 

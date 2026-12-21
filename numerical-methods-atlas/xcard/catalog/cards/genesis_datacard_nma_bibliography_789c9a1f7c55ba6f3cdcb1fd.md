@@ -3,8 +3,15 @@
   "atlas": {
     "bibliographic_key": "10.1016/j.jcp.2014.04.001",
     "description": {
-      "en": "Original arXiv sections on volume centroids, conservative linear reconstruction and source integration checked. Cited for coordinate-aware reconstruction; the Atlas uses its own restricted minmod/Rusanov/Heun implementation and numerical-stress source, without claiming the full paper scheme or global second-order accuracy."
+      "en": "Metadata record describing an atlas bibliography resource. Original arXiv sections on volume centroids, conservative linear reconstruction and source integration checked. Cited for coordinate-aware reconstruction; the Atlas uses its own restricted minmod/Rusanov/Heun implementation and numerical-stress source, without claiming the full paper scheme or global second-order accuracy. Authors as recorded: Mignone, Andrea. Publication year: 2014. Publication venue: Journal of Computational Physics. DOI: 10.1016/j.jcp.2014.04.001. This is a bibliographic metadata record; it does not grant access or assert reproduction of the cited work."
     },
+    "discovery_description_sources": [
+      "/atlas/name",
+      "/atlas/records/0/author",
+      "/atlas/records/0/year",
+      "/atlas/records/0/journal",
+      "/atlas/records/0/doi"
+    ],
     "legacy_id": "789c9a1f7c55ba6f3cdcb1fd",
     "metadata_author_scope": "Authors/contact describe the atlas metadata, not authorship of third-party publications or software.",
     "missing_metadata": [
@@ -18,6 +25,9 @@
     },
     "name": {
       "en": "High-order conservative reconstruction schemes for finite volume methods in cylindrical and spherical coordinates"
+    },
+    "original_metadata_description": {
+      "en": "Original arXiv sections on volume centroids, conservative linear reconstruction and source integration checked. Cited for coordinate-aware reconstruction; the Atlas uses its own restricted minmod/Rusanov/Heun implementation and numerical-stress source, without claiming the full paper scheme or global second-order accuracy."
     },
     "records": [
       {
@@ -51,7 +61,7 @@
     "urls": {},
     "verification_scope": "Metadata conversion only. Saved results are inherited evidence; no new scientific execution or full-text review."
   },
-  "description": "Metadata record describing an atlas bibliography resource. Original arXiv sections on volume centroids, conservative linear reconstruction and source integration checked. Cited for coordinate-aware reconstruction; the Atlas uses its own restricted minmod/Rusanov/Heun implementation and numerical-stress source, without claiming the full paper scheme or global second-order accuracy.",
+  "description": "Metadata record describing an atlas bibliography resource. Original arXiv sections on volume centroids, conservative linear reconstruction and source integration checked. Cited for coordinate-aware reconstruction; the Atlas uses its own restricted minmod/Rusanov/Heun implementation and numerical-stress source, without claiming the full paper scheme or global second-order accuracy. Authors as recorded: Mignone, Andrea. Publication year: 2014. Publication venue: Journal of Computational Physics. DOI: 10.1016/j.jcp.2014.04.001. This is a bibliographic metadata record; it does not grant access or assert reproduction of the cited work.",
   "developed_by": [
     "Hiroshi Koyama (NaN metadata)"
   ],
@@ -64,6 +74,12 @@
         "access_level": "Open"
       }
     },
+    "citation": {
+      "scope": "Metadata entry; underlying sources retain their own authorship and citations.",
+      "title": "High-order conservative reconstruction schemes for finite volume methods in cylindrical and spherical coordinates",
+      "url": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#nma-bibliography-789c9a1f7c55ba6f3cdcb1fd"
+    },
+    "coverage": "Resource metadata for bibliography 789c9a1f7c55ba6f3cdcb1fd. Original Japanese/English records and scientific evidence scope are retained.",
     "discoverability": {
       "authors": [
         {
@@ -126,11 +142,12 @@
         "updated_date": "2026-12-21"
       },
       "dataset_description": {
-        "dataset_summary": "Metadata record for bibliography 789c9a1f7c55ba6f3cdcb1fd. Original scientific scope and rights are retained.",
+        "dataset_summary": "Metadata record describing an atlas bibliography resource. Original arXiv sections on volume centroids, conservative linear reconstruction and source integration checked. Cited for coordinate-aware reconstruction; the Atlas uses its own restricted minmod/Rusanov/Heun implementation and numerical-stress source, without claiming the full paper scheme or global second-order accuracy. Authors as recorded: Mignone, Andrea. Publication year: 2014. Publication venue: Journal of Computational Physics. DOI: 10.1016/j.jcp.2014.04.001. This is a bibliographic metadata record; it does not grant access or assert reproduction of the cited work.",
         "keywords": [
           "bibliography",
           "789c9a1f7c55ba6f3cdcb1fd",
-          "High-order conservative reconstruction schemes for finite volume methods in cylindrical and spherical coordinates"
+          "High-order conservative reconstruction schemes for finite volume methods in cylindrical and spherical coordinates",
+          "nma-bibliography-789c9a1f7c55ba6f3cdcb1fd"
         ]
       },
       "dataset_publisher": {
@@ -160,12 +177,36 @@
         "state": "Published"
       }
     },
+    "encoding": "UTF-8",
+    "formats": [
+      "JSON",
+      "Markdown"
+    ],
+    "product_type": "Data",
+    "schema_fields": [
+      "xCard",
+      "id",
+      "name",
+      "description",
+      "science",
+      "keywords",
+      "developed_by",
+      "persistent_id",
+      "relationships",
+      "io_contract",
+      "extension",
+      "atlas"
+    ],
     "supports_accessibility": "Yes",
     "supports_ai_usability": "No",
     "supports_discoverability": "Yes",
     "supports_governed_use": "No",
     "supports_interoperability": "No",
-    "supports_reusability": "No"
+    "supports_reusability": "No",
+    "use_governance": {
+      "policy_url": "https://hrkoyama.github.io/rights/",
+      "scope": "Consult original per-resource terms before reuse. No blanket permission for AI training or third-party redistribution is inferred."
+    }
   },
   "id": "nma-bibliography-789c9a1f7c55ba6f3cdcb1fd",
   "io_contract": {
@@ -185,11 +226,21 @@
   "keywords": [
     "bibliography",
     "789c9a1f7c55ba6f3cdcb1fd",
-    "High-order conservative reconstruction schemes for finite volume methods in cylindrical and spherical coordinates"
+    "High-order conservative reconstruction schemes for finite volume methods in cylindrical and spherical coordinates",
+    "nma-bibliography-789c9a1f7c55ba6f3cdcb1fd"
   ],
   "last_updated": "2026-12-21",
+  "license": {
+    "name": "Per-resource terms; no blanket license asserted",
+    "spdx_id": "NOASSERTION",
+    "url": "https://hrkoyama.github.io/rights/"
+  },
   "name": "High-order conservative reconstruction schemes for finite volume methods in cylindrical and spherical coordinates",
   "persistent_id": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#nma-bibliography-789c9a1f7c55ba6f3cdcb1fd",
+  "provider": {
+    "organization": "NaN — Numerical Methods Atlas",
+    "url": "https://hrkoyama.github.io/numerical-methods-atlas/"
+  },
   "relationships": [],
   "science": [
     "applied-mathematics",
@@ -206,7 +257,7 @@
 
 # High-order conservative reconstruction schemes for finite volume methods in cylindrical and spherical coordinates
 
-Metadata record describing an atlas bibliography resource. Original arXiv sections on volume centroids, conservative linear reconstruction and source integration checked. Cited for coordinate-aware reconstruction; the Atlas uses its own restricted minmod/Rusanov/Heun implementation and numerical-stress source, without claiming the full paper scheme or global second-order accuracy.
+Metadata record describing an atlas bibliography resource. Original arXiv sections on volume centroids, conservative linear reconstruction and source integration checked. Cited for coordinate-aware reconstruction; the Atlas uses its own restricted minmod/Rusanov/Heun implementation and numerical-stress source, without claiming the full paper scheme or global second-order accuracy. Authors as recorded: Mignone, Andrea. Publication year: 2014. Publication venue: Journal of Computational Physics. DOI: 10.1016/j.jcp.2014.04.001. This is a bibliographic metadata record; it does not grant access or assert reproduction of the cited work.
 
 ## Identity and scope
 

@@ -2,8 +2,16 @@
 {
   "atlas": {
     "description": {
-      "en": "Source-preserving metadata for reference-solution sphere-zonal-balance. See the original record for evidence and limitations."
+      "en": "NaN metadata entry for the reference solution \"Time evolution of axisymmetric spherical shallow-water balance\". Axisymmetric nondimensional subproblem with a=g=1, Omega=2, u0=.5 and h0=10. Actual time evolution uses centered primitive momentum, finite-volume mass and RK4. Not standard Earth parameters, a full global multidimensional SWE core, exact discrete balance or a PV-conservation claim. Reference type: analytic. Model identifier: spherical-shallow-water. Reference formula: h_t+\\frac{\\partial_\\phi(hv\\cos\\phi)}{a\\cos\\phi}=0,\\quad u_t+\\frac va u_\\phi-(2\\Omega\\sin\\phi+u\\tan\\phi/a)v=0; v_t+\\frac va v_\\phi+(2\\Omega\\sin\\phi+u\\tan\\phi/a)u+\\frac ga h_\\phi=0; u=u_0\\cos\\phi,\\quad v=0,\\quad h=h_0-\\frac{a\\Omega u_0+u_0^2/2}{g}\\sin^2\\phi. Published parameters: {\"case_id\": \"sphere-zonal-balance\", \"input_binding\": {\"json_pointer\": \"/groups/continuum-moving/cases/2\", \"sha256\": \"5f49881f37b07c47f674979a4886e6da0421be06ddb6bb213ab7dfea6bf6e0f5\", \"url\": \"https://hrkoyama.github.io/code/validated-examples/2026-11-25/continuum-particle-controls/inputs.json\"}}."
     },
+    "discovery_description_sources": [
+      "/atlas/name",
+      "/atlas/records/0/assumptions",
+      "/atlas/records/0/kind",
+      "/atlas/records/0/model",
+      "/atlas/records/0/formula",
+      "/atlas/records/0/parameters"
+    ],
     "legacy_id": "sphere-zonal-balance",
     "metadata_author_scope": "Authors/contact describe the atlas metadata, not authorship of third-party publications or software.",
     "missing_metadata": [
@@ -18,6 +26,9 @@
     "name": {
       "en": "Time evolution of axisymmetric spherical shallow-water balance",
       "ja": "球面浅水波の軸対称定常釣合いを時間積分"
+    },
+    "original_metadata_description": {
+      "en": "Source-preserving metadata for reference-solution sphere-zonal-balance. See the original record for evidence and limitations."
     },
     "records": [
       {
@@ -183,7 +194,7 @@
     },
     "verification_scope": "Metadata conversion only. Saved results are inherited evidence; no new scientific execution or full-text review."
   },
-  "description": "Metadata record describing an atlas reference-solution resource. Source-preserving metadata for reference-solution sphere-zonal-balance. See the original record for evidence and limitations.",
+  "description": "NaN metadata entry for the reference solution \"Time evolution of axisymmetric spherical shallow-water balance\". Axisymmetric nondimensional subproblem with a=g=1, Omega=2, u0=.5 and h0=10. Actual time evolution uses centered primitive momentum, finite-volume mass and RK4. Not standard Earth parameters, a full global multidimensional SWE core, exact discrete balance or a PV-conservation claim. Reference type: analytic. Model identifier: spherical-shallow-water. Reference formula: h_t+\\frac{\\partial_\\phi(hv\\cos\\phi)}{a\\cos\\phi}=0,\\quad u_t+\\frac va u_\\phi-(2\\Omega\\sin\\phi+u\\tan\\phi/a)v=0; v_t+\\frac va v_\\phi+(2\\Omega\\sin\\phi+u\\tan\\phi/a)u+\\frac ga h_\\phi=0; u=u_0\\cos\\phi,\\quad v=0,\\quad h=h_0-\\frac{a\\Omega u_0+u_0^2/2}{g}\\sin^2\\phi. Published parameters: {\"case_id\": \"sphere-zonal-balance\", \"input_binding\": {\"json_pointer\": \"/groups/continuum-moving/cases/2\", \"sha256\": \"5f49881f37b07c47f674979a4886e6da0421be06ddb6bb213ab7dfea6bf6e0f5\", \"url\": \"https://hrkoyama.github.io/code/validated-examples/2026-11-25/continuum-particle-controls/inputs.json\"}}.",
   "developed_by": [
     "Hiroshi Koyama (NaN metadata)"
   ],
@@ -196,6 +207,12 @@
         "access_level": "Open"
       }
     },
+    "citation": {
+      "scope": "Metadata entry; underlying sources retain their own authorship and citations.",
+      "title": "Time evolution of axisymmetric spherical shallow-water balance",
+      "url": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#nma-reference-solution-sphere-zonal-balance"
+    },
+    "coverage": "Resource metadata for reference-solution sphere-zonal-balance. Original Japanese/English records and scientific evidence scope are retained.",
     "discoverability": {
       "authors": [
         {
@@ -258,12 +275,13 @@
         "updated_date": "2026-12-21"
       },
       "dataset_description": {
-        "dataset_summary": "Metadata record for reference-solution sphere-zonal-balance. Original scientific scope and rights are retained.",
+        "dataset_summary": "NaN metadata entry for the reference solution \"Time evolution of axisymmetric spherical shallow-water balance\". Axisymmetric nondimensional subproblem with a=g=1, Omega=2, u0=.5 and h0=10. Actual time evolution uses centered primitive momentum, finite-volume mass and RK4. Not standard Earth parameters, a full global multidimensional SWE core, exact discrete balance or a PV-conservation claim. Reference type: analytic. Model identifier: spherical-shallow-water. Reference formula: h_t+\\frac{\\partial_\\phi(hv\\cos\\phi)}{a\\cos\\phi}=0,\\quad u_t+\\frac va u_\\phi-(2\\Omega\\sin\\phi+u\\tan\\phi/a)v=0; v_t+\\frac va v_\\phi+(2\\Omega\\sin\\phi+u\\tan\\phi/a)u+\\frac ga h_\\phi=0; u=u_0\\cos\\phi,\\quad v=0,\\quad h=h_0-\\frac{a\\Omega u_0+u_0^2/2}{g}\\sin^2\\phi. Published parameters: {\"case_id\": \"sphere-zonal-balance\", \"input_binding\": {\"json_pointer\": \"/groups/continuum-moving/cases/2\", \"sha256\": \"5f49881f37b07c47f674979a4886e6da0421be06ddb6bb213ab7dfea6bf6e0f5\", \"url\": \"https://hrkoyama.github.io/code/validated-examples/2026-11-25/continuum-particle-controls/inputs.json\"}}.",
         "keywords": [
           "reference-solution",
           "sphere-zonal-balance",
           "球面浅水波の軸対称定常釣合いを時間積分",
-          "Time evolution of axisymmetric spherical shallow-water balance"
+          "Time evolution of axisymmetric spherical shallow-water balance",
+          "nma-reference-solution-sphere-zonal-balance"
         ]
       },
       "dataset_publisher": {
@@ -293,12 +311,36 @@
         "state": "Published"
       }
     },
+    "encoding": "UTF-8",
+    "formats": [
+      "JSON",
+      "Markdown"
+    ],
+    "product_type": "Data",
+    "schema_fields": [
+      "xCard",
+      "id",
+      "name",
+      "description",
+      "science",
+      "keywords",
+      "developed_by",
+      "persistent_id",
+      "relationships",
+      "io_contract",
+      "extension",
+      "atlas"
+    ],
     "supports_accessibility": "Yes",
     "supports_ai_usability": "No",
     "supports_discoverability": "Yes",
     "supports_governed_use": "No",
     "supports_interoperability": "No",
-    "supports_reusability": "No"
+    "supports_reusability": "No",
+    "use_governance": {
+      "policy_url": "https://hrkoyama.github.io/rights/",
+      "scope": "Consult original per-resource terms before reuse. No blanket permission for AI training or third-party redistribution is inferred."
+    }
   },
   "id": "nma-reference-solution-sphere-zonal-balance",
   "io_contract": {
@@ -319,11 +361,21 @@
     "reference-solution",
     "sphere-zonal-balance",
     "球面浅水波の軸対称定常釣合いを時間積分",
-    "Time evolution of axisymmetric spherical shallow-water balance"
+    "Time evolution of axisymmetric spherical shallow-water balance",
+    "nma-reference-solution-sphere-zonal-balance"
   ],
   "last_updated": "2026-12-21",
+  "license": {
+    "name": "Per-resource terms; no blanket license asserted",
+    "spdx_id": "NOASSERTION",
+    "url": "https://hrkoyama.github.io/rights/"
+  },
   "name": "Time evolution of axisymmetric spherical shallow-water balance",
   "persistent_id": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#nma-reference-solution-sphere-zonal-balance",
+  "provider": {
+    "organization": "NaN — Numerical Methods Atlas",
+    "url": "https://hrkoyama.github.io/numerical-methods-atlas/"
+  },
   "relationships": [],
   "science": [
     "applied-mathematics",
@@ -340,7 +392,7 @@
 
 # Time evolution of axisymmetric spherical shallow-water balance
 
-Metadata record describing an atlas reference-solution resource. Source-preserving metadata for reference-solution sphere-zonal-balance. See the original record for evidence and limitations.
+NaN metadata entry for the reference solution "Time evolution of axisymmetric spherical shallow-water balance". Axisymmetric nondimensional subproblem with a=g=1, Omega=2, u0=.5 and h0=10. Actual time evolution uses centered primitive momentum, finite-volume mass and RK4. Not standard Earth parameters, a full global multidimensional SWE core, exact discrete balance or a PV-conservation claim. Reference type: analytic. Model identifier: spherical-shallow-water. Reference formula: h_t+\frac{\partial_\phi(hv\cos\phi)}{a\cos\phi}=0,\quad u_t+\frac va u_\phi-(2\Omega\sin\phi+u\tan\phi/a)v=0; v_t+\frac va v_\phi+(2\Omega\sin\phi+u\tan\phi/a)u+\frac ga h_\phi=0; u=u_0\cos\phi,\quad v=0,\quad h=h_0-\frac{a\Omega u_0+u_0^2/2}{g}\sin^2\phi. Published parameters: {"case_id": "sphere-zonal-balance", "input_binding": {"json_pointer": "/groups/continuum-moving/cases/2", "sha256": "5f49881f37b07c47f674979a4886e6da0421be06ddb6bb213ab7dfea6bf6e0f5", "url": "https://hrkoyama.github.io/code/validated-examples/2026-11-25/continuum-particle-controls/inputs.json"}}.
 
 ## Identity and scope
 

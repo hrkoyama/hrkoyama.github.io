@@ -2,8 +2,17 @@
 {
   "atlas": {
     "description": {
-      "en": "Source-preserving metadata for reference-solution globalization-difficult-starts. See the original record for evidence and limitations."
+      "en": "NaN metadata entry for the reference solution \"Globalization from identical starts: analytic controls and discrete Bratu corrections\". Fixed real dimensionless systems: two Rosenbrock starts and two residual scalings, plus three starts for a 31-interior-node Dirichlet Bratu problem at lambda 3, compared by three methods. The Euclidean state radius is distinct from residual scaling. The primary reference is a numerical discrete correction. The known Rosenbrock root and rational/high-precision dogleg components are separate analytic controls; Bratu uses an independently assembled discrete Jacobian correction and original residual. No continuum family is an exact discrete root. Required-root rows, diagnostic starts, stationary nonroots and domain rejection remain distinct; no all-start guarantee. Reference type: numerical-reference. Model identifier: finite-dimensional-nonlinear-map. Reference formula: F_R(x,y)=(10(y-x^2),1-x)^\\top,\\quad (x_*,y_*)=(1,1);\\quad \\phi=\\tfrac12\\|SF\\|_2^2,\\quad J_h\\delta=-F_h. Published parameters: {\"Bratu_interior_nodes\": 31, \"Bratu_lambda\": 3, \"Bratu_start_amplitudes\": [0, 4, 8], \"Rosenbrock_dimension\": 2, \"case_id\": \"globalization-difficult-starts\", \"inputs_sha256\": \"04ee3e49e6e2192ee4e58ae20e03905fc56f0c793ce4bbf7d00c13ae3586a9fb\", \"methods\": [\"full Newton diagnostic\", \"Armijo Newton\", \"Euclidean dogleg\"], \"public_inputs\": {\"edition\": \"2026-11-24\", \"json_pointer\": \"\", \"member\": \"inputs.json\", \"registry_group\": \"globalization-controls\", \"sha256\": \"04ee3e49e6e2192ee4e58ae20e03905fc56f0c793ce4bbf7d00c13ae3586a9fb\", \"url\": \"https://hrkoyama.github.io/code/validated-examples/2026-11-24/globalization-controls/inputs.json\"}}."
     },
+    "discovery_description_sources": [
+      "/atlas/name",
+      "/atlas/records/0/assumptions",
+      "/atlas/records/0/reference_scope",
+      "/atlas/records/0/kind",
+      "/atlas/records/0/model",
+      "/atlas/records/0/formula",
+      "/atlas/records/0/parameters"
+    ],
     "legacy_id": "globalization-difficult-starts",
     "metadata_author_scope": "Authors/contact describe the atlas metadata, not authorship of third-party publications or software.",
     "missing_metadata": [
@@ -18,6 +27,9 @@
     "name": {
       "en": "Globalization from identical starts: analytic controls and discrete Bratu corrections",
       "ja": "同一初期値の大域化：解析対照と離散Bratu修正"
+    },
+    "original_metadata_description": {
+      "en": "Source-preserving metadata for reference-solution globalization-difficult-starts. See the original record for evidence and limitations."
     },
     "records": [
       {
@@ -178,7 +190,7 @@
     },
     "verification_scope": "Metadata conversion only. Saved results are inherited evidence; no new scientific execution or full-text review."
   },
-  "description": "Metadata record describing an atlas reference-solution resource. Source-preserving metadata for reference-solution globalization-difficult-starts. See the original record for evidence and limitations.",
+  "description": "NaN metadata entry for the reference solution \"Globalization from identical starts: analytic controls and discrete Bratu corrections\". Fixed real dimensionless systems: two Rosenbrock starts and two residual scalings, plus three starts for a 31-interior-node Dirichlet Bratu problem at lambda 3, compared by three methods. The Euclidean state radius is distinct from residual scaling. The primary reference is a numerical discrete correction. The known Rosenbrock root and rational/high-precision dogleg components are separate analytic controls; Bratu uses an independently assembled discrete Jacobian correction and original residual. No continuum family is an exact discrete root. Required-root rows, diagnostic starts, stationary nonroots and domain rejection remain distinct; no all-start guarantee. Reference type: numerical-reference. Model identifier: finite-dimensional-nonlinear-map. Reference formula: F_R(x,y)=(10(y-x^2),1-x)^\\top,\\quad (x_*,y_*)=(1,1);\\quad \\phi=\\tfrac12\\|SF\\|_2^2,\\quad J_h\\delta=-F_h. Published parameters: {\"Bratu_interior_nodes\": 31, \"Bratu_lambda\": 3, \"Bratu_start_amplitudes\": [0, 4, 8], \"Rosenbrock_dimension\": 2, \"case_id\": \"globalization-difficult-starts\", \"inputs_sha256\": \"04ee3e49e6e2192ee4e58ae20e03905fc56f0c793ce4bbf7d00c13ae3586a9fb\", \"methods\": [\"full Newton diagnostic\", \"Armijo Newton\", \"Euclidean dogleg\"], \"public_inputs\": {\"edition\": \"2026-11-24\", \"json_pointer\": \"\", \"member\": \"inputs.json\", \"registry_group\": \"globalization-controls\", \"sha256\": \"04ee3e49e6e2192ee4e58ae20e03905fc56f0c793ce4bbf7d00c13ae3586a9fb\", \"url\": \"https://hrkoyama.github.io/code/validated-examples/2026-11-24/globalization-controls/inputs.json\"}}.",
   "developed_by": [
     "Hiroshi Koyama (NaN metadata)"
   ],
@@ -191,6 +203,12 @@
         "access_level": "Open"
       }
     },
+    "citation": {
+      "scope": "Metadata entry; underlying sources retain their own authorship and citations.",
+      "title": "Globalization from identical starts: analytic controls and discrete Bratu corrections",
+      "url": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#nma-reference-solution-globalization-difficult-starts"
+    },
+    "coverage": "Resource metadata for reference-solution globalization-difficult-starts. Original Japanese/English records and scientific evidence scope are retained.",
     "discoverability": {
       "authors": [
         {
@@ -253,12 +271,13 @@
         "updated_date": "2026-12-21"
       },
       "dataset_description": {
-        "dataset_summary": "Metadata record for reference-solution globalization-difficult-starts. Original scientific scope and rights are retained.",
+        "dataset_summary": "NaN metadata entry for the reference solution \"Globalization from identical starts: analytic controls and discrete Bratu corrections\". Fixed real dimensionless systems: two Rosenbrock starts and two residual scalings, plus three starts for a 31-interior-node Dirichlet Bratu problem at lambda 3, compared by three methods. The Euclidean state radius is distinct from residual scaling. The primary reference is a numerical discrete correction. The known Rosenbrock root and rational/high-precision dogleg components are separate analytic controls; Bratu uses an independently assembled discrete Jacobian correction and original residual. No continuum family is an exact discrete root. Required-root rows, diagnostic starts, stationary nonroots and domain rejection remain distinct; no all-start guarantee. Reference type: numerical-reference. Model identifier: finite-dimensional-nonlinear-map. Reference formula: F_R(x,y)=(10(y-x^2),1-x)^\\top,\\quad (x_*,y_*)=(1,1);\\quad \\phi=\\tfrac12\\|SF\\|_2^2,\\quad J_h\\delta=-F_h. Published parameters: {\"Bratu_interior_nodes\": 31, \"Bratu_lambda\": 3, \"Bratu_start_amplitudes\": [0, 4, 8], \"Rosenbrock_dimension\": 2, \"case_id\": \"globalization-difficult-starts\", \"inputs_sha256\": \"04ee3e49e6e2192ee4e58ae20e03905fc56f0c793ce4bbf7d00c13ae3586a9fb\", \"methods\": [\"full Newton diagnostic\", \"Armijo Newton\", \"Euclidean dogleg\"], \"public_inputs\": {\"edition\": \"2026-11-24\", \"json_pointer\": \"\", \"member\": \"inputs.json\", \"registry_group\": \"globalization-controls\", \"sha256\": \"04ee3e49e6e2192ee4e58ae20e03905fc56f0c793ce4bbf7d00c13ae3586a9fb\", \"url\": \"https://hrkoyama.github.io/code/validated-examples/2026-11-24/globalization-controls/inputs.json\"}}.",
         "keywords": [
           "reference-solution",
           "globalization-difficult-starts",
           "同一初期値の大域化：解析対照と離散Bratu修正",
-          "Globalization from identical starts: analytic controls and discrete Bratu corrections"
+          "Globalization from identical starts: analytic controls and discrete Bratu corrections",
+          "nma-reference-solution-globalization-difficult-starts"
         ]
       },
       "dataset_publisher": {
@@ -288,12 +307,36 @@
         "state": "Published"
       }
     },
+    "encoding": "UTF-8",
+    "formats": [
+      "JSON",
+      "Markdown"
+    ],
+    "product_type": "Data",
+    "schema_fields": [
+      "xCard",
+      "id",
+      "name",
+      "description",
+      "science",
+      "keywords",
+      "developed_by",
+      "persistent_id",
+      "relationships",
+      "io_contract",
+      "extension",
+      "atlas"
+    ],
     "supports_accessibility": "Yes",
     "supports_ai_usability": "No",
     "supports_discoverability": "Yes",
     "supports_governed_use": "No",
     "supports_interoperability": "No",
-    "supports_reusability": "No"
+    "supports_reusability": "No",
+    "use_governance": {
+      "policy_url": "https://hrkoyama.github.io/rights/",
+      "scope": "Consult original per-resource terms before reuse. No blanket permission for AI training or third-party redistribution is inferred."
+    }
   },
   "id": "nma-reference-solution-globalization-difficult-starts",
   "io_contract": {
@@ -314,11 +357,21 @@
     "reference-solution",
     "globalization-difficult-starts",
     "同一初期値の大域化：解析対照と離散Bratu修正",
-    "Globalization from identical starts: analytic controls and discrete Bratu corrections"
+    "Globalization from identical starts: analytic controls and discrete Bratu corrections",
+    "nma-reference-solution-globalization-difficult-starts"
   ],
   "last_updated": "2026-12-21",
+  "license": {
+    "name": "Per-resource terms; no blanket license asserted",
+    "spdx_id": "NOASSERTION",
+    "url": "https://hrkoyama.github.io/rights/"
+  },
   "name": "Globalization from identical starts: analytic controls and discrete Bratu corrections",
   "persistent_id": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#nma-reference-solution-globalization-difficult-starts",
+  "provider": {
+    "organization": "NaN — Numerical Methods Atlas",
+    "url": "https://hrkoyama.github.io/numerical-methods-atlas/"
+  },
   "relationships": [],
   "science": [
     "applied-mathematics",
@@ -335,7 +388,7 @@
 
 # Globalization from identical starts: analytic controls and discrete Bratu corrections
 
-Metadata record describing an atlas reference-solution resource. Source-preserving metadata for reference-solution globalization-difficult-starts. See the original record for evidence and limitations.
+NaN metadata entry for the reference solution "Globalization from identical starts: analytic controls and discrete Bratu corrections". Fixed real dimensionless systems: two Rosenbrock starts and two residual scalings, plus three starts for a 31-interior-node Dirichlet Bratu problem at lambda 3, compared by three methods. The Euclidean state radius is distinct from residual scaling. The primary reference is a numerical discrete correction. The known Rosenbrock root and rational/high-precision dogleg components are separate analytic controls; Bratu uses an independently assembled discrete Jacobian correction and original residual. No continuum family is an exact discrete root. Required-root rows, diagnostic starts, stationary nonroots and domain rejection remain distinct; no all-start guarantee. Reference type: numerical-reference. Model identifier: finite-dimensional-nonlinear-map. Reference formula: F_R(x,y)=(10(y-x^2),1-x)^\top,\quad (x_*,y_*)=(1,1);\quad \phi=\tfrac12\|SF\|_2^2,\quad J_h\delta=-F_h. Published parameters: {"Bratu_interior_nodes": 31, "Bratu_lambda": 3, "Bratu_start_amplitudes": [0, 4, 8], "Rosenbrock_dimension": 2, "case_id": "globalization-difficult-starts", "inputs_sha256": "04ee3e49e6e2192ee4e58ae20e03905fc56f0c793ce4bbf7d00c13ae3586a9fb", "methods": ["full Newton diagnostic", "Armijo Newton", "Euclidean dogleg"], "public_inputs": {"edition": "2026-11-24", "json_pointer": "", "member": "inputs.json", "registry_group": "globalization-controls", "sha256": "04ee3e49e6e2192ee4e58ae20e03905fc56f0c793ce4bbf7d00c13ae3586a9fb", "url": "https://hrkoyama.github.io/code/validated-examples/2026-11-24/globalization-controls/inputs.json"}}.
 
 ## Identity and scope
 

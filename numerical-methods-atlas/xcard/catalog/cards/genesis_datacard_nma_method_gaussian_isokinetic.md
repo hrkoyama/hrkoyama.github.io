@@ -2,9 +2,13 @@
 {
   "atlas": {
     "description": {
-      "en": "Constrain kinetic energy continuously using a constraint force, connecting nonequilibrium molecular dynamics with constrained mechanics.",
+      "en": "Metadata record describing an atlas method resource. Constrain kinetic energy continuously using a constraint force, connecting nonequilibrium molecular dynamics with constrained mechanics. Comparative reading is available. No dedicated implementation or numerical verification result is provided yet.",
       "ja": "拘束力により運動エネルギーを連続時間で一定に保つ。非平衡分子動力学と拘束力学を結ぶ手法。"
     },
+    "discovery_description_sources": [
+      "/atlas/name",
+      "/atlas/records/0/limitations"
+    ],
     "legacy_id": "gaussian-isokinetic",
     "metadata_author_scope": "Authors/contact describe the atlas metadata, not authorship of third-party publications or software.",
     "missing_metadata": [
@@ -19,6 +23,10 @@
     "name": {
       "en": "Gaussian isokinetic thermostat",
       "ja": "Gaussian isokineticサーモスタット"
+    },
+    "original_metadata_description": {
+      "en": "Constrain kinetic energy continuously using a constraint force, connecting nonequilibrium molecular dynamics with constrained mechanics.",
+      "ja": "拘束力により運動エネルギーを連続時間で一定に保つ。非平衡分子動力学と拘束力学を結ぶ手法。"
     },
     "records": [
       {
@@ -98,7 +106,7 @@
     },
     "verification_scope": "Metadata conversion only. Saved results are inherited evidence; no new scientific execution or full-text review."
   },
-  "description": "Metadata record describing an atlas method resource. Constrain kinetic energy continuously using a constraint force, connecting nonequilibrium molecular dynamics with constrained mechanics.",
+  "description": "Metadata record describing an atlas method resource. Constrain kinetic energy continuously using a constraint force, connecting nonequilibrium molecular dynamics with constrained mechanics. Comparative reading is available. No dedicated implementation or numerical verification result is provided yet.",
   "developed_by": [
     "Hiroshi Koyama (NaN metadata)"
   ],
@@ -111,6 +119,12 @@
         "access_level": "Open"
       }
     },
+    "citation": {
+      "scope": "Metadata entry; underlying sources retain their own authorship and citations.",
+      "title": "Gaussian isokinetic thermostat",
+      "url": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#nma-method-gaussian-isokinetic"
+    },
+    "coverage": "Resource metadata for method gaussian-isokinetic. Original Japanese/English records and scientific evidence scope are retained.",
     "discoverability": {
       "authors": [
         {
@@ -173,14 +187,15 @@
         "updated_date": "2026-12-21"
       },
       "dataset_description": {
-        "dataset_summary": "Metadata record for method gaussian-isokinetic. Original scientific scope and rights are retained.",
+        "dataset_summary": "Metadata record describing an atlas method resource. Constrain kinetic energy continuously using a constraint force, connecting nonequilibrium molecular dynamics with constrained mechanics. Comparative reading is available. No dedicated implementation or numerical verification result is provided yet.",
         "keywords": [
           "method",
           "gaussian-isokinetic",
           "Gaussian isokineticサーモスタット",
           "Gaussian isokinetic thermostat",
           "ガウス等運動エネルギー",
-          "isokinetic constraint"
+          "isokinetic constraint",
+          "nma-method-gaussian-isokinetic"
         ]
       },
       "dataset_publisher": {
@@ -210,12 +225,36 @@
         "state": "Published"
       }
     },
+    "encoding": "UTF-8",
+    "formats": [
+      "JSON",
+      "Markdown"
+    ],
+    "product_type": "Data",
+    "schema_fields": [
+      "xCard",
+      "id",
+      "name",
+      "description",
+      "science",
+      "keywords",
+      "developed_by",
+      "persistent_id",
+      "relationships",
+      "io_contract",
+      "extension",
+      "atlas"
+    ],
     "supports_accessibility": "Yes",
     "supports_ai_usability": "No",
     "supports_discoverability": "Yes",
     "supports_governed_use": "No",
     "supports_interoperability": "No",
-    "supports_reusability": "No"
+    "supports_reusability": "No",
+    "use_governance": {
+      "policy_url": "https://hrkoyama.github.io/rights/",
+      "scope": "Consult original per-resource terms before reuse. No blanket permission for AI training or third-party redistribution is inferred."
+    }
   },
   "id": "nma-method-gaussian-isokinetic",
   "io_contract": {
@@ -238,11 +277,21 @@
     "Gaussian isokineticサーモスタット",
     "Gaussian isokinetic thermostat",
     "ガウス等運動エネルギー",
-    "isokinetic constraint"
+    "isokinetic constraint",
+    "nma-method-gaussian-isokinetic"
   ],
   "last_updated": "2026-12-21",
+  "license": {
+    "name": "Per-resource terms; no blanket license asserted",
+    "spdx_id": "NOASSERTION",
+    "url": "https://hrkoyama.github.io/rights/"
+  },
   "name": "Gaussian isokinetic thermostat",
   "persistent_id": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#nma-method-gaussian-isokinetic",
+  "provider": {
+    "organization": "NaN — Numerical Methods Atlas",
+    "url": "https://hrkoyama.github.io/numerical-methods-atlas/"
+  },
   "relationships": [],
   "science": [
     "applied-mathematics",
@@ -259,7 +308,7 @@
 
 # Gaussian isokinetic thermostat
 
-Metadata record describing an atlas method resource. Constrain kinetic energy continuously using a constraint force, connecting nonequilibrium molecular dynamics with constrained mechanics.
+Metadata record describing an atlas method resource. Constrain kinetic energy continuously using a constraint force, connecting nonequilibrium molecular dynamics with constrained mechanics. Comparative reading is available. No dedicated implementation or numerical verification result is provided yet.
 
 ## Identity and scope
 

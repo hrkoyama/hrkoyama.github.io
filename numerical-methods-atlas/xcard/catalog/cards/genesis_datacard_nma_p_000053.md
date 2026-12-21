@@ -2,8 +2,16 @@
 {
   "atlas": {
     "description": {
-      "en": "Source-preserving metadata for problem guderley. See the original record for evidence and limitations."
+      "en": "NaN metadata entry for the problem \"Guderley converging shock\". Problem family: fluid. Reading chapter: validation-guderley. Published availability label: saved-output. Related fixed execution: Guderley converging shock: lightweight spherical-radial verification. Related execution scope (not a general validation claim): Guderley converging shock: lightweight spherical-radial verification: An inward spherical Guderley shock in cold stationary gas is evolved from t=-1 to -0.85 on 128/256/512 radial shells. HLL fluxes and Heun steps are checked against a similarity eigenvalue/field, shock trajectory and discrete conservation budgets."
     },
+    "discovery_description_sources": [
+      "/atlas/name",
+      "/atlas/records/0/group",
+      "/atlas/records/0/chapter",
+      "/atlas/records/0/availability",
+      "/atlas/records/0/supplemental_examples/0/name",
+      "card:NMA-C-000066#/atlas/original_metadata_description/en"
+    ],
     "identity": {
       "current_revision": "00",
       "id": "NMA-P-000053",
@@ -45,6 +53,9 @@
     "name": {
       "en": "Guderley converging shock",
       "ja": "Guderleyの収束衝撃波"
+    },
+    "original_metadata_description": {
+      "en": "Source-preserving metadata for problem guderley. See the original record for evidence and limitations."
     },
     "records": [
       {
@@ -115,7 +126,7 @@
     "urls": {},
     "verification_scope": "Metadata conversion only. Saved results are inherited evidence; no new scientific execution or full-text review."
   },
-  "description": "Metadata record describing an atlas problem resource. Source-preserving metadata for problem guderley. See the original record for evidence and limitations.",
+  "description": "NaN metadata entry for the problem \"Guderley converging shock\". Problem family: fluid. Reading chapter: validation-guderley. Published availability label: saved-output. Related fixed execution: Guderley converging shock: lightweight spherical-radial verification. Related execution scope (not a general validation claim): Guderley converging shock: lightweight spherical-radial verification: An inward spherical Guderley shock in cold stationary gas is evolved from t=-1 to -0.85 on 128/256/512 radial shells. HLL fluxes and Heun steps are checked against a similarity eigenvalue/field, shock trajectory and discrete conservation budgets.",
   "developed_by": [
     "Hiroshi Koyama (NaN metadata)"
   ],
@@ -128,6 +139,12 @@
         "access_level": "Open"
       }
     },
+    "citation": {
+      "scope": "Metadata entry; underlying sources retain their own authorship and citations.",
+      "title": "Guderley converging shock",
+      "url": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#NMA-P-000053"
+    },
+    "coverage": "Resource metadata for problem guderley. Original Japanese/English records and scientific evidence scope are retained.",
     "discoverability": {
       "authors": [
         {
@@ -190,12 +207,13 @@
         "updated_date": "2026-12-21"
       },
       "dataset_description": {
-        "dataset_summary": "Metadata record for problem guderley. Original scientific scope and rights are retained.",
+        "dataset_summary": "NaN metadata entry for the problem \"Guderley converging shock\". Problem family: fluid. Reading chapter: validation-guderley. Published availability label: saved-output. Related fixed execution: Guderley converging shock: lightweight spherical-radial verification. Related execution scope (not a general validation claim): Guderley converging shock: lightweight spherical-radial verification: An inward spherical Guderley shock in cold stationary gas is evolved from t=-1 to -0.85 on 128/256/512 radial shells. HLL fluxes and Heun steps are checked against a similarity eigenvalue/field, shock trajectory and discrete conservation budgets.",
         "keywords": [
           "problem",
           "guderley",
           "Guderleyの収束衝撃波",
-          "Guderley converging shock"
+          "Guderley converging shock",
+          "NMA-P-000053"
         ]
       },
       "dataset_publisher": {
@@ -225,12 +243,36 @@
         "state": "Published"
       }
     },
+    "encoding": "UTF-8",
+    "formats": [
+      "JSON",
+      "Markdown"
+    ],
+    "product_type": "Data",
+    "schema_fields": [
+      "xCard",
+      "id",
+      "name",
+      "description",
+      "science",
+      "keywords",
+      "developed_by",
+      "persistent_id",
+      "relationships",
+      "io_contract",
+      "extension",
+      "atlas"
+    ],
     "supports_accessibility": "Yes",
     "supports_ai_usability": "No",
     "supports_discoverability": "Yes",
     "supports_governed_use": "No",
     "supports_interoperability": "No",
-    "supports_reusability": "No"
+    "supports_reusability": "No",
+    "use_governance": {
+      "policy_url": "https://hrkoyama.github.io/rights/",
+      "scope": "Consult original per-resource terms before reuse. No blanket permission for AI training or third-party redistribution is inferred."
+    }
   },
   "id": "NMA-P-000053",
   "io_contract": {
@@ -251,11 +293,21 @@
     "problem",
     "guderley",
     "Guderleyの収束衝撃波",
-    "Guderley converging shock"
+    "Guderley converging shock",
+    "NMA-P-000053"
   ],
   "last_updated": "2026-12-21",
+  "license": {
+    "name": "Per-resource terms; no blanket license asserted",
+    "spdx_id": "NOASSERTION",
+    "url": "https://hrkoyama.github.io/rights/"
+  },
   "name": "Guderley converging shock",
   "persistent_id": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#NMA-P-000053",
+  "provider": {
+    "organization": "NaN — Numerical Methods Atlas",
+    "url": "https://hrkoyama.github.io/numerical-methods-atlas/"
+  },
   "relationships": [
     {
       "target": "NMA-C-000066",
@@ -278,7 +330,7 @@
 
 # Guderley converging shock
 
-Metadata record describing an atlas problem resource. Source-preserving metadata for problem guderley. See the original record for evidence and limitations.
+NaN metadata entry for the problem "Guderley converging shock". Problem family: fluid. Reading chapter: validation-guderley. Published availability label: saved-output. Related fixed execution: Guderley converging shock: lightweight spherical-radial verification. Related execution scope (not a general validation claim): Guderley converging shock: lightweight spherical-radial verification: An inward spherical Guderley shock in cold stationary gas is evolved from t=-1 to -0.85 on 128/256/512 radial shells. HLL fluxes and Heun steps are checked against a similarity eigenvalue/field, shock trajectory and discrete conservation budgets.
 
 ## Identity and scope
 

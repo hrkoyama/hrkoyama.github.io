@@ -2,8 +2,14 @@
 {
   "atlas": {
     "description": {
-      "en": "Source-preserving metadata for chapter dg-muscl-weno. See the original record for evidence and limitations."
+      "en": "NaN metadata entry for the chapter \"DG, MUSCL and WENO from one conservation law: unknowns, traces and updates\". Linked methods: MUSCL reconstruction; WENO5-JS; Discontinuous Galerkin / Legendre; Rusanov / local Lax–Friedrichs flux; FD WENO5-Z. Linked code: Shu–Osher: independent reference and mesh refinement; Euler double rarefaction: positivity at every stage; Low-Mach isentropic vortex: preconditioned Roe flux verification; Late Orszag-Tang: independent reference and compression structure; Brio–Wu: HLLD and a conservatively restricted numerical reference; Circular Alfven wave: full-state refinement; Magnetic loop: independent 2D reference and refinement; Noh shocks: zero-pressure planar, cylindrical and spherical flow; Zalesak-type 2D rotation: conservation, bounds and shape error; SRHD symmetric two-shock collision; SRMHD finite-amplitude circularly polarized Alfvén wave; MUSCL reconstruction — code and checks; WENO-JS/Z: fixed critical-point and epsilon comparison; WENO5-JS — code and checks; 1D periodic FR advection: Radau correction and published DG comparison; Discontinuous Galerkin / Legendre — code and checks; Noh problem: an actual 2D Cartesian Euler calculation; Sedov–Taylor point blast: lightweight spherical-radial validation; Two-dimensional absorber shadow and M1 transport; Opposing beams and information loss in the M1 closure; Saltzman-type skew-grid piston: 2D Euler and ALE; Rusanov / local Lax–Friedrichs flux — code and checks; Shu–Osher: characteristic WENO-Z and a numerical reference; FD WENO5-Z — code and checks. Scope of linked resources: Compare shock–density-wave interaction against separately executed Athena++ reference data rather than a finer grid of the same Python code."
     },
+    "discovery_description_sources": [
+      "/atlas/name",
+      "/atlas/records/0/resource_navigation/groups/methods",
+      "/atlas/records/0/resource_navigation/groups/code",
+      "/atlas/records/0/resource_navigation/groups/code"
+    ],
     "legacy_id": "dg-muscl-weno",
     "metadata_author_scope": "Authors/contact describe the atlas metadata, not authorship of third-party publications or software.",
     "missing_metadata": [
@@ -18,6 +24,9 @@
     "name": {
       "en": "DG, MUSCL and WENO from one conservation law: unknowns, traces and updates",
       "ja": "同じ保存則から比べるDG・MUSCL・WENO：未知数・界面値・更新式"
+    },
+    "original_metadata_description": {
+      "en": "Source-preserving metadata for chapter dg-muscl-weno. See the original record for evidence and limitations."
     },
     "records": [
       {
@@ -677,7 +686,7 @@
     },
     "verification_scope": "Metadata conversion only. Saved results are inherited evidence; no new scientific execution or full-text review."
   },
-  "description": "Metadata record describing an atlas chapter resource. Source-preserving metadata for chapter dg-muscl-weno. See the original record for evidence and limitations.",
+  "description": "NaN metadata entry for the chapter \"DG, MUSCL and WENO from one conservation law: unknowns, traces and updates\". Linked methods: MUSCL reconstruction; WENO5-JS; Discontinuous Galerkin / Legendre; Rusanov / local Lax–Friedrichs flux; FD WENO5-Z. Linked code: Shu–Osher: independent reference and mesh refinement; Euler double rarefaction: positivity at every stage; Low-Mach isentropic vortex: preconditioned Roe flux verification; Late Orszag-Tang: independent reference and compression structure; Brio–Wu: HLLD and a conservatively restricted numerical reference; Circular Alfven wave: full-state refinement; Magnetic loop: independent 2D reference and refinement; Noh shocks: zero-pressure planar, cylindrical and spherical flow; Zalesak-type 2D rotation: conservation, bounds and shape error; SRHD symmetric two-shock collision; SRMHD finite-amplitude circularly polarized Alfvén wave; MUSCL reconstruction — code and checks; WENO-JS/Z: fixed critical-point and epsilon comparison; WENO5-JS — code and checks; 1D periodic FR advection: Radau correction and published DG comparison; Discontinuous Galerkin / Legendre — code and checks; Noh problem: an actual 2D Cartesian Euler calculation; Sedov–Taylor point blast: lightweight spherical-radial validation; Two-dimensional absorber shadow and M1 transport; Opposing beams and information loss in the M1 closure; Saltzman-type skew-grid piston: 2D Euler and ALE; Rusanov / local Lax–Friedrichs flux — code and checks; Shu–Osher: characteristic WENO-Z and a numerical reference; FD WENO5-Z — code and checks. Scope of linked resources: Compare shock–density-wave interaction against separately executed Athena++ reference data rather than a finer grid of the same Python code.",
   "developed_by": [
     "Hiroshi Koyama (NaN metadata)"
   ],
@@ -690,6 +699,12 @@
         "access_level": "Open"
       }
     },
+    "citation": {
+      "scope": "Metadata entry; underlying sources retain their own authorship and citations.",
+      "title": "DG, MUSCL and WENO from one conservation law: unknowns, traces and updates",
+      "url": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#nma-chapter-dg-muscl-weno"
+    },
+    "coverage": "Resource metadata for chapter dg-muscl-weno. Original Japanese/English records and scientific evidence scope are retained.",
     "discoverability": {
       "authors": [
         {
@@ -752,12 +767,13 @@
         "updated_date": "2026-12-21"
       },
       "dataset_description": {
-        "dataset_summary": "Metadata record for chapter dg-muscl-weno. Original scientific scope and rights are retained.",
+        "dataset_summary": "NaN metadata entry for the chapter \"DG, MUSCL and WENO from one conservation law: unknowns, traces and updates\". Linked methods: MUSCL reconstruction; WENO5-JS; Discontinuous Galerkin / Legendre; Rusanov / local Lax–Friedrichs flux; FD WENO5-Z. Linked code: Shu–Osher: independent reference and mesh refinement; Euler double rarefaction: positivity at every stage; Low-Mach isentropic vortex: preconditioned Roe flux verification; Late Orszag-Tang: independent reference and compression structure; Brio–Wu: HLLD and a conservatively restricted numerical reference; Circular Alfven wave: full-state refinement; Magnetic loop: independent 2D reference and refinement; Noh shocks: zero-pressure planar, cylindrical and spherical flow; Zalesak-type 2D rotation: conservation, bounds and shape error; SRHD symmetric two-shock collision; SRMHD finite-amplitude circularly polarized Alfvén wave; MUSCL reconstruction — code and checks; WENO-JS/Z: fixed critical-point and epsilon comparison; WENO5-JS — code and checks; 1D periodic FR advection: Radau correction and published DG comparison; Discontinuous Galerkin / Legendre — code and checks; Noh problem: an actual 2D Cartesian Euler calculation; Sedov–Taylor point blast: lightweight spherical-radial validation; Two-dimensional absorber shadow and M1 transport; Opposing beams and information loss in the M1 closure; Saltzman-type skew-grid piston: 2D Euler and ALE; Rusanov / local Lax–Friedrichs flux — code and checks; Shu–Osher: characteristic WENO-Z and a numerical reference; FD WENO5-Z — code and checks. Scope of linked resources: Compare shock–density-wave interaction against separately executed Athena++ reference data rather than a finer grid of the same Python code.",
         "keywords": [
           "chapter",
           "dg-muscl-weno",
           "同じ保存則から比べるDG・MUSCL・WENO：未知数・界面値・更新式",
-          "DG, MUSCL and WENO from one conservation law: unknowns, traces and updates"
+          "DG, MUSCL and WENO from one conservation law: unknowns, traces and updates",
+          "nma-chapter-dg-muscl-weno"
         ]
       },
       "dataset_publisher": {
@@ -787,12 +803,36 @@
         "state": "Published"
       }
     },
+    "encoding": "UTF-8",
+    "formats": [
+      "JSON",
+      "Markdown"
+    ],
+    "product_type": "Data",
+    "schema_fields": [
+      "xCard",
+      "id",
+      "name",
+      "description",
+      "science",
+      "keywords",
+      "developed_by",
+      "persistent_id",
+      "relationships",
+      "io_contract",
+      "extension",
+      "atlas"
+    ],
     "supports_accessibility": "Yes",
     "supports_ai_usability": "No",
     "supports_discoverability": "Yes",
     "supports_governed_use": "No",
     "supports_interoperability": "No",
-    "supports_reusability": "No"
+    "supports_reusability": "No",
+    "use_governance": {
+      "policy_url": "https://hrkoyama.github.io/rights/",
+      "scope": "Consult original per-resource terms before reuse. No blanket permission for AI training or third-party redistribution is inferred."
+    }
   },
   "id": "nma-chapter-dg-muscl-weno",
   "io_contract": {
@@ -813,11 +853,21 @@
     "chapter",
     "dg-muscl-weno",
     "同じ保存則から比べるDG・MUSCL・WENO：未知数・界面値・更新式",
-    "DG, MUSCL and WENO from one conservation law: unknowns, traces and updates"
+    "DG, MUSCL and WENO from one conservation law: unknowns, traces and updates",
+    "nma-chapter-dg-muscl-weno"
   ],
   "last_updated": "2026-12-21",
+  "license": {
+    "name": "Per-resource terms; no blanket license asserted",
+    "spdx_id": "NOASSERTION",
+    "url": "https://hrkoyama.github.io/rights/"
+  },
   "name": "DG, MUSCL and WENO from one conservation law: unknowns, traces and updates",
   "persistent_id": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#nma-chapter-dg-muscl-weno",
+  "provider": {
+    "organization": "NaN — Numerical Methods Atlas",
+    "url": "https://hrkoyama.github.io/numerical-methods-atlas/"
+  },
   "relationships": [],
   "science": [
     "applied-mathematics",
@@ -834,7 +884,7 @@
 
 # DG, MUSCL and WENO from one conservation law: unknowns, traces and updates
 
-Metadata record describing an atlas chapter resource. Source-preserving metadata for chapter dg-muscl-weno. See the original record for evidence and limitations.
+NaN metadata entry for the chapter "DG, MUSCL and WENO from one conservation law: unknowns, traces and updates". Linked methods: MUSCL reconstruction; WENO5-JS; Discontinuous Galerkin / Legendre; Rusanov / local Lax–Friedrichs flux; FD WENO5-Z. Linked code: Shu–Osher: independent reference and mesh refinement; Euler double rarefaction: positivity at every stage; Low-Mach isentropic vortex: preconditioned Roe flux verification; Late Orszag-Tang: independent reference and compression structure; Brio–Wu: HLLD and a conservatively restricted numerical reference; Circular Alfven wave: full-state refinement; Magnetic loop: independent 2D reference and refinement; Noh shocks: zero-pressure planar, cylindrical and spherical flow; Zalesak-type 2D rotation: conservation, bounds and shape error; SRHD symmetric two-shock collision; SRMHD finite-amplitude circularly polarized Alfvén wave; MUSCL reconstruction — code and checks; WENO-JS/Z: fixed critical-point and epsilon comparison; WENO5-JS — code and checks; 1D periodic FR advection: Radau correction and published DG comparison; Discontinuous Galerkin / Legendre — code and checks; Noh problem: an actual 2D Cartesian Euler calculation; Sedov–Taylor point blast: lightweight spherical-radial validation; Two-dimensional absorber shadow and M1 transport; Opposing beams and information loss in the M1 closure; Saltzman-type skew-grid piston: 2D Euler and ALE; Rusanov / local Lax–Friedrichs flux — code and checks; Shu–Osher: characteristic WENO-Z and a numerical reference; FD WENO5-Z — code and checks. Scope of linked resources: Compare shock–density-wave interaction against separately executed Athena++ reference data rather than a finer grid of the same Python code.
 
 ## Identity and scope
 

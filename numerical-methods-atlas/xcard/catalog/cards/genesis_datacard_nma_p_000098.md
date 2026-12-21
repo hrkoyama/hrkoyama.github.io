@@ -2,8 +2,19 @@
 {
   "atlas": {
     "description": {
-      "en": "Source-preserving metadata for problem neutral-periodic-charges. See the original record for evidence and limitations."
+      "en": "NaN metadata entry for the problem \"Neutral periodic charges: Ewald and smooth PME\". Problem family: gravity. Reading chapter: validation-particles. Published availability label: saved-output. Related fixed execution: Neutral-cell Ewald sums and an independent theta integral. Related fixed execution: Mesh/order convergence of B-spline smooth PME. Related fixed execution: Ewald: asymmetric-cell energies and forces versus independent theta integration. Related fixed execution: SPME: mesh, interpolation order, mesh phase and conservation. Related execution scope (not a general validation claim): Neutral-cell Ewald sums and an independent theta integral: Implement real-space, reciprocal-space and self Ewald terms for neutral 3D periodic Coulomb charges; vary splitting and cutoffs."
     },
+    "discovery_description_sources": [
+      "/atlas/name",
+      "/atlas/records/0/group",
+      "/atlas/records/0/chapter",
+      "/atlas/records/0/availability",
+      "/atlas/records/0/supplemental_examples/0/name",
+      "/atlas/records/0/supplemental_examples/1/name",
+      "/atlas/records/0/supplemental_examples/2/name",
+      "/atlas/records/0/supplemental_examples/3/name",
+      "card:NMA-C-000045#/atlas/original_metadata_description/en"
+    ],
     "identity": {
       "current_revision": "00",
       "id": "NMA-P-000098",
@@ -45,6 +56,9 @@
     "name": {
       "en": "Neutral periodic charges: Ewald and smooth PME",
       "ja": "中性周期点電荷：Ewald・smooth PME"
+    },
+    "original_metadata_description": {
+      "en": "Source-preserving metadata for problem neutral-periodic-charges. See the original record for evidence and limitations."
     },
     "records": [
       {
@@ -175,7 +189,7 @@
     "urls": {},
     "verification_scope": "Metadata conversion only. Saved results are inherited evidence; no new scientific execution or full-text review."
   },
-  "description": "Metadata record describing an atlas problem resource. Source-preserving metadata for problem neutral-periodic-charges. See the original record for evidence and limitations.",
+  "description": "NaN metadata entry for the problem \"Neutral periodic charges: Ewald and smooth PME\". Problem family: gravity. Reading chapter: validation-particles. Published availability label: saved-output. Related fixed execution: Neutral-cell Ewald sums and an independent theta integral. Related fixed execution: Mesh/order convergence of B-spline smooth PME. Related fixed execution: Ewald: asymmetric-cell energies and forces versus independent theta integration. Related fixed execution: SPME: mesh, interpolation order, mesh phase and conservation. Related execution scope (not a general validation claim): Neutral-cell Ewald sums and an independent theta integral: Implement real-space, reciprocal-space and self Ewald terms for neutral 3D periodic Coulomb charges; vary splitting and cutoffs.",
   "developed_by": [
     "Hiroshi Koyama (NaN metadata)"
   ],
@@ -188,6 +202,12 @@
         "access_level": "Open"
       }
     },
+    "citation": {
+      "scope": "Metadata entry; underlying sources retain their own authorship and citations.",
+      "title": "Neutral periodic charges: Ewald and smooth PME",
+      "url": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#NMA-P-000098"
+    },
+    "coverage": "Resource metadata for problem neutral-periodic-charges. Original Japanese/English records and scientific evidence scope are retained.",
     "discoverability": {
       "authors": [
         {
@@ -250,12 +270,13 @@
         "updated_date": "2026-12-21"
       },
       "dataset_description": {
-        "dataset_summary": "Metadata record for problem neutral-periodic-charges. Original scientific scope and rights are retained.",
+        "dataset_summary": "NaN metadata entry for the problem \"Neutral periodic charges: Ewald and smooth PME\". Problem family: gravity. Reading chapter: validation-particles. Published availability label: saved-output. Related fixed execution: Neutral-cell Ewald sums and an independent theta integral. Related fixed execution: Mesh/order convergence of B-spline smooth PME. Related fixed execution: Ewald: asymmetric-cell energies and forces versus independent theta integration. Related fixed execution: SPME: mesh, interpolation order, mesh phase and conservation. Related execution scope (not a general validation claim): Neutral-cell Ewald sums and an independent theta integral: Implement real-space, reciprocal-space and self Ewald terms for neutral 3D periodic Coulomb charges; vary splitting and cutoffs.",
         "keywords": [
           "problem",
           "neutral-periodic-charges",
           "中性周期点電荷：Ewald・smooth PME",
-          "Neutral periodic charges: Ewald and smooth PME"
+          "Neutral periodic charges: Ewald and smooth PME",
+          "NMA-P-000098"
         ]
       },
       "dataset_publisher": {
@@ -285,12 +306,36 @@
         "state": "Published"
       }
     },
+    "encoding": "UTF-8",
+    "formats": [
+      "JSON",
+      "Markdown"
+    ],
+    "product_type": "Data",
+    "schema_fields": [
+      "xCard",
+      "id",
+      "name",
+      "description",
+      "science",
+      "keywords",
+      "developed_by",
+      "persistent_id",
+      "relationships",
+      "io_contract",
+      "extension",
+      "atlas"
+    ],
     "supports_accessibility": "Yes",
     "supports_ai_usability": "No",
     "supports_discoverability": "Yes",
     "supports_governed_use": "No",
     "supports_interoperability": "No",
-    "supports_reusability": "No"
+    "supports_reusability": "No",
+    "use_governance": {
+      "policy_url": "https://hrkoyama.github.io/rights/",
+      "scope": "Consult original per-resource terms before reuse. No blanket permission for AI training or third-party redistribution is inferred."
+    }
   },
   "id": "NMA-P-000098",
   "io_contract": {
@@ -311,11 +356,21 @@
     "problem",
     "neutral-periodic-charges",
     "中性周期点電荷：Ewald・smooth PME",
-    "Neutral periodic charges: Ewald and smooth PME"
+    "Neutral periodic charges: Ewald and smooth PME",
+    "NMA-P-000098"
   ],
   "last_updated": "2026-12-21",
+  "license": {
+    "name": "Per-resource terms; no blanket license asserted",
+    "spdx_id": "NOASSERTION",
+    "url": "https://hrkoyama.github.io/rights/"
+  },
   "name": "Neutral periodic charges: Ewald and smooth PME",
   "persistent_id": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#NMA-P-000098",
+  "provider": {
+    "organization": "NaN — Numerical Methods Atlas",
+    "url": "https://hrkoyama.github.io/numerical-methods-atlas/"
+  },
   "relationships": [
     {
       "target": "NMA-C-000045",
@@ -353,7 +408,7 @@
 
 # Neutral periodic charges: Ewald and smooth PME
 
-Metadata record describing an atlas problem resource. Source-preserving metadata for problem neutral-periodic-charges. See the original record for evidence and limitations.
+NaN metadata entry for the problem "Neutral periodic charges: Ewald and smooth PME". Problem family: gravity. Reading chapter: validation-particles. Published availability label: saved-output. Related fixed execution: Neutral-cell Ewald sums and an independent theta integral. Related fixed execution: Mesh/order convergence of B-spline smooth PME. Related fixed execution: Ewald: asymmetric-cell energies and forces versus independent theta integration. Related fixed execution: SPME: mesh, interpolation order, mesh phase and conservation. Related execution scope (not a general validation claim): Neutral-cell Ewald sums and an independent theta integral: Implement real-space, reciprocal-space and self Ewald terms for neutral 3D periodic Coulomb charges; vary splitting and cutoffs.
 
 ## Identity and scope
 

@@ -2,8 +2,21 @@
 {
   "atlas": {
     "description": {
-      "en": "Source-preserving metadata for chapter validation-inverse-optimization. See the original record for evidence and limitations."
+      "en": "NaN metadata entry for the chapter \"Optimization, noise and regularization in the Bratu inverse problem\". Linked methods: Gradient and quasi-Newton optimization; Gradient and quasi-Newton optimization; Gradient and quasi-Newton optimization; Gradient and quasi-Newton optimization. Scope of linked resources: Original SVD least-squares GN/LM, the retained projected-gradient solver, SciPy TRF and explicitly unbounded SciPy LM. A canonical lower/upper box is explicitly adapted to the legacy per-parameter intervals. Linked equations: Bratu nonlinear boundary-value problem; Finite-dimensional algebraic optimization and known minima; Bratu nonlinear boundary-value problem; Finite-dimensional algebraic optimization and known minima; This execution’s formulation and conditions; Bratu nonlinear boundary-value problem; This execution’s formulation and conditions; This execution’s formulation and conditions. Scope of linked resources: The convention here is −u″=λ exp(u). Newton–Krylov checks cover residuals, refinement and inner-solver failures. A dimensionless one-dimensional Bratu problem with 31 interior nodes and zero Dirichlet data. The existing two-coefficient extension and saved observations are reused; objective regularization gamma and LM damping mu are distinct. Linked references: Bratu comparisons of GN, LM and bounded least squares — references and comparison conditions; Independent Thomas-based local references for Bratu inverse least squares; BFGS and three-pair L-BFGS at known minima — references and comparison conditions; Analytic known minima and the current limited-memory action; Noise, model discrepancy and finite gamma paths — references and comparison conditions; Bratu references for finite gamma paths and local linear noise propagation; Independent Thomas-based local references for Bratu inverse least squares; Analytic known minima and the current limited-memory action; Bratu references for finite gamma paths and local linear noise propagation; Bratu comparisons of GN, LM and bounded least squares — references and checks; Independent Thomas-based local references for Bratu inverse least squares; BFGS and three-pair L-BFGS at known minima — references and checks; Analytic known minima and the current limited-memory action; Noise, model discrepancy and finite gamma paths — references and checks; Bratu references for finite gamma paths and local linear noise propagation. Scope of linked resources: Independent Thomas states/sensitivities and four local reference fits. Gate final state residuals, physical gradient or projected gradient, objective gaps, data-only SVD and active bounds. Common references for unbounded methods must be strictly interior and unbounded-stationary. Linked code: Bratu comparisons of GN, LM and bounded least squares; BFGS and three-pair L-BFGS at known minima; Noise, model discrepancy and finite gamma paths. Scope of linked resources: Seventeen fixed fits separate parameter scaling, weights, bounds and physical-coordinate stopping conditions. Linked figures: Bratu comparisons of GN, LM and bounded least squares; BFGS and three-pair L-BFGS at known minima; Noise, model discrepancy and finite gamma paths; Bratu comparisons of GN, LM and bounded least squares; BFGS and three-pair L-BFGS at known minima; Noise, model discrepancy and finite gamma paths. Scope of linked resources: Representative test-problem figure; the problem page records conditions and provenance."
     },
+    "discovery_description_sources": [
+      "/atlas/name",
+      "/atlas/records/0/resource_navigation/groups/methods",
+      "/atlas/records/0/resource_navigation/groups/methods",
+      "/atlas/records/0/resource_navigation/groups/equations",
+      "/atlas/records/0/resource_navigation/groups/equations",
+      "/atlas/records/0/resource_navigation/groups/references",
+      "/atlas/records/0/resource_navigation/groups/references",
+      "/atlas/records/0/resource_navigation/groups/code",
+      "/atlas/records/0/resource_navigation/groups/code",
+      "/atlas/records/0/resource_navigation/groups/figures",
+      "/atlas/records/0/resource_navigation/groups/figures"
+    ],
     "legacy_id": "validation-inverse-optimization",
     "metadata_author_scope": "Authors/contact describe the atlas metadata, not authorship of third-party publications or software.",
     "missing_metadata": [
@@ -18,6 +31,9 @@
     "name": {
       "en": "Optimization, noise and regularization in the Bratu inverse problem",
       "ja": "Bratu逆問題の最適化・雑音・正則化"
+    },
+    "original_metadata_description": {
+      "en": "Source-preserving metadata for chapter validation-inverse-optimization. See the original record for evidence and limitations."
     },
     "records": [
       {
@@ -783,7 +799,7 @@
     },
     "verification_scope": "Metadata conversion only. Saved results are inherited evidence; no new scientific execution or full-text review."
   },
-  "description": "Metadata record describing an atlas chapter resource. Source-preserving metadata for chapter validation-inverse-optimization. See the original record for evidence and limitations.",
+  "description": "NaN metadata entry for the chapter \"Optimization, noise and regularization in the Bratu inverse problem\". Linked methods: Gradient and quasi-Newton optimization; Gradient and quasi-Newton optimization; Gradient and quasi-Newton optimization; Gradient and quasi-Newton optimization. Scope of linked resources: Original SVD least-squares GN/LM, the retained projected-gradient solver, SciPy TRF and explicitly unbounded SciPy LM. A canonical lower/upper box is explicitly adapted to the legacy per-parameter intervals. Linked equations: Bratu nonlinear boundary-value problem; Finite-dimensional algebraic optimization and known minima; Bratu nonlinear boundary-value problem; Finite-dimensional algebraic optimization and known minima; This execution’s formulation and conditions; Bratu nonlinear boundary-value problem; This execution’s formulation and conditions; This execution’s formulation and conditions. Scope of linked resources: The convention here is −u″=λ exp(u). Newton–Krylov checks cover residuals, refinement and inner-solver failures. A dimensionless one-dimensional Bratu problem with 31 interior nodes and zero Dirichlet data. The existing two-coefficient extension and saved observations are reused; objective regularization gamma and LM damping mu are distinct. Linked references: Bratu comparisons of GN, LM and bounded least squares — references and comparison conditions; Independent Thomas-based local references for Bratu inverse least squares; BFGS and three-pair L-BFGS at known minima — references and comparison conditions; Analytic known minima and the current limited-memory action; Noise, model discrepancy and finite gamma paths — references and comparison conditions; Bratu references for finite gamma paths and local linear noise propagation; Independent Thomas-based local references for Bratu inverse least squares; Analytic known minima and the current limited-memory action; Bratu references for finite gamma paths and local linear noise propagation; Bratu comparisons of GN, LM and bounded least squares — references and checks; Independent Thomas-based local references for Bratu inverse least squares; BFGS and three-pair L-BFGS at known minima — references and checks; Analytic known minima and the current limited-memory action; Noise, model discrepancy and finite gamma paths — references and checks; Bratu references for finite gamma paths and local linear noise propagation. Scope of linked resources: Independent Thomas states/sensitivities and four local reference fits. Gate final state residuals, physical gradient or projected gradient, objective gaps, data-only SVD and active bounds. Common references for unbounded methods must be strictly interior and unbounded-stationary. Linked code: Bratu comparisons of GN, LM and bounded least squares; BFGS and three-pair L-BFGS at known minima; Noise, model discrepancy and finite gamma paths. Scope of linked resources: Seventeen fixed fits separate parameter scaling, weights, bounds and physical-coordinate stopping conditions. Linked figures: Bratu comparisons of GN, LM and bounded least squares; BFGS and three-pair L-BFGS at known minima; Noise, model discrepancy and finite gamma paths; Bratu comparisons of GN, LM and bounded least squares; BFGS and three-pair L-BFGS at known minima; Noise, model discrepancy and finite gamma paths. Scope of linked resources: Representative test-problem figure; the problem page records conditions and provenance.",
   "developed_by": [
     "Hiroshi Koyama (NaN metadata)"
   ],
@@ -796,6 +812,12 @@
         "access_level": "Open"
       }
     },
+    "citation": {
+      "scope": "Metadata entry; underlying sources retain their own authorship and citations.",
+      "title": "Optimization, noise and regularization in the Bratu inverse problem",
+      "url": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#nma-chapter-validation-inverse-optimization"
+    },
+    "coverage": "Resource metadata for chapter validation-inverse-optimization. Original Japanese/English records and scientific evidence scope are retained.",
     "discoverability": {
       "authors": [
         {
@@ -858,12 +880,13 @@
         "updated_date": "2026-12-21"
       },
       "dataset_description": {
-        "dataset_summary": "Metadata record for chapter validation-inverse-optimization. Original scientific scope and rights are retained.",
+        "dataset_summary": "NaN metadata entry for the chapter \"Optimization, noise and regularization in the Bratu inverse problem\". Linked methods: Gradient and quasi-Newton optimization; Gradient and quasi-Newton optimization; Gradient and quasi-Newton optimization; Gradient and quasi-Newton optimization. Scope of linked resources: Original SVD least-squares GN/LM, the retained projected-gradient solver, SciPy TRF and explicitly unbounded SciPy LM. A canonical lower/upper box is explicitly adapted to the legacy per-parameter intervals. Linked equations: Bratu nonlinear boundary-value problem; Finite-dimensional algebraic optimization and known minima; Bratu nonlinear boundary-value problem; Finite-dimensional algebraic optimization and known minima; This execution’s formulation and conditions; Bratu nonlinear boundary-value problem; This execution’s formulation and conditions; This execution’s formulation and conditions. Scope of linked resources: The convention here is −u″=λ exp(u). Newton–Krylov checks cover residuals, refinement and inner-solver failures. A dimensionless one-dimensional Bratu problem with 31 interior nodes and zero Dirichlet data. The existing two-coefficient extension and saved observations are reused; objective regularization gamma and LM damping mu are distinct. Linked references: Bratu comparisons of GN, LM and bounded least squares — references and comparison conditions; Independent Thomas-based local references for Bratu inverse least squares; BFGS and three-pair L-BFGS at known minima — references and comparison conditions; Analytic known minima and the current limited-memory action; Noise, model discrepancy and finite gamma paths — references and comparison conditions; Bratu references for finite gamma paths and local linear noise propagation; Independent Thomas-based local references for Bratu inverse least squares; Analytic known minima and the current limited-memory action; Bratu references for finite gamma paths and local linear noise propagation; Bratu comparisons of GN, LM and bounded least squares — references and checks; Independent Thomas-based local references for Bratu inverse least squares; BFGS and three-pair L-BFGS at known minima — references and checks; Analytic known minima and the current limited-memory action; Noise, model discrepancy and finite gamma paths — references and checks; Bratu references for finite gamma paths and local linear noise propagation. Scope of linked resources: Independent Thomas states/sensitivities and four local reference fits. Gate final state residuals, physical gradient or projected gradient, objective gaps, data-only SVD and active bounds. Common references for unbounded methods must be strictly interior and unbounded-stationary. Linked code: Bratu comparisons of GN, LM and bounded least squares; BFGS and three-pair L-BFGS at known minima; Noise, model discrepancy and finite gamma paths. Scope of linked resources: Seventeen fixed fits separate parameter scaling, weights, bounds and physical-coordinate stopping conditions. Linked figures: Bratu comparisons of GN, LM and bounded least squares; BFGS and three-pair L-BFGS at known minima; Noise, model discrepancy and finite gamma paths; Bratu comparisons of GN, LM and bounded least squares; BFGS and three-pair L-BFGS at known minima; Noise, model discrepancy and finite gamma paths. Scope of linked resources: Representative test-problem figure; the problem page records conditions and provenance.",
         "keywords": [
           "chapter",
           "validation-inverse-optimization",
           "Bratu逆問題の最適化・雑音・正則化",
-          "Optimization, noise and regularization in the Bratu inverse problem"
+          "Optimization, noise and regularization in the Bratu inverse problem",
+          "nma-chapter-validation-inverse-optimization"
         ]
       },
       "dataset_publisher": {
@@ -893,12 +916,36 @@
         "state": "Published"
       }
     },
+    "encoding": "UTF-8",
+    "formats": [
+      "JSON",
+      "Markdown"
+    ],
+    "product_type": "Data",
+    "schema_fields": [
+      "xCard",
+      "id",
+      "name",
+      "description",
+      "science",
+      "keywords",
+      "developed_by",
+      "persistent_id",
+      "relationships",
+      "io_contract",
+      "extension",
+      "atlas"
+    ],
     "supports_accessibility": "Yes",
     "supports_ai_usability": "No",
     "supports_discoverability": "Yes",
     "supports_governed_use": "No",
     "supports_interoperability": "No",
-    "supports_reusability": "No"
+    "supports_reusability": "No",
+    "use_governance": {
+      "policy_url": "https://hrkoyama.github.io/rights/",
+      "scope": "Consult original per-resource terms before reuse. No blanket permission for AI training or third-party redistribution is inferred."
+    }
   },
   "id": "nma-chapter-validation-inverse-optimization",
   "io_contract": {
@@ -919,11 +966,21 @@
     "chapter",
     "validation-inverse-optimization",
     "Bratu逆問題の最適化・雑音・正則化",
-    "Optimization, noise and regularization in the Bratu inverse problem"
+    "Optimization, noise and regularization in the Bratu inverse problem",
+    "nma-chapter-validation-inverse-optimization"
   ],
   "last_updated": "2026-12-21",
+  "license": {
+    "name": "Per-resource terms; no blanket license asserted",
+    "spdx_id": "NOASSERTION",
+    "url": "https://hrkoyama.github.io/rights/"
+  },
   "name": "Optimization, noise and regularization in the Bratu inverse problem",
   "persistent_id": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#nma-chapter-validation-inverse-optimization",
+  "provider": {
+    "organization": "NaN — Numerical Methods Atlas",
+    "url": "https://hrkoyama.github.io/numerical-methods-atlas/"
+  },
   "relationships": [],
   "science": [
     "applied-mathematics",
@@ -940,7 +997,7 @@
 
 # Optimization, noise and regularization in the Bratu inverse problem
 
-Metadata record describing an atlas chapter resource. Source-preserving metadata for chapter validation-inverse-optimization. See the original record for evidence and limitations.
+NaN metadata entry for the chapter "Optimization, noise and regularization in the Bratu inverse problem". Linked methods: Gradient and quasi-Newton optimization; Gradient and quasi-Newton optimization; Gradient and quasi-Newton optimization; Gradient and quasi-Newton optimization. Scope of linked resources: Original SVD least-squares GN/LM, the retained projected-gradient solver, SciPy TRF and explicitly unbounded SciPy LM. A canonical lower/upper box is explicitly adapted to the legacy per-parameter intervals. Linked equations: Bratu nonlinear boundary-value problem; Finite-dimensional algebraic optimization and known minima; Bratu nonlinear boundary-value problem; Finite-dimensional algebraic optimization and known minima; This execution’s formulation and conditions; Bratu nonlinear boundary-value problem; This execution’s formulation and conditions; This execution’s formulation and conditions. Scope of linked resources: The convention here is −u″=λ exp(u). Newton–Krylov checks cover residuals, refinement and inner-solver failures. A dimensionless one-dimensional Bratu problem with 31 interior nodes and zero Dirichlet data. The existing two-coefficient extension and saved observations are reused; objective regularization gamma and LM damping mu are distinct. Linked references: Bratu comparisons of GN, LM and bounded least squares — references and comparison conditions; Independent Thomas-based local references for Bratu inverse least squares; BFGS and three-pair L-BFGS at known minima — references and comparison conditions; Analytic known minima and the current limited-memory action; Noise, model discrepancy and finite gamma paths — references and comparison conditions; Bratu references for finite gamma paths and local linear noise propagation; Independent Thomas-based local references for Bratu inverse least squares; Analytic known minima and the current limited-memory action; Bratu references for finite gamma paths and local linear noise propagation; Bratu comparisons of GN, LM and bounded least squares — references and checks; Independent Thomas-based local references for Bratu inverse least squares; BFGS and three-pair L-BFGS at known minima — references and checks; Analytic known minima and the current limited-memory action; Noise, model discrepancy and finite gamma paths — references and checks; Bratu references for finite gamma paths and local linear noise propagation. Scope of linked resources: Independent Thomas states/sensitivities and four local reference fits. Gate final state residuals, physical gradient or projected gradient, objective gaps, data-only SVD and active bounds. Common references for unbounded methods must be strictly interior and unbounded-stationary. Linked code: Bratu comparisons of GN, LM and bounded least squares; BFGS and three-pair L-BFGS at known minima; Noise, model discrepancy and finite gamma paths. Scope of linked resources: Seventeen fixed fits separate parameter scaling, weights, bounds and physical-coordinate stopping conditions. Linked figures: Bratu comparisons of GN, LM and bounded least squares; BFGS and three-pair L-BFGS at known minima; Noise, model discrepancy and finite gamma paths; Bratu comparisons of GN, LM and bounded least squares; BFGS and three-pair L-BFGS at known minima; Noise, model discrepancy and finite gamma paths. Scope of linked resources: Representative test-problem figure; the problem page records conditions and provenance.
 
 ## Identity and scope
 

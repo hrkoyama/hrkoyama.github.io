@@ -2,8 +2,18 @@
 {
   "atlas": {
     "description": {
-      "en": "Source-preserving metadata for chapter validation-noh. See the original record for evidence and limitations."
+      "en": "NaN metadata entry for the chapter \"Noh shocks: exact reference, origin heating and refinement\". Linked methods: Rusanov / local Lax–Friedrichs flux; Heun / SSPRK(2,2); MUSCL reconstruction; Minmod. Linked equations: This execution’s formulation and conditions; Compressible Euler equations. Scope of linked resources: Rusanov flux with SSPRK2 (Heun). Planar/cylindrical runs retain piecewise-constant reconstruction. Spherical runs reconstruct conserved variables linearly around volume centroids with minmod slopes based on centroid distances in interior cells and zero slopes in the two boundary cells. A single theta per cell scales all conserved slopes at both faces to check face density/internal energy. Cell means are never corrected and no pressure seed/floor is used. Wave speeds, Rusanov flux and numerical stress P*=F_mom-((u_L+u_R)/2)F_mass use the same face states. The geometric CFL V/(A_La_L+A_Ra_R) uses the prescribed .35. Spherical source quadrature exactly integrates the face-linear numerical stress against 2r dr; planar/cylindrical runs keep the old arithmetic rule. Reconstructed reflection faces use even/odd parity, with physical cold inflow at the outer face. Every RK stage is checked and invalid states cause a retained failure. Linked references: Noh cold-inflow shock: planar, cylindrical and spherical symmetry; Noh shocks: zero-pressure planar, cylindrical and spherical flow — references and checks; Noh cold-inflow shock: planar, cylindrical and spherical symmetry. Scope of linked resources: Analytic reference Ideal-gas Euler, gamma=5/3, rho0=1, inward speed 1, p0=0; r in [0,1], t=0.6. Planar (d=1), cylindrical-radial (d=2) and spherical-radial (d=3) finite-volume calculations without a pressure floor. The spherical color picture is a central section of one-dimensional radial data, not a Cartesian three-dimensional computation. A separate full-square2D Cartesian calculation uses [-.5,.5]^2 with32²/64²/128² cells, both momenta and no radial reduction. Its density-cell reference is shock-split quadrature, checked at orders64/128. Scope of linked resources: An original small 1D finite-volume code solves zero-pressure Noh flow in planar, cylindrical and spherical symmetry. Grids 64/128/256/512 measure full-domain error, origin heating, shock location and budgets, and compare spherical boundary-inflow time-quadrature error with its analytic identity. Scope of linked resources: The saved validation figure for this execution itself."
     },
+    "discovery_description_sources": [
+      "/atlas/name",
+      "/atlas/records/0/resource_navigation/groups/methods",
+      "/atlas/records/0/resource_navigation/groups/equations",
+      "/atlas/records/0/resource_navigation/groups/equations",
+      "/atlas/records/0/resource_navigation/groups/references",
+      "/atlas/records/0/resource_navigation/groups/references",
+      "/atlas/records/0/resource_navigation/groups/code",
+      "/atlas/records/0/resource_navigation/groups/figures"
+    ],
     "legacy_id": "validation-noh",
     "metadata_author_scope": "Authors/contact describe the atlas metadata, not authorship of third-party publications or software.",
     "missing_metadata": [
@@ -18,6 +28,9 @@
     "name": {
       "en": "Noh shocks: exact reference, origin heating and refinement",
       "ja": "Noh衝撃波：厳密解・過熱誤差・格子収束"
+    },
+    "original_metadata_description": {
+      "en": "Source-preserving metadata for chapter validation-noh. See the original record for evidence and limitations."
     },
     "records": [
       {
@@ -307,7 +320,7 @@
     },
     "verification_scope": "Metadata conversion only. Saved results are inherited evidence; no new scientific execution or full-text review."
   },
-  "description": "Metadata record describing an atlas chapter resource. Source-preserving metadata for chapter validation-noh. See the original record for evidence and limitations.",
+  "description": "NaN metadata entry for the chapter \"Noh shocks: exact reference, origin heating and refinement\". Linked methods: Rusanov / local Lax–Friedrichs flux; Heun / SSPRK(2,2); MUSCL reconstruction; Minmod. Linked equations: This execution’s formulation and conditions; Compressible Euler equations. Scope of linked resources: Rusanov flux with SSPRK2 (Heun). Planar/cylindrical runs retain piecewise-constant reconstruction. Spherical runs reconstruct conserved variables linearly around volume centroids with minmod slopes based on centroid distances in interior cells and zero slopes in the two boundary cells. A single theta per cell scales all conserved slopes at both faces to check face density/internal energy. Cell means are never corrected and no pressure seed/floor is used. Wave speeds, Rusanov flux and numerical stress P*=F_mom-((u_L+u_R)/2)F_mass use the same face states. The geometric CFL V/(A_La_L+A_Ra_R) uses the prescribed .35. Spherical source quadrature exactly integrates the face-linear numerical stress against 2r dr; planar/cylindrical runs keep the old arithmetic rule. Reconstructed reflection faces use even/odd parity, with physical cold inflow at the outer face. Every RK stage is checked and invalid states cause a retained failure. Linked references: Noh cold-inflow shock: planar, cylindrical and spherical symmetry; Noh shocks: zero-pressure planar, cylindrical and spherical flow — references and checks; Noh cold-inflow shock: planar, cylindrical and spherical symmetry. Scope of linked resources: Analytic reference Ideal-gas Euler, gamma=5/3, rho0=1, inward speed 1, p0=0; r in [0,1], t=0.6. Planar (d=1), cylindrical-radial (d=2) and spherical-radial (d=3) finite-volume calculations without a pressure floor. The spherical color picture is a central section of one-dimensional radial data, not a Cartesian three-dimensional computation. A separate full-square2D Cartesian calculation uses [-.5,.5]^2 with32²/64²/128² cells, both momenta and no radial reduction. Its density-cell reference is shock-split quadrature, checked at orders64/128. Scope of linked resources: An original small 1D finite-volume code solves zero-pressure Noh flow in planar, cylindrical and spherical symmetry. Grids 64/128/256/512 measure full-domain error, origin heating, shock location and budgets, and compare spherical boundary-inflow time-quadrature error with its analytic identity. Scope of linked resources: The saved validation figure for this execution itself.",
   "developed_by": [
     "Hiroshi Koyama (NaN metadata)"
   ],
@@ -320,6 +333,12 @@
         "access_level": "Open"
       }
     },
+    "citation": {
+      "scope": "Metadata entry; underlying sources retain their own authorship and citations.",
+      "title": "Noh shocks: exact reference, origin heating and refinement",
+      "url": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#nma-chapter-validation-noh"
+    },
+    "coverage": "Resource metadata for chapter validation-noh. Original Japanese/English records and scientific evidence scope are retained.",
     "discoverability": {
       "authors": [
         {
@@ -382,12 +401,13 @@
         "updated_date": "2026-12-21"
       },
       "dataset_description": {
-        "dataset_summary": "Metadata record for chapter validation-noh. Original scientific scope and rights are retained.",
+        "dataset_summary": "NaN metadata entry for the chapter \"Noh shocks: exact reference, origin heating and refinement\". Linked methods: Rusanov / local Lax–Friedrichs flux; Heun / SSPRK(2,2); MUSCL reconstruction; Minmod. Linked equations: This execution’s formulation and conditions; Compressible Euler equations. Scope of linked resources: Rusanov flux with SSPRK2 (Heun). Planar/cylindrical runs retain piecewise-constant reconstruction. Spherical runs reconstruct conserved variables linearly around volume centroids with minmod slopes based on centroid distances in interior cells and zero slopes in the two boundary cells. A single theta per cell scales all conserved slopes at both faces to check face density/internal energy. Cell means are never corrected and no pressure seed/floor is used. Wave speeds, Rusanov flux and numerical stress P*=F_mom-((u_L+u_R)/2)F_mass use the same face states. The geometric CFL V/(A_La_L+A_Ra_R) uses the prescribed .35. Spherical source quadrature exactly integrates the face-linear numerical stress against 2r dr; planar/cylindrical runs keep the old arithmetic rule. Reconstructed reflection faces use even/odd parity, with physical cold inflow at the outer face. Every RK stage is checked and invalid states cause a retained failure. Linked references: Noh cold-inflow shock: planar, cylindrical and spherical symmetry; Noh shocks: zero-pressure planar, cylindrical and spherical flow — references and checks; Noh cold-inflow shock: planar, cylindrical and spherical symmetry. Scope of linked resources: Analytic reference Ideal-gas Euler, gamma=5/3, rho0=1, inward speed 1, p0=0; r in [0,1], t=0.6. Planar (d=1), cylindrical-radial (d=2) and spherical-radial (d=3) finite-volume calculations without a pressure floor. The spherical color picture is a central section of one-dimensional radial data, not a Cartesian three-dimensional computation. A separate full-square2D Cartesian calculation uses [-.5,.5]^2 with32²/64²/128² cells, both momenta and no radial reduction. Its density-cell reference is shock-split quadrature, checked at orders64/128. Scope of linked resources: An original small 1D finite-volume code solves zero-pressure Noh flow in planar, cylindrical and spherical symmetry. Grids 64/128/256/512 measure full-domain error, origin heating, shock location and budgets, and compare spherical boundary-inflow time-quadrature error with its analytic identity. Scope of linked resources: The saved validation figure for this execution itself.",
         "keywords": [
           "chapter",
           "validation-noh",
           "Noh衝撃波：厳密解・過熱誤差・格子収束",
-          "Noh shocks: exact reference, origin heating and refinement"
+          "Noh shocks: exact reference, origin heating and refinement",
+          "nma-chapter-validation-noh"
         ]
       },
       "dataset_publisher": {
@@ -417,12 +437,36 @@
         "state": "Published"
       }
     },
+    "encoding": "UTF-8",
+    "formats": [
+      "JSON",
+      "Markdown"
+    ],
+    "product_type": "Data",
+    "schema_fields": [
+      "xCard",
+      "id",
+      "name",
+      "description",
+      "science",
+      "keywords",
+      "developed_by",
+      "persistent_id",
+      "relationships",
+      "io_contract",
+      "extension",
+      "atlas"
+    ],
     "supports_accessibility": "Yes",
     "supports_ai_usability": "No",
     "supports_discoverability": "Yes",
     "supports_governed_use": "No",
     "supports_interoperability": "No",
-    "supports_reusability": "No"
+    "supports_reusability": "No",
+    "use_governance": {
+      "policy_url": "https://hrkoyama.github.io/rights/",
+      "scope": "Consult original per-resource terms before reuse. No blanket permission for AI training or third-party redistribution is inferred."
+    }
   },
   "id": "nma-chapter-validation-noh",
   "io_contract": {
@@ -443,11 +487,21 @@
     "chapter",
     "validation-noh",
     "Noh衝撃波：厳密解・過熱誤差・格子収束",
-    "Noh shocks: exact reference, origin heating and refinement"
+    "Noh shocks: exact reference, origin heating and refinement",
+    "nma-chapter-validation-noh"
   ],
   "last_updated": "2026-12-21",
+  "license": {
+    "name": "Per-resource terms; no blanket license asserted",
+    "spdx_id": "NOASSERTION",
+    "url": "https://hrkoyama.github.io/rights/"
+  },
   "name": "Noh shocks: exact reference, origin heating and refinement",
   "persistent_id": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#nma-chapter-validation-noh",
+  "provider": {
+    "organization": "NaN — Numerical Methods Atlas",
+    "url": "https://hrkoyama.github.io/numerical-methods-atlas/"
+  },
   "relationships": [],
   "science": [
     "applied-mathematics",
@@ -464,7 +518,7 @@
 
 # Noh shocks: exact reference, origin heating and refinement
 
-Metadata record describing an atlas chapter resource. Source-preserving metadata for chapter validation-noh. See the original record for evidence and limitations.
+NaN metadata entry for the chapter "Noh shocks: exact reference, origin heating and refinement". Linked methods: Rusanov / local Lax–Friedrichs flux; Heun / SSPRK(2,2); MUSCL reconstruction; Minmod. Linked equations: This execution’s formulation and conditions; Compressible Euler equations. Scope of linked resources: Rusanov flux with SSPRK2 (Heun). Planar/cylindrical runs retain piecewise-constant reconstruction. Spherical runs reconstruct conserved variables linearly around volume centroids with minmod slopes based on centroid distances in interior cells and zero slopes in the two boundary cells. A single theta per cell scales all conserved slopes at both faces to check face density/internal energy. Cell means are never corrected and no pressure seed/floor is used. Wave speeds, Rusanov flux and numerical stress P*=F_mom-((u_L+u_R)/2)F_mass use the same face states. The geometric CFL V/(A_La_L+A_Ra_R) uses the prescribed .35. Spherical source quadrature exactly integrates the face-linear numerical stress against 2r dr; planar/cylindrical runs keep the old arithmetic rule. Reconstructed reflection faces use even/odd parity, with physical cold inflow at the outer face. Every RK stage is checked and invalid states cause a retained failure. Linked references: Noh cold-inflow shock: planar, cylindrical and spherical symmetry; Noh shocks: zero-pressure planar, cylindrical and spherical flow — references and checks; Noh cold-inflow shock: planar, cylindrical and spherical symmetry. Scope of linked resources: Analytic reference Ideal-gas Euler, gamma=5/3, rho0=1, inward speed 1, p0=0; r in [0,1], t=0.6. Planar (d=1), cylindrical-radial (d=2) and spherical-radial (d=3) finite-volume calculations without a pressure floor. The spherical color picture is a central section of one-dimensional radial data, not a Cartesian three-dimensional computation. A separate full-square2D Cartesian calculation uses [-.5,.5]^2 with32²/64²/128² cells, both momenta and no radial reduction. Its density-cell reference is shock-split quadrature, checked at orders64/128. Scope of linked resources: An original small 1D finite-volume code solves zero-pressure Noh flow in planar, cylindrical and spherical symmetry. Grids 64/128/256/512 measure full-domain error, origin heating, shock location and budgets, and compare spherical boundary-inflow time-quadrature error with its analytic identity. Scope of linked resources: The saved validation figure for this execution itself.
 
 ## Identity and scope
 

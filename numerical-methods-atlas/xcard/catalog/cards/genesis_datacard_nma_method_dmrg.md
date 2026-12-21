@@ -2,9 +2,13 @@
 {
   "atlas": {
     "description": {
-      "en": "Locate low-rank many-body representations and truncation error.",
+      "en": "Metadata record describing an atlas method resource. Locate low-rank many-body representations and truncation error. Introductory bilingual reading, representative equations and primary references are available. No dedicated implementation or numerical verification result is provided yet. A small truncation measure does not establish the physical adequacy of an active space. Separate finite-bond-dimension error from active-space and basis error.",
       "ja": "多体系の低ランク表現と打切り誤差を位置付ける。"
     },
+    "discovery_description_sources": [
+      "/atlas/name",
+      "/atlas/records/0/limitations"
+    ],
     "legacy_id": "dmrg",
     "metadata_author_scope": "Authors/contact describe the atlas metadata, not authorship of third-party publications or software.",
     "missing_metadata": [
@@ -19,6 +23,10 @@
     "name": {
       "en": "DMRG and tensor networks",
       "ja": "DMRG・テンソルネットワーク"
+    },
+    "original_metadata_description": {
+      "en": "Locate low-rank many-body representations and truncation error.",
+      "ja": "多体系の低ランク表現と打切り誤差を位置付ける。"
     },
     "records": [
       {
@@ -116,7 +124,7 @@
     },
     "verification_scope": "Metadata conversion only. Saved results are inherited evidence; no new scientific execution or full-text review."
   },
-  "description": "Metadata record describing an atlas method resource. Locate low-rank many-body representations and truncation error.",
+  "description": "Metadata record describing an atlas method resource. Locate low-rank many-body representations and truncation error. Introductory bilingual reading, representative equations and primary references are available. No dedicated implementation or numerical verification result is provided yet. A small truncation measure does not establish the physical adequacy of an active space. Separate finite-bond-dimension error from active-space and basis error.",
   "developed_by": [
     "Hiroshi Koyama (NaN metadata)"
   ],
@@ -129,6 +137,12 @@
         "access_level": "Open"
       }
     },
+    "citation": {
+      "scope": "Metadata entry; underlying sources retain their own authorship and citations.",
+      "title": "DMRG and tensor networks",
+      "url": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#nma-method-dmrg"
+    },
+    "coverage": "Resource metadata for method dmrg. Original Japanese/English records and scientific evidence scope are retained.",
     "discoverability": {
       "authors": [
         {
@@ -191,7 +205,7 @@
         "updated_date": "2026-12-21"
       },
       "dataset_description": {
-        "dataset_summary": "Metadata record for method dmrg. Original scientific scope and rights are retained.",
+        "dataset_summary": "Metadata record describing an atlas method resource. Locate low-rank many-body representations and truncation error. Introductory bilingual reading, representative equations and primary references are available. No dedicated implementation or numerical verification result is provided yet. A small truncation measure does not establish the physical adequacy of an active space. Separate finite-bond-dimension error from active-space and basis error.",
         "keywords": [
           "method",
           "dmrg",
@@ -200,7 +214,8 @@
           "DMRG",
           "MPS",
           "tensor networks",
-          "密度行列繰り込み群"
+          "密度行列繰り込み群",
+          "nma-method-dmrg"
         ]
       },
       "dataset_publisher": {
@@ -230,12 +245,36 @@
         "state": "Published"
       }
     },
+    "encoding": "UTF-8",
+    "formats": [
+      "JSON",
+      "Markdown"
+    ],
+    "product_type": "Data",
+    "schema_fields": [
+      "xCard",
+      "id",
+      "name",
+      "description",
+      "science",
+      "keywords",
+      "developed_by",
+      "persistent_id",
+      "relationships",
+      "io_contract",
+      "extension",
+      "atlas"
+    ],
     "supports_accessibility": "Yes",
     "supports_ai_usability": "No",
     "supports_discoverability": "Yes",
     "supports_governed_use": "No",
     "supports_interoperability": "No",
-    "supports_reusability": "No"
+    "supports_reusability": "No",
+    "use_governance": {
+      "policy_url": "https://hrkoyama.github.io/rights/",
+      "scope": "Consult original per-resource terms before reuse. No blanket permission for AI training or third-party redistribution is inferred."
+    }
   },
   "id": "nma-method-dmrg",
   "io_contract": {
@@ -260,11 +299,21 @@
     "DMRG",
     "MPS",
     "tensor networks",
-    "密度行列繰り込み群"
+    "密度行列繰り込み群",
+    "nma-method-dmrg"
   ],
   "last_updated": "2026-12-21",
+  "license": {
+    "name": "Per-resource terms; no blanket license asserted",
+    "spdx_id": "NOASSERTION",
+    "url": "https://hrkoyama.github.io/rights/"
+  },
   "name": "DMRG and tensor networks",
   "persistent_id": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#nma-method-dmrg",
+  "provider": {
+    "organization": "NaN — Numerical Methods Atlas",
+    "url": "https://hrkoyama.github.io/numerical-methods-atlas/"
+  },
   "relationships": [],
   "science": [
     "applied-mathematics",
@@ -281,7 +330,7 @@
 
 # DMRG and tensor networks
 
-Metadata record describing an atlas method resource. Locate low-rank many-body representations and truncation error.
+Metadata record describing an atlas method resource. Locate low-rank many-body representations and truncation error. Introductory bilingual reading, representative equations and primary references are available. No dedicated implementation or numerical verification result is provided yet. A small truncation measure does not establish the physical adequacy of an active space. Separate finite-bond-dimension error from active-space and basis error.
 
 ## Identity and scope
 

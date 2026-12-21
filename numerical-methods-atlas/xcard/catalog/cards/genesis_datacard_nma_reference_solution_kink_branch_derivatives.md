@@ -2,8 +2,17 @@
 {
   "atlas": {
     "description": {
-      "en": "Source-preserving metadata for reference-solution kink-branch-derivatives. See the original record for evidence and limitations."
+      "en": "NaN metadata entry for the reference solution \"Nonsmooth discrete maps: directional derivatives and executed traces\". Use seven fixed points and directions ±1 for abs, ReLU, clip and a polynomial branch. The stopped iteration starts at x0 = 0, tests |xk - theta| <= 1/8 before updating and allows at mostfive updates. Theta 1/4, 1/2 and 1 are switching points. Rational piecewise formulas and the literal stopping rule provide references. Strict kinks retain undefined classical derivatives with null/validity, separately from directional maps and chosen-trace slopes. Finite quotients across a switch are not derivative limits, continuum PDE references or universal subgradients. Reference type: analytic. Model identifier: finite-dimensional-nonlinear-map. Reference formula: x_{k+1}=\\tfrac12(x_k+\\theta),\\quad x_K=(1-2^{-K})\\theta;\\quad D^+\\max(0,0)[a,b]=\\max(a,b);\\quad q_+(h)=\\frac1{16h}+\\frac78\\ (\\theta=1/2). Published parameters: {\"case_id\": \"kink-branch-derivatives\", \"directions\": [-1, 1], \"inputs_sha256\": \"760e23bd914d37ebab5142bc741a2d443207d7d2c6d0a8630031439ecfedec2e\", \"max_updates\": 5, \"piecewise_points\": 7, \"public_inputs\": {\"edition\": \"2026-11-24\", \"json_pointer\": \"/kinks\", \"member\": \"inputs.json\", \"registry_group\": \"reverse-higher-ad\", \"sha256\": \"760e23bd914d37ebab5142bc741a2d443207d7d2c6d0a8630031439ecfedec2e\", \"url\": \"https://hrkoyama.github.io/code/validated-examples/2026-11-24/reverse-higher-ad/inputs.json\"}, \"stop_tolerance\": 0.125}."
     },
+    "discovery_description_sources": [
+      "/atlas/name",
+      "/atlas/records/0/assumptions",
+      "/atlas/records/0/reference_scope",
+      "/atlas/records/0/kind",
+      "/atlas/records/0/model",
+      "/atlas/records/0/formula",
+      "/atlas/records/0/parameters"
+    ],
     "legacy_id": "kink-branch-derivatives",
     "metadata_author_scope": "Authors/contact describe the atlas metadata, not authorship of third-party publications or software.",
     "missing_metadata": [
@@ -18,6 +27,9 @@
     "name": {
       "en": "Nonsmooth discrete maps: directional derivatives and executed traces",
       "ja": "非滑らかな離散写像：一方向微分と実行trace"
+    },
+    "original_metadata_description": {
+      "en": "Source-preserving metadata for reference-solution kink-branch-derivatives. See the original record for evidence and limitations."
     },
     "records": [
       {
@@ -180,7 +192,7 @@
     },
     "verification_scope": "Metadata conversion only. Saved results are inherited evidence; no new scientific execution or full-text review."
   },
-  "description": "Metadata record describing an atlas reference-solution resource. Source-preserving metadata for reference-solution kink-branch-derivatives. See the original record for evidence and limitations.",
+  "description": "NaN metadata entry for the reference solution \"Nonsmooth discrete maps: directional derivatives and executed traces\". Use seven fixed points and directions ±1 for abs, ReLU, clip and a polynomial branch. The stopped iteration starts at x0 = 0, tests |xk - theta| <= 1/8 before updating and allows at mostfive updates. Theta 1/4, 1/2 and 1 are switching points. Rational piecewise formulas and the literal stopping rule provide references. Strict kinks retain undefined classical derivatives with null/validity, separately from directional maps and chosen-trace slopes. Finite quotients across a switch are not derivative limits, continuum PDE references or universal subgradients. Reference type: analytic. Model identifier: finite-dimensional-nonlinear-map. Reference formula: x_{k+1}=\\tfrac12(x_k+\\theta),\\quad x_K=(1-2^{-K})\\theta;\\quad D^+\\max(0,0)[a,b]=\\max(a,b);\\quad q_+(h)=\\frac1{16h}+\\frac78\\ (\\theta=1/2). Published parameters: {\"case_id\": \"kink-branch-derivatives\", \"directions\": [-1, 1], \"inputs_sha256\": \"760e23bd914d37ebab5142bc741a2d443207d7d2c6d0a8630031439ecfedec2e\", \"max_updates\": 5, \"piecewise_points\": 7, \"public_inputs\": {\"edition\": \"2026-11-24\", \"json_pointer\": \"/kinks\", \"member\": \"inputs.json\", \"registry_group\": \"reverse-higher-ad\", \"sha256\": \"760e23bd914d37ebab5142bc741a2d443207d7d2c6d0a8630031439ecfedec2e\", \"url\": \"https://hrkoyama.github.io/code/validated-examples/2026-11-24/reverse-higher-ad/inputs.json\"}, \"stop_tolerance\": 0.125}.",
   "developed_by": [
     "Hiroshi Koyama (NaN metadata)"
   ],
@@ -193,6 +205,12 @@
         "access_level": "Open"
       }
     },
+    "citation": {
+      "scope": "Metadata entry; underlying sources retain their own authorship and citations.",
+      "title": "Nonsmooth discrete maps: directional derivatives and executed traces",
+      "url": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#nma-reference-solution-kink-branch-derivatives"
+    },
+    "coverage": "Resource metadata for reference-solution kink-branch-derivatives. Original Japanese/English records and scientific evidence scope are retained.",
     "discoverability": {
       "authors": [
         {
@@ -255,12 +273,13 @@
         "updated_date": "2026-12-21"
       },
       "dataset_description": {
-        "dataset_summary": "Metadata record for reference-solution kink-branch-derivatives. Original scientific scope and rights are retained.",
+        "dataset_summary": "NaN metadata entry for the reference solution \"Nonsmooth discrete maps: directional derivatives and executed traces\". Use seven fixed points and directions ±1 for abs, ReLU, clip and a polynomial branch. The stopped iteration starts at x0 = 0, tests |xk - theta| <= 1/8 before updating and allows at mostfive updates. Theta 1/4, 1/2 and 1 are switching points. Rational piecewise formulas and the literal stopping rule provide references. Strict kinks retain undefined classical derivatives with null/validity, separately from directional maps and chosen-trace slopes. Finite quotients across a switch are not derivative limits, continuum PDE references or universal subgradients. Reference type: analytic. Model identifier: finite-dimensional-nonlinear-map. Reference formula: x_{k+1}=\\tfrac12(x_k+\\theta),\\quad x_K=(1-2^{-K})\\theta;\\quad D^+\\max(0,0)[a,b]=\\max(a,b);\\quad q_+(h)=\\frac1{16h}+\\frac78\\ (\\theta=1/2). Published parameters: {\"case_id\": \"kink-branch-derivatives\", \"directions\": [-1, 1], \"inputs_sha256\": \"760e23bd914d37ebab5142bc741a2d443207d7d2c6d0a8630031439ecfedec2e\", \"max_updates\": 5, \"piecewise_points\": 7, \"public_inputs\": {\"edition\": \"2026-11-24\", \"json_pointer\": \"/kinks\", \"member\": \"inputs.json\", \"registry_group\": \"reverse-higher-ad\", \"sha256\": \"760e23bd914d37ebab5142bc741a2d443207d7d2c6d0a8630031439ecfedec2e\", \"url\": \"https://hrkoyama.github.io/code/validated-examples/2026-11-24/reverse-higher-ad/inputs.json\"}, \"stop_tolerance\": 0.125}.",
         "keywords": [
           "reference-solution",
           "kink-branch-derivatives",
           "非滑らかな離散写像：一方向微分と実行trace",
-          "Nonsmooth discrete maps: directional derivatives and executed traces"
+          "Nonsmooth discrete maps: directional derivatives and executed traces",
+          "nma-reference-solution-kink-branch-derivatives"
         ]
       },
       "dataset_publisher": {
@@ -290,12 +309,36 @@
         "state": "Published"
       }
     },
+    "encoding": "UTF-8",
+    "formats": [
+      "JSON",
+      "Markdown"
+    ],
+    "product_type": "Data",
+    "schema_fields": [
+      "xCard",
+      "id",
+      "name",
+      "description",
+      "science",
+      "keywords",
+      "developed_by",
+      "persistent_id",
+      "relationships",
+      "io_contract",
+      "extension",
+      "atlas"
+    ],
     "supports_accessibility": "Yes",
     "supports_ai_usability": "No",
     "supports_discoverability": "Yes",
     "supports_governed_use": "No",
     "supports_interoperability": "No",
-    "supports_reusability": "No"
+    "supports_reusability": "No",
+    "use_governance": {
+      "policy_url": "https://hrkoyama.github.io/rights/",
+      "scope": "Consult original per-resource terms before reuse. No blanket permission for AI training or third-party redistribution is inferred."
+    }
   },
   "id": "nma-reference-solution-kink-branch-derivatives",
   "io_contract": {
@@ -316,11 +359,21 @@
     "reference-solution",
     "kink-branch-derivatives",
     "非滑らかな離散写像：一方向微分と実行trace",
-    "Nonsmooth discrete maps: directional derivatives and executed traces"
+    "Nonsmooth discrete maps: directional derivatives and executed traces",
+    "nma-reference-solution-kink-branch-derivatives"
   ],
   "last_updated": "2026-12-21",
+  "license": {
+    "name": "Per-resource terms; no blanket license asserted",
+    "spdx_id": "NOASSERTION",
+    "url": "https://hrkoyama.github.io/rights/"
+  },
   "name": "Nonsmooth discrete maps: directional derivatives and executed traces",
   "persistent_id": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#nma-reference-solution-kink-branch-derivatives",
+  "provider": {
+    "organization": "NaN — Numerical Methods Atlas",
+    "url": "https://hrkoyama.github.io/numerical-methods-atlas/"
+  },
   "relationships": [],
   "science": [
     "applied-mathematics",
@@ -337,7 +390,7 @@
 
 # Nonsmooth discrete maps: directional derivatives and executed traces
 
-Metadata record describing an atlas reference-solution resource. Source-preserving metadata for reference-solution kink-branch-derivatives. See the original record for evidence and limitations.
+NaN metadata entry for the reference solution "Nonsmooth discrete maps: directional derivatives and executed traces". Use seven fixed points and directions ±1 for abs, ReLU, clip and a polynomial branch. The stopped iteration starts at x0 = 0, tests |xk - theta| <= 1/8 before updating and allows at mostfive updates. Theta 1/4, 1/2 and 1 are switching points. Rational piecewise formulas and the literal stopping rule provide references. Strict kinks retain undefined classical derivatives with null/validity, separately from directional maps and chosen-trace slopes. Finite quotients across a switch are not derivative limits, continuum PDE references or universal subgradients. Reference type: analytic. Model identifier: finite-dimensional-nonlinear-map. Reference formula: x_{k+1}=\tfrac12(x_k+\theta),\quad x_K=(1-2^{-K})\theta;\quad D^+\max(0,0)[a,b]=\max(a,b);\quad q_+(h)=\frac1{16h}+\frac78\ (\theta=1/2). Published parameters: {"case_id": "kink-branch-derivatives", "directions": [-1, 1], "inputs_sha256": "760e23bd914d37ebab5142bc741a2d443207d7d2c6d0a8630031439ecfedec2e", "max_updates": 5, "piecewise_points": 7, "public_inputs": {"edition": "2026-11-24", "json_pointer": "/kinks", "member": "inputs.json", "registry_group": "reverse-higher-ad", "sha256": "760e23bd914d37ebab5142bc741a2d443207d7d2c6d0a8630031439ecfedec2e", "url": "https://hrkoyama.github.io/code/validated-examples/2026-11-24/reverse-higher-ad/inputs.json"}, "stop_tolerance": 0.125}.
 
 ## Identity and scope
 

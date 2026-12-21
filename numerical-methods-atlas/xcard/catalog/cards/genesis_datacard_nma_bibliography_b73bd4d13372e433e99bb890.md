@@ -3,8 +3,13 @@
   "atlas": {
     "bibliographic_key": "https://ocw.mit.edu/courses/res-6-002-electromagnetic-field-theory-a-problem-solving-approach-spring-2008/pages/about-this-book/",
     "description": {
-      "en": "2003 corrected reprint; first edition 1979. Chapter 7 supplies the Fresnel continuity and power normalization reference."
+      "en": "Metadata record describing an atlas bibliography resource. 2003 corrected reprint; first edition 1979. Chapter 7 supplies the Fresnel continuity and power normalization reference. Authors as recorded: Markus Zahn. Recorded source review scope: Author textbook, selected sections 7-6-1/7-6-2 (printed pp522–524), 7-9-1 (pp538–540), and 7-9-3/7-9-4 (pp541–544): normal/oblique Fresnel amplitudes, Snell and critical angles, evanescent fields, p-polarized Brewster condition and normal-power weighting. Field/sign conventions are adapted explicitly. Not an original Fresnel publication or a full-book audit. Selected sections 7-2-1 and 7-6-3 additionally consulted for conducting waves, complex wavenumber and conducting-interface context; the finite Lorentz slab and midpoint energy law are derived separately. This is a bibliographic metadata record; it does not grant access or assert reproduction of the cited work."
     },
+    "discovery_description_sources": [
+      "/atlas/name",
+      "/atlas/records/0/author",
+      "/atlas/records/0/source_review/scope"
+    ],
     "legacy_id": "b73bd4d13372e433e99bb890",
     "metadata_author_scope": "Authors/contact describe the atlas metadata, not authorship of third-party publications or software.",
     "missing_metadata": [
@@ -18,6 +23,9 @@
     },
     "name": {
       "en": "Electromagnetic Field Theory: A Problem Solving Approach"
+    },
+    "original_metadata_description": {
+      "en": "2003 corrected reprint; first edition 1979. Chapter 7 supplies the Fresnel continuity and power normalization reference."
     },
     "records": [
       {
@@ -77,7 +85,7 @@
     "urls": {},
     "verification_scope": "Metadata conversion only. Saved results are inherited evidence; no new scientific execution or full-text review."
   },
-  "description": "Metadata record describing an atlas bibliography resource. 2003 corrected reprint; first edition 1979. Chapter 7 supplies the Fresnel continuity and power normalization reference.",
+  "description": "Metadata record describing an atlas bibliography resource. 2003 corrected reprint; first edition 1979. Chapter 7 supplies the Fresnel continuity and power normalization reference. Authors as recorded: Markus Zahn. Recorded source review scope: Author textbook, selected sections 7-6-1/7-6-2 (printed pp522–524), 7-9-1 (pp538–540), and 7-9-3/7-9-4 (pp541–544): normal/oblique Fresnel amplitudes, Snell and critical angles, evanescent fields, p-polarized Brewster condition and normal-power weighting. Field/sign conventions are adapted explicitly. Not an original Fresnel publication or a full-book audit. Selected sections 7-2-1 and 7-6-3 additionally consulted for conducting waves, complex wavenumber and conducting-interface context; the finite Lorentz slab and midpoint energy law are derived separately. This is a bibliographic metadata record; it does not grant access or assert reproduction of the cited work.",
   "developed_by": [
     "Hiroshi Koyama (NaN metadata)"
   ],
@@ -90,6 +98,12 @@
         "access_level": "Open"
       }
     },
+    "citation": {
+      "scope": "Metadata entry; underlying sources retain their own authorship and citations.",
+      "title": "Electromagnetic Field Theory: A Problem Solving Approach",
+      "url": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#nma-bibliography-b73bd4d13372e433e99bb890"
+    },
+    "coverage": "Resource metadata for bibliography b73bd4d13372e433e99bb890. Original Japanese/English records and scientific evidence scope are retained.",
     "discoverability": {
       "authors": [
         {
@@ -152,11 +166,12 @@
         "updated_date": "2026-12-21"
       },
       "dataset_description": {
-        "dataset_summary": "Metadata record for bibliography b73bd4d13372e433e99bb890. Original scientific scope and rights are retained.",
+        "dataset_summary": "Metadata record describing an atlas bibliography resource. 2003 corrected reprint; first edition 1979. Chapter 7 supplies the Fresnel continuity and power normalization reference. Authors as recorded: Markus Zahn. Recorded source review scope: Author textbook, selected sections 7-6-1/7-6-2 (printed pp522–524), 7-9-1 (pp538–540), and 7-9-3/7-9-4 (pp541–544): normal/oblique Fresnel amplitudes, Snell and critical angles, evanescent fields, p-polarized Brewster condition and normal-power weighting. Field/sign conventions are adapted explicitly. Not an original Fresnel publication or a full-book audit. Selected sections 7-2-1 and 7-6-3 additionally consulted for conducting waves, complex wavenumber and conducting-interface context; the finite Lorentz slab and midpoint energy law are derived separately. This is a bibliographic metadata record; it does not grant access or assert reproduction of the cited work.",
         "keywords": [
           "bibliography",
           "b73bd4d13372e433e99bb890",
-          "Electromagnetic Field Theory: A Problem Solving Approach"
+          "Electromagnetic Field Theory: A Problem Solving Approach",
+          "nma-bibliography-b73bd4d13372e433e99bb890"
         ]
       },
       "dataset_publisher": {
@@ -186,12 +201,36 @@
         "state": "Published"
       }
     },
+    "encoding": "UTF-8",
+    "formats": [
+      "JSON",
+      "Markdown"
+    ],
+    "product_type": "Data",
+    "schema_fields": [
+      "xCard",
+      "id",
+      "name",
+      "description",
+      "science",
+      "keywords",
+      "developed_by",
+      "persistent_id",
+      "relationships",
+      "io_contract",
+      "extension",
+      "atlas"
+    ],
     "supports_accessibility": "Yes",
     "supports_ai_usability": "No",
     "supports_discoverability": "Yes",
     "supports_governed_use": "No",
     "supports_interoperability": "No",
-    "supports_reusability": "No"
+    "supports_reusability": "No",
+    "use_governance": {
+      "policy_url": "https://hrkoyama.github.io/rights/",
+      "scope": "Consult original per-resource terms before reuse. No blanket permission for AI training or third-party redistribution is inferred."
+    }
   },
   "id": "nma-bibliography-b73bd4d13372e433e99bb890",
   "io_contract": {
@@ -211,11 +250,21 @@
   "keywords": [
     "bibliography",
     "b73bd4d13372e433e99bb890",
-    "Electromagnetic Field Theory: A Problem Solving Approach"
+    "Electromagnetic Field Theory: A Problem Solving Approach",
+    "nma-bibliography-b73bd4d13372e433e99bb890"
   ],
   "last_updated": "2026-12-21",
+  "license": {
+    "name": "Per-resource terms; no blanket license asserted",
+    "spdx_id": "NOASSERTION",
+    "url": "https://hrkoyama.github.io/rights/"
+  },
   "name": "Electromagnetic Field Theory: A Problem Solving Approach",
   "persistent_id": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#nma-bibliography-b73bd4d13372e433e99bb890",
+  "provider": {
+    "organization": "NaN — Numerical Methods Atlas",
+    "url": "https://hrkoyama.github.io/numerical-methods-atlas/"
+  },
   "relationships": [],
   "science": [
     "applied-mathematics",
@@ -232,7 +281,7 @@
 
 # Electromagnetic Field Theory: A Problem Solving Approach
 
-Metadata record describing an atlas bibliography resource. 2003 corrected reprint; first edition 1979. Chapter 7 supplies the Fresnel continuity and power normalization reference.
+Metadata record describing an atlas bibliography resource. 2003 corrected reprint; first edition 1979. Chapter 7 supplies the Fresnel continuity and power normalization reference. Authors as recorded: Markus Zahn. Recorded source review scope: Author textbook, selected sections 7-6-1/7-6-2 (printed pp522–524), 7-9-1 (pp538–540), and 7-9-3/7-9-4 (pp541–544): normal/oblique Fresnel amplitudes, Snell and critical angles, evanescent fields, p-polarized Brewster condition and normal-power weighting. Field/sign conventions are adapted explicitly. Not an original Fresnel publication or a full-book audit. Selected sections 7-2-1 and 7-6-3 additionally consulted for conducting waves, complex wavenumber and conducting-interface context; the finite Lorentz slab and midpoint energy law are derived separately. This is a bibliographic metadata record; it does not grant access or assert reproduction of the cited work.
 
 ## Identity and scope
 

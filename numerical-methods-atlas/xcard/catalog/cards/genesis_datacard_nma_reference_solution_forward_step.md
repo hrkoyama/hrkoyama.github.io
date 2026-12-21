@@ -2,8 +2,17 @@
 {
   "atlas": {
     "description": {
-      "en": "Source-preserving metadata for reference-solution forward-step. See the original record for evidence and limitations."
+      "en": "NaN metadata entry for the reference solution \"Mach-3 forward-facing step: independent C++ finite-grid numerical reference\". Two-dimensional ideal-gas Euler flow with gamma=1.4 in [0,3]×[0,1] excluding the solid step x>=.6,y<.2. Uniform initial/inflow primitive state (rho,u,v,p)=(1.4,3,0,1), reflecting slip channel/step walls, right zero-gradient outflow and T=4. The reference is a separately written C++17 unsplit finite-volume implementation with primitive MUSCL generalized minmod(theta=1.5), Davis HLL flux and Heun/SSPRK2 at CFL=.3 on 240×80 and480×160 cells. Normal slopes touching walls/exterior boundaries are zero; reconstructed primitive slopes may be rescaled without altering cell means. The primary Python calculation uses piecewise-constant HLL plus Heun; flux family/time equations are shared, while implementation and spatial reconstruction are separate. No Woodward–Colella corner entropy/enthalpy reset, state floors or time-step retries are used. The uncorrected corner can produce an entropy layer that affects the downstream reflected shock/Mach stem. This is a finite-grid numerical reference, not an exact solution, rigorous error bound, replication of corner-corrected original PPM figures, or proof that fine slip lines/vortices are resolved. New independent C++17 reference executions at Ny80/160, with source, compiler/invocation, raw-derived arrays, stage-admissibility checks, boundary budgets and hashes retained. This is distinct from reusing the prior Double Mach kit references. Both codes share the HLL flux family and Heun equations and omit the corner entropy fix. Finite-grid reference increments are sensitivity diagnostics, not rigorous error bounds. No external Athena, LAVA or AMROC simulation is claimed. Reference type: numerical-reference. Model identifier: euler. Reference formula: partial_t U + partial_x F(U) + partial_y G(U) = 0; Uref_C = sum_f(|C_f| Uref_f)/|C| on fluid cells (conservative restriction of a finite-grid reference). Published parameters: {\"corner_entropy_reset\": false, \"gamma\": 1.4, \"inlet_density\": 1.4, \"inlet_mach\": 3.0, \"inlet_pressure\": 1.0, \"reference_grids\": [[240, 80], [480, 160]], \"step_height\": 0.2, \"step_x\": 0.6, \"time\": 4.0}."
     },
+    "discovery_description_sources": [
+      "/atlas/name",
+      "/atlas/records/0/assumptions",
+      "/atlas/records/0/reference_scope",
+      "/atlas/records/0/kind",
+      "/atlas/records/0/model",
+      "/atlas/records/0/formula",
+      "/atlas/records/0/parameters"
+    ],
     "legacy_id": "forward-step",
     "metadata_author_scope": "Authors/contact describe the atlas metadata, not authorship of third-party publications or software.",
     "missing_metadata": [
@@ -18,6 +27,9 @@
     "name": {
       "en": "Mach-3 forward-facing step: independent C++ finite-grid numerical reference",
       "ja": "Mach 3前向きステップ：独立C++有限格子数値参照"
+    },
+    "original_metadata_description": {
+      "en": "Source-preserving metadata for reference-solution forward-step. See the original record for evidence and limitations."
     },
     "records": [
       {
@@ -189,7 +201,7 @@
     },
     "verification_scope": "Metadata conversion only. Saved results are inherited evidence; no new scientific execution or full-text review."
   },
-  "description": "Metadata record describing an atlas reference-solution resource. Source-preserving metadata for reference-solution forward-step. See the original record for evidence and limitations.",
+  "description": "NaN metadata entry for the reference solution \"Mach-3 forward-facing step: independent C++ finite-grid numerical reference\". Two-dimensional ideal-gas Euler flow with gamma=1.4 in [0,3]×[0,1] excluding the solid step x>=.6,y<.2. Uniform initial/inflow primitive state (rho,u,v,p)=(1.4,3,0,1), reflecting slip channel/step walls, right zero-gradient outflow and T=4. The reference is a separately written C++17 unsplit finite-volume implementation with primitive MUSCL generalized minmod(theta=1.5), Davis HLL flux and Heun/SSPRK2 at CFL=.3 on 240×80 and480×160 cells. Normal slopes touching walls/exterior boundaries are zero; reconstructed primitive slopes may be rescaled without altering cell means. The primary Python calculation uses piecewise-constant HLL plus Heun; flux family/time equations are shared, while implementation and spatial reconstruction are separate. No Woodward–Colella corner entropy/enthalpy reset, state floors or time-step retries are used. The uncorrected corner can produce an entropy layer that affects the downstream reflected shock/Mach stem. This is a finite-grid numerical reference, not an exact solution, rigorous error bound, replication of corner-corrected original PPM figures, or proof that fine slip lines/vortices are resolved. New independent C++17 reference executions at Ny80/160, with source, compiler/invocation, raw-derived arrays, stage-admissibility checks, boundary budgets and hashes retained. This is distinct from reusing the prior Double Mach kit references. Both codes share the HLL flux family and Heun equations and omit the corner entropy fix. Finite-grid reference increments are sensitivity diagnostics, not rigorous error bounds. No external Athena, LAVA or AMROC simulation is claimed. Reference type: numerical-reference. Model identifier: euler. Reference formula: partial_t U + partial_x F(U) + partial_y G(U) = 0; Uref_C = sum_f(|C_f| Uref_f)/|C| on fluid cells (conservative restriction of a finite-grid reference). Published parameters: {\"corner_entropy_reset\": false, \"gamma\": 1.4, \"inlet_density\": 1.4, \"inlet_mach\": 3.0, \"inlet_pressure\": 1.0, \"reference_grids\": [[240, 80], [480, 160]], \"step_height\": 0.2, \"step_x\": 0.6, \"time\": 4.0}.",
   "developed_by": [
     "Hiroshi Koyama (NaN metadata)"
   ],
@@ -202,6 +214,12 @@
         "access_level": "Open"
       }
     },
+    "citation": {
+      "scope": "Metadata entry; underlying sources retain their own authorship and citations.",
+      "title": "Mach-3 forward-facing step: independent C++ finite-grid numerical reference",
+      "url": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#nma-reference-solution-forward-step"
+    },
+    "coverage": "Resource metadata for reference-solution forward-step. Original Japanese/English records and scientific evidence scope are retained.",
     "discoverability": {
       "authors": [
         {
@@ -264,12 +282,13 @@
         "updated_date": "2026-12-21"
       },
       "dataset_description": {
-        "dataset_summary": "Metadata record for reference-solution forward-step. Original scientific scope and rights are retained.",
+        "dataset_summary": "NaN metadata entry for the reference solution \"Mach-3 forward-facing step: independent C++ finite-grid numerical reference\". Two-dimensional ideal-gas Euler flow with gamma=1.4 in [0,3]×[0,1] excluding the solid step x>=.6,y<.2. Uniform initial/inflow primitive state (rho,u,v,p)=(1.4,3,0,1), reflecting slip channel/step walls, right zero-gradient outflow and T=4. The reference is a separately written C++17 unsplit finite-volume implementation with primitive MUSCL generalized minmod(theta=1.5), Davis HLL flux and Heun/SSPRK2 at CFL=.3 on 240×80 and480×160 cells. Normal slopes touching walls/exterior boundaries are zero; reconstructed primitive slopes may be rescaled without altering cell means. The primary Python calculation uses piecewise-constant HLL plus Heun; flux family/time equations are shared, while implementation and spatial reconstruction are separate. No Woodward–Colella corner entropy/enthalpy reset, state floors or time-step retries are used. The uncorrected corner can produce an entropy layer that affects the downstream reflected shock/Mach stem. This is a finite-grid numerical reference, not an exact solution, rigorous error bound, replication of corner-corrected original PPM figures, or proof that fine slip lines/vortices are resolved. New independent C++17 reference executions at Ny80/160, with source, compiler/invocation, raw-derived arrays, stage-admissibility checks, boundary budgets and hashes retained. This is distinct from reusing the prior Double Mach kit references. Both codes share the HLL flux family and Heun equations and omit the corner entropy fix. Finite-grid reference increments are sensitivity diagnostics, not rigorous error bounds. No external Athena, LAVA or AMROC simulation is claimed. Reference type: numerical-reference. Model identifier: euler. Reference formula: partial_t U + partial_x F(U) + partial_y G(U) = 0; Uref_C = sum_f(|C_f| Uref_f)/|C| on fluid cells (conservative restriction of a finite-grid reference). Published parameters: {\"corner_entropy_reset\": false, \"gamma\": 1.4, \"inlet_density\": 1.4, \"inlet_mach\": 3.0, \"inlet_pressure\": 1.0, \"reference_grids\": [[240, 80], [480, 160]], \"step_height\": 0.2, \"step_x\": 0.6, \"time\": 4.0}.",
         "keywords": [
           "reference-solution",
           "forward-step",
           "Mach 3前向きステップ：独立C++有限格子数値参照",
-          "Mach-3 forward-facing step: independent C++ finite-grid numerical reference"
+          "Mach-3 forward-facing step: independent C++ finite-grid numerical reference",
+          "nma-reference-solution-forward-step"
         ]
       },
       "dataset_publisher": {
@@ -299,12 +318,36 @@
         "state": "Published"
       }
     },
+    "encoding": "UTF-8",
+    "formats": [
+      "JSON",
+      "Markdown"
+    ],
+    "product_type": "Data",
+    "schema_fields": [
+      "xCard",
+      "id",
+      "name",
+      "description",
+      "science",
+      "keywords",
+      "developed_by",
+      "persistent_id",
+      "relationships",
+      "io_contract",
+      "extension",
+      "atlas"
+    ],
     "supports_accessibility": "Yes",
     "supports_ai_usability": "No",
     "supports_discoverability": "Yes",
     "supports_governed_use": "No",
     "supports_interoperability": "No",
-    "supports_reusability": "No"
+    "supports_reusability": "No",
+    "use_governance": {
+      "policy_url": "https://hrkoyama.github.io/rights/",
+      "scope": "Consult original per-resource terms before reuse. No blanket permission for AI training or third-party redistribution is inferred."
+    }
   },
   "id": "nma-reference-solution-forward-step",
   "io_contract": {
@@ -325,11 +368,21 @@
     "reference-solution",
     "forward-step",
     "Mach 3前向きステップ：独立C++有限格子数値参照",
-    "Mach-3 forward-facing step: independent C++ finite-grid numerical reference"
+    "Mach-3 forward-facing step: independent C++ finite-grid numerical reference",
+    "nma-reference-solution-forward-step"
   ],
   "last_updated": "2026-12-21",
+  "license": {
+    "name": "Per-resource terms; no blanket license asserted",
+    "spdx_id": "NOASSERTION",
+    "url": "https://hrkoyama.github.io/rights/"
+  },
   "name": "Mach-3 forward-facing step: independent C++ finite-grid numerical reference",
   "persistent_id": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#nma-reference-solution-forward-step",
+  "provider": {
+    "organization": "NaN — Numerical Methods Atlas",
+    "url": "https://hrkoyama.github.io/numerical-methods-atlas/"
+  },
   "relationships": [],
   "science": [
     "applied-mathematics",
@@ -346,7 +399,7 @@
 
 # Mach-3 forward-facing step: independent C++ finite-grid numerical reference
 
-Metadata record describing an atlas reference-solution resource. Source-preserving metadata for reference-solution forward-step. See the original record for evidence and limitations.
+NaN metadata entry for the reference solution "Mach-3 forward-facing step: independent C++ finite-grid numerical reference". Two-dimensional ideal-gas Euler flow with gamma=1.4 in [0,3]×[0,1] excluding the solid step x>=.6,y<.2. Uniform initial/inflow primitive state (rho,u,v,p)=(1.4,3,0,1), reflecting slip channel/step walls, right zero-gradient outflow and T=4. The reference is a separately written C++17 unsplit finite-volume implementation with primitive MUSCL generalized minmod(theta=1.5), Davis HLL flux and Heun/SSPRK2 at CFL=.3 on 240×80 and480×160 cells. Normal slopes touching walls/exterior boundaries are zero; reconstructed primitive slopes may be rescaled without altering cell means. The primary Python calculation uses piecewise-constant HLL plus Heun; flux family/time equations are shared, while implementation and spatial reconstruction are separate. No Woodward–Colella corner entropy/enthalpy reset, state floors or time-step retries are used. The uncorrected corner can produce an entropy layer that affects the downstream reflected shock/Mach stem. This is a finite-grid numerical reference, not an exact solution, rigorous error bound, replication of corner-corrected original PPM figures, or proof that fine slip lines/vortices are resolved. New independent C++17 reference executions at Ny80/160, with source, compiler/invocation, raw-derived arrays, stage-admissibility checks, boundary budgets and hashes retained. This is distinct from reusing the prior Double Mach kit references. Both codes share the HLL flux family and Heun equations and omit the corner entropy fix. Finite-grid reference increments are sensitivity diagnostics, not rigorous error bounds. No external Athena, LAVA or AMROC simulation is claimed. Reference type: numerical-reference. Model identifier: euler. Reference formula: partial_t U + partial_x F(U) + partial_y G(U) = 0; Uref_C = sum_f(|C_f| Uref_f)/|C| on fluid cells (conservative restriction of a finite-grid reference). Published parameters: {"corner_entropy_reset": false, "gamma": 1.4, "inlet_density": 1.4, "inlet_mach": 3.0, "inlet_pressure": 1.0, "reference_grids": [[240, 80], [480, 160]], "step_height": 0.2, "step_x": 0.6, "time": 4.0}.
 
 ## Identity and scope
 

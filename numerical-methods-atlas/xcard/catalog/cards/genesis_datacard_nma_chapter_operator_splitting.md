@@ -2,8 +2,16 @@
 {
   "atlas": {
     "description": {
-      "en": "Source-preserving metadata for chapter operator-splitting. See the original record for evidence and limitations."
+      "en": "NaN metadata entry for the chapter \"Operator splitting: Lie–Trotter and Strang\". Linked methods: Lie–Trotter splitting; Strang splitting; Implicit midpoint. Linked equations: Linear reaction-diffusion with inhomogeneous boundaries. Scope of linked resources: Separate temporal errors relative to the same nonperiodic finite-difference system from spatial errors relative to the continuous exact family. Linked code: Lie–Trotter versus Strang on the same nonlinear reaction–diffusion input; Strang splitting: Dirichlet boundary order reduction and correction; Lie–Trotter splitting — code and checks; Coupled frequencies and finite-window resonance; Schnakenberg:2D boundaries and initial modes; Strang splitting — code and checks. Scope of linked resources: Advance a 32-point Schnakenberg reaction–diffusion problem to T=1 with matched inputs and subsolvers. Four step sizes check first-/second-order temporal convergence, reference sensitivity, reaction balance and failure on nonconvergence in a lightweight comparison."
     },
+    "discovery_description_sources": [
+      "/atlas/name",
+      "/atlas/records/0/resource_navigation/groups/methods",
+      "/atlas/records/0/resource_navigation/groups/equations",
+      "/atlas/records/0/resource_navigation/groups/equations",
+      "/atlas/records/0/resource_navigation/groups/code",
+      "/atlas/records/0/resource_navigation/groups/code"
+    ],
     "legacy_id": "operator-splitting",
     "metadata_author_scope": "Authors/contact describe the atlas metadata, not authorship of third-party publications or software.",
     "missing_metadata": [
@@ -18,6 +26,9 @@
     "name": {
       "en": "Operator splitting: Lie–Trotter and Strang",
       "ja": "作用素分割：Lie–Trotter と Strang の比較"
+    },
+    "original_metadata_description": {
+      "en": "Source-preserving metadata for chapter operator-splitting. See the original record for evidence and limitations."
     },
     "records": [
       {
@@ -295,7 +306,7 @@
     },
     "verification_scope": "Metadata conversion only. Saved results are inherited evidence; no new scientific execution or full-text review."
   },
-  "description": "Metadata record describing an atlas chapter resource. Source-preserving metadata for chapter operator-splitting. See the original record for evidence and limitations.",
+  "description": "NaN metadata entry for the chapter \"Operator splitting: Lie–Trotter and Strang\". Linked methods: Lie–Trotter splitting; Strang splitting; Implicit midpoint. Linked equations: Linear reaction-diffusion with inhomogeneous boundaries. Scope of linked resources: Separate temporal errors relative to the same nonperiodic finite-difference system from spatial errors relative to the continuous exact family. Linked code: Lie–Trotter versus Strang on the same nonlinear reaction–diffusion input; Strang splitting: Dirichlet boundary order reduction and correction; Lie–Trotter splitting — code and checks; Coupled frequencies and finite-window resonance; Schnakenberg:2D boundaries and initial modes; Strang splitting — code and checks. Scope of linked resources: Advance a 32-point Schnakenberg reaction–diffusion problem to T=1 with matched inputs and subsolvers. Four step sizes check first-/second-order temporal convergence, reference sensitivity, reaction balance and failure on nonconvergence in a lightweight comparison.",
   "developed_by": [
     "Hiroshi Koyama (NaN metadata)"
   ],
@@ -308,6 +319,12 @@
         "access_level": "Open"
       }
     },
+    "citation": {
+      "scope": "Metadata entry; underlying sources retain their own authorship and citations.",
+      "title": "Operator splitting: Lie–Trotter and Strang",
+      "url": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#nma-chapter-operator-splitting"
+    },
+    "coverage": "Resource metadata for chapter operator-splitting. Original Japanese/English records and scientific evidence scope are retained.",
     "discoverability": {
       "authors": [
         {
@@ -370,12 +387,13 @@
         "updated_date": "2026-12-21"
       },
       "dataset_description": {
-        "dataset_summary": "Metadata record for chapter operator-splitting. Original scientific scope and rights are retained.",
+        "dataset_summary": "NaN metadata entry for the chapter \"Operator splitting: Lie–Trotter and Strang\". Linked methods: Lie–Trotter splitting; Strang splitting; Implicit midpoint. Linked equations: Linear reaction-diffusion with inhomogeneous boundaries. Scope of linked resources: Separate temporal errors relative to the same nonperiodic finite-difference system from spatial errors relative to the continuous exact family. Linked code: Lie–Trotter versus Strang on the same nonlinear reaction–diffusion input; Strang splitting: Dirichlet boundary order reduction and correction; Lie–Trotter splitting — code and checks; Coupled frequencies and finite-window resonance; Schnakenberg:2D boundaries and initial modes; Strang splitting — code and checks. Scope of linked resources: Advance a 32-point Schnakenberg reaction–diffusion problem to T=1 with matched inputs and subsolvers. Four step sizes check first-/second-order temporal convergence, reference sensitivity, reaction balance and failure on nonconvergence in a lightweight comparison.",
         "keywords": [
           "chapter",
           "operator-splitting",
           "作用素分割：Lie–Trotter と Strang の比較",
-          "Operator splitting: Lie–Trotter and Strang"
+          "Operator splitting: Lie–Trotter and Strang",
+          "nma-chapter-operator-splitting"
         ]
       },
       "dataset_publisher": {
@@ -405,12 +423,36 @@
         "state": "Published"
       }
     },
+    "encoding": "UTF-8",
+    "formats": [
+      "JSON",
+      "Markdown"
+    ],
+    "product_type": "Data",
+    "schema_fields": [
+      "xCard",
+      "id",
+      "name",
+      "description",
+      "science",
+      "keywords",
+      "developed_by",
+      "persistent_id",
+      "relationships",
+      "io_contract",
+      "extension",
+      "atlas"
+    ],
     "supports_accessibility": "Yes",
     "supports_ai_usability": "No",
     "supports_discoverability": "Yes",
     "supports_governed_use": "No",
     "supports_interoperability": "No",
-    "supports_reusability": "No"
+    "supports_reusability": "No",
+    "use_governance": {
+      "policy_url": "https://hrkoyama.github.io/rights/",
+      "scope": "Consult original per-resource terms before reuse. No blanket permission for AI training or third-party redistribution is inferred."
+    }
   },
   "id": "nma-chapter-operator-splitting",
   "io_contract": {
@@ -431,11 +473,21 @@
     "chapter",
     "operator-splitting",
     "作用素分割：Lie–Trotter と Strang の比較",
-    "Operator splitting: Lie–Trotter and Strang"
+    "Operator splitting: Lie–Trotter and Strang",
+    "nma-chapter-operator-splitting"
   ],
   "last_updated": "2026-12-21",
+  "license": {
+    "name": "Per-resource terms; no blanket license asserted",
+    "spdx_id": "NOASSERTION",
+    "url": "https://hrkoyama.github.io/rights/"
+  },
   "name": "Operator splitting: Lie–Trotter and Strang",
   "persistent_id": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#nma-chapter-operator-splitting",
+  "provider": {
+    "organization": "NaN — Numerical Methods Atlas",
+    "url": "https://hrkoyama.github.io/numerical-methods-atlas/"
+  },
   "relationships": [],
   "science": [
     "applied-mathematics",
@@ -452,7 +504,7 @@
 
 # Operator splitting: Lie–Trotter and Strang
 
-Metadata record describing an atlas chapter resource. Source-preserving metadata for chapter operator-splitting. See the original record for evidence and limitations.
+NaN metadata entry for the chapter "Operator splitting: Lie–Trotter and Strang". Linked methods: Lie–Trotter splitting; Strang splitting; Implicit midpoint. Linked equations: Linear reaction-diffusion with inhomogeneous boundaries. Scope of linked resources: Separate temporal errors relative to the same nonperiodic finite-difference system from spatial errors relative to the continuous exact family. Linked code: Lie–Trotter versus Strang on the same nonlinear reaction–diffusion input; Strang splitting: Dirichlet boundary order reduction and correction; Lie–Trotter splitting — code and checks; Coupled frequencies and finite-window resonance; Schnakenberg:2D boundaries and initial modes; Strang splitting — code and checks. Scope of linked resources: Advance a 32-point Schnakenberg reaction–diffusion problem to T=1 with matched inputs and subsolvers. Four step sizes check first-/second-order temporal convergence, reference sensitivity, reaction balance and failure on nonconvergence in a lightweight comparison.
 
 ## Identity and scope
 

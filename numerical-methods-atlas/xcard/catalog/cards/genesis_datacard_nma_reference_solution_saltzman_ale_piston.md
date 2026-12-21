@@ -2,8 +2,16 @@
 {
   "atlas": {
     "description": {
-      "en": "Source-preserving metadata for reference-solution saltzman-ale-piston. See the original record for evidence and limitations."
+      "en": "NaN metadata entry for the reference solution \"Saltzman-type skew-grid piston: 2D Euler and ALE\". Tan–Lv–Zhu (2023) Example 8 variant with e0=1e-4 and finite initial pressure. Prescribed affine ALE, 2D Euler and Rusanov; not their material Lagrangian mesh, WENO/remap scheme or a full reproduction of the unread 1985 report. Reference type: analytic. Model identifier: euler. Reference formula: \\partial_tU+\\nabla\\cdot F(U)=0,\\quad F_{\\rm ALE}\\cdot n=F(U)\\cdot n-w_nU; s=\\frac{\\gamma+1}{4}u_p+\\sqrt{[(\\gamma+1)u_p/4]^2+\\gamma p_0/\\rho_0},\\quad\\rho_1=\\frac{\\rho_0s}{s-u_p},\\quad p_1=p_0+\\rho_0su_p,\\quad x_s=st. Published parameters: {\"case_id\": \"saltzman-ale-piston\", \"input_binding\": {\"json_pointer\": \"/groups/continuum-moving/cases/0\", \"sha256\": \"5f49881f37b07c47f674979a4886e6da0421be06ddb6bb213ab7dfea6bf6e0f5\", \"url\": \"https://hrkoyama.github.io/code/validated-examples/2026-11-25/continuum-particle-controls/inputs.json\"}}."
     },
+    "discovery_description_sources": [
+      "/atlas/name",
+      "/atlas/records/0/assumptions",
+      "/atlas/records/0/kind",
+      "/atlas/records/0/model",
+      "/atlas/records/0/formula",
+      "/atlas/records/0/parameters"
+    ],
     "legacy_id": "saltzman-ale-piston",
     "metadata_author_scope": "Authors/contact describe the atlas metadata, not authorship of third-party publications or software.",
     "missing_metadata": [
@@ -18,6 +26,9 @@
     "name": {
       "en": "Saltzman-type skew-grid piston: 2D Euler and ALE",
       "ja": "Saltzman型の歪み格子ピストン：2次元EulerとALE"
+    },
+    "original_metadata_description": {
+      "en": "Source-preserving metadata for reference-solution saltzman-ale-piston. See the original record for evidence and limitations."
     },
     "records": [
       {
@@ -190,7 +201,7 @@
     },
     "verification_scope": "Metadata conversion only. Saved results are inherited evidence; no new scientific execution or full-text review."
   },
-  "description": "Metadata record describing an atlas reference-solution resource. Source-preserving metadata for reference-solution saltzman-ale-piston. See the original record for evidence and limitations.",
+  "description": "NaN metadata entry for the reference solution \"Saltzman-type skew-grid piston: 2D Euler and ALE\". Tan–Lv–Zhu (2023) Example 8 variant with e0=1e-4 and finite initial pressure. Prescribed affine ALE, 2D Euler and Rusanov; not their material Lagrangian mesh, WENO/remap scheme or a full reproduction of the unread 1985 report. Reference type: analytic. Model identifier: euler. Reference formula: \\partial_tU+\\nabla\\cdot F(U)=0,\\quad F_{\\rm ALE}\\cdot n=F(U)\\cdot n-w_nU; s=\\frac{\\gamma+1}{4}u_p+\\sqrt{[(\\gamma+1)u_p/4]^2+\\gamma p_0/\\rho_0},\\quad\\rho_1=\\frac{\\rho_0s}{s-u_p},\\quad p_1=p_0+\\rho_0su_p,\\quad x_s=st. Published parameters: {\"case_id\": \"saltzman-ale-piston\", \"input_binding\": {\"json_pointer\": \"/groups/continuum-moving/cases/0\", \"sha256\": \"5f49881f37b07c47f674979a4886e6da0421be06ddb6bb213ab7dfea6bf6e0f5\", \"url\": \"https://hrkoyama.github.io/code/validated-examples/2026-11-25/continuum-particle-controls/inputs.json\"}}.",
   "developed_by": [
     "Hiroshi Koyama (NaN metadata)"
   ],
@@ -203,6 +214,12 @@
         "access_level": "Open"
       }
     },
+    "citation": {
+      "scope": "Metadata entry; underlying sources retain their own authorship and citations.",
+      "title": "Saltzman-type skew-grid piston: 2D Euler and ALE",
+      "url": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#nma-reference-solution-saltzman-ale-piston"
+    },
+    "coverage": "Resource metadata for reference-solution saltzman-ale-piston. Original Japanese/English records and scientific evidence scope are retained.",
     "discoverability": {
       "authors": [
         {
@@ -265,12 +282,13 @@
         "updated_date": "2026-12-21"
       },
       "dataset_description": {
-        "dataset_summary": "Metadata record for reference-solution saltzman-ale-piston. Original scientific scope and rights are retained.",
+        "dataset_summary": "NaN metadata entry for the reference solution \"Saltzman-type skew-grid piston: 2D Euler and ALE\". Tan–Lv–Zhu (2023) Example 8 variant with e0=1e-4 and finite initial pressure. Prescribed affine ALE, 2D Euler and Rusanov; not their material Lagrangian mesh, WENO/remap scheme or a full reproduction of the unread 1985 report. Reference type: analytic. Model identifier: euler. Reference formula: \\partial_tU+\\nabla\\cdot F(U)=0,\\quad F_{\\rm ALE}\\cdot n=F(U)\\cdot n-w_nU; s=\\frac{\\gamma+1}{4}u_p+\\sqrt{[(\\gamma+1)u_p/4]^2+\\gamma p_0/\\rho_0},\\quad\\rho_1=\\frac{\\rho_0s}{s-u_p},\\quad p_1=p_0+\\rho_0su_p,\\quad x_s=st. Published parameters: {\"case_id\": \"saltzman-ale-piston\", \"input_binding\": {\"json_pointer\": \"/groups/continuum-moving/cases/0\", \"sha256\": \"5f49881f37b07c47f674979a4886e6da0421be06ddb6bb213ab7dfea6bf6e0f5\", \"url\": \"https://hrkoyama.github.io/code/validated-examples/2026-11-25/continuum-particle-controls/inputs.json\"}}.",
         "keywords": [
           "reference-solution",
           "saltzman-ale-piston",
           "Saltzman型の歪み格子ピストン：2次元EulerとALE",
-          "Saltzman-type skew-grid piston: 2D Euler and ALE"
+          "Saltzman-type skew-grid piston: 2D Euler and ALE",
+          "nma-reference-solution-saltzman-ale-piston"
         ]
       },
       "dataset_publisher": {
@@ -300,12 +318,36 @@
         "state": "Published"
       }
     },
+    "encoding": "UTF-8",
+    "formats": [
+      "JSON",
+      "Markdown"
+    ],
+    "product_type": "Data",
+    "schema_fields": [
+      "xCard",
+      "id",
+      "name",
+      "description",
+      "science",
+      "keywords",
+      "developed_by",
+      "persistent_id",
+      "relationships",
+      "io_contract",
+      "extension",
+      "atlas"
+    ],
     "supports_accessibility": "Yes",
     "supports_ai_usability": "No",
     "supports_discoverability": "Yes",
     "supports_governed_use": "No",
     "supports_interoperability": "No",
-    "supports_reusability": "No"
+    "supports_reusability": "No",
+    "use_governance": {
+      "policy_url": "https://hrkoyama.github.io/rights/",
+      "scope": "Consult original per-resource terms before reuse. No blanket permission for AI training or third-party redistribution is inferred."
+    }
   },
   "id": "nma-reference-solution-saltzman-ale-piston",
   "io_contract": {
@@ -326,11 +368,21 @@
     "reference-solution",
     "saltzman-ale-piston",
     "Saltzman型の歪み格子ピストン：2次元EulerとALE",
-    "Saltzman-type skew-grid piston: 2D Euler and ALE"
+    "Saltzman-type skew-grid piston: 2D Euler and ALE",
+    "nma-reference-solution-saltzman-ale-piston"
   ],
   "last_updated": "2026-12-21",
+  "license": {
+    "name": "Per-resource terms; no blanket license asserted",
+    "spdx_id": "NOASSERTION",
+    "url": "https://hrkoyama.github.io/rights/"
+  },
   "name": "Saltzman-type skew-grid piston: 2D Euler and ALE",
   "persistent_id": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#nma-reference-solution-saltzman-ale-piston",
+  "provider": {
+    "organization": "NaN — Numerical Methods Atlas",
+    "url": "https://hrkoyama.github.io/numerical-methods-atlas/"
+  },
   "relationships": [],
   "science": [
     "applied-mathematics",
@@ -347,7 +399,7 @@
 
 # Saltzman-type skew-grid piston: 2D Euler and ALE
 
-Metadata record describing an atlas reference-solution resource. Source-preserving metadata for reference-solution saltzman-ale-piston. See the original record for evidence and limitations.
+NaN metadata entry for the reference solution "Saltzman-type skew-grid piston: 2D Euler and ALE". Tan–Lv–Zhu (2023) Example 8 variant with e0=1e-4 and finite initial pressure. Prescribed affine ALE, 2D Euler and Rusanov; not their material Lagrangian mesh, WENO/remap scheme or a full reproduction of the unread 1985 report. Reference type: analytic. Model identifier: euler. Reference formula: \partial_tU+\nabla\cdot F(U)=0,\quad F_{\rm ALE}\cdot n=F(U)\cdot n-w_nU; s=\frac{\gamma+1}{4}u_p+\sqrt{[(\gamma+1)u_p/4]^2+\gamma p_0/\rho_0},\quad\rho_1=\frac{\rho_0s}{s-u_p},\quad p_1=p_0+\rho_0su_p,\quad x_s=st. Published parameters: {"case_id": "saltzman-ale-piston", "input_binding": {"json_pointer": "/groups/continuum-moving/cases/0", "sha256": "5f49881f37b07c47f674979a4886e6da0421be06ddb6bb213ab7dfea6bf6e0f5", "url": "https://hrkoyama.github.io/code/validated-examples/2026-11-25/continuum-particle-controls/inputs.json"}}.
 
 ## Identity and scope
 

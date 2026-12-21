@@ -2,8 +2,20 @@
 {
   "atlas": {
     "description": {
-      "en": "Source-preserving metadata for chapter validation-continuum-particle-controls. See the original record for evidence and limitations."
+      "en": "NaN metadata entry for the chapter \"Scoped ALE piston, sphere transport and SPH/GSPH controls\". Linked methods: ALE uniform-state / geometric-conservation model; Rusanov / local Lax–Friedrichs flux; Semi-Lagrangian transport: a limited prescribed sphere rotation; Centered spatial difference; Classical RK4; Godunov SPH / GSPH; SPH kernel reconstruction; ALE uniform-state / geometric-conservation model; Rusanov / local Lax–Friedrichs flux; Semi-Lagrangian transport: a limited prescribed sphere rotation; Centered spatial difference; Classical RK4; Godunov SPH / GSPH; SPH kernel reconstruction. Scope of linked resources: Tan–Lv–Zhu (2023) Example 8 variant with e0=1e-4 and finite initial pressure. Prescribed affine ALE, 2D Euler and Rusanov; not their material Lagrangian mesh, WENO/remap scheme or a full reproduction of the unread 1985 report. Linked equations: Compressible Euler equations; Prescribed scalar advection on a sphere; Axisymmetric spherical shallow-water subproblem; Compressible Euler equations; Prescribed scalar advection on a sphere; Axisymmetric spherical shallow-water subproblem; This execution’s formulation and conditions; Compressible Euler equations; This execution’s formulation and conditions; This execution’s formulation and conditions; This execution’s formulation and conditions; This execution’s formulation and conditions. Scope of linked resources: The one-dimensional conservative form. Consult each test for its equation of state, initial data and boundaries. Representative equations related to this problem. See the image/problem conditions and each execution example for initial conditions, boundary conditions and parameters. Scope of linked resources: Bind the fixed-input formula, reference, figure and executable code. Tan–Lv–Zhu (2023) Example 8 variant with e0=1e-4 and finite initial pressure. Prescribed affine ALE, 2D Euler and Rusanov; not their material Lagrangian mesh, WENO/remap scheme or a full reproduction of the unread 1985 report. Linked code: Saltzman-type skew-grid piston: 2D Euler and ALE; Williamson-type spherical rotation: tilted axes and pole crossing; Time evolution of axisymmetric spherical shallow-water balance; Uniform pressure and acoustics: particle-layout effects in SPH/GSPH; Sod-type particle shock tube with Gaussian-convolution GSPH. Scope of linked resources: Tan–Lv–Zhu2023 Example8 e0=1e-4 initialvariant. PrescribedaffineALEmesh, not theirWENO/materialLagrangian/remap scheme. Finitepressure RH cellaverages. Linked figures: Saltzman-type skew-grid piston: 2D Euler and ALE; Williamson-type spherical rotation: tilted axes and pole crossing; Time evolution of axisymmetric spherical shallow-water balance; Uniform pressure and acoustics: particle-layout effects in SPH/GSPH; Saltzman-type skew-grid piston: 2D Euler and ALE; Williamson-type spherical rotation: tilted axes and pole crossing; Time evolution of axisymmetric spherical shallow-water balance; Sod-type particle shock tube with Gaussian-convolution GSPH; Uniform pressure and acoustics: particle-layout effects in SPH/GSPH; Sod shock tube. Scope of linked resources: Representative test-problem figure; the problem page records conditions and provenance."
     },
+    "discovery_description_sources": [
+      "/atlas/name",
+      "/atlas/records/0/resource_navigation/groups/methods",
+      "/atlas/records/0/resource_navigation/groups/methods",
+      "/atlas/records/0/resource_navigation/groups/equations",
+      "/atlas/records/0/resource_navigation/groups/equations",
+      "/atlas/records/0/resource_navigation/groups/references",
+      "/atlas/records/0/resource_navigation/groups/code",
+      "/atlas/records/0/resource_navigation/groups/code",
+      "/atlas/records/0/resource_navigation/groups/figures",
+      "/atlas/records/0/resource_navigation/groups/figures"
+    ],
     "legacy_id": "validation-continuum-particle-controls",
     "metadata_author_scope": "Authors/contact describe the atlas metadata, not authorship of third-party publications or software.",
     "missing_metadata": [
@@ -18,6 +30,9 @@
     "name": {
       "en": "Scoped ALE piston, sphere transport and SPH/GSPH controls",
       "ja": "ALEピストン・球面輸送・SPH/GSPHの限定検証"
+    },
+    "original_metadata_description": {
+      "en": "Source-preserving metadata for chapter validation-continuum-particle-controls. See the original record for evidence and limitations."
     },
     "records": [
       {
@@ -1354,7 +1369,7 @@
     },
     "verification_scope": "Metadata conversion only. Saved results are inherited evidence; no new scientific execution or full-text review."
   },
-  "description": "Metadata record describing an atlas chapter resource. Source-preserving metadata for chapter validation-continuum-particle-controls. See the original record for evidence and limitations.",
+  "description": "NaN metadata entry for the chapter \"Scoped ALE piston, sphere transport and SPH/GSPH controls\". Linked methods: ALE uniform-state / geometric-conservation model; Rusanov / local Lax–Friedrichs flux; Semi-Lagrangian transport: a limited prescribed sphere rotation; Centered spatial difference; Classical RK4; Godunov SPH / GSPH; SPH kernel reconstruction; ALE uniform-state / geometric-conservation model; Rusanov / local Lax–Friedrichs flux; Semi-Lagrangian transport: a limited prescribed sphere rotation; Centered spatial difference; Classical RK4; Godunov SPH / GSPH; SPH kernel reconstruction. Scope of linked resources: Tan–Lv–Zhu (2023) Example 8 variant with e0=1e-4 and finite initial pressure. Prescribed affine ALE, 2D Euler and Rusanov; not their material Lagrangian mesh, WENO/remap scheme or a full reproduction of the unread 1985 report. Linked equations: Compressible Euler equations; Prescribed scalar advection on a sphere; Axisymmetric spherical shallow-water subproblem; Compressible Euler equations; Prescribed scalar advection on a sphere; Axisymmetric spherical shallow-water subproblem; This execution’s formulation and conditions; Compressible Euler equations; This execution’s formulation and conditions; This execution’s formulation and conditions; This execution’s formulation and conditions; This execution’s formulation and conditions. Scope of linked resources: The one-dimensional conservative form. Consult each test for its equation of state, initial data and boundaries. Representative equations related to this problem. See the image/problem conditions and each execution example for initial conditions, boundary conditions and parameters. Scope of linked resources: Bind the fixed-input formula, reference, figure and executable code. Tan–Lv–Zhu (2023) Example 8 variant with e0=1e-4 and finite initial pressure. Prescribed affine ALE, 2D Euler and Rusanov; not their material Lagrangian mesh, WENO/remap scheme or a full reproduction of the unread 1985 report. Linked code: Saltzman-type skew-grid piston: 2D Euler and ALE; Williamson-type spherical rotation: tilted axes and pole crossing; Time evolution of axisymmetric spherical shallow-water balance; Uniform pressure and acoustics: particle-layout effects in SPH/GSPH; Sod-type particle shock tube with Gaussian-convolution GSPH. Scope of linked resources: Tan–Lv–Zhu2023 Example8 e0=1e-4 initialvariant. PrescribedaffineALEmesh, not theirWENO/materialLagrangian/remap scheme. Finitepressure RH cellaverages. Linked figures: Saltzman-type skew-grid piston: 2D Euler and ALE; Williamson-type spherical rotation: tilted axes and pole crossing; Time evolution of axisymmetric spherical shallow-water balance; Uniform pressure and acoustics: particle-layout effects in SPH/GSPH; Saltzman-type skew-grid piston: 2D Euler and ALE; Williamson-type spherical rotation: tilted axes and pole crossing; Time evolution of axisymmetric spherical shallow-water balance; Sod-type particle shock tube with Gaussian-convolution GSPH; Uniform pressure and acoustics: particle-layout effects in SPH/GSPH; Sod shock tube. Scope of linked resources: Representative test-problem figure; the problem page records conditions and provenance.",
   "developed_by": [
     "Hiroshi Koyama (NaN metadata)"
   ],
@@ -1367,6 +1382,12 @@
         "access_level": "Open"
       }
     },
+    "citation": {
+      "scope": "Metadata entry; underlying sources retain their own authorship and citations.",
+      "title": "Scoped ALE piston, sphere transport and SPH/GSPH controls",
+      "url": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#nma-chapter-validation-continuum-particle-controls"
+    },
+    "coverage": "Resource metadata for chapter validation-continuum-particle-controls. Original Japanese/English records and scientific evidence scope are retained.",
     "discoverability": {
       "authors": [
         {
@@ -1429,12 +1450,13 @@
         "updated_date": "2026-12-21"
       },
       "dataset_description": {
-        "dataset_summary": "Metadata record for chapter validation-continuum-particle-controls. Original scientific scope and rights are retained.",
+        "dataset_summary": "NaN metadata entry for the chapter \"Scoped ALE piston, sphere transport and SPH/GSPH controls\". Linked methods: ALE uniform-state / geometric-conservation model; Rusanov / local Lax–Friedrichs flux; Semi-Lagrangian transport: a limited prescribed sphere rotation; Centered spatial difference; Classical RK4; Godunov SPH / GSPH; SPH kernel reconstruction; ALE uniform-state / geometric-conservation model; Rusanov / local Lax–Friedrichs flux; Semi-Lagrangian transport: a limited prescribed sphere rotation; Centered spatial difference; Classical RK4; Godunov SPH / GSPH; SPH kernel reconstruction. Scope of linked resources: Tan–Lv–Zhu (2023) Example 8 variant with e0=1e-4 and finite initial pressure. Prescribed affine ALE, 2D Euler and Rusanov; not their material Lagrangian mesh, WENO/remap scheme or a full reproduction of the unread 1985 report. Linked equations: Compressible Euler equations; Prescribed scalar advection on a sphere; Axisymmetric spherical shallow-water subproblem; Compressible Euler equations; Prescribed scalar advection on a sphere; Axisymmetric spherical shallow-water subproblem; This execution’s formulation and conditions; Compressible Euler equations; This execution’s formulation and conditions; This execution’s formulation and conditions; This execution’s formulation and conditions; This execution’s formulation and conditions. Scope of linked resources: The one-dimensional conservative form. Consult each test for its equation of state, initial data and boundaries. Representative equations related to this problem. See the image/problem conditions and each execution example for initial conditions, boundary conditions and parameters. Scope of linked resources: Bind the fixed-input formula, reference, figure and executable code. Tan–Lv–Zhu (2023) Example 8 variant with e0=1e-4 and finite initial pressure. Prescribed affine ALE, 2D Euler and Rusanov; not their material Lagrangian mesh, WENO/remap scheme or a full reproduction of the unread 1985 report. Linked code: Saltzman-type skew-grid piston: 2D Euler and ALE; Williamson-type spherical rotation: tilted axes and pole crossing; Time evolution of axisymmetric spherical shallow-water balance; Uniform pressure and acoustics: particle-layout effects in SPH/GSPH; Sod-type particle shock tube with Gaussian-convolution GSPH. Scope of linked resources: Tan–Lv–Zhu2023 Example8 e0=1e-4 initialvariant. PrescribedaffineALEmesh, not theirWENO/materialLagrangian/remap scheme. Finitepressure RH cellaverages. Linked figures: Saltzman-type skew-grid piston: 2D Euler and ALE; Williamson-type spherical rotation: tilted axes and pole crossing; Time evolution of axisymmetric spherical shallow-water balance; Uniform pressure and acoustics: particle-layout effects in SPH/GSPH; Saltzman-type skew-grid piston: 2D Euler and ALE; Williamson-type spherical rotation: tilted axes and pole crossing; Time evolution of axisymmetric spherical shallow-water balance; Sod-type particle shock tube with Gaussian-convolution GSPH; Uniform pressure and acoustics: particle-layout effects in SPH/GSPH; Sod shock tube. Scope of linked resources: Representative test-problem figure; the problem page records conditions and provenance.",
         "keywords": [
           "chapter",
           "validation-continuum-particle-controls",
           "ALEピストン・球面輸送・SPH/GSPHの限定検証",
-          "Scoped ALE piston, sphere transport and SPH/GSPH controls"
+          "Scoped ALE piston, sphere transport and SPH/GSPH controls",
+          "nma-chapter-validation-continuum-particle-controls"
         ]
       },
       "dataset_publisher": {
@@ -1464,12 +1486,36 @@
         "state": "Published"
       }
     },
+    "encoding": "UTF-8",
+    "formats": [
+      "JSON",
+      "Markdown"
+    ],
+    "product_type": "Data",
+    "schema_fields": [
+      "xCard",
+      "id",
+      "name",
+      "description",
+      "science",
+      "keywords",
+      "developed_by",
+      "persistent_id",
+      "relationships",
+      "io_contract",
+      "extension",
+      "atlas"
+    ],
     "supports_accessibility": "Yes",
     "supports_ai_usability": "No",
     "supports_discoverability": "Yes",
     "supports_governed_use": "No",
     "supports_interoperability": "No",
-    "supports_reusability": "No"
+    "supports_reusability": "No",
+    "use_governance": {
+      "policy_url": "https://hrkoyama.github.io/rights/",
+      "scope": "Consult original per-resource terms before reuse. No blanket permission for AI training or third-party redistribution is inferred."
+    }
   },
   "id": "nma-chapter-validation-continuum-particle-controls",
   "io_contract": {
@@ -1490,11 +1536,21 @@
     "chapter",
     "validation-continuum-particle-controls",
     "ALEピストン・球面輸送・SPH/GSPHの限定検証",
-    "Scoped ALE piston, sphere transport and SPH/GSPH controls"
+    "Scoped ALE piston, sphere transport and SPH/GSPH controls",
+    "nma-chapter-validation-continuum-particle-controls"
   ],
   "last_updated": "2026-12-21",
+  "license": {
+    "name": "Per-resource terms; no blanket license asserted",
+    "spdx_id": "NOASSERTION",
+    "url": "https://hrkoyama.github.io/rights/"
+  },
   "name": "Scoped ALE piston, sphere transport and SPH/GSPH controls",
   "persistent_id": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#nma-chapter-validation-continuum-particle-controls",
+  "provider": {
+    "organization": "NaN — Numerical Methods Atlas",
+    "url": "https://hrkoyama.github.io/numerical-methods-atlas/"
+  },
   "relationships": [],
   "science": [
     "applied-mathematics",
@@ -1511,7 +1567,7 @@
 
 # Scoped ALE piston, sphere transport and SPH/GSPH controls
 
-Metadata record describing an atlas chapter resource. Source-preserving metadata for chapter validation-continuum-particle-controls. See the original record for evidence and limitations.
+NaN metadata entry for the chapter "Scoped ALE piston, sphere transport and SPH/GSPH controls". Linked methods: ALE uniform-state / geometric-conservation model; Rusanov / local Lax–Friedrichs flux; Semi-Lagrangian transport: a limited prescribed sphere rotation; Centered spatial difference; Classical RK4; Godunov SPH / GSPH; SPH kernel reconstruction; ALE uniform-state / geometric-conservation model; Rusanov / local Lax–Friedrichs flux; Semi-Lagrangian transport: a limited prescribed sphere rotation; Centered spatial difference; Classical RK4; Godunov SPH / GSPH; SPH kernel reconstruction. Scope of linked resources: Tan–Lv–Zhu (2023) Example 8 variant with e0=1e-4 and finite initial pressure. Prescribed affine ALE, 2D Euler and Rusanov; not their material Lagrangian mesh, WENO/remap scheme or a full reproduction of the unread 1985 report. Linked equations: Compressible Euler equations; Prescribed scalar advection on a sphere; Axisymmetric spherical shallow-water subproblem; Compressible Euler equations; Prescribed scalar advection on a sphere; Axisymmetric spherical shallow-water subproblem; This execution’s formulation and conditions; Compressible Euler equations; This execution’s formulation and conditions; This execution’s formulation and conditions; This execution’s formulation and conditions; This execution’s formulation and conditions. Scope of linked resources: The one-dimensional conservative form. Consult each test for its equation of state, initial data and boundaries. Representative equations related to this problem. See the image/problem conditions and each execution example for initial conditions, boundary conditions and parameters. Scope of linked resources: Bind the fixed-input formula, reference, figure and executable code. Tan–Lv–Zhu (2023) Example 8 variant with e0=1e-4 and finite initial pressure. Prescribed affine ALE, 2D Euler and Rusanov; not their material Lagrangian mesh, WENO/remap scheme or a full reproduction of the unread 1985 report. Linked code: Saltzman-type skew-grid piston: 2D Euler and ALE; Williamson-type spherical rotation: tilted axes and pole crossing; Time evolution of axisymmetric spherical shallow-water balance; Uniform pressure and acoustics: particle-layout effects in SPH/GSPH; Sod-type particle shock tube with Gaussian-convolution GSPH. Scope of linked resources: Tan–Lv–Zhu2023 Example8 e0=1e-4 initialvariant. PrescribedaffineALEmesh, not theirWENO/materialLagrangian/remap scheme. Finitepressure RH cellaverages. Linked figures: Saltzman-type skew-grid piston: 2D Euler and ALE; Williamson-type spherical rotation: tilted axes and pole crossing; Time evolution of axisymmetric spherical shallow-water balance; Uniform pressure and acoustics: particle-layout effects in SPH/GSPH; Saltzman-type skew-grid piston: 2D Euler and ALE; Williamson-type spherical rotation: tilted axes and pole crossing; Time evolution of axisymmetric spherical shallow-water balance; Sod-type particle shock tube with Gaussian-convolution GSPH; Uniform pressure and acoustics: particle-layout effects in SPH/GSPH; Sod shock tube. Scope of linked resources: Representative test-problem figure; the problem page records conditions and provenance.
 
 ## Identity and scope
 

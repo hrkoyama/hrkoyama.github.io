@@ -2,9 +2,12 @@
 {
   "atlas": {
     "description": {
-      "en": "Separate closed-weight representation on rounded nodes, interpolation error and evaluation rounding.",
+      "en": "Metadata record describing an atlas equation resource. Separate closed-weight representation on rounded nodes, interpolation error and evaluation rounding.",
       "ja": "閉形式重みと丸め節点の表現差、補間誤差と演算丸めを分けます。"
     },
+    "discovery_description_sources": [
+      "/atlas/name"
+    ],
     "legacy_id": "polynomial-interpolation",
     "metadata_author_scope": "Authors/contact describe the atlas metadata, not authorship of third-party publications or software.",
     "missing_metadata": [
@@ -19,6 +22,10 @@
     "name": {
       "en": "Polynomial interpolation on stored nodes",
       "ja": "格納節点の多項式補間"
+    },
+    "original_metadata_description": {
+      "en": "Separate closed-weight representation on rounded nodes, interpolation error and evaluation rounding.",
+      "ja": "閉形式重みと丸め節点の表現差、補間誤差と演算丸めを分けます。"
     },
     "records": [
       {
@@ -76,6 +83,12 @@
         "access_level": "Open"
       }
     },
+    "citation": {
+      "scope": "Metadata entry; underlying sources retain their own authorship and citations.",
+      "title": "Polynomial interpolation on stored nodes",
+      "url": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#nma-equation-polynomial-interpolation"
+    },
+    "coverage": "Resource metadata for equation polynomial-interpolation. Original Japanese/English records and scientific evidence scope are retained.",
     "discoverability": {
       "authors": [
         {
@@ -138,12 +151,13 @@
         "updated_date": "2026-12-21"
       },
       "dataset_description": {
-        "dataset_summary": "Metadata record for equation polynomial-interpolation. Original scientific scope and rights are retained.",
+        "dataset_summary": "Metadata record describing an atlas equation resource. Separate closed-weight representation on rounded nodes, interpolation error and evaluation rounding.",
         "keywords": [
           "equation",
           "polynomial-interpolation",
           "格納節点の多項式補間",
-          "Polynomial interpolation on stored nodes"
+          "Polynomial interpolation on stored nodes",
+          "nma-equation-polynomial-interpolation"
         ]
       },
       "dataset_publisher": {
@@ -173,12 +187,36 @@
         "state": "Published"
       }
     },
+    "encoding": "UTF-8",
+    "formats": [
+      "JSON",
+      "Markdown"
+    ],
+    "product_type": "Data",
+    "schema_fields": [
+      "xCard",
+      "id",
+      "name",
+      "description",
+      "science",
+      "keywords",
+      "developed_by",
+      "persistent_id",
+      "relationships",
+      "io_contract",
+      "extension",
+      "atlas"
+    ],
     "supports_accessibility": "Yes",
     "supports_ai_usability": "No",
     "supports_discoverability": "Yes",
     "supports_governed_use": "No",
     "supports_interoperability": "No",
-    "supports_reusability": "No"
+    "supports_reusability": "No",
+    "use_governance": {
+      "policy_url": "https://hrkoyama.github.io/rights/",
+      "scope": "Consult original per-resource terms before reuse. No blanket permission for AI training or third-party redistribution is inferred."
+    }
   },
   "id": "nma-equation-polynomial-interpolation",
   "io_contract": {
@@ -199,11 +237,21 @@
     "equation",
     "polynomial-interpolation",
     "格納節点の多項式補間",
-    "Polynomial interpolation on stored nodes"
+    "Polynomial interpolation on stored nodes",
+    "nma-equation-polynomial-interpolation"
   ],
   "last_updated": "2026-12-21",
+  "license": {
+    "name": "Per-resource terms; no blanket license asserted",
+    "spdx_id": "NOASSERTION",
+    "url": "https://hrkoyama.github.io/rights/"
+  },
   "name": "Polynomial interpolation on stored nodes",
   "persistent_id": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#nma-equation-polynomial-interpolation",
+  "provider": {
+    "organization": "NaN — Numerical Methods Atlas",
+    "url": "https://hrkoyama.github.io/numerical-methods-atlas/"
+  },
   "relationships": [
     {
       "target": "NMA-C-000141",

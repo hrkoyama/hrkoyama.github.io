@@ -2,8 +2,17 @@
 {
   "atlas": {
     "description": {
-      "en": "Source-preserving metadata for reference-solution periodic-he-reference-cards. See the original record for evidence and limitations."
+      "en": "NaN metadata entry for the reference solution \"Immutable periodic-helium energy and force reference audit\". Audit saved six-coordinate FD and Gaussian/PW comparisons; source versions, local-only He GTH, XC/units/cell/electron count fixed. No new k/basis/cutoff scans. Artificial He2,4electrons,5bohr cell. Stored geometry/localGTH version/LDA_X+VWN/Libxc/PySCF/DFTK versions remain fixed in saved-data/periodic-he-reference.json. Energy hartree; force hartree/bohr. Run zero electronic calculations. Preserve cell, units, local-only GTH, XC, electron counts and engine-version provenance; identify shared Libxc formulas. Audit of stored6force components, energy differences and Gaussian/PW comparisons; zero new electronic solves. No new basis/k/cutoff scans, materials, metals or longMD claim. Reference type: numerical-reference. Model identifier: kohn-sham-model. Reference formula: F_{A\\alpha}=-\\frac{\\partial E}{\\partial R_{A\\alpha}},\\quad F^{\\rm FD}_{A\\alpha}=-\\frac{E(R_{A\\alpha}+\\delta)-E(R_{A\\alpha}-\\delta)}{2\\delta}. Published parameters: {\"case_id\": \"periodic-he-reference-cards\", \"case_input_keys\": [], \"inputs_sha256\": \"36f9b4b9293e5b34d554014134fbce6c31ec11a09a50d1bb5179e9dcb1cee21a\", \"public_inputs\": {\"edition\": \"2026-11-25\", \"json_pointer\": \"\", \"member\": \"inputs.json\", \"registry_group\": \"quantum-small\", \"sha256\": \"36f9b4b9293e5b34d554014134fbce6c31ec11a09a50d1bb5179e9dcb1cee21a\", \"url\": \"https://hrkoyama.github.io/code/validated-examples/2026-11-25/quantum-small/inputs.json\"}}."
     },
+    "discovery_description_sources": [
+      "/atlas/name",
+      "/atlas/records/0/assumptions",
+      "/atlas/records/0/reference_scope",
+      "/atlas/records/0/kind",
+      "/atlas/records/0/model",
+      "/atlas/records/0/formula",
+      "/atlas/records/0/parameters"
+    ],
     "legacy_id": "periodic-he-reference-cards",
     "metadata_author_scope": "Authors/contact describe the atlas metadata, not authorship of third-party publications or software.",
     "missing_metadata": [
@@ -18,6 +27,9 @@
     "name": {
       "en": "Immutable periodic-helium energy and force reference audit",
       "ja": "保存周期Heエネルギー・力の参照台帳"
+    },
+    "original_metadata_description": {
+      "en": "Source-preserving metadata for reference-solution periodic-he-reference-cards. See the original record for evidence and limitations."
     },
     "records": [
       {
@@ -265,7 +277,7 @@
     },
     "verification_scope": "Metadata conversion only. Saved results are inherited evidence; no new scientific execution or full-text review."
   },
-  "description": "Metadata record describing an atlas reference-solution resource. Source-preserving metadata for reference-solution periodic-he-reference-cards. See the original record for evidence and limitations.",
+  "description": "NaN metadata entry for the reference solution \"Immutable periodic-helium energy and force reference audit\". Audit saved six-coordinate FD and Gaussian/PW comparisons; source versions, local-only He GTH, XC/units/cell/electron count fixed. No new k/basis/cutoff scans. Artificial He2,4electrons,5bohr cell. Stored geometry/localGTH version/LDA_X+VWN/Libxc/PySCF/DFTK versions remain fixed in saved-data/periodic-he-reference.json. Energy hartree; force hartree/bohr. Run zero electronic calculations. Preserve cell, units, local-only GTH, XC, electron counts and engine-version provenance; identify shared Libxc formulas. Audit of stored6force components, energy differences and Gaussian/PW comparisons; zero new electronic solves. No new basis/k/cutoff scans, materials, metals or longMD claim. Reference type: numerical-reference. Model identifier: kohn-sham-model. Reference formula: F_{A\\alpha}=-\\frac{\\partial E}{\\partial R_{A\\alpha}},\\quad F^{\\rm FD}_{A\\alpha}=-\\frac{E(R_{A\\alpha}+\\delta)-E(R_{A\\alpha}-\\delta)}{2\\delta}. Published parameters: {\"case_id\": \"periodic-he-reference-cards\", \"case_input_keys\": [], \"inputs_sha256\": \"36f9b4b9293e5b34d554014134fbce6c31ec11a09a50d1bb5179e9dcb1cee21a\", \"public_inputs\": {\"edition\": \"2026-11-25\", \"json_pointer\": \"\", \"member\": \"inputs.json\", \"registry_group\": \"quantum-small\", \"sha256\": \"36f9b4b9293e5b34d554014134fbce6c31ec11a09a50d1bb5179e9dcb1cee21a\", \"url\": \"https://hrkoyama.github.io/code/validated-examples/2026-11-25/quantum-small/inputs.json\"}}.",
   "developed_by": [
     "Hiroshi Koyama (NaN metadata)"
   ],
@@ -278,6 +290,12 @@
         "access_level": "Open"
       }
     },
+    "citation": {
+      "scope": "Metadata entry; underlying sources retain their own authorship and citations.",
+      "title": "Immutable periodic-helium energy and force reference audit",
+      "url": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#nma-reference-solution-periodic-he-reference-cards"
+    },
+    "coverage": "Resource metadata for reference-solution periodic-he-reference-cards. Original Japanese/English records and scientific evidence scope are retained.",
     "discoverability": {
       "authors": [
         {
@@ -340,12 +358,13 @@
         "updated_date": "2026-12-21"
       },
       "dataset_description": {
-        "dataset_summary": "Metadata record for reference-solution periodic-he-reference-cards. Original scientific scope and rights are retained.",
+        "dataset_summary": "NaN metadata entry for the reference solution \"Immutable periodic-helium energy and force reference audit\". Audit saved six-coordinate FD and Gaussian/PW comparisons; source versions, local-only He GTH, XC/units/cell/electron count fixed. No new k/basis/cutoff scans. Artificial He2,4electrons,5bohr cell. Stored geometry/localGTH version/LDA_X+VWN/Libxc/PySCF/DFTK versions remain fixed in saved-data/periodic-he-reference.json. Energy hartree; force hartree/bohr. Run zero electronic calculations. Preserve cell, units, local-only GTH, XC, electron counts and engine-version provenance; identify shared Libxc formulas. Audit of stored6force components, energy differences and Gaussian/PW comparisons; zero new electronic solves. No new basis/k/cutoff scans, materials, metals or longMD claim. Reference type: numerical-reference. Model identifier: kohn-sham-model. Reference formula: F_{A\\alpha}=-\\frac{\\partial E}{\\partial R_{A\\alpha}},\\quad F^{\\rm FD}_{A\\alpha}=-\\frac{E(R_{A\\alpha}+\\delta)-E(R_{A\\alpha}-\\delta)}{2\\delta}. Published parameters: {\"case_id\": \"periodic-he-reference-cards\", \"case_input_keys\": [], \"inputs_sha256\": \"36f9b4b9293e5b34d554014134fbce6c31ec11a09a50d1bb5179e9dcb1cee21a\", \"public_inputs\": {\"edition\": \"2026-11-25\", \"json_pointer\": \"\", \"member\": \"inputs.json\", \"registry_group\": \"quantum-small\", \"sha256\": \"36f9b4b9293e5b34d554014134fbce6c31ec11a09a50d1bb5179e9dcb1cee21a\", \"url\": \"https://hrkoyama.github.io/code/validated-examples/2026-11-25/quantum-small/inputs.json\"}}.",
         "keywords": [
           "reference-solution",
           "periodic-he-reference-cards",
           "保存周期Heエネルギー・力の参照台帳",
-          "Immutable periodic-helium energy and force reference audit"
+          "Immutable periodic-helium energy and force reference audit",
+          "nma-reference-solution-periodic-he-reference-cards"
         ]
       },
       "dataset_publisher": {
@@ -375,12 +394,36 @@
         "state": "Published"
       }
     },
+    "encoding": "UTF-8",
+    "formats": [
+      "JSON",
+      "Markdown"
+    ],
+    "product_type": "Data",
+    "schema_fields": [
+      "xCard",
+      "id",
+      "name",
+      "description",
+      "science",
+      "keywords",
+      "developed_by",
+      "persistent_id",
+      "relationships",
+      "io_contract",
+      "extension",
+      "atlas"
+    ],
     "supports_accessibility": "Yes",
     "supports_ai_usability": "No",
     "supports_discoverability": "Yes",
     "supports_governed_use": "No",
     "supports_interoperability": "No",
-    "supports_reusability": "No"
+    "supports_reusability": "No",
+    "use_governance": {
+      "policy_url": "https://hrkoyama.github.io/rights/",
+      "scope": "Consult original per-resource terms before reuse. No blanket permission for AI training or third-party redistribution is inferred."
+    }
   },
   "id": "nma-reference-solution-periodic-he-reference-cards",
   "io_contract": {
@@ -401,11 +444,21 @@
     "reference-solution",
     "periodic-he-reference-cards",
     "保存周期Heエネルギー・力の参照台帳",
-    "Immutable periodic-helium energy and force reference audit"
+    "Immutable periodic-helium energy and force reference audit",
+    "nma-reference-solution-periodic-he-reference-cards"
   ],
   "last_updated": "2026-12-21",
+  "license": {
+    "name": "Per-resource terms; no blanket license asserted",
+    "spdx_id": "NOASSERTION",
+    "url": "https://hrkoyama.github.io/rights/"
+  },
   "name": "Immutable periodic-helium energy and force reference audit",
   "persistent_id": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#nma-reference-solution-periodic-he-reference-cards",
+  "provider": {
+    "organization": "NaN — Numerical Methods Atlas",
+    "url": "https://hrkoyama.github.io/numerical-methods-atlas/"
+  },
   "relationships": [],
   "science": [
     "applied-mathematics",
@@ -422,7 +475,7 @@
 
 # Immutable periodic-helium energy and force reference audit
 
-Metadata record describing an atlas reference-solution resource. Source-preserving metadata for reference-solution periodic-he-reference-cards. See the original record for evidence and limitations.
+NaN metadata entry for the reference solution "Immutable periodic-helium energy and force reference audit". Audit saved six-coordinate FD and Gaussian/PW comparisons; source versions, local-only He GTH, XC/units/cell/electron count fixed. No new k/basis/cutoff scans. Artificial He2,4electrons,5bohr cell. Stored geometry/localGTH version/LDA_X+VWN/Libxc/PySCF/DFTK versions remain fixed in saved-data/periodic-he-reference.json. Energy hartree; force hartree/bohr. Run zero electronic calculations. Preserve cell, units, local-only GTH, XC, electron counts and engine-version provenance; identify shared Libxc formulas. Audit of stored6force components, energy differences and Gaussian/PW comparisons; zero new electronic solves. No new basis/k/cutoff scans, materials, metals or longMD claim. Reference type: numerical-reference. Model identifier: kohn-sham-model. Reference formula: F_{A\alpha}=-\frac{\partial E}{\partial R_{A\alpha}},\quad F^{\rm FD}_{A\alpha}=-\frac{E(R_{A\alpha}+\delta)-E(R_{A\alpha}-\delta)}{2\delta}. Published parameters: {"case_id": "periodic-he-reference-cards", "case_input_keys": [], "inputs_sha256": "36f9b4b9293e5b34d554014134fbce6c31ec11a09a50d1bb5179e9dcb1cee21a", "public_inputs": {"edition": "2026-11-25", "json_pointer": "", "member": "inputs.json", "registry_group": "quantum-small", "sha256": "36f9b4b9293e5b34d554014134fbce6c31ec11a09a50d1bb5179e9dcb1cee21a", "url": "https://hrkoyama.github.io/code/validated-examples/2026-11-25/quantum-small/inputs.json"}}.
 
 ## Identity and scope
 

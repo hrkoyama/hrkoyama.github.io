@@ -2,8 +2,14 @@
 {
   "atlas": {
     "description": {
-      "en": "Source-preserving metadata for chapter thermostat-equations. See the original record for evidence and limitations."
+      "en": "NaN metadata entry for the chapter \"Thermostat equations: fluctuations, friction and pair momentum\". Linked methods: Direct velocity rescaling; Berendsen weak-coupling thermostat; Andersen thermostat; Langevin thermostat; Nosé extended-system thermostat; Nosé–Hoover thermostat; Nosé–Hoover chains; Gaussian isokinetic thermostat; Generalized Langevin equation (GLE); DPD pair thermostat; Lowe–Andersen thermostat. Linked code: NH,chains,weak coupling and fixed-speed contrasts; Direct velocity rescaling — code and checks; Berendsen weak-coupling thermostat — code and checks; Langevin thermostat: canonical distributions, timestep bias and correlation; CSVR versus Langevin: distributions, fluctuations and correlations of two harmonic modes; Anharmonic CSVR versus Langevin: distribution checks against Boltzmann quadrature; A two-state BO / CP-type model with a short nuclear thermostat coupling; Constraints,centre-of-mass removal and canonical statistics; Langevin thermostat — code and checks; Nosé–Hoover thermostat — code and checks; Nosé–Hoover chains — code and checks. Scope of linked resources: Compare distributions,fluctuations and correlations as well as mean temperature on the same two-mode systems."
     },
+    "discovery_description_sources": [
+      "/atlas/name",
+      "/atlas/records/0/resource_navigation/groups/methods",
+      "/atlas/records/0/resource_navigation/groups/code",
+      "/atlas/records/0/resource_navigation/groups/code"
+    ],
     "legacy_id": "thermostat-equations",
     "metadata_author_scope": "Authors/contact describe the atlas metadata, not authorship of third-party publications or software.",
     "missing_metadata": [
@@ -18,6 +24,9 @@
     "name": {
       "en": "Thermostat equations: fluctuations, friction and pair momentum",
       "ja": "温度制御を式で比較する：揺らぎ・摩擦・対運動量"
+    },
+    "original_metadata_description": {
+      "en": "Source-preserving metadata for chapter thermostat-equations. See the original record for evidence and limitations."
     },
     "records": [
       {
@@ -472,7 +481,7 @@
     },
     "verification_scope": "Metadata conversion only. Saved results are inherited evidence; no new scientific execution or full-text review."
   },
-  "description": "Metadata record describing an atlas chapter resource. Source-preserving metadata for chapter thermostat-equations. See the original record for evidence and limitations.",
+  "description": "NaN metadata entry for the chapter \"Thermostat equations: fluctuations, friction and pair momentum\". Linked methods: Direct velocity rescaling; Berendsen weak-coupling thermostat; Andersen thermostat; Langevin thermostat; Nosé extended-system thermostat; Nosé–Hoover thermostat; Nosé–Hoover chains; Gaussian isokinetic thermostat; Generalized Langevin equation (GLE); DPD pair thermostat; Lowe–Andersen thermostat. Linked code: NH,chains,weak coupling and fixed-speed contrasts; Direct velocity rescaling — code and checks; Berendsen weak-coupling thermostat — code and checks; Langevin thermostat: canonical distributions, timestep bias and correlation; CSVR versus Langevin: distributions, fluctuations and correlations of two harmonic modes; Anharmonic CSVR versus Langevin: distribution checks against Boltzmann quadrature; A two-state BO / CP-type model with a short nuclear thermostat coupling; Constraints,centre-of-mass removal and canonical statistics; Langevin thermostat — code and checks; Nosé–Hoover thermostat — code and checks; Nosé–Hoover chains — code and checks. Scope of linked resources: Compare distributions,fluctuations and correlations as well as mean temperature on the same two-mode systems.",
   "developed_by": [
     "Hiroshi Koyama (NaN metadata)"
   ],
@@ -485,6 +494,12 @@
         "access_level": "Open"
       }
     },
+    "citation": {
+      "scope": "Metadata entry; underlying sources retain their own authorship and citations.",
+      "title": "Thermostat equations: fluctuations, friction and pair momentum",
+      "url": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#nma-chapter-thermostat-equations"
+    },
+    "coverage": "Resource metadata for chapter thermostat-equations. Original Japanese/English records and scientific evidence scope are retained.",
     "discoverability": {
       "authors": [
         {
@@ -547,12 +562,13 @@
         "updated_date": "2026-12-21"
       },
       "dataset_description": {
-        "dataset_summary": "Metadata record for chapter thermostat-equations. Original scientific scope and rights are retained.",
+        "dataset_summary": "NaN metadata entry for the chapter \"Thermostat equations: fluctuations, friction and pair momentum\". Linked methods: Direct velocity rescaling; Berendsen weak-coupling thermostat; Andersen thermostat; Langevin thermostat; Nosé extended-system thermostat; Nosé–Hoover thermostat; Nosé–Hoover chains; Gaussian isokinetic thermostat; Generalized Langevin equation (GLE); DPD pair thermostat; Lowe–Andersen thermostat. Linked code: NH,chains,weak coupling and fixed-speed contrasts; Direct velocity rescaling — code and checks; Berendsen weak-coupling thermostat — code and checks; Langevin thermostat: canonical distributions, timestep bias and correlation; CSVR versus Langevin: distributions, fluctuations and correlations of two harmonic modes; Anharmonic CSVR versus Langevin: distribution checks against Boltzmann quadrature; A two-state BO / CP-type model with a short nuclear thermostat coupling; Constraints,centre-of-mass removal and canonical statistics; Langevin thermostat — code and checks; Nosé–Hoover thermostat — code and checks; Nosé–Hoover chains — code and checks. Scope of linked resources: Compare distributions,fluctuations and correlations as well as mean temperature on the same two-mode systems.",
         "keywords": [
           "chapter",
           "thermostat-equations",
           "温度制御を式で比較する：揺らぎ・摩擦・対運動量",
-          "Thermostat equations: fluctuations, friction and pair momentum"
+          "Thermostat equations: fluctuations, friction and pair momentum",
+          "nma-chapter-thermostat-equations"
         ]
       },
       "dataset_publisher": {
@@ -582,12 +598,36 @@
         "state": "Published"
       }
     },
+    "encoding": "UTF-8",
+    "formats": [
+      "JSON",
+      "Markdown"
+    ],
+    "product_type": "Data",
+    "schema_fields": [
+      "xCard",
+      "id",
+      "name",
+      "description",
+      "science",
+      "keywords",
+      "developed_by",
+      "persistent_id",
+      "relationships",
+      "io_contract",
+      "extension",
+      "atlas"
+    ],
     "supports_accessibility": "Yes",
     "supports_ai_usability": "No",
     "supports_discoverability": "Yes",
     "supports_governed_use": "No",
     "supports_interoperability": "No",
-    "supports_reusability": "No"
+    "supports_reusability": "No",
+    "use_governance": {
+      "policy_url": "https://hrkoyama.github.io/rights/",
+      "scope": "Consult original per-resource terms before reuse. No blanket permission for AI training or third-party redistribution is inferred."
+    }
   },
   "id": "nma-chapter-thermostat-equations",
   "io_contract": {
@@ -608,11 +648,21 @@
     "chapter",
     "thermostat-equations",
     "温度制御を式で比較する：揺らぎ・摩擦・対運動量",
-    "Thermostat equations: fluctuations, friction and pair momentum"
+    "Thermostat equations: fluctuations, friction and pair momentum",
+    "nma-chapter-thermostat-equations"
   ],
   "last_updated": "2026-12-21",
+  "license": {
+    "name": "Per-resource terms; no blanket license asserted",
+    "spdx_id": "NOASSERTION",
+    "url": "https://hrkoyama.github.io/rights/"
+  },
   "name": "Thermostat equations: fluctuations, friction and pair momentum",
   "persistent_id": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#nma-chapter-thermostat-equations",
+  "provider": {
+    "organization": "NaN — Numerical Methods Atlas",
+    "url": "https://hrkoyama.github.io/numerical-methods-atlas/"
+  },
   "relationships": [],
   "science": [
     "applied-mathematics",
@@ -629,7 +679,7 @@
 
 # Thermostat equations: fluctuations, friction and pair momentum
 
-Metadata record describing an atlas chapter resource. Source-preserving metadata for chapter thermostat-equations. See the original record for evidence and limitations.
+NaN metadata entry for the chapter "Thermostat equations: fluctuations, friction and pair momentum". Linked methods: Direct velocity rescaling; Berendsen weak-coupling thermostat; Andersen thermostat; Langevin thermostat; Nosé extended-system thermostat; Nosé–Hoover thermostat; Nosé–Hoover chains; Gaussian isokinetic thermostat; Generalized Langevin equation (GLE); DPD pair thermostat; Lowe–Andersen thermostat. Linked code: NH,chains,weak coupling and fixed-speed contrasts; Direct velocity rescaling — code and checks; Berendsen weak-coupling thermostat — code and checks; Langevin thermostat: canonical distributions, timestep bias and correlation; CSVR versus Langevin: distributions, fluctuations and correlations of two harmonic modes; Anharmonic CSVR versus Langevin: distribution checks against Boltzmann quadrature; A two-state BO / CP-type model with a short nuclear thermostat coupling; Constraints,centre-of-mass removal and canonical statistics; Langevin thermostat — code and checks; Nosé–Hoover thermostat — code and checks; Nosé–Hoover chains — code and checks. Scope of linked resources: Compare distributions,fluctuations and correlations as well as mean temperature on the same two-mode systems.
 
 ## Identity and scope
 

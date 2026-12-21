@@ -2,8 +2,14 @@
 {
   "atlas": {
     "description": {
-      "en": "Source-preserving metadata for chapter bratu-multi-inverse. See the original record for evidence and limitations."
+      "en": "NaN metadata entry for the chapter \"Multi-parameter Bratu inversion: regularization and identifiability\". Linked methods: Gradient and quasi-Newton optimization; Implicit differentiation and adjoint methods; Automatic differentiation; QR, SVD and least squares; Armijo-damped Newton. Linked code: Bratu comparisons of GN, LM and bounded least squares; BFGS and three-pair L-BFGS at known minima; Noise, model discrepancy and finite gamma paths; Gradient and quasi-Newton optimization — code and checks; Discrete diffusion adjoint and checkpoint replay; Bratu sensitivity near the discrete fold; Matrix-free VJP for distributed Bratu coefficients; Implicit differentiation and adjoint methods — code and checks. Scope of linked resources: Seventeen fixed fits separate parameter scaling, weights, bounds and physical-coordinate stopping conditions."
     },
+    "discovery_description_sources": [
+      "/atlas/name",
+      "/atlas/records/0/resource_navigation/groups/methods",
+      "/atlas/records/0/resource_navigation/groups/code",
+      "/atlas/records/0/resource_navigation/groups/code"
+    ],
     "legacy_id": "bratu-multi-inverse",
     "metadata_author_scope": "Authors/contact describe the atlas metadata, not authorship of third-party publications or software.",
     "missing_metadata": [
@@ -18,6 +24,9 @@
     "name": {
       "en": "Multi-parameter Bratu inversion: regularization and identifiability",
       "ja": "Bratu逆問題の複数パラメータ化：正則化と識別可能性"
+    },
+    "original_metadata_description": {
+      "en": "Source-preserving metadata for chapter bratu-multi-inverse. See the original record for evidence and limitations."
     },
     "records": [
       {
@@ -345,7 +354,7 @@
     },
     "verification_scope": "Metadata conversion only. Saved results are inherited evidence; no new scientific execution or full-text review."
   },
-  "description": "Metadata record describing an atlas chapter resource. Source-preserving metadata for chapter bratu-multi-inverse. See the original record for evidence and limitations.",
+  "description": "NaN metadata entry for the chapter \"Multi-parameter Bratu inversion: regularization and identifiability\". Linked methods: Gradient and quasi-Newton optimization; Implicit differentiation and adjoint methods; Automatic differentiation; QR, SVD and least squares; Armijo-damped Newton. Linked code: Bratu comparisons of GN, LM and bounded least squares; BFGS and three-pair L-BFGS at known minima; Noise, model discrepancy and finite gamma paths; Gradient and quasi-Newton optimization — code and checks; Discrete diffusion adjoint and checkpoint replay; Bratu sensitivity near the discrete fold; Matrix-free VJP for distributed Bratu coefficients; Implicit differentiation and adjoint methods — code and checks. Scope of linked resources: Seventeen fixed fits separate parameter scaling, weights, bounds and physical-coordinate stopping conditions.",
   "developed_by": [
     "Hiroshi Koyama (NaN metadata)"
   ],
@@ -358,6 +367,12 @@
         "access_level": "Open"
       }
     },
+    "citation": {
+      "scope": "Metadata entry; underlying sources retain their own authorship and citations.",
+      "title": "Multi-parameter Bratu inversion: regularization and identifiability",
+      "url": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#nma-chapter-bratu-multi-inverse"
+    },
+    "coverage": "Resource metadata for chapter bratu-multi-inverse. Original Japanese/English records and scientific evidence scope are retained.",
     "discoverability": {
       "authors": [
         {
@@ -420,12 +435,13 @@
         "updated_date": "2026-12-21"
       },
       "dataset_description": {
-        "dataset_summary": "Metadata record for chapter bratu-multi-inverse. Original scientific scope and rights are retained.",
+        "dataset_summary": "NaN metadata entry for the chapter \"Multi-parameter Bratu inversion: regularization and identifiability\". Linked methods: Gradient and quasi-Newton optimization; Implicit differentiation and adjoint methods; Automatic differentiation; QR, SVD and least squares; Armijo-damped Newton. Linked code: Bratu comparisons of GN, LM and bounded least squares; BFGS and three-pair L-BFGS at known minima; Noise, model discrepancy and finite gamma paths; Gradient and quasi-Newton optimization — code and checks; Discrete diffusion adjoint and checkpoint replay; Bratu sensitivity near the discrete fold; Matrix-free VJP for distributed Bratu coefficients; Implicit differentiation and adjoint methods — code and checks. Scope of linked resources: Seventeen fixed fits separate parameter scaling, weights, bounds and physical-coordinate stopping conditions.",
         "keywords": [
           "chapter",
           "bratu-multi-inverse",
           "Bratu逆問題の複数パラメータ化：正則化と識別可能性",
-          "Multi-parameter Bratu inversion: regularization and identifiability"
+          "Multi-parameter Bratu inversion: regularization and identifiability",
+          "nma-chapter-bratu-multi-inverse"
         ]
       },
       "dataset_publisher": {
@@ -455,12 +471,36 @@
         "state": "Published"
       }
     },
+    "encoding": "UTF-8",
+    "formats": [
+      "JSON",
+      "Markdown"
+    ],
+    "product_type": "Data",
+    "schema_fields": [
+      "xCard",
+      "id",
+      "name",
+      "description",
+      "science",
+      "keywords",
+      "developed_by",
+      "persistent_id",
+      "relationships",
+      "io_contract",
+      "extension",
+      "atlas"
+    ],
     "supports_accessibility": "Yes",
     "supports_ai_usability": "No",
     "supports_discoverability": "Yes",
     "supports_governed_use": "No",
     "supports_interoperability": "No",
-    "supports_reusability": "No"
+    "supports_reusability": "No",
+    "use_governance": {
+      "policy_url": "https://hrkoyama.github.io/rights/",
+      "scope": "Consult original per-resource terms before reuse. No blanket permission for AI training or third-party redistribution is inferred."
+    }
   },
   "id": "nma-chapter-bratu-multi-inverse",
   "io_contract": {
@@ -481,11 +521,21 @@
     "chapter",
     "bratu-multi-inverse",
     "Bratu逆問題の複数パラメータ化：正則化と識別可能性",
-    "Multi-parameter Bratu inversion: regularization and identifiability"
+    "Multi-parameter Bratu inversion: regularization and identifiability",
+    "nma-chapter-bratu-multi-inverse"
   ],
   "last_updated": "2026-12-21",
+  "license": {
+    "name": "Per-resource terms; no blanket license asserted",
+    "spdx_id": "NOASSERTION",
+    "url": "https://hrkoyama.github.io/rights/"
+  },
   "name": "Multi-parameter Bratu inversion: regularization and identifiability",
   "persistent_id": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#nma-chapter-bratu-multi-inverse",
+  "provider": {
+    "organization": "NaN — Numerical Methods Atlas",
+    "url": "https://hrkoyama.github.io/numerical-methods-atlas/"
+  },
   "relationships": [],
   "science": [
     "applied-mathematics",
@@ -502,7 +552,7 @@
 
 # Multi-parameter Bratu inversion: regularization and identifiability
 
-Metadata record describing an atlas chapter resource. Source-preserving metadata for chapter bratu-multi-inverse. See the original record for evidence and limitations.
+NaN metadata entry for the chapter "Multi-parameter Bratu inversion: regularization and identifiability". Linked methods: Gradient and quasi-Newton optimization; Implicit differentiation and adjoint methods; Automatic differentiation; QR, SVD and least squares; Armijo-damped Newton. Linked code: Bratu comparisons of GN, LM and bounded least squares; BFGS and three-pair L-BFGS at known minima; Noise, model discrepancy and finite gamma paths; Gradient and quasi-Newton optimization — code and checks; Discrete diffusion adjoint and checkpoint replay; Bratu sensitivity near the discrete fold; Matrix-free VJP for distributed Bratu coefficients; Implicit differentiation and adjoint methods — code and checks. Scope of linked resources: Seventeen fixed fits separate parameter scaling, weights, bounds and physical-coordinate stopping conditions.
 
 ## Identity and scope
 

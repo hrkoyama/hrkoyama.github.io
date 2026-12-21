@@ -2,8 +2,17 @@
 {
   "atlas": {
     "description": {
-      "en": "Source-preserving metadata for reference-solution neutral-slab-yb. See the original record for evidence and limitations."
+      "en": "NaN metadata entry for the reference solution \"Neutral rectangular slab: genuine2P reference and YB\". Coulomb1, lateral1×1.25, extendedLz1.5/3/6,4neutral charges±1,physical-z dipole.34 andalpha3/4. Electrostatic1/r point charges: separately coded2P Ewald with self/zero mode; not3P vacuum extrapolation or an external package. Fixed protocol executed successfully; per-case acceptance and independently scoped reference qualifications are retained in the scientific result. Reference type: semi-analytic. Model identifier: coulomb-electrostatics. Reference formula: phi=real2P+nonzero_modes+zero_mode-2alpha*q/sqrt(pi); E=.5sum(q*phi); F=-q grad(phi); DeltaE=2pi*Mz^2/V; DeltaFz=-4pi*q*Mz/V. Published parameters: {\"charges\": [1, -1, 1, -1], \"coulomb_constant\": 1, \"extended_Lz\": [1.5, 3, 6], \"free_axis\": \"z\", \"lateral_lengths\": [1, 1.25], \"periodic_axes\": [\"x\", \"y\"], \"physical_dipole_z\": 0.34}."
     },
+    "discovery_description_sources": [
+      "/atlas/name",
+      "/atlas/records/0/assumptions",
+      "/atlas/records/0/reference_scope",
+      "/atlas/records/0/kind",
+      "/atlas/records/0/model",
+      "/atlas/records/0/formula",
+      "/atlas/records/0/parameters"
+    ],
     "legacy_id": "neutral-slab-yb",
     "metadata_author_scope": "Authors/contact describe the atlas metadata, not authorship of third-party publications or software.",
     "missing_metadata": [
@@ -18,6 +27,9 @@
     "name": {
       "en": "Neutral rectangular slab: genuine2P reference and YB",
       "ja": "中性長方形スラブ：真2P参照とYB補正"
+    },
+    "original_metadata_description": {
+      "en": "Source-preserving metadata for reference-solution neutral-slab-yb. See the original record for evidence and limitations."
     },
     "records": [
       {
@@ -197,7 +209,7 @@
     },
     "verification_scope": "Metadata conversion only. Saved results are inherited evidence; no new scientific execution or full-text review."
   },
-  "description": "Metadata record describing an atlas reference-solution resource. Source-preserving metadata for reference-solution neutral-slab-yb. See the original record for evidence and limitations.",
+  "description": "NaN metadata entry for the reference solution \"Neutral rectangular slab: genuine2P reference and YB\". Coulomb1, lateral1×1.25, extendedLz1.5/3/6,4neutral charges±1,physical-z dipole.34 andalpha3/4. Electrostatic1/r point charges: separately coded2P Ewald with self/zero mode; not3P vacuum extrapolation or an external package. Fixed protocol executed successfully; per-case acceptance and independently scoped reference qualifications are retained in the scientific result. Reference type: semi-analytic. Model identifier: coulomb-electrostatics. Reference formula: phi=real2P+nonzero_modes+zero_mode-2alpha*q/sqrt(pi); E=.5sum(q*phi); F=-q grad(phi); DeltaE=2pi*Mz^2/V; DeltaFz=-4pi*q*Mz/V. Published parameters: {\"charges\": [1, -1, 1, -1], \"coulomb_constant\": 1, \"extended_Lz\": [1.5, 3, 6], \"free_axis\": \"z\", \"lateral_lengths\": [1, 1.25], \"periodic_axes\": [\"x\", \"y\"], \"physical_dipole_z\": 0.34}.",
   "developed_by": [
     "Hiroshi Koyama (NaN metadata)"
   ],
@@ -210,6 +222,12 @@
         "access_level": "Open"
       }
     },
+    "citation": {
+      "scope": "Metadata entry; underlying sources retain their own authorship and citations.",
+      "title": "Neutral rectangular slab: genuine2P reference and YB",
+      "url": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#nma-reference-solution-neutral-slab-yb"
+    },
+    "coverage": "Resource metadata for reference-solution neutral-slab-yb. Original Japanese/English records and scientific evidence scope are retained.",
     "discoverability": {
       "authors": [
         {
@@ -272,12 +290,13 @@
         "updated_date": "2026-12-21"
       },
       "dataset_description": {
-        "dataset_summary": "Metadata record for reference-solution neutral-slab-yb. Original scientific scope and rights are retained.",
+        "dataset_summary": "NaN metadata entry for the reference solution \"Neutral rectangular slab: genuine2P reference and YB\". Coulomb1, lateral1×1.25, extendedLz1.5/3/6,4neutral charges±1,physical-z dipole.34 andalpha3/4. Electrostatic1/r point charges: separately coded2P Ewald with self/zero mode; not3P vacuum extrapolation or an external package. Fixed protocol executed successfully; per-case acceptance and independently scoped reference qualifications are retained in the scientific result. Reference type: semi-analytic. Model identifier: coulomb-electrostatics. Reference formula: phi=real2P+nonzero_modes+zero_mode-2alpha*q/sqrt(pi); E=.5sum(q*phi); F=-q grad(phi); DeltaE=2pi*Mz^2/V; DeltaFz=-4pi*q*Mz/V. Published parameters: {\"charges\": [1, -1, 1, -1], \"coulomb_constant\": 1, \"extended_Lz\": [1.5, 3, 6], \"free_axis\": \"z\", \"lateral_lengths\": [1, 1.25], \"periodic_axes\": [\"x\", \"y\"], \"physical_dipole_z\": 0.34}.",
         "keywords": [
           "reference-solution",
           "neutral-slab-yb",
           "中性長方形スラブ：真2P参照とYB補正",
-          "Neutral rectangular slab: genuine2P reference and YB"
+          "Neutral rectangular slab: genuine2P reference and YB",
+          "nma-reference-solution-neutral-slab-yb"
         ]
       },
       "dataset_publisher": {
@@ -307,12 +326,36 @@
         "state": "Published"
       }
     },
+    "encoding": "UTF-8",
+    "formats": [
+      "JSON",
+      "Markdown"
+    ],
+    "product_type": "Data",
+    "schema_fields": [
+      "xCard",
+      "id",
+      "name",
+      "description",
+      "science",
+      "keywords",
+      "developed_by",
+      "persistent_id",
+      "relationships",
+      "io_contract",
+      "extension",
+      "atlas"
+    ],
     "supports_accessibility": "Yes",
     "supports_ai_usability": "No",
     "supports_discoverability": "Yes",
     "supports_governed_use": "No",
     "supports_interoperability": "No",
-    "supports_reusability": "No"
+    "supports_reusability": "No",
+    "use_governance": {
+      "policy_url": "https://hrkoyama.github.io/rights/",
+      "scope": "Consult original per-resource terms before reuse. No blanket permission for AI training or third-party redistribution is inferred."
+    }
   },
   "id": "nma-reference-solution-neutral-slab-yb",
   "io_contract": {
@@ -333,11 +376,21 @@
     "reference-solution",
     "neutral-slab-yb",
     "中性長方形スラブ：真2P参照とYB補正",
-    "Neutral rectangular slab: genuine2P reference and YB"
+    "Neutral rectangular slab: genuine2P reference and YB",
+    "nma-reference-solution-neutral-slab-yb"
   ],
   "last_updated": "2026-12-21",
+  "license": {
+    "name": "Per-resource terms; no blanket license asserted",
+    "spdx_id": "NOASSERTION",
+    "url": "https://hrkoyama.github.io/rights/"
+  },
   "name": "Neutral rectangular slab: genuine2P reference and YB",
   "persistent_id": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#nma-reference-solution-neutral-slab-yb",
+  "provider": {
+    "organization": "NaN — Numerical Methods Atlas",
+    "url": "https://hrkoyama.github.io/numerical-methods-atlas/"
+  },
   "relationships": [],
   "science": [
     "applied-mathematics",
@@ -354,7 +407,7 @@
 
 # Neutral rectangular slab: genuine2P reference and YB
 
-Metadata record describing an atlas reference-solution resource. Source-preserving metadata for reference-solution neutral-slab-yb. See the original record for evidence and limitations.
+NaN metadata entry for the reference solution "Neutral rectangular slab: genuine2P reference and YB". Coulomb1, lateral1×1.25, extendedLz1.5/3/6,4neutral charges±1,physical-z dipole.34 andalpha3/4. Electrostatic1/r point charges: separately coded2P Ewald with self/zero mode; not3P vacuum extrapolation or an external package. Fixed protocol executed successfully; per-case acceptance and independently scoped reference qualifications are retained in the scientific result. Reference type: semi-analytic. Model identifier: coulomb-electrostatics. Reference formula: phi=real2P+nonzero_modes+zero_mode-2alpha*q/sqrt(pi); E=.5sum(q*phi); F=-q grad(phi); DeltaE=2pi*Mz^2/V; DeltaFz=-4pi*q*Mz/V. Published parameters: {"charges": [1, -1, 1, -1], "coulomb_constant": 1, "extended_Lz": [1.5, 3, 6], "free_axis": "z", "lateral_lengths": [1, 1.25], "periodic_axes": ["x", "y"], "physical_dipole_z": 0.34}.
 
 ## Identity and scope
 

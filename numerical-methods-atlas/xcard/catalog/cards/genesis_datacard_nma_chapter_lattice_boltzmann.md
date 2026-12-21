@@ -2,8 +2,21 @@
 {
   "atlas": {
     "description": {
-      "en": "Source-preserving metadata for chapter lattice-boltzmann. See the original record for evidence and limitations."
+      "en": "NaN metadata entry for the chapter \"Lattice Boltzmann: collide, stream, recover fluid motion\". Linked methods: D2Q9–BGK collision and streaming; Guo forcing; D2Q9–BGK collision and streaming; D2Q9–BGK collision and streaming; Guo forcing; Half-way bounce-back. Scope of linked resources: Methods used by this problem’s stored comparison data or corresponding public checks, rather than added solely for general applicability. Linked equations: Isothermal lattice BGK; Incompressible Navier–Stokes; Isothermal lattice BGK; Incompressible Navier–Stokes; Isothermal lattice BGK. Scope of linked resources: Collision/streaming in lattice units Δx=Δt=1. Examples cover D2Q9 isothermal low-Mach shear waves and Poiseuille flow. Lattice BGK is the computed model; incompressible Navier–Stokes supplies the low-Mach macroscopic decay comparison. Linked references: Viscous decay of a periodic shear wave — references and comparison conditions; Heat / Fourier-mode decay; Plane Poiseuille channel flow — references and comparison conditions; Viscous channel / Poiseuille. Scope of linked resources: For a low-Mach periodic shear wave, infer viscosity from Fourier decay and check refinement. The heat reference card is a related scalar decay model. Linked code: LBM Taylor–Green vortex: coupled grid/time/Mach sensitivity; LBM Re100 cavity: actual2D fields and Ghia centerlines; Curved LBM annular Couette control: velocity,pressure andtorque; Actual LBM cylinderRe20: Schäfer–Turek geometry anddeclared outlet; D2Q9–BGK collision and streaming — code and checks; Guo forcing — code and checks; Viscous decay of a periodic shear wave — code and validation status; Plane Poiseuille channel flow — code and validation status. Scope of linked resources: Evolve a nonlinear periodic2D vortex and save velocity/pressure/energy errors against the continuous analytic field. Distinguish amplitude probes from a fixed-grid coupled-step probe. Linked figures: Viscous decay of a periodic shear wave; Plane Poiseuille channel flow. Scope of linked resources: Representative test-problem figure; the problem page records conditions and provenance."
     },
+    "discovery_description_sources": [
+      "/atlas/name",
+      "/atlas/records/0/resource_navigation/groups/methods",
+      "/atlas/records/0/resource_navigation/groups/methods",
+      "/atlas/records/0/resource_navigation/groups/equations",
+      "/atlas/records/0/resource_navigation/groups/equations",
+      "/atlas/records/0/resource_navigation/groups/references",
+      "/atlas/records/0/resource_navigation/groups/references",
+      "/atlas/records/0/resource_navigation/groups/code",
+      "/atlas/records/0/resource_navigation/groups/code",
+      "/atlas/records/0/resource_navigation/groups/figures",
+      "/atlas/records/0/resource_navigation/groups/figures"
+    ],
     "legacy_id": "lattice-boltzmann",
     "metadata_author_scope": "Authors/contact describe the atlas metadata, not authorship of third-party publications or software.",
     "missing_metadata": [
@@ -18,6 +31,9 @@
     "name": {
       "en": "Lattice Boltzmann: collide, stream, recover fluid motion",
       "ja": "格子Boltzmann法：衝突、並進、流体運動の回復"
+    },
+    "original_metadata_description": {
+      "en": "Source-preserving metadata for chapter lattice-boltzmann. See the original record for evidence and limitations."
     },
     "records": [
       {
@@ -564,7 +580,7 @@
     },
     "verification_scope": "Metadata conversion only. Saved results are inherited evidence; no new scientific execution or full-text review."
   },
-  "description": "Metadata record describing an atlas chapter resource. Source-preserving metadata for chapter lattice-boltzmann. See the original record for evidence and limitations.",
+  "description": "NaN metadata entry for the chapter \"Lattice Boltzmann: collide, stream, recover fluid motion\". Linked methods: D2Q9–BGK collision and streaming; Guo forcing; D2Q9–BGK collision and streaming; D2Q9–BGK collision and streaming; Guo forcing; Half-way bounce-back. Scope of linked resources: Methods used by this problem’s stored comparison data or corresponding public checks, rather than added solely for general applicability. Linked equations: Isothermal lattice BGK; Incompressible Navier–Stokes; Isothermal lattice BGK; Incompressible Navier–Stokes; Isothermal lattice BGK. Scope of linked resources: Collision/streaming in lattice units Δx=Δt=1. Examples cover D2Q9 isothermal low-Mach shear waves and Poiseuille flow. Lattice BGK is the computed model; incompressible Navier–Stokes supplies the low-Mach macroscopic decay comparison. Linked references: Viscous decay of a periodic shear wave — references and comparison conditions; Heat / Fourier-mode decay; Plane Poiseuille channel flow — references and comparison conditions; Viscous channel / Poiseuille. Scope of linked resources: For a low-Mach periodic shear wave, infer viscosity from Fourier decay and check refinement. The heat reference card is a related scalar decay model. Linked code: LBM Taylor–Green vortex: coupled grid/time/Mach sensitivity; LBM Re100 cavity: actual2D fields and Ghia centerlines; Curved LBM annular Couette control: velocity,pressure andtorque; Actual LBM cylinderRe20: Schäfer–Turek geometry anddeclared outlet; D2Q9–BGK collision and streaming — code and checks; Guo forcing — code and checks; Viscous decay of a periodic shear wave — code and validation status; Plane Poiseuille channel flow — code and validation status. Scope of linked resources: Evolve a nonlinear periodic2D vortex and save velocity/pressure/energy errors against the continuous analytic field. Distinguish amplitude probes from a fixed-grid coupled-step probe. Linked figures: Viscous decay of a periodic shear wave; Plane Poiseuille channel flow. Scope of linked resources: Representative test-problem figure; the problem page records conditions and provenance.",
   "developed_by": [
     "Hiroshi Koyama (NaN metadata)"
   ],
@@ -577,6 +593,12 @@
         "access_level": "Open"
       }
     },
+    "citation": {
+      "scope": "Metadata entry; underlying sources retain their own authorship and citations.",
+      "title": "Lattice Boltzmann: collide, stream, recover fluid motion",
+      "url": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#nma-chapter-lattice-boltzmann"
+    },
+    "coverage": "Resource metadata for chapter lattice-boltzmann. Original Japanese/English records and scientific evidence scope are retained.",
     "discoverability": {
       "authors": [
         {
@@ -639,12 +661,13 @@
         "updated_date": "2026-12-21"
       },
       "dataset_description": {
-        "dataset_summary": "Metadata record for chapter lattice-boltzmann. Original scientific scope and rights are retained.",
+        "dataset_summary": "NaN metadata entry for the chapter \"Lattice Boltzmann: collide, stream, recover fluid motion\". Linked methods: D2Q9–BGK collision and streaming; Guo forcing; D2Q9–BGK collision and streaming; D2Q9–BGK collision and streaming; Guo forcing; Half-way bounce-back. Scope of linked resources: Methods used by this problem’s stored comparison data or corresponding public checks, rather than added solely for general applicability. Linked equations: Isothermal lattice BGK; Incompressible Navier–Stokes; Isothermal lattice BGK; Incompressible Navier–Stokes; Isothermal lattice BGK. Scope of linked resources: Collision/streaming in lattice units Δx=Δt=1. Examples cover D2Q9 isothermal low-Mach shear waves and Poiseuille flow. Lattice BGK is the computed model; incompressible Navier–Stokes supplies the low-Mach macroscopic decay comparison. Linked references: Viscous decay of a periodic shear wave — references and comparison conditions; Heat / Fourier-mode decay; Plane Poiseuille channel flow — references and comparison conditions; Viscous channel / Poiseuille. Scope of linked resources: For a low-Mach periodic shear wave, infer viscosity from Fourier decay and check refinement. The heat reference card is a related scalar decay model. Linked code: LBM Taylor–Green vortex: coupled grid/time/Mach sensitivity; LBM Re100 cavity: actual2D fields and Ghia centerlines; Curved LBM annular Couette control: velocity,pressure andtorque; Actual LBM cylinderRe20: Schäfer–Turek geometry anddeclared outlet; D2Q9–BGK collision and streaming — code and checks; Guo forcing — code and checks; Viscous decay of a periodic shear wave — code and validation status; Plane Poiseuille channel flow — code and validation status. Scope of linked resources: Evolve a nonlinear periodic2D vortex and save velocity/pressure/energy errors against the continuous analytic field. Distinguish amplitude probes from a fixed-grid coupled-step probe. Linked figures: Viscous decay of a periodic shear wave; Plane Poiseuille channel flow. Scope of linked resources: Representative test-problem figure; the problem page records conditions and provenance.",
         "keywords": [
           "chapter",
           "lattice-boltzmann",
           "格子Boltzmann法：衝突、並進、流体運動の回復",
-          "Lattice Boltzmann: collide, stream, recover fluid motion"
+          "Lattice Boltzmann: collide, stream, recover fluid motion",
+          "nma-chapter-lattice-boltzmann"
         ]
       },
       "dataset_publisher": {
@@ -674,12 +697,36 @@
         "state": "Published"
       }
     },
+    "encoding": "UTF-8",
+    "formats": [
+      "JSON",
+      "Markdown"
+    ],
+    "product_type": "Data",
+    "schema_fields": [
+      "xCard",
+      "id",
+      "name",
+      "description",
+      "science",
+      "keywords",
+      "developed_by",
+      "persistent_id",
+      "relationships",
+      "io_contract",
+      "extension",
+      "atlas"
+    ],
     "supports_accessibility": "Yes",
     "supports_ai_usability": "No",
     "supports_discoverability": "Yes",
     "supports_governed_use": "No",
     "supports_interoperability": "No",
-    "supports_reusability": "No"
+    "supports_reusability": "No",
+    "use_governance": {
+      "policy_url": "https://hrkoyama.github.io/rights/",
+      "scope": "Consult original per-resource terms before reuse. No blanket permission for AI training or third-party redistribution is inferred."
+    }
   },
   "id": "nma-chapter-lattice-boltzmann",
   "io_contract": {
@@ -700,11 +747,21 @@
     "chapter",
     "lattice-boltzmann",
     "格子Boltzmann法：衝突、並進、流体運動の回復",
-    "Lattice Boltzmann: collide, stream, recover fluid motion"
+    "Lattice Boltzmann: collide, stream, recover fluid motion",
+    "nma-chapter-lattice-boltzmann"
   ],
   "last_updated": "2026-12-21",
+  "license": {
+    "name": "Per-resource terms; no blanket license asserted",
+    "spdx_id": "NOASSERTION",
+    "url": "https://hrkoyama.github.io/rights/"
+  },
   "name": "Lattice Boltzmann: collide, stream, recover fluid motion",
   "persistent_id": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#nma-chapter-lattice-boltzmann",
+  "provider": {
+    "organization": "NaN — Numerical Methods Atlas",
+    "url": "https://hrkoyama.github.io/numerical-methods-atlas/"
+  },
   "relationships": [],
   "science": [
     "applied-mathematics",
@@ -721,7 +778,7 @@
 
 # Lattice Boltzmann: collide, stream, recover fluid motion
 
-Metadata record describing an atlas chapter resource. Source-preserving metadata for chapter lattice-boltzmann. See the original record for evidence and limitations.
+NaN metadata entry for the chapter "Lattice Boltzmann: collide, stream, recover fluid motion". Linked methods: D2Q9–BGK collision and streaming; Guo forcing; D2Q9–BGK collision and streaming; D2Q9–BGK collision and streaming; Guo forcing; Half-way bounce-back. Scope of linked resources: Methods used by this problem’s stored comparison data or corresponding public checks, rather than added solely for general applicability. Linked equations: Isothermal lattice BGK; Incompressible Navier–Stokes; Isothermal lattice BGK; Incompressible Navier–Stokes; Isothermal lattice BGK. Scope of linked resources: Collision/streaming in lattice units Δx=Δt=1. Examples cover D2Q9 isothermal low-Mach shear waves and Poiseuille flow. Lattice BGK is the computed model; incompressible Navier–Stokes supplies the low-Mach macroscopic decay comparison. Linked references: Viscous decay of a periodic shear wave — references and comparison conditions; Heat / Fourier-mode decay; Plane Poiseuille channel flow — references and comparison conditions; Viscous channel / Poiseuille. Scope of linked resources: For a low-Mach periodic shear wave, infer viscosity from Fourier decay and check refinement. The heat reference card is a related scalar decay model. Linked code: LBM Taylor–Green vortex: coupled grid/time/Mach sensitivity; LBM Re100 cavity: actual2D fields and Ghia centerlines; Curved LBM annular Couette control: velocity,pressure andtorque; Actual LBM cylinderRe20: Schäfer–Turek geometry anddeclared outlet; D2Q9–BGK collision and streaming — code and checks; Guo forcing — code and checks; Viscous decay of a periodic shear wave — code and validation status; Plane Poiseuille channel flow — code and validation status. Scope of linked resources: Evolve a nonlinear periodic2D vortex and save velocity/pressure/energy errors against the continuous analytic field. Distinguish amplitude probes from a fixed-grid coupled-step probe. Linked figures: Viscous decay of a periodic shear wave; Plane Poiseuille channel flow. Scope of linked resources: Representative test-problem figure; the problem page records conditions and provenance.
 
 ## Identity and scope
 

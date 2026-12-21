@@ -2,8 +2,16 @@
 {
   "atlas": {
     "description": {
-      "en": "Source-preserving metadata for reference-solution lorentz-oblique-sp. See the original record for evidence and limitations."
+      "en": "NaN metadata entry for the reference solution \"Complex oblique Fresnel coefficients and direct Lorentz-slab loss\". Vacuum surroundings, ky = 4, slab [4, 5], epsilon_inf = 1.5, delta_epsilon = 0.75, omega_0 = 9, gamma = 0.5 and sigma = 0.04. Compare omega = 5.1/6/6.9 for both s = Ez and p = Hz. Independent continuum complex-root Fresnel slab algebra and direct volume dissipation, qualified for boundary continuity, passivity and quadrature. A separate closed finite-window vacuum geometric sum checks actual discrete monitor sampling. The analytical reference is frequency-domain r/t/R/T/A, not an exact transient Lorentz pulse field. Numerical vacuum propagation is explicitly removed; direct loss is not defined as 1-R-T. Model identifier: maxwell-lorentz. Reference formula: \\varepsilon(\\omega)=\\varepsilon_\\infty+f/(\\omega_0^2-\\omega^2-i\\gamma\\omega)+i\\sigma/\\omega. Published parameters: {\"carrier\": 6.0, \"center\": -8.0, \"courant\": 0.6, \"domain\": [-24.0, 36.0], \"final_time\": 60.0, \"frequencies\": [5.1, 6.0, 6.9], \"id\": \"lorentz-oblique-sp\", \"ky\": 4.0, \"left_monitor\": 0.0, \"material\": {\"delta_epsilon\": 0.75, \"epsilon_inf\": 1.5, \"gamma\": 0.5, \"omega0\": 9.0, \"sigma\": 0.04}, \"ny\": [32, 64, 128], \"original_h\": [0.0625, 0.03125, 0.015625], \"polarizations\": [\"s\", \"p\"], \"right_monitor\": 8.0, \"slab\": [4.0, 5.0], \"snapshots\": 5, \"width\": 2.0}."
     },
+    "discovery_description_sources": [
+      "/atlas/name",
+      "/atlas/records/0/assumptions",
+      "/atlas/records/0/reference_scope",
+      "/atlas/records/0/model",
+      "/atlas/records/0/formula",
+      "/atlas/records/0/parameters"
+    ],
     "legacy_id": "lorentz-oblique-sp",
     "metadata_author_scope": "Authors/contact describe the atlas metadata, not authorship of third-party publications or software.",
     "missing_metadata": [
@@ -18,6 +26,9 @@
     "name": {
       "en": "Complex oblique Fresnel coefficients and direct Lorentz-slab loss",
       "ja": "斜め入射の複素Fresnel係数とLorentz板の直接散逸"
+    },
+    "original_metadata_description": {
+      "en": "Source-preserving metadata for reference-solution lorentz-oblique-sp. See the original record for evidence and limitations."
     },
     "records": [
       {
@@ -204,7 +215,7 @@
     },
     "verification_scope": "Metadata conversion only. Saved results are inherited evidence; no new scientific execution or full-text review."
   },
-  "description": "Metadata record describing an atlas reference-solution resource. Source-preserving metadata for reference-solution lorentz-oblique-sp. See the original record for evidence and limitations.",
+  "description": "NaN metadata entry for the reference solution \"Complex oblique Fresnel coefficients and direct Lorentz-slab loss\". Vacuum surroundings, ky = 4, slab [4, 5], epsilon_inf = 1.5, delta_epsilon = 0.75, omega_0 = 9, gamma = 0.5 and sigma = 0.04. Compare omega = 5.1/6/6.9 for both s = Ez and p = Hz. Independent continuum complex-root Fresnel slab algebra and direct volume dissipation, qualified for boundary continuity, passivity and quadrature. A separate closed finite-window vacuum geometric sum checks actual discrete monitor sampling. The analytical reference is frequency-domain r/t/R/T/A, not an exact transient Lorentz pulse field. Numerical vacuum propagation is explicitly removed; direct loss is not defined as 1-R-T. Model identifier: maxwell-lorentz. Reference formula: \\varepsilon(\\omega)=\\varepsilon_\\infty+f/(\\omega_0^2-\\omega^2-i\\gamma\\omega)+i\\sigma/\\omega. Published parameters: {\"carrier\": 6.0, \"center\": -8.0, \"courant\": 0.6, \"domain\": [-24.0, 36.0], \"final_time\": 60.0, \"frequencies\": [5.1, 6.0, 6.9], \"id\": \"lorentz-oblique-sp\", \"ky\": 4.0, \"left_monitor\": 0.0, \"material\": {\"delta_epsilon\": 0.75, \"epsilon_inf\": 1.5, \"gamma\": 0.5, \"omega0\": 9.0, \"sigma\": 0.04}, \"ny\": [32, 64, 128], \"original_h\": [0.0625, 0.03125, 0.015625], \"polarizations\": [\"s\", \"p\"], \"right_monitor\": 8.0, \"slab\": [4.0, 5.0], \"snapshots\": 5, \"width\": 2.0}.",
   "developed_by": [
     "Hiroshi Koyama (NaN metadata)"
   ],
@@ -217,6 +228,12 @@
         "access_level": "Open"
       }
     },
+    "citation": {
+      "scope": "Metadata entry; underlying sources retain their own authorship and citations.",
+      "title": "Complex oblique Fresnel coefficients and direct Lorentz-slab loss",
+      "url": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#nma-reference-solution-lorentz-oblique-sp"
+    },
+    "coverage": "Resource metadata for reference-solution lorentz-oblique-sp. Original Japanese/English records and scientific evidence scope are retained.",
     "discoverability": {
       "authors": [
         {
@@ -279,12 +296,13 @@
         "updated_date": "2026-12-21"
       },
       "dataset_description": {
-        "dataset_summary": "Metadata record for reference-solution lorentz-oblique-sp. Original scientific scope and rights are retained.",
+        "dataset_summary": "NaN metadata entry for the reference solution \"Complex oblique Fresnel coefficients and direct Lorentz-slab loss\". Vacuum surroundings, ky = 4, slab [4, 5], epsilon_inf = 1.5, delta_epsilon = 0.75, omega_0 = 9, gamma = 0.5 and sigma = 0.04. Compare omega = 5.1/6/6.9 for both s = Ez and p = Hz. Independent continuum complex-root Fresnel slab algebra and direct volume dissipation, qualified for boundary continuity, passivity and quadrature. A separate closed finite-window vacuum geometric sum checks actual discrete monitor sampling. The analytical reference is frequency-domain r/t/R/T/A, not an exact transient Lorentz pulse field. Numerical vacuum propagation is explicitly removed; direct loss is not defined as 1-R-T. Model identifier: maxwell-lorentz. Reference formula: \\varepsilon(\\omega)=\\varepsilon_\\infty+f/(\\omega_0^2-\\omega^2-i\\gamma\\omega)+i\\sigma/\\omega. Published parameters: {\"carrier\": 6.0, \"center\": -8.0, \"courant\": 0.6, \"domain\": [-24.0, 36.0], \"final_time\": 60.0, \"frequencies\": [5.1, 6.0, 6.9], \"id\": \"lorentz-oblique-sp\", \"ky\": 4.0, \"left_monitor\": 0.0, \"material\": {\"delta_epsilon\": 0.75, \"epsilon_inf\": 1.5, \"gamma\": 0.5, \"omega0\": 9.0, \"sigma\": 0.04}, \"ny\": [32, 64, 128], \"original_h\": [0.0625, 0.03125, 0.015625], \"polarizations\": [\"s\", \"p\"], \"right_monitor\": 8.0, \"slab\": [4.0, 5.0], \"snapshots\": 5, \"width\": 2.0}.",
         "keywords": [
           "reference-solution",
           "lorentz-oblique-sp",
           "斜め入射の複素Fresnel係数とLorentz板の直接散逸",
-          "Complex oblique Fresnel coefficients and direct Lorentz-slab loss"
+          "Complex oblique Fresnel coefficients and direct Lorentz-slab loss",
+          "nma-reference-solution-lorentz-oblique-sp"
         ]
       },
       "dataset_publisher": {
@@ -314,12 +332,36 @@
         "state": "Published"
       }
     },
+    "encoding": "UTF-8",
+    "formats": [
+      "JSON",
+      "Markdown"
+    ],
+    "product_type": "Data",
+    "schema_fields": [
+      "xCard",
+      "id",
+      "name",
+      "description",
+      "science",
+      "keywords",
+      "developed_by",
+      "persistent_id",
+      "relationships",
+      "io_contract",
+      "extension",
+      "atlas"
+    ],
     "supports_accessibility": "Yes",
     "supports_ai_usability": "No",
     "supports_discoverability": "Yes",
     "supports_governed_use": "No",
     "supports_interoperability": "No",
-    "supports_reusability": "No"
+    "supports_reusability": "No",
+    "use_governance": {
+      "policy_url": "https://hrkoyama.github.io/rights/",
+      "scope": "Consult original per-resource terms before reuse. No blanket permission for AI training or third-party redistribution is inferred."
+    }
   },
   "id": "nma-reference-solution-lorentz-oblique-sp",
   "io_contract": {
@@ -340,11 +382,21 @@
     "reference-solution",
     "lorentz-oblique-sp",
     "斜め入射の複素Fresnel係数とLorentz板の直接散逸",
-    "Complex oblique Fresnel coefficients and direct Lorentz-slab loss"
+    "Complex oblique Fresnel coefficients and direct Lorentz-slab loss",
+    "nma-reference-solution-lorentz-oblique-sp"
   ],
   "last_updated": "2026-12-21",
+  "license": {
+    "name": "Per-resource terms; no blanket license asserted",
+    "spdx_id": "NOASSERTION",
+    "url": "https://hrkoyama.github.io/rights/"
+  },
   "name": "Complex oblique Fresnel coefficients and direct Lorentz-slab loss",
   "persistent_id": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#nma-reference-solution-lorentz-oblique-sp",
+  "provider": {
+    "organization": "NaN — Numerical Methods Atlas",
+    "url": "https://hrkoyama.github.io/numerical-methods-atlas/"
+  },
   "relationships": [],
   "science": [
     "applied-mathematics",
@@ -361,7 +413,7 @@
 
 # Complex oblique Fresnel coefficients and direct Lorentz-slab loss
 
-Metadata record describing an atlas reference-solution resource. Source-preserving metadata for reference-solution lorentz-oblique-sp. See the original record for evidence and limitations.
+NaN metadata entry for the reference solution "Complex oblique Fresnel coefficients and direct Lorentz-slab loss". Vacuum surroundings, ky = 4, slab [4, 5], epsilon_inf = 1.5, delta_epsilon = 0.75, omega_0 = 9, gamma = 0.5 and sigma = 0.04. Compare omega = 5.1/6/6.9 for both s = Ez and p = Hz. Independent continuum complex-root Fresnel slab algebra and direct volume dissipation, qualified for boundary continuity, passivity and quadrature. A separate closed finite-window vacuum geometric sum checks actual discrete monitor sampling. The analytical reference is frequency-domain r/t/R/T/A, not an exact transient Lorentz pulse field. Numerical vacuum propagation is explicitly removed; direct loss is not defined as 1-R-T. Model identifier: maxwell-lorentz. Reference formula: \varepsilon(\omega)=\varepsilon_\infty+f/(\omega_0^2-\omega^2-i\gamma\omega)+i\sigma/\omega. Published parameters: {"carrier": 6.0, "center": -8.0, "courant": 0.6, "domain": [-24.0, 36.0], "final_time": 60.0, "frequencies": [5.1, 6.0, 6.9], "id": "lorentz-oblique-sp", "ky": 4.0, "left_monitor": 0.0, "material": {"delta_epsilon": 0.75, "epsilon_inf": 1.5, "gamma": 0.5, "omega0": 9.0, "sigma": 0.04}, "ny": [32, 64, 128], "original_h": [0.0625, 0.03125, 0.015625], "polarizations": ["s", "p"], "right_monitor": 8.0, "slab": [4.0, 5.0], "snapshots": 5, "width": 2.0}.
 
 ## Identity and scope
 

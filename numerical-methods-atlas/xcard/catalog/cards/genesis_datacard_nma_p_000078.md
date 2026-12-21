@@ -2,8 +2,16 @@
 {
   "atlas": {
     "description": {
-      "en": "Source-preserving metadata for problem langevin-harmonic. See the original record for evidence and limitations."
+      "en": "NaN metadata entry for the problem \"Langevin thermostat: canonical distributions, timestep bias and correlation\". Reading chapter: validation-models. Published availability label: saved-output. Related fixed execution: CSVR versus Langevin: distributions, fluctuations and correlations of two harmonic modes. Related fixed execution: OU weak moments with joint Brownian coupling. Related execution scope (not a general validation claim): CSVR versus Langevin: distributions, fluctuations and correlations of two harmonic modes: Compare global CSVR with local Langevin on two nondegenerate modes using the same OBABO splitting. Record position, momentum, temperature and total-energy distributions, fluctuations and correlations."
     },
+    "discovery_description_sources": [
+      "/atlas/name",
+      "/atlas/records/0/chapter",
+      "/atlas/records/0/availability",
+      "/atlas/records/0/supplemental_examples/1/name",
+      "/atlas/records/0/supplemental_examples/2/name",
+      "card:NMA-C-000026#/atlas/original_metadata_description/en"
+    ],
     "identity": {
       "current_revision": "00",
       "id": "NMA-P-000078",
@@ -45,6 +53,9 @@
     "name": {
       "en": "Langevin thermostat: canonical distributions, timestep bias and correlation",
       "ja": "Langevin温度制御：正準分布・刻み偏り・時間相関"
+    },
+    "original_metadata_description": {
+      "en": "Source-preserving metadata for problem langevin-harmonic. See the original record for evidence and limitations."
     },
     "records": [
       {
@@ -129,7 +140,7 @@
     "urls": {},
     "verification_scope": "Metadata conversion only. Saved results are inherited evidence; no new scientific execution or full-text review."
   },
-  "description": "Metadata record describing an atlas problem resource. Source-preserving metadata for problem langevin-harmonic. See the original record for evidence and limitations.",
+  "description": "NaN metadata entry for the problem \"Langevin thermostat: canonical distributions, timestep bias and correlation\". Reading chapter: validation-models. Published availability label: saved-output. Related fixed execution: CSVR versus Langevin: distributions, fluctuations and correlations of two harmonic modes. Related fixed execution: OU weak moments with joint Brownian coupling. Related execution scope (not a general validation claim): CSVR versus Langevin: distributions, fluctuations and correlations of two harmonic modes: Compare global CSVR with local Langevin on two nondegenerate modes using the same OBABO splitting. Record position, momentum, temperature and total-energy distributions, fluctuations and correlations.",
   "developed_by": [
     "Hiroshi Koyama (NaN metadata)"
   ],
@@ -142,6 +153,12 @@
         "access_level": "Open"
       }
     },
+    "citation": {
+      "scope": "Metadata entry; underlying sources retain their own authorship and citations.",
+      "title": "Langevin thermostat: canonical distributions, timestep bias and correlation",
+      "url": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#NMA-P-000078"
+    },
+    "coverage": "Resource metadata for problem langevin-harmonic. Original Japanese/English records and scientific evidence scope are retained.",
     "discoverability": {
       "authors": [
         {
@@ -204,12 +221,13 @@
         "updated_date": "2026-12-21"
       },
       "dataset_description": {
-        "dataset_summary": "Metadata record for problem langevin-harmonic. Original scientific scope and rights are retained.",
+        "dataset_summary": "NaN metadata entry for the problem \"Langevin thermostat: canonical distributions, timestep bias and correlation\". Reading chapter: validation-models. Published availability label: saved-output. Related fixed execution: CSVR versus Langevin: distributions, fluctuations and correlations of two harmonic modes. Related fixed execution: OU weak moments with joint Brownian coupling. Related execution scope (not a general validation claim): CSVR versus Langevin: distributions, fluctuations and correlations of two harmonic modes: Compare global CSVR with local Langevin on two nondegenerate modes using the same OBABO splitting. Record position, momentum, temperature and total-energy distributions, fluctuations and correlations.",
         "keywords": [
           "problem",
           "langevin-harmonic",
           "Langevin温度制御：正準分布・刻み偏り・時間相関",
-          "Langevin thermostat: canonical distributions, timestep bias and correlation"
+          "Langevin thermostat: canonical distributions, timestep bias and correlation",
+          "NMA-P-000078"
         ]
       },
       "dataset_publisher": {
@@ -239,12 +257,36 @@
         "state": "Published"
       }
     },
+    "encoding": "UTF-8",
+    "formats": [
+      "JSON",
+      "Markdown"
+    ],
+    "product_type": "Data",
+    "schema_fields": [
+      "xCard",
+      "id",
+      "name",
+      "description",
+      "science",
+      "keywords",
+      "developed_by",
+      "persistent_id",
+      "relationships",
+      "io_contract",
+      "extension",
+      "atlas"
+    ],
     "supports_accessibility": "Yes",
     "supports_ai_usability": "No",
     "supports_discoverability": "Yes",
     "supports_governed_use": "No",
     "supports_interoperability": "No",
-    "supports_reusability": "No"
+    "supports_reusability": "No",
+    "use_governance": {
+      "policy_url": "https://hrkoyama.github.io/rights/",
+      "scope": "Consult original per-resource terms before reuse. No blanket permission for AI training or third-party redistribution is inferred."
+    }
   },
   "id": "NMA-P-000078",
   "io_contract": {
@@ -265,11 +307,21 @@
     "problem",
     "langevin-harmonic",
     "Langevin温度制御：正準分布・刻み偏り・時間相関",
-    "Langevin thermostat: canonical distributions, timestep bias and correlation"
+    "Langevin thermostat: canonical distributions, timestep bias and correlation",
+    "NMA-P-000078"
   ],
   "last_updated": "2026-12-21",
+  "license": {
+    "name": "Per-resource terms; no blanket license asserted",
+    "spdx_id": "NOASSERTION",
+    "url": "https://hrkoyama.github.io/rights/"
+  },
   "name": "Langevin thermostat: canonical distributions, timestep bias and correlation",
   "persistent_id": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#NMA-P-000078",
+  "provider": {
+    "organization": "NaN — Numerical Methods Atlas",
+    "url": "https://hrkoyama.github.io/numerical-methods-atlas/"
+  },
   "relationships": [
     {
       "target": "NMA-C-000026",
@@ -302,7 +354,7 @@
 
 # Langevin thermostat: canonical distributions, timestep bias and correlation
 
-Metadata record describing an atlas problem resource. Source-preserving metadata for problem langevin-harmonic. See the original record for evidence and limitations.
+NaN metadata entry for the problem "Langevin thermostat: canonical distributions, timestep bias and correlation". Reading chapter: validation-models. Published availability label: saved-output. Related fixed execution: CSVR versus Langevin: distributions, fluctuations and correlations of two harmonic modes. Related fixed execution: OU weak moments with joint Brownian coupling. Related execution scope (not a general validation claim): CSVR versus Langevin: distributions, fluctuations and correlations of two harmonic modes: Compare global CSVR with local Langevin on two nondegenerate modes using the same OBABO splitting. Record position, momentum, temperature and total-energy distributions, fluctuations and correlations.
 
 ## Identity and scope
 

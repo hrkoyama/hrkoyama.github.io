@@ -2,8 +2,17 @@
 {
   "atlas": {
     "description": {
-      "en": "Source-preserving metadata for reference-solution srmhd-alfven. See the original record for evidence and limitations."
+      "en": "NaN metadata entry for the reference solution \"SRMHD circular wave: finite-amplitude exact family and independent tensor integration\". Flat spacetime,c=4pi=1,gamma4/3,rho=p=Bx=eta1, exact-family vx0. Rescale the original2pi period to a unit domain;64/128/256 cells,periodic,t=1/vA. Normal Bx is fixed in1D. Use the closed nonlinear Alfven-speed formula. Independently form conserved quantities/fluxes from point primitives through the stress tensor; qualify Gauss integration and complex-step PDE residuals. Rescale the original2pi period to the unit interval. Reference the finite-amplitude exact family checked in selected original sections, evolved with an independent lower-order HLL/MUSCL scheme. This does not reproduce ECHO or its error tables. Constant-Bx1D and its x-t picture do not validate multidimensional divergence control,generic RMHD shocks or GR. Reference type: analytic. Model identifier: srmhd. Reference formula: K=rho*h+B0^2*(1+eta^2); vA^2=2*B0^2/(K+sqrt(K^2-4*eta^2*B0^4)); (By,Bz)=eta*B0*(cos(2*pi*(x-vA*t)),sin(2*pi*(x-vA*t))); (vy,vz)=-vA*(By,Bz)/B0. Published parameters: {\"Bx\": 1, \"eta\": 1, \"gamma\": 1.3333333333333333, \"grids\": [64, 128, 256], \"normal_B_fixed_in_1D\": true, \"periods\": 1, \"pressure\": 1, \"rho\": 1, \"spatial_dimension\": 1, \"time\": \"1/vA\"}."
     },
+    "discovery_description_sources": [
+      "/atlas/name",
+      "/atlas/records/0/assumptions",
+      "/atlas/records/0/reference_scope",
+      "/atlas/records/0/kind",
+      "/atlas/records/0/model",
+      "/atlas/records/0/formula",
+      "/atlas/records/0/parameters"
+    ],
     "legacy_id": "srmhd-alfven",
     "metadata_author_scope": "Authors/contact describe the atlas metadata, not authorship of third-party publications or software.",
     "missing_metadata": [
@@ -18,6 +27,9 @@
     "name": {
       "en": "SRMHD circular wave: finite-amplitude exact family and independent tensor integration",
       "ja": "SRMHD円偏波：有限振幅厳密族と独立テンソル積分"
+    },
+    "original_metadata_description": {
+      "en": "Source-preserving metadata for reference-solution srmhd-alfven. See the original record for evidence and limitations."
     },
     "records": [
       {
@@ -179,7 +191,7 @@
     },
     "verification_scope": "Metadata conversion only. Saved results are inherited evidence; no new scientific execution or full-text review."
   },
-  "description": "Metadata record describing an atlas reference-solution resource. Source-preserving metadata for reference-solution srmhd-alfven. See the original record for evidence and limitations.",
+  "description": "NaN metadata entry for the reference solution \"SRMHD circular wave: finite-amplitude exact family and independent tensor integration\". Flat spacetime,c=4pi=1,gamma4/3,rho=p=Bx=eta1, exact-family vx0. Rescale the original2pi period to a unit domain;64/128/256 cells,periodic,t=1/vA. Normal Bx is fixed in1D. Use the closed nonlinear Alfven-speed formula. Independently form conserved quantities/fluxes from point primitives through the stress tensor; qualify Gauss integration and complex-step PDE residuals. Rescale the original2pi period to the unit interval. Reference the finite-amplitude exact family checked in selected original sections, evolved with an independent lower-order HLL/MUSCL scheme. This does not reproduce ECHO or its error tables. Constant-Bx1D and its x-t picture do not validate multidimensional divergence control,generic RMHD shocks or GR. Reference type: analytic. Model identifier: srmhd. Reference formula: K=rho*h+B0^2*(1+eta^2); vA^2=2*B0^2/(K+sqrt(K^2-4*eta^2*B0^4)); (By,Bz)=eta*B0*(cos(2*pi*(x-vA*t)),sin(2*pi*(x-vA*t))); (vy,vz)=-vA*(By,Bz)/B0. Published parameters: {\"Bx\": 1, \"eta\": 1, \"gamma\": 1.3333333333333333, \"grids\": [64, 128, 256], \"normal_B_fixed_in_1D\": true, \"periods\": 1, \"pressure\": 1, \"rho\": 1, \"spatial_dimension\": 1, \"time\": \"1/vA\"}.",
   "developed_by": [
     "Hiroshi Koyama (NaN metadata)"
   ],
@@ -192,6 +204,12 @@
         "access_level": "Open"
       }
     },
+    "citation": {
+      "scope": "Metadata entry; underlying sources retain their own authorship and citations.",
+      "title": "SRMHD circular wave: finite-amplitude exact family and independent tensor integration",
+      "url": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#nma-reference-solution-srmhd-alfven"
+    },
+    "coverage": "Resource metadata for reference-solution srmhd-alfven. Original Japanese/English records and scientific evidence scope are retained.",
     "discoverability": {
       "authors": [
         {
@@ -254,12 +272,13 @@
         "updated_date": "2026-12-21"
       },
       "dataset_description": {
-        "dataset_summary": "Metadata record for reference-solution srmhd-alfven. Original scientific scope and rights are retained.",
+        "dataset_summary": "NaN metadata entry for the reference solution \"SRMHD circular wave: finite-amplitude exact family and independent tensor integration\". Flat spacetime,c=4pi=1,gamma4/3,rho=p=Bx=eta1, exact-family vx0. Rescale the original2pi period to a unit domain;64/128/256 cells,periodic,t=1/vA. Normal Bx is fixed in1D. Use the closed nonlinear Alfven-speed formula. Independently form conserved quantities/fluxes from point primitives through the stress tensor; qualify Gauss integration and complex-step PDE residuals. Rescale the original2pi period to the unit interval. Reference the finite-amplitude exact family checked in selected original sections, evolved with an independent lower-order HLL/MUSCL scheme. This does not reproduce ECHO or its error tables. Constant-Bx1D and its x-t picture do not validate multidimensional divergence control,generic RMHD shocks or GR. Reference type: analytic. Model identifier: srmhd. Reference formula: K=rho*h+B0^2*(1+eta^2); vA^2=2*B0^2/(K+sqrt(K^2-4*eta^2*B0^4)); (By,Bz)=eta*B0*(cos(2*pi*(x-vA*t)),sin(2*pi*(x-vA*t))); (vy,vz)=-vA*(By,Bz)/B0. Published parameters: {\"Bx\": 1, \"eta\": 1, \"gamma\": 1.3333333333333333, \"grids\": [64, 128, 256], \"normal_B_fixed_in_1D\": true, \"periods\": 1, \"pressure\": 1, \"rho\": 1, \"spatial_dimension\": 1, \"time\": \"1/vA\"}.",
         "keywords": [
           "reference-solution",
           "srmhd-alfven",
           "SRMHD円偏波：有限振幅厳密族と独立テンソル積分",
-          "SRMHD circular wave: finite-amplitude exact family and independent tensor integration"
+          "SRMHD circular wave: finite-amplitude exact family and independent tensor integration",
+          "nma-reference-solution-srmhd-alfven"
         ]
       },
       "dataset_publisher": {
@@ -289,12 +308,36 @@
         "state": "Published"
       }
     },
+    "encoding": "UTF-8",
+    "formats": [
+      "JSON",
+      "Markdown"
+    ],
+    "product_type": "Data",
+    "schema_fields": [
+      "xCard",
+      "id",
+      "name",
+      "description",
+      "science",
+      "keywords",
+      "developed_by",
+      "persistent_id",
+      "relationships",
+      "io_contract",
+      "extension",
+      "atlas"
+    ],
     "supports_accessibility": "Yes",
     "supports_ai_usability": "No",
     "supports_discoverability": "Yes",
     "supports_governed_use": "No",
     "supports_interoperability": "No",
-    "supports_reusability": "No"
+    "supports_reusability": "No",
+    "use_governance": {
+      "policy_url": "https://hrkoyama.github.io/rights/",
+      "scope": "Consult original per-resource terms before reuse. No blanket permission for AI training or third-party redistribution is inferred."
+    }
   },
   "id": "nma-reference-solution-srmhd-alfven",
   "io_contract": {
@@ -315,11 +358,21 @@
     "reference-solution",
     "srmhd-alfven",
     "SRMHD円偏波：有限振幅厳密族と独立テンソル積分",
-    "SRMHD circular wave: finite-amplitude exact family and independent tensor integration"
+    "SRMHD circular wave: finite-amplitude exact family and independent tensor integration",
+    "nma-reference-solution-srmhd-alfven"
   ],
   "last_updated": "2026-12-21",
+  "license": {
+    "name": "Per-resource terms; no blanket license asserted",
+    "spdx_id": "NOASSERTION",
+    "url": "https://hrkoyama.github.io/rights/"
+  },
   "name": "SRMHD circular wave: finite-amplitude exact family and independent tensor integration",
   "persistent_id": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#nma-reference-solution-srmhd-alfven",
+  "provider": {
+    "organization": "NaN — Numerical Methods Atlas",
+    "url": "https://hrkoyama.github.io/numerical-methods-atlas/"
+  },
   "relationships": [],
   "science": [
     "applied-mathematics",
@@ -336,7 +389,7 @@
 
 # SRMHD circular wave: finite-amplitude exact family and independent tensor integration
 
-Metadata record describing an atlas reference-solution resource. Source-preserving metadata for reference-solution srmhd-alfven. See the original record for evidence and limitations.
+NaN metadata entry for the reference solution "SRMHD circular wave: finite-amplitude exact family and independent tensor integration". Flat spacetime,c=4pi=1,gamma4/3,rho=p=Bx=eta1, exact-family vx0. Rescale the original2pi period to a unit domain;64/128/256 cells,periodic,t=1/vA. Normal Bx is fixed in1D. Use the closed nonlinear Alfven-speed formula. Independently form conserved quantities/fluxes from point primitives through the stress tensor; qualify Gauss integration and complex-step PDE residuals. Rescale the original2pi period to the unit interval. Reference the finite-amplitude exact family checked in selected original sections, evolved with an independent lower-order HLL/MUSCL scheme. This does not reproduce ECHO or its error tables. Constant-Bx1D and its x-t picture do not validate multidimensional divergence control,generic RMHD shocks or GR. Reference type: analytic. Model identifier: srmhd. Reference formula: K=rho*h+B0^2*(1+eta^2); vA^2=2*B0^2/(K+sqrt(K^2-4*eta^2*B0^4)); (By,Bz)=eta*B0*(cos(2*pi*(x-vA*t)),sin(2*pi*(x-vA*t))); (vy,vz)=-vA*(By,Bz)/B0. Published parameters: {"Bx": 1, "eta": 1, "gamma": 1.3333333333333333, "grids": [64, 128, 256], "normal_B_fixed_in_1D": true, "periods": 1, "pressure": 1, "rho": 1, "spatial_dimension": 1, "time": "1/vA"}.
 
 ## Identity and scope
 

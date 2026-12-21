@@ -2,8 +2,18 @@
 {
   "atlas": {
     "description": {
-      "en": "Source-preserving metadata for chapter validation-lbm-taylor-green. See the original record for evidence and limitations."
+      "en": "NaN metadata entry for the chapter \"LBM Taylor–Green vortex and finite-Mach errors\". Linked methods: D2Q9–BGK collision and streaming. Linked equations: This execution’s formulation and conditions; Isothermal lattice BGK; Incompressible Navier–Stokes. Scope of linked resources: Standard BGK and fully periodic streaming. Convert/gauge pressure ascs²(rho−meanrho)(dx/dt)². No analytic field injection after initialization; independently qualify the continuum field by Fourier differentiation. Linked references: LBM Taylor–Green vortex: coupled grid/time/Mach sensitivity; LBM Taylor–Green vortex: coupled grid/time/Mach sensitivity — references and checks; Viscous flow / 2D Taylor–Green; LBM Taylor–Green vortex: coupled grid/time/Mach sensitivity; Periodic Taylor–Green vortex — references and comparison conditions; Viscous flow / 2D Taylor–Green; LBM Taylor–Green vortex: coupled grid/time/Mach sensitivity. Scope of linked resources: Analytic reference Periodic[0,2pi)²,nu.1,baseU.2,N24/32/64,dt=.2dx²,tau.56,T=.2pi²and144/256/1024steps. Add N32/U.4,.8andN32/U.2/dt=.1dx²/tau.53/512steps. Use pressure-consistent initial density. Scope of linked resources: Evolve a nonlinear periodic2D vortex and save velocity/pressure/energy errors against the continuous analytic field. Distinguish amplitude probes from a fixed-grid coupled-step probe. Scope of linked resources: The saved validation figure for this execution itself."
     },
+    "discovery_description_sources": [
+      "/atlas/name",
+      "/atlas/records/0/resource_navigation/groups/methods",
+      "/atlas/records/0/resource_navigation/groups/equations",
+      "/atlas/records/0/resource_navigation/groups/equations",
+      "/atlas/records/0/resource_navigation/groups/references",
+      "/atlas/records/0/resource_navigation/groups/references",
+      "/atlas/records/0/resource_navigation/groups/code",
+      "/atlas/records/0/resource_navigation/groups/figures"
+    ],
     "legacy_id": "validation-lbm-taylor-green",
     "metadata_author_scope": "Authors/contact describe the atlas metadata, not authorship of third-party publications or software.",
     "missing_metadata": [
@@ -18,6 +28,9 @@
     "name": {
       "en": "LBM Taylor–Green vortex and finite-Mach errors",
       "ja": "LBMのTaylor–Green渦と低Mach誤差"
+    },
+    "original_metadata_description": {
+      "en": "Source-preserving metadata for chapter validation-lbm-taylor-green. See the original record for evidence and limitations."
     },
     "records": [
       {
@@ -383,7 +396,7 @@
     },
     "verification_scope": "Metadata conversion only. Saved results are inherited evidence; no new scientific execution or full-text review."
   },
-  "description": "Metadata record describing an atlas chapter resource. Source-preserving metadata for chapter validation-lbm-taylor-green. See the original record for evidence and limitations.",
+  "description": "NaN metadata entry for the chapter \"LBM Taylor–Green vortex and finite-Mach errors\". Linked methods: D2Q9–BGK collision and streaming. Linked equations: This execution’s formulation and conditions; Isothermal lattice BGK; Incompressible Navier–Stokes. Scope of linked resources: Standard BGK and fully periodic streaming. Convert/gauge pressure ascs²(rho−meanrho)(dx/dt)². No analytic field injection after initialization; independently qualify the continuum field by Fourier differentiation. Linked references: LBM Taylor–Green vortex: coupled grid/time/Mach sensitivity; LBM Taylor–Green vortex: coupled grid/time/Mach sensitivity — references and checks; Viscous flow / 2D Taylor–Green; LBM Taylor–Green vortex: coupled grid/time/Mach sensitivity; Periodic Taylor–Green vortex — references and comparison conditions; Viscous flow / 2D Taylor–Green; LBM Taylor–Green vortex: coupled grid/time/Mach sensitivity. Scope of linked resources: Analytic reference Periodic[0,2pi)²,nu.1,baseU.2,N24/32/64,dt=.2dx²,tau.56,T=.2pi²and144/256/1024steps. Add N32/U.4,.8andN32/U.2/dt=.1dx²/tau.53/512steps. Use pressure-consistent initial density. Scope of linked resources: Evolve a nonlinear periodic2D vortex and save velocity/pressure/energy errors against the continuous analytic field. Distinguish amplitude probes from a fixed-grid coupled-step probe. Scope of linked resources: The saved validation figure for this execution itself.",
   "developed_by": [
     "Hiroshi Koyama (NaN metadata)"
   ],
@@ -396,6 +409,12 @@
         "access_level": "Open"
       }
     },
+    "citation": {
+      "scope": "Metadata entry; underlying sources retain their own authorship and citations.",
+      "title": "LBM Taylor–Green vortex and finite-Mach errors",
+      "url": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#nma-chapter-validation-lbm-taylor-green"
+    },
+    "coverage": "Resource metadata for chapter validation-lbm-taylor-green. Original Japanese/English records and scientific evidence scope are retained.",
     "discoverability": {
       "authors": [
         {
@@ -458,12 +477,13 @@
         "updated_date": "2026-12-21"
       },
       "dataset_description": {
-        "dataset_summary": "Metadata record for chapter validation-lbm-taylor-green. Original scientific scope and rights are retained.",
+        "dataset_summary": "NaN metadata entry for the chapter \"LBM Taylor–Green vortex and finite-Mach errors\". Linked methods: D2Q9–BGK collision and streaming. Linked equations: This execution’s formulation and conditions; Isothermal lattice BGK; Incompressible Navier–Stokes. Scope of linked resources: Standard BGK and fully periodic streaming. Convert/gauge pressure ascs²(rho−meanrho)(dx/dt)². No analytic field injection after initialization; independently qualify the continuum field by Fourier differentiation. Linked references: LBM Taylor–Green vortex: coupled grid/time/Mach sensitivity; LBM Taylor–Green vortex: coupled grid/time/Mach sensitivity — references and checks; Viscous flow / 2D Taylor–Green; LBM Taylor–Green vortex: coupled grid/time/Mach sensitivity; Periodic Taylor–Green vortex — references and comparison conditions; Viscous flow / 2D Taylor–Green; LBM Taylor–Green vortex: coupled grid/time/Mach sensitivity. Scope of linked resources: Analytic reference Periodic[0,2pi)²,nu.1,baseU.2,N24/32/64,dt=.2dx²,tau.56,T=.2pi²and144/256/1024steps. Add N32/U.4,.8andN32/U.2/dt=.1dx²/tau.53/512steps. Use pressure-consistent initial density. Scope of linked resources: Evolve a nonlinear periodic2D vortex and save velocity/pressure/energy errors against the continuous analytic field. Distinguish amplitude probes from a fixed-grid coupled-step probe. Scope of linked resources: The saved validation figure for this execution itself.",
         "keywords": [
           "chapter",
           "validation-lbm-taylor-green",
           "LBMのTaylor–Green渦と低Mach誤差",
-          "LBM Taylor–Green vortex and finite-Mach errors"
+          "LBM Taylor–Green vortex and finite-Mach errors",
+          "nma-chapter-validation-lbm-taylor-green"
         ]
       },
       "dataset_publisher": {
@@ -493,12 +513,36 @@
         "state": "Published"
       }
     },
+    "encoding": "UTF-8",
+    "formats": [
+      "JSON",
+      "Markdown"
+    ],
+    "product_type": "Data",
+    "schema_fields": [
+      "xCard",
+      "id",
+      "name",
+      "description",
+      "science",
+      "keywords",
+      "developed_by",
+      "persistent_id",
+      "relationships",
+      "io_contract",
+      "extension",
+      "atlas"
+    ],
     "supports_accessibility": "Yes",
     "supports_ai_usability": "No",
     "supports_discoverability": "Yes",
     "supports_governed_use": "No",
     "supports_interoperability": "No",
-    "supports_reusability": "No"
+    "supports_reusability": "No",
+    "use_governance": {
+      "policy_url": "https://hrkoyama.github.io/rights/",
+      "scope": "Consult original per-resource terms before reuse. No blanket permission for AI training or third-party redistribution is inferred."
+    }
   },
   "id": "nma-chapter-validation-lbm-taylor-green",
   "io_contract": {
@@ -519,11 +563,21 @@
     "chapter",
     "validation-lbm-taylor-green",
     "LBMのTaylor–Green渦と低Mach誤差",
-    "LBM Taylor–Green vortex and finite-Mach errors"
+    "LBM Taylor–Green vortex and finite-Mach errors",
+    "nma-chapter-validation-lbm-taylor-green"
   ],
   "last_updated": "2026-12-21",
+  "license": {
+    "name": "Per-resource terms; no blanket license asserted",
+    "spdx_id": "NOASSERTION",
+    "url": "https://hrkoyama.github.io/rights/"
+  },
   "name": "LBM Taylor–Green vortex and finite-Mach errors",
   "persistent_id": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#nma-chapter-validation-lbm-taylor-green",
+  "provider": {
+    "organization": "NaN — Numerical Methods Atlas",
+    "url": "https://hrkoyama.github.io/numerical-methods-atlas/"
+  },
   "relationships": [],
   "science": [
     "applied-mathematics",
@@ -540,7 +594,7 @@
 
 # LBM Taylor–Green vortex and finite-Mach errors
 
-Metadata record describing an atlas chapter resource. Source-preserving metadata for chapter validation-lbm-taylor-green. See the original record for evidence and limitations.
+NaN metadata entry for the chapter "LBM Taylor–Green vortex and finite-Mach errors". Linked methods: D2Q9–BGK collision and streaming. Linked equations: This execution’s formulation and conditions; Isothermal lattice BGK; Incompressible Navier–Stokes. Scope of linked resources: Standard BGK and fully periodic streaming. Convert/gauge pressure ascs²(rho−meanrho)(dx/dt)². No analytic field injection after initialization; independently qualify the continuum field by Fourier differentiation. Linked references: LBM Taylor–Green vortex: coupled grid/time/Mach sensitivity; LBM Taylor–Green vortex: coupled grid/time/Mach sensitivity — references and checks; Viscous flow / 2D Taylor–Green; LBM Taylor–Green vortex: coupled grid/time/Mach sensitivity; Periodic Taylor–Green vortex — references and comparison conditions; Viscous flow / 2D Taylor–Green; LBM Taylor–Green vortex: coupled grid/time/Mach sensitivity. Scope of linked resources: Analytic reference Periodic[0,2pi)²,nu.1,baseU.2,N24/32/64,dt=.2dx²,tau.56,T=.2pi²and144/256/1024steps. Add N32/U.4,.8andN32/U.2/dt=.1dx²/tau.53/512steps. Use pressure-consistent initial density. Scope of linked resources: Evolve a nonlinear periodic2D vortex and save velocity/pressure/energy errors against the continuous analytic field. Distinguish amplitude probes from a fixed-grid coupled-step probe. Scope of linked resources: The saved validation figure for this execution itself.
 
 ## Identity and scope
 

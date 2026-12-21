@@ -2,9 +2,14 @@
 {
   "atlas": {
     "description": {
-      "en": "Demonstrate RHF, MP2 and finite-basis FCI for a tiny fixed three-center H3+ molecule.",
+      "en": "Metadata record describing an atlas case resource. Demonstrate RHF, MP2 and finite-basis FCI for a tiny fixed three-center H3+ molecule. These additional validation supplements are managed separately from the common 22-example registry. Receipts cover independent ZIP extraction, tests and every fixed input within each group. Changes of settings, methods or step sizes do not add independent physical problems. Two electrons/3 explicit s orbitals, one fixed non-symmetric triangle. Molecular DFT, CC and general multireference/large molecules remain unimplemented tails. One H3+ geometry[(0,0,0),(1.5,0,0),(.5,1.5,0)]bohr, charge+1,2electrons/3s orbitals; energies in hartree.",
       "ja": "固定三角形H3+の3中心小分子で、RHF/MP2/有限基底FCIを示します。"
     },
+    "discovery_description_sources": [
+      "/atlas/name",
+      "/atlas/records/0/scope",
+      "/atlas/records/0/assumptions"
+    ],
     "identity": {
       "current_revision": "00",
       "id": "NMA-C-000069",
@@ -103,6 +108,10 @@
     "name": {
       "en": "A tiny three-center H3+ RHF / MP2 / FCI example",
       "ja": "3中心H3+の小RHF/MP2/FCI模型"
+    },
+    "original_metadata_description": {
+      "en": "Demonstrate RHF, MP2 and finite-basis FCI for a tiny fixed three-center H3+ molecule.",
+      "ja": "固定三角形H3+の3中心小分子で、RHF/MP2/有限基底FCIを示します。"
     },
     "records": [
       {
@@ -1387,7 +1396,7 @@
     },
     "verification_scope": "Metadata conversion only. Saved results are inherited evidence; no new scientific execution or full-text review."
   },
-  "description": "Metadata record describing an atlas case resource. Demonstrate RHF, MP2 and finite-basis FCI for a tiny fixed three-center H3+ molecule.",
+  "description": "Metadata record describing an atlas case resource. Demonstrate RHF, MP2 and finite-basis FCI for a tiny fixed three-center H3+ molecule. These additional validation supplements are managed separately from the common 22-example registry. Receipts cover independent ZIP extraction, tests and every fixed input within each group. Changes of settings, methods or step sizes do not add independent physical problems. Two electrons/3 explicit s orbitals, one fixed non-symmetric triangle. Molecular DFT, CC and general multireference/large molecules remain unimplemented tails. One H3+ geometry[(0,0,0),(1.5,0,0),(.5,1.5,0)]bohr, charge+1,2electrons/3s orbitals; energies in hartree.",
   "developed_by": [
     "Hiroshi Koyama (NaN metadata)"
   ],
@@ -1400,6 +1409,12 @@
         "access_level": "Open"
       }
     },
+    "citation": {
+      "scope": "Metadata entry; underlying sources retain their own authorship and citations.",
+      "title": "A tiny three-center H3+ RHF / MP2 / FCI example",
+      "url": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#NMA-C-000069"
+    },
+    "coverage": "Resource metadata for case h3plus-mp2-fci. Original Japanese/English records and scientific evidence scope are retained.",
     "discoverability": {
       "authors": [
         {
@@ -1462,7 +1477,7 @@
         "updated_date": "2026-12-21"
       },
       "dataset_description": {
-        "dataset_summary": "Metadata record for case h3plus-mp2-fci. Original scientific scope and rights are retained.",
+        "dataset_summary": "Metadata record describing an atlas case resource. Demonstrate RHF, MP2 and finite-basis FCI for a tiny fixed three-center H3+ molecule. These additional validation supplements are managed separately from the common 22-example registry. Receipts cover independent ZIP extraction, tests and every fixed input within each group. Changes of settings, methods or step sizes do not add independent physical problems. Two electrons/3 explicit s orbitals, one fixed non-symmetric triangle. Molecular DFT, CC and general multireference/large molecules remain unimplemented tails. One H3+ geometry[(0,0,0),(1.5,0,0),(.5,1.5,0)]bohr, charge+1,2electrons/3s orbitals; energies in hartree.",
         "keywords": [
           "case",
           "h3plus-mp2-fci",
@@ -1471,7 +1486,8 @@
           "hartree-fock",
           "mp2",
           "configuration-interaction",
-          "scf"
+          "scf",
+          "NMA-C-000069"
         ]
       },
       "dataset_publisher": {
@@ -1501,12 +1517,36 @@
         "state": "Published"
       }
     },
+    "encoding": "UTF-8",
+    "formats": [
+      "JSON",
+      "Markdown"
+    ],
+    "product_type": "Data",
+    "schema_fields": [
+      "xCard",
+      "id",
+      "name",
+      "description",
+      "science",
+      "keywords",
+      "developed_by",
+      "persistent_id",
+      "relationships",
+      "io_contract",
+      "extension",
+      "atlas"
+    ],
     "supports_accessibility": "Yes",
     "supports_ai_usability": "No",
     "supports_discoverability": "Yes",
     "supports_governed_use": "No",
     "supports_interoperability": "No",
-    "supports_reusability": "No"
+    "supports_reusability": "No",
+    "use_governance": {
+      "policy_url": "https://hrkoyama.github.io/rights/",
+      "scope": "Consult original per-resource terms before reuse. No blanket permission for AI training or third-party redistribution is inferred."
+    }
   },
   "id": "NMA-C-000069",
   "io_contract": {
@@ -1531,11 +1571,21 @@
     "hartree-fock",
     "mp2",
     "configuration-interaction",
-    "scf"
+    "scf",
+    "NMA-C-000069"
   ],
   "last_updated": "2026-12-21",
+  "license": {
+    "name": "Per-resource terms; no blanket license asserted",
+    "spdx_id": "NOASSERTION",
+    "url": "https://hrkoyama.github.io/rights/"
+  },
   "name": "A tiny three-center H3+ RHF / MP2 / FCI example",
   "persistent_id": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#NMA-C-000069",
+  "provider": {
+    "organization": "NaN — Numerical Methods Atlas",
+    "url": "https://hrkoyama.github.io/numerical-methods-atlas/"
+  },
   "relationships": [
     {
       "target": "NMA-P-000055",
@@ -1583,7 +1633,7 @@
 
 # A tiny three-center H3+ RHF / MP2 / FCI example
 
-Metadata record describing an atlas case resource. Demonstrate RHF, MP2 and finite-basis FCI for a tiny fixed three-center H3+ molecule.
+Metadata record describing an atlas case resource. Demonstrate RHF, MP2 and finite-basis FCI for a tiny fixed three-center H3+ molecule. These additional validation supplements are managed separately from the common 22-example registry. Receipts cover independent ZIP extraction, tests and every fixed input within each group. Changes of settings, methods or step sizes do not add independent physical problems. Two electrons/3 explicit s orbitals, one fixed non-symmetric triangle. Molecular DFT, CC and general multireference/large molecules remain unimplemented tails. One H3+ geometry[(0,0,0),(1.5,0,0),(.5,1.5,0)]bohr, charge+1,2electrons/3s orbitals; energies in hartree.
 
 ## Identity and scope
 

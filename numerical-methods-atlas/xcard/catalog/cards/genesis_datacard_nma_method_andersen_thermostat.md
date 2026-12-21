@@ -2,9 +2,13 @@
 {
   "atlas": {
     "description": {
-      "en": "Represent stochastic heat-bath collisions by redrawing selected particle velocities from a Maxwell–Boltzmann distribution.",
+      "en": "Metadata record describing an atlas method resource. Represent stochastic heat-bath collisions by redrawing selected particle velocities from a Maxwell–Boltzmann distribution. Comparative reading is available. No dedicated implementation or numerical verification result is provided yet.",
       "ja": "熱浴との確率的衝突を表し、選ばれた粒子の速度をMaxwell–Boltzmann分布から引き直す。"
     },
+    "discovery_description_sources": [
+      "/atlas/name",
+      "/atlas/records/0/limitations"
+    ],
     "legacy_id": "andersen-thermostat",
     "metadata_author_scope": "Authors/contact describe the atlas metadata, not authorship of third-party publications or software.",
     "missing_metadata": [
@@ -19,6 +23,10 @@
     "name": {
       "en": "Andersen thermostat",
       "ja": "Andersenサーモスタット"
+    },
+    "original_metadata_description": {
+      "en": "Represent stochastic heat-bath collisions by redrawing selected particle velocities from a Maxwell–Boltzmann distribution.",
+      "ja": "熱浴との確率的衝突を表し、選ばれた粒子の速度をMaxwell–Boltzmann分布から引き直す。"
     },
     "records": [
       {
@@ -104,7 +112,7 @@
     },
     "verification_scope": "Metadata conversion only. Saved results are inherited evidence; no new scientific execution or full-text review."
   },
-  "description": "Metadata record describing an atlas method resource. Represent stochastic heat-bath collisions by redrawing selected particle velocities from a Maxwell–Boltzmann distribution.",
+  "description": "Metadata record describing an atlas method resource. Represent stochastic heat-bath collisions by redrawing selected particle velocities from a Maxwell–Boltzmann distribution. Comparative reading is available. No dedicated implementation or numerical verification result is provided yet.",
   "developed_by": [
     "Hiroshi Koyama (NaN metadata)"
   ],
@@ -117,6 +125,12 @@
         "access_level": "Open"
       }
     },
+    "citation": {
+      "scope": "Metadata entry; underlying sources retain their own authorship and citations.",
+      "title": "Andersen thermostat",
+      "url": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#nma-method-andersen-thermostat"
+    },
+    "coverage": "Resource metadata for method andersen-thermostat. Original Japanese/English records and scientific evidence scope are retained.",
     "discoverability": {
       "authors": [
         {
@@ -179,14 +193,15 @@
         "updated_date": "2026-12-21"
       },
       "dataset_description": {
-        "dataset_summary": "Metadata record for method andersen-thermostat. Original scientific scope and rights are retained.",
+        "dataset_summary": "Metadata record describing an atlas method resource. Represent stochastic heat-bath collisions by redrawing selected particle velocities from a Maxwell–Boltzmann distribution. Comparative reading is available. No dedicated implementation or numerical verification result is provided yet.",
         "keywords": [
           "method",
           "andersen-thermostat",
           "Andersenサーモスタット",
           "Andersen thermostat",
           "アンダーセン",
-          "stochastic collisions"
+          "stochastic collisions",
+          "nma-method-andersen-thermostat"
         ]
       },
       "dataset_publisher": {
@@ -216,12 +231,36 @@
         "state": "Published"
       }
     },
+    "encoding": "UTF-8",
+    "formats": [
+      "JSON",
+      "Markdown"
+    ],
+    "product_type": "Data",
+    "schema_fields": [
+      "xCard",
+      "id",
+      "name",
+      "description",
+      "science",
+      "keywords",
+      "developed_by",
+      "persistent_id",
+      "relationships",
+      "io_contract",
+      "extension",
+      "atlas"
+    ],
     "supports_accessibility": "Yes",
     "supports_ai_usability": "No",
     "supports_discoverability": "Yes",
     "supports_governed_use": "No",
     "supports_interoperability": "No",
-    "supports_reusability": "No"
+    "supports_reusability": "No",
+    "use_governance": {
+      "policy_url": "https://hrkoyama.github.io/rights/",
+      "scope": "Consult original per-resource terms before reuse. No blanket permission for AI training or third-party redistribution is inferred."
+    }
   },
   "id": "nma-method-andersen-thermostat",
   "io_contract": {
@@ -244,11 +283,21 @@
     "Andersenサーモスタット",
     "Andersen thermostat",
     "アンダーセン",
-    "stochastic collisions"
+    "stochastic collisions",
+    "nma-method-andersen-thermostat"
   ],
   "last_updated": "2026-12-21",
+  "license": {
+    "name": "Per-resource terms; no blanket license asserted",
+    "spdx_id": "NOASSERTION",
+    "url": "https://hrkoyama.github.io/rights/"
+  },
   "name": "Andersen thermostat",
   "persistent_id": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#nma-method-andersen-thermostat",
+  "provider": {
+    "organization": "NaN — Numerical Methods Atlas",
+    "url": "https://hrkoyama.github.io/numerical-methods-atlas/"
+  },
   "relationships": [],
   "science": [
     "applied-mathematics",
@@ -265,7 +314,7 @@
 
 # Andersen thermostat
 
-Metadata record describing an atlas method resource. Represent stochastic heat-bath collisions by redrawing selected particle velocities from a Maxwell–Boltzmann distribution.
+Metadata record describing an atlas method resource. Represent stochastic heat-bath collisions by redrawing selected particle velocities from a Maxwell–Boltzmann distribution. Comparative reading is available. No dedicated implementation or numerical verification result is provided yet.
 
 ## Identity and scope
 

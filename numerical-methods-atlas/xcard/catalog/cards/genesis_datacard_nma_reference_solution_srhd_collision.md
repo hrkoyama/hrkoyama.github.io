@@ -2,8 +2,16 @@
 {
   "atlas": {
     "description": {
-      "en": "Source-preserving metadata for reference-solution srhd-collision. See the original record for evidence and limitations."
+      "en": "NaN metadata entry for the reference solution \"Relativistic symmetric collision: specialized two-shock Taub reference\". c=1,gamma5/3,rho1,p.1,opposite normal v±.3,B0. Domain[0,1], initial jump .5,t=.3,96/192/384 cells. Constant extrapolation boundaries before shocks reach endpoints. Solve the pressure root from Taub adiabat and relative-velocity relations for the identical resting star states and shock speeds, then integrate the piecewise-constant exact conserved field over cells. The contact degenerates; this is not a general three-wave Riemann solver. Distinguish the independently written specialized semi-analytic two-shock reference from separate scalar-pressure SRHD recovery/flux checks of actual final states. E includes rest mass. Mild fixed inputs do not validate generic RMHD shocks,extreme Lorentz factors or original numerical tables. Pictures show1D space-time fields. Model identifier: srhd. Reference formula: h_b^2-h_a^2=(p_b-p_a)*(h_b/rho_b+h_a/rho_a); v0^2=(p_b-p_a)*(e_b-e_a)/((e_a+p_b)*(e_b+p_a)); shock positions=.5 +/- Vs*t. Published parameters: {\"Bx\": 0, \"energy_includes_rest_mass\": true, \"gamma\": 1.6666666666666667, \"grids\": [96, 192, 384], \"jump_position\": 0.5, \"opposite_speed\": 0.3, \"pressure\": 0.1, \"rho\": 1, \"spatial_dimension\": 1, \"time\": 0.3}."
     },
+    "discovery_description_sources": [
+      "/atlas/name",
+      "/atlas/records/0/assumptions",
+      "/atlas/records/0/reference_scope",
+      "/atlas/records/0/model",
+      "/atlas/records/0/formula",
+      "/atlas/records/0/parameters"
+    ],
     "legacy_id": "srhd-collision",
     "metadata_author_scope": "Authors/contact describe the atlas metadata, not authorship of third-party publications or software.",
     "missing_metadata": [
@@ -18,6 +26,9 @@
     "name": {
       "en": "Relativistic symmetric collision: specialized two-shock Taub reference",
       "ja": "相対論的対称衝突：特殊化した二衝撃波Taub参照"
+    },
+    "original_metadata_description": {
+      "en": "Source-preserving metadata for reference-solution srhd-collision. See the original record for evidence and limitations."
     },
     "records": [
       {
@@ -179,7 +190,7 @@
     },
     "verification_scope": "Metadata conversion only. Saved results are inherited evidence; no new scientific execution or full-text review."
   },
-  "description": "Metadata record describing an atlas reference-solution resource. Source-preserving metadata for reference-solution srhd-collision. See the original record for evidence and limitations.",
+  "description": "NaN metadata entry for the reference solution \"Relativistic symmetric collision: specialized two-shock Taub reference\". c=1,gamma5/3,rho1,p.1,opposite normal v±.3,B0. Domain[0,1], initial jump .5,t=.3,96/192/384 cells. Constant extrapolation boundaries before shocks reach endpoints. Solve the pressure root from Taub adiabat and relative-velocity relations for the identical resting star states and shock speeds, then integrate the piecewise-constant exact conserved field over cells. The contact degenerates; this is not a general three-wave Riemann solver. Distinguish the independently written specialized semi-analytic two-shock reference from separate scalar-pressure SRHD recovery/flux checks of actual final states. E includes rest mass. Mild fixed inputs do not validate generic RMHD shocks,extreme Lorentz factors or original numerical tables. Pictures show1D space-time fields. Model identifier: srhd. Reference formula: h_b^2-h_a^2=(p_b-p_a)*(h_b/rho_b+h_a/rho_a); v0^2=(p_b-p_a)*(e_b-e_a)/((e_a+p_b)*(e_b+p_a)); shock positions=.5 +/- Vs*t. Published parameters: {\"Bx\": 0, \"energy_includes_rest_mass\": true, \"gamma\": 1.6666666666666667, \"grids\": [96, 192, 384], \"jump_position\": 0.5, \"opposite_speed\": 0.3, \"pressure\": 0.1, \"rho\": 1, \"spatial_dimension\": 1, \"time\": 0.3}.",
   "developed_by": [
     "Hiroshi Koyama (NaN metadata)"
   ],
@@ -192,6 +203,12 @@
         "access_level": "Open"
       }
     },
+    "citation": {
+      "scope": "Metadata entry; underlying sources retain their own authorship and citations.",
+      "title": "Relativistic symmetric collision: specialized two-shock Taub reference",
+      "url": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#nma-reference-solution-srhd-collision"
+    },
+    "coverage": "Resource metadata for reference-solution srhd-collision. Original Japanese/English records and scientific evidence scope are retained.",
     "discoverability": {
       "authors": [
         {
@@ -254,12 +271,13 @@
         "updated_date": "2026-12-21"
       },
       "dataset_description": {
-        "dataset_summary": "Metadata record for reference-solution srhd-collision. Original scientific scope and rights are retained.",
+        "dataset_summary": "NaN metadata entry for the reference solution \"Relativistic symmetric collision: specialized two-shock Taub reference\". c=1,gamma5/3,rho1,p.1,opposite normal v±.3,B0. Domain[0,1], initial jump .5,t=.3,96/192/384 cells. Constant extrapolation boundaries before shocks reach endpoints. Solve the pressure root from Taub adiabat and relative-velocity relations for the identical resting star states and shock speeds, then integrate the piecewise-constant exact conserved field over cells. The contact degenerates; this is not a general three-wave Riemann solver. Distinguish the independently written specialized semi-analytic two-shock reference from separate scalar-pressure SRHD recovery/flux checks of actual final states. E includes rest mass. Mild fixed inputs do not validate generic RMHD shocks,extreme Lorentz factors or original numerical tables. Pictures show1D space-time fields. Model identifier: srhd. Reference formula: h_b^2-h_a^2=(p_b-p_a)*(h_b/rho_b+h_a/rho_a); v0^2=(p_b-p_a)*(e_b-e_a)/((e_a+p_b)*(e_b+p_a)); shock positions=.5 +/- Vs*t. Published parameters: {\"Bx\": 0, \"energy_includes_rest_mass\": true, \"gamma\": 1.6666666666666667, \"grids\": [96, 192, 384], \"jump_position\": 0.5, \"opposite_speed\": 0.3, \"pressure\": 0.1, \"rho\": 1, \"spatial_dimension\": 1, \"time\": 0.3}.",
         "keywords": [
           "reference-solution",
           "srhd-collision",
           "相対論的対称衝突：特殊化した二衝撃波Taub参照",
-          "Relativistic symmetric collision: specialized two-shock Taub reference"
+          "Relativistic symmetric collision: specialized two-shock Taub reference",
+          "nma-reference-solution-srhd-collision"
         ]
       },
       "dataset_publisher": {
@@ -289,12 +307,36 @@
         "state": "Published"
       }
     },
+    "encoding": "UTF-8",
+    "formats": [
+      "JSON",
+      "Markdown"
+    ],
+    "product_type": "Data",
+    "schema_fields": [
+      "xCard",
+      "id",
+      "name",
+      "description",
+      "science",
+      "keywords",
+      "developed_by",
+      "persistent_id",
+      "relationships",
+      "io_contract",
+      "extension",
+      "atlas"
+    ],
     "supports_accessibility": "Yes",
     "supports_ai_usability": "No",
     "supports_discoverability": "Yes",
     "supports_governed_use": "No",
     "supports_interoperability": "No",
-    "supports_reusability": "No"
+    "supports_reusability": "No",
+    "use_governance": {
+      "policy_url": "https://hrkoyama.github.io/rights/",
+      "scope": "Consult original per-resource terms before reuse. No blanket permission for AI training or third-party redistribution is inferred."
+    }
   },
   "id": "nma-reference-solution-srhd-collision",
   "io_contract": {
@@ -315,11 +357,21 @@
     "reference-solution",
     "srhd-collision",
     "相対論的対称衝突：特殊化した二衝撃波Taub参照",
-    "Relativistic symmetric collision: specialized two-shock Taub reference"
+    "Relativistic symmetric collision: specialized two-shock Taub reference",
+    "nma-reference-solution-srhd-collision"
   ],
   "last_updated": "2026-12-21",
+  "license": {
+    "name": "Per-resource terms; no blanket license asserted",
+    "spdx_id": "NOASSERTION",
+    "url": "https://hrkoyama.github.io/rights/"
+  },
   "name": "Relativistic symmetric collision: specialized two-shock Taub reference",
   "persistent_id": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#nma-reference-solution-srhd-collision",
+  "provider": {
+    "organization": "NaN — Numerical Methods Atlas",
+    "url": "https://hrkoyama.github.io/numerical-methods-atlas/"
+  },
   "relationships": [],
   "science": [
     "applied-mathematics",
@@ -336,7 +388,7 @@
 
 # Relativistic symmetric collision: specialized two-shock Taub reference
 
-Metadata record describing an atlas reference-solution resource. Source-preserving metadata for reference-solution srhd-collision. See the original record for evidence and limitations.
+NaN metadata entry for the reference solution "Relativistic symmetric collision: specialized two-shock Taub reference". c=1,gamma5/3,rho1,p.1,opposite normal v±.3,B0. Domain[0,1], initial jump .5,t=.3,96/192/384 cells. Constant extrapolation boundaries before shocks reach endpoints. Solve the pressure root from Taub adiabat and relative-velocity relations for the identical resting star states and shock speeds, then integrate the piecewise-constant exact conserved field over cells. The contact degenerates; this is not a general three-wave Riemann solver. Distinguish the independently written specialized semi-analytic two-shock reference from separate scalar-pressure SRHD recovery/flux checks of actual final states. E includes rest mass. Mild fixed inputs do not validate generic RMHD shocks,extreme Lorentz factors or original numerical tables. Pictures show1D space-time fields. Model identifier: srhd. Reference formula: h_b^2-h_a^2=(p_b-p_a)*(h_b/rho_b+h_a/rho_a); v0^2=(p_b-p_a)*(e_b-e_a)/((e_a+p_b)*(e_b+p_a)); shock positions=.5 +/- Vs*t. Published parameters: {"Bx": 0, "energy_includes_rest_mass": true, "gamma": 1.6666666666666667, "grids": [96, 192, 384], "jump_position": 0.5, "opposite_speed": 0.3, "pressure": 0.1, "rho": 1, "spatial_dimension": 1, "time": 0.3}.
 
 ## Identity and scope
 

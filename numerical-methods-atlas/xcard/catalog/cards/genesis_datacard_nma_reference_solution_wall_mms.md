@@ -2,8 +2,16 @@
 {
   "atlas": {
     "description": {
-      "en": "Source-preserving metadata for reference-solution wall-mms. See the original record for evidence and limitations."
+      "en": "NaN metadata entry for the reference solution \"Wall manufactured solution: polynomial velocity and separate pressure operator\". Unit square,viscosity.01,no-slip,psi*=8x²(1−x)²y²(1−y)²,u*=psi*_y,v*=−psi*_x,omega*=−Delta psi*. Construct s=u*omega*_x+v*omega*_y−nu*Delta omega* from the continuous vorticity PDE, qualified by independent tensor-coefficient differentiation. PDE wall vorticity uses the same Thom closure as the cavity without exact injection. Nonzero-Dirichlet Poisson/gradient for p_op=x²+y²+sin(pi*x)sin(pi*y) is a separate operator problem, not coupled flow or cavity pressure. Manufactured fields with independent analytic differentiation, not an independent flow engine. Pressure is eliminated from streamfunction evolution, so no pressure gauge applies there; pressure-operator verification remains separate. Model identifier: forced-incompressible. Reference formula: psi*=8 f(x)f(y),f(z)=z²(1−z)²; s=u*omega*_x+v*omega*_y−nu*Delta omega*. Separate: p_op=x²+y²+sin(pi*x)sin(pi*y). Published parameters: {\"amplitude\": 8.0, \"nodes\": [17, 33, 65], \"pressure_operator\": \"separate nonzero Dirichlet manufactured Poisson/gradient\", \"viscosity\": 0.01}."
     },
+    "discovery_description_sources": [
+      "/atlas/name",
+      "/atlas/records/0/assumptions",
+      "/atlas/records/0/reference_scope",
+      "/atlas/records/0/model",
+      "/atlas/records/0/formula",
+      "/atlas/records/0/parameters"
+    ],
     "legacy_id": "wall-mms",
     "metadata_author_scope": "Authors/contact describe the atlas metadata, not authorship of third-party publications or software.",
     "missing_metadata": [
@@ -18,6 +26,9 @@
     "name": {
       "en": "Wall manufactured solution: polynomial velocity and separate pressure operator",
       "ja": "壁面製造解：多項式速度と独立した圧力演算子"
+    },
+    "original_metadata_description": {
+      "en": "Source-preserving metadata for reference-solution wall-mms. See the original record for evidence and limitations."
     },
     "records": [
       {
@@ -165,7 +176,7 @@
     },
     "verification_scope": "Metadata conversion only. Saved results are inherited evidence; no new scientific execution or full-text review."
   },
-  "description": "Metadata record describing an atlas reference-solution resource. Source-preserving metadata for reference-solution wall-mms. See the original record for evidence and limitations.",
+  "description": "NaN metadata entry for the reference solution \"Wall manufactured solution: polynomial velocity and separate pressure operator\". Unit square,viscosity.01,no-slip,psi*=8x²(1−x)²y²(1−y)²,u*=psi*_y,v*=−psi*_x,omega*=−Delta psi*. Construct s=u*omega*_x+v*omega*_y−nu*Delta omega* from the continuous vorticity PDE, qualified by independent tensor-coefficient differentiation. PDE wall vorticity uses the same Thom closure as the cavity without exact injection. Nonzero-Dirichlet Poisson/gradient for p_op=x²+y²+sin(pi*x)sin(pi*y) is a separate operator problem, not coupled flow or cavity pressure. Manufactured fields with independent analytic differentiation, not an independent flow engine. Pressure is eliminated from streamfunction evolution, so no pressure gauge applies there; pressure-operator verification remains separate. Model identifier: forced-incompressible. Reference formula: psi*=8 f(x)f(y),f(z)=z²(1−z)²; s=u*omega*_x+v*omega*_y−nu*Delta omega*. Separate: p_op=x²+y²+sin(pi*x)sin(pi*y). Published parameters: {\"amplitude\": 8.0, \"nodes\": [17, 33, 65], \"pressure_operator\": \"separate nonzero Dirichlet manufactured Poisson/gradient\", \"viscosity\": 0.01}.",
   "developed_by": [
     "Hiroshi Koyama (NaN metadata)"
   ],
@@ -178,6 +189,12 @@
         "access_level": "Open"
       }
     },
+    "citation": {
+      "scope": "Metadata entry; underlying sources retain their own authorship and citations.",
+      "title": "Wall manufactured solution: polynomial velocity and separate pressure operator",
+      "url": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#nma-reference-solution-wall-mms"
+    },
+    "coverage": "Resource metadata for reference-solution wall-mms. Original Japanese/English records and scientific evidence scope are retained.",
     "discoverability": {
       "authors": [
         {
@@ -240,12 +257,13 @@
         "updated_date": "2026-12-21"
       },
       "dataset_description": {
-        "dataset_summary": "Metadata record for reference-solution wall-mms. Original scientific scope and rights are retained.",
+        "dataset_summary": "NaN metadata entry for the reference solution \"Wall manufactured solution: polynomial velocity and separate pressure operator\". Unit square,viscosity.01,no-slip,psi*=8x²(1−x)²y²(1−y)²,u*=psi*_y,v*=−psi*_x,omega*=−Delta psi*. Construct s=u*omega*_x+v*omega*_y−nu*Delta omega* from the continuous vorticity PDE, qualified by independent tensor-coefficient differentiation. PDE wall vorticity uses the same Thom closure as the cavity without exact injection. Nonzero-Dirichlet Poisson/gradient for p_op=x²+y²+sin(pi*x)sin(pi*y) is a separate operator problem, not coupled flow or cavity pressure. Manufactured fields with independent analytic differentiation, not an independent flow engine. Pressure is eliminated from streamfunction evolution, so no pressure gauge applies there; pressure-operator verification remains separate. Model identifier: forced-incompressible. Reference formula: psi*=8 f(x)f(y),f(z)=z²(1−z)²; s=u*omega*_x+v*omega*_y−nu*Delta omega*. Separate: p_op=x²+y²+sin(pi*x)sin(pi*y). Published parameters: {\"amplitude\": 8.0, \"nodes\": [17, 33, 65], \"pressure_operator\": \"separate nonzero Dirichlet manufactured Poisson/gradient\", \"viscosity\": 0.01}.",
         "keywords": [
           "reference-solution",
           "wall-mms",
           "壁面製造解：多項式速度と独立した圧力演算子",
-          "Wall manufactured solution: polynomial velocity and separate pressure operator"
+          "Wall manufactured solution: polynomial velocity and separate pressure operator",
+          "nma-reference-solution-wall-mms"
         ]
       },
       "dataset_publisher": {
@@ -275,12 +293,36 @@
         "state": "Published"
       }
     },
+    "encoding": "UTF-8",
+    "formats": [
+      "JSON",
+      "Markdown"
+    ],
+    "product_type": "Data",
+    "schema_fields": [
+      "xCard",
+      "id",
+      "name",
+      "description",
+      "science",
+      "keywords",
+      "developed_by",
+      "persistent_id",
+      "relationships",
+      "io_contract",
+      "extension",
+      "atlas"
+    ],
     "supports_accessibility": "Yes",
     "supports_ai_usability": "No",
     "supports_discoverability": "Yes",
     "supports_governed_use": "No",
     "supports_interoperability": "No",
-    "supports_reusability": "No"
+    "supports_reusability": "No",
+    "use_governance": {
+      "policy_url": "https://hrkoyama.github.io/rights/",
+      "scope": "Consult original per-resource terms before reuse. No blanket permission for AI training or third-party redistribution is inferred."
+    }
   },
   "id": "nma-reference-solution-wall-mms",
   "io_contract": {
@@ -301,11 +343,21 @@
     "reference-solution",
     "wall-mms",
     "壁面製造解：多項式速度と独立した圧力演算子",
-    "Wall manufactured solution: polynomial velocity and separate pressure operator"
+    "Wall manufactured solution: polynomial velocity and separate pressure operator",
+    "nma-reference-solution-wall-mms"
   ],
   "last_updated": "2026-12-21",
+  "license": {
+    "name": "Per-resource terms; no blanket license asserted",
+    "spdx_id": "NOASSERTION",
+    "url": "https://hrkoyama.github.io/rights/"
+  },
   "name": "Wall manufactured solution: polynomial velocity and separate pressure operator",
   "persistent_id": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#nma-reference-solution-wall-mms",
+  "provider": {
+    "organization": "NaN — Numerical Methods Atlas",
+    "url": "https://hrkoyama.github.io/numerical-methods-atlas/"
+  },
   "relationships": [],
   "science": [
     "applied-mathematics",
@@ -322,7 +374,7 @@
 
 # Wall manufactured solution: polynomial velocity and separate pressure operator
 
-Metadata record describing an atlas reference-solution resource. Source-preserving metadata for reference-solution wall-mms. See the original record for evidence and limitations.
+NaN metadata entry for the reference solution "Wall manufactured solution: polynomial velocity and separate pressure operator". Unit square,viscosity.01,no-slip,psi*=8x²(1−x)²y²(1−y)²,u*=psi*_y,v*=−psi*_x,omega*=−Delta psi*. Construct s=u*omega*_x+v*omega*_y−nu*Delta omega* from the continuous vorticity PDE, qualified by independent tensor-coefficient differentiation. PDE wall vorticity uses the same Thom closure as the cavity without exact injection. Nonzero-Dirichlet Poisson/gradient for p_op=x²+y²+sin(pi*x)sin(pi*y) is a separate operator problem, not coupled flow or cavity pressure. Manufactured fields with independent analytic differentiation, not an independent flow engine. Pressure is eliminated from streamfunction evolution, so no pressure gauge applies there; pressure-operator verification remains separate. Model identifier: forced-incompressible. Reference formula: psi*=8 f(x)f(y),f(z)=z²(1−z)²; s=u*omega*_x+v*omega*_y−nu*Delta omega*. Separate: p_op=x²+y²+sin(pi*x)sin(pi*y). Published parameters: {"amplitude": 8.0, "nodes": [17, 33, 65], "pressure_operator": "separate nonzero Dirichlet manufactured Poisson/gradient", "viscosity": 0.01}.
 
 ## Identity and scope
 

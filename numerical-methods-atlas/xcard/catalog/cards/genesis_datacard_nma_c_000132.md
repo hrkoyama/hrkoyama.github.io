@@ -2,9 +2,14 @@
 {
   "atlas": {
     "description": {
-      "en": "Validate a small linear diffusion-reaction operator against continuous and semidiscrete Fourier solutions.",
+      "en": "Metadata record describing an atlas case resource. Validate a small linear diffusion-reaction operator against continuous and semidiscrete Fourier solutions. These additional validation supplements are managed separately from the common 22-example registry. Receipts cover independent ZIP extraction, tests and every fixed input within each group. Changes of settings, methods or step sizes do not add independent physical problems. Periodic[0,2pi), D=0.1,r=0.1, initial cos(2x), final t=2. Use grids 16/32/64 and a separate fixed-grid timestep sequence 0.5/0.25/0.125.",
       "ja": "線形の拡散・反応演算子を、連続と半離散のFourier厳密解を用いて小規模に検証します。"
     },
+    "discovery_description_sources": [
+      "/atlas/name",
+      "/atlas/records/0/scope",
+      "/atlas/records/0/assumptions"
+    ],
     "identity": {
       "current_revision": "00",
       "id": "NMA-C-000132",
@@ -89,6 +94,10 @@
     "name": {
       "en": "Reaction-diffusion: separate second-order space and fourth-order time",
       "ja": "反応拡散：空間2次と時間4次を分けて測る"
+    },
+    "original_metadata_description": {
+      "en": "Validate a small linear diffusion-reaction operator against continuous and semidiscrete Fourier solutions.",
+      "ja": "線形の拡散・反応演算子を、連続と半離散のFourier厳密解を用いて小規模に検証します。"
     },
     "records": [
       {
@@ -1271,7 +1280,7 @@
     },
     "verification_scope": "Metadata conversion only. Saved results are inherited evidence; no new scientific execution or full-text review."
   },
-  "description": "Metadata record describing an atlas case resource. Validate a small linear diffusion-reaction operator against continuous and semidiscrete Fourier solutions.",
+  "description": "Metadata record describing an atlas case resource. Validate a small linear diffusion-reaction operator against continuous and semidiscrete Fourier solutions. These additional validation supplements are managed separately from the common 22-example registry. Receipts cover independent ZIP extraction, tests and every fixed input within each group. Changes of settings, methods or step sizes do not add independent physical problems. Periodic[0,2pi), D=0.1,r=0.1, initial cos(2x), final t=2. Use grids 16/32/64 and a separate fixed-grid timestep sequence 0.5/0.25/0.125.",
   "developed_by": [
     "Hiroshi Koyama (NaN metadata)"
   ],
@@ -1284,6 +1293,12 @@
         "access_level": "Open"
       }
     },
+    "citation": {
+      "scope": "Metadata entry; underlying sources retain their own authorship and citations.",
+      "title": "Reaction-diffusion: separate second-order space and fourth-order time",
+      "url": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#NMA-C-000132"
+    },
+    "coverage": "Resource metadata for case reaction-diffusion-fourier. Original Japanese/English records and scientific evidence scope are retained.",
     "discoverability": {
       "authors": [
         {
@@ -1346,14 +1361,15 @@
         "updated_date": "2026-12-21"
       },
       "dataset_description": {
-        "dataset_summary": "Metadata record for case reaction-diffusion-fourier. Original scientific scope and rights are retained.",
+        "dataset_summary": "Metadata record describing an atlas case resource. Validate a small linear diffusion-reaction operator against continuous and semidiscrete Fourier solutions. These additional validation supplements are managed separately from the common 22-example registry. Receipts cover independent ZIP extraction, tests and every fixed input within each group. Changes of settings, methods or step sizes do not add independent physical problems. Periodic[0,2pi), D=0.1,r=0.1, initial cos(2x), final t=2. Use grids 16/32/64 and a separate fixed-grid timestep sequence 0.5/0.25/0.125.",
         "keywords": [
           "case",
           "reaction-diffusion-fourier",
           "反応拡散：空間2次と時間4次を分けて測る",
           "Reaction-diffusion: separate second-order space and fourth-order time",
           "centered-difference",
-          "rk4"
+          "rk4",
+          "NMA-C-000132"
         ]
       },
       "dataset_publisher": {
@@ -1383,12 +1399,36 @@
         "state": "Published"
       }
     },
+    "encoding": "UTF-8",
+    "formats": [
+      "JSON",
+      "Markdown"
+    ],
+    "product_type": "Data",
+    "schema_fields": [
+      "xCard",
+      "id",
+      "name",
+      "description",
+      "science",
+      "keywords",
+      "developed_by",
+      "persistent_id",
+      "relationships",
+      "io_contract",
+      "extension",
+      "atlas"
+    ],
     "supports_accessibility": "Yes",
     "supports_ai_usability": "No",
     "supports_discoverability": "Yes",
     "supports_governed_use": "No",
     "supports_interoperability": "No",
-    "supports_reusability": "No"
+    "supports_reusability": "No",
+    "use_governance": {
+      "policy_url": "https://hrkoyama.github.io/rights/",
+      "scope": "Consult original per-resource terms before reuse. No blanket permission for AI training or third-party redistribution is inferred."
+    }
   },
   "id": "NMA-C-000132",
   "io_contract": {
@@ -1411,11 +1451,21 @@
     "反応拡散：空間2次と時間4次を分けて測る",
     "Reaction-diffusion: separate second-order space and fourth-order time",
     "centered-difference",
-    "rk4"
+    "rk4",
+    "NMA-C-000132"
   ],
   "last_updated": "2026-12-21",
+  "license": {
+    "name": "Per-resource terms; no blanket license asserted",
+    "spdx_id": "NOASSERTION",
+    "url": "https://hrkoyama.github.io/rights/"
+  },
   "name": "Reaction-diffusion: separate second-order space and fourth-order time",
   "persistent_id": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#NMA-C-000132",
+  "provider": {
+    "organization": "NaN — Numerical Methods Atlas",
+    "url": "https://hrkoyama.github.io/numerical-methods-atlas/"
+  },
   "relationships": [
     {
       "target": "NMA-P-000128",
@@ -1453,7 +1503,7 @@
 
 # Reaction-diffusion: separate second-order space and fourth-order time
 
-Metadata record describing an atlas case resource. Validate a small linear diffusion-reaction operator against continuous and semidiscrete Fourier solutions.
+Metadata record describing an atlas case resource. Validate a small linear diffusion-reaction operator against continuous and semidiscrete Fourier solutions. These additional validation supplements are managed separately from the common 22-example registry. Receipts cover independent ZIP extraction, tests and every fixed input within each group. Changes of settings, methods or step sizes do not add independent physical problems. Periodic[0,2pi), D=0.1,r=0.1, initial cos(2x), final t=2. Use grids 16/32/64 and a separate fixed-grid timestep sequence 0.5/0.25/0.125.
 
 ## Identity and scope
 

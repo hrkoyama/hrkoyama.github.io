@@ -2,9 +2,14 @@
 {
   "atlas": {
     "description": {
-      "en": "Separate time and tree-force errors for the same softened finite-N ODE with independent DOP853/direct-force references and budgets.",
+      "en": "Metadata record describing an atlas case resource. Separate time and tree-force errors for the same softened finite-N ODE with independent DOP853/direct-force references and budgets. These additional validation supplements are managed separately from the common 22-example registry. Receipts cover independent ZIP extraction, tests and every fixed input within each group. Changes of settings, methods or step sizes do not add independent physical problems. Fixed32equal masses,antipodal truncatedr3 density-derived positions,zero velocity,epsilon.05,T.2; density scalea1 differs from pair softening.",
       "ja": "同じ軟化有限N ODEで時間誤差と木近似誤差を分け、独立DOP853・直接力と収支を比較。"
     },
+    "discovery_description_sources": [
+      "/atlas/name",
+      "/atlas/records/0/scope",
+      "/atlas/records/0/assumptions"
+    ],
     "identity": {
       "current_revision": "00",
       "id": "NMA-C-000064",
@@ -83,6 +88,10 @@
     "name": {
       "en": "Short-time32body dynamics from a cold Plummer-density sample",
       "ja": "冷たいPlummer密度由来32粒子の短時間力学"
+    },
+    "original_metadata_description": {
+      "en": "Separate time and tree-force errors for the same softened finite-N ODE with independent DOP853/direct-force references and budgets.",
+      "ja": "同じ軟化有限N ODEで時間誤差と木近似誤差を分け、独立DOP853・直接力と収支を比較。"
     },
     "records": [
       {
@@ -1432,7 +1441,7 @@
     },
     "verification_scope": "Metadata conversion only. Saved results are inherited evidence; no new scientific execution or full-text review."
   },
-  "description": "Metadata record describing an atlas case resource. Separate time and tree-force errors for the same softened finite-N ODE with independent DOP853/direct-force references and budgets.",
+  "description": "Metadata record describing an atlas case resource. Separate time and tree-force errors for the same softened finite-N ODE with independent DOP853/direct-force references and budgets. These additional validation supplements are managed separately from the common 22-example registry. Receipts cover independent ZIP extraction, tests and every fixed input within each group. Changes of settings, methods or step sizes do not add independent physical problems. Fixed32equal masses,antipodal truncatedr3 density-derived positions,zero velocity,epsilon.05,T.2; density scalea1 differs from pair softening.",
   "developed_by": [
     "Hiroshi Koyama (NaN metadata)"
   ],
@@ -1445,6 +1454,12 @@
         "access_level": "Open"
       }
     },
+    "citation": {
+      "scope": "Metadata entry; underlying sources retain their own authorship and citations.",
+      "title": "Short-time32body dynamics from a cold Plummer-density sample",
+      "url": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#NMA-C-000064"
+    },
+    "coverage": "Resource metadata for case gravity-plummer-short. Original Japanese/English records and scientific evidence scope are retained.",
     "discoverability": {
       "authors": [
         {
@@ -1507,14 +1522,15 @@
         "updated_date": "2026-12-21"
       },
       "dataset_description": {
-        "dataset_summary": "Metadata record for case gravity-plummer-short. Original scientific scope and rights are retained.",
+        "dataset_summary": "Metadata record describing an atlas case resource. Separate time and tree-force errors for the same softened finite-N ODE with independent DOP853/direct-force references and budgets. These additional validation supplements are managed separately from the common 22-example registry. Receipts cover independent ZIP extraction, tests and every fixed input within each group. Changes of settings, methods or step sizes do not add independent physical problems. Fixed32equal masses,antipodal truncatedr3 density-derived positions,zero velocity,epsilon.05,T.2; density scalea1 differs from pair softening.",
         "keywords": [
           "case",
           "gravity-plummer-short",
           "冷たいPlummer密度由来32粒子の短時間力学",
           "Short-time32body dynamics from a cold Plummer-density sample",
           "verlet",
-          "barnes-hut"
+          "barnes-hut",
+          "NMA-C-000064"
         ]
       },
       "dataset_publisher": {
@@ -1544,12 +1560,36 @@
         "state": "Published"
       }
     },
+    "encoding": "UTF-8",
+    "formats": [
+      "JSON",
+      "Markdown"
+    ],
+    "product_type": "Data",
+    "schema_fields": [
+      "xCard",
+      "id",
+      "name",
+      "description",
+      "science",
+      "keywords",
+      "developed_by",
+      "persistent_id",
+      "relationships",
+      "io_contract",
+      "extension",
+      "atlas"
+    ],
     "supports_accessibility": "Yes",
     "supports_ai_usability": "No",
     "supports_discoverability": "Yes",
     "supports_governed_use": "No",
     "supports_interoperability": "No",
-    "supports_reusability": "No"
+    "supports_reusability": "No",
+    "use_governance": {
+      "policy_url": "https://hrkoyama.github.io/rights/",
+      "scope": "Consult original per-resource terms before reuse. No blanket permission for AI training or third-party redistribution is inferred."
+    }
   },
   "id": "NMA-C-000064",
   "io_contract": {
@@ -1572,11 +1612,21 @@
     "冷たいPlummer密度由来32粒子の短時間力学",
     "Short-time32body dynamics from a cold Plummer-density sample",
     "verlet",
-    "barnes-hut"
+    "barnes-hut",
+    "NMA-C-000064"
   ],
   "last_updated": "2026-12-21",
+  "license": {
+    "name": "Per-resource terms; no blanket license asserted",
+    "spdx_id": "NOASSERTION",
+    "url": "https://hrkoyama.github.io/rights/"
+  },
   "name": "Short-time32body dynamics from a cold Plummer-density sample",
   "persistent_id": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#NMA-C-000064",
+  "provider": {
+    "organization": "NaN — Numerical Methods Atlas",
+    "url": "https://hrkoyama.github.io/numerical-methods-atlas/"
+  },
   "relationships": [
     {
       "target": "NMA-P-000052",
@@ -1614,7 +1664,7 @@
 
 # Short-time32body dynamics from a cold Plummer-density sample
 
-Metadata record describing an atlas case resource. Separate time and tree-force errors for the same softened finite-N ODE with independent DOP853/direct-force references and budgets.
+Metadata record describing an atlas case resource. Separate time and tree-force errors for the same softened finite-N ODE with independent DOP853/direct-force references and budgets. These additional validation supplements are managed separately from the common 22-example registry. Receipts cover independent ZIP extraction, tests and every fixed input within each group. Changes of settings, methods or step sizes do not add independent physical problems. Fixed32equal masses,antipodal truncatedr3 density-derived positions,zero velocity,epsilon.05,T.2; density scalea1 differs from pair softening.
 
 ## Identity and scope
 

@@ -3,8 +3,15 @@
   "atlas": {
     "bibliographic_key": "10.1145/1824801.1824804",
     "description": {
-      "en": "Checked selected original discussion of accidentally small differences between quadrature estimates. The educational Simpson counterexample is original test design, not an implementation of the paper’s new integrators."
+      "en": "Metadata record describing an atlas bibliography resource. Checked selected original discussion of accidentally small differences between quadrature estimates. The educational Simpson counterexample is original test design, not an implementation of the paper’s new integrators. Authors as recorded: P. Gonnet. Publication year: 2010. Publication venue: ACM Transactions on Mathematical Software. DOI: 10.1145/1824801.1824804. This is a bibliographic metadata record; it does not grant access or assert reproduction of the cited work."
     },
+    "discovery_description_sources": [
+      "/atlas/name",
+      "/atlas/records/0/author",
+      "/atlas/records/0/year",
+      "/atlas/records/0/journal",
+      "/atlas/records/0/doi"
+    ],
     "legacy_id": "77d224b9b38a5962bdd254e2",
     "metadata_author_scope": "Authors/contact describe the atlas metadata, not authorship of third-party publications or software.",
     "missing_metadata": [
@@ -18,6 +25,9 @@
     },
     "name": {
       "en": "Increasing the Reliability of Adaptive Quadrature Using Explicit Interpolants"
+    },
+    "original_metadata_description": {
+      "en": "Checked selected original discussion of accidentally small differences between quadrature estimates. The educational Simpson counterexample is original test design, not an implementation of the paper’s new integrators."
     },
     "records": [
       {
@@ -78,7 +88,7 @@
     "urls": {},
     "verification_scope": "Metadata conversion only. Saved results are inherited evidence; no new scientific execution or full-text review."
   },
-  "description": "Metadata record describing an atlas bibliography resource. Checked selected original discussion of accidentally small differences between quadrature estimates. The educational Simpson counterexample is original test design, not an implementation of the paper’s new integrators.",
+  "description": "Metadata record describing an atlas bibliography resource. Checked selected original discussion of accidentally small differences between quadrature estimates. The educational Simpson counterexample is original test design, not an implementation of the paper’s new integrators. Authors as recorded: P. Gonnet. Publication year: 2010. Publication venue: ACM Transactions on Mathematical Software. DOI: 10.1145/1824801.1824804. This is a bibliographic metadata record; it does not grant access or assert reproduction of the cited work.",
   "developed_by": [
     "Hiroshi Koyama (NaN metadata)"
   ],
@@ -91,6 +101,12 @@
         "access_level": "Open"
       }
     },
+    "citation": {
+      "scope": "Metadata entry; underlying sources retain their own authorship and citations.",
+      "title": "Increasing the Reliability of Adaptive Quadrature Using Explicit Interpolants",
+      "url": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#nma-bibliography-77d224b9b38a5962bdd254e2"
+    },
+    "coverage": "Resource metadata for bibliography 77d224b9b38a5962bdd254e2. Original Japanese/English records and scientific evidence scope are retained.",
     "discoverability": {
       "authors": [
         {
@@ -153,11 +169,12 @@
         "updated_date": "2026-12-21"
       },
       "dataset_description": {
-        "dataset_summary": "Metadata record for bibliography 77d224b9b38a5962bdd254e2. Original scientific scope and rights are retained.",
+        "dataset_summary": "Metadata record describing an atlas bibliography resource. Checked selected original discussion of accidentally small differences between quadrature estimates. The educational Simpson counterexample is original test design, not an implementation of the paper’s new integrators. Authors as recorded: P. Gonnet. Publication year: 2010. Publication venue: ACM Transactions on Mathematical Software. DOI: 10.1145/1824801.1824804. This is a bibliographic metadata record; it does not grant access or assert reproduction of the cited work.",
         "keywords": [
           "bibliography",
           "77d224b9b38a5962bdd254e2",
-          "Increasing the Reliability of Adaptive Quadrature Using Explicit Interpolants"
+          "Increasing the Reliability of Adaptive Quadrature Using Explicit Interpolants",
+          "nma-bibliography-77d224b9b38a5962bdd254e2"
         ]
       },
       "dataset_publisher": {
@@ -187,12 +204,36 @@
         "state": "Published"
       }
     },
+    "encoding": "UTF-8",
+    "formats": [
+      "JSON",
+      "Markdown"
+    ],
+    "product_type": "Data",
+    "schema_fields": [
+      "xCard",
+      "id",
+      "name",
+      "description",
+      "science",
+      "keywords",
+      "developed_by",
+      "persistent_id",
+      "relationships",
+      "io_contract",
+      "extension",
+      "atlas"
+    ],
     "supports_accessibility": "Yes",
     "supports_ai_usability": "No",
     "supports_discoverability": "Yes",
     "supports_governed_use": "No",
     "supports_interoperability": "No",
-    "supports_reusability": "No"
+    "supports_reusability": "No",
+    "use_governance": {
+      "policy_url": "https://hrkoyama.github.io/rights/",
+      "scope": "Consult original per-resource terms before reuse. No blanket permission for AI training or third-party redistribution is inferred."
+    }
   },
   "id": "nma-bibliography-77d224b9b38a5962bdd254e2",
   "io_contract": {
@@ -212,11 +253,21 @@
   "keywords": [
     "bibliography",
     "77d224b9b38a5962bdd254e2",
-    "Increasing the Reliability of Adaptive Quadrature Using Explicit Interpolants"
+    "Increasing the Reliability of Adaptive Quadrature Using Explicit Interpolants",
+    "nma-bibliography-77d224b9b38a5962bdd254e2"
   ],
   "last_updated": "2026-12-21",
+  "license": {
+    "name": "Per-resource terms; no blanket license asserted",
+    "spdx_id": "NOASSERTION",
+    "url": "https://hrkoyama.github.io/rights/"
+  },
   "name": "Increasing the Reliability of Adaptive Quadrature Using Explicit Interpolants",
   "persistent_id": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#nma-bibliography-77d224b9b38a5962bdd254e2",
+  "provider": {
+    "organization": "NaN — Numerical Methods Atlas",
+    "url": "https://hrkoyama.github.io/numerical-methods-atlas/"
+  },
   "relationships": [],
   "science": [
     "applied-mathematics",
@@ -233,7 +284,7 @@
 
 # Increasing the Reliability of Adaptive Quadrature Using Explicit Interpolants
 
-Metadata record describing an atlas bibliography resource. Checked selected original discussion of accidentally small differences between quadrature estimates. The educational Simpson counterexample is original test design, not an implementation of the paper’s new integrators.
+Metadata record describing an atlas bibliography resource. Checked selected original discussion of accidentally small differences between quadrature estimates. The educational Simpson counterexample is original test design, not an implementation of the paper’s new integrators. Authors as recorded: P. Gonnet. Publication year: 2010. Publication venue: ACM Transactions on Mathematical Software. DOI: 10.1145/1824801.1824804. This is a bibliographic metadata record; it does not grant access or assert reproduction of the cited work.
 
 ## Identity and scope
 

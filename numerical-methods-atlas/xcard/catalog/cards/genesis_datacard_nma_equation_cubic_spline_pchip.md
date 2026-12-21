@@ -2,9 +2,12 @@
 {
   "atlas": {
     "description": {
-      "en": "Distinguish C2 interpolation with endpoint conditions from monotone piecewise Hermite interpolation.",
+      "en": "Metadata record describing an atlas equation resource. Distinguish C2 interpolation with endpoint conditions from monotone piecewise Hermite interpolation.",
       "ja": "端点条件を持つC2補間と単調な区分Hermite補間を区別します。"
     },
+    "discovery_description_sources": [
+      "/atlas/name"
+    ],
     "legacy_id": "cubic-spline-pchip",
     "metadata_author_scope": "Authors/contact describe the atlas metadata, not authorship of third-party publications or software.",
     "missing_metadata": [
@@ -19,6 +22,10 @@
     "name": {
       "en": "Cubic splines and shape-preserving interpolation",
       "ja": "3次スプラインと形状保存補間"
+    },
+    "original_metadata_description": {
+      "en": "Distinguish C2 interpolation with endpoint conditions from monotone piecewise Hermite interpolation.",
+      "ja": "端点条件を持つC2補間と単調な区分Hermite補間を区別します。"
     },
     "records": [
       {
@@ -76,6 +83,12 @@
         "access_level": "Open"
       }
     },
+    "citation": {
+      "scope": "Metadata entry; underlying sources retain their own authorship and citations.",
+      "title": "Cubic splines and shape-preserving interpolation",
+      "url": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#nma-equation-cubic-spline-pchip"
+    },
+    "coverage": "Resource metadata for equation cubic-spline-pchip. Original Japanese/English records and scientific evidence scope are retained.",
     "discoverability": {
       "authors": [
         {
@@ -138,12 +151,13 @@
         "updated_date": "2026-12-21"
       },
       "dataset_description": {
-        "dataset_summary": "Metadata record for equation cubic-spline-pchip. Original scientific scope and rights are retained.",
+        "dataset_summary": "Metadata record describing an atlas equation resource. Distinguish C2 interpolation with endpoint conditions from monotone piecewise Hermite interpolation.",
         "keywords": [
           "equation",
           "cubic-spline-pchip",
           "3次スプラインと形状保存補間",
-          "Cubic splines and shape-preserving interpolation"
+          "Cubic splines and shape-preserving interpolation",
+          "nma-equation-cubic-spline-pchip"
         ]
       },
       "dataset_publisher": {
@@ -173,12 +187,36 @@
         "state": "Published"
       }
     },
+    "encoding": "UTF-8",
+    "formats": [
+      "JSON",
+      "Markdown"
+    ],
+    "product_type": "Data",
+    "schema_fields": [
+      "xCard",
+      "id",
+      "name",
+      "description",
+      "science",
+      "keywords",
+      "developed_by",
+      "persistent_id",
+      "relationships",
+      "io_contract",
+      "extension",
+      "atlas"
+    ],
     "supports_accessibility": "Yes",
     "supports_ai_usability": "No",
     "supports_discoverability": "Yes",
     "supports_governed_use": "No",
     "supports_interoperability": "No",
-    "supports_reusability": "No"
+    "supports_reusability": "No",
+    "use_governance": {
+      "policy_url": "https://hrkoyama.github.io/rights/",
+      "scope": "Consult original per-resource terms before reuse. No blanket permission for AI training or third-party redistribution is inferred."
+    }
   },
   "id": "nma-equation-cubic-spline-pchip",
   "io_contract": {
@@ -199,11 +237,21 @@
     "equation",
     "cubic-spline-pchip",
     "3次スプラインと形状保存補間",
-    "Cubic splines and shape-preserving interpolation"
+    "Cubic splines and shape-preserving interpolation",
+    "nma-equation-cubic-spline-pchip"
   ],
   "last_updated": "2026-12-21",
+  "license": {
+    "name": "Per-resource terms; no blanket license asserted",
+    "spdx_id": "NOASSERTION",
+    "url": "https://hrkoyama.github.io/rights/"
+  },
   "name": "Cubic splines and shape-preserving interpolation",
   "persistent_id": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#nma-equation-cubic-spline-pchip",
+  "provider": {
+    "organization": "NaN — Numerical Methods Atlas",
+    "url": "https://hrkoyama.github.io/numerical-methods-atlas/"
+  },
   "relationships": [
     {
       "target": "NMA-C-000158",

@@ -2,9 +2,14 @@
 {
   "atlas": {
     "description": {
-      "en": "Separate continuous truth,exact discrete EM expectation,paired-path weak difference and MCSE.",
+      "en": "Metadata record describing an atlas case resource. Separate continuous truth,exact discrete EM expectation,paired-path weak difference and MCSE. These additional validation supplements are managed separately from the common 22-example registry. Receipts cover independent ZIP extraction, tests and every fixed input within each group. Changes of settings, methods or step sizes do not add independent physical problems. dX=.5Xdt+.4XdW,X0=1;dimensionlessT1;8/16/32/64steps;32independent seeds×1024paths. Unbounded state,no clipping.",
       "ja": "連続真値、離散EM期待値、同一経路差とMCSEを分離する固定入力です。"
     },
+    "discovery_description_sources": [
+      "/atlas/name",
+      "/atlas/records/0/scope",
+      "/atlas/records/0/assumptions"
+    ],
     "identity": {
       "current_revision": "00",
       "id": "NMA-C-000059",
@@ -83,6 +88,10 @@
     "name": {
       "en": "GBM weak bias and Monte Carlo error",
       "ja": "GBMのweak誤差とMonte Carlo標準誤差"
+    },
+    "original_metadata_description": {
+      "en": "Separate continuous truth,exact discrete EM expectation,paired-path weak difference and MCSE.",
+      "ja": "連続真値、離散EM期待値、同一経路差とMCSEを分離する固定入力です。"
     },
     "records": [
       {
@@ -1946,7 +1955,7 @@
     },
     "verification_scope": "Metadata conversion only. Saved results are inherited evidence; no new scientific execution or full-text review."
   },
-  "description": "Metadata record describing an atlas case resource. Separate continuous truth,exact discrete EM expectation,paired-path weak difference and MCSE.",
+  "description": "Metadata record describing an atlas case resource. Separate continuous truth,exact discrete EM expectation,paired-path weak difference and MCSE. These additional validation supplements are managed separately from the common 22-example registry. Receipts cover independent ZIP extraction, tests and every fixed input within each group. Changes of settings, methods or step sizes do not add independent physical problems. dX=.5Xdt+.4XdW,X0=1;dimensionlessT1;8/16/32/64steps;32independent seeds×1024paths. Unbounded state,no clipping.",
   "developed_by": [
     "Hiroshi Koyama (NaN metadata)"
   ],
@@ -1959,6 +1968,12 @@
         "access_level": "Open"
       }
     },
+    "citation": {
+      "scope": "Metadata entry; underlying sources retain their own authorship and citations.",
+      "title": "GBM weak bias and Monte Carlo error",
+      "url": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#NMA-C-000059"
+    },
+    "coverage": "Resource metadata for case gbm-weak-moments. Original Japanese/English records and scientific evidence scope are retained.",
     "discoverability": {
       "authors": [
         {
@@ -2021,13 +2036,14 @@
         "updated_date": "2026-12-21"
       },
       "dataset_description": {
-        "dataset_summary": "Metadata record for case gbm-weak-moments. Original scientific scope and rights are retained.",
+        "dataset_summary": "Metadata record describing an atlas case resource. Separate continuous truth,exact discrete EM expectation,paired-path weak difference and MCSE. These additional validation supplements are managed separately from the common 22-example registry. Receipts cover independent ZIP extraction, tests and every fixed input within each group. Changes of settings, methods or step sizes do not add independent physical problems. dX=.5Xdt+.4XdW,X0=1;dimensionlessT1;8/16/32/64steps;32independent seeds×1024paths. Unbounded state,no clipping.",
         "keywords": [
           "case",
           "gbm-weak-moments",
           "GBMのweak誤差とMonte Carlo標準誤差",
           "GBM weak bias and Monte Carlo error",
-          "sde"
+          "sde",
+          "NMA-C-000059"
         ]
       },
       "dataset_publisher": {
@@ -2057,12 +2073,36 @@
         "state": "Published"
       }
     },
+    "encoding": "UTF-8",
+    "formats": [
+      "JSON",
+      "Markdown"
+    ],
+    "product_type": "Data",
+    "schema_fields": [
+      "xCard",
+      "id",
+      "name",
+      "description",
+      "science",
+      "keywords",
+      "developed_by",
+      "persistent_id",
+      "relationships",
+      "io_contract",
+      "extension",
+      "atlas"
+    ],
     "supports_accessibility": "Yes",
     "supports_ai_usability": "No",
     "supports_discoverability": "Yes",
     "supports_governed_use": "No",
     "supports_interoperability": "No",
-    "supports_reusability": "No"
+    "supports_reusability": "No",
+    "use_governance": {
+      "policy_url": "https://hrkoyama.github.io/rights/",
+      "scope": "Consult original per-resource terms before reuse. No blanket permission for AI training or third-party redistribution is inferred."
+    }
   },
   "id": "NMA-C-000059",
   "io_contract": {
@@ -2084,11 +2124,21 @@
     "gbm-weak-moments",
     "GBMのweak誤差とMonte Carlo標準誤差",
     "GBM weak bias and Monte Carlo error",
-    "sde"
+    "sde",
+    "NMA-C-000059"
   ],
   "last_updated": "2026-12-21",
+  "license": {
+    "name": "Per-resource terms; no blanket license asserted",
+    "spdx_id": "NOASSERTION",
+    "url": "https://hrkoyama.github.io/rights/"
+  },
   "name": "GBM weak bias and Monte Carlo error",
   "persistent_id": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#NMA-C-000059",
+  "provider": {
+    "organization": "NaN — Numerical Methods Atlas",
+    "url": "https://hrkoyama.github.io/numerical-methods-atlas/"
+  },
   "relationships": [
     {
       "target": "NMA-P-000048",
@@ -2121,7 +2171,7 @@
 
 # GBM weak bias and Monte Carlo error
 
-Metadata record describing an atlas case resource. Separate continuous truth,exact discrete EM expectation,paired-path weak difference and MCSE.
+Metadata record describing an atlas case resource. Separate continuous truth,exact discrete EM expectation,paired-path weak difference and MCSE. These additional validation supplements are managed separately from the common 22-example registry. Receipts cover independent ZIP extraction, tests and every fixed input within each group. Changes of settings, methods or step sizes do not add independent physical problems. dX=.5Xdt+.4XdW,X0=1;dimensionlessT1;8/16/32/64steps;32independent seeds×1024paths. Unbounded state,no clipping.
 
 ## Identity and scope
 

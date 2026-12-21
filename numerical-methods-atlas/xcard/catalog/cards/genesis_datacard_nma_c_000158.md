@@ -2,9 +2,14 @@
 {
   "atlas": {
     "description": {
-      "en": "Compare C2 continuity and shape preservation on three fixed data sets: a monotone plateau, a cubic and a straight line.",
+      "en": "Metadata record describing an atlas case resource. Compare C2 continuity and shape preservation on three fixed data sets: a monotone plateau, a cubic and a straight line. These additional validation supplements are managed separately from the common 22-example registry. Receipts cover independent ZIP extraction, tests and every fixed input within each group. Changes of settings, methods or step sizes do not add independent physical problems. Use actual binary64 knots and values. Natural conditions set both endpoint second derivatives to zero; clamped conditions prescribe the first derivatives from the input.",
       "ja": "平坦部を持つ単調データ・3次式・直線の固定3組で、C2連続性と形状保存を比較します。"
     },
+    "discovery_description_sources": [
+      "/atlas/name",
+      "/atlas/records/0/scope",
+      "/atlas/records/0/assumptions"
+    ],
     "identity": {
       "current_revision": "00",
       "id": "NMA-C-000158",
@@ -93,6 +98,10 @@
     "name": {
       "en": "Natural and clamped splines versus PCHIP",
       "ja": "自然・端点微分指定スプラインとPCHIP"
+    },
+    "original_metadata_description": {
+      "en": "Compare C2 continuity and shape preservation on three fixed data sets: a monotone plateau, a cubic and a straight line.",
+      "ja": "平坦部を持つ単調データ・3次式・直線の固定3組で、C2連続性と形状保存を比較します。"
     },
     "records": [
       {
@@ -1470,7 +1479,7 @@
     },
     "verification_scope": "Metadata conversion only. Saved results are inherited evidence; no new scientific execution or full-text review."
   },
-  "description": "Metadata record describing an atlas case resource. Compare C2 continuity and shape preservation on three fixed data sets: a monotone plateau, a cubic and a straight line.",
+  "description": "Metadata record describing an atlas case resource. Compare C2 continuity and shape preservation on three fixed data sets: a monotone plateau, a cubic and a straight line. These additional validation supplements are managed separately from the common 22-example registry. Receipts cover independent ZIP extraction, tests and every fixed input within each group. Changes of settings, methods or step sizes do not add independent physical problems. Use actual binary64 knots and values. Natural conditions set both endpoint second derivatives to zero; clamped conditions prescribe the first derivatives from the input.",
   "developed_by": [
     "Hiroshi Koyama (NaN metadata)"
   ],
@@ -1483,6 +1492,12 @@
         "access_level": "Open"
       }
     },
+    "citation": {
+      "scope": "Metadata entry; underlying sources retain their own authorship and citations.",
+      "title": "Natural and clamped splines versus PCHIP",
+      "url": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#NMA-C-000158"
+    },
+    "coverage": "Resource metadata for case spline-shape-controls. Original Japanese/English records and scientific evidence scope are retained.",
     "discoverability": {
       "authors": [
         {
@@ -1545,14 +1560,15 @@
         "updated_date": "2026-12-21"
       },
       "dataset_description": {
-        "dataset_summary": "Metadata record for case spline-shape-controls. Original scientific scope and rights are retained.",
+        "dataset_summary": "Metadata record describing an atlas case resource. Compare C2 continuity and shape preservation on three fixed data sets: a monotone plateau, a cubic and a straight line. These additional validation supplements are managed separately from the common 22-example registry. Receipts cover independent ZIP extraction, tests and every fixed input within each group. Changes of settings, methods or step sizes do not add independent physical problems. Use actual binary64 knots and values. Natural conditions set both endpoint second derivatives to zero; clamped conditions prescribe the first derivatives from the input.",
         "keywords": [
           "case",
           "spline-shape-controls",
           "自然・端点微分指定スプラインとPCHIP",
           "Natural and clamped splines versus PCHIP",
           "splines",
-          "pchip"
+          "pchip",
+          "NMA-C-000158"
         ]
       },
       "dataset_publisher": {
@@ -1582,12 +1598,36 @@
         "state": "Published"
       }
     },
+    "encoding": "UTF-8",
+    "formats": [
+      "JSON",
+      "Markdown"
+    ],
+    "product_type": "Data",
+    "schema_fields": [
+      "xCard",
+      "id",
+      "name",
+      "description",
+      "science",
+      "keywords",
+      "developed_by",
+      "persistent_id",
+      "relationships",
+      "io_contract",
+      "extension",
+      "atlas"
+    ],
     "supports_accessibility": "Yes",
     "supports_ai_usability": "No",
     "supports_discoverability": "Yes",
     "supports_governed_use": "No",
     "supports_interoperability": "No",
-    "supports_reusability": "No"
+    "supports_reusability": "No",
+    "use_governance": {
+      "policy_url": "https://hrkoyama.github.io/rights/",
+      "scope": "Consult original per-resource terms before reuse. No blanket permission for AI training or third-party redistribution is inferred."
+    }
   },
   "id": "NMA-C-000158",
   "io_contract": {
@@ -1610,11 +1650,21 @@
     "自然・端点微分指定スプラインとPCHIP",
     "Natural and clamped splines versus PCHIP",
     "splines",
-    "pchip"
+    "pchip",
+    "NMA-C-000158"
   ],
   "last_updated": "2026-12-21",
+  "license": {
+    "name": "Per-resource terms; no blanket license asserted",
+    "spdx_id": "NOASSERTION",
+    "url": "https://hrkoyama.github.io/rights/"
+  },
   "name": "Natural and clamped splines versus PCHIP",
   "persistent_id": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#NMA-C-000158",
+  "provider": {
+    "organization": "NaN — Numerical Methods Atlas",
+    "url": "https://hrkoyama.github.io/numerical-methods-atlas/"
+  },
   "relationships": [
     {
       "target": "NMA-P-000149",
@@ -1652,7 +1702,7 @@
 
 # Natural and clamped splines versus PCHIP
 
-Metadata record describing an atlas case resource. Compare C2 continuity and shape preservation on three fixed data sets: a monotone plateau, a cubic and a straight line.
+Metadata record describing an atlas case resource. Compare C2 continuity and shape preservation on three fixed data sets: a monotone plateau, a cubic and a straight line. These additional validation supplements are managed separately from the common 22-example registry. Receipts cover independent ZIP extraction, tests and every fixed input within each group. Changes of settings, methods or step sizes do not add independent physical problems. Use actual binary64 knots and values. Natural conditions set both endpoint second derivatives to zero; clamped conditions prescribe the first derivatives from the input.
 
 ## Identity and scope
 

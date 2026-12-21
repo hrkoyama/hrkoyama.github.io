@@ -2,8 +2,15 @@
 {
   "atlas": {
     "description": {
-      "en": "Source-preserving metadata for problem kink-branch-derivatives. See the original record for evidence and limitations."
+      "en": "NaN metadata entry for the problem \"Derivative scope at kinks, branches and stopping decisions\". Problem family: differentiation-inverse. Reading chapter: validation-reverse-higher-ad. Published availability label: saved-output. Related execution scope (not a general validation claim): Derivative scope at kinks, branches and stopping decisions: Distinguish classical, one-sided directional and executed-trace derivatives at fixed kinks and stopping switches."
     },
+    "discovery_description_sources": [
+      "/atlas/name",
+      "/atlas/records/0/group",
+      "/atlas/records/0/chapter",
+      "/atlas/records/0/availability",
+      "card:NMA-C-000084#/atlas/original_metadata_description/en"
+    ],
     "identity": {
       "current_revision": "00",
       "id": "NMA-P-000076",
@@ -45,6 +52,9 @@
     "name": {
       "en": "Derivative scope at kinks, branches and stopping decisions",
       "ja": "非滑らか点・分岐・停止条件の微分範囲"
+    },
+    "original_metadata_description": {
+      "en": "Source-preserving metadata for problem kink-branch-derivatives. See the original record for evidence and limitations."
     },
     "records": [
       {
@@ -111,7 +121,7 @@
     "urls": {},
     "verification_scope": "Metadata conversion only. Saved results are inherited evidence; no new scientific execution or full-text review."
   },
-  "description": "Metadata record describing an atlas problem resource. Source-preserving metadata for problem kink-branch-derivatives. See the original record for evidence and limitations.",
+  "description": "NaN metadata entry for the problem \"Derivative scope at kinks, branches and stopping decisions\". Problem family: differentiation-inverse. Reading chapter: validation-reverse-higher-ad. Published availability label: saved-output. Related execution scope (not a general validation claim): Derivative scope at kinks, branches and stopping decisions: Distinguish classical, one-sided directional and executed-trace derivatives at fixed kinks and stopping switches.",
   "developed_by": [
     "Hiroshi Koyama (NaN metadata)"
   ],
@@ -124,6 +134,12 @@
         "access_level": "Open"
       }
     },
+    "citation": {
+      "scope": "Metadata entry; underlying sources retain their own authorship and citations.",
+      "title": "Derivative scope at kinks, branches and stopping decisions",
+      "url": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#NMA-P-000076"
+    },
+    "coverage": "Resource metadata for problem kink-branch-derivatives. Original Japanese/English records and scientific evidence scope are retained.",
     "discoverability": {
       "authors": [
         {
@@ -186,12 +202,13 @@
         "updated_date": "2026-12-21"
       },
       "dataset_description": {
-        "dataset_summary": "Metadata record for problem kink-branch-derivatives. Original scientific scope and rights are retained.",
+        "dataset_summary": "NaN metadata entry for the problem \"Derivative scope at kinks, branches and stopping decisions\". Problem family: differentiation-inverse. Reading chapter: validation-reverse-higher-ad. Published availability label: saved-output. Related execution scope (not a general validation claim): Derivative scope at kinks, branches and stopping decisions: Distinguish classical, one-sided directional and executed-trace derivatives at fixed kinks and stopping switches.",
         "keywords": [
           "problem",
           "kink-branch-derivatives",
           "非滑らか点・分岐・停止条件の微分範囲",
-          "Derivative scope at kinks, branches and stopping decisions"
+          "Derivative scope at kinks, branches and stopping decisions",
+          "NMA-P-000076"
         ]
       },
       "dataset_publisher": {
@@ -221,12 +238,36 @@
         "state": "Published"
       }
     },
+    "encoding": "UTF-8",
+    "formats": [
+      "JSON",
+      "Markdown"
+    ],
+    "product_type": "Data",
+    "schema_fields": [
+      "xCard",
+      "id",
+      "name",
+      "description",
+      "science",
+      "keywords",
+      "developed_by",
+      "persistent_id",
+      "relationships",
+      "io_contract",
+      "extension",
+      "atlas"
+    ],
     "supports_accessibility": "Yes",
     "supports_ai_usability": "No",
     "supports_discoverability": "Yes",
     "supports_governed_use": "No",
     "supports_interoperability": "No",
-    "supports_reusability": "No"
+    "supports_reusability": "No",
+    "use_governance": {
+      "policy_url": "https://hrkoyama.github.io/rights/",
+      "scope": "Consult original per-resource terms before reuse. No blanket permission for AI training or third-party redistribution is inferred."
+    }
   },
   "id": "NMA-P-000076",
   "io_contract": {
@@ -247,11 +288,21 @@
     "problem",
     "kink-branch-derivatives",
     "非滑らか点・分岐・停止条件の微分範囲",
-    "Derivative scope at kinks, branches and stopping decisions"
+    "Derivative scope at kinks, branches and stopping decisions",
+    "NMA-P-000076"
   ],
   "last_updated": "2026-12-21",
+  "license": {
+    "name": "Per-resource terms; no blanket license asserted",
+    "spdx_id": "NOASSERTION",
+    "url": "https://hrkoyama.github.io/rights/"
+  },
   "name": "Derivative scope at kinks, branches and stopping decisions",
   "persistent_id": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#NMA-P-000076",
+  "provider": {
+    "organization": "NaN — Numerical Methods Atlas",
+    "url": "https://hrkoyama.github.io/numerical-methods-atlas/"
+  },
   "relationships": [
     {
       "target": "NMA-C-000084",
@@ -274,7 +325,7 @@
 
 # Derivative scope at kinks, branches and stopping decisions
 
-Metadata record describing an atlas problem resource. Source-preserving metadata for problem kink-branch-derivatives. See the original record for evidence and limitations.
+NaN metadata entry for the problem "Derivative scope at kinks, branches and stopping decisions". Problem family: differentiation-inverse. Reading chapter: validation-reverse-higher-ad. Published availability label: saved-output. Related execution scope (not a general validation claim): Derivative scope at kinks, branches and stopping decisions: Distinguish classical, one-sided directional and executed-trace derivatives at fixed kinks and stopping switches.
 
 ## Identity and scope
 

@@ -2,9 +2,14 @@
 {
   "atlas": {
     "description": {
-      "en": "An eight-dimensional SPD quadratic and three Rosenbrock starts test curvature, strong Wolfe conditions and the current finite-memory action.",
+      "en": "Metadata record describing an atlas case resource. An eight-dimensional SPD quadratic and three Rosenbrock starts test curvature, strong Wolfe conditions and the current finite-memory action. These additional validation supplements are managed separately from the common 22-example registry. Receipts cover independent ZIP extraction, tests and every fixed input within each group. Changes of settings, methods or step sizes do not add independent physical problems. Dimensionless unconstrained algebraic optimization with known analytic minima; there is no physical PDE boundary condition.",
       "ja": "8次元SPD二次関数と3初期値のRosenbrockを用い、曲率・strong Wolfe・現在の有限記憶作用を検査します。"
     },
+    "discovery_description_sources": [
+      "/atlas/name",
+      "/atlas/records/0/scope",
+      "/atlas/records/0/assumptions"
+    ],
     "identity": {
       "current_revision": "00",
       "id": "NMA-C-000010",
@@ -83,6 +88,10 @@
     "name": {
       "en": "BFGS and three-pair L-BFGS at known minima",
       "ja": "既知最小点でのBFGSと3組L-BFGS"
+    },
+    "original_metadata_description": {
+      "en": "An eight-dimensional SPD quadratic and three Rosenbrock starts test curvature, strong Wolfe conditions and the current finite-memory action.",
+      "ja": "8次元SPD二次関数と3初期値のRosenbrockを用い、曲率・strong Wolfe・現在の有限記憶作用を検査します。"
     },
     "records": [
       {
@@ -5429,7 +5438,7 @@
     },
     "verification_scope": "Metadata conversion only. Saved results are inherited evidence; no new scientific execution or full-text review."
   },
-  "description": "Metadata record describing an atlas case resource. An eight-dimensional SPD quadratic and three Rosenbrock starts test curvature, strong Wolfe conditions and the current finite-memory action.",
+  "description": "Metadata record describing an atlas case resource. An eight-dimensional SPD quadratic and three Rosenbrock starts test curvature, strong Wolfe conditions and the current finite-memory action. These additional validation supplements are managed separately from the common 22-example registry. Receipts cover independent ZIP extraction, tests and every fixed input within each group. Changes of settings, methods or step sizes do not add independent physical problems. Dimensionless unconstrained algebraic optimization with known analytic minima; there is no physical PDE boundary condition.",
   "developed_by": [
     "Hiroshi Koyama (NaN metadata)"
   ],
@@ -5442,6 +5451,12 @@
         "access_level": "Open"
       }
     },
+    "citation": {
+      "scope": "Metadata entry; underlying sources retain their own authorship and citations.",
+      "title": "BFGS and three-pair L-BFGS at known minima",
+      "url": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#NMA-C-000010"
+    },
+    "coverage": "Resource metadata for case bfgs-lbfgs-controls. Original Japanese/English records and scientific evidence scope are retained.",
     "discoverability": {
       "authors": [
         {
@@ -5504,13 +5519,14 @@
         "updated_date": "2026-12-21"
       },
       "dataset_description": {
-        "dataset_summary": "Metadata record for case bfgs-lbfgs-controls. Original scientific scope and rights are retained.",
+        "dataset_summary": "Metadata record describing an atlas case resource. An eight-dimensional SPD quadratic and three Rosenbrock starts test curvature, strong Wolfe conditions and the current finite-memory action. These additional validation supplements are managed separately from the common 22-example registry. Receipts cover independent ZIP extraction, tests and every fixed input within each group. Changes of settings, methods or step sizes do not add independent physical problems. Dimensionless unconstrained algebraic optimization with known analytic minima; there is no physical PDE boundary condition.",
         "keywords": [
           "case",
           "bfgs-lbfgs-controls",
           "既知最小点でのBFGSと3組L-BFGS",
           "BFGS and three-pair L-BFGS at known minima",
-          "optimization"
+          "optimization",
+          "NMA-C-000010"
         ]
       },
       "dataset_publisher": {
@@ -5540,12 +5556,36 @@
         "state": "Published"
       }
     },
+    "encoding": "UTF-8",
+    "formats": [
+      "JSON",
+      "Markdown"
+    ],
+    "product_type": "Data",
+    "schema_fields": [
+      "xCard",
+      "id",
+      "name",
+      "description",
+      "science",
+      "keywords",
+      "developed_by",
+      "persistent_id",
+      "relationships",
+      "io_contract",
+      "extension",
+      "atlas"
+    ],
     "supports_accessibility": "Yes",
     "supports_ai_usability": "No",
     "supports_discoverability": "Yes",
     "supports_governed_use": "No",
     "supports_interoperability": "No",
-    "supports_reusability": "No"
+    "supports_reusability": "No",
+    "use_governance": {
+      "policy_url": "https://hrkoyama.github.io/rights/",
+      "scope": "Consult original per-resource terms before reuse. No blanket permission for AI training or third-party redistribution is inferred."
+    }
   },
   "id": "NMA-C-000010",
   "io_contract": {
@@ -5567,11 +5607,21 @@
     "bfgs-lbfgs-controls",
     "既知最小点でのBFGSと3組L-BFGS",
     "BFGS and three-pair L-BFGS at known minima",
-    "optimization"
+    "optimization",
+    "NMA-C-000010"
   ],
   "last_updated": "2026-12-21",
+  "license": {
+    "name": "Per-resource terms; no blanket license asserted",
+    "spdx_id": "NOASSERTION",
+    "url": "https://hrkoyama.github.io/rights/"
+  },
   "name": "BFGS and three-pair L-BFGS at known minima",
   "persistent_id": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#NMA-C-000010",
+  "provider": {
+    "organization": "NaN — Numerical Methods Atlas",
+    "url": "https://hrkoyama.github.io/numerical-methods-atlas/"
+  },
   "relationships": [
     {
       "target": "NMA-P-000009",
@@ -5604,7 +5654,7 @@
 
 # BFGS and three-pair L-BFGS at known minima
 
-Metadata record describing an atlas case resource. An eight-dimensional SPD quadratic and three Rosenbrock starts test curvature, strong Wolfe conditions and the current finite-memory action.
+Metadata record describing an atlas case resource. An eight-dimensional SPD quadratic and three Rosenbrock starts test curvature, strong Wolfe conditions and the current finite-memory action. These additional validation supplements are managed separately from the common 22-example registry. Receipts cover independent ZIP extraction, tests and every fixed input within each group. Changes of settings, methods or step sizes do not add independent physical problems. Dimensionless unconstrained algebraic optimization with known analytic minima; there is no physical PDE boundary condition.
 
 ## Identity and scope
 

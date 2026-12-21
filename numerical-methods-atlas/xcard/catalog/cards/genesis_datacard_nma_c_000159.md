@@ -2,9 +2,14 @@
 {
   "atlas": {
     "description": {
-      "en": "A small smooth-PME example assigns charge with B-splines and evaluates the Ewald reciprocal contribution by FFT.",
+      "en": "Metadata record describing an atlas case resource. A small smooth-PME example assigns charge with B-splines and evaluates the Ewald reciprocal contribution by FFT. These additional validation supplements are managed separately from the common 22-example registry. Receipts cover independent ZIP extraction, tests and every fixed input within each group. Changes of settings, methods or step sizes do not add independent physical problems. The neutral cubic cell and real-space term match the Ewald example. The adopted PME-family variant uses Essmann-type B-splines, distinct from Darden’s original Lagrange interpolation.",
       "ja": "電荷をBスプラインで格子へ割り当て、FFTでEwald逆空間項を評価するsmooth PME（SPME）の小規模例です。"
     },
+    "discovery_description_sources": [
+      "/atlas/name",
+      "/atlas/records/0/scope",
+      "/atlas/records/0/assumptions"
+    ],
     "identity": {
       "current_revision": "00",
       "id": "NMA-C-000159",
@@ -83,6 +88,10 @@
     "name": {
       "en": "Mesh/order convergence of B-spline smooth PME",
       "ja": "Bスプラインsmooth PMEの格子・次数収束"
+    },
+    "original_metadata_description": {
+      "en": "A small smooth-PME example assigns charge with B-splines and evaluates the Ewald reciprocal contribution by FFT.",
+      "ja": "電荷をBスプラインで格子へ割り当て、FFTでEwald逆空間項を評価するsmooth PME（SPME）の小規模例です。"
     },
     "records": [
       {
@@ -1345,7 +1354,7 @@
     },
     "verification_scope": "Metadata conversion only. Saved results are inherited evidence; no new scientific execution or full-text review."
   },
-  "description": "Metadata record describing an atlas case resource. A small smooth-PME example assigns charge with B-splines and evaluates the Ewald reciprocal contribution by FFT.",
+  "description": "Metadata record describing an atlas case resource. A small smooth-PME example assigns charge with B-splines and evaluates the Ewald reciprocal contribution by FFT. These additional validation supplements are managed separately from the common 22-example registry. Receipts cover independent ZIP extraction, tests and every fixed input within each group. Changes of settings, methods or step sizes do not add independent physical problems. The neutral cubic cell and real-space term match the Ewald example. The adopted PME-family variant uses Essmann-type B-splines, distinct from Darden’s original Lagrange interpolation.",
   "developed_by": [
     "Hiroshi Koyama (NaN metadata)"
   ],
@@ -1358,6 +1367,12 @@
         "access_level": "Open"
       }
     },
+    "citation": {
+      "scope": "Metadata entry; underlying sources retain their own authorship and citations.",
+      "title": "Mesh/order convergence of B-spline smooth PME",
+      "url": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#NMA-C-000159"
+    },
+    "coverage": "Resource metadata for case spme. Original Japanese/English records and scientific evidence scope are retained.",
     "discoverability": {
       "authors": [
         {
@@ -1420,13 +1435,14 @@
         "updated_date": "2026-12-21"
       },
       "dataset_description": {
-        "dataset_summary": "Metadata record for case spme. Original scientific scope and rights are retained.",
+        "dataset_summary": "Metadata record describing an atlas case resource. A small smooth-PME example assigns charge with B-splines and evaluates the Ewald reciprocal contribution by FFT. These additional validation supplements are managed separately from the common 22-example registry. Receipts cover independent ZIP extraction, tests and every fixed input within each group. Changes of settings, methods or step sizes do not add independent physical problems. The neutral cubic cell and real-space term match the Ewald example. The adopted PME-family variant uses Essmann-type B-splines, distinct from Darden’s original Lagrange interpolation.",
         "keywords": [
           "case",
           "spme",
           "Bスプラインsmooth PMEの格子・次数収束",
           "Mesh/order convergence of B-spline smooth PME",
-          "pme"
+          "pme",
+          "NMA-C-000159"
         ]
       },
       "dataset_publisher": {
@@ -1456,12 +1472,36 @@
         "state": "Published"
       }
     },
+    "encoding": "UTF-8",
+    "formats": [
+      "JSON",
+      "Markdown"
+    ],
+    "product_type": "Data",
+    "schema_fields": [
+      "xCard",
+      "id",
+      "name",
+      "description",
+      "science",
+      "keywords",
+      "developed_by",
+      "persistent_id",
+      "relationships",
+      "io_contract",
+      "extension",
+      "atlas"
+    ],
     "supports_accessibility": "Yes",
     "supports_ai_usability": "No",
     "supports_discoverability": "Yes",
     "supports_governed_use": "No",
     "supports_interoperability": "No",
-    "supports_reusability": "No"
+    "supports_reusability": "No",
+    "use_governance": {
+      "policy_url": "https://hrkoyama.github.io/rights/",
+      "scope": "Consult original per-resource terms before reuse. No blanket permission for AI training or third-party redistribution is inferred."
+    }
   },
   "id": "NMA-C-000159",
   "io_contract": {
@@ -1483,11 +1523,21 @@
     "spme",
     "Bスプラインsmooth PMEの格子・次数収束",
     "Mesh/order convergence of B-spline smooth PME",
-    "pme"
+    "pme",
+    "NMA-C-000159"
   ],
   "last_updated": "2026-12-21",
+  "license": {
+    "name": "Per-resource terms; no blanket license asserted",
+    "spdx_id": "NOASSERTION",
+    "url": "https://hrkoyama.github.io/rights/"
+  },
   "name": "Mesh/order convergence of B-spline smooth PME",
   "persistent_id": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#NMA-C-000159",
+  "provider": {
+    "organization": "NaN — Numerical Methods Atlas",
+    "url": "https://hrkoyama.github.io/numerical-methods-atlas/"
+  },
   "relationships": [
     {
       "target": "NMA-P-000098",
@@ -1525,7 +1575,7 @@
 
 # Mesh/order convergence of B-spline smooth PME
 
-Metadata record describing an atlas case resource. A small smooth-PME example assigns charge with B-splines and evaluates the Ewald reciprocal contribution by FFT.
+Metadata record describing an atlas case resource. A small smooth-PME example assigns charge with B-splines and evaluates the Ewald reciprocal contribution by FFT. These additional validation supplements are managed separately from the common 22-example registry. Receipts cover independent ZIP extraction, tests and every fixed input within each group. Changes of settings, methods or step sizes do not add independent physical problems. The neutral cubic cell and real-space term match the Ewald example. The adopted PME-family variant uses Essmann-type B-splines, distinct from Darden’s original Lagrange interpolation.
 
 ## Identity and scope
 

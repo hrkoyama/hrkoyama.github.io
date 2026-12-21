@@ -2,9 +2,13 @@
 {
   "atlas": {
     "description": {
-      "en": "Fit Bratu coefficients from synthetic observations and verify two-parameter adjoint gradients, regularization bias, data-sensitivity singular values and nonidentifiable observations. Additional fixed examples: Bratu comparisons of GN, LM and bounded least squares, BFGS and three-pair L-BFGS at known minima, Noise, model discrepancy and finite gamma paths. See each release for assumptions and checked scope.",
+      "en": "Metadata record describing an atlas method resource. Fit Bratu coefficients from synthetic observations and verify two-parameter adjoint gradients, regularization bias, data-sensitivity singular values and nonidentifiable observations. Additional fixed examples: Bratu comparisons of GN, LM and bounded least squares, BFGS and three-pair L-BFGS at known minima, Noise, model discrepancy and finite gamma paths. See each release for assumptions and checked scope. Educational tests use small smooth lower-branch Bratu problems and fixed synthetic observations. They cover two spatial coefficients, Tikhonov regularization, local data-sensitivity SVD, rank loss with central observations and reflection ambiguity. Prior selection through regularization does not add observational information. Real data, high-dimensional function estimation, global uniqueness, statistical confidence intervals and quasi-Newton methods generally are outside scope. The preceding limitations describe earlier editions. This additional release: A local comparison on a small smooth branch. The optimizer library is shared by the reference and a companion; no global minimum or uniqueness proof is claimed. LM is not presented as a box-constrained method. No exact n-step termination or general global convergence on Rosenbrock is claimed. The selected original text uses weak Wolfe, distinct from this study’s strong Wolfe policy. Fletcher’s 1970 original article remains unread. Ellipses are plug-in noise propagation for a local Gauss–Newton linear model with the selected gamma treated as fixed. They omit nonlinear residual Hessians and selection randomness and are not selection-conditional covariance, a posterior or a coverage guarantee. Continuous gamma paths and real data remain unverified.",
       "ja": "Bratuの合成観測から係数を推定し、2パラメータの随伴勾配、正則化の偏り、観測感度の特異値と識別不能例を検証する。 追加固定例：GN・LMと有界最小二乗のBratu比較、既知最小点でのBFGSと3組L-BFGS、雑音・モデル差と有限γ経路の正則化。条件と検証範囲は各配布版で確認してください。"
     },
+    "discovery_description_sources": [
+      "/atlas/name",
+      "/atlas/records/0/limitations"
+    ],
     "legacy_id": "optimization",
     "metadata_author_scope": "Authors/contact describe the atlas metadata, not authorship of third-party publications or software.",
     "missing_metadata": [
@@ -19,6 +23,10 @@
     "name": {
       "en": "Gradient and quasi-Newton optimization",
       "ja": "勾配法・準Newton法"
+    },
+    "original_metadata_description": {
+      "en": "Fit Bratu coefficients from synthetic observations and verify two-parameter adjoint gradients, regularization bias, data-sensitivity singular values and nonidentifiable observations. Additional fixed examples: Bratu comparisons of GN, LM and bounded least squares, BFGS and three-pair L-BFGS at known minima, Noise, model discrepancy and finite gamma paths. See each release for assumptions and checked scope.",
+      "ja": "Bratuの合成観測から係数を推定し、2パラメータの随伴勾配、正則化の偏り、観測感度の特異値と識別不能例を検証する。 追加固定例：GN・LMと有界最小二乗のBratu比較、既知最小点でのBFGSと3組L-BFGS、雑音・モデル差と有限γ経路の正則化。条件と検証範囲は各配布版で確認してください。"
     },
     "records": [
       {
@@ -193,7 +201,7 @@
     },
     "verification_scope": "Metadata conversion only. Saved results are inherited evidence; no new scientific execution or full-text review."
   },
-  "description": "Metadata record describing an atlas method resource. Fit Bratu coefficients from synthetic observations and verify two-parameter adjoint gradients, regularization bias, data-sensitivity singular values and nonidentifiable observations. Additional fixed examples: Bratu comparisons of GN, LM and bounded least squares, BFGS and three-pair L-BFGS at known minima, Noise, model discrepancy and finite gamma paths. See each release for assumptions and checked scope.",
+  "description": "Metadata record describing an atlas method resource. Fit Bratu coefficients from synthetic observations and verify two-parameter adjoint gradients, regularization bias, data-sensitivity singular values and nonidentifiable observations. Additional fixed examples: Bratu comparisons of GN, LM and bounded least squares, BFGS and three-pair L-BFGS at known minima, Noise, model discrepancy and finite gamma paths. See each release for assumptions and checked scope. Educational tests use small smooth lower-branch Bratu problems and fixed synthetic observations. They cover two spatial coefficients, Tikhonov regularization, local data-sensitivity SVD, rank loss with central observations and reflection ambiguity. Prior selection through regularization does not add observational information. Real data, high-dimensional function estimation, global uniqueness, statistical confidence intervals and quasi-Newton methods generally are outside scope. The preceding limitations describe earlier editions. This additional release: A local comparison on a small smooth branch. The optimizer library is shared by the reference and a companion; no global minimum or uniqueness proof is claimed. LM is not presented as a box-constrained method. No exact n-step termination or general global convergence on Rosenbrock is claimed. The selected original text uses weak Wolfe, distinct from this study’s strong Wolfe policy. Fletcher’s 1970 original article remains unread. Ellipses are plug-in noise propagation for a local Gauss–Newton linear model with the selected gamma treated as fixed. They omit nonlinear residual Hessians and selection randomness and are not selection-conditional covariance, a posterior or a coverage guarantee. Continuous gamma paths and real data remain unverified.",
   "developed_by": [
     "Hiroshi Koyama (NaN metadata)"
   ],
@@ -206,6 +214,12 @@
         "access_level": "Open"
       }
     },
+    "citation": {
+      "scope": "Metadata entry; underlying sources retain their own authorship and citations.",
+      "title": "Gradient and quasi-Newton optimization",
+      "url": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#nma-method-optimization"
+    },
+    "coverage": "Resource metadata for method optimization. Original Japanese/English records and scientific evidence scope are retained.",
     "discoverability": {
       "authors": [
         {
@@ -268,7 +282,7 @@
         "updated_date": "2026-12-21"
       },
       "dataset_description": {
-        "dataset_summary": "Metadata record for method optimization. Original scientific scope and rights are retained.",
+        "dataset_summary": "Metadata record describing an atlas method resource. Fit Bratu coefficients from synthetic observations and verify two-parameter adjoint gradients, regularization bias, data-sensitivity singular values and nonidentifiable observations. Additional fixed examples: Bratu comparisons of GN, LM and bounded least squares, BFGS and three-pair L-BFGS at known minima, Noise, model discrepancy and finite gamma paths. See each release for assumptions and checked scope. Educational tests use small smooth lower-branch Bratu problems and fixed synthetic observations. They cover two spatial coefficients, Tikhonov regularization, local data-sensitivity SVD, rank loss with central observations and reflection ambiguity. Prior selection through regularization does not add observational information. Real data, high-dimensional function estimation, global uniqueness, statistical confidence intervals and quasi-Newton methods generally are outside scope. The preceding limitations describe earlier editions. This additional release: A local comparison on a small smooth branch. The optimizer library is shared by the reference and a companion; no global minimum or uniqueness proof is claimed. LM is not presented as a box-constrained method. No exact n-step termination or general global convergence on Rosenbrock is claimed. The selected original text uses weak Wolfe, distinct from this study’s strong Wolfe policy. Fletcher’s 1970 original article remains unread. Ellipses are plug-in noise propagation for a local Gauss–Newton linear model with the selected gamma treated as fixed. They omit nonlinear residual Hessians and selection randomness and are not selection-conditional covariance, a posterior or a coverage guarantee. Continuous gamma paths and real data remain unverified.",
         "keywords": [
           "method",
           "optimization",
@@ -294,7 +308,8 @@
           "Tikhonov regularization",
           "identifiability",
           "singular values",
-          "multi-parameter inverse problem"
+          "multi-parameter inverse problem",
+          "nma-method-optimization"
         ]
       },
       "dataset_publisher": {
@@ -324,12 +339,36 @@
         "state": "Published"
       }
     },
+    "encoding": "UTF-8",
+    "formats": [
+      "JSON",
+      "Markdown"
+    ],
+    "product_type": "Data",
+    "schema_fields": [
+      "xCard",
+      "id",
+      "name",
+      "description",
+      "science",
+      "keywords",
+      "developed_by",
+      "persistent_id",
+      "relationships",
+      "io_contract",
+      "extension",
+      "atlas"
+    ],
     "supports_accessibility": "Yes",
     "supports_ai_usability": "No",
     "supports_discoverability": "Yes",
     "supports_governed_use": "No",
     "supports_interoperability": "No",
-    "supports_reusability": "No"
+    "supports_reusability": "No",
+    "use_governance": {
+      "policy_url": "https://hrkoyama.github.io/rights/",
+      "scope": "Consult original per-resource terms before reuse. No blanket permission for AI training or third-party redistribution is inferred."
+    }
   },
   "id": "nma-method-optimization",
   "io_contract": {
@@ -371,11 +410,21 @@
     "Tikhonov regularization",
     "identifiability",
     "singular values",
-    "multi-parameter inverse problem"
+    "multi-parameter inverse problem",
+    "nma-method-optimization"
   ],
   "last_updated": "2026-12-21",
+  "license": {
+    "name": "Per-resource terms; no blanket license asserted",
+    "spdx_id": "NOASSERTION",
+    "url": "https://hrkoyama.github.io/rights/"
+  },
   "name": "Gradient and quasi-Newton optimization",
   "persistent_id": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#nma-method-optimization",
+  "provider": {
+    "organization": "NaN — Numerical Methods Atlas",
+    "url": "https://hrkoyama.github.io/numerical-methods-atlas/"
+  },
   "relationships": [],
   "science": [
     "applied-mathematics",
@@ -392,7 +441,7 @@
 
 # Gradient and quasi-Newton optimization
 
-Metadata record describing an atlas method resource. Fit Bratu coefficients from synthetic observations and verify two-parameter adjoint gradients, regularization bias, data-sensitivity singular values and nonidentifiable observations. Additional fixed examples: Bratu comparisons of GN, LM and bounded least squares, BFGS and three-pair L-BFGS at known minima, Noise, model discrepancy and finite gamma paths. See each release for assumptions and checked scope.
+Metadata record describing an atlas method resource. Fit Bratu coefficients from synthetic observations and verify two-parameter adjoint gradients, regularization bias, data-sensitivity singular values and nonidentifiable observations. Additional fixed examples: Bratu comparisons of GN, LM and bounded least squares, BFGS and three-pair L-BFGS at known minima, Noise, model discrepancy and finite gamma paths. See each release for assumptions and checked scope. Educational tests use small smooth lower-branch Bratu problems and fixed synthetic observations. They cover two spatial coefficients, Tikhonov regularization, local data-sensitivity SVD, rank loss with central observations and reflection ambiguity. Prior selection through regularization does not add observational information. Real data, high-dimensional function estimation, global uniqueness, statistical confidence intervals and quasi-Newton methods generally are outside scope. The preceding limitations describe earlier editions. This additional release: A local comparison on a small smooth branch. The optimizer library is shared by the reference and a companion; no global minimum or uniqueness proof is claimed. LM is not presented as a box-constrained method. No exact n-step termination or general global convergence on Rosenbrock is claimed. The selected original text uses weak Wolfe, distinct from this study’s strong Wolfe policy. Fletcher’s 1970 original article remains unread. Ellipses are plug-in noise propagation for a local Gauss–Newton linear model with the selected gamma treated as fixed. They omit nonlinear residual Hessians and selection randomness and are not selection-conditional covariance, a posterior or a coverage guarantee. Continuous gamma paths and real data remain unverified.
 
 ## Identity and scope
 

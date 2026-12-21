@@ -3,8 +3,14 @@
   "atlas": {
     "bibliographic_key": "https://www.clawpack.org/riemann_book/html/euler_approximate.html",
     "description": {
-      "en": "Source-preserving metadata for bibliography d08cc12d1ce0b721fe5b4dda. See the original record for evidence and limitations."
+      "en": "NaN metadata entry for the bibliography \"Riemann Problems and Jupyter Solutions: Approximate solvers for the Euler equations of gas dynamics\". Authors as recorded: David I. Ketcheson, Randall J. LeVeque and Mauricio J. del Razo. Publication year: 2020. Recorded source review scope: Consulted author-published derivations of Roe averages/eigenstructure and the HLLE speed choice and low-density discussion. Wave strengths also compared to the existing conservative-variable implementation; notebook code and experiments were not rerun. This is a bibliographic metadata record; it does not grant access or assert reproduction of the cited work."
     },
+    "discovery_description_sources": [
+      "/atlas/name",
+      "/atlas/records/0/author",
+      "/atlas/records/0/year",
+      "/atlas/records/0/source_review/scope"
+    ],
     "legacy_id": "d08cc12d1ce0b721fe5b4dda",
     "metadata_author_scope": "Authors/contact describe the atlas metadata, not authorship of third-party publications or software.",
     "missing_metadata": [
@@ -18,6 +24,9 @@
     },
     "name": {
       "en": "Riemann Problems and Jupyter Solutions: Approximate solvers for the Euler equations of gas dynamics"
+    },
+    "original_metadata_description": {
+      "en": "Source-preserving metadata for bibliography d08cc12d1ce0b721fe5b4dda. See the original record for evidence and limitations."
     },
     "records": [
       {
@@ -54,7 +63,7 @@
     "urls": {},
     "verification_scope": "Metadata conversion only. Saved results are inherited evidence; no new scientific execution or full-text review."
   },
-  "description": "Metadata record describing an atlas bibliography resource. Source-preserving metadata for bibliography d08cc12d1ce0b721fe5b4dda. See the original record for evidence and limitations.",
+  "description": "NaN metadata entry for the bibliography \"Riemann Problems and Jupyter Solutions: Approximate solvers for the Euler equations of gas dynamics\". Authors as recorded: David I. Ketcheson, Randall J. LeVeque and Mauricio J. del Razo. Publication year: 2020. Recorded source review scope: Consulted author-published derivations of Roe averages/eigenstructure and the HLLE speed choice and low-density discussion. Wave strengths also compared to the existing conservative-variable implementation; notebook code and experiments were not rerun. This is a bibliographic metadata record; it does not grant access or assert reproduction of the cited work.",
   "developed_by": [
     "Hiroshi Koyama (NaN metadata)"
   ],
@@ -67,6 +76,12 @@
         "access_level": "Open"
       }
     },
+    "citation": {
+      "scope": "Metadata entry; underlying sources retain their own authorship and citations.",
+      "title": "Riemann Problems and Jupyter Solutions: Approximate solvers for the Euler equations of gas dynamics",
+      "url": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#nma-bibliography-d08cc12d1ce0b721fe5b4dda"
+    },
+    "coverage": "Resource metadata for bibliography d08cc12d1ce0b721fe5b4dda. Original Japanese/English records and scientific evidence scope are retained.",
     "discoverability": {
       "authors": [
         {
@@ -129,11 +144,12 @@
         "updated_date": "2026-12-21"
       },
       "dataset_description": {
-        "dataset_summary": "Metadata record for bibliography d08cc12d1ce0b721fe5b4dda. Original scientific scope and rights are retained.",
+        "dataset_summary": "NaN metadata entry for the bibliography \"Riemann Problems and Jupyter Solutions: Approximate solvers for the Euler equations of gas dynamics\". Authors as recorded: David I. Ketcheson, Randall J. LeVeque and Mauricio J. del Razo. Publication year: 2020. Recorded source review scope: Consulted author-published derivations of Roe averages/eigenstructure and the HLLE speed choice and low-density discussion. Wave strengths also compared to the existing conservative-variable implementation; notebook code and experiments were not rerun. This is a bibliographic metadata record; it does not grant access or assert reproduction of the cited work.",
         "keywords": [
           "bibliography",
           "d08cc12d1ce0b721fe5b4dda",
-          "Riemann Problems and Jupyter Solutions: Approximate solvers for the Euler equations of gas dynamics"
+          "Riemann Problems and Jupyter Solutions: Approximate solvers for the Euler equations of gas dynamics",
+          "nma-bibliography-d08cc12d1ce0b721fe5b4dda"
         ]
       },
       "dataset_publisher": {
@@ -163,12 +179,36 @@
         "state": "Published"
       }
     },
+    "encoding": "UTF-8",
+    "formats": [
+      "JSON",
+      "Markdown"
+    ],
+    "product_type": "Data",
+    "schema_fields": [
+      "xCard",
+      "id",
+      "name",
+      "description",
+      "science",
+      "keywords",
+      "developed_by",
+      "persistent_id",
+      "relationships",
+      "io_contract",
+      "extension",
+      "atlas"
+    ],
     "supports_accessibility": "Yes",
     "supports_ai_usability": "No",
     "supports_discoverability": "Yes",
     "supports_governed_use": "No",
     "supports_interoperability": "No",
-    "supports_reusability": "No"
+    "supports_reusability": "No",
+    "use_governance": {
+      "policy_url": "https://hrkoyama.github.io/rights/",
+      "scope": "Consult original per-resource terms before reuse. No blanket permission for AI training or third-party redistribution is inferred."
+    }
   },
   "id": "nma-bibliography-d08cc12d1ce0b721fe5b4dda",
   "io_contract": {
@@ -188,11 +228,21 @@
   "keywords": [
     "bibliography",
     "d08cc12d1ce0b721fe5b4dda",
-    "Riemann Problems and Jupyter Solutions: Approximate solvers for the Euler equations of gas dynamics"
+    "Riemann Problems and Jupyter Solutions: Approximate solvers for the Euler equations of gas dynamics",
+    "nma-bibliography-d08cc12d1ce0b721fe5b4dda"
   ],
   "last_updated": "2026-12-21",
+  "license": {
+    "name": "Per-resource terms; no blanket license asserted",
+    "spdx_id": "NOASSERTION",
+    "url": "https://hrkoyama.github.io/rights/"
+  },
   "name": "Riemann Problems and Jupyter Solutions: Approximate solvers for the Euler equations of gas dynamics",
   "persistent_id": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#nma-bibliography-d08cc12d1ce0b721fe5b4dda",
+  "provider": {
+    "organization": "NaN — Numerical Methods Atlas",
+    "url": "https://hrkoyama.github.io/numerical-methods-atlas/"
+  },
   "relationships": [],
   "science": [
     "applied-mathematics",
@@ -209,7 +259,7 @@
 
 # Riemann Problems and Jupyter Solutions: Approximate solvers for the Euler equations of gas dynamics
 
-Metadata record describing an atlas bibliography resource. Source-preserving metadata for bibliography d08cc12d1ce0b721fe5b4dda. See the original record for evidence and limitations.
+NaN metadata entry for the bibliography "Riemann Problems and Jupyter Solutions: Approximate solvers for the Euler equations of gas dynamics". Authors as recorded: David I. Ketcheson, Randall J. LeVeque and Mauricio J. del Razo. Publication year: 2020. Recorded source review scope: Consulted author-published derivations of Roe averages/eigenstructure and the HLLE speed choice and low-density discussion. Wave strengths also compared to the existing conservative-variable implementation; notebook code and experiments were not rerun. This is a bibliographic metadata record; it does not grant access or assert reproduction of the cited work.
 
 ## Identity and scope
 

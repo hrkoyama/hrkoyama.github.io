@@ -2,8 +2,19 @@
 {
   "atlas": {
     "description": {
-      "en": "Source-preserving metadata for chapter validation-lbm-annulus. See the original record for evidence and limitations."
+      "en": "NaN metadata entry for the chapter \"Annular Couette control for curved-wall LBM\". Linked methods: D2Q9–BGK collision and streaming; D2Q9–BGK collision and streaming. Scope of linked resources: Three-point quadratic interpolation on the reflected characteristic: twointerior outgoing samples forq<.5,oneinterior incoming sample forq>.5,exacthalfway atq=.5. Record movingwall correction,actual force/torque andnonzero wallmass; nofloor ormassrepair. Linked equations: Isothermal lattice BGK; Incompressible Navier–Stokes; This execution’s formulation and conditions; Isothermal lattice BGK; Incompressible Navier–Stokes. Scope of linked resources: Collision/streaming in lattice units Δx=Δt=1. Examples cover D2Q9 isothermal low-Mach shear waves and Poiseuille flow. Rin.2/Rout.4,center(.5,.5),inner tangential speed.02,stationary outerwall,nu.01. N80/160/240,tau.7,T4,integer3840/15360/34560steps; both boundaries give sixruns. Initialize equilibrium moments of the analytic field. Linked references: Curved LBM annular Couette control: velocity,pressure andtorque — references and comparison conditions; Curved LBM annular Couette control: velocity,pressure andtorque; Curved LBM annular Couette control: velocity,pressure andtorque; Curved LBM annular Couette control: velocity,pressure andtorque — references and checks; Curved LBM annular Couette control: velocity,pressure andtorque. Scope of linked resources: Group28pytest;80annular gates. Sevenindependent radial/Cartesian qualifiers,finest velocity.03,fullpointwise pressure-gauge.08,torque relative.05,stationarity/refinement/stair comparison andwallinclusive budgets. Separate87component qualifiers passed; this doesnot imply main success. Separate29newmeshcomponentqualifierspassed. Scope of linked resources: Compare true-circle quadratic Lagrange link interpolation andstair halfway against analytic rotating-inner-wall Navier–Stokes flow; anadditional control distinct fromcylinderwake. Scope of linked resources: Representative test-problem figure; the problem page records conditions and provenance."
     },
+    "discovery_description_sources": [
+      "/atlas/name",
+      "/atlas/records/0/resource_navigation/groups/methods",
+      "/atlas/records/0/resource_navigation/groups/methods",
+      "/atlas/records/0/resource_navigation/groups/equations",
+      "/atlas/records/0/resource_navigation/groups/equations",
+      "/atlas/records/0/resource_navigation/groups/references",
+      "/atlas/records/0/resource_navigation/groups/references",
+      "/atlas/records/0/resource_navigation/groups/code",
+      "/atlas/records/0/resource_navigation/groups/figures"
+    ],
     "legacy_id": "validation-lbm-annulus",
     "metadata_author_scope": "Authors/contact describe the atlas metadata, not authorship of third-party publications or software.",
     "missing_metadata": [
@@ -18,6 +29,9 @@
     "name": {
       "en": "Annular Couette control for curved-wall LBM",
       "ja": "曲面LBMの環状Couette流"
+    },
+    "original_metadata_description": {
+      "en": "Source-preserving metadata for chapter validation-lbm-annulus. See the original record for evidence and limitations."
     },
     "records": [
       {
@@ -389,7 +403,7 @@
     },
     "verification_scope": "Metadata conversion only. Saved results are inherited evidence; no new scientific execution or full-text review."
   },
-  "description": "Metadata record describing an atlas chapter resource. Source-preserving metadata for chapter validation-lbm-annulus. See the original record for evidence and limitations.",
+  "description": "NaN metadata entry for the chapter \"Annular Couette control for curved-wall LBM\". Linked methods: D2Q9–BGK collision and streaming; D2Q9–BGK collision and streaming. Scope of linked resources: Three-point quadratic interpolation on the reflected characteristic: twointerior outgoing samples forq<.5,oneinterior incoming sample forq>.5,exacthalfway atq=.5. Record movingwall correction,actual force/torque andnonzero wallmass; nofloor ormassrepair. Linked equations: Isothermal lattice BGK; Incompressible Navier–Stokes; This execution’s formulation and conditions; Isothermal lattice BGK; Incompressible Navier–Stokes. Scope of linked resources: Collision/streaming in lattice units Δx=Δt=1. Examples cover D2Q9 isothermal low-Mach shear waves and Poiseuille flow. Rin.2/Rout.4,center(.5,.5),inner tangential speed.02,stationary outerwall,nu.01. N80/160/240,tau.7,T4,integer3840/15360/34560steps; both boundaries give sixruns. Initialize equilibrium moments of the analytic field. Linked references: Curved LBM annular Couette control: velocity,pressure andtorque — references and comparison conditions; Curved LBM annular Couette control: velocity,pressure andtorque; Curved LBM annular Couette control: velocity,pressure andtorque; Curved LBM annular Couette control: velocity,pressure andtorque — references and checks; Curved LBM annular Couette control: velocity,pressure andtorque. Scope of linked resources: Group28pytest;80annular gates. Sevenindependent radial/Cartesian qualifiers,finest velocity.03,fullpointwise pressure-gauge.08,torque relative.05,stationarity/refinement/stair comparison andwallinclusive budgets. Separate87component qualifiers passed; this doesnot imply main success. Separate29newmeshcomponentqualifierspassed. Scope of linked resources: Compare true-circle quadratic Lagrange link interpolation andstair halfway against analytic rotating-inner-wall Navier–Stokes flow; anadditional control distinct fromcylinderwake. Scope of linked resources: Representative test-problem figure; the problem page records conditions and provenance.",
   "developed_by": [
     "Hiroshi Koyama (NaN metadata)"
   ],
@@ -402,6 +416,12 @@
         "access_level": "Open"
       }
     },
+    "citation": {
+      "scope": "Metadata entry; underlying sources retain their own authorship and citations.",
+      "title": "Annular Couette control for curved-wall LBM",
+      "url": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#nma-chapter-validation-lbm-annulus"
+    },
+    "coverage": "Resource metadata for chapter validation-lbm-annulus. Original Japanese/English records and scientific evidence scope are retained.",
     "discoverability": {
       "authors": [
         {
@@ -464,12 +484,13 @@
         "updated_date": "2026-12-21"
       },
       "dataset_description": {
-        "dataset_summary": "Metadata record for chapter validation-lbm-annulus. Original scientific scope and rights are retained.",
+        "dataset_summary": "NaN metadata entry for the chapter \"Annular Couette control for curved-wall LBM\". Linked methods: D2Q9–BGK collision and streaming; D2Q9–BGK collision and streaming. Scope of linked resources: Three-point quadratic interpolation on the reflected characteristic: twointerior outgoing samples forq<.5,oneinterior incoming sample forq>.5,exacthalfway atq=.5. Record movingwall correction,actual force/torque andnonzero wallmass; nofloor ormassrepair. Linked equations: Isothermal lattice BGK; Incompressible Navier–Stokes; This execution’s formulation and conditions; Isothermal lattice BGK; Incompressible Navier–Stokes. Scope of linked resources: Collision/streaming in lattice units Δx=Δt=1. Examples cover D2Q9 isothermal low-Mach shear waves and Poiseuille flow. Rin.2/Rout.4,center(.5,.5),inner tangential speed.02,stationary outerwall,nu.01. N80/160/240,tau.7,T4,integer3840/15360/34560steps; both boundaries give sixruns. Initialize equilibrium moments of the analytic field. Linked references: Curved LBM annular Couette control: velocity,pressure andtorque — references and comparison conditions; Curved LBM annular Couette control: velocity,pressure andtorque; Curved LBM annular Couette control: velocity,pressure andtorque; Curved LBM annular Couette control: velocity,pressure andtorque — references and checks; Curved LBM annular Couette control: velocity,pressure andtorque. Scope of linked resources: Group28pytest;80annular gates. Sevenindependent radial/Cartesian qualifiers,finest velocity.03,fullpointwise pressure-gauge.08,torque relative.05,stationarity/refinement/stair comparison andwallinclusive budgets. Separate87component qualifiers passed; this doesnot imply main success. Separate29newmeshcomponentqualifierspassed. Scope of linked resources: Compare true-circle quadratic Lagrange link interpolation andstair halfway against analytic rotating-inner-wall Navier–Stokes flow; anadditional control distinct fromcylinderwake. Scope of linked resources: Representative test-problem figure; the problem page records conditions and provenance.",
         "keywords": [
           "chapter",
           "validation-lbm-annulus",
           "曲面LBMの環状Couette流",
-          "Annular Couette control for curved-wall LBM"
+          "Annular Couette control for curved-wall LBM",
+          "nma-chapter-validation-lbm-annulus"
         ]
       },
       "dataset_publisher": {
@@ -499,12 +520,36 @@
         "state": "Published"
       }
     },
+    "encoding": "UTF-8",
+    "formats": [
+      "JSON",
+      "Markdown"
+    ],
+    "product_type": "Data",
+    "schema_fields": [
+      "xCard",
+      "id",
+      "name",
+      "description",
+      "science",
+      "keywords",
+      "developed_by",
+      "persistent_id",
+      "relationships",
+      "io_contract",
+      "extension",
+      "atlas"
+    ],
     "supports_accessibility": "Yes",
     "supports_ai_usability": "No",
     "supports_discoverability": "Yes",
     "supports_governed_use": "No",
     "supports_interoperability": "No",
-    "supports_reusability": "No"
+    "supports_reusability": "No",
+    "use_governance": {
+      "policy_url": "https://hrkoyama.github.io/rights/",
+      "scope": "Consult original per-resource terms before reuse. No blanket permission for AI training or third-party redistribution is inferred."
+    }
   },
   "id": "nma-chapter-validation-lbm-annulus",
   "io_contract": {
@@ -525,11 +570,21 @@
     "chapter",
     "validation-lbm-annulus",
     "曲面LBMの環状Couette流",
-    "Annular Couette control for curved-wall LBM"
+    "Annular Couette control for curved-wall LBM",
+    "nma-chapter-validation-lbm-annulus"
   ],
   "last_updated": "2026-12-21",
+  "license": {
+    "name": "Per-resource terms; no blanket license asserted",
+    "spdx_id": "NOASSERTION",
+    "url": "https://hrkoyama.github.io/rights/"
+  },
   "name": "Annular Couette control for curved-wall LBM",
   "persistent_id": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#nma-chapter-validation-lbm-annulus",
+  "provider": {
+    "organization": "NaN — Numerical Methods Atlas",
+    "url": "https://hrkoyama.github.io/numerical-methods-atlas/"
+  },
   "relationships": [],
   "science": [
     "applied-mathematics",
@@ -546,7 +601,7 @@
 
 # Annular Couette control for curved-wall LBM
 
-Metadata record describing an atlas chapter resource. Source-preserving metadata for chapter validation-lbm-annulus. See the original record for evidence and limitations.
+NaN metadata entry for the chapter "Annular Couette control for curved-wall LBM". Linked methods: D2Q9–BGK collision and streaming; D2Q9–BGK collision and streaming. Scope of linked resources: Three-point quadratic interpolation on the reflected characteristic: twointerior outgoing samples forq<.5,oneinterior incoming sample forq>.5,exacthalfway atq=.5. Record movingwall correction,actual force/torque andnonzero wallmass; nofloor ormassrepair. Linked equations: Isothermal lattice BGK; Incompressible Navier–Stokes; This execution’s formulation and conditions; Isothermal lattice BGK; Incompressible Navier–Stokes. Scope of linked resources: Collision/streaming in lattice units Δx=Δt=1. Examples cover D2Q9 isothermal low-Mach shear waves and Poiseuille flow. Rin.2/Rout.4,center(.5,.5),inner tangential speed.02,stationary outerwall,nu.01. N80/160/240,tau.7,T4,integer3840/15360/34560steps; both boundaries give sixruns. Initialize equilibrium moments of the analytic field. Linked references: Curved LBM annular Couette control: velocity,pressure andtorque — references and comparison conditions; Curved LBM annular Couette control: velocity,pressure andtorque; Curved LBM annular Couette control: velocity,pressure andtorque; Curved LBM annular Couette control: velocity,pressure andtorque — references and checks; Curved LBM annular Couette control: velocity,pressure andtorque. Scope of linked resources: Group28pytest;80annular gates. Sevenindependent radial/Cartesian qualifiers,finest velocity.03,fullpointwise pressure-gauge.08,torque relative.05,stationarity/refinement/stair comparison andwallinclusive budgets. Separate87component qualifiers passed; this doesnot imply main success. Separate29newmeshcomponentqualifierspassed. Scope of linked resources: Compare true-circle quadratic Lagrange link interpolation andstair halfway against analytic rotating-inner-wall Navier–Stokes flow; anadditional control distinct fromcylinderwake. Scope of linked resources: Representative test-problem figure; the problem page records conditions and provenance.
 
 ## Identity and scope
 

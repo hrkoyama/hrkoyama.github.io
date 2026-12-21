@@ -3,8 +3,13 @@
   "atlas": {
     "bibliographic_key": "https://github.com/lanl/exactpack/blob/9bacc477eb791e959c9621e771fc7a725db755fa/exactpack/solvers/noh/noh1.py",
     "description": {
-      "en": "Fixed inspected revision, not a release-date claim. BSD-3-Clause; copyright2023 Triad National Security LLC. Actual pointwise and shell-integral reference comparisons use gamma5/3,rho0=1,inward speed1. This does not execute an independent numerical Euler solver or ExactPack full test suite."
+      "en": "Metadata record describing an atlas bibliography resource. Fixed inspected revision, not a release-date claim. BSD-3-Clause; copyright2023 Triad National Security LLC. Actual pointwise and shell-integral reference comparisons use gamma5/3,rho0=1,inward speed1. This does not execute an independent numerical Euler solver or ExactPack full test suite. Authors as recorded: Los Alamos National Laboratory, ExactPack contributors. Publication year: 2026. This is a bibliographic metadata record; it does not grant access or assert reproduction of the cited work."
     },
+    "discovery_description_sources": [
+      "/atlas/name",
+      "/atlas/records/0/author",
+      "/atlas/records/0/year"
+    ],
     "legacy_id": "5d1452c90aacca6ce4240183",
     "metadata_author_scope": "Authors/contact describe the atlas metadata, not authorship of third-party publications or software.",
     "missing_metadata": [
@@ -18,6 +23,9 @@
     },
     "name": {
       "en": "ExactPack Noh evaluator, commit 9bacc477eb791e959c9621e771fc7a725db755fa"
+    },
+    "original_metadata_description": {
+      "en": "Fixed inspected revision, not a release-date claim. BSD-3-Clause; copyright2023 Triad National Security LLC. Actual pointwise and shell-integral reference comparisons use gamma5/3,rho0=1,inward speed1. This does not execute an independent numerical Euler solver or ExactPack full test suite."
     },
     "records": [
       {
@@ -50,7 +58,7 @@
     "urls": {},
     "verification_scope": "Metadata conversion only. Saved results are inherited evidence; no new scientific execution or full-text review."
   },
-  "description": "Metadata record describing an atlas bibliography resource. Fixed inspected revision, not a release-date claim. BSD-3-Clause; copyright2023 Triad National Security LLC. Actual pointwise and shell-integral reference comparisons use gamma5/3,rho0=1,inward speed1. This does not execute an independent numerical Euler solver or ExactPack full test suite.",
+  "description": "Metadata record describing an atlas bibliography resource. Fixed inspected revision, not a release-date claim. BSD-3-Clause; copyright2023 Triad National Security LLC. Actual pointwise and shell-integral reference comparisons use gamma5/3,rho0=1,inward speed1. This does not execute an independent numerical Euler solver or ExactPack full test suite. Authors as recorded: Los Alamos National Laboratory, ExactPack contributors. Publication year: 2026. This is a bibliographic metadata record; it does not grant access or assert reproduction of the cited work.",
   "developed_by": [
     "Hiroshi Koyama (NaN metadata)"
   ],
@@ -63,6 +71,12 @@
         "access_level": "Open"
       }
     },
+    "citation": {
+      "scope": "Metadata entry; underlying sources retain their own authorship and citations.",
+      "title": "ExactPack Noh evaluator, commit 9bacc477eb791e959c9621e771fc7a725db755fa",
+      "url": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#nma-bibliography-5d1452c90aacca6ce4240183"
+    },
+    "coverage": "Resource metadata for bibliography 5d1452c90aacca6ce4240183. Original Japanese/English records and scientific evidence scope are retained.",
     "discoverability": {
       "authors": [
         {
@@ -125,11 +139,12 @@
         "updated_date": "2026-12-21"
       },
       "dataset_description": {
-        "dataset_summary": "Metadata record for bibliography 5d1452c90aacca6ce4240183. Original scientific scope and rights are retained.",
+        "dataset_summary": "Metadata record describing an atlas bibliography resource. Fixed inspected revision, not a release-date claim. BSD-3-Clause; copyright2023 Triad National Security LLC. Actual pointwise and shell-integral reference comparisons use gamma5/3,rho0=1,inward speed1. This does not execute an independent numerical Euler solver or ExactPack full test suite. Authors as recorded: Los Alamos National Laboratory, ExactPack contributors. Publication year: 2026. This is a bibliographic metadata record; it does not grant access or assert reproduction of the cited work.",
         "keywords": [
           "bibliography",
           "5d1452c90aacca6ce4240183",
-          "ExactPack Noh evaluator, commit 9bacc477eb791e959c9621e771fc7a725db755fa"
+          "ExactPack Noh evaluator, commit 9bacc477eb791e959c9621e771fc7a725db755fa",
+          "nma-bibliography-5d1452c90aacca6ce4240183"
         ]
       },
       "dataset_publisher": {
@@ -159,12 +174,36 @@
         "state": "Published"
       }
     },
+    "encoding": "UTF-8",
+    "formats": [
+      "JSON",
+      "Markdown"
+    ],
+    "product_type": "Data",
+    "schema_fields": [
+      "xCard",
+      "id",
+      "name",
+      "description",
+      "science",
+      "keywords",
+      "developed_by",
+      "persistent_id",
+      "relationships",
+      "io_contract",
+      "extension",
+      "atlas"
+    ],
     "supports_accessibility": "Yes",
     "supports_ai_usability": "No",
     "supports_discoverability": "Yes",
     "supports_governed_use": "No",
     "supports_interoperability": "No",
-    "supports_reusability": "No"
+    "supports_reusability": "No",
+    "use_governance": {
+      "policy_url": "https://hrkoyama.github.io/rights/",
+      "scope": "Consult original per-resource terms before reuse. No blanket permission for AI training or third-party redistribution is inferred."
+    }
   },
   "id": "nma-bibliography-5d1452c90aacca6ce4240183",
   "io_contract": {
@@ -184,11 +223,21 @@
   "keywords": [
     "bibliography",
     "5d1452c90aacca6ce4240183",
-    "ExactPack Noh evaluator, commit 9bacc477eb791e959c9621e771fc7a725db755fa"
+    "ExactPack Noh evaluator, commit 9bacc477eb791e959c9621e771fc7a725db755fa",
+    "nma-bibliography-5d1452c90aacca6ce4240183"
   ],
   "last_updated": "2026-12-21",
+  "license": {
+    "name": "Per-resource terms; no blanket license asserted",
+    "spdx_id": "NOASSERTION",
+    "url": "https://hrkoyama.github.io/rights/"
+  },
   "name": "ExactPack Noh evaluator, commit 9bacc477eb791e959c9621e771fc7a725db755fa",
   "persistent_id": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#nma-bibliography-5d1452c90aacca6ce4240183",
+  "provider": {
+    "organization": "NaN — Numerical Methods Atlas",
+    "url": "https://hrkoyama.github.io/numerical-methods-atlas/"
+  },
   "relationships": [],
   "science": [
     "applied-mathematics",
@@ -205,7 +254,7 @@
 
 # ExactPack Noh evaluator, commit 9bacc477eb791e959c9621e771fc7a725db755fa
 
-Metadata record describing an atlas bibliography resource. Fixed inspected revision, not a release-date claim. BSD-3-Clause; copyright2023 Triad National Security LLC. Actual pointwise and shell-integral reference comparisons use gamma5/3,rho0=1,inward speed1. This does not execute an independent numerical Euler solver or ExactPack full test suite.
+Metadata record describing an atlas bibliography resource. Fixed inspected revision, not a release-date claim. BSD-3-Clause; copyright2023 Triad National Security LLC. Actual pointwise and shell-integral reference comparisons use gamma5/3,rho0=1,inward speed1. This does not execute an independent numerical Euler solver or ExactPack full test suite. Authors as recorded: Los Alamos National Laboratory, ExactPack contributors. Publication year: 2026. This is a bibliographic metadata record; it does not grant access or assert reproduction of the cited work.
 
 ## Identity and scope
 

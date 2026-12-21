@@ -2,8 +2,17 @@
 {
   "atlas": {
     "description": {
-      "en": "Source-preserving metadata for reference-solution fmm3d-inverse-r. See the original record for evidence and limitations."
+      "en": "NaN metadata entry for the reference solution \"Actual3D1/r FMM: multilevel translations, force and ownership\". Isolated-Gm/r,G1,64equal masses,p3/5/7. Main levels forced; adaptive case alone usescapacity8/maxdepth3. Independent unordered Cartesian direct sum plus exact finite6-source probes; genuine3D unsoftened kernel, not a continuum sphere or externalFMM run. Fixed protocol executed successfully; per-case acceptance and independently scoped reference qualifications are retained in the scientific result. Reference type: numerical-reference. Model identifier: particle-gravity. Reference formula: Phi_i=-sum_{j!=i}G*m_j/r_ij; a_i=-sum_{j!=i}G*m_j*(x_i-x_j)/r_ij^3; finite6axis source Phi(0)=-1/a. Published parameters: {\"G\": 1, \"boundary\": \"isolated\", \"chebyshev_nodes_per_axis\": [3, 5, 7], \"forced_leaf_levels\": [2, 3], \"masses\": \"1/64\", \"softening\": 0, \"sources\": 64}."
     },
+    "discovery_description_sources": [
+      "/atlas/name",
+      "/atlas/records/0/assumptions",
+      "/atlas/records/0/reference_scope",
+      "/atlas/records/0/kind",
+      "/atlas/records/0/model",
+      "/atlas/records/0/formula",
+      "/atlas/records/0/parameters"
+    ],
     "legacy_id": "fmm3d-inverse-r",
     "metadata_author_scope": "Authors/contact describe the atlas metadata, not authorship of third-party publications or software.",
     "missing_metadata": [
@@ -18,6 +27,9 @@
     "name": {
       "en": "Actual3D1/r FMM: multilevel translations, force and ownership",
       "ja": "真3D 1/r FMM：多段変換・力・適応所有権"
+    },
+    "original_metadata_description": {
+      "en": "Source-preserving metadata for reference-solution fmm3d-inverse-r. See the original record for evidence and limitations."
     },
     "records": [
       {
@@ -181,7 +193,7 @@
     },
     "verification_scope": "Metadata conversion only. Saved results are inherited evidence; no new scientific execution or full-text review."
   },
-  "description": "Metadata record describing an atlas reference-solution resource. Source-preserving metadata for reference-solution fmm3d-inverse-r. See the original record for evidence and limitations.",
+  "description": "NaN metadata entry for the reference solution \"Actual3D1/r FMM: multilevel translations, force and ownership\". Isolated-Gm/r,G1,64equal masses,p3/5/7. Main levels forced; adaptive case alone usescapacity8/maxdepth3. Independent unordered Cartesian direct sum plus exact finite6-source probes; genuine3D unsoftened kernel, not a continuum sphere or externalFMM run. Fixed protocol executed successfully; per-case acceptance and independently scoped reference qualifications are retained in the scientific result. Reference type: numerical-reference. Model identifier: particle-gravity. Reference formula: Phi_i=-sum_{j!=i}G*m_j/r_ij; a_i=-sum_{j!=i}G*m_j*(x_i-x_j)/r_ij^3; finite6axis source Phi(0)=-1/a. Published parameters: {\"G\": 1, \"boundary\": \"isolated\", \"chebyshev_nodes_per_axis\": [3, 5, 7], \"forced_leaf_levels\": [2, 3], \"masses\": \"1/64\", \"softening\": 0, \"sources\": 64}.",
   "developed_by": [
     "Hiroshi Koyama (NaN metadata)"
   ],
@@ -194,6 +206,12 @@
         "access_level": "Open"
       }
     },
+    "citation": {
+      "scope": "Metadata entry; underlying sources retain their own authorship and citations.",
+      "title": "Actual3D1/r FMM: multilevel translations, force and ownership",
+      "url": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#nma-reference-solution-fmm3d-inverse-r"
+    },
+    "coverage": "Resource metadata for reference-solution fmm3d-inverse-r. Original Japanese/English records and scientific evidence scope are retained.",
     "discoverability": {
       "authors": [
         {
@@ -256,12 +274,13 @@
         "updated_date": "2026-12-21"
       },
       "dataset_description": {
-        "dataset_summary": "Metadata record for reference-solution fmm3d-inverse-r. Original scientific scope and rights are retained.",
+        "dataset_summary": "NaN metadata entry for the reference solution \"Actual3D1/r FMM: multilevel translations, force and ownership\". Isolated-Gm/r,G1,64equal masses,p3/5/7. Main levels forced; adaptive case alone usescapacity8/maxdepth3. Independent unordered Cartesian direct sum plus exact finite6-source probes; genuine3D unsoftened kernel, not a continuum sphere or externalFMM run. Fixed protocol executed successfully; per-case acceptance and independently scoped reference qualifications are retained in the scientific result. Reference type: numerical-reference. Model identifier: particle-gravity. Reference formula: Phi_i=-sum_{j!=i}G*m_j/r_ij; a_i=-sum_{j!=i}G*m_j*(x_i-x_j)/r_ij^3; finite6axis source Phi(0)=-1/a. Published parameters: {\"G\": 1, \"boundary\": \"isolated\", \"chebyshev_nodes_per_axis\": [3, 5, 7], \"forced_leaf_levels\": [2, 3], \"masses\": \"1/64\", \"softening\": 0, \"sources\": 64}.",
         "keywords": [
           "reference-solution",
           "fmm3d-inverse-r",
           "真3D 1/r FMM：多段変換・力・適応所有権",
-          "Actual3D1/r FMM: multilevel translations, force and ownership"
+          "Actual3D1/r FMM: multilevel translations, force and ownership",
+          "nma-reference-solution-fmm3d-inverse-r"
         ]
       },
       "dataset_publisher": {
@@ -291,12 +310,36 @@
         "state": "Published"
       }
     },
+    "encoding": "UTF-8",
+    "formats": [
+      "JSON",
+      "Markdown"
+    ],
+    "product_type": "Data",
+    "schema_fields": [
+      "xCard",
+      "id",
+      "name",
+      "description",
+      "science",
+      "keywords",
+      "developed_by",
+      "persistent_id",
+      "relationships",
+      "io_contract",
+      "extension",
+      "atlas"
+    ],
     "supports_accessibility": "Yes",
     "supports_ai_usability": "No",
     "supports_discoverability": "Yes",
     "supports_governed_use": "No",
     "supports_interoperability": "No",
-    "supports_reusability": "No"
+    "supports_reusability": "No",
+    "use_governance": {
+      "policy_url": "https://hrkoyama.github.io/rights/",
+      "scope": "Consult original per-resource terms before reuse. No blanket permission for AI training or third-party redistribution is inferred."
+    }
   },
   "id": "nma-reference-solution-fmm3d-inverse-r",
   "io_contract": {
@@ -317,11 +360,21 @@
     "reference-solution",
     "fmm3d-inverse-r",
     "真3D 1/r FMM：多段変換・力・適応所有権",
-    "Actual3D1/r FMM: multilevel translations, force and ownership"
+    "Actual3D1/r FMM: multilevel translations, force and ownership",
+    "nma-reference-solution-fmm3d-inverse-r"
   ],
   "last_updated": "2026-12-21",
+  "license": {
+    "name": "Per-resource terms; no blanket license asserted",
+    "spdx_id": "NOASSERTION",
+    "url": "https://hrkoyama.github.io/rights/"
+  },
   "name": "Actual3D1/r FMM: multilevel translations, force and ownership",
   "persistent_id": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#nma-reference-solution-fmm3d-inverse-r",
+  "provider": {
+    "organization": "NaN — Numerical Methods Atlas",
+    "url": "https://hrkoyama.github.io/numerical-methods-atlas/"
+  },
   "relationships": [],
   "science": [
     "applied-mathematics",
@@ -338,7 +391,7 @@
 
 # Actual3D1/r FMM: multilevel translations, force and ownership
 
-Metadata record describing an atlas reference-solution resource. Source-preserving metadata for reference-solution fmm3d-inverse-r. See the original record for evidence and limitations.
+NaN metadata entry for the reference solution "Actual3D1/r FMM: multilevel translations, force and ownership". Isolated-Gm/r,G1,64equal masses,p3/5/7. Main levels forced; adaptive case alone usescapacity8/maxdepth3. Independent unordered Cartesian direct sum plus exact finite6-source probes; genuine3D unsoftened kernel, not a continuum sphere or externalFMM run. Fixed protocol executed successfully; per-case acceptance and independently scoped reference qualifications are retained in the scientific result. Reference type: numerical-reference. Model identifier: particle-gravity. Reference formula: Phi_i=-sum_{j!=i}G*m_j/r_ij; a_i=-sum_{j!=i}G*m_j*(x_i-x_j)/r_ij^3; finite6axis source Phi(0)=-1/a. Published parameters: {"G": 1, "boundary": "isolated", "chebyshev_nodes_per_axis": [3, 5, 7], "forced_leaf_levels": [2, 3], "masses": "1/64", "softening": 0, "sources": 64}.
 
 ## Identity and scope
 

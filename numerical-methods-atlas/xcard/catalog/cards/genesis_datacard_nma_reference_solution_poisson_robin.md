@@ -2,8 +2,16 @@
 {
   "atlas": {
     "description": {
-      "en": "Source-preserving metadata for reference-solution poisson-robin. See the original record for evidence and limitations."
+      "en": "NaN metadata entry for the reference solution \"Mixed Robin: 2D analytic field and independent normal flux\". Unit square N16/32/64; cosine-plus-linear exact field. x walls Neumann±1; y walls analytic Robin alpha1,beta.5. Use f=5pi²cos(pi*x)cos(2pi*y),outward Neumann±1 on x walls and analytic alpha*u+beta*dn(u)=g on y walls. Distinguish algebraic boundary-relation residual from analytic physical-normal-flux error. Analytic manufactured solution/outward-normal flux and volume/boundary-budget reference. Robin terms make the problem unique, so no pure-Neumann mean gauge is imposed. No MFEM execution or general-boundary guarantee. Model identifier: poisson-laplace. Reference formula: u=cos(pi*x)*cos(2*pi*y)+x+y; -Delta(u)=5*pi^2*cos(pi*x)*cos(2*pi*y); alpha*u+beta*dn(u)=g. Published parameters: {\"grids\": [16, 32, 64], \"mean_gauge_imposed\": false, \"neumann_sides\": [\"x=0\", \"x=1\"], \"robin_alpha\": 1, \"robin_beta\": 0.5, \"robin_sides\": [\"y=0\", \"y=1\"]}."
     },
+    "discovery_description_sources": [
+      "/atlas/name",
+      "/atlas/records/0/assumptions",
+      "/atlas/records/0/reference_scope",
+      "/atlas/records/0/model",
+      "/atlas/records/0/formula",
+      "/atlas/records/0/parameters"
+    ],
     "legacy_id": "poisson-robin",
     "metadata_author_scope": "Authors/contact describe the atlas metadata, not authorship of third-party publications or software.",
     "missing_metadata": [
@@ -18,6 +26,9 @@
     "name": {
       "en": "Mixed Robin: 2D analytic field and independent normal flux",
       "ja": "混合Robin：2次元解析場と独立な法線流束"
+    },
+    "original_metadata_description": {
+      "en": "Source-preserving metadata for reference-solution poisson-robin. See the original record for evidence and limitations."
     },
     "records": [
       {
@@ -170,7 +181,7 @@
     },
     "verification_scope": "Metadata conversion only. Saved results are inherited evidence; no new scientific execution or full-text review."
   },
-  "description": "Metadata record describing an atlas reference-solution resource. Source-preserving metadata for reference-solution poisson-robin. See the original record for evidence and limitations.",
+  "description": "NaN metadata entry for the reference solution \"Mixed Robin: 2D analytic field and independent normal flux\". Unit square N16/32/64; cosine-plus-linear exact field. x walls Neumann±1; y walls analytic Robin alpha1,beta.5. Use f=5pi²cos(pi*x)cos(2pi*y),outward Neumann±1 on x walls and analytic alpha*u+beta*dn(u)=g on y walls. Distinguish algebraic boundary-relation residual from analytic physical-normal-flux error. Analytic manufactured solution/outward-normal flux and volume/boundary-budget reference. Robin terms make the problem unique, so no pure-Neumann mean gauge is imposed. No MFEM execution or general-boundary guarantee. Model identifier: poisson-laplace. Reference formula: u=cos(pi*x)*cos(2*pi*y)+x+y; -Delta(u)=5*pi^2*cos(pi*x)*cos(2*pi*y); alpha*u+beta*dn(u)=g. Published parameters: {\"grids\": [16, 32, 64], \"mean_gauge_imposed\": false, \"neumann_sides\": [\"x=0\", \"x=1\"], \"robin_alpha\": 1, \"robin_beta\": 0.5, \"robin_sides\": [\"y=0\", \"y=1\"]}.",
   "developed_by": [
     "Hiroshi Koyama (NaN metadata)"
   ],
@@ -183,6 +194,12 @@
         "access_level": "Open"
       }
     },
+    "citation": {
+      "scope": "Metadata entry; underlying sources retain their own authorship and citations.",
+      "title": "Mixed Robin: 2D analytic field and independent normal flux",
+      "url": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#nma-reference-solution-poisson-robin"
+    },
+    "coverage": "Resource metadata for reference-solution poisson-robin. Original Japanese/English records and scientific evidence scope are retained.",
     "discoverability": {
       "authors": [
         {
@@ -245,12 +262,13 @@
         "updated_date": "2026-12-21"
       },
       "dataset_description": {
-        "dataset_summary": "Metadata record for reference-solution poisson-robin. Original scientific scope and rights are retained.",
+        "dataset_summary": "NaN metadata entry for the reference solution \"Mixed Robin: 2D analytic field and independent normal flux\". Unit square N16/32/64; cosine-plus-linear exact field. x walls Neumann±1; y walls analytic Robin alpha1,beta.5. Use f=5pi²cos(pi*x)cos(2pi*y),outward Neumann±1 on x walls and analytic alpha*u+beta*dn(u)=g on y walls. Distinguish algebraic boundary-relation residual from analytic physical-normal-flux error. Analytic manufactured solution/outward-normal flux and volume/boundary-budget reference. Robin terms make the problem unique, so no pure-Neumann mean gauge is imposed. No MFEM execution or general-boundary guarantee. Model identifier: poisson-laplace. Reference formula: u=cos(pi*x)*cos(2*pi*y)+x+y; -Delta(u)=5*pi^2*cos(pi*x)*cos(2*pi*y); alpha*u+beta*dn(u)=g. Published parameters: {\"grids\": [16, 32, 64], \"mean_gauge_imposed\": false, \"neumann_sides\": [\"x=0\", \"x=1\"], \"robin_alpha\": 1, \"robin_beta\": 0.5, \"robin_sides\": [\"y=0\", \"y=1\"]}.",
         "keywords": [
           "reference-solution",
           "poisson-robin",
           "混合Robin：2次元解析場と独立な法線流束",
-          "Mixed Robin: 2D analytic field and independent normal flux"
+          "Mixed Robin: 2D analytic field and independent normal flux",
+          "nma-reference-solution-poisson-robin"
         ]
       },
       "dataset_publisher": {
@@ -280,12 +298,36 @@
         "state": "Published"
       }
     },
+    "encoding": "UTF-8",
+    "formats": [
+      "JSON",
+      "Markdown"
+    ],
+    "product_type": "Data",
+    "schema_fields": [
+      "xCard",
+      "id",
+      "name",
+      "description",
+      "science",
+      "keywords",
+      "developed_by",
+      "persistent_id",
+      "relationships",
+      "io_contract",
+      "extension",
+      "atlas"
+    ],
     "supports_accessibility": "Yes",
     "supports_ai_usability": "No",
     "supports_discoverability": "Yes",
     "supports_governed_use": "No",
     "supports_interoperability": "No",
-    "supports_reusability": "No"
+    "supports_reusability": "No",
+    "use_governance": {
+      "policy_url": "https://hrkoyama.github.io/rights/",
+      "scope": "Consult original per-resource terms before reuse. No blanket permission for AI training or third-party redistribution is inferred."
+    }
   },
   "id": "nma-reference-solution-poisson-robin",
   "io_contract": {
@@ -306,11 +348,21 @@
     "reference-solution",
     "poisson-robin",
     "混合Robin：2次元解析場と独立な法線流束",
-    "Mixed Robin: 2D analytic field and independent normal flux"
+    "Mixed Robin: 2D analytic field and independent normal flux",
+    "nma-reference-solution-poisson-robin"
   ],
   "last_updated": "2026-12-21",
+  "license": {
+    "name": "Per-resource terms; no blanket license asserted",
+    "spdx_id": "NOASSERTION",
+    "url": "https://hrkoyama.github.io/rights/"
+  },
   "name": "Mixed Robin: 2D analytic field and independent normal flux",
   "persistent_id": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#nma-reference-solution-poisson-robin",
+  "provider": {
+    "organization": "NaN — Numerical Methods Atlas",
+    "url": "https://hrkoyama.github.io/numerical-methods-atlas/"
+  },
   "relationships": [],
   "science": [
     "applied-mathematics",
@@ -327,7 +379,7 @@
 
 # Mixed Robin: 2D analytic field and independent normal flux
 
-Metadata record describing an atlas reference-solution resource. Source-preserving metadata for reference-solution poisson-robin. See the original record for evidence and limitations.
+NaN metadata entry for the reference solution "Mixed Robin: 2D analytic field and independent normal flux". Unit square N16/32/64; cosine-plus-linear exact field. x walls Neumann±1; y walls analytic Robin alpha1,beta.5. Use f=5pi²cos(pi*x)cos(2pi*y),outward Neumann±1 on x walls and analytic alpha*u+beta*dn(u)=g on y walls. Distinguish algebraic boundary-relation residual from analytic physical-normal-flux error. Analytic manufactured solution/outward-normal flux and volume/boundary-budget reference. Robin terms make the problem unique, so no pure-Neumann mean gauge is imposed. No MFEM execution or general-boundary guarantee. Model identifier: poisson-laplace. Reference formula: u=cos(pi*x)*cos(2*pi*y)+x+y; -Delta(u)=5*pi^2*cos(pi*x)*cos(2*pi*y); alpha*u+beta*dn(u)=g. Published parameters: {"grids": [16, 32, 64], "mean_gauge_imposed": false, "neumann_sides": ["x=0", "x=1"], "robin_alpha": 1, "robin_beta": 0.5, "robin_sides": ["y=0", "y=1"]}.
 
 ## Identity and scope
 

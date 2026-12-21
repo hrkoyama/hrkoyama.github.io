@@ -2,8 +2,15 @@
 {
   "atlas": {
     "description": {
-      "en": "Source-preserving metadata for catalog atlas-agent-kits. See the original record for evidence and limitations."
+      "en": "NaN metadata entry for the catalog \"atlas-agent-kits\". Authoritative public JSON registry: catalog/atlas-agent-kits.json. 2D RKDG: give your AI the code and fixed tests. Ideal-gas 2D Euler, gamma=1.4, Cartesian Legendre Q1/Q2/Q3; HLL flux, characteristic TVB/minmod (M=100), positivity scaling at specified points and SSPRK(5,4). Structured registry sections: title; lead; scope; baseline; figures; references; history. The exact source bytes and original registry structure remain available through the recorded path and SHA-256."
     },
+    "discovery_description_sources": [
+      "/atlas/name",
+      "/atlas/records/0/path",
+      "source:catalog/atlas-agent-kits.json#/title",
+      "source:catalog/atlas-agent-kits.json#/scope",
+      "source:catalog/atlas-agent-kits.json#"
+    ],
     "legacy_id": "atlas-agent-kits",
     "metadata_author_scope": "Authors/contact describe the atlas metadata, not authorship of third-party publications or software.",
     "missing_metadata": [
@@ -18,6 +25,9 @@
     "name": {
       "en": "atlas-agent-kits",
       "ja": "atlas-agent-kits"
+    },
+    "original_metadata_description": {
+      "en": "Source-preserving metadata for catalog atlas-agent-kits. See the original record for evidence and limitations."
     },
     "records": [
       {
@@ -42,7 +52,7 @@
     "urls": {},
     "verification_scope": "Metadata conversion only. Saved results are inherited evidence; no new scientific execution or full-text review."
   },
-  "description": "Metadata record describing an atlas catalog resource. Source-preserving metadata for catalog atlas-agent-kits. See the original record for evidence and limitations.",
+  "description": "NaN metadata entry for the catalog \"atlas-agent-kits\". Authoritative public JSON registry: catalog/atlas-agent-kits.json. 2D RKDG: give your AI the code and fixed tests. Ideal-gas 2D Euler, gamma=1.4, Cartesian Legendre Q1/Q2/Q3; HLL flux, characteristic TVB/minmod (M=100), positivity scaling at specified points and SSPRK(5,4). Structured registry sections: title; lead; scope; baseline; figures; references; history. The exact source bytes and original registry structure remain available through the recorded path and SHA-256.",
   "developed_by": [
     "Hiroshi Koyama (NaN metadata)"
   ],
@@ -55,6 +65,12 @@
         "access_level": "Open"
       }
     },
+    "citation": {
+      "scope": "Metadata entry; underlying sources retain their own authorship and citations.",
+      "title": "atlas-agent-kits",
+      "url": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#nma-catalog-atlas-agent-kits"
+    },
+    "coverage": "Resource metadata for catalog atlas-agent-kits. Original Japanese/English records and scientific evidence scope are retained.",
     "discoverability": {
       "authors": [
         {
@@ -117,10 +133,11 @@
         "updated_date": "2026-12-21"
       },
       "dataset_description": {
-        "dataset_summary": "Metadata record for catalog atlas-agent-kits. Original scientific scope and rights are retained.",
+        "dataset_summary": "NaN metadata entry for the catalog \"atlas-agent-kits\". Authoritative public JSON registry: catalog/atlas-agent-kits.json. 2D RKDG: give your AI the code and fixed tests. Ideal-gas 2D Euler, gamma=1.4, Cartesian Legendre Q1/Q2/Q3; HLL flux, characteristic TVB/minmod (M=100), positivity scaling at specified points and SSPRK(5,4). Structured registry sections: title; lead; scope; baseline; figures; references; history. The exact source bytes and original registry structure remain available through the recorded path and SHA-256.",
         "keywords": [
           "catalog",
-          "atlas-agent-kits"
+          "atlas-agent-kits",
+          "nma-catalog-atlas-agent-kits"
         ]
       },
       "dataset_publisher": {
@@ -150,12 +167,36 @@
         "state": "Published"
       }
     },
+    "encoding": "UTF-8",
+    "formats": [
+      "JSON",
+      "Markdown"
+    ],
+    "product_type": "Data",
+    "schema_fields": [
+      "xCard",
+      "id",
+      "name",
+      "description",
+      "science",
+      "keywords",
+      "developed_by",
+      "persistent_id",
+      "relationships",
+      "io_contract",
+      "extension",
+      "atlas"
+    ],
     "supports_accessibility": "Yes",
     "supports_ai_usability": "No",
     "supports_discoverability": "Yes",
     "supports_governed_use": "No",
     "supports_interoperability": "No",
-    "supports_reusability": "No"
+    "supports_reusability": "No",
+    "use_governance": {
+      "policy_url": "https://hrkoyama.github.io/rights/",
+      "scope": "Consult original per-resource terms before reuse. No blanket permission for AI training or third-party redistribution is inferred."
+    }
   },
   "id": "nma-catalog-atlas-agent-kits",
   "io_contract": {
@@ -174,11 +215,21 @@
   },
   "keywords": [
     "catalog",
-    "atlas-agent-kits"
+    "atlas-agent-kits",
+    "nma-catalog-atlas-agent-kits"
   ],
   "last_updated": "2026-12-21",
+  "license": {
+    "name": "Per-resource terms; no blanket license asserted",
+    "spdx_id": "NOASSERTION",
+    "url": "https://hrkoyama.github.io/rights/"
+  },
   "name": "atlas-agent-kits",
   "persistent_id": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#nma-catalog-atlas-agent-kits",
+  "provider": {
+    "organization": "NaN — Numerical Methods Atlas",
+    "url": "https://hrkoyama.github.io/numerical-methods-atlas/"
+  },
   "relationships": [],
   "science": [
     "applied-mathematics",
@@ -195,7 +246,7 @@
 
 # atlas-agent-kits
 
-Metadata record describing an atlas catalog resource. Source-preserving metadata for catalog atlas-agent-kits. See the original record for evidence and limitations.
+NaN metadata entry for the catalog "atlas-agent-kits". Authoritative public JSON registry: catalog/atlas-agent-kits.json. 2D RKDG: give your AI the code and fixed tests. Ideal-gas 2D Euler, gamma=1.4, Cartesian Legendre Q1/Q2/Q3; HLL flux, characteristic TVB/minmod (M=100), positivity scaling at specified points and SSPRK(5,4). Structured registry sections: title; lead; scope; baseline; figures; references; history. The exact source bytes and original registry structure remain available through the recorded path and SHA-256.
 
 ## Identity and scope
 

@@ -13,6 +13,12 @@
         "access_level": "Open"
       }
     },
+    "citation": {
+      "scope": "Metadata entry; underlying sources retain their own authorship and citations.",
+      "title": "NaN Atlas Agent Resource Catalog",
+      "url": "https://hrkoyama.github.io/numerical-methods-atlas/agent/manifest.json"
+    },
+    "coverage": "Overview metadata for the public Numerical Methods Atlas resource catalog.",
     "discoverability": {
       "authors": [
         {
@@ -94,7 +100,8 @@
           "数値計算",
           "テスト問題",
           "参照解",
-          "検証"
+          "検証",
+          "nan-atlas-agent-resource-catalog"
         ]
       },
       "dataset_publisher": {
@@ -125,12 +132,35 @@
         "state": "Published"
       }
     },
+    "encoding": "UTF-8",
+    "formats": [
+      "JSON",
+      "Markdown"
+    ],
+    "product_type": "Data",
+    "schema_fields": [
+      "xCard",
+      "id",
+      "name",
+      "description",
+      "science",
+      "keywords",
+      "developed_by",
+      "persistent_id",
+      "relationships",
+      "io_contract",
+      "extension"
+    ],
     "supports_accessibility": "Yes",
     "supports_ai_usability": "No",
     "supports_discoverability": "Yes",
     "supports_governed_use": "No",
     "supports_interoperability": "No",
-    "supports_reusability": "No"
+    "supports_reusability": "No",
+    "use_governance": {
+      "policy_url": "https://hrkoyama.github.io/rights/",
+      "scope": "Consult original per-resource terms before reuse. No blanket permission for AI training or third-party redistribution is inferred."
+    }
   },
   "id": "nan-atlas-agent-resource-catalog",
   "io_contract": {
@@ -160,11 +190,21 @@
     "数値計算",
     "テスト問題",
     "参照解",
-    "検証"
+    "検証",
+    "nan-atlas-agent-resource-catalog"
   ],
   "last_updated": "2026-12-21",
+  "license": {
+    "name": "Per-resource terms; no blanket license asserted",
+    "spdx_id": "NOASSERTION",
+    "url": "https://hrkoyama.github.io/rights/"
+  },
   "name": "NaN Atlas Agent Resource Catalog",
   "persistent_id": "https://hrkoyama.github.io/numerical-methods-atlas/agent/manifest.json",
+  "provider": {
+    "organization": "NaN — Numerical Methods Atlas",
+    "url": "https://hrkoyama.github.io/numerical-methods-atlas/"
+  },
   "relationships": [
     {
       "target": "nma-collection-published-files",

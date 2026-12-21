@@ -2,8 +2,17 @@
 {
   "atlas": {
     "description": {
-      "en": "Source-preserving metadata for reference-solution poisson-neumann. See the original record for evidence and limitations."
+      "en": "NaN metadata entry for the reference solution \"Pure Neumann: analytic field, compatibility and mean gauge\". Unit square N16/32/64, cell-centred point DOFs, cosine exact field, homogeneous Neumann; mean0 andN32 mean.25 probe. Use point DOFs for u=cos(2pi*x)cos(2pi*y),f=8pi²u and zero outward normal flux. Distinguish means0/.25 and explicitly reject incompatible source+1 rather than projecting it away. Manufactured analytic field and physical integral-compatibility reference. Solving the same matrix with another linear solver is not a second PDE engine. Test Neumann nullspace/mean gauge without borrowing previous Dirichlet multigrid evidence. Reference type: manufactured. Model identifier: poisson-laplace. Reference formula: u=cos(2*pi*x)*cos(2*pi*y)+mean; f=8*pi^2*cos(2*pi*x)*cos(2*pi*y); dn(u)=0; integral(f)=-integral_boundary(dn(u)). Published parameters: {\"grids\": [16, 32, 64], \"incompatible_source_offset\": 1, \"mean_values\": [0, 0.25], \"nonzero_gauge_grid\": 32, \"representation\": \"cell-centered point degrees of freedom\"}."
     },
+    "discovery_description_sources": [
+      "/atlas/name",
+      "/atlas/records/0/assumptions",
+      "/atlas/records/0/reference_scope",
+      "/atlas/records/0/kind",
+      "/atlas/records/0/model",
+      "/atlas/records/0/formula",
+      "/atlas/records/0/parameters"
+    ],
     "legacy_id": "poisson-neumann",
     "metadata_author_scope": "Authors/contact describe the atlas metadata, not authorship of third-party publications or software.",
     "missing_metadata": [
@@ -18,6 +27,9 @@
     "name": {
       "en": "Pure Neumann: analytic field, compatibility and mean gauge",
       "ja": "純Neumann：解析場・互換条件・平均値ゲージ"
+    },
+    "original_metadata_description": {
+      "en": "Source-preserving metadata for reference-solution poisson-neumann. See the original record for evidence and limitations."
     },
     "records": [
       {
@@ -167,7 +179,7 @@
     },
     "verification_scope": "Metadata conversion only. Saved results are inherited evidence; no new scientific execution or full-text review."
   },
-  "description": "Metadata record describing an atlas reference-solution resource. Source-preserving metadata for reference-solution poisson-neumann. See the original record for evidence and limitations.",
+  "description": "NaN metadata entry for the reference solution \"Pure Neumann: analytic field, compatibility and mean gauge\". Unit square N16/32/64, cell-centred point DOFs, cosine exact field, homogeneous Neumann; mean0 andN32 mean.25 probe. Use point DOFs for u=cos(2pi*x)cos(2pi*y),f=8pi²u and zero outward normal flux. Distinguish means0/.25 and explicitly reject incompatible source+1 rather than projecting it away. Manufactured analytic field and physical integral-compatibility reference. Solving the same matrix with another linear solver is not a second PDE engine. Test Neumann nullspace/mean gauge without borrowing previous Dirichlet multigrid evidence. Reference type: manufactured. Model identifier: poisson-laplace. Reference formula: u=cos(2*pi*x)*cos(2*pi*y)+mean; f=8*pi^2*cos(2*pi*x)*cos(2*pi*y); dn(u)=0; integral(f)=-integral_boundary(dn(u)). Published parameters: {\"grids\": [16, 32, 64], \"incompatible_source_offset\": 1, \"mean_values\": [0, 0.25], \"nonzero_gauge_grid\": 32, \"representation\": \"cell-centered point degrees of freedom\"}.",
   "developed_by": [
     "Hiroshi Koyama (NaN metadata)"
   ],
@@ -180,6 +192,12 @@
         "access_level": "Open"
       }
     },
+    "citation": {
+      "scope": "Metadata entry; underlying sources retain their own authorship and citations.",
+      "title": "Pure Neumann: analytic field, compatibility and mean gauge",
+      "url": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#nma-reference-solution-poisson-neumann"
+    },
+    "coverage": "Resource metadata for reference-solution poisson-neumann. Original Japanese/English records and scientific evidence scope are retained.",
     "discoverability": {
       "authors": [
         {
@@ -242,12 +260,13 @@
         "updated_date": "2026-12-21"
       },
       "dataset_description": {
-        "dataset_summary": "Metadata record for reference-solution poisson-neumann. Original scientific scope and rights are retained.",
+        "dataset_summary": "NaN metadata entry for the reference solution \"Pure Neumann: analytic field, compatibility and mean gauge\". Unit square N16/32/64, cell-centred point DOFs, cosine exact field, homogeneous Neumann; mean0 andN32 mean.25 probe. Use point DOFs for u=cos(2pi*x)cos(2pi*y),f=8pi²u and zero outward normal flux. Distinguish means0/.25 and explicitly reject incompatible source+1 rather than projecting it away. Manufactured analytic field and physical integral-compatibility reference. Solving the same matrix with another linear solver is not a second PDE engine. Test Neumann nullspace/mean gauge without borrowing previous Dirichlet multigrid evidence. Reference type: manufactured. Model identifier: poisson-laplace. Reference formula: u=cos(2*pi*x)*cos(2*pi*y)+mean; f=8*pi^2*cos(2*pi*x)*cos(2*pi*y); dn(u)=0; integral(f)=-integral_boundary(dn(u)). Published parameters: {\"grids\": [16, 32, 64], \"incompatible_source_offset\": 1, \"mean_values\": [0, 0.25], \"nonzero_gauge_grid\": 32, \"representation\": \"cell-centered point degrees of freedom\"}.",
         "keywords": [
           "reference-solution",
           "poisson-neumann",
           "純Neumann：解析場・互換条件・平均値ゲージ",
-          "Pure Neumann: analytic field, compatibility and mean gauge"
+          "Pure Neumann: analytic field, compatibility and mean gauge",
+          "nma-reference-solution-poisson-neumann"
         ]
       },
       "dataset_publisher": {
@@ -277,12 +296,36 @@
         "state": "Published"
       }
     },
+    "encoding": "UTF-8",
+    "formats": [
+      "JSON",
+      "Markdown"
+    ],
+    "product_type": "Data",
+    "schema_fields": [
+      "xCard",
+      "id",
+      "name",
+      "description",
+      "science",
+      "keywords",
+      "developed_by",
+      "persistent_id",
+      "relationships",
+      "io_contract",
+      "extension",
+      "atlas"
+    ],
     "supports_accessibility": "Yes",
     "supports_ai_usability": "No",
     "supports_discoverability": "Yes",
     "supports_governed_use": "No",
     "supports_interoperability": "No",
-    "supports_reusability": "No"
+    "supports_reusability": "No",
+    "use_governance": {
+      "policy_url": "https://hrkoyama.github.io/rights/",
+      "scope": "Consult original per-resource terms before reuse. No blanket permission for AI training or third-party redistribution is inferred."
+    }
   },
   "id": "nma-reference-solution-poisson-neumann",
   "io_contract": {
@@ -303,11 +346,21 @@
     "reference-solution",
     "poisson-neumann",
     "純Neumann：解析場・互換条件・平均値ゲージ",
-    "Pure Neumann: analytic field, compatibility and mean gauge"
+    "Pure Neumann: analytic field, compatibility and mean gauge",
+    "nma-reference-solution-poisson-neumann"
   ],
   "last_updated": "2026-12-21",
+  "license": {
+    "name": "Per-resource terms; no blanket license asserted",
+    "spdx_id": "NOASSERTION",
+    "url": "https://hrkoyama.github.io/rights/"
+  },
   "name": "Pure Neumann: analytic field, compatibility and mean gauge",
   "persistent_id": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#nma-reference-solution-poisson-neumann",
+  "provider": {
+    "organization": "NaN — Numerical Methods Atlas",
+    "url": "https://hrkoyama.github.io/numerical-methods-atlas/"
+  },
   "relationships": [],
   "science": [
     "applied-mathematics",
@@ -324,7 +377,7 @@
 
 # Pure Neumann: analytic field, compatibility and mean gauge
 
-Metadata record describing an atlas reference-solution resource. Source-preserving metadata for reference-solution poisson-neumann. See the original record for evidence and limitations.
+NaN metadata entry for the reference solution "Pure Neumann: analytic field, compatibility and mean gauge". Unit square N16/32/64, cell-centred point DOFs, cosine exact field, homogeneous Neumann; mean0 andN32 mean.25 probe. Use point DOFs for u=cos(2pi*x)cos(2pi*y),f=8pi²u and zero outward normal flux. Distinguish means0/.25 and explicitly reject incompatible source+1 rather than projecting it away. Manufactured analytic field and physical integral-compatibility reference. Solving the same matrix with another linear solver is not a second PDE engine. Test Neumann nullspace/mean gauge without borrowing previous Dirichlet multigrid evidence. Reference type: manufactured. Model identifier: poisson-laplace. Reference formula: u=cos(2*pi*x)*cos(2*pi*y)+mean; f=8*pi^2*cos(2*pi*x)*cos(2*pi*y); dn(u)=0; integral(f)=-integral_boundary(dn(u)). Published parameters: {"grids": [16, 32, 64], "incompatible_source_offset": 1, "mean_values": [0, 0.25], "nonzero_gauge_grid": 32, "representation": "cell-centered point degrees of freedom"}.
 
 ## Identity and scope
 

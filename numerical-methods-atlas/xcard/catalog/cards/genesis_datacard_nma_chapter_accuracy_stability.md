@@ -2,8 +2,19 @@
 {
   "atlas": {
     "description": {
-      "en": "Source-preserving metadata for chapter accuracy-stability. See the original record for evidence and limitations."
+      "en": "NaN metadata entry for the chapter \"A-stability, L-stability and error norms\". Linked methods: Forward Euler; Backward Euler; Crank–Nicolson; Implicit midpoint; L-stable SDIRK2; BDF2. Scope of linked resources: Links to the time integrators compared in the chapter and a related SDIRK2 stiff cosine-tracking ODE. Errors, stage residuals and step refinement for stiff-cosine validate that fixed input; they are neither a general A/L-stability proof nor a matched verification of every listed method. Error norms and stability retain their different meanings. Linked equations: This execution’s formulation and conditions. Scope of linked resources: Links to the time integrators compared in the chapter and a related SDIRK2 stiff cosine-tracking ODE. Errors, stage residuals and step refinement for stiff-cosine validate that fixed input; they are neither a general A/L-stability proof nor a matched verification of every listed method. Error norms and stability retain their different meanings. Temporal initial-value problems using the existing two-stage SDIRK2. Main case: t=1 and 1000/2000/4000 steps. These example formulas are separate from the 46-model inventory, not new heat-PDE or general stiff-system entries. Linked references: Stiff cosine-tracking ODE: SDIRK2 — references and checks; Stiff cosine-tracking ODE: SDIRK2. Scope of linked resources: Links to the time integrators compared in the chapter and a related SDIRK2 stiff cosine-tracking ODE. Errors, stage residuals and step refinement for stiff-cosine validate that fixed input; they are neither a general A/L-stability proof nor a matched verification of every listed method. Error norms and stability retain their different meanings. CSV contains finest-grid time, numerical/analytic state and absolute error. Orders use maximum-in-time errors. Distinguish the older coarse-step order reduction from the resolved refinement here. Scope of linked resources: Links to the time integrators compared in the chapter and a related SDIRK2 stiff cosine-tracking ODE. Errors, stage residuals and step refinement for stiff-cosine validate that fixed input; they are neither a general A/L-stability proof nor a matched verification of every listed method. Error norms and stability retain their different meanings. Use the existing two-stage L-stable SDIRK2 for y'=-1000(y-cos(t))-sin(t), y(0)=1 up to t=1. Check its analytic solution, fixed-step refinement and a separate very stiff one-step decay. Scope of linked resources: Links to the time integrators compared in the chapter and a related SDIRK2 stiff cosine-tracking ODE. Errors, stage residuals and step refinement for stiff-cosine validate that fixed input; they are neither a general A/L-stability proof nor a matched verification of every listed method. Error norms and stability retain their different meanings. A representative problem figure; its grid, time and initial data may differ from this fixed input."
     },
+    "discovery_description_sources": [
+      "/atlas/name",
+      "/atlas/records/0/resource_navigation/groups/methods",
+      "/atlas/records/0/resource_navigation/groups/methods",
+      "/atlas/records/0/resource_navigation/groups/equations",
+      "/atlas/records/0/resource_navigation/groups/equations",
+      "/atlas/records/0/resource_navigation/groups/references",
+      "/atlas/records/0/resource_navigation/groups/references",
+      "/atlas/records/0/resource_navigation/groups/code",
+      "/atlas/records/0/resource_navigation/groups/figures"
+    ],
     "legacy_id": "accuracy-stability",
     "metadata_author_scope": "Authors/contact describe the atlas metadata, not authorship of third-party publications or software.",
     "missing_metadata": [
@@ -18,6 +29,9 @@
     "name": {
       "en": "A-stability, L-stability and error norms",
       "ja": "A安定性、L安定性、誤差ノルム"
+    },
+    "original_metadata_description": {
+      "en": "Source-preserving metadata for chapter accuracy-stability. See the original record for evidence and limitations."
     },
     "records": [
       {
@@ -338,7 +352,7 @@
     },
     "verification_scope": "Metadata conversion only. Saved results are inherited evidence; no new scientific execution or full-text review."
   },
-  "description": "Metadata record describing an atlas chapter resource. Source-preserving metadata for chapter accuracy-stability. See the original record for evidence and limitations.",
+  "description": "NaN metadata entry for the chapter \"A-stability, L-stability and error norms\". Linked methods: Forward Euler; Backward Euler; Crank–Nicolson; Implicit midpoint; L-stable SDIRK2; BDF2. Scope of linked resources: Links to the time integrators compared in the chapter and a related SDIRK2 stiff cosine-tracking ODE. Errors, stage residuals and step refinement for stiff-cosine validate that fixed input; they are neither a general A/L-stability proof nor a matched verification of every listed method. Error norms and stability retain their different meanings. Linked equations: This execution’s formulation and conditions. Scope of linked resources: Links to the time integrators compared in the chapter and a related SDIRK2 stiff cosine-tracking ODE. Errors, stage residuals and step refinement for stiff-cosine validate that fixed input; they are neither a general A/L-stability proof nor a matched verification of every listed method. Error norms and stability retain their different meanings. Temporal initial-value problems using the existing two-stage SDIRK2. Main case: t=1 and 1000/2000/4000 steps. These example formulas are separate from the 46-model inventory, not new heat-PDE or general stiff-system entries. Linked references: Stiff cosine-tracking ODE: SDIRK2 — references and checks; Stiff cosine-tracking ODE: SDIRK2. Scope of linked resources: Links to the time integrators compared in the chapter and a related SDIRK2 stiff cosine-tracking ODE. Errors, stage residuals and step refinement for stiff-cosine validate that fixed input; they are neither a general A/L-stability proof nor a matched verification of every listed method. Error norms and stability retain their different meanings. CSV contains finest-grid time, numerical/analytic state and absolute error. Orders use maximum-in-time errors. Distinguish the older coarse-step order reduction from the resolved refinement here. Scope of linked resources: Links to the time integrators compared in the chapter and a related SDIRK2 stiff cosine-tracking ODE. Errors, stage residuals and step refinement for stiff-cosine validate that fixed input; they are neither a general A/L-stability proof nor a matched verification of every listed method. Error norms and stability retain their different meanings. Use the existing two-stage L-stable SDIRK2 for y'=-1000(y-cos(t))-sin(t), y(0)=1 up to t=1. Check its analytic solution, fixed-step refinement and a separate very stiff one-step decay. Scope of linked resources: Links to the time integrators compared in the chapter and a related SDIRK2 stiff cosine-tracking ODE. Errors, stage residuals and step refinement for stiff-cosine validate that fixed input; they are neither a general A/L-stability proof nor a matched verification of every listed method. Error norms and stability retain their different meanings. A representative problem figure; its grid, time and initial data may differ from this fixed input.",
   "developed_by": [
     "Hiroshi Koyama (NaN metadata)"
   ],
@@ -351,6 +365,12 @@
         "access_level": "Open"
       }
     },
+    "citation": {
+      "scope": "Metadata entry; underlying sources retain their own authorship and citations.",
+      "title": "A-stability, L-stability and error norms",
+      "url": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#nma-chapter-accuracy-stability"
+    },
+    "coverage": "Resource metadata for chapter accuracy-stability. Original Japanese/English records and scientific evidence scope are retained.",
     "discoverability": {
       "authors": [
         {
@@ -413,12 +433,13 @@
         "updated_date": "2026-12-21"
       },
       "dataset_description": {
-        "dataset_summary": "Metadata record for chapter accuracy-stability. Original scientific scope and rights are retained.",
+        "dataset_summary": "NaN metadata entry for the chapter \"A-stability, L-stability and error norms\". Linked methods: Forward Euler; Backward Euler; Crank–Nicolson; Implicit midpoint; L-stable SDIRK2; BDF2. Scope of linked resources: Links to the time integrators compared in the chapter and a related SDIRK2 stiff cosine-tracking ODE. Errors, stage residuals and step refinement for stiff-cosine validate that fixed input; they are neither a general A/L-stability proof nor a matched verification of every listed method. Error norms and stability retain their different meanings. Linked equations: This execution’s formulation and conditions. Scope of linked resources: Links to the time integrators compared in the chapter and a related SDIRK2 stiff cosine-tracking ODE. Errors, stage residuals and step refinement for stiff-cosine validate that fixed input; they are neither a general A/L-stability proof nor a matched verification of every listed method. Error norms and stability retain their different meanings. Temporal initial-value problems using the existing two-stage SDIRK2. Main case: t=1 and 1000/2000/4000 steps. These example formulas are separate from the 46-model inventory, not new heat-PDE or general stiff-system entries. Linked references: Stiff cosine-tracking ODE: SDIRK2 — references and checks; Stiff cosine-tracking ODE: SDIRK2. Scope of linked resources: Links to the time integrators compared in the chapter and a related SDIRK2 stiff cosine-tracking ODE. Errors, stage residuals and step refinement for stiff-cosine validate that fixed input; they are neither a general A/L-stability proof nor a matched verification of every listed method. Error norms and stability retain their different meanings. CSV contains finest-grid time, numerical/analytic state and absolute error. Orders use maximum-in-time errors. Distinguish the older coarse-step order reduction from the resolved refinement here. Scope of linked resources: Links to the time integrators compared in the chapter and a related SDIRK2 stiff cosine-tracking ODE. Errors, stage residuals and step refinement for stiff-cosine validate that fixed input; they are neither a general A/L-stability proof nor a matched verification of every listed method. Error norms and stability retain their different meanings. Use the existing two-stage L-stable SDIRK2 for y'=-1000(y-cos(t))-sin(t), y(0)=1 up to t=1. Check its analytic solution, fixed-step refinement and a separate very stiff one-step decay. Scope of linked resources: Links to the time integrators compared in the chapter and a related SDIRK2 stiff cosine-tracking ODE. Errors, stage residuals and step refinement for stiff-cosine validate that fixed input; they are neither a general A/L-stability proof nor a matched verification of every listed method. Error norms and stability retain their different meanings. A representative problem figure; its grid, time and initial data may differ from this fixed input.",
         "keywords": [
           "chapter",
           "accuracy-stability",
           "A安定性、L安定性、誤差ノルム",
-          "A-stability, L-stability and error norms"
+          "A-stability, L-stability and error norms",
+          "nma-chapter-accuracy-stability"
         ]
       },
       "dataset_publisher": {
@@ -448,12 +469,36 @@
         "state": "Published"
       }
     },
+    "encoding": "UTF-8",
+    "formats": [
+      "JSON",
+      "Markdown"
+    ],
+    "product_type": "Data",
+    "schema_fields": [
+      "xCard",
+      "id",
+      "name",
+      "description",
+      "science",
+      "keywords",
+      "developed_by",
+      "persistent_id",
+      "relationships",
+      "io_contract",
+      "extension",
+      "atlas"
+    ],
     "supports_accessibility": "Yes",
     "supports_ai_usability": "No",
     "supports_discoverability": "Yes",
     "supports_governed_use": "No",
     "supports_interoperability": "No",
-    "supports_reusability": "No"
+    "supports_reusability": "No",
+    "use_governance": {
+      "policy_url": "https://hrkoyama.github.io/rights/",
+      "scope": "Consult original per-resource terms before reuse. No blanket permission for AI training or third-party redistribution is inferred."
+    }
   },
   "id": "nma-chapter-accuracy-stability",
   "io_contract": {
@@ -474,11 +519,21 @@
     "chapter",
     "accuracy-stability",
     "A安定性、L安定性、誤差ノルム",
-    "A-stability, L-stability and error norms"
+    "A-stability, L-stability and error norms",
+    "nma-chapter-accuracy-stability"
   ],
   "last_updated": "2026-12-21",
+  "license": {
+    "name": "Per-resource terms; no blanket license asserted",
+    "spdx_id": "NOASSERTION",
+    "url": "https://hrkoyama.github.io/rights/"
+  },
   "name": "A-stability, L-stability and error norms",
   "persistent_id": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#nma-chapter-accuracy-stability",
+  "provider": {
+    "organization": "NaN — Numerical Methods Atlas",
+    "url": "https://hrkoyama.github.io/numerical-methods-atlas/"
+  },
   "relationships": [],
   "science": [
     "applied-mathematics",
@@ -495,7 +550,7 @@
 
 # A-stability, L-stability and error norms
 
-Metadata record describing an atlas chapter resource. Source-preserving metadata for chapter accuracy-stability. See the original record for evidence and limitations.
+NaN metadata entry for the chapter "A-stability, L-stability and error norms". Linked methods: Forward Euler; Backward Euler; Crank–Nicolson; Implicit midpoint; L-stable SDIRK2; BDF2. Scope of linked resources: Links to the time integrators compared in the chapter and a related SDIRK2 stiff cosine-tracking ODE. Errors, stage residuals and step refinement for stiff-cosine validate that fixed input; they are neither a general A/L-stability proof nor a matched verification of every listed method. Error norms and stability retain their different meanings. Linked equations: This execution’s formulation and conditions. Scope of linked resources: Links to the time integrators compared in the chapter and a related SDIRK2 stiff cosine-tracking ODE. Errors, stage residuals and step refinement for stiff-cosine validate that fixed input; they are neither a general A/L-stability proof nor a matched verification of every listed method. Error norms and stability retain their different meanings. Temporal initial-value problems using the existing two-stage SDIRK2. Main case: t=1 and 1000/2000/4000 steps. These example formulas are separate from the 46-model inventory, not new heat-PDE or general stiff-system entries. Linked references: Stiff cosine-tracking ODE: SDIRK2 — references and checks; Stiff cosine-tracking ODE: SDIRK2. Scope of linked resources: Links to the time integrators compared in the chapter and a related SDIRK2 stiff cosine-tracking ODE. Errors, stage residuals and step refinement for stiff-cosine validate that fixed input; they are neither a general A/L-stability proof nor a matched verification of every listed method. Error norms and stability retain their different meanings. CSV contains finest-grid time, numerical/analytic state and absolute error. Orders use maximum-in-time errors. Distinguish the older coarse-step order reduction from the resolved refinement here. Scope of linked resources: Links to the time integrators compared in the chapter and a related SDIRK2 stiff cosine-tracking ODE. Errors, stage residuals and step refinement for stiff-cosine validate that fixed input; they are neither a general A/L-stability proof nor a matched verification of every listed method. Error norms and stability retain their different meanings. Use the existing two-stage L-stable SDIRK2 for y'=-1000(y-cos(t))-sin(t), y(0)=1 up to t=1. Check its analytic solution, fixed-step refinement and a separate very stiff one-step decay. Scope of linked resources: Links to the time integrators compared in the chapter and a related SDIRK2 stiff cosine-tracking ODE. Errors, stage residuals and step refinement for stiff-cosine validate that fixed input; they are neither a general A/L-stability proof nor a matched verification of every listed method. Error norms and stability retain their different meanings. A representative problem figure; its grid, time and initial data may differ from this fixed input.
 
 ## Identity and scope
 

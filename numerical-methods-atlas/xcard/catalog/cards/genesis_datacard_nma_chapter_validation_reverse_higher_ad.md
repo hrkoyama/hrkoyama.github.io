@@ -2,8 +2,21 @@
 {
   "atlas": {
     "description": {
-      "en": "Source-preserving metadata for chapter validation-reverse-higher-ad. See the original record for evidence and limitations."
+      "en": "NaN metadata entry for the chapter \"Reverse mode, HVPs and nonsmooth branches\". Linked methods: Automatic differentiation; Automatic differentiation; Automatic differentiation; Automatic differentiation. Scope of linked resources: Accumulate cotangents in reverse topological order with a separate forward directional path. Linked equations: Finite-dimensional nonlinear maps, roots and differential actions; Bratu nonlinear boundary-value problem; Finite-dimensional nonlinear maps, roots and differential actions; Bratu nonlinear boundary-value problem; Finite-dimensional nonlinear maps, roots and differential actions; Finite-dimensional nonlinear maps, roots and differential actions; This execution’s formulation and conditions; Bratu nonlinear boundary-value problem; This execution’s formulation and conditions; This execution’s formulation and conditions. Scope of linked resources: Roots, JVP/VJP, HVP and branch conventions for finite algebraic maps. The variable count n is not a spatial dimension, and a classical derivative is not imposed at nonsmooth points. Small fixed real dimensionless inputs; assumptions and scope are limited to the matching contract. Linked references: Original reverse-mode VJP and JVP/VJP duality — references and comparison conditions; Independent Jacobians, JVPs and VJPs of discrete nonlinear maps; Hessian-vector products and fixed-state versus implicit derivatives — references and comparison conditions; Independent references for fixed-state HVPs and second-order implicit rules; Derivative scope at kinks, branches and stopping decisions — references and comparison conditions; Nonsmooth discrete maps: directional derivatives and executed traces; Independent Jacobians, JVPs and VJPs of discrete nonlinear maps; Independent references for fixed-state HVPs and second-order implicit rules; Nonsmooth discrete maps: directional derivatives and executed traces; Original reverse-mode VJP and JVP/VJP duality — references and checks; Independent Jacobians, JVPs and VJPs of discrete nonlinear maps; Hessian-vector products and fixed-state versus implicit derivatives — references and checks; Independent references for fixed-state HVPs and second-order implicit rules; Derivative scope at kinks, branches and stopping decisions — references and checks; Nonsmooth discrete maps: directional derivatives and executed traces. Scope of linked resources: Check fixed inputs, independent references, retained candidates and every gate within the same120-second budget. Numerical success and diagnostic nonconvergence are distinct. Linked code: Original reverse-mode VJP and JVP/VJP duality; Hessian-vector products and fixed-state versus implicit derivatives; Derivative scope at kinks, branches and stopping decisions. Scope of linked resources: Check a genuine reverse tape, including repeated-index gather and broadcast, against independent Jacobians. Linked figures: Original reverse-mode VJP and JVP/VJP duality; Hessian-vector products and fixed-state versus implicit derivatives; Derivative scope at kinks, branches and stopping decisions; Original reverse-mode VJP and JVP/VJP duality; Hessian-vector products and fixed-state versus implicit derivatives; Derivative scope at kinks, branches and stopping decisions. Scope of linked resources: Representative test-problem figure; the problem page records conditions and provenance."
     },
+    "discovery_description_sources": [
+      "/atlas/name",
+      "/atlas/records/0/resource_navigation/groups/methods",
+      "/atlas/records/0/resource_navigation/groups/methods",
+      "/atlas/records/0/resource_navigation/groups/equations",
+      "/atlas/records/0/resource_navigation/groups/equations",
+      "/atlas/records/0/resource_navigation/groups/references",
+      "/atlas/records/0/resource_navigation/groups/references",
+      "/atlas/records/0/resource_navigation/groups/code",
+      "/atlas/records/0/resource_navigation/groups/code",
+      "/atlas/records/0/resource_navigation/groups/figures",
+      "/atlas/records/0/resource_navigation/groups/figures"
+    ],
     "legacy_id": "validation-reverse-higher-ad",
     "metadata_author_scope": "Authors/contact describe the atlas metadata, not authorship of third-party publications or software.",
     "missing_metadata": [
@@ -18,6 +31,9 @@
     "name": {
       "en": "Reverse mode, HVPs and nonsmooth branches",
       "ja": "逆モード・HVP・非滑らか分岐の微分"
+    },
+    "original_metadata_description": {
+      "en": "Source-preserving metadata for chapter validation-reverse-higher-ad. See the original record for evidence and limitations."
     },
     "records": [
       {
@@ -815,7 +831,7 @@
     },
     "verification_scope": "Metadata conversion only. Saved results are inherited evidence; no new scientific execution or full-text review."
   },
-  "description": "Metadata record describing an atlas chapter resource. Source-preserving metadata for chapter validation-reverse-higher-ad. See the original record for evidence and limitations.",
+  "description": "NaN metadata entry for the chapter \"Reverse mode, HVPs and nonsmooth branches\". Linked methods: Automatic differentiation; Automatic differentiation; Automatic differentiation; Automatic differentiation. Scope of linked resources: Accumulate cotangents in reverse topological order with a separate forward directional path. Linked equations: Finite-dimensional nonlinear maps, roots and differential actions; Bratu nonlinear boundary-value problem; Finite-dimensional nonlinear maps, roots and differential actions; Bratu nonlinear boundary-value problem; Finite-dimensional nonlinear maps, roots and differential actions; Finite-dimensional nonlinear maps, roots and differential actions; This execution’s formulation and conditions; Bratu nonlinear boundary-value problem; This execution’s formulation and conditions; This execution’s formulation and conditions. Scope of linked resources: Roots, JVP/VJP, HVP and branch conventions for finite algebraic maps. The variable count n is not a spatial dimension, and a classical derivative is not imposed at nonsmooth points. Small fixed real dimensionless inputs; assumptions and scope are limited to the matching contract. Linked references: Original reverse-mode VJP and JVP/VJP duality — references and comparison conditions; Independent Jacobians, JVPs and VJPs of discrete nonlinear maps; Hessian-vector products and fixed-state versus implicit derivatives — references and comparison conditions; Independent references for fixed-state HVPs and second-order implicit rules; Derivative scope at kinks, branches and stopping decisions — references and comparison conditions; Nonsmooth discrete maps: directional derivatives and executed traces; Independent Jacobians, JVPs and VJPs of discrete nonlinear maps; Independent references for fixed-state HVPs and second-order implicit rules; Nonsmooth discrete maps: directional derivatives and executed traces; Original reverse-mode VJP and JVP/VJP duality — references and checks; Independent Jacobians, JVPs and VJPs of discrete nonlinear maps; Hessian-vector products and fixed-state versus implicit derivatives — references and checks; Independent references for fixed-state HVPs and second-order implicit rules; Derivative scope at kinks, branches and stopping decisions — references and checks; Nonsmooth discrete maps: directional derivatives and executed traces. Scope of linked resources: Check fixed inputs, independent references, retained candidates and every gate within the same120-second budget. Numerical success and diagnostic nonconvergence are distinct. Linked code: Original reverse-mode VJP and JVP/VJP duality; Hessian-vector products and fixed-state versus implicit derivatives; Derivative scope at kinks, branches and stopping decisions. Scope of linked resources: Check a genuine reverse tape, including repeated-index gather and broadcast, against independent Jacobians. Linked figures: Original reverse-mode VJP and JVP/VJP duality; Hessian-vector products and fixed-state versus implicit derivatives; Derivative scope at kinks, branches and stopping decisions; Original reverse-mode VJP and JVP/VJP duality; Hessian-vector products and fixed-state versus implicit derivatives; Derivative scope at kinks, branches and stopping decisions. Scope of linked resources: Representative test-problem figure; the problem page records conditions and provenance.",
   "developed_by": [
     "Hiroshi Koyama (NaN metadata)"
   ],
@@ -828,6 +844,12 @@
         "access_level": "Open"
       }
     },
+    "citation": {
+      "scope": "Metadata entry; underlying sources retain their own authorship and citations.",
+      "title": "Reverse mode, HVPs and nonsmooth branches",
+      "url": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#nma-chapter-validation-reverse-higher-ad"
+    },
+    "coverage": "Resource metadata for chapter validation-reverse-higher-ad. Original Japanese/English records and scientific evidence scope are retained.",
     "discoverability": {
       "authors": [
         {
@@ -890,12 +912,13 @@
         "updated_date": "2026-12-21"
       },
       "dataset_description": {
-        "dataset_summary": "Metadata record for chapter validation-reverse-higher-ad. Original scientific scope and rights are retained.",
+        "dataset_summary": "NaN metadata entry for the chapter \"Reverse mode, HVPs and nonsmooth branches\". Linked methods: Automatic differentiation; Automatic differentiation; Automatic differentiation; Automatic differentiation. Scope of linked resources: Accumulate cotangents in reverse topological order with a separate forward directional path. Linked equations: Finite-dimensional nonlinear maps, roots and differential actions; Bratu nonlinear boundary-value problem; Finite-dimensional nonlinear maps, roots and differential actions; Bratu nonlinear boundary-value problem; Finite-dimensional nonlinear maps, roots and differential actions; Finite-dimensional nonlinear maps, roots and differential actions; This execution’s formulation and conditions; Bratu nonlinear boundary-value problem; This execution’s formulation and conditions; This execution’s formulation and conditions. Scope of linked resources: Roots, JVP/VJP, HVP and branch conventions for finite algebraic maps. The variable count n is not a spatial dimension, and a classical derivative is not imposed at nonsmooth points. Small fixed real dimensionless inputs; assumptions and scope are limited to the matching contract. Linked references: Original reverse-mode VJP and JVP/VJP duality — references and comparison conditions; Independent Jacobians, JVPs and VJPs of discrete nonlinear maps; Hessian-vector products and fixed-state versus implicit derivatives — references and comparison conditions; Independent references for fixed-state HVPs and second-order implicit rules; Derivative scope at kinks, branches and stopping decisions — references and comparison conditions; Nonsmooth discrete maps: directional derivatives and executed traces; Independent Jacobians, JVPs and VJPs of discrete nonlinear maps; Independent references for fixed-state HVPs and second-order implicit rules; Nonsmooth discrete maps: directional derivatives and executed traces; Original reverse-mode VJP and JVP/VJP duality — references and checks; Independent Jacobians, JVPs and VJPs of discrete nonlinear maps; Hessian-vector products and fixed-state versus implicit derivatives — references and checks; Independent references for fixed-state HVPs and second-order implicit rules; Derivative scope at kinks, branches and stopping decisions — references and checks; Nonsmooth discrete maps: directional derivatives and executed traces. Scope of linked resources: Check fixed inputs, independent references, retained candidates and every gate within the same120-second budget. Numerical success and diagnostic nonconvergence are distinct. Linked code: Original reverse-mode VJP and JVP/VJP duality; Hessian-vector products and fixed-state versus implicit derivatives; Derivative scope at kinks, branches and stopping decisions. Scope of linked resources: Check a genuine reverse tape, including repeated-index gather and broadcast, against independent Jacobians. Linked figures: Original reverse-mode VJP and JVP/VJP duality; Hessian-vector products and fixed-state versus implicit derivatives; Derivative scope at kinks, branches and stopping decisions; Original reverse-mode VJP and JVP/VJP duality; Hessian-vector products and fixed-state versus implicit derivatives; Derivative scope at kinks, branches and stopping decisions. Scope of linked resources: Representative test-problem figure; the problem page records conditions and provenance.",
         "keywords": [
           "chapter",
           "validation-reverse-higher-ad",
           "逆モード・HVP・非滑らか分岐の微分",
-          "Reverse mode, HVPs and nonsmooth branches"
+          "Reverse mode, HVPs and nonsmooth branches",
+          "nma-chapter-validation-reverse-higher-ad"
         ]
       },
       "dataset_publisher": {
@@ -925,12 +948,36 @@
         "state": "Published"
       }
     },
+    "encoding": "UTF-8",
+    "formats": [
+      "JSON",
+      "Markdown"
+    ],
+    "product_type": "Data",
+    "schema_fields": [
+      "xCard",
+      "id",
+      "name",
+      "description",
+      "science",
+      "keywords",
+      "developed_by",
+      "persistent_id",
+      "relationships",
+      "io_contract",
+      "extension",
+      "atlas"
+    ],
     "supports_accessibility": "Yes",
     "supports_ai_usability": "No",
     "supports_discoverability": "Yes",
     "supports_governed_use": "No",
     "supports_interoperability": "No",
-    "supports_reusability": "No"
+    "supports_reusability": "No",
+    "use_governance": {
+      "policy_url": "https://hrkoyama.github.io/rights/",
+      "scope": "Consult original per-resource terms before reuse. No blanket permission for AI training or third-party redistribution is inferred."
+    }
   },
   "id": "nma-chapter-validation-reverse-higher-ad",
   "io_contract": {
@@ -951,11 +998,21 @@
     "chapter",
     "validation-reverse-higher-ad",
     "逆モード・HVP・非滑らか分岐の微分",
-    "Reverse mode, HVPs and nonsmooth branches"
+    "Reverse mode, HVPs and nonsmooth branches",
+    "nma-chapter-validation-reverse-higher-ad"
   ],
   "last_updated": "2026-12-21",
+  "license": {
+    "name": "Per-resource terms; no blanket license asserted",
+    "spdx_id": "NOASSERTION",
+    "url": "https://hrkoyama.github.io/rights/"
+  },
   "name": "Reverse mode, HVPs and nonsmooth branches",
   "persistent_id": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#nma-chapter-validation-reverse-higher-ad",
+  "provider": {
+    "organization": "NaN — Numerical Methods Atlas",
+    "url": "https://hrkoyama.github.io/numerical-methods-atlas/"
+  },
   "relationships": [],
   "science": [
     "applied-mathematics",
@@ -972,7 +1029,7 @@
 
 # Reverse mode, HVPs and nonsmooth branches
 
-Metadata record describing an atlas chapter resource. Source-preserving metadata for chapter validation-reverse-higher-ad. See the original record for evidence and limitations.
+NaN metadata entry for the chapter "Reverse mode, HVPs and nonsmooth branches". Linked methods: Automatic differentiation; Automatic differentiation; Automatic differentiation; Automatic differentiation. Scope of linked resources: Accumulate cotangents in reverse topological order with a separate forward directional path. Linked equations: Finite-dimensional nonlinear maps, roots and differential actions; Bratu nonlinear boundary-value problem; Finite-dimensional nonlinear maps, roots and differential actions; Bratu nonlinear boundary-value problem; Finite-dimensional nonlinear maps, roots and differential actions; Finite-dimensional nonlinear maps, roots and differential actions; This execution’s formulation and conditions; Bratu nonlinear boundary-value problem; This execution’s formulation and conditions; This execution’s formulation and conditions. Scope of linked resources: Roots, JVP/VJP, HVP and branch conventions for finite algebraic maps. The variable count n is not a spatial dimension, and a classical derivative is not imposed at nonsmooth points. Small fixed real dimensionless inputs; assumptions and scope are limited to the matching contract. Linked references: Original reverse-mode VJP and JVP/VJP duality — references and comparison conditions; Independent Jacobians, JVPs and VJPs of discrete nonlinear maps; Hessian-vector products and fixed-state versus implicit derivatives — references and comparison conditions; Independent references for fixed-state HVPs and second-order implicit rules; Derivative scope at kinks, branches and stopping decisions — references and comparison conditions; Nonsmooth discrete maps: directional derivatives and executed traces; Independent Jacobians, JVPs and VJPs of discrete nonlinear maps; Independent references for fixed-state HVPs and second-order implicit rules; Nonsmooth discrete maps: directional derivatives and executed traces; Original reverse-mode VJP and JVP/VJP duality — references and checks; Independent Jacobians, JVPs and VJPs of discrete nonlinear maps; Hessian-vector products and fixed-state versus implicit derivatives — references and checks; Independent references for fixed-state HVPs and second-order implicit rules; Derivative scope at kinks, branches and stopping decisions — references and checks; Nonsmooth discrete maps: directional derivatives and executed traces. Scope of linked resources: Check fixed inputs, independent references, retained candidates and every gate within the same120-second budget. Numerical success and diagnostic nonconvergence are distinct. Linked code: Original reverse-mode VJP and JVP/VJP duality; Hessian-vector products and fixed-state versus implicit derivatives; Derivative scope at kinks, branches and stopping decisions. Scope of linked resources: Check a genuine reverse tape, including repeated-index gather and broadcast, against independent Jacobians. Linked figures: Original reverse-mode VJP and JVP/VJP duality; Hessian-vector products and fixed-state versus implicit derivatives; Derivative scope at kinks, branches and stopping decisions; Original reverse-mode VJP and JVP/VJP duality; Hessian-vector products and fixed-state versus implicit derivatives; Derivative scope at kinks, branches and stopping decisions. Scope of linked resources: Representative test-problem figure; the problem page records conditions and provenance.
 
 ## Identity and scope
 

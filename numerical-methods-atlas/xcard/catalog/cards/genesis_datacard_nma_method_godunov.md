@@ -2,9 +2,13 @@
 {
   "atlas": {
     "description": {
-      "en": "A finite-volume baseline using a local Riemann problem at each interface. The released example combines piecewise-constant spatial reconstruction, an approximate flux and SSPRK3, enabling comparison with higher-order solvers on Sod's problem.",
+      "en": "Metadata record describing an atlas method resource. A finite-volume baseline using a local Riemann problem at each interface. The released example combines piecewise-constant spatial reconstruction, an approximate flux and SSPRK3, enabling comparison with higher-order solvers on Sod's problem. First-order spatial reconstruction smears shocks and contacts. This is not the original one-step exact-Riemann algorithm, and third-order time stepping does not raise its spatial order. Results depend on the approximate flux, sampled initialization and boundary treatment. Vacuum, wet/dry fronts, general equations of state, multiple dimensions, and general positivity/entropy guarantees are outside scope.",
       "ja": "保存則の各界面を局所Riemann問題として扱う有限体積の基準法。公開例は区分一定の空間再構成に近似流束とSSPRK3を組み合わせ、Sod問題で高次法との差を比較する。"
     },
+    "discovery_description_sources": [
+      "/atlas/name",
+      "/atlas/records/0/limitations"
+    ],
     "legacy_id": "godunov",
     "metadata_author_scope": "Authors/contact describe the atlas metadata, not authorship of third-party publications or software.",
     "missing_metadata": [
@@ -19,6 +23,10 @@
     "name": {
       "en": "Godunov-type finite volumes",
       "ja": "Godunov型有限体積法"
+    },
+    "original_metadata_description": {
+      "en": "A finite-volume baseline using a local Riemann problem at each interface. The released example combines piecewise-constant spatial reconstruction, an approximate flux and SSPRK3, enabling comparison with higher-order solvers on Sod's problem.",
+      "ja": "保存則の各界面を局所Riemann問題として扱う有限体積の基準法。公開例は区分一定の空間再構成に近似流束とSSPRK3を組み合わせ、Sod問題で高次法との差を比較する。"
     },
     "records": [
       {
@@ -293,7 +301,7 @@
     },
     "verification_scope": "Metadata conversion only. Saved results are inherited evidence; no new scientific execution or full-text review."
   },
-  "description": "Metadata record describing an atlas method resource. A finite-volume baseline using a local Riemann problem at each interface. The released example combines piecewise-constant spatial reconstruction, an approximate flux and SSPRK3, enabling comparison with higher-order solvers on Sod's problem.",
+  "description": "Metadata record describing an atlas method resource. A finite-volume baseline using a local Riemann problem at each interface. The released example combines piecewise-constant spatial reconstruction, an approximate flux and SSPRK3, enabling comparison with higher-order solvers on Sod's problem. First-order spatial reconstruction smears shocks and contacts. This is not the original one-step exact-Riemann algorithm, and third-order time stepping does not raise its spatial order. Results depend on the approximate flux, sampled initialization and boundary treatment. Vacuum, wet/dry fronts, general equations of state, multiple dimensions, and general positivity/entropy guarantees are outside scope.",
   "developed_by": [
     "Hiroshi Koyama (NaN metadata)"
   ],
@@ -306,6 +314,12 @@
         "access_level": "Open"
       }
     },
+    "citation": {
+      "scope": "Metadata entry; underlying sources retain their own authorship and citations.",
+      "title": "Godunov-type finite volumes",
+      "url": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#nma-method-godunov"
+    },
+    "coverage": "Resource metadata for method godunov. Original Japanese/English records and scientific evidence scope are retained.",
     "discoverability": {
       "authors": [
         {
@@ -368,7 +382,7 @@
         "updated_date": "2026-12-21"
       },
       "dataset_description": {
-        "dataset_summary": "Metadata record for method godunov. Original scientific scope and rights are retained.",
+        "dataset_summary": "Metadata record describing an atlas method resource. A finite-volume baseline using a local Riemann problem at each interface. The released example combines piecewise-constant spatial reconstruction, an approximate flux and SSPRK3, enabling comparison with higher-order solvers on Sod's problem. First-order spatial reconstruction smears shocks and contacts. This is not the original one-step exact-Riemann algorithm, and third-order time stepping does not raise its spatial order. Results depend on the approximate flux, sampled initialization and boundary treatment. Vacuum, wet/dry fronts, general equations of state, multiple dimensions, and general positivity/entropy guarantees are outside scope.",
         "keywords": [
           "method",
           "godunov",
@@ -378,7 +392,8 @@
           "Godunov method",
           "Godunov scheme",
           "ゴドノフ法",
-          "ゴドゥノフ法"
+          "ゴドゥノフ法",
+          "nma-method-godunov"
         ]
       },
       "dataset_publisher": {
@@ -408,12 +423,36 @@
         "state": "Published"
       }
     },
+    "encoding": "UTF-8",
+    "formats": [
+      "JSON",
+      "Markdown"
+    ],
+    "product_type": "Data",
+    "schema_fields": [
+      "xCard",
+      "id",
+      "name",
+      "description",
+      "science",
+      "keywords",
+      "developed_by",
+      "persistent_id",
+      "relationships",
+      "io_contract",
+      "extension",
+      "atlas"
+    ],
     "supports_accessibility": "Yes",
     "supports_ai_usability": "No",
     "supports_discoverability": "Yes",
     "supports_governed_use": "No",
     "supports_interoperability": "No",
-    "supports_reusability": "No"
+    "supports_reusability": "No",
+    "use_governance": {
+      "policy_url": "https://hrkoyama.github.io/rights/",
+      "scope": "Consult original per-resource terms before reuse. No blanket permission for AI training or third-party redistribution is inferred."
+    }
   },
   "id": "nma-method-godunov",
   "io_contract": {
@@ -439,11 +478,21 @@
     "Godunov method",
     "Godunov scheme",
     "ゴドノフ法",
-    "ゴドゥノフ法"
+    "ゴドゥノフ法",
+    "nma-method-godunov"
   ],
   "last_updated": "2026-12-21",
+  "license": {
+    "name": "Per-resource terms; no blanket license asserted",
+    "spdx_id": "NOASSERTION",
+    "url": "https://hrkoyama.github.io/rights/"
+  },
   "name": "Godunov-type finite volumes",
   "persistent_id": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#nma-method-godunov",
+  "provider": {
+    "organization": "NaN — Numerical Methods Atlas",
+    "url": "https://hrkoyama.github.io/numerical-methods-atlas/"
+  },
   "relationships": [],
   "science": [
     "applied-mathematics",
@@ -460,7 +509,7 @@
 
 # Godunov-type finite volumes
 
-Metadata record describing an atlas method resource. A finite-volume baseline using a local Riemann problem at each interface. The released example combines piecewise-constant spatial reconstruction, an approximate flux and SSPRK3, enabling comparison with higher-order solvers on Sod's problem.
+Metadata record describing an atlas method resource. A finite-volume baseline using a local Riemann problem at each interface. The released example combines piecewise-constant spatial reconstruction, an approximate flux and SSPRK3, enabling comparison with higher-order solvers on Sod's problem. First-order spatial reconstruction smears shocks and contacts. This is not the original one-step exact-Riemann algorithm, and third-order time stepping does not raise its spatial order. Results depend on the approximate flux, sampled initialization and boundary treatment. Vacuum, wet/dry fronts, general equations of state, multiple dimensions, and general positivity/entropy guarantees are outside scope.
 
 ## Identity and scope
 

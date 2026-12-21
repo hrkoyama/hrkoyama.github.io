@@ -2,8 +2,14 @@
 {
   "atlas": {
     "description": {
-      "en": "Source-preserving metadata for chapter fdtd. See the original record for evidence and limitations."
+      "en": "NaN metadata entry for the chapter \"Yee FDTD: foundations and verified examples\". Linked methods: Yee finite-difference time-domain method. Linked code: Mie scattering width of a two-dimensional dielectric cylinder; Oblique s/p incidence on a Lorentz-dispersive slab; Long-time grazing PML in a dispersive medium; Yee finite-difference time-domain method — code and checks. Scope of linked resources: Evolve the actual two-dimensional scattered fields and compare closed-contour Poynting power with an independent cylindrical series."
     },
+    "discovery_description_sources": [
+      "/atlas/name",
+      "/atlas/records/0/resource_navigation/groups/methods",
+      "/atlas/records/0/resource_navigation/groups/code",
+      "/atlas/records/0/resource_navigation/groups/code"
+    ],
     "legacy_id": "fdtd",
     "metadata_author_scope": "Authors/contact describe the atlas metadata, not authorship of third-party publications or software.",
     "missing_metadata": [
@@ -18,6 +24,9 @@
     "name": {
       "en": "Yee FDTD: foundations and verified examples",
       "ja": "Yee FDTD：基礎と検証例"
+    },
+    "original_metadata_description": {
+      "en": "Source-preserving metadata for chapter fdtd. See the original record for evidence and limitations."
     },
     "records": [
       {
@@ -215,7 +224,7 @@
     },
     "verification_scope": "Metadata conversion only. Saved results are inherited evidence; no new scientific execution or full-text review."
   },
-  "description": "Metadata record describing an atlas chapter resource. Source-preserving metadata for chapter fdtd. See the original record for evidence and limitations.",
+  "description": "NaN metadata entry for the chapter \"Yee FDTD: foundations and verified examples\". Linked methods: Yee finite-difference time-domain method. Linked code: Mie scattering width of a two-dimensional dielectric cylinder; Oblique s/p incidence on a Lorentz-dispersive slab; Long-time grazing PML in a dispersive medium; Yee finite-difference time-domain method — code and checks. Scope of linked resources: Evolve the actual two-dimensional scattered fields and compare closed-contour Poynting power with an independent cylindrical series.",
   "developed_by": [
     "Hiroshi Koyama (NaN metadata)"
   ],
@@ -228,6 +237,12 @@
         "access_level": "Open"
       }
     },
+    "citation": {
+      "scope": "Metadata entry; underlying sources retain their own authorship and citations.",
+      "title": "Yee FDTD: foundations and verified examples",
+      "url": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#nma-chapter-fdtd"
+    },
+    "coverage": "Resource metadata for chapter fdtd. Original Japanese/English records and scientific evidence scope are retained.",
     "discoverability": {
       "authors": [
         {
@@ -290,12 +305,13 @@
         "updated_date": "2026-12-21"
       },
       "dataset_description": {
-        "dataset_summary": "Metadata record for chapter fdtd. Original scientific scope and rights are retained.",
+        "dataset_summary": "NaN metadata entry for the chapter \"Yee FDTD: foundations and verified examples\". Linked methods: Yee finite-difference time-domain method. Linked code: Mie scattering width of a two-dimensional dielectric cylinder; Oblique s/p incidence on a Lorentz-dispersive slab; Long-time grazing PML in a dispersive medium; Yee finite-difference time-domain method — code and checks. Scope of linked resources: Evolve the actual two-dimensional scattered fields and compare closed-contour Poynting power with an independent cylindrical series.",
         "keywords": [
           "chapter",
           "fdtd",
           "Yee FDTD：基礎と検証例",
-          "Yee FDTD: foundations and verified examples"
+          "Yee FDTD: foundations and verified examples",
+          "nma-chapter-fdtd"
         ]
       },
       "dataset_publisher": {
@@ -325,12 +341,36 @@
         "state": "Published"
       }
     },
+    "encoding": "UTF-8",
+    "formats": [
+      "JSON",
+      "Markdown"
+    ],
+    "product_type": "Data",
+    "schema_fields": [
+      "xCard",
+      "id",
+      "name",
+      "description",
+      "science",
+      "keywords",
+      "developed_by",
+      "persistent_id",
+      "relationships",
+      "io_contract",
+      "extension",
+      "atlas"
+    ],
     "supports_accessibility": "Yes",
     "supports_ai_usability": "No",
     "supports_discoverability": "Yes",
     "supports_governed_use": "No",
     "supports_interoperability": "No",
-    "supports_reusability": "No"
+    "supports_reusability": "No",
+    "use_governance": {
+      "policy_url": "https://hrkoyama.github.io/rights/",
+      "scope": "Consult original per-resource terms before reuse. No blanket permission for AI training or third-party redistribution is inferred."
+    }
   },
   "id": "nma-chapter-fdtd",
   "io_contract": {
@@ -351,11 +391,21 @@
     "chapter",
     "fdtd",
     "Yee FDTD：基礎と検証例",
-    "Yee FDTD: foundations and verified examples"
+    "Yee FDTD: foundations and verified examples",
+    "nma-chapter-fdtd"
   ],
   "last_updated": "2026-12-21",
+  "license": {
+    "name": "Per-resource terms; no blanket license asserted",
+    "spdx_id": "NOASSERTION",
+    "url": "https://hrkoyama.github.io/rights/"
+  },
   "name": "Yee FDTD: foundations and verified examples",
   "persistent_id": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#nma-chapter-fdtd",
+  "provider": {
+    "organization": "NaN — Numerical Methods Atlas",
+    "url": "https://hrkoyama.github.io/numerical-methods-atlas/"
+  },
   "relationships": [],
   "science": [
     "applied-mathematics",
@@ -372,7 +422,7 @@
 
 # Yee FDTD: foundations and verified examples
 
-Metadata record describing an atlas chapter resource. Source-preserving metadata for chapter fdtd. See the original record for evidence and limitations.
+NaN metadata entry for the chapter "Yee FDTD: foundations and verified examples". Linked methods: Yee finite-difference time-domain method. Linked code: Mie scattering width of a two-dimensional dielectric cylinder; Oblique s/p incidence on a Lorentz-dispersive slab; Long-time grazing PML in a dispersive medium; Yee finite-difference time-domain method — code and checks. Scope of linked resources: Evolve the actual two-dimensional scattered fields and compare closed-contour Poynting power with an independent cylindrical series.
 
 ## Identity and scope
 

@@ -3,8 +3,15 @@
   "atlas": {
     "bibliographic_key": "10.1137/0613074",
     "description": {
-      "en": "Checked the dependence of relative-accuracy statements on stopping rules and componentwise sensitivity; not a blanket accuracy guarantee for tiny singular values of arbitrary ill-conditioned matrices."
+      "en": "Metadata record describing an atlas bibliography resource. Checked the dependence of relative-accuracy statements on stopping rules and componentwise sensitivity; not a blanket accuracy guarantee for tiny singular values of arbitrary ill-conditioned matrices. Authors as recorded: J. Demmel, K. Veselić. Publication year: 1992. Publication venue: SIAM Journal on Matrix Analysis and Applications. DOI: 10.1137/0613074. This is a bibliographic metadata record; it does not grant access or assert reproduction of the cited work."
     },
+    "discovery_description_sources": [
+      "/atlas/name",
+      "/atlas/records/0/author",
+      "/atlas/records/0/year",
+      "/atlas/records/0/journal",
+      "/atlas/records/0/doi"
+    ],
     "legacy_id": "487568d8e9dfd0caa4087b76",
     "metadata_author_scope": "Authors/contact describe the atlas metadata, not authorship of third-party publications or software.",
     "missing_metadata": [
@@ -18,6 +25,9 @@
     },
     "name": {
       "en": "Jacobi’s Method is More Accurate than QR"
+    },
+    "original_metadata_description": {
+      "en": "Checked the dependence of relative-accuracy statements on stopping rules and componentwise sensitivity; not a blanket accuracy guarantee for tiny singular values of arbitrary ill-conditioned matrices."
     },
     "records": [
       {
@@ -75,7 +85,7 @@
     "urls": {},
     "verification_scope": "Metadata conversion only. Saved results are inherited evidence; no new scientific execution or full-text review."
   },
-  "description": "Metadata record describing an atlas bibliography resource. Checked the dependence of relative-accuracy statements on stopping rules and componentwise sensitivity; not a blanket accuracy guarantee for tiny singular values of arbitrary ill-conditioned matrices.",
+  "description": "Metadata record describing an atlas bibliography resource. Checked the dependence of relative-accuracy statements on stopping rules and componentwise sensitivity; not a blanket accuracy guarantee for tiny singular values of arbitrary ill-conditioned matrices. Authors as recorded: J. Demmel, K. Veselić. Publication year: 1992. Publication venue: SIAM Journal on Matrix Analysis and Applications. DOI: 10.1137/0613074. This is a bibliographic metadata record; it does not grant access or assert reproduction of the cited work.",
   "developed_by": [
     "Hiroshi Koyama (NaN metadata)"
   ],
@@ -88,6 +98,12 @@
         "access_level": "Open"
       }
     },
+    "citation": {
+      "scope": "Metadata entry; underlying sources retain their own authorship and citations.",
+      "title": "Jacobi’s Method is More Accurate than QR",
+      "url": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#nma-bibliography-487568d8e9dfd0caa4087b76"
+    },
+    "coverage": "Resource metadata for bibliography 487568d8e9dfd0caa4087b76. Original Japanese/English records and scientific evidence scope are retained.",
     "discoverability": {
       "authors": [
         {
@@ -150,11 +166,12 @@
         "updated_date": "2026-12-21"
       },
       "dataset_description": {
-        "dataset_summary": "Metadata record for bibliography 487568d8e9dfd0caa4087b76. Original scientific scope and rights are retained.",
+        "dataset_summary": "Metadata record describing an atlas bibliography resource. Checked the dependence of relative-accuracy statements on stopping rules and componentwise sensitivity; not a blanket accuracy guarantee for tiny singular values of arbitrary ill-conditioned matrices. Authors as recorded: J. Demmel, K. Veselić. Publication year: 1992. Publication venue: SIAM Journal on Matrix Analysis and Applications. DOI: 10.1137/0613074. This is a bibliographic metadata record; it does not grant access or assert reproduction of the cited work.",
         "keywords": [
           "bibliography",
           "487568d8e9dfd0caa4087b76",
-          "Jacobi’s Method is More Accurate than QR"
+          "Jacobi’s Method is More Accurate than QR",
+          "nma-bibliography-487568d8e9dfd0caa4087b76"
         ]
       },
       "dataset_publisher": {
@@ -184,12 +201,36 @@
         "state": "Published"
       }
     },
+    "encoding": "UTF-8",
+    "formats": [
+      "JSON",
+      "Markdown"
+    ],
+    "product_type": "Data",
+    "schema_fields": [
+      "xCard",
+      "id",
+      "name",
+      "description",
+      "science",
+      "keywords",
+      "developed_by",
+      "persistent_id",
+      "relationships",
+      "io_contract",
+      "extension",
+      "atlas"
+    ],
     "supports_accessibility": "Yes",
     "supports_ai_usability": "No",
     "supports_discoverability": "Yes",
     "supports_governed_use": "No",
     "supports_interoperability": "No",
-    "supports_reusability": "No"
+    "supports_reusability": "No",
+    "use_governance": {
+      "policy_url": "https://hrkoyama.github.io/rights/",
+      "scope": "Consult original per-resource terms before reuse. No blanket permission for AI training or third-party redistribution is inferred."
+    }
   },
   "id": "nma-bibliography-487568d8e9dfd0caa4087b76",
   "io_contract": {
@@ -209,11 +250,21 @@
   "keywords": [
     "bibliography",
     "487568d8e9dfd0caa4087b76",
-    "Jacobi’s Method is More Accurate than QR"
+    "Jacobi’s Method is More Accurate than QR",
+    "nma-bibliography-487568d8e9dfd0caa4087b76"
   ],
   "last_updated": "2026-12-21",
+  "license": {
+    "name": "Per-resource terms; no blanket license asserted",
+    "spdx_id": "NOASSERTION",
+    "url": "https://hrkoyama.github.io/rights/"
+  },
   "name": "Jacobi’s Method is More Accurate than QR",
   "persistent_id": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#nma-bibliography-487568d8e9dfd0caa4087b76",
+  "provider": {
+    "organization": "NaN — Numerical Methods Atlas",
+    "url": "https://hrkoyama.github.io/numerical-methods-atlas/"
+  },
   "relationships": [],
   "science": [
     "applied-mathematics",
@@ -230,7 +281,7 @@
 
 # Jacobi’s Method is More Accurate than QR
 
-Metadata record describing an atlas bibliography resource. Checked the dependence of relative-accuracy statements on stopping rules and componentwise sensitivity; not a blanket accuracy guarantee for tiny singular values of arbitrary ill-conditioned matrices.
+Metadata record describing an atlas bibliography resource. Checked the dependence of relative-accuracy statements on stopping rules and componentwise sensitivity; not a blanket accuracy guarantee for tiny singular values of arbitrary ill-conditioned matrices. Authors as recorded: J. Demmel, K. Veselić. Publication year: 1992. Publication venue: SIAM Journal on Matrix Analysis and Applications. DOI: 10.1137/0613074. This is a bibliographic metadata record; it does not grant access or assert reproduction of the cited work.
 
 ## Identity and scope
 

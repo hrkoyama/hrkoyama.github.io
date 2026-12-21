@@ -2,8 +2,21 @@
 {
   "atlas": {
     "description": {
-      "en": "Source-preserving metadata for chapter symplectic. See the original record for evidence and limitations."
+      "en": "NaN metadata entry for the chapter \"Symplectic integration: a canonical map, not an exact energy promise\". Linked methods: Symplectic Euler; Velocity Verlet / particle leapfrog; Yoshida fourth-order composition; Symplectic Euler; Velocity Verlet / particle leapfrog; Yoshida fourth-order composition; Implicit midpoint; Classical RK4. Scope of linked resources: Methods used by this problem’s stored comparison data or corresponding public checks, rather than added solely for general applicability. Linked equations: Hamiltonian systems and oscillators; Hamiltonian systems and oscillators; Kepler two-body problem; Coupled two-frequency harmonic oscillators; This execution’s formulation and conditions. Scope of linked resources: Canonical equations and a representative separable Hamiltonian. Harmonic and quartic oscillators distinguish energy error from symplecticity. Representative equations related to this problem. See the image/problem conditions and each execution example for initial conditions, boundary conditions and parameters. Linked references: Nonlinear quartic-potential oscillator — references and comparison conditions; Harmonic oscillator: Verlet phase error and energy; Harmonic oscillator: Verlet phase error and energy — references and checks; Harmonic oscillator: Verlet phase error and energy. Scope of linked resources: Compare conserved energy and long-time numerical trajectories/map properties in the nonlinear potential. The stored figure is not labeled a closed-form exact trajectory. Linked code: Symplectic Euler — code and checks; Harmonic oscillator: Verlet phase error and energy; Independently coded PIC spatial pipeline; Unsoftened Kepler two-body time error; Kepler eccentricity and time-step controls; Short-time32body dynamics from a cold Plummer-density sample; Warm PIC linear Landau damping; Warm PIC two-stream initial growth; Coupled frequencies and finite-window resonance; A two-state BO / CP-type model with a short nuclear thermostat coupling; Velocity Verlet / particle leapfrog — code and checks; Yoshida fourth-order composition — code and checks. Scope of linked resources: Method-specific editions and related sources; fixed-input runs are listed separately. Linked figures: Nonlinear quartic-potential oscillator; Harmonic oscillator: Verlet phase error and energy. Scope of linked resources: Representative test-problem figure; the problem page records conditions and provenance."
     },
+    "discovery_description_sources": [
+      "/atlas/name",
+      "/atlas/records/0/resource_navigation/groups/methods",
+      "/atlas/records/0/resource_navigation/groups/methods",
+      "/atlas/records/0/resource_navigation/groups/equations",
+      "/atlas/records/0/resource_navigation/groups/equations",
+      "/atlas/records/0/resource_navigation/groups/references",
+      "/atlas/records/0/resource_navigation/groups/references",
+      "/atlas/records/0/resource_navigation/groups/code",
+      "/atlas/records/0/resource_navigation/groups/code",
+      "/atlas/records/0/resource_navigation/groups/figures",
+      "/atlas/records/0/resource_navigation/groups/figures"
+    ],
     "legacy_id": "symplectic",
     "metadata_author_scope": "Authors/contact describe the atlas metadata, not authorship of third-party publications or software.",
     "missing_metadata": [
@@ -18,6 +31,9 @@
     "name": {
       "en": "Symplectic integration: a canonical map, not an exact energy promise",
       "ja": "シンプレクティック積分：正準写像とエネルギーを分ける"
+    },
+    "original_metadata_description": {
+      "en": "Source-preserving metadata for chapter symplectic. See the original record for evidence and limitations."
     },
     "records": [
       {
@@ -686,7 +702,7 @@
     },
     "verification_scope": "Metadata conversion only. Saved results are inherited evidence; no new scientific execution or full-text review."
   },
-  "description": "Metadata record describing an atlas chapter resource. Source-preserving metadata for chapter symplectic. See the original record for evidence and limitations.",
+  "description": "NaN metadata entry for the chapter \"Symplectic integration: a canonical map, not an exact energy promise\". Linked methods: Symplectic Euler; Velocity Verlet / particle leapfrog; Yoshida fourth-order composition; Symplectic Euler; Velocity Verlet / particle leapfrog; Yoshida fourth-order composition; Implicit midpoint; Classical RK4. Scope of linked resources: Methods used by this problem’s stored comparison data or corresponding public checks, rather than added solely for general applicability. Linked equations: Hamiltonian systems and oscillators; Hamiltonian systems and oscillators; Kepler two-body problem; Coupled two-frequency harmonic oscillators; This execution’s formulation and conditions. Scope of linked resources: Canonical equations and a representative separable Hamiltonian. Harmonic and quartic oscillators distinguish energy error from symplecticity. Representative equations related to this problem. See the image/problem conditions and each execution example for initial conditions, boundary conditions and parameters. Linked references: Nonlinear quartic-potential oscillator — references and comparison conditions; Harmonic oscillator: Verlet phase error and energy; Harmonic oscillator: Verlet phase error and energy — references and checks; Harmonic oscillator: Verlet phase error and energy. Scope of linked resources: Compare conserved energy and long-time numerical trajectories/map properties in the nonlinear potential. The stored figure is not labeled a closed-form exact trajectory. Linked code: Symplectic Euler — code and checks; Harmonic oscillator: Verlet phase error and energy; Independently coded PIC spatial pipeline; Unsoftened Kepler two-body time error; Kepler eccentricity and time-step controls; Short-time32body dynamics from a cold Plummer-density sample; Warm PIC linear Landau damping; Warm PIC two-stream initial growth; Coupled frequencies and finite-window resonance; A two-state BO / CP-type model with a short nuclear thermostat coupling; Velocity Verlet / particle leapfrog — code and checks; Yoshida fourth-order composition — code and checks. Scope of linked resources: Method-specific editions and related sources; fixed-input runs are listed separately. Linked figures: Nonlinear quartic-potential oscillator; Harmonic oscillator: Verlet phase error and energy. Scope of linked resources: Representative test-problem figure; the problem page records conditions and provenance.",
   "developed_by": [
     "Hiroshi Koyama (NaN metadata)"
   ],
@@ -699,6 +715,12 @@
         "access_level": "Open"
       }
     },
+    "citation": {
+      "scope": "Metadata entry; underlying sources retain their own authorship and citations.",
+      "title": "Symplectic integration: a canonical map, not an exact energy promise",
+      "url": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#nma-chapter-symplectic"
+    },
+    "coverage": "Resource metadata for chapter symplectic. Original Japanese/English records and scientific evidence scope are retained.",
     "discoverability": {
       "authors": [
         {
@@ -761,12 +783,13 @@
         "updated_date": "2026-12-21"
       },
       "dataset_description": {
-        "dataset_summary": "Metadata record for chapter symplectic. Original scientific scope and rights are retained.",
+        "dataset_summary": "NaN metadata entry for the chapter \"Symplectic integration: a canonical map, not an exact energy promise\". Linked methods: Symplectic Euler; Velocity Verlet / particle leapfrog; Yoshida fourth-order composition; Symplectic Euler; Velocity Verlet / particle leapfrog; Yoshida fourth-order composition; Implicit midpoint; Classical RK4. Scope of linked resources: Methods used by this problem’s stored comparison data or corresponding public checks, rather than added solely for general applicability. Linked equations: Hamiltonian systems and oscillators; Hamiltonian systems and oscillators; Kepler two-body problem; Coupled two-frequency harmonic oscillators; This execution’s formulation and conditions. Scope of linked resources: Canonical equations and a representative separable Hamiltonian. Harmonic and quartic oscillators distinguish energy error from symplecticity. Representative equations related to this problem. See the image/problem conditions and each execution example for initial conditions, boundary conditions and parameters. Linked references: Nonlinear quartic-potential oscillator — references and comparison conditions; Harmonic oscillator: Verlet phase error and energy; Harmonic oscillator: Verlet phase error and energy — references and checks; Harmonic oscillator: Verlet phase error and energy. Scope of linked resources: Compare conserved energy and long-time numerical trajectories/map properties in the nonlinear potential. The stored figure is not labeled a closed-form exact trajectory. Linked code: Symplectic Euler — code and checks; Harmonic oscillator: Verlet phase error and energy; Independently coded PIC spatial pipeline; Unsoftened Kepler two-body time error; Kepler eccentricity and time-step controls; Short-time32body dynamics from a cold Plummer-density sample; Warm PIC linear Landau damping; Warm PIC two-stream initial growth; Coupled frequencies and finite-window resonance; A two-state BO / CP-type model with a short nuclear thermostat coupling; Velocity Verlet / particle leapfrog — code and checks; Yoshida fourth-order composition — code and checks. Scope of linked resources: Method-specific editions and related sources; fixed-input runs are listed separately. Linked figures: Nonlinear quartic-potential oscillator; Harmonic oscillator: Verlet phase error and energy. Scope of linked resources: Representative test-problem figure; the problem page records conditions and provenance.",
         "keywords": [
           "chapter",
           "symplectic",
           "シンプレクティック積分：正準写像とエネルギーを分ける",
-          "Symplectic integration: a canonical map, not an exact energy promise"
+          "Symplectic integration: a canonical map, not an exact energy promise",
+          "nma-chapter-symplectic"
         ]
       },
       "dataset_publisher": {
@@ -796,12 +819,36 @@
         "state": "Published"
       }
     },
+    "encoding": "UTF-8",
+    "formats": [
+      "JSON",
+      "Markdown"
+    ],
+    "product_type": "Data",
+    "schema_fields": [
+      "xCard",
+      "id",
+      "name",
+      "description",
+      "science",
+      "keywords",
+      "developed_by",
+      "persistent_id",
+      "relationships",
+      "io_contract",
+      "extension",
+      "atlas"
+    ],
     "supports_accessibility": "Yes",
     "supports_ai_usability": "No",
     "supports_discoverability": "Yes",
     "supports_governed_use": "No",
     "supports_interoperability": "No",
-    "supports_reusability": "No"
+    "supports_reusability": "No",
+    "use_governance": {
+      "policy_url": "https://hrkoyama.github.io/rights/",
+      "scope": "Consult original per-resource terms before reuse. No blanket permission for AI training or third-party redistribution is inferred."
+    }
   },
   "id": "nma-chapter-symplectic",
   "io_contract": {
@@ -822,11 +869,21 @@
     "chapter",
     "symplectic",
     "シンプレクティック積分：正準写像とエネルギーを分ける",
-    "Symplectic integration: a canonical map, not an exact energy promise"
+    "Symplectic integration: a canonical map, not an exact energy promise",
+    "nma-chapter-symplectic"
   ],
   "last_updated": "2026-12-21",
+  "license": {
+    "name": "Per-resource terms; no blanket license asserted",
+    "spdx_id": "NOASSERTION",
+    "url": "https://hrkoyama.github.io/rights/"
+  },
   "name": "Symplectic integration: a canonical map, not an exact energy promise",
   "persistent_id": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#nma-chapter-symplectic",
+  "provider": {
+    "organization": "NaN — Numerical Methods Atlas",
+    "url": "https://hrkoyama.github.io/numerical-methods-atlas/"
+  },
   "relationships": [],
   "science": [
     "applied-mathematics",
@@ -843,7 +900,7 @@
 
 # Symplectic integration: a canonical map, not an exact energy promise
 
-Metadata record describing an atlas chapter resource. Source-preserving metadata for chapter symplectic. See the original record for evidence and limitations.
+NaN metadata entry for the chapter "Symplectic integration: a canonical map, not an exact energy promise". Linked methods: Symplectic Euler; Velocity Verlet / particle leapfrog; Yoshida fourth-order composition; Symplectic Euler; Velocity Verlet / particle leapfrog; Yoshida fourth-order composition; Implicit midpoint; Classical RK4. Scope of linked resources: Methods used by this problem’s stored comparison data or corresponding public checks, rather than added solely for general applicability. Linked equations: Hamiltonian systems and oscillators; Hamiltonian systems and oscillators; Kepler two-body problem; Coupled two-frequency harmonic oscillators; This execution’s formulation and conditions. Scope of linked resources: Canonical equations and a representative separable Hamiltonian. Harmonic and quartic oscillators distinguish energy error from symplecticity. Representative equations related to this problem. See the image/problem conditions and each execution example for initial conditions, boundary conditions and parameters. Linked references: Nonlinear quartic-potential oscillator — references and comparison conditions; Harmonic oscillator: Verlet phase error and energy; Harmonic oscillator: Verlet phase error and energy — references and checks; Harmonic oscillator: Verlet phase error and energy. Scope of linked resources: Compare conserved energy and long-time numerical trajectories/map properties in the nonlinear potential. The stored figure is not labeled a closed-form exact trajectory. Linked code: Symplectic Euler — code and checks; Harmonic oscillator: Verlet phase error and energy; Independently coded PIC spatial pipeline; Unsoftened Kepler two-body time error; Kepler eccentricity and time-step controls; Short-time32body dynamics from a cold Plummer-density sample; Warm PIC linear Landau damping; Warm PIC two-stream initial growth; Coupled frequencies and finite-window resonance; A two-state BO / CP-type model with a short nuclear thermostat coupling; Velocity Verlet / particle leapfrog — code and checks; Yoshida fourth-order composition — code and checks. Scope of linked resources: Method-specific editions and related sources; fixed-input runs are listed separately. Linked figures: Nonlinear quartic-potential oscillator; Harmonic oscillator: Verlet phase error and energy. Scope of linked resources: Representative test-problem figure; the problem page records conditions and provenance.
 
 ## Identity and scope
 

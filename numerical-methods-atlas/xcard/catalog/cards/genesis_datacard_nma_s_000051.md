@@ -2,8 +2,14 @@
 {
   "atlas": {
     "description": {
-      "en": "Source-preserving metadata for source code/validated-examples/2026-11-22/mcmc/atlas-mcmc-2026-11-22.zip. See the original record for evidence and limitations."
+      "en": "NaN metadata entry for the source \"Multimodal MCMC: independent checks of poor mixing and convergence diagnostics\". Persistent source revision: 00. Published source bindings (selected paths): code/validated-examples/2026-11-22/mcmc/diagnostics.py; code/validated-examples/2026-11-22/mcmc/experiments.py; code/validated-examples/2026-11-22/mcmc/fixtures.py; code/validated-examples/2026-11-22/mcmc/generate-arviz-reference.py. Explicitly associated problem records: Multimodal MCMC: trapping, false reassurance and a global proposal. Bindings retain their own hashes and historical revision; this entry does not run the code."
     },
+    "discovery_description_sources": [
+      "/atlas/name",
+      "/atlas/records/0/current_revision",
+      "/atlas/records/0/revisions",
+      "/atlas/records/0/revisions"
+    ],
     "identity": {
       "current_revision": "00",
       "id": "NMA-S-000051",
@@ -111,6 +117,9 @@
     "name": {
       "en": "Multimodal MCMC: independent checks of poor mixing and convergence diagnostics",
       "ja": "多峰性MCMC：混合不良と収束診断の独立検証"
+    },
+    "original_metadata_description": {
+      "en": "Source-preserving metadata for source code/validated-examples/2026-11-22/mcmc/atlas-mcmc-2026-11-22.zip. See the original record for evidence and limitations."
     },
     "records": [
       {
@@ -226,7 +235,7 @@
     "urls": {},
     "verification_scope": "Metadata conversion only. Saved results are inherited evidence; no new scientific execution or full-text review."
   },
-  "description": "Metadata record describing an atlas source resource. Source-preserving metadata for source code/validated-examples/2026-11-22/mcmc/atlas-mcmc-2026-11-22.zip. See the original record for evidence and limitations.",
+  "description": "NaN metadata entry for the source \"Multimodal MCMC: independent checks of poor mixing and convergence diagnostics\". Persistent source revision: 00. Published source bindings (selected paths): code/validated-examples/2026-11-22/mcmc/diagnostics.py; code/validated-examples/2026-11-22/mcmc/experiments.py; code/validated-examples/2026-11-22/mcmc/fixtures.py; code/validated-examples/2026-11-22/mcmc/generate-arviz-reference.py. Explicitly associated problem records: Multimodal MCMC: trapping, false reassurance and a global proposal. Bindings retain their own hashes and historical revision; this entry does not run the code.",
   "developed_by": [
     "Hiroshi Koyama (NaN metadata)"
   ],
@@ -239,6 +248,12 @@
         "access_level": "Open"
       }
     },
+    "citation": {
+      "scope": "Metadata entry; underlying sources retain their own authorship and citations.",
+      "title": "Multimodal MCMC: independent checks of poor mixing and convergence diagnostics",
+      "url": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#NMA-S-000051"
+    },
+    "coverage": "Resource metadata for source code/validated-examples/2026-11-22/mcmc/atlas-mcmc-2026-11-22.zip. Original Japanese/English records and scientific evidence scope are retained.",
     "discoverability": {
       "authors": [
         {
@@ -301,12 +316,13 @@
         "updated_date": "2026-12-21"
       },
       "dataset_description": {
-        "dataset_summary": "Metadata record for source code/validated-examples/2026-11-22/mcmc/atlas-mcmc-2026-11-22.zip. Original scientific scope and rights are retained.",
+        "dataset_summary": "NaN metadata entry for the source \"Multimodal MCMC: independent checks of poor mixing and convergence diagnostics\". Persistent source revision: 00. Published source bindings (selected paths): code/validated-examples/2026-11-22/mcmc/diagnostics.py; code/validated-examples/2026-11-22/mcmc/experiments.py; code/validated-examples/2026-11-22/mcmc/fixtures.py; code/validated-examples/2026-11-22/mcmc/generate-arviz-reference.py. Explicitly associated problem records: Multimodal MCMC: trapping, false reassurance and a global proposal. Bindings retain their own hashes and historical revision; this entry does not run the code.",
         "keywords": [
           "source",
           "code/validated-examples/2026-11-22/mcmc/atlas-mcmc-2026-11-22.zip",
           "多峰性MCMC：混合不良と収束診断の独立検証",
-          "Multimodal MCMC: independent checks of poor mixing and convergence diagnostics"
+          "Multimodal MCMC: independent checks of poor mixing and convergence diagnostics",
+          "NMA-S-000051"
         ]
       },
       "dataset_publisher": {
@@ -336,12 +352,36 @@
         "state": "Published"
       }
     },
+    "encoding": "UTF-8",
+    "formats": [
+      "JSON",
+      "Markdown"
+    ],
+    "product_type": "Data",
+    "schema_fields": [
+      "xCard",
+      "id",
+      "name",
+      "description",
+      "science",
+      "keywords",
+      "developed_by",
+      "persistent_id",
+      "relationships",
+      "io_contract",
+      "extension",
+      "atlas"
+    ],
     "supports_accessibility": "Yes",
     "supports_ai_usability": "No",
     "supports_discoverability": "Yes",
     "supports_governed_use": "No",
     "supports_interoperability": "No",
-    "supports_reusability": "No"
+    "supports_reusability": "No",
+    "use_governance": {
+      "policy_url": "https://hrkoyama.github.io/rights/",
+      "scope": "Consult original per-resource terms before reuse. No blanket permission for AI training or third-party redistribution is inferred."
+    }
   },
   "id": "NMA-S-000051",
   "io_contract": {
@@ -362,11 +402,21 @@
     "source",
     "code/validated-examples/2026-11-22/mcmc/atlas-mcmc-2026-11-22.zip",
     "多峰性MCMC：混合不良と収束診断の独立検証",
-    "Multimodal MCMC: independent checks of poor mixing and convergence diagnostics"
+    "Multimodal MCMC: independent checks of poor mixing and convergence diagnostics",
+    "NMA-S-000051"
   ],
   "last_updated": "2026-12-21",
+  "license": {
+    "name": "Per-resource terms; no blanket license asserted",
+    "spdx_id": "NOASSERTION",
+    "url": "https://hrkoyama.github.io/rights/"
+  },
   "name": "Multimodal MCMC: independent checks of poor mixing and convergence diagnostics",
   "persistent_id": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#NMA-S-000051",
+  "provider": {
+    "organization": "NaN — Numerical Methods Atlas",
+    "url": "https://hrkoyama.github.io/numerical-methods-atlas/"
+  },
   "relationships": [
     {
       "target": "NMA-P-000094",
@@ -389,7 +439,7 @@
 
 # Multimodal MCMC: independent checks of poor mixing and convergence diagnostics
 
-Metadata record describing an atlas source resource. Source-preserving metadata for source code/validated-examples/2026-11-22/mcmc/atlas-mcmc-2026-11-22.zip. See the original record for evidence and limitations.
+NaN metadata entry for the source "Multimodal MCMC: independent checks of poor mixing and convergence diagnostics". Persistent source revision: 00. Published source bindings (selected paths): code/validated-examples/2026-11-22/mcmc/diagnostics.py; code/validated-examples/2026-11-22/mcmc/experiments.py; code/validated-examples/2026-11-22/mcmc/fixtures.py; code/validated-examples/2026-11-22/mcmc/generate-arviz-reference.py. Explicitly associated problem records: Multimodal MCMC: trapping, false reassurance and a global proposal. Bindings retain their own hashes and historical revision; this entry does not run the code.
 
 ## Identity and scope
 

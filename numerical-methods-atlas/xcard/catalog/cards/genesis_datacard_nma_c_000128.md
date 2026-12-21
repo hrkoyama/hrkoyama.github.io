@@ -2,9 +2,14 @@
 {
   "atlas": {
     "description": {
-      "en": "Fifteen specialized quadratures and fifteen Simpson companions use fixed inputs.",
+      "en": "Metadata record describing an atlas case resource. Fifteen specialized quadratures and fifteen Simpson companions use fixed inputs. These additional validation supplements are managed separately from the common 22-example registry. Receipts cover independent ZIP extraction, tests and every fixed input within each group. Changes of settings, methods or step sizes do not add independent physical problems. Whole-line Gaussian, two finite frequencies, half-line Fourier and an internal singularity; absolute tolerances1e-6/1e-8/1e-10 and epsrel0.",
       "ja": "15本の特殊化求積と15本のSimpson対照を固定入力で比較します。"
     },
+    "discovery_description_sources": [
+      "/atlas/name",
+      "/atlas/records/0/scope",
+      "/atlas/records/0/assumptions"
+    ],
     "identity": {
       "current_revision": "00",
       "id": "NMA-C-000128",
@@ -92,6 +97,10 @@
     "name": {
       "en": "QUADPACK dispatch and finite Simpson companions",
       "ja": "領域別QUADPACKと有限Simpson対照"
+    },
+    "original_metadata_description": {
+      "en": "Fifteen specialized quadratures and fifteen Simpson companions use fixed inputs.",
+      "ja": "15本の特殊化求積と15本のSimpson対照を固定入力で比較します。"
     },
     "records": [
       {
@@ -2524,7 +2533,7 @@
     },
     "verification_scope": "Metadata conversion only. Saved results are inherited evidence; no new scientific execution or full-text review."
   },
-  "description": "Metadata record describing an atlas case resource. Fifteen specialized quadratures and fifteen Simpson companions use fixed inputs.",
+  "description": "Metadata record describing an atlas case resource. Fifteen specialized quadratures and fifteen Simpson companions use fixed inputs. These additional validation supplements are managed separately from the common 22-example registry. Receipts cover independent ZIP extraction, tests and every fixed input within each group. Changes of settings, methods or step sizes do not add independent physical problems. Whole-line Gaussian, two finite frequencies, half-line Fourier and an internal singularity; absolute tolerances1e-6/1e-8/1e-10 and epsrel0.",
   "developed_by": [
     "Hiroshi Koyama (NaN metadata)"
   ],
@@ -2537,6 +2546,12 @@
         "access_level": "Open"
       }
     },
+    "citation": {
+      "scope": "Metadata entry; underlying sources retain their own authorship and citations.",
+      "title": "QUADPACK dispatch and finite Simpson companions",
+      "url": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#NMA-C-000128"
+    },
+    "coverage": "Resource metadata for case quadpack-domain-selection. Original Japanese/English records and scientific evidence scope are retained.",
     "discoverability": {
       "authors": [
         {
@@ -2599,13 +2614,14 @@
         "updated_date": "2026-12-21"
       },
       "dataset_description": {
-        "dataset_summary": "Metadata record for case quadpack-domain-selection. Original scientific scope and rights are retained.",
+        "dataset_summary": "Metadata record describing an atlas case resource. Fifteen specialized quadratures and fifteen Simpson companions use fixed inputs. These additional validation supplements are managed separately from the common 22-example registry. Receipts cover independent ZIP extraction, tests and every fixed input within each group. Changes of settings, methods or step sizes do not add independent physical problems. Whole-line Gaussian, two finite frequencies, half-line Fourier and an internal singularity; absolute tolerances1e-6/1e-8/1e-10 and epsrel0.",
         "keywords": [
           "case",
           "quadpack-domain-selection",
           "領域別QUADPACKと有限Simpson対照",
           "QUADPACK dispatch and finite Simpson companions",
-          "quadrature"
+          "quadrature",
+          "NMA-C-000128"
         ]
       },
       "dataset_publisher": {
@@ -2635,12 +2651,36 @@
         "state": "Published"
       }
     },
+    "encoding": "UTF-8",
+    "formats": [
+      "JSON",
+      "Markdown"
+    ],
+    "product_type": "Data",
+    "schema_fields": [
+      "xCard",
+      "id",
+      "name",
+      "description",
+      "science",
+      "keywords",
+      "developed_by",
+      "persistent_id",
+      "relationships",
+      "io_contract",
+      "extension",
+      "atlas"
+    ],
     "supports_accessibility": "Yes",
     "supports_ai_usability": "No",
     "supports_discoverability": "Yes",
     "supports_governed_use": "No",
     "supports_interoperability": "No",
-    "supports_reusability": "No"
+    "supports_reusability": "No",
+    "use_governance": {
+      "policy_url": "https://hrkoyama.github.io/rights/",
+      "scope": "Consult original per-resource terms before reuse. No blanket permission for AI training or third-party redistribution is inferred."
+    }
   },
   "id": "NMA-C-000128",
   "io_contract": {
@@ -2662,11 +2702,21 @@
     "quadpack-domain-selection",
     "領域別QUADPACKと有限Simpson対照",
     "QUADPACK dispatch and finite Simpson companions",
-    "quadrature"
+    "quadrature",
+    "NMA-C-000128"
   ],
   "last_updated": "2026-12-21",
+  "license": {
+    "name": "Per-resource terms; no blanket license asserted",
+    "spdx_id": "NOASSERTION",
+    "url": "https://hrkoyama.github.io/rights/"
+  },
   "name": "QUADPACK dispatch and finite Simpson companions",
   "persistent_id": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#NMA-C-000128",
+  "provider": {
+    "organization": "NaN — Numerical Methods Atlas",
+    "url": "https://hrkoyama.github.io/numerical-methods-atlas/"
+  },
   "relationships": [
     {
       "target": "NMA-P-000125",
@@ -2699,7 +2749,7 @@
 
 # QUADPACK dispatch and finite Simpson companions
 
-Metadata record describing an atlas case resource. Fifteen specialized quadratures and fifteen Simpson companions use fixed inputs.
+Metadata record describing an atlas case resource. Fifteen specialized quadratures and fifteen Simpson companions use fixed inputs. These additional validation supplements are managed separately from the common 22-example registry. Receipts cover independent ZIP extraction, tests and every fixed input within each group. Changes of settings, methods or step sizes do not add independent physical problems. Whole-line Gaussian, two finite frequencies, half-line Fourier and an internal singularity; absolute tolerances1e-6/1e-8/1e-10 and epsrel0.
 
 ## Identity and scope
 

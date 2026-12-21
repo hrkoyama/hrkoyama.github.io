@@ -2,8 +2,20 @@
 {
   "atlas": {
     "description": {
-      "en": "Source-preserving metadata for chapter validation-sem-fr. See the original record for evidence and limitations."
+      "en": "NaN metadata entry for the chapter \"Spectral elements and FR: small comparisons with existing FEM/DG\". Linked methods: Spectral element method (SEM); Continuous P1 Galerkin FEM; Flux reconstruction (FR); Discontinuous Galerkin / Legendre. Linked equations: This execution’s formulation and conditions; Poisson / Laplace equations; This execution’s formulation and conditions; Linear advection. Scope of linked resources: C0 tensor Qp Lagrange SEM with p+1 Legendre GLL nodes/quadrature, sparse stiffness assembly and a SciPy direct solve. At p=2 use2/4/8 elements per axis; separately fix2x2 elements and p=1..6. Execute the byte-identical published Numart triangle P1 FEM/GMRES at4/8/16 subdivisions, matching9/49/225 free unknowns. Linked references: 2D spectral-element Poisson: P1 FEM comparison and h/p refinement — references and checks; Poisson / manufactured sine; 2D Poisson sine manufactured solution: shared SEM/P1 FEM reference; 1D periodic FR advection: Radau correction and published DG comparison — references and checks; Advection / sine translation; WENO critical points: polynomial cell means and analytic periodic transport; FR/DG periodic sine advection: analytic reference at mean0.4 andT=.25; 2D Poisson sine manufactured solution: shared SEM/P1 FEM reference; FR/DG periodic sine advection: analytic reference at mean0.4 andT=.25; 2D Poisson / single sine mode, including FEM — references and comparison conditions; Poisson / manufactured sine; 2D Poisson sine manufactured solution: shared SEM/P1 FEM reference; Periodic sine-wave advection — references and comparison conditions; Advection / sine translation; WENO critical points: polynomial cell means and analytic periodic transport; FR/DG periodic sine advection: analytic reference at mean0.4 andT=.25. Scope of linked resources: Compare with the analytic manufactured sine solution/gradient. Integrate continuous L2/H1-seminorm errors at independent higher-order Gauss points. Check h/p refinement, matched-unknown errors, boundary data and true residuals; save actual2D SEM fields and P1 vertices/triangles/values in NPZ. Linked code: 2D spectral-element Poisson: P1 FEM comparison and h/p refinement; 1D periodic FR advection: Radau correction and published DG comparison. Scope of linked resources: Solve a sine manufactured solution on the unit square with GLL spectral elements and the existing triangle P1 FEM. Compare matched free-unknown counts under h refinement and p=1..6 at fixed elements. Linked figures: 2D spectral-element Poisson: P1 FEM comparison and h/p refinement; 1D periodic FR advection: Radau correction and published DG comparison; 2D Poisson / single sine mode, including FEM; Periodic sine-wave advection. Scope of linked resources: The saved validation figure for this execution itself."
     },
+    "discovery_description_sources": [
+      "/atlas/name",
+      "/atlas/records/0/resource_navigation/groups/methods",
+      "/atlas/records/0/resource_navigation/groups/equations",
+      "/atlas/records/0/resource_navigation/groups/equations",
+      "/atlas/records/0/resource_navigation/groups/references",
+      "/atlas/records/0/resource_navigation/groups/references",
+      "/atlas/records/0/resource_navigation/groups/code",
+      "/atlas/records/0/resource_navigation/groups/code",
+      "/atlas/records/0/resource_navigation/groups/figures",
+      "/atlas/records/0/resource_navigation/groups/figures"
+    ],
     "legacy_id": "validation-sem-fr",
     "metadata_author_scope": "Authors/contact describe the atlas metadata, not authorship of third-party publications or software.",
     "missing_metadata": [
@@ -18,6 +30,9 @@
     "name": {
       "en": "Spectral elements and FR: small comparisons with existing FEM/DG",
       "ja": "スペクトル要素法とFR：既存FEM・DGとの軽量比較"
+    },
+    "original_metadata_description": {
+      "en": "Source-preserving metadata for chapter validation-sem-fr. See the original record for evidence and limitations."
     },
     "records": [
       {
@@ -681,7 +696,7 @@
     },
     "verification_scope": "Metadata conversion only. Saved results are inherited evidence; no new scientific execution or full-text review."
   },
-  "description": "Metadata record describing an atlas chapter resource. Source-preserving metadata for chapter validation-sem-fr. See the original record for evidence and limitations.",
+  "description": "NaN metadata entry for the chapter \"Spectral elements and FR: small comparisons with existing FEM/DG\". Linked methods: Spectral element method (SEM); Continuous P1 Galerkin FEM; Flux reconstruction (FR); Discontinuous Galerkin / Legendre. Linked equations: This execution’s formulation and conditions; Poisson / Laplace equations; This execution’s formulation and conditions; Linear advection. Scope of linked resources: C0 tensor Qp Lagrange SEM with p+1 Legendre GLL nodes/quadrature, sparse stiffness assembly and a SciPy direct solve. At p=2 use2/4/8 elements per axis; separately fix2x2 elements and p=1..6. Execute the byte-identical published Numart triangle P1 FEM/GMRES at4/8/16 subdivisions, matching9/49/225 free unknowns. Linked references: 2D spectral-element Poisson: P1 FEM comparison and h/p refinement — references and checks; Poisson / manufactured sine; 2D Poisson sine manufactured solution: shared SEM/P1 FEM reference; 1D periodic FR advection: Radau correction and published DG comparison — references and checks; Advection / sine translation; WENO critical points: polynomial cell means and analytic periodic transport; FR/DG periodic sine advection: analytic reference at mean0.4 andT=.25; 2D Poisson sine manufactured solution: shared SEM/P1 FEM reference; FR/DG periodic sine advection: analytic reference at mean0.4 andT=.25; 2D Poisson / single sine mode, including FEM — references and comparison conditions; Poisson / manufactured sine; 2D Poisson sine manufactured solution: shared SEM/P1 FEM reference; Periodic sine-wave advection — references and comparison conditions; Advection / sine translation; WENO critical points: polynomial cell means and analytic periodic transport; FR/DG periodic sine advection: analytic reference at mean0.4 andT=.25. Scope of linked resources: Compare with the analytic manufactured sine solution/gradient. Integrate continuous L2/H1-seminorm errors at independent higher-order Gauss points. Check h/p refinement, matched-unknown errors, boundary data and true residuals; save actual2D SEM fields and P1 vertices/triangles/values in NPZ. Linked code: 2D spectral-element Poisson: P1 FEM comparison and h/p refinement; 1D periodic FR advection: Radau correction and published DG comparison. Scope of linked resources: Solve a sine manufactured solution on the unit square with GLL spectral elements and the existing triangle P1 FEM. Compare matched free-unknown counts under h refinement and p=1..6 at fixed elements. Linked figures: 2D spectral-element Poisson: P1 FEM comparison and h/p refinement; 1D periodic FR advection: Radau correction and published DG comparison; 2D Poisson / single sine mode, including FEM; Periodic sine-wave advection. Scope of linked resources: The saved validation figure for this execution itself.",
   "developed_by": [
     "Hiroshi Koyama (NaN metadata)"
   ],
@@ -694,6 +709,12 @@
         "access_level": "Open"
       }
     },
+    "citation": {
+      "scope": "Metadata entry; underlying sources retain their own authorship and citations.",
+      "title": "Spectral elements and FR: small comparisons with existing FEM/DG",
+      "url": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#nma-chapter-validation-sem-fr"
+    },
+    "coverage": "Resource metadata for chapter validation-sem-fr. Original Japanese/English records and scientific evidence scope are retained.",
     "discoverability": {
       "authors": [
         {
@@ -756,12 +777,13 @@
         "updated_date": "2026-12-21"
       },
       "dataset_description": {
-        "dataset_summary": "Metadata record for chapter validation-sem-fr. Original scientific scope and rights are retained.",
+        "dataset_summary": "NaN metadata entry for the chapter \"Spectral elements and FR: small comparisons with existing FEM/DG\". Linked methods: Spectral element method (SEM); Continuous P1 Galerkin FEM; Flux reconstruction (FR); Discontinuous Galerkin / Legendre. Linked equations: This execution’s formulation and conditions; Poisson / Laplace equations; This execution’s formulation and conditions; Linear advection. Scope of linked resources: C0 tensor Qp Lagrange SEM with p+1 Legendre GLL nodes/quadrature, sparse stiffness assembly and a SciPy direct solve. At p=2 use2/4/8 elements per axis; separately fix2x2 elements and p=1..6. Execute the byte-identical published Numart triangle P1 FEM/GMRES at4/8/16 subdivisions, matching9/49/225 free unknowns. Linked references: 2D spectral-element Poisson: P1 FEM comparison and h/p refinement — references and checks; Poisson / manufactured sine; 2D Poisson sine manufactured solution: shared SEM/P1 FEM reference; 1D periodic FR advection: Radau correction and published DG comparison — references and checks; Advection / sine translation; WENO critical points: polynomial cell means and analytic periodic transport; FR/DG periodic sine advection: analytic reference at mean0.4 andT=.25; 2D Poisson sine manufactured solution: shared SEM/P1 FEM reference; FR/DG periodic sine advection: analytic reference at mean0.4 andT=.25; 2D Poisson / single sine mode, including FEM — references and comparison conditions; Poisson / manufactured sine; 2D Poisson sine manufactured solution: shared SEM/P1 FEM reference; Periodic sine-wave advection — references and comparison conditions; Advection / sine translation; WENO critical points: polynomial cell means and analytic periodic transport; FR/DG periodic sine advection: analytic reference at mean0.4 andT=.25. Scope of linked resources: Compare with the analytic manufactured sine solution/gradient. Integrate continuous L2/H1-seminorm errors at independent higher-order Gauss points. Check h/p refinement, matched-unknown errors, boundary data and true residuals; save actual2D SEM fields and P1 vertices/triangles/values in NPZ. Linked code: 2D spectral-element Poisson: P1 FEM comparison and h/p refinement; 1D periodic FR advection: Radau correction and published DG comparison. Scope of linked resources: Solve a sine manufactured solution on the unit square with GLL spectral elements and the existing triangle P1 FEM. Compare matched free-unknown counts under h refinement and p=1..6 at fixed elements. Linked figures: 2D spectral-element Poisson: P1 FEM comparison and h/p refinement; 1D periodic FR advection: Radau correction and published DG comparison; 2D Poisson / single sine mode, including FEM; Periodic sine-wave advection. Scope of linked resources: The saved validation figure for this execution itself.",
         "keywords": [
           "chapter",
           "validation-sem-fr",
           "スペクトル要素法とFR：既存FEM・DGとの軽量比較",
-          "Spectral elements and FR: small comparisons with existing FEM/DG"
+          "Spectral elements and FR: small comparisons with existing FEM/DG",
+          "nma-chapter-validation-sem-fr"
         ]
       },
       "dataset_publisher": {
@@ -791,12 +813,36 @@
         "state": "Published"
       }
     },
+    "encoding": "UTF-8",
+    "formats": [
+      "JSON",
+      "Markdown"
+    ],
+    "product_type": "Data",
+    "schema_fields": [
+      "xCard",
+      "id",
+      "name",
+      "description",
+      "science",
+      "keywords",
+      "developed_by",
+      "persistent_id",
+      "relationships",
+      "io_contract",
+      "extension",
+      "atlas"
+    ],
     "supports_accessibility": "Yes",
     "supports_ai_usability": "No",
     "supports_discoverability": "Yes",
     "supports_governed_use": "No",
     "supports_interoperability": "No",
-    "supports_reusability": "No"
+    "supports_reusability": "No",
+    "use_governance": {
+      "policy_url": "https://hrkoyama.github.io/rights/",
+      "scope": "Consult original per-resource terms before reuse. No blanket permission for AI training or third-party redistribution is inferred."
+    }
   },
   "id": "nma-chapter-validation-sem-fr",
   "io_contract": {
@@ -817,11 +863,21 @@
     "chapter",
     "validation-sem-fr",
     "スペクトル要素法とFR：既存FEM・DGとの軽量比較",
-    "Spectral elements and FR: small comparisons with existing FEM/DG"
+    "Spectral elements and FR: small comparisons with existing FEM/DG",
+    "nma-chapter-validation-sem-fr"
   ],
   "last_updated": "2026-12-21",
+  "license": {
+    "name": "Per-resource terms; no blanket license asserted",
+    "spdx_id": "NOASSERTION",
+    "url": "https://hrkoyama.github.io/rights/"
+  },
   "name": "Spectral elements and FR: small comparisons with existing FEM/DG",
   "persistent_id": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#nma-chapter-validation-sem-fr",
+  "provider": {
+    "organization": "NaN — Numerical Methods Atlas",
+    "url": "https://hrkoyama.github.io/numerical-methods-atlas/"
+  },
   "relationships": [],
   "science": [
     "applied-mathematics",
@@ -838,7 +894,7 @@
 
 # Spectral elements and FR: small comparisons with existing FEM/DG
 
-Metadata record describing an atlas chapter resource. Source-preserving metadata for chapter validation-sem-fr. See the original record for evidence and limitations.
+NaN metadata entry for the chapter "Spectral elements and FR: small comparisons with existing FEM/DG". Linked methods: Spectral element method (SEM); Continuous P1 Galerkin FEM; Flux reconstruction (FR); Discontinuous Galerkin / Legendre. Linked equations: This execution’s formulation and conditions; Poisson / Laplace equations; This execution’s formulation and conditions; Linear advection. Scope of linked resources: C0 tensor Qp Lagrange SEM with p+1 Legendre GLL nodes/quadrature, sparse stiffness assembly and a SciPy direct solve. At p=2 use2/4/8 elements per axis; separately fix2x2 elements and p=1..6. Execute the byte-identical published Numart triangle P1 FEM/GMRES at4/8/16 subdivisions, matching9/49/225 free unknowns. Linked references: 2D spectral-element Poisson: P1 FEM comparison and h/p refinement — references and checks; Poisson / manufactured sine; 2D Poisson sine manufactured solution: shared SEM/P1 FEM reference; 1D periodic FR advection: Radau correction and published DG comparison — references and checks; Advection / sine translation; WENO critical points: polynomial cell means and analytic periodic transport; FR/DG periodic sine advection: analytic reference at mean0.4 andT=.25; 2D Poisson sine manufactured solution: shared SEM/P1 FEM reference; FR/DG periodic sine advection: analytic reference at mean0.4 andT=.25; 2D Poisson / single sine mode, including FEM — references and comparison conditions; Poisson / manufactured sine; 2D Poisson sine manufactured solution: shared SEM/P1 FEM reference; Periodic sine-wave advection — references and comparison conditions; Advection / sine translation; WENO critical points: polynomial cell means and analytic periodic transport; FR/DG periodic sine advection: analytic reference at mean0.4 andT=.25. Scope of linked resources: Compare with the analytic manufactured sine solution/gradient. Integrate continuous L2/H1-seminorm errors at independent higher-order Gauss points. Check h/p refinement, matched-unknown errors, boundary data and true residuals; save actual2D SEM fields and P1 vertices/triangles/values in NPZ. Linked code: 2D spectral-element Poisson: P1 FEM comparison and h/p refinement; 1D periodic FR advection: Radau correction and published DG comparison. Scope of linked resources: Solve a sine manufactured solution on the unit square with GLL spectral elements and the existing triangle P1 FEM. Compare matched free-unknown counts under h refinement and p=1..6 at fixed elements. Linked figures: 2D spectral-element Poisson: P1 FEM comparison and h/p refinement; 1D periodic FR advection: Radau correction and published DG comparison; 2D Poisson / single sine mode, including FEM; Periodic sine-wave advection. Scope of linked resources: The saved validation figure for this execution itself.
 
 ## Identity and scope
 

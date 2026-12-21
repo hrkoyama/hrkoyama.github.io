@@ -2,9 +2,13 @@
 {
   "atlas": {
     "description": {
-      "en": "Introduce additional heat-bath degrees of freedom and time scaling: a starting point for deterministic constant-temperature molecular dynamics.",
+      "en": "Metadata record describing an atlas method resource. Introduce additional heat-bath degrees of freedom and time scaling: a starting point for deterministic constant-temperature molecular dynamics. Comparative reading is available. No dedicated implementation or numerical verification result is provided yet.",
       "ja": "熱浴を表す追加自由度と時間のスケーリングを導入する、決定論的な定温度分子動力学の出発点。"
     },
+    "discovery_description_sources": [
+      "/atlas/name",
+      "/atlas/records/0/limitations"
+    ],
     "legacy_id": "nose-thermostat",
     "metadata_author_scope": "Authors/contact describe the atlas metadata, not authorship of third-party publications or software.",
     "missing_metadata": [
@@ -19,6 +23,10 @@
     "name": {
       "en": "Nosé extended-system thermostat",
       "ja": "Noséの拡張系"
+    },
+    "original_metadata_description": {
+      "en": "Introduce additional heat-bath degrees of freedom and time scaling: a starting point for deterministic constant-temperature molecular dynamics.",
+      "ja": "熱浴を表す追加自由度と時間のスケーリングを導入する、決定論的な定温度分子動力学の出発点。"
     },
     "records": [
       {
@@ -100,7 +108,7 @@
     },
     "verification_scope": "Metadata conversion only. Saved results are inherited evidence; no new scientific execution or full-text review."
   },
-  "description": "Metadata record describing an atlas method resource. Introduce additional heat-bath degrees of freedom and time scaling: a starting point for deterministic constant-temperature molecular dynamics.",
+  "description": "Metadata record describing an atlas method resource. Introduce additional heat-bath degrees of freedom and time scaling: a starting point for deterministic constant-temperature molecular dynamics. Comparative reading is available. No dedicated implementation or numerical verification result is provided yet.",
   "developed_by": [
     "Hiroshi Koyama (NaN metadata)"
   ],
@@ -113,6 +121,12 @@
         "access_level": "Open"
       }
     },
+    "citation": {
+      "scope": "Metadata entry; underlying sources retain their own authorship and citations.",
+      "title": "Nosé extended-system thermostat",
+      "url": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#nma-method-nose-thermostat"
+    },
+    "coverage": "Resource metadata for method nose-thermostat. Original Japanese/English records and scientific evidence scope are retained.",
     "discoverability": {
       "authors": [
         {
@@ -175,7 +189,7 @@
         "updated_date": "2026-12-21"
       },
       "dataset_description": {
-        "dataset_summary": "Metadata record for method nose-thermostat. Original scientific scope and rights are retained.",
+        "dataset_summary": "Metadata record describing an atlas method resource. Introduce additional heat-bath degrees of freedom and time scaling: a starting point for deterministic constant-temperature molecular dynamics. Comparative reading is available. No dedicated implementation or numerical verification result is provided yet.",
         "keywords": [
           "method",
           "nose-thermostat",
@@ -184,7 +198,8 @@
           "ノセ",
           "能勢",
           "Nose thermostat",
-          "extended system"
+          "extended system",
+          "nma-method-nose-thermostat"
         ]
       },
       "dataset_publisher": {
@@ -214,12 +229,36 @@
         "state": "Published"
       }
     },
+    "encoding": "UTF-8",
+    "formats": [
+      "JSON",
+      "Markdown"
+    ],
+    "product_type": "Data",
+    "schema_fields": [
+      "xCard",
+      "id",
+      "name",
+      "description",
+      "science",
+      "keywords",
+      "developed_by",
+      "persistent_id",
+      "relationships",
+      "io_contract",
+      "extension",
+      "atlas"
+    ],
     "supports_accessibility": "Yes",
     "supports_ai_usability": "No",
     "supports_discoverability": "Yes",
     "supports_governed_use": "No",
     "supports_interoperability": "No",
-    "supports_reusability": "No"
+    "supports_reusability": "No",
+    "use_governance": {
+      "policy_url": "https://hrkoyama.github.io/rights/",
+      "scope": "Consult original per-resource terms before reuse. No blanket permission for AI training or third-party redistribution is inferred."
+    }
   },
   "id": "nma-method-nose-thermostat",
   "io_contract": {
@@ -244,11 +283,21 @@
     "ノセ",
     "能勢",
     "Nose thermostat",
-    "extended system"
+    "extended system",
+    "nma-method-nose-thermostat"
   ],
   "last_updated": "2026-12-21",
+  "license": {
+    "name": "Per-resource terms; no blanket license asserted",
+    "spdx_id": "NOASSERTION",
+    "url": "https://hrkoyama.github.io/rights/"
+  },
   "name": "Nosé extended-system thermostat",
   "persistent_id": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#nma-method-nose-thermostat",
+  "provider": {
+    "organization": "NaN — Numerical Methods Atlas",
+    "url": "https://hrkoyama.github.io/numerical-methods-atlas/"
+  },
   "relationships": [],
   "science": [
     "applied-mathematics",
@@ -265,7 +314,7 @@
 
 # Nosé extended-system thermostat
 
-Metadata record describing an atlas method resource. Introduce additional heat-bath degrees of freedom and time scaling: a starting point for deterministic constant-temperature molecular dynamics.
+Metadata record describing an atlas method resource. Introduce additional heat-bath degrees of freedom and time scaling: a starting point for deterministic constant-temperature molecular dynamics. Comparative reading is available. No dedicated implementation or numerical verification result is provided yet.
 
 ## Identity and scope
 

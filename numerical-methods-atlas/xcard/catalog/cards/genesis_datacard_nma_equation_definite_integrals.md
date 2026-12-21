@@ -2,9 +2,12 @@
 {
   "atlas": {
     "description": {
-      "en": "Mathematical quadrature problems with explicit domains, weights, singularities and finite transformed-sum conventions.",
+      "en": "Metadata record describing an atlas equation resource. Mathematical quadrature problems with explicit domains, weights, singularities and finite transformed-sum conventions.",
       "ja": "領域・重み・特異性と有限変換和の定義を確認する数学的求積問題です。"
     },
+    "discovery_description_sources": [
+      "/atlas/name"
+    ],
     "legacy_id": "definite-integrals",
     "metadata_author_scope": "Authors/contact describe the atlas metadata, not authorship of third-party publications or software.",
     "missing_metadata": [
@@ -19,6 +22,10 @@
     "name": {
       "en": "Finite, improper and multivariate definite integrals",
       "ja": "有限・無限・多変数の定積分"
+    },
+    "original_metadata_description": {
+      "en": "Mathematical quadrature problems with explicit domains, weights, singularities and finite transformed-sum conventions.",
+      "ja": "領域・重み・特異性と有限変換和の定義を確認する数学的求積問題です。"
     },
     "records": [
       {
@@ -79,6 +86,12 @@
         "access_level": "Open"
       }
     },
+    "citation": {
+      "scope": "Metadata entry; underlying sources retain their own authorship and citations.",
+      "title": "Finite, improper and multivariate definite integrals",
+      "url": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#nma-equation-definite-integrals"
+    },
+    "coverage": "Resource metadata for equation definite-integrals. Original Japanese/English records and scientific evidence scope are retained.",
     "discoverability": {
       "authors": [
         {
@@ -141,12 +154,13 @@
         "updated_date": "2026-12-21"
       },
       "dataset_description": {
-        "dataset_summary": "Metadata record for equation definite-integrals. Original scientific scope and rights are retained.",
+        "dataset_summary": "Metadata record describing an atlas equation resource. Mathematical quadrature problems with explicit domains, weights, singularities and finite transformed-sum conventions.",
         "keywords": [
           "equation",
           "definite-integrals",
           "有限・無限・多変数の定積分",
-          "Finite, improper and multivariate definite integrals"
+          "Finite, improper and multivariate definite integrals",
+          "nma-equation-definite-integrals"
         ]
       },
       "dataset_publisher": {
@@ -176,12 +190,36 @@
         "state": "Published"
       }
     },
+    "encoding": "UTF-8",
+    "formats": [
+      "JSON",
+      "Markdown"
+    ],
+    "product_type": "Data",
+    "schema_fields": [
+      "xCard",
+      "id",
+      "name",
+      "description",
+      "science",
+      "keywords",
+      "developed_by",
+      "persistent_id",
+      "relationships",
+      "io_contract",
+      "extension",
+      "atlas"
+    ],
     "supports_accessibility": "Yes",
     "supports_ai_usability": "No",
     "supports_discoverability": "Yes",
     "supports_governed_use": "No",
     "supports_interoperability": "No",
-    "supports_reusability": "No"
+    "supports_reusability": "No",
+    "use_governance": {
+      "policy_url": "https://hrkoyama.github.io/rights/",
+      "scope": "Consult original per-resource terms before reuse. No blanket permission for AI training or third-party redistribution is inferred."
+    }
   },
   "id": "nma-equation-definite-integrals",
   "io_contract": {
@@ -202,11 +240,21 @@
     "equation",
     "definite-integrals",
     "有限・無限・多変数の定積分",
-    "Finite, improper and multivariate definite integrals"
+    "Finite, improper and multivariate definite integrals",
+    "nma-equation-definite-integrals"
   ],
   "last_updated": "2026-12-21",
+  "license": {
+    "name": "Per-resource terms; no blanket license asserted",
+    "spdx_id": "NOASSERTION",
+    "url": "https://hrkoyama.github.io/rights/"
+  },
   "name": "Finite, improper and multivariate definite integrals",
   "persistent_id": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#nma-equation-definite-integrals",
+  "provider": {
+    "organization": "NaN — Numerical Methods Atlas",
+    "url": "https://hrkoyama.github.io/numerical-methods-atlas/"
+  },
   "relationships": [
     {
       "target": "NMA-C-000060",

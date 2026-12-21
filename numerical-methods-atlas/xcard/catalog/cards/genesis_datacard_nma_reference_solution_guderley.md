@@ -2,8 +2,16 @@
 {
   "atlas": {
     "description": {
-      "en": "Source-preserving metadata for reference-solution guderley. See the original record for evidence and limitations."
+      "en": "NaN metadata entry for the reference solution \"Guderley converging shock: eigenvalue and spherical semi-analytic reference\". Ideal-gas Euler in spherical radial symmetry, gamma=1.4, with unshocked upstream rho0=1, u=p=0. Lazarus time t in [-1,-0.85] excludes collapse at 0; r in [0,0.75], Rs(t)=0.6*(-t)^alpha and alpha=1/lambda. The initial field already contains the shocked outer similarity state. Lambda was computed and qualified using pinned ExactPack eigenvalue shooting and eight original-state probes. Routine replay reuses that recorded lambda and freshly integrates the same pinned pre-collapse similarity ODE. Full eigenvalue and original-probe regeneration is a separate explicit command. Shells are split at the shock and conserved states are Gauss16 volume averaged, checked against Gauss32; pressure is p(Ubar). This is a dense-output adapter to ExactPack, not closed-form exact cell means or an independent similarity implementation. The figure maps 1D spherical-radial data onto a 2D meridional section, not 2D Cartesian or post-collapse evolution. The retained qualification actually executed pinned ExactPack eexp shooting, critical matching, eight original ramsey.state probes, shock jumps and Gauss16/32 shell checks. Routine replay validates and reuses that recorded lambda instead of repeating shooting or the original probes. It freshly integrates unchanged ramsey.g, checks the new field against eight archived original-source point values, evaluates critical matching once, repeats shell quadrature and runs the separate Atlas HLL/Heun finite-volume Euler evolution. The archived point values are reused; routine replay makes no new original ramsey.state calls. Full qualification regeneration remains an explicit separate command. A dense pre-collapse adapter changes caching, evaluation and coordinates, not the ODE; this is neither an independent similarity implementation, a complete ExactPack suite nor a second numerical Euler engine. Collapse and the reflected-shock B eigenvalue are excluded. Model identifier: euler. Reference formula: R_s(t)=0.6*(-t)^alpha, alpha=1/lambda; x=t*(0.6/r)^lambda; rho=rho0*R(x), u=-r*V(x)/(lambda*t), p=rho*(-r*C(x)/(lambda*t))^2/gamma. For r<R_s:rho=rho0,u=p=0. Published parameters: {\"cfl\": 0.4, \"gamma\": 1.4, \"geometry_dimension\": 3, \"grids\": [128, 256, 512], \"initial_time\": -1.0, \"quadrature_check_order\": 32, \"quadrature_order\": 16, \"rho0\": 1.0, \"shock_scale\": 0.6, \"similarity_alpha\": 0.7171745011559165, \"similarity_lambda\": 1.3943607844230872, \"time\": -0.85, \"upstream_pressure\": 0.0, \"upstream_velocity\": 0.0}."
     },
+    "discovery_description_sources": [
+      "/atlas/name",
+      "/atlas/records/0/assumptions",
+      "/atlas/records/0/reference_scope",
+      "/atlas/records/0/model",
+      "/atlas/records/0/formula",
+      "/atlas/records/0/parameters"
+    ],
     "legacy_id": "guderley",
     "metadata_author_scope": "Authors/contact describe the atlas metadata, not authorship of third-party publications or software.",
     "missing_metadata": [
@@ -18,6 +26,9 @@
     "name": {
       "en": "Guderley converging shock: eigenvalue and spherical semi-analytic reference",
       "ja": "Guderley収束衝撃波：固有値と球対称の半解析参照"
+    },
+    "original_metadata_description": {
+      "en": "Source-preserving metadata for reference-solution guderley. See the original record for evidence and limitations."
     },
     "records": [
       {
@@ -210,7 +221,7 @@
     },
     "verification_scope": "Metadata conversion only. Saved results are inherited evidence; no new scientific execution or full-text review."
   },
-  "description": "Metadata record describing an atlas reference-solution resource. Source-preserving metadata for reference-solution guderley. See the original record for evidence and limitations.",
+  "description": "NaN metadata entry for the reference solution \"Guderley converging shock: eigenvalue and spherical semi-analytic reference\". Ideal-gas Euler in spherical radial symmetry, gamma=1.4, with unshocked upstream rho0=1, u=p=0. Lazarus time t in [-1,-0.85] excludes collapse at 0; r in [0,0.75], Rs(t)=0.6*(-t)^alpha and alpha=1/lambda. The initial field already contains the shocked outer similarity state. Lambda was computed and qualified using pinned ExactPack eigenvalue shooting and eight original-state probes. Routine replay reuses that recorded lambda and freshly integrates the same pinned pre-collapse similarity ODE. Full eigenvalue and original-probe regeneration is a separate explicit command. Shells are split at the shock and conserved states are Gauss16 volume averaged, checked against Gauss32; pressure is p(Ubar). This is a dense-output adapter to ExactPack, not closed-form exact cell means or an independent similarity implementation. The figure maps 1D spherical-radial data onto a 2D meridional section, not 2D Cartesian or post-collapse evolution. The retained qualification actually executed pinned ExactPack eexp shooting, critical matching, eight original ramsey.state probes, shock jumps and Gauss16/32 shell checks. Routine replay validates and reuses that recorded lambda instead of repeating shooting or the original probes. It freshly integrates unchanged ramsey.g, checks the new field against eight archived original-source point values, evaluates critical matching once, repeats shell quadrature and runs the separate Atlas HLL/Heun finite-volume Euler evolution. The archived point values are reused; routine replay makes no new original ramsey.state calls. Full qualification regeneration remains an explicit separate command. A dense pre-collapse adapter changes caching, evaluation and coordinates, not the ODE; this is neither an independent similarity implementation, a complete ExactPack suite nor a second numerical Euler engine. Collapse and the reflected-shock B eigenvalue are excluded. Model identifier: euler. Reference formula: R_s(t)=0.6*(-t)^alpha, alpha=1/lambda; x=t*(0.6/r)^lambda; rho=rho0*R(x), u=-r*V(x)/(lambda*t), p=rho*(-r*C(x)/(lambda*t))^2/gamma. For r<R_s:rho=rho0,u=p=0. Published parameters: {\"cfl\": 0.4, \"gamma\": 1.4, \"geometry_dimension\": 3, \"grids\": [128, 256, 512], \"initial_time\": -1.0, \"quadrature_check_order\": 32, \"quadrature_order\": 16, \"rho0\": 1.0, \"shock_scale\": 0.6, \"similarity_alpha\": 0.7171745011559165, \"similarity_lambda\": 1.3943607844230872, \"time\": -0.85, \"upstream_pressure\": 0.0, \"upstream_velocity\": 0.0}.",
   "developed_by": [
     "Hiroshi Koyama (NaN metadata)"
   ],
@@ -223,6 +234,12 @@
         "access_level": "Open"
       }
     },
+    "citation": {
+      "scope": "Metadata entry; underlying sources retain their own authorship and citations.",
+      "title": "Guderley converging shock: eigenvalue and spherical semi-analytic reference",
+      "url": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#nma-reference-solution-guderley"
+    },
+    "coverage": "Resource metadata for reference-solution guderley. Original Japanese/English records and scientific evidence scope are retained.",
     "discoverability": {
       "authors": [
         {
@@ -285,12 +302,13 @@
         "updated_date": "2026-12-21"
       },
       "dataset_description": {
-        "dataset_summary": "Metadata record for reference-solution guderley. Original scientific scope and rights are retained.",
+        "dataset_summary": "NaN metadata entry for the reference solution \"Guderley converging shock: eigenvalue and spherical semi-analytic reference\". Ideal-gas Euler in spherical radial symmetry, gamma=1.4, with unshocked upstream rho0=1, u=p=0. Lazarus time t in [-1,-0.85] excludes collapse at 0; r in [0,0.75], Rs(t)=0.6*(-t)^alpha and alpha=1/lambda. The initial field already contains the shocked outer similarity state. Lambda was computed and qualified using pinned ExactPack eigenvalue shooting and eight original-state probes. Routine replay reuses that recorded lambda and freshly integrates the same pinned pre-collapse similarity ODE. Full eigenvalue and original-probe regeneration is a separate explicit command. Shells are split at the shock and conserved states are Gauss16 volume averaged, checked against Gauss32; pressure is p(Ubar). This is a dense-output adapter to ExactPack, not closed-form exact cell means or an independent similarity implementation. The figure maps 1D spherical-radial data onto a 2D meridional section, not 2D Cartesian or post-collapse evolution. The retained qualification actually executed pinned ExactPack eexp shooting, critical matching, eight original ramsey.state probes, shock jumps and Gauss16/32 shell checks. Routine replay validates and reuses that recorded lambda instead of repeating shooting or the original probes. It freshly integrates unchanged ramsey.g, checks the new field against eight archived original-source point values, evaluates critical matching once, repeats shell quadrature and runs the separate Atlas HLL/Heun finite-volume Euler evolution. The archived point values are reused; routine replay makes no new original ramsey.state calls. Full qualification regeneration remains an explicit separate command. A dense pre-collapse adapter changes caching, evaluation and coordinates, not the ODE; this is neither an independent similarity implementation, a complete ExactPack suite nor a second numerical Euler engine. Collapse and the reflected-shock B eigenvalue are excluded. Model identifier: euler. Reference formula: R_s(t)=0.6*(-t)^alpha, alpha=1/lambda; x=t*(0.6/r)^lambda; rho=rho0*R(x), u=-r*V(x)/(lambda*t), p=rho*(-r*C(x)/(lambda*t))^2/gamma. For r<R_s:rho=rho0,u=p=0. Published parameters: {\"cfl\": 0.4, \"gamma\": 1.4, \"geometry_dimension\": 3, \"grids\": [128, 256, 512], \"initial_time\": -1.0, \"quadrature_check_order\": 32, \"quadrature_order\": 16, \"rho0\": 1.0, \"shock_scale\": 0.6, \"similarity_alpha\": 0.7171745011559165, \"similarity_lambda\": 1.3943607844230872, \"time\": -0.85, \"upstream_pressure\": 0.0, \"upstream_velocity\": 0.0}.",
         "keywords": [
           "reference-solution",
           "guderley",
           "Guderley収束衝撃波：固有値と球対称の半解析参照",
-          "Guderley converging shock: eigenvalue and spherical semi-analytic reference"
+          "Guderley converging shock: eigenvalue and spherical semi-analytic reference",
+          "nma-reference-solution-guderley"
         ]
       },
       "dataset_publisher": {
@@ -320,12 +338,36 @@
         "state": "Published"
       }
     },
+    "encoding": "UTF-8",
+    "formats": [
+      "JSON",
+      "Markdown"
+    ],
+    "product_type": "Data",
+    "schema_fields": [
+      "xCard",
+      "id",
+      "name",
+      "description",
+      "science",
+      "keywords",
+      "developed_by",
+      "persistent_id",
+      "relationships",
+      "io_contract",
+      "extension",
+      "atlas"
+    ],
     "supports_accessibility": "Yes",
     "supports_ai_usability": "No",
     "supports_discoverability": "Yes",
     "supports_governed_use": "No",
     "supports_interoperability": "No",
-    "supports_reusability": "No"
+    "supports_reusability": "No",
+    "use_governance": {
+      "policy_url": "https://hrkoyama.github.io/rights/",
+      "scope": "Consult original per-resource terms before reuse. No blanket permission for AI training or third-party redistribution is inferred."
+    }
   },
   "id": "nma-reference-solution-guderley",
   "io_contract": {
@@ -346,11 +388,21 @@
     "reference-solution",
     "guderley",
     "Guderley収束衝撃波：固有値と球対称の半解析参照",
-    "Guderley converging shock: eigenvalue and spherical semi-analytic reference"
+    "Guderley converging shock: eigenvalue and spherical semi-analytic reference",
+    "nma-reference-solution-guderley"
   ],
   "last_updated": "2026-12-21",
+  "license": {
+    "name": "Per-resource terms; no blanket license asserted",
+    "spdx_id": "NOASSERTION",
+    "url": "https://hrkoyama.github.io/rights/"
+  },
   "name": "Guderley converging shock: eigenvalue and spherical semi-analytic reference",
   "persistent_id": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#nma-reference-solution-guderley",
+  "provider": {
+    "organization": "NaN — Numerical Methods Atlas",
+    "url": "https://hrkoyama.github.io/numerical-methods-atlas/"
+  },
   "relationships": [],
   "science": [
     "applied-mathematics",
@@ -367,7 +419,7 @@
 
 # Guderley converging shock: eigenvalue and spherical semi-analytic reference
 
-Metadata record describing an atlas reference-solution resource. Source-preserving metadata for reference-solution guderley. See the original record for evidence and limitations.
+NaN metadata entry for the reference solution "Guderley converging shock: eigenvalue and spherical semi-analytic reference". Ideal-gas Euler in spherical radial symmetry, gamma=1.4, with unshocked upstream rho0=1, u=p=0. Lazarus time t in [-1,-0.85] excludes collapse at 0; r in [0,0.75], Rs(t)=0.6*(-t)^alpha and alpha=1/lambda. The initial field already contains the shocked outer similarity state. Lambda was computed and qualified using pinned ExactPack eigenvalue shooting and eight original-state probes. Routine replay reuses that recorded lambda and freshly integrates the same pinned pre-collapse similarity ODE. Full eigenvalue and original-probe regeneration is a separate explicit command. Shells are split at the shock and conserved states are Gauss16 volume averaged, checked against Gauss32; pressure is p(Ubar). This is a dense-output adapter to ExactPack, not closed-form exact cell means or an independent similarity implementation. The figure maps 1D spherical-radial data onto a 2D meridional section, not 2D Cartesian or post-collapse evolution. The retained qualification actually executed pinned ExactPack eexp shooting, critical matching, eight original ramsey.state probes, shock jumps and Gauss16/32 shell checks. Routine replay validates and reuses that recorded lambda instead of repeating shooting or the original probes. It freshly integrates unchanged ramsey.g, checks the new field against eight archived original-source point values, evaluates critical matching once, repeats shell quadrature and runs the separate Atlas HLL/Heun finite-volume Euler evolution. The archived point values are reused; routine replay makes no new original ramsey.state calls. Full qualification regeneration remains an explicit separate command. A dense pre-collapse adapter changes caching, evaluation and coordinates, not the ODE; this is neither an independent similarity implementation, a complete ExactPack suite nor a second numerical Euler engine. Collapse and the reflected-shock B eigenvalue are excluded. Model identifier: euler. Reference formula: R_s(t)=0.6*(-t)^alpha, alpha=1/lambda; x=t*(0.6/r)^lambda; rho=rho0*R(x), u=-r*V(x)/(lambda*t), p=rho*(-r*C(x)/(lambda*t))^2/gamma. For r<R_s:rho=rho0,u=p=0. Published parameters: {"cfl": 0.4, "gamma": 1.4, "geometry_dimension": 3, "grids": [128, 256, 512], "initial_time": -1.0, "quadrature_check_order": 32, "quadrature_order": 16, "rho0": 1.0, "shock_scale": 0.6, "similarity_alpha": 0.7171745011559165, "similarity_lambda": 1.3943607844230872, "time": -0.85, "upstream_pressure": 0.0, "upstream_velocity": 0.0}.
 
 ## Identity and scope
 

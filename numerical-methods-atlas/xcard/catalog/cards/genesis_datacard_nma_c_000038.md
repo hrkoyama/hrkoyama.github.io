@@ -2,9 +2,14 @@
 {
   "atlas": {
     "description": {
-      "en": "Test conservation and relaxation toward equilibrium through randomized pair collisions of homogeneous Maxwell molecules.",
+      "en": "Metadata record describing an atlas case resource. Test conservation and relaxation toward equilibrium through randomized pair collisions of homogeneous Maxwell molecules. These additional validation supplements are managed separately from the common 22-example registry. Receipts cover independent ZIP extraction, tests and every fixed input within each group. Changes of settings, methods or step sizes do not add independent physical problems. Homogeneous, equal masses, isotropic scattering and constant collision rate. Each round randomly matches every particle once. Two initial beams at ±sqrt(3) give target temperature one. Each seed has zero total momentum and fixed total energy: its finite-N equilibrium is microcanonical, while Maxwell/Gamma are large-N references.",
       "ja": "等質なMaxwell分子のランダム二体衝突で、保存則と平衡分布への緩和を検証します。"
     },
+    "discovery_description_sources": [
+      "/atlas/name",
+      "/atlas/records/0/scope",
+      "/atlas/records/0/assumptions"
+    ],
     "identity": {
       "current_revision": "00",
       "id": "NMA-C-000038",
@@ -83,6 +88,10 @@
     "name": {
       "en": "Conservation and Maxwell relaxation in a homogeneous DSMC collision component",
       "ja": "等質DSMC衝突成分の保存則・Maxwell分布"
+    },
+    "original_metadata_description": {
+      "en": "Test conservation and relaxation toward equilibrium through randomized pair collisions of homogeneous Maxwell molecules.",
+      "ja": "等質なMaxwell分子のランダム二体衝突で、保存則と平衡分布への緩和を検証します。"
     },
     "records": [
       {
@@ -1407,7 +1416,7 @@
     },
     "verification_scope": "Metadata conversion only. Saved results are inherited evidence; no new scientific execution or full-text review."
   },
-  "description": "Metadata record describing an atlas case resource. Test conservation and relaxation toward equilibrium through randomized pair collisions of homogeneous Maxwell molecules.",
+  "description": "Metadata record describing an atlas case resource. Test conservation and relaxation toward equilibrium through randomized pair collisions of homogeneous Maxwell molecules. These additional validation supplements are managed separately from the common 22-example registry. Receipts cover independent ZIP extraction, tests and every fixed input within each group. Changes of settings, methods or step sizes do not add independent physical problems. Homogeneous, equal masses, isotropic scattering and constant collision rate. Each round randomly matches every particle once. Two initial beams at ±sqrt(3) give target temperature one. Each seed has zero total momentum and fixed total energy: its finite-N equilibrium is microcanonical, while Maxwell/Gamma are large-N references.",
   "developed_by": [
     "Hiroshi Koyama (NaN metadata)"
   ],
@@ -1420,6 +1429,12 @@
         "access_level": "Open"
       }
     },
+    "citation": {
+      "scope": "Metadata entry; underlying sources retain their own authorship and citations.",
+      "title": "Conservation and Maxwell relaxation in a homogeneous DSMC collision component",
+      "url": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#NMA-C-000038"
+    },
+    "coverage": "Resource metadata for case dsmc. Original Japanese/English records and scientific evidence scope are retained.",
     "discoverability": {
       "authors": [
         {
@@ -1482,12 +1497,13 @@
         "updated_date": "2026-12-21"
       },
       "dataset_description": {
-        "dataset_summary": "Metadata record for case dsmc. Original scientific scope and rights are retained.",
+        "dataset_summary": "Metadata record describing an atlas case resource. Test conservation and relaxation toward equilibrium through randomized pair collisions of homogeneous Maxwell molecules. These additional validation supplements are managed separately from the common 22-example registry. Receipts cover independent ZIP extraction, tests and every fixed input within each group. Changes of settings, methods or step sizes do not add independent physical problems. Homogeneous, equal masses, isotropic scattering and constant collision rate. Each round randomly matches every particle once. Two initial beams at ±sqrt(3) give target temperature one. Each seed has zero total momentum and fixed total energy: its finite-N equilibrium is microcanonical, while Maxwell/Gamma are large-N references.",
         "keywords": [
           "case",
           "dsmc",
           "等質DSMC衝突成分の保存則・Maxwell分布",
-          "Conservation and Maxwell relaxation in a homogeneous DSMC collision component"
+          "Conservation and Maxwell relaxation in a homogeneous DSMC collision component",
+          "NMA-C-000038"
         ]
       },
       "dataset_publisher": {
@@ -1517,12 +1533,36 @@
         "state": "Published"
       }
     },
+    "encoding": "UTF-8",
+    "formats": [
+      "JSON",
+      "Markdown"
+    ],
+    "product_type": "Data",
+    "schema_fields": [
+      "xCard",
+      "id",
+      "name",
+      "description",
+      "science",
+      "keywords",
+      "developed_by",
+      "persistent_id",
+      "relationships",
+      "io_contract",
+      "extension",
+      "atlas"
+    ],
     "supports_accessibility": "Yes",
     "supports_ai_usability": "No",
     "supports_discoverability": "Yes",
     "supports_governed_use": "No",
     "supports_interoperability": "No",
-    "supports_reusability": "No"
+    "supports_reusability": "No",
+    "use_governance": {
+      "policy_url": "https://hrkoyama.github.io/rights/",
+      "scope": "Consult original per-resource terms before reuse. No blanket permission for AI training or third-party redistribution is inferred."
+    }
   },
   "id": "NMA-C-000038",
   "io_contract": {
@@ -1543,11 +1583,21 @@
     "case",
     "dsmc",
     "等質DSMC衝突成分の保存則・Maxwell分布",
-    "Conservation and Maxwell relaxation in a homogeneous DSMC collision component"
+    "Conservation and Maxwell relaxation in a homogeneous DSMC collision component",
+    "NMA-C-000038"
   ],
   "last_updated": "2026-12-21",
+  "license": {
+    "name": "Per-resource terms; no blanket license asserted",
+    "spdx_id": "NOASSERTION",
+    "url": "https://hrkoyama.github.io/rights/"
+  },
   "name": "Conservation and Maxwell relaxation in a homogeneous DSMC collision component",
   "persistent_id": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#NMA-C-000038",
+  "provider": {
+    "organization": "NaN — Numerical Methods Atlas",
+    "url": "https://hrkoyama.github.io/numerical-methods-atlas/"
+  },
   "relationships": [
     {
       "target": "NMA-P-000092",
@@ -1580,7 +1630,7 @@
 
 # Conservation and Maxwell relaxation in a homogeneous DSMC collision component
 
-Metadata record describing an atlas case resource. Test conservation and relaxation toward equilibrium through randomized pair collisions of homogeneous Maxwell molecules.
+Metadata record describing an atlas case resource. Test conservation and relaxation toward equilibrium through randomized pair collisions of homogeneous Maxwell molecules. These additional validation supplements are managed separately from the common 22-example registry. Receipts cover independent ZIP extraction, tests and every fixed input within each group. Changes of settings, methods or step sizes do not add independent physical problems. Homogeneous, equal masses, isotropic scattering and constant collision rate. Each round randomly matches every particle once. Two initial beams at ±sqrt(3) give target temperature one. Each seed has zero total momentum and fixed total energy: its finite-N equilibrium is microcanonical, while Maxwell/Gamma are large-N references.
 
 ## Identity and scope
 

@@ -2,8 +2,15 @@
 {
   "atlas": {
     "description": {
-      "en": "Source-preserving metadata for release-group quantum-small. See the original record for evidence and limitations."
+      "en": "NaN metadata entry for the release group \"Small quantum models and saved-reference cards\". Fixed two-state dynamics,1D eigenpairs,minimal molecules and a3-wave model plus saved H/He and periodic-He audits. Broad expensive tails remain unverified. Published edition: 2026-11-25. Fixed case identifiers: two-state-bo-cp-ou; atomic-reference-cards; quantum-box-ho; h2-rhf-uhf-fci; h3plus-mp2-fci; periodic-he-reference-cards; periodic-projector-occupations. Tests reported by the existing release record: 18."
     },
+    "discovery_description_sources": [
+      "/atlas/name",
+      "/atlas/records/0/intro",
+      "/atlas/records/0/edition",
+      "/atlas/records/0/case_ids",
+      "/atlas/records/0/passed_tests"
+    ],
     "legacy_id": "quantum-small",
     "metadata_author_scope": "Authors/contact describe the atlas metadata, not authorship of third-party publications or software.",
     "missing_metadata": [
@@ -18,6 +25,9 @@
     "name": {
       "en": "Small quantum models and saved-reference cards",
       "ja": "小さな量子模型と保存参照カード"
+    },
+    "original_metadata_description": {
+      "en": "Source-preserving metadata for release-group quantum-small. See the original record for evidence and limitations."
     },
     "records": [
       {
@@ -69,7 +79,7 @@
     "urls": {},
     "verification_scope": "Metadata conversion only. Saved results are inherited evidence; no new scientific execution or full-text review."
   },
-  "description": "Metadata record describing an atlas release-group resource. Source-preserving metadata for release-group quantum-small. See the original record for evidence and limitations.",
+  "description": "NaN metadata entry for the release group \"Small quantum models and saved-reference cards\". Fixed two-state dynamics,1D eigenpairs,minimal molecules and a3-wave model plus saved H/He and periodic-He audits. Broad expensive tails remain unverified. Published edition: 2026-11-25. Fixed case identifiers: two-state-bo-cp-ou; atomic-reference-cards; quantum-box-ho; h2-rhf-uhf-fci; h3plus-mp2-fci; periodic-he-reference-cards; periodic-projector-occupations. Tests reported by the existing release record: 18.",
   "developed_by": [
     "Hiroshi Koyama (NaN metadata)"
   ],
@@ -82,6 +92,12 @@
         "access_level": "Open"
       }
     },
+    "citation": {
+      "scope": "Metadata entry; underlying sources retain their own authorship and citations.",
+      "title": "Small quantum models and saved-reference cards",
+      "url": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#nma-release-group-quantum-small"
+    },
+    "coverage": "Resource metadata for release-group quantum-small. Original Japanese/English records and scientific evidence scope are retained.",
     "discoverability": {
       "authors": [
         {
@@ -144,12 +160,13 @@
         "updated_date": "2026-12-21"
       },
       "dataset_description": {
-        "dataset_summary": "Metadata record for release-group quantum-small. Original scientific scope and rights are retained.",
+        "dataset_summary": "NaN metadata entry for the release group \"Small quantum models and saved-reference cards\". Fixed two-state dynamics,1D eigenpairs,minimal molecules and a3-wave model plus saved H/He and periodic-He audits. Broad expensive tails remain unverified. Published edition: 2026-11-25. Fixed case identifiers: two-state-bo-cp-ou; atomic-reference-cards; quantum-box-ho; h2-rhf-uhf-fci; h3plus-mp2-fci; periodic-he-reference-cards; periodic-projector-occupations. Tests reported by the existing release record: 18.",
         "keywords": [
           "release-group",
           "quantum-small",
           "小さな量子模型と保存参照カード",
-          "Small quantum models and saved-reference cards"
+          "Small quantum models and saved-reference cards",
+          "nma-release-group-quantum-small"
         ]
       },
       "dataset_publisher": {
@@ -179,12 +196,36 @@
         "state": "Published"
       }
     },
+    "encoding": "UTF-8",
+    "formats": [
+      "JSON",
+      "Markdown"
+    ],
+    "product_type": "Data",
+    "schema_fields": [
+      "xCard",
+      "id",
+      "name",
+      "description",
+      "science",
+      "keywords",
+      "developed_by",
+      "persistent_id",
+      "relationships",
+      "io_contract",
+      "extension",
+      "atlas"
+    ],
     "supports_accessibility": "Yes",
     "supports_ai_usability": "No",
     "supports_discoverability": "Yes",
     "supports_governed_use": "No",
     "supports_interoperability": "No",
-    "supports_reusability": "No"
+    "supports_reusability": "No",
+    "use_governance": {
+      "policy_url": "https://hrkoyama.github.io/rights/",
+      "scope": "Consult original per-resource terms before reuse. No blanket permission for AI training or third-party redistribution is inferred."
+    }
   },
   "id": "nma-release-group-quantum-small",
   "io_contract": {
@@ -205,11 +246,21 @@
     "release-group",
     "quantum-small",
     "小さな量子模型と保存参照カード",
-    "Small quantum models and saved-reference cards"
+    "Small quantum models and saved-reference cards",
+    "nma-release-group-quantum-small"
   ],
   "last_updated": "2026-12-21",
+  "license": {
+    "name": "Per-resource terms; no blanket license asserted",
+    "spdx_id": "NOASSERTION",
+    "url": "https://hrkoyama.github.io/rights/"
+  },
   "name": "Small quantum models and saved-reference cards",
   "persistent_id": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#nma-release-group-quantum-small",
+  "provider": {
+    "organization": "NaN — Numerical Methods Atlas",
+    "url": "https://hrkoyama.github.io/numerical-methods-atlas/"
+  },
   "relationships": [],
   "science": [
     "applied-mathematics",
@@ -226,7 +277,7 @@
 
 # Small quantum models and saved-reference cards
 
-Metadata record describing an atlas release-group resource. Source-preserving metadata for release-group quantum-small. See the original record for evidence and limitations.
+NaN metadata entry for the release group "Small quantum models and saved-reference cards". Fixed two-state dynamics,1D eigenpairs,minimal molecules and a3-wave model plus saved H/He and periodic-He audits. Broad expensive tails remain unverified. Published edition: 2026-11-25. Fixed case identifiers: two-state-bo-cp-ou; atomic-reference-cards; quantum-box-ho; h2-rhf-uhf-fci; h3plus-mp2-fci; periodic-he-reference-cards; periodic-projector-occupations. Tests reported by the existing release record: 18.
 
 ## Identity and scope
 

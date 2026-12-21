@@ -2,8 +2,11 @@
 {
   "atlas": {
     "description": {
-      "en": "Every tracked atlas file, scientific distribution file and atlas catalog; xCard output excluded to avoid recursion."
+      "en": "Metadata record describing an atlas collection resource. Every tracked atlas file, scientific distribution file and atlas catalog; xCard output excluded to avoid recursion."
     },
+    "discovery_description_sources": [
+      "/atlas/name"
+    ],
     "legacy_id": "published-files",
     "metadata_author_scope": "Authors/contact describe the atlas metadata, not authorship of third-party publications or software.",
     "missing_metadata": [
@@ -18,6 +21,9 @@
     "name": {
       "en": "Published files and attachments",
       "ja": "公開ファイル・添付資源"
+    },
+    "original_metadata_description": {
+      "en": "Every tracked atlas file, scientific distribution file and atlas catalog; xCard output excluded to avoid recursion."
     },
     "records": [
       {
@@ -54,6 +60,12 @@
         "access_level": "Open"
       }
     },
+    "citation": {
+      "scope": "Metadata entry; underlying sources retain their own authorship and citations.",
+      "title": "Published files and attachments",
+      "url": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#nma-collection-published-files"
+    },
+    "coverage": "Resource metadata for collection published-files. Original Japanese/English records and scientific evidence scope are retained.",
     "discoverability": {
       "authors": [
         {
@@ -116,12 +128,13 @@
         "updated_date": "2026-12-21"
       },
       "dataset_description": {
-        "dataset_summary": "Metadata record for collection published-files. Original scientific scope and rights are retained.",
+        "dataset_summary": "Metadata record describing an atlas collection resource. Every tracked atlas file, scientific distribution file and atlas catalog; xCard output excluded to avoid recursion.",
         "keywords": [
           "collection",
           "published-files",
           "公開ファイル・添付資源",
-          "Published files and attachments"
+          "Published files and attachments",
+          "nma-collection-published-files"
         ]
       },
       "dataset_publisher": {
@@ -151,12 +164,36 @@
         "state": "Published"
       }
     },
+    "encoding": "UTF-8",
+    "formats": [
+      "JSON",
+      "Markdown"
+    ],
+    "product_type": "Data",
+    "schema_fields": [
+      "xCard",
+      "id",
+      "name",
+      "description",
+      "science",
+      "keywords",
+      "developed_by",
+      "persistent_id",
+      "relationships",
+      "io_contract",
+      "extension",
+      "atlas"
+    ],
     "supports_accessibility": "Yes",
     "supports_ai_usability": "No",
     "supports_discoverability": "Yes",
     "supports_governed_use": "No",
     "supports_interoperability": "No",
-    "supports_reusability": "No"
+    "supports_reusability": "No",
+    "use_governance": {
+      "policy_url": "https://hrkoyama.github.io/rights/",
+      "scope": "Consult original per-resource terms before reuse. No blanket permission for AI training or third-party redistribution is inferred."
+    }
   },
   "id": "nma-collection-published-files",
   "io_contract": {
@@ -177,11 +214,21 @@
     "collection",
     "published-files",
     "公開ファイル・添付資源",
-    "Published files and attachments"
+    "Published files and attachments",
+    "nma-collection-published-files"
   ],
   "last_updated": "2026-12-21",
+  "license": {
+    "name": "Per-resource terms; no blanket license asserted",
+    "spdx_id": "NOASSERTION",
+    "url": "https://hrkoyama.github.io/rights/"
+  },
   "name": "Published files and attachments",
   "persistent_id": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#nma-collection-published-files",
+  "provider": {
+    "organization": "NaN — Numerical Methods Atlas",
+    "url": "https://hrkoyama.github.io/numerical-methods-atlas/"
+  },
   "relationships": [],
   "science": [
     "applied-mathematics",

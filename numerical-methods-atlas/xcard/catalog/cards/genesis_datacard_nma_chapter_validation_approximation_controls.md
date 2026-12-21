@@ -2,8 +2,20 @@
 {
   "atlas": {
     "description": {
-      "en": "Source-preserving metadata for chapter validation-approximation-controls. See the original record for evidence and limitations."
+      "en": "NaN metadata entry for the chapter \"Fixed interpolation, spline and Haar controls\". Linked methods: Chebyshev approximation; Spline interpolation; PCHIP monotone cubic Hermite interpolation; Wavelets; Chebyshev approximation; Spline interpolation; PCHIP monotone cubic Hermite interpolation; Wavelets. Scope of linked resources: Implement the second barycentric formula and a full-coefficient Clenshaw recurrence. Retain the closed weights and finite Chebyshev transform on rounded nodes. Linked equations: Polynomial interpolation on stored nodes; Cubic splines and shape-preserving interpolation; Discrete Haar transforms of finite signals; Polynomial interpolation on stored nodes; Cubic splines and shape-preserving interpolation; Discrete Haar transforms of finite signals; This execution’s formulation and conditions; This execution’s formulation and conditions; This execution’s formulation and conditions. Scope of linked resources: Separate closed-weight representation on rounded nodes, interpolation error and evaluation rounding. Dimensionless interval [-1,1], degrees 8, 16 and 32, and 2048 fixed midpoints. Actual binary64 nodes, data and weights define the discrete problem. Linked references: Runge interpolation: nodes, representation and rounding — references and comparison conditions; Runge interpolation: nodes, representation and rounding; Natural and clamped splines versus PCHIP — references and comparison conditions; Natural and clamped splines versus PCHIP; Haar multiresolution: boundaries, shifts and thresholds — references and comparison conditions; Haar multiresolution: boundaries, shifts and thresholds; Runge interpolation: nodes, representation and rounding; Natural and clamped splines versus PCHIP; Haar multiresolution: boundaries, shifts and thresholds; Runge interpolation: nodes, representation and rounding — references and checks; Runge interpolation: nodes, representation and rounding; Natural and clamped splines versus PCHIP — references and checks; Natural and clamped splines versus PCHIP; Haar multiresolution: boundaries, shifts and thresholds — references and checks; Haar multiresolution: boundaries, shifts and thresholds. Scope of linked resources: Separate the stored-data polynomial P, closed-weight rational expression R, stored-coefficient series C and target f. Check exact rational references at 17 probes, operation-based error bounds, node identities and fixed Runge trends. Scope of linked resources: Interpolate the Runge and absolute-value functions on fixed equispaced and Lobatto-like nodes, and compare with Clenshaw evaluation. Linked figures: Runge interpolation: nodes, representation and rounding; Natural and clamped splines versus PCHIP; Haar multiresolution: boundaries, shifts and thresholds; Runge interpolation: nodes, representation and rounding; Natural and clamped splines versus PCHIP; Haar multiresolution: boundaries, shifts and thresholds. Scope of linked resources: Representative test-problem figure; the problem page records conditions and provenance."
     },
+    "discovery_description_sources": [
+      "/atlas/name",
+      "/atlas/records/0/resource_navigation/groups/methods",
+      "/atlas/records/0/resource_navigation/groups/methods",
+      "/atlas/records/0/resource_navigation/groups/equations",
+      "/atlas/records/0/resource_navigation/groups/equations",
+      "/atlas/records/0/resource_navigation/groups/references",
+      "/atlas/records/0/resource_navigation/groups/references",
+      "/atlas/records/0/resource_navigation/groups/code",
+      "/atlas/records/0/resource_navigation/groups/figures",
+      "/atlas/records/0/resource_navigation/groups/figures"
+    ],
     "legacy_id": "validation-approximation-controls",
     "metadata_author_scope": "Authors/contact describe the atlas metadata, not authorship of third-party publications or software.",
     "missing_metadata": [
@@ -18,6 +30,9 @@
     "name": {
       "en": "Fixed interpolation, spline and Haar controls",
       "ja": "補間・スプライン・Haarの固定対照"
+    },
+    "original_metadata_description": {
+      "en": "Source-preserving metadata for chapter validation-approximation-controls. See the original record for evidence and limitations."
     },
     "records": [
       {
@@ -856,7 +871,7 @@
     },
     "verification_scope": "Metadata conversion only. Saved results are inherited evidence; no new scientific execution or full-text review."
   },
-  "description": "Metadata record describing an atlas chapter resource. Source-preserving metadata for chapter validation-approximation-controls. See the original record for evidence and limitations.",
+  "description": "NaN metadata entry for the chapter \"Fixed interpolation, spline and Haar controls\". Linked methods: Chebyshev approximation; Spline interpolation; PCHIP monotone cubic Hermite interpolation; Wavelets; Chebyshev approximation; Spline interpolation; PCHIP monotone cubic Hermite interpolation; Wavelets. Scope of linked resources: Implement the second barycentric formula and a full-coefficient Clenshaw recurrence. Retain the closed weights and finite Chebyshev transform on rounded nodes. Linked equations: Polynomial interpolation on stored nodes; Cubic splines and shape-preserving interpolation; Discrete Haar transforms of finite signals; Polynomial interpolation on stored nodes; Cubic splines and shape-preserving interpolation; Discrete Haar transforms of finite signals; This execution’s formulation and conditions; This execution’s formulation and conditions; This execution’s formulation and conditions. Scope of linked resources: Separate closed-weight representation on rounded nodes, interpolation error and evaluation rounding. Dimensionless interval [-1,1], degrees 8, 16 and 32, and 2048 fixed midpoints. Actual binary64 nodes, data and weights define the discrete problem. Linked references: Runge interpolation: nodes, representation and rounding — references and comparison conditions; Runge interpolation: nodes, representation and rounding; Natural and clamped splines versus PCHIP — references and comparison conditions; Natural and clamped splines versus PCHIP; Haar multiresolution: boundaries, shifts and thresholds — references and comparison conditions; Haar multiresolution: boundaries, shifts and thresholds; Runge interpolation: nodes, representation and rounding; Natural and clamped splines versus PCHIP; Haar multiresolution: boundaries, shifts and thresholds; Runge interpolation: nodes, representation and rounding — references and checks; Runge interpolation: nodes, representation and rounding; Natural and clamped splines versus PCHIP — references and checks; Natural and clamped splines versus PCHIP; Haar multiresolution: boundaries, shifts and thresholds — references and checks; Haar multiresolution: boundaries, shifts and thresholds. Scope of linked resources: Separate the stored-data polynomial P, closed-weight rational expression R, stored-coefficient series C and target f. Check exact rational references at 17 probes, operation-based error bounds, node identities and fixed Runge trends. Scope of linked resources: Interpolate the Runge and absolute-value functions on fixed equispaced and Lobatto-like nodes, and compare with Clenshaw evaluation. Linked figures: Runge interpolation: nodes, representation and rounding; Natural and clamped splines versus PCHIP; Haar multiresolution: boundaries, shifts and thresholds; Runge interpolation: nodes, representation and rounding; Natural and clamped splines versus PCHIP; Haar multiresolution: boundaries, shifts and thresholds. Scope of linked resources: Representative test-problem figure; the problem page records conditions and provenance.",
   "developed_by": [
     "Hiroshi Koyama (NaN metadata)"
   ],
@@ -869,6 +884,12 @@
         "access_level": "Open"
       }
     },
+    "citation": {
+      "scope": "Metadata entry; underlying sources retain their own authorship and citations.",
+      "title": "Fixed interpolation, spline and Haar controls",
+      "url": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#nma-chapter-validation-approximation-controls"
+    },
+    "coverage": "Resource metadata for chapter validation-approximation-controls. Original Japanese/English records and scientific evidence scope are retained.",
     "discoverability": {
       "authors": [
         {
@@ -931,12 +952,13 @@
         "updated_date": "2026-12-21"
       },
       "dataset_description": {
-        "dataset_summary": "Metadata record for chapter validation-approximation-controls. Original scientific scope and rights are retained.",
+        "dataset_summary": "NaN metadata entry for the chapter \"Fixed interpolation, spline and Haar controls\". Linked methods: Chebyshev approximation; Spline interpolation; PCHIP monotone cubic Hermite interpolation; Wavelets; Chebyshev approximation; Spline interpolation; PCHIP monotone cubic Hermite interpolation; Wavelets. Scope of linked resources: Implement the second barycentric formula and a full-coefficient Clenshaw recurrence. Retain the closed weights and finite Chebyshev transform on rounded nodes. Linked equations: Polynomial interpolation on stored nodes; Cubic splines and shape-preserving interpolation; Discrete Haar transforms of finite signals; Polynomial interpolation on stored nodes; Cubic splines and shape-preserving interpolation; Discrete Haar transforms of finite signals; This execution’s formulation and conditions; This execution’s formulation and conditions; This execution’s formulation and conditions. Scope of linked resources: Separate closed-weight representation on rounded nodes, interpolation error and evaluation rounding. Dimensionless interval [-1,1], degrees 8, 16 and 32, and 2048 fixed midpoints. Actual binary64 nodes, data and weights define the discrete problem. Linked references: Runge interpolation: nodes, representation and rounding — references and comparison conditions; Runge interpolation: nodes, representation and rounding; Natural and clamped splines versus PCHIP — references and comparison conditions; Natural and clamped splines versus PCHIP; Haar multiresolution: boundaries, shifts and thresholds — references and comparison conditions; Haar multiresolution: boundaries, shifts and thresholds; Runge interpolation: nodes, representation and rounding; Natural and clamped splines versus PCHIP; Haar multiresolution: boundaries, shifts and thresholds; Runge interpolation: nodes, representation and rounding — references and checks; Runge interpolation: nodes, representation and rounding; Natural and clamped splines versus PCHIP — references and checks; Natural and clamped splines versus PCHIP; Haar multiresolution: boundaries, shifts and thresholds — references and checks; Haar multiresolution: boundaries, shifts and thresholds. Scope of linked resources: Separate the stored-data polynomial P, closed-weight rational expression R, stored-coefficient series C and target f. Check exact rational references at 17 probes, operation-based error bounds, node identities and fixed Runge trends. Scope of linked resources: Interpolate the Runge and absolute-value functions on fixed equispaced and Lobatto-like nodes, and compare with Clenshaw evaluation. Linked figures: Runge interpolation: nodes, representation and rounding; Natural and clamped splines versus PCHIP; Haar multiresolution: boundaries, shifts and thresholds; Runge interpolation: nodes, representation and rounding; Natural and clamped splines versus PCHIP; Haar multiresolution: boundaries, shifts and thresholds. Scope of linked resources: Representative test-problem figure; the problem page records conditions and provenance.",
         "keywords": [
           "chapter",
           "validation-approximation-controls",
           "補間・スプライン・Haarの固定対照",
-          "Fixed interpolation, spline and Haar controls"
+          "Fixed interpolation, spline and Haar controls",
+          "nma-chapter-validation-approximation-controls"
         ]
       },
       "dataset_publisher": {
@@ -966,12 +988,36 @@
         "state": "Published"
       }
     },
+    "encoding": "UTF-8",
+    "formats": [
+      "JSON",
+      "Markdown"
+    ],
+    "product_type": "Data",
+    "schema_fields": [
+      "xCard",
+      "id",
+      "name",
+      "description",
+      "science",
+      "keywords",
+      "developed_by",
+      "persistent_id",
+      "relationships",
+      "io_contract",
+      "extension",
+      "atlas"
+    ],
     "supports_accessibility": "Yes",
     "supports_ai_usability": "No",
     "supports_discoverability": "Yes",
     "supports_governed_use": "No",
     "supports_interoperability": "No",
-    "supports_reusability": "No"
+    "supports_reusability": "No",
+    "use_governance": {
+      "policy_url": "https://hrkoyama.github.io/rights/",
+      "scope": "Consult original per-resource terms before reuse. No blanket permission for AI training or third-party redistribution is inferred."
+    }
   },
   "id": "nma-chapter-validation-approximation-controls",
   "io_contract": {
@@ -992,11 +1038,21 @@
     "chapter",
     "validation-approximation-controls",
     "補間・スプライン・Haarの固定対照",
-    "Fixed interpolation, spline and Haar controls"
+    "Fixed interpolation, spline and Haar controls",
+    "nma-chapter-validation-approximation-controls"
   ],
   "last_updated": "2026-12-21",
+  "license": {
+    "name": "Per-resource terms; no blanket license asserted",
+    "spdx_id": "NOASSERTION",
+    "url": "https://hrkoyama.github.io/rights/"
+  },
   "name": "Fixed interpolation, spline and Haar controls",
   "persistent_id": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#nma-chapter-validation-approximation-controls",
+  "provider": {
+    "organization": "NaN — Numerical Methods Atlas",
+    "url": "https://hrkoyama.github.io/numerical-methods-atlas/"
+  },
   "relationships": [],
   "science": [
     "applied-mathematics",
@@ -1013,7 +1069,7 @@
 
 # Fixed interpolation, spline and Haar controls
 
-Metadata record describing an atlas chapter resource. Source-preserving metadata for chapter validation-approximation-controls. See the original record for evidence and limitations.
+NaN metadata entry for the chapter "Fixed interpolation, spline and Haar controls". Linked methods: Chebyshev approximation; Spline interpolation; PCHIP monotone cubic Hermite interpolation; Wavelets; Chebyshev approximation; Spline interpolation; PCHIP monotone cubic Hermite interpolation; Wavelets. Scope of linked resources: Implement the second barycentric formula and a full-coefficient Clenshaw recurrence. Retain the closed weights and finite Chebyshev transform on rounded nodes. Linked equations: Polynomial interpolation on stored nodes; Cubic splines and shape-preserving interpolation; Discrete Haar transforms of finite signals; Polynomial interpolation on stored nodes; Cubic splines and shape-preserving interpolation; Discrete Haar transforms of finite signals; This execution’s formulation and conditions; This execution’s formulation and conditions; This execution’s formulation and conditions. Scope of linked resources: Separate closed-weight representation on rounded nodes, interpolation error and evaluation rounding. Dimensionless interval [-1,1], degrees 8, 16 and 32, and 2048 fixed midpoints. Actual binary64 nodes, data and weights define the discrete problem. Linked references: Runge interpolation: nodes, representation and rounding — references and comparison conditions; Runge interpolation: nodes, representation and rounding; Natural and clamped splines versus PCHIP — references and comparison conditions; Natural and clamped splines versus PCHIP; Haar multiresolution: boundaries, shifts and thresholds — references and comparison conditions; Haar multiresolution: boundaries, shifts and thresholds; Runge interpolation: nodes, representation and rounding; Natural and clamped splines versus PCHIP; Haar multiresolution: boundaries, shifts and thresholds; Runge interpolation: nodes, representation and rounding — references and checks; Runge interpolation: nodes, representation and rounding; Natural and clamped splines versus PCHIP — references and checks; Natural and clamped splines versus PCHIP; Haar multiresolution: boundaries, shifts and thresholds — references and checks; Haar multiresolution: boundaries, shifts and thresholds. Scope of linked resources: Separate the stored-data polynomial P, closed-weight rational expression R, stored-coefficient series C and target f. Check exact rational references at 17 probes, operation-based error bounds, node identities and fixed Runge trends. Scope of linked resources: Interpolate the Runge and absolute-value functions on fixed equispaced and Lobatto-like nodes, and compare with Clenshaw evaluation. Linked figures: Runge interpolation: nodes, representation and rounding; Natural and clamped splines versus PCHIP; Haar multiresolution: boundaries, shifts and thresholds; Runge interpolation: nodes, representation and rounding; Natural and clamped splines versus PCHIP; Haar multiresolution: boundaries, shifts and thresholds. Scope of linked resources: Representative test-problem figure; the problem page records conditions and provenance.
 
 ## Identity and scope
 

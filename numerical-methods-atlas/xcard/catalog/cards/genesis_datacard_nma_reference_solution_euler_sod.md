@@ -2,8 +2,17 @@
 {
   "atlas": {
     "description": {
-      "en": "Source-preserving metadata for reference-solution euler-sod. See the original record for evidence and limitations."
+      "en": "NaN metadata entry for the reference solution \"Euler / Sod\". Ideal gas; gamma>1; planar 1D waves; vacuum has zero conserved state and undefined velocity. Immutable historical formula/parameters/saved values retained. Role annotations distinguish textbook background, method sources and educational reference documentation; no new original-paper or numerical qualification is claimed. Reference type: semi-analytic. Model identifier: euler. Reference formula: U(x,t) = R((x−x0)/t). Published parameters: {\"left\": [1.0, 0.0, 1.0], \"origin\": 0.5, \"parameter\": 1.4, \"right\": [0.125, 0.0, 0.1]}."
     },
+    "discovery_description_sources": [
+      "/atlas/name",
+      "/atlas/records/0/assumptions",
+      "/atlas/records/0/reference_scope",
+      "/atlas/records/0/kind",
+      "/atlas/records/0/model",
+      "/atlas/records/0/formula",
+      "/atlas/records/0/parameters"
+    ],
     "legacy_id": "euler-sod",
     "metadata_author_scope": "Authors/contact describe the atlas metadata, not authorship of third-party publications or software.",
     "missing_metadata": [
@@ -18,6 +27,9 @@
     "name": {
       "en": "Euler / Sod",
       "ja": "Euler／Sod問題"
+    },
+    "original_metadata_description": {
+      "en": "Source-preserving metadata for reference-solution euler-sod. See the original record for evidence and limitations."
     },
     "records": [
       {
@@ -210,7 +222,7 @@
     },
     "verification_scope": "Metadata conversion only. Saved results are inherited evidence; no new scientific execution or full-text review."
   },
-  "description": "Metadata record describing an atlas reference-solution resource. Source-preserving metadata for reference-solution euler-sod. See the original record for evidence and limitations.",
+  "description": "NaN metadata entry for the reference solution \"Euler / Sod\". Ideal gas; gamma>1; planar 1D waves; vacuum has zero conserved state and undefined velocity. Immutable historical formula/parameters/saved values retained. Role annotations distinguish textbook background, method sources and educational reference documentation; no new original-paper or numerical qualification is claimed. Reference type: semi-analytic. Model identifier: euler. Reference formula: U(x,t) = R((x−x0)/t). Published parameters: {\"left\": [1.0, 0.0, 1.0], \"origin\": 0.5, \"parameter\": 1.4, \"right\": [0.125, 0.0, 0.1]}.",
   "developed_by": [
     "Hiroshi Koyama (NaN metadata)"
   ],
@@ -223,6 +235,12 @@
         "access_level": "Open"
       }
     },
+    "citation": {
+      "scope": "Metadata entry; underlying sources retain their own authorship and citations.",
+      "title": "Euler / Sod",
+      "url": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#nma-reference-solution-euler-sod"
+    },
+    "coverage": "Resource metadata for reference-solution euler-sod. Original Japanese/English records and scientific evidence scope are retained.",
     "discoverability": {
       "authors": [
         {
@@ -285,12 +303,13 @@
         "updated_date": "2026-12-21"
       },
       "dataset_description": {
-        "dataset_summary": "Metadata record for reference-solution euler-sod. Original scientific scope and rights are retained.",
+        "dataset_summary": "NaN metadata entry for the reference solution \"Euler / Sod\". Ideal gas; gamma>1; planar 1D waves; vacuum has zero conserved state and undefined velocity. Immutable historical formula/parameters/saved values retained. Role annotations distinguish textbook background, method sources and educational reference documentation; no new original-paper or numerical qualification is claimed. Reference type: semi-analytic. Model identifier: euler. Reference formula: U(x,t) = R((x−x0)/t). Published parameters: {\"left\": [1.0, 0.0, 1.0], \"origin\": 0.5, \"parameter\": 1.4, \"right\": [0.125, 0.0, 0.1]}.",
         "keywords": [
           "reference-solution",
           "euler-sod",
           "Euler／Sod問題",
-          "Euler / Sod"
+          "Euler / Sod",
+          "nma-reference-solution-euler-sod"
         ]
       },
       "dataset_publisher": {
@@ -320,12 +339,36 @@
         "state": "Published"
       }
     },
+    "encoding": "UTF-8",
+    "formats": [
+      "JSON",
+      "Markdown"
+    ],
+    "product_type": "Data",
+    "schema_fields": [
+      "xCard",
+      "id",
+      "name",
+      "description",
+      "science",
+      "keywords",
+      "developed_by",
+      "persistent_id",
+      "relationships",
+      "io_contract",
+      "extension",
+      "atlas"
+    ],
     "supports_accessibility": "Yes",
     "supports_ai_usability": "No",
     "supports_discoverability": "Yes",
     "supports_governed_use": "No",
     "supports_interoperability": "No",
-    "supports_reusability": "No"
+    "supports_reusability": "No",
+    "use_governance": {
+      "policy_url": "https://hrkoyama.github.io/rights/",
+      "scope": "Consult original per-resource terms before reuse. No blanket permission for AI training or third-party redistribution is inferred."
+    }
   },
   "id": "nma-reference-solution-euler-sod",
   "io_contract": {
@@ -346,11 +389,21 @@
     "reference-solution",
     "euler-sod",
     "Euler／Sod問題",
-    "Euler / Sod"
+    "Euler / Sod",
+    "nma-reference-solution-euler-sod"
   ],
   "last_updated": "2026-12-21",
+  "license": {
+    "name": "Per-resource terms; no blanket license asserted",
+    "spdx_id": "NOASSERTION",
+    "url": "https://hrkoyama.github.io/rights/"
+  },
   "name": "Euler / Sod",
   "persistent_id": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#nma-reference-solution-euler-sod",
+  "provider": {
+    "organization": "NaN — Numerical Methods Atlas",
+    "url": "https://hrkoyama.github.io/numerical-methods-atlas/"
+  },
   "relationships": [],
   "science": [
     "applied-mathematics",
@@ -367,7 +420,7 @@
 
 # Euler / Sod
 
-Metadata record describing an atlas reference-solution resource. Source-preserving metadata for reference-solution euler-sod. See the original record for evidence and limitations.
+NaN metadata entry for the reference solution "Euler / Sod". Ideal gas; gamma>1; planar 1D waves; vacuum has zero conserved state and undefined velocity. Immutable historical formula/parameters/saved values retained. Role annotations distinguish textbook background, method sources and educational reference documentation; no new original-paper or numerical qualification is claimed. Reference type: semi-analytic. Model identifier: euler. Reference formula: U(x,t) = R((x−x0)/t). Published parameters: {"left": [1.0, 0.0, 1.0], "origin": 0.5, "parameter": 1.4, "right": [0.125, 0.0, 0.1]}.
 
 ## Identity and scope
 

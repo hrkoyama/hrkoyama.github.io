@@ -2,8 +2,14 @@
 {
   "atlas": {
     "description": {
-      "en": "Source-preserving metadata for chapter wall-heating. See the original record for evidence and limitations."
+      "en": "NaN metadata entry for the chapter \"Wall heating: numerical overheating in Noh flow and at reflecting walls\". Linked methods: Rusanov / local Lax–Friedrichs flux; Heun / SSPRK(2,2); MUSCL reconstruction; Minmod. Linked code: Noh shocks: zero-pressure planar, cylindrical and spherical flow; Noh problem: an actual 2D Cartesian Euler calculation; Sedov–Taylor point blast: lightweight spherical-radial validation; Two-dimensional absorber shadow and M1 transport; Opposing beams and information loss in the M1 closure; Saltzman-type skew-grid piston: 2D Euler and ALE; Rusanov / local Lax–Friedrichs flux — code and checks; Double Mach reflection: lightweight grid verification; Mach3 forward step: wall budgets and grid verification; Late Orszag-Tang: independent reference and compression structure; Circular Alfven wave: full-state refinement; Magnetic loop: independent 2D reference and refinement; Guderley converging shock: lightweight spherical-radial verification; Re100 lid-driven cavity: Ghia centerline comparison; Nonperiodic wall MMS: velocity, shear and pressure operator; KH initial growth in a smooth periodic shear layer; RT initial growth in smooth Boussinesq double layers; ALE scalar transport on genuinely nonuniform moving cells; Su–Olson transport with an independently published analytical table; Heun / SSPRK(2,2) — code and checks; Shu–Osher: independent reference and mesh refinement; Euler double rarefaction: positivity at every stage; Low-Mach isentropic vortex: preconditioned Roe flux verification; Brio–Wu: HLLD and a conservatively restricted numerical reference; Zalesak-type 2D rotation: conservation, bounds and shape error; SRHD symmetric two-shock collision; SRMHD finite-amplitude circularly polarized Alfvén wave; MUSCL reconstruction — code and checks; Minmod — code and checks. Scope of linked resources: An original small 1D finite-volume code solves zero-pressure Noh flow in planar, cylindrical and spherical symmetry. Grids 64/128/256/512 measure full-domain error, origin heating, shock location and budgets, and compare spherical boundary-inflow time-quadrature error with its analytic identity."
     },
+    "discovery_description_sources": [
+      "/atlas/name",
+      "/atlas/records/0/resource_navigation/groups/methods",
+      "/atlas/records/0/resource_navigation/groups/code",
+      "/atlas/records/0/resource_navigation/groups/code"
+    ],
     "legacy_id": "wall-heating",
     "metadata_author_scope": "Authors/contact describe the atlas metadata, not authorship of third-party publications or software.",
     "missing_metadata": [
@@ -18,6 +24,9 @@
     "name": {
       "en": "Wall heating: numerical overheating in Noh flow and at reflecting walls",
       "ja": "Wall heating：Noh問題と反射壁の数値的な過熱"
+    },
+    "original_metadata_description": {
+      "en": "Source-preserving metadata for chapter wall-heating. See the original record for evidence and limitations."
     },
     "records": [
       {
@@ -768,7 +777,7 @@
     },
     "verification_scope": "Metadata conversion only. Saved results are inherited evidence; no new scientific execution or full-text review."
   },
-  "description": "Metadata record describing an atlas chapter resource. Source-preserving metadata for chapter wall-heating. See the original record for evidence and limitations.",
+  "description": "NaN metadata entry for the chapter \"Wall heating: numerical overheating in Noh flow and at reflecting walls\". Linked methods: Rusanov / local Lax–Friedrichs flux; Heun / SSPRK(2,2); MUSCL reconstruction; Minmod. Linked code: Noh shocks: zero-pressure planar, cylindrical and spherical flow; Noh problem: an actual 2D Cartesian Euler calculation; Sedov–Taylor point blast: lightweight spherical-radial validation; Two-dimensional absorber shadow and M1 transport; Opposing beams and information loss in the M1 closure; Saltzman-type skew-grid piston: 2D Euler and ALE; Rusanov / local Lax–Friedrichs flux — code and checks; Double Mach reflection: lightweight grid verification; Mach3 forward step: wall budgets and grid verification; Late Orszag-Tang: independent reference and compression structure; Circular Alfven wave: full-state refinement; Magnetic loop: independent 2D reference and refinement; Guderley converging shock: lightweight spherical-radial verification; Re100 lid-driven cavity: Ghia centerline comparison; Nonperiodic wall MMS: velocity, shear and pressure operator; KH initial growth in a smooth periodic shear layer; RT initial growth in smooth Boussinesq double layers; ALE scalar transport on genuinely nonuniform moving cells; Su–Olson transport with an independently published analytical table; Heun / SSPRK(2,2) — code and checks; Shu–Osher: independent reference and mesh refinement; Euler double rarefaction: positivity at every stage; Low-Mach isentropic vortex: preconditioned Roe flux verification; Brio–Wu: HLLD and a conservatively restricted numerical reference; Zalesak-type 2D rotation: conservation, bounds and shape error; SRHD symmetric two-shock collision; SRMHD finite-amplitude circularly polarized Alfvén wave; MUSCL reconstruction — code and checks; Minmod — code and checks. Scope of linked resources: An original small 1D finite-volume code solves zero-pressure Noh flow in planar, cylindrical and spherical symmetry. Grids 64/128/256/512 measure full-domain error, origin heating, shock location and budgets, and compare spherical boundary-inflow time-quadrature error with its analytic identity.",
   "developed_by": [
     "Hiroshi Koyama (NaN metadata)"
   ],
@@ -781,6 +790,12 @@
         "access_level": "Open"
       }
     },
+    "citation": {
+      "scope": "Metadata entry; underlying sources retain their own authorship and citations.",
+      "title": "Wall heating: numerical overheating in Noh flow and at reflecting walls",
+      "url": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#nma-chapter-wall-heating"
+    },
+    "coverage": "Resource metadata for chapter wall-heating. Original Japanese/English records and scientific evidence scope are retained.",
     "discoverability": {
       "authors": [
         {
@@ -843,12 +858,13 @@
         "updated_date": "2026-12-21"
       },
       "dataset_description": {
-        "dataset_summary": "Metadata record for chapter wall-heating. Original scientific scope and rights are retained.",
+        "dataset_summary": "NaN metadata entry for the chapter \"Wall heating: numerical overheating in Noh flow and at reflecting walls\". Linked methods: Rusanov / local Lax–Friedrichs flux; Heun / SSPRK(2,2); MUSCL reconstruction; Minmod. Linked code: Noh shocks: zero-pressure planar, cylindrical and spherical flow; Noh problem: an actual 2D Cartesian Euler calculation; Sedov–Taylor point blast: lightweight spherical-radial validation; Two-dimensional absorber shadow and M1 transport; Opposing beams and information loss in the M1 closure; Saltzman-type skew-grid piston: 2D Euler and ALE; Rusanov / local Lax–Friedrichs flux — code and checks; Double Mach reflection: lightweight grid verification; Mach3 forward step: wall budgets and grid verification; Late Orszag-Tang: independent reference and compression structure; Circular Alfven wave: full-state refinement; Magnetic loop: independent 2D reference and refinement; Guderley converging shock: lightweight spherical-radial verification; Re100 lid-driven cavity: Ghia centerline comparison; Nonperiodic wall MMS: velocity, shear and pressure operator; KH initial growth in a smooth periodic shear layer; RT initial growth in smooth Boussinesq double layers; ALE scalar transport on genuinely nonuniform moving cells; Su–Olson transport with an independently published analytical table; Heun / SSPRK(2,2) — code and checks; Shu–Osher: independent reference and mesh refinement; Euler double rarefaction: positivity at every stage; Low-Mach isentropic vortex: preconditioned Roe flux verification; Brio–Wu: HLLD and a conservatively restricted numerical reference; Zalesak-type 2D rotation: conservation, bounds and shape error; SRHD symmetric two-shock collision; SRMHD finite-amplitude circularly polarized Alfvén wave; MUSCL reconstruction — code and checks; Minmod — code and checks. Scope of linked resources: An original small 1D finite-volume code solves zero-pressure Noh flow in planar, cylindrical and spherical symmetry. Grids 64/128/256/512 measure full-domain error, origin heating, shock location and budgets, and compare spherical boundary-inflow time-quadrature error with its analytic identity.",
         "keywords": [
           "chapter",
           "wall-heating",
           "Wall heating：Noh問題と反射壁の数値的な過熱",
-          "Wall heating: numerical overheating in Noh flow and at reflecting walls"
+          "Wall heating: numerical overheating in Noh flow and at reflecting walls",
+          "nma-chapter-wall-heating"
         ]
       },
       "dataset_publisher": {
@@ -878,12 +894,36 @@
         "state": "Published"
       }
     },
+    "encoding": "UTF-8",
+    "formats": [
+      "JSON",
+      "Markdown"
+    ],
+    "product_type": "Data",
+    "schema_fields": [
+      "xCard",
+      "id",
+      "name",
+      "description",
+      "science",
+      "keywords",
+      "developed_by",
+      "persistent_id",
+      "relationships",
+      "io_contract",
+      "extension",
+      "atlas"
+    ],
     "supports_accessibility": "Yes",
     "supports_ai_usability": "No",
     "supports_discoverability": "Yes",
     "supports_governed_use": "No",
     "supports_interoperability": "No",
-    "supports_reusability": "No"
+    "supports_reusability": "No",
+    "use_governance": {
+      "policy_url": "https://hrkoyama.github.io/rights/",
+      "scope": "Consult original per-resource terms before reuse. No blanket permission for AI training or third-party redistribution is inferred."
+    }
   },
   "id": "nma-chapter-wall-heating",
   "io_contract": {
@@ -904,11 +944,21 @@
     "chapter",
     "wall-heating",
     "Wall heating：Noh問題と反射壁の数値的な過熱",
-    "Wall heating: numerical overheating in Noh flow and at reflecting walls"
+    "Wall heating: numerical overheating in Noh flow and at reflecting walls",
+    "nma-chapter-wall-heating"
   ],
   "last_updated": "2026-12-21",
+  "license": {
+    "name": "Per-resource terms; no blanket license asserted",
+    "spdx_id": "NOASSERTION",
+    "url": "https://hrkoyama.github.io/rights/"
+  },
   "name": "Wall heating: numerical overheating in Noh flow and at reflecting walls",
   "persistent_id": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#nma-chapter-wall-heating",
+  "provider": {
+    "organization": "NaN — Numerical Methods Atlas",
+    "url": "https://hrkoyama.github.io/numerical-methods-atlas/"
+  },
   "relationships": [],
   "science": [
     "applied-mathematics",
@@ -925,7 +975,7 @@
 
 # Wall heating: numerical overheating in Noh flow and at reflecting walls
 
-Metadata record describing an atlas chapter resource. Source-preserving metadata for chapter wall-heating. See the original record for evidence and limitations.
+NaN metadata entry for the chapter "Wall heating: numerical overheating in Noh flow and at reflecting walls". Linked methods: Rusanov / local Lax–Friedrichs flux; Heun / SSPRK(2,2); MUSCL reconstruction; Minmod. Linked code: Noh shocks: zero-pressure planar, cylindrical and spherical flow; Noh problem: an actual 2D Cartesian Euler calculation; Sedov–Taylor point blast: lightweight spherical-radial validation; Two-dimensional absorber shadow and M1 transport; Opposing beams and information loss in the M1 closure; Saltzman-type skew-grid piston: 2D Euler and ALE; Rusanov / local Lax–Friedrichs flux — code and checks; Double Mach reflection: lightweight grid verification; Mach3 forward step: wall budgets and grid verification; Late Orszag-Tang: independent reference and compression structure; Circular Alfven wave: full-state refinement; Magnetic loop: independent 2D reference and refinement; Guderley converging shock: lightweight spherical-radial verification; Re100 lid-driven cavity: Ghia centerline comparison; Nonperiodic wall MMS: velocity, shear and pressure operator; KH initial growth in a smooth periodic shear layer; RT initial growth in smooth Boussinesq double layers; ALE scalar transport on genuinely nonuniform moving cells; Su–Olson transport with an independently published analytical table; Heun / SSPRK(2,2) — code and checks; Shu–Osher: independent reference and mesh refinement; Euler double rarefaction: positivity at every stage; Low-Mach isentropic vortex: preconditioned Roe flux verification; Brio–Wu: HLLD and a conservatively restricted numerical reference; Zalesak-type 2D rotation: conservation, bounds and shape error; SRHD symmetric two-shock collision; SRMHD finite-amplitude circularly polarized Alfvén wave; MUSCL reconstruction — code and checks; Minmod — code and checks. Scope of linked resources: An original small 1D finite-volume code solves zero-pressure Noh flow in planar, cylindrical and spherical symmetry. Grids 64/128/256/512 measure full-domain error, origin heating, shock location and budgets, and compare spherical boundary-inflow time-quadrature error with its analytic identity.
 
 ## Identity and scope
 

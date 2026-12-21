@@ -2,9 +2,14 @@
 {
   "atlas": {
     "description": {
-      "en": "Separate one displayed path from12,288fixed ensemble paths.",
+      "en": "Metadata record describing an atlas case resource. Separate one displayed path from12,288fixed ensemble paths. These additional validation supplements are managed separately from the common 22-example registry. Receipts cover independent ZIP extraction, tests and every fixed input within each group. Changes of settings, methods or step sizes do not add independent physical problems. Use immigration6, per-particle death1 and observations0/0.5/2/4. Compare initial0,5 and nominal stationary Poisson(6), two seeds each and2,048paths per record.",
       "ja": "1本の軌跡と12,288本の固定アンサンブルを分けて検証します。"
     },
+    "discovery_description_sources": [
+      "/atlas/name",
+      "/atlas/records/0/scope",
+      "/atlas/records/0/assumptions"
+    ],
     "identity": {
       "current_revision": "00",
       "id": "NMA-C-000077",
@@ -98,6 +103,10 @@
     "name": {
       "en": "Immigration–death SSA: exact transient laws",
       "ja": "移入–死亡SSA：有限時刻の厳密分布"
+    },
+    "original_metadata_description": {
+      "en": "Separate one displayed path from12,288fixed ensemble paths.",
+      "ja": "1本の軌跡と12,288本の固定アンサンブルを分けて検証します。"
     },
     "records": [
       {
@@ -5945,7 +5954,7 @@
     },
     "verification_scope": "Metadata conversion only. Saved results are inherited evidence; no new scientific execution or full-text review."
   },
-  "description": "Metadata record describing an atlas case resource. Separate one displayed path from12,288fixed ensemble paths.",
+  "description": "Metadata record describing an atlas case resource. Separate one displayed path from12,288fixed ensemble paths. These additional validation supplements are managed separately from the common 22-example registry. Receipts cover independent ZIP extraction, tests and every fixed input within each group. Changes of settings, methods or step sizes do not add independent physical problems. Use immigration6, per-particle death1 and observations0/0.5/2/4. Compare initial0,5 and nominal stationary Poisson(6), two seeds each and2,048paths per record.",
   "developed_by": [
     "Hiroshi Koyama (NaN metadata)"
   ],
@@ -5958,6 +5967,12 @@
         "access_level": "Open"
       }
     },
+    "citation": {
+      "scope": "Metadata entry; underlying sources retain their own authorship and citations.",
+      "title": "Immigration–death SSA: exact transient laws",
+      "url": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#NMA-C-000077"
+    },
+    "coverage": "Resource metadata for case immigration-death-ssa. Original Japanese/English records and scientific evidence scope are retained.",
     "discoverability": {
       "authors": [
         {
@@ -6020,13 +6035,14 @@
         "updated_date": "2026-12-21"
       },
       "dataset_description": {
-        "dataset_summary": "Metadata record for case immigration-death-ssa. Original scientific scope and rights are retained.",
+        "dataset_summary": "Metadata record describing an atlas case resource. Separate one displayed path from12,288fixed ensemble paths. These additional validation supplements are managed separately from the common 22-example registry. Receipts cover independent ZIP extraction, tests and every fixed input within each group. Changes of settings, methods or step sizes do not add independent physical problems. Use immigration6, per-particle death1 and observations0/0.5/2/4. Compare initial0,5 and nominal stationary Poisson(6), two seeds each and2,048paths per record.",
         "keywords": [
           "case",
           "immigration-death-ssa",
           "移入–死亡SSA：有限時刻の厳密分布",
           "Immigration–death SSA: exact transient laws",
-          "gillespie-ssa"
+          "gillespie-ssa",
+          "NMA-C-000077"
         ]
       },
       "dataset_publisher": {
@@ -6056,12 +6072,36 @@
         "state": "Published"
       }
     },
+    "encoding": "UTF-8",
+    "formats": [
+      "JSON",
+      "Markdown"
+    ],
+    "product_type": "Data",
+    "schema_fields": [
+      "xCard",
+      "id",
+      "name",
+      "description",
+      "science",
+      "keywords",
+      "developed_by",
+      "persistent_id",
+      "relationships",
+      "io_contract",
+      "extension",
+      "atlas"
+    ],
     "supports_accessibility": "Yes",
     "supports_ai_usability": "No",
     "supports_discoverability": "Yes",
     "supports_governed_use": "No",
     "supports_interoperability": "No",
-    "supports_reusability": "No"
+    "supports_reusability": "No",
+    "use_governance": {
+      "policy_url": "https://hrkoyama.github.io/rights/",
+      "scope": "Consult original per-resource terms before reuse. No blanket permission for AI training or third-party redistribution is inferred."
+    }
   },
   "id": "NMA-C-000077",
   "io_contract": {
@@ -6083,11 +6123,21 @@
     "immigration-death-ssa",
     "移入–死亡SSA：有限時刻の厳密分布",
     "Immigration–death SSA: exact transient laws",
-    "gillespie-ssa"
+    "gillespie-ssa",
+    "NMA-C-000077"
   ],
   "last_updated": "2026-12-21",
+  "license": {
+    "name": "Per-resource terms; no blanket license asserted",
+    "spdx_id": "NOASSERTION",
+    "url": "https://hrkoyama.github.io/rights/"
+  },
   "name": "Immigration–death SSA: exact transient laws",
   "persistent_id": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#NMA-C-000077",
+  "provider": {
+    "organization": "NaN — Numerical Methods Atlas",
+    "url": "https://hrkoyama.github.io/numerical-methods-atlas/"
+  },
   "relationships": [
     {
       "target": "NMA-P-000065",
@@ -6120,7 +6170,7 @@
 
 # Immigration–death SSA: exact transient laws
 
-Metadata record describing an atlas case resource. Separate one displayed path from12,288fixed ensemble paths.
+Metadata record describing an atlas case resource. Separate one displayed path from12,288fixed ensemble paths. These additional validation supplements are managed separately from the common 22-example registry. Receipts cover independent ZIP extraction, tests and every fixed input within each group. Changes of settings, methods or step sizes do not add independent physical problems. Use immigration6, per-particle death1 and observations0/0.5/2/4. Compare initial0,5 and nominal stationary Poisson(6), two seeds each and2,048paths per record.
 
 ## Identity and scope
 

@@ -2,9 +2,14 @@
 {
   "atlas": {
     "description": {
-      "en": "Separate effectiveDOF,momentum covariance,transient distributions and time correlations.",
+      "en": "Metadata record describing an atlas case resource. Separate effectiveDOF,momentum covariance,transient distributions and time correlations. These additional validation supplements are managed separately from the common 22-example registry. Receipts cover independent ZIP extraction, tests and every fixed input within each group. Changes of settings, methods or step sizes do not add independent physical problems. Use three1Dparticles of masses1/2/3 in one common harmonic potential. No constraints,COM,COM-relative and a redundant-row equivalent have f3/2/1/1,each with1,024replicas.",
       "ja": "有効自由度、運動量共分散、過渡分布と時間相関を分けて検証します。"
     },
+    "discovery_description_sources": [
+      "/atlas/name",
+      "/atlas/records/0/scope",
+      "/atlas/records/0/assumptions"
+    ],
     "identity": {
       "current_revision": "00",
       "id": "NMA-C-000125",
@@ -98,6 +103,10 @@
     "name": {
       "en": "Constraints,centre-of-mass removal and canonical statistics",
       "ja": "拘束・重心除去と正準統計"
+    },
+    "original_metadata_description": {
+      "en": "Separate effectiveDOF,momentum covariance,transient distributions and time correlations.",
+      "ja": "有効自由度、運動量共分散、過渡分布と時間相関を分けて検証します。"
     },
     "records": [
       {
@@ -11942,7 +11951,7 @@
     },
     "verification_scope": "Metadata conversion only. Saved results are inherited evidence; no new scientific execution or full-text review."
   },
-  "description": "Metadata record describing an atlas case resource. Separate effectiveDOF,momentum covariance,transient distributions and time correlations.",
+  "description": "Metadata record describing an atlas case resource. Separate effectiveDOF,momentum covariance,transient distributions and time correlations. These additional validation supplements are managed separately from the common 22-example registry. Receipts cover independent ZIP extraction, tests and every fixed input within each group. Changes of settings, methods or step sizes do not add independent physical problems. Use three1Dparticles of masses1/2/3 in one common harmonic potential. No constraints,COM,COM-relative and a redundant-row equivalent have f3/2/1/1,each with1,024replicas.",
   "developed_by": [
     "Hiroshi Koyama (NaN metadata)"
   ],
@@ -11955,6 +11964,12 @@
         "access_level": "Open"
       }
     },
+    "citation": {
+      "scope": "Metadata entry; underlying sources retain their own authorship and citations.",
+      "title": "Constraints,centre-of-mass removal and canonical statistics",
+      "url": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#NMA-C-000125"
+    },
+    "coverage": "Resource metadata for case projected-canonical-dof. Original Japanese/English records and scientific evidence scope are retained.",
     "discoverability": {
       "authors": [
         {
@@ -12017,14 +12032,15 @@
         "updated_date": "2026-12-21"
       },
       "dataset_description": {
-        "dataset_summary": "Metadata record for case projected-canonical-dof. Original scientific scope and rights are retained.",
+        "dataset_summary": "Metadata record describing an atlas case resource. Separate effectiveDOF,momentum covariance,transient distributions and time correlations. These additional validation supplements are managed separately from the common 22-example registry. Receipts cover independent ZIP extraction, tests and every fixed input within each group. Changes of settings, methods or step sizes do not add independent physical problems. Use three1Dparticles of masses1/2/3 in one common harmonic potential. No constraints,COM,COM-relative and a redundant-row equivalent have f3/2/1/1,each with1,024replicas.",
         "keywords": [
           "case",
           "projected-canonical-dof",
           "拘束・重心除去と正準統計",
           "Constraints,centre-of-mass removal and canonical statistics",
           "langevin-thermostat",
-          "stochastic-velocity-rescaling"
+          "stochastic-velocity-rescaling",
+          "NMA-C-000125"
         ]
       },
       "dataset_publisher": {
@@ -12054,12 +12070,36 @@
         "state": "Published"
       }
     },
+    "encoding": "UTF-8",
+    "formats": [
+      "JSON",
+      "Markdown"
+    ],
+    "product_type": "Data",
+    "schema_fields": [
+      "xCard",
+      "id",
+      "name",
+      "description",
+      "science",
+      "keywords",
+      "developed_by",
+      "persistent_id",
+      "relationships",
+      "io_contract",
+      "extension",
+      "atlas"
+    ],
     "supports_accessibility": "Yes",
     "supports_ai_usability": "No",
     "supports_discoverability": "Yes",
     "supports_governed_use": "No",
     "supports_interoperability": "No",
-    "supports_reusability": "No"
+    "supports_reusability": "No",
+    "use_governance": {
+      "policy_url": "https://hrkoyama.github.io/rights/",
+      "scope": "Consult original per-resource terms before reuse. No blanket permission for AI training or third-party redistribution is inferred."
+    }
   },
   "id": "NMA-C-000125",
   "io_contract": {
@@ -12082,11 +12122,21 @@
     "拘束・重心除去と正準統計",
     "Constraints,centre-of-mass removal and canonical statistics",
     "langevin-thermostat",
-    "stochastic-velocity-rescaling"
+    "stochastic-velocity-rescaling",
+    "NMA-C-000125"
   ],
   "last_updated": "2026-12-21",
+  "license": {
+    "name": "Per-resource terms; no blanket license asserted",
+    "spdx_id": "NOASSERTION",
+    "url": "https://hrkoyama.github.io/rights/"
+  },
   "name": "Constraints,centre-of-mass removal and canonical statistics",
   "persistent_id": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#NMA-C-000125",
+  "provider": {
+    "organization": "NaN — Numerical Methods Atlas",
+    "url": "https://hrkoyama.github.io/numerical-methods-atlas/"
+  },
   "relationships": [
     {
       "target": "NMA-P-000124",
@@ -12124,7 +12174,7 @@
 
 # Constraints,centre-of-mass removal and canonical statistics
 
-Metadata record describing an atlas case resource. Separate effectiveDOF,momentum covariance,transient distributions and time correlations.
+Metadata record describing an atlas case resource. Separate effectiveDOF,momentum covariance,transient distributions and time correlations. These additional validation supplements are managed separately from the common 22-example registry. Receipts cover independent ZIP extraction, tests and every fixed input within each group. Changes of settings, methods or step sizes do not add independent physical problems. Use three1Dparticles of masses1/2/3 in one common harmonic potential. No constraints,COM,COM-relative and a redundant-row equivalent have f3/2/1/1,each with1,024replicas.
 
 ## Identity and scope
 

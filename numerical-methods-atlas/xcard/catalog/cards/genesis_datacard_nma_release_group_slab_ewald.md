@@ -2,8 +2,15 @@
 {
   "atlas": {
     "description": {
-      "en": "Source-preserving metadata for release-group slab-ewald. See the original record for evidence and limitations."
+      "en": "NaN metadata entry for the release group \"Neutral slabs: corrected3P and genuine2P references\". Freeze rectangular boxes and the nonperiodic-z branch; compare the Yeh–Berkowitz correction with a genuine2P reference including self and zero modes. Published edition: 2026-11-23. Fixed case identifiers: neutral-slab-yb. Tests reported by the existing release record: 17."
     },
+    "discovery_description_sources": [
+      "/atlas/name",
+      "/atlas/records/0/intro",
+      "/atlas/records/0/edition",
+      "/atlas/records/0/case_ids",
+      "/atlas/records/0/passed_tests"
+    ],
     "legacy_id": "slab-ewald",
     "metadata_author_scope": "Authors/contact describe the atlas metadata, not authorship of third-party publications or software.",
     "missing_metadata": [
@@ -18,6 +25,9 @@
     "name": {
       "en": "Neutral slabs: corrected3P and genuine2P references",
       "ja": "中性スラブ：3周期補正と真の2周期参照"
+    },
+    "original_metadata_description": {
+      "en": "Source-preserving metadata for release-group slab-ewald. See the original record for evidence and limitations."
     },
     "records": [
       {
@@ -60,7 +70,7 @@
     "urls": {},
     "verification_scope": "Metadata conversion only. Saved results are inherited evidence; no new scientific execution or full-text review."
   },
-  "description": "Metadata record describing an atlas release-group resource. Source-preserving metadata for release-group slab-ewald. See the original record for evidence and limitations.",
+  "description": "NaN metadata entry for the release group \"Neutral slabs: corrected3P and genuine2P references\". Freeze rectangular boxes and the nonperiodic-z branch; compare the Yeh–Berkowitz correction with a genuine2P reference including self and zero modes. Published edition: 2026-11-23. Fixed case identifiers: neutral-slab-yb. Tests reported by the existing release record: 17.",
   "developed_by": [
     "Hiroshi Koyama (NaN metadata)"
   ],
@@ -73,6 +83,12 @@
         "access_level": "Open"
       }
     },
+    "citation": {
+      "scope": "Metadata entry; underlying sources retain their own authorship and citations.",
+      "title": "Neutral slabs: corrected3P and genuine2P references",
+      "url": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#nma-release-group-slab-ewald"
+    },
+    "coverage": "Resource metadata for release-group slab-ewald. Original Japanese/English records and scientific evidence scope are retained.",
     "discoverability": {
       "authors": [
         {
@@ -135,12 +151,13 @@
         "updated_date": "2026-12-21"
       },
       "dataset_description": {
-        "dataset_summary": "Metadata record for release-group slab-ewald. Original scientific scope and rights are retained.",
+        "dataset_summary": "NaN metadata entry for the release group \"Neutral slabs: corrected3P and genuine2P references\". Freeze rectangular boxes and the nonperiodic-z branch; compare the Yeh–Berkowitz correction with a genuine2P reference including self and zero modes. Published edition: 2026-11-23. Fixed case identifiers: neutral-slab-yb. Tests reported by the existing release record: 17.",
         "keywords": [
           "release-group",
           "slab-ewald",
           "中性スラブ：3周期補正と真の2周期参照",
-          "Neutral slabs: corrected3P and genuine2P references"
+          "Neutral slabs: corrected3P and genuine2P references",
+          "nma-release-group-slab-ewald"
         ]
       },
       "dataset_publisher": {
@@ -170,12 +187,36 @@
         "state": "Published"
       }
     },
+    "encoding": "UTF-8",
+    "formats": [
+      "JSON",
+      "Markdown"
+    ],
+    "product_type": "Data",
+    "schema_fields": [
+      "xCard",
+      "id",
+      "name",
+      "description",
+      "science",
+      "keywords",
+      "developed_by",
+      "persistent_id",
+      "relationships",
+      "io_contract",
+      "extension",
+      "atlas"
+    ],
     "supports_accessibility": "Yes",
     "supports_ai_usability": "No",
     "supports_discoverability": "Yes",
     "supports_governed_use": "No",
     "supports_interoperability": "No",
-    "supports_reusability": "No"
+    "supports_reusability": "No",
+    "use_governance": {
+      "policy_url": "https://hrkoyama.github.io/rights/",
+      "scope": "Consult original per-resource terms before reuse. No blanket permission for AI training or third-party redistribution is inferred."
+    }
   },
   "id": "nma-release-group-slab-ewald",
   "io_contract": {
@@ -196,11 +237,21 @@
     "release-group",
     "slab-ewald",
     "中性スラブ：3周期補正と真の2周期参照",
-    "Neutral slabs: corrected3P and genuine2P references"
+    "Neutral slabs: corrected3P and genuine2P references",
+    "nma-release-group-slab-ewald"
   ],
   "last_updated": "2026-12-21",
+  "license": {
+    "name": "Per-resource terms; no blanket license asserted",
+    "spdx_id": "NOASSERTION",
+    "url": "https://hrkoyama.github.io/rights/"
+  },
   "name": "Neutral slabs: corrected3P and genuine2P references",
   "persistent_id": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#nma-release-group-slab-ewald",
+  "provider": {
+    "organization": "NaN — Numerical Methods Atlas",
+    "url": "https://hrkoyama.github.io/numerical-methods-atlas/"
+  },
   "relationships": [],
   "science": [
     "applied-mathematics",
@@ -217,7 +268,7 @@
 
 # Neutral slabs: corrected3P and genuine2P references
 
-Metadata record describing an atlas release-group resource. Source-preserving metadata for release-group slab-ewald. See the original record for evidence and limitations.
+NaN metadata entry for the release group "Neutral slabs: corrected3P and genuine2P references". Freeze rectangular boxes and the nonperiodic-z branch; compare the Yeh–Berkowitz correction with a genuine2P reference including self and zero modes. Published edition: 2026-11-23. Fixed case identifiers: neutral-slab-yb. Tests reported by the existing release record: 17.
 
 ## Identity and scope
 

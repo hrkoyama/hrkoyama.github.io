@@ -2,9 +2,14 @@
 {
   "atlas": {
     "description": {
-      "en": "Compare discontinuous-coefficient FV with independent P1 reference fields, separating linear-system residual/forward errors from continuum error.",
+      "en": "Metadata record describing an atlas case resource. Compare discontinuous-coefficient FV with independent P1 reference fields, separating linear-system residual/forward errors from continuum error. These additional validation supplements are managed separately from the common 22-example registry. Receipts cover independent ZIP extraction, tests and every fixed input within each group. Changes of settings, methods or step sizes do not add independent physical problems. Unit square, zero Dirichlet, f=1, diagonal quadrants100/others1, N16/32/64; reference P1 meshes128/192.",
       "ja": "不連続係数のFV解を独立なP1参照と比較し、線形系の残差・前進誤差と連続問題の誤差を分けます。"
     },
+    "discovery_description_sources": [
+      "/atlas/name",
+      "/atlas/records/0/scope",
+      "/atlas/records/0/assumptions"
+    ],
     "identity": {
       "current_revision": "00",
       "id": "NMA-C-000022",
@@ -83,6 +88,10 @@
     "name": {
       "en": "Checkerboard diffusion: shared flux, MG and AMG",
       "ja": "係数ジャンプ拡散：共有流束とMG・AMG"
+    },
+    "original_metadata_description": {
+      "en": "Compare discontinuous-coefficient FV with independent P1 reference fields, separating linear-system residual/forward errors from continuum error.",
+      "ja": "不連続係数のFV解を独立なP1参照と比較し、線形系の残差・前進誤差と連続問題の誤差を分けます。"
     },
     "records": [
       {
@@ -1552,7 +1561,7 @@
     },
     "verification_scope": "Metadata conversion only. Saved results are inherited evidence; no new scientific execution or full-text review."
   },
-  "description": "Metadata record describing an atlas case resource. Compare discontinuous-coefficient FV with independent P1 reference fields, separating linear-system residual/forward errors from continuum error.",
+  "description": "Metadata record describing an atlas case resource. Compare discontinuous-coefficient FV with independent P1 reference fields, separating linear-system residual/forward errors from continuum error. These additional validation supplements are managed separately from the common 22-example registry. Receipts cover independent ZIP extraction, tests and every fixed input within each group. Changes of settings, methods or step sizes do not add independent physical problems. Unit square, zero Dirichlet, f=1, diagonal quadrants100/others1, N16/32/64; reference P1 meshes128/192.",
   "developed_by": [
     "Hiroshi Koyama (NaN metadata)"
   ],
@@ -1565,6 +1574,12 @@
         "access_level": "Open"
       }
     },
+    "citation": {
+      "scope": "Metadata entry; underlying sources retain their own authorship and citations.",
+      "title": "Checkerboard diffusion: shared flux, MG and AMG",
+      "url": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#NMA-C-000022"
+    },
+    "coverage": "Resource metadata for case checkerboard-diffusion. Original Japanese/English records and scientific evidence scope are retained.",
     "discoverability": {
       "authors": [
         {
@@ -1627,7 +1642,7 @@
         "updated_date": "2026-12-21"
       },
       "dataset_description": {
-        "dataset_summary": "Metadata record for case checkerboard-diffusion. Original scientific scope and rights are retained.",
+        "dataset_summary": "Metadata record describing an atlas case resource. Compare discontinuous-coefficient FV with independent P1 reference fields, separating linear-system residual/forward errors from continuum error. These additional validation supplements are managed separately from the common 22-example registry. Receipts cover independent ZIP extraction, tests and every fixed input within each group. Changes of settings, methods or step sizes do not add independent physical problems. Unit square, zero Dirichlet, f=1, diagonal quadrants100/others1, N16/32/64; reference P1 meshes128/192.",
         "keywords": [
           "case",
           "checkerboard-diffusion",
@@ -1635,7 +1650,8 @@
           "Checkerboard diffusion: shared flux, MG and AMG",
           "multigrid",
           "amg",
-          "cg"
+          "cg",
+          "NMA-C-000022"
         ]
       },
       "dataset_publisher": {
@@ -1665,12 +1681,36 @@
         "state": "Published"
       }
     },
+    "encoding": "UTF-8",
+    "formats": [
+      "JSON",
+      "Markdown"
+    ],
+    "product_type": "Data",
+    "schema_fields": [
+      "xCard",
+      "id",
+      "name",
+      "description",
+      "science",
+      "keywords",
+      "developed_by",
+      "persistent_id",
+      "relationships",
+      "io_contract",
+      "extension",
+      "atlas"
+    ],
     "supports_accessibility": "Yes",
     "supports_ai_usability": "No",
     "supports_discoverability": "Yes",
     "supports_governed_use": "No",
     "supports_interoperability": "No",
-    "supports_reusability": "No"
+    "supports_reusability": "No",
+    "use_governance": {
+      "policy_url": "https://hrkoyama.github.io/rights/",
+      "scope": "Consult original per-resource terms before reuse. No blanket permission for AI training or third-party redistribution is inferred."
+    }
   },
   "id": "NMA-C-000022",
   "io_contract": {
@@ -1694,11 +1734,21 @@
     "Checkerboard diffusion: shared flux, MG and AMG",
     "multigrid",
     "amg",
-    "cg"
+    "cg",
+    "NMA-C-000022"
   ],
   "last_updated": "2026-12-21",
+  "license": {
+    "name": "Per-resource terms; no blanket license asserted",
+    "spdx_id": "NOASSERTION",
+    "url": "https://hrkoyama.github.io/rights/"
+  },
   "name": "Checkerboard diffusion: shared flux, MG and AMG",
   "persistent_id": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#NMA-C-000022",
+  "provider": {
+    "organization": "NaN — Numerical Methods Atlas",
+    "url": "https://hrkoyama.github.io/numerical-methods-atlas/"
+  },
   "relationships": [
     {
       "target": "NMA-P-000022",
@@ -1741,7 +1791,7 @@
 
 # Checkerboard diffusion: shared flux, MG and AMG
 
-Metadata record describing an atlas case resource. Compare discontinuous-coefficient FV with independent P1 reference fields, separating linear-system residual/forward errors from continuum error.
+Metadata record describing an atlas case resource. Compare discontinuous-coefficient FV with independent P1 reference fields, separating linear-system residual/forward errors from continuum error. These additional validation supplements are managed separately from the common 22-example registry. Receipts cover independent ZIP extraction, tests and every fixed input within each group. Changes of settings, methods or step sizes do not add independent physical problems. Unit square, zero Dirichlet, f=1, diagonal quadrants100/others1, N16/32/64; reference P1 meshes128/192.
 
 ## Identity and scope
 

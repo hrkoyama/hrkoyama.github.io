@@ -3,8 +3,16 @@
   "atlas": {
     "bibliographic_key": "10.1137/0913035",
     "description": {
-      "en": "Source-preserving metadata for bibliography c97b983e3fcc5558bc4b645d. See the original record for evidence and limitations."
+      "en": "NaN metadata entry for the bibliography \"Bi-CGSTAB: A Fast and Smoothly Converging Variant of Bi-CG for the Solution of Nonsymmetric Linear Systems\". Authors as recorded: H. A. van der Vorst. Publication year: 1992. Publication venue: SIAM Journal on Scientific and Statistical Computing. DOI: 10.1137/0913035. Recorded source review scope: Checked publisher metadata and abstract: vol.13(2), pp.631–644, 1992. No full-paper reading or numerical-reproduction claim. Equations were checked against the separately cited author lecture/Netlib material and dated published code. This is a bibliographic metadata record; it does not grant access or assert reproduction of the cited work."
     },
+    "discovery_description_sources": [
+      "/atlas/name",
+      "/atlas/records/0/author",
+      "/atlas/records/0/year",
+      "/atlas/records/0/journal",
+      "/atlas/records/0/doi",
+      "/atlas/records/0/source_review/scope"
+    ],
     "legacy_id": "c97b983e3fcc5558bc4b645d",
     "metadata_author_scope": "Authors/contact describe the atlas metadata, not authorship of third-party publications or software.",
     "missing_metadata": [
@@ -18,6 +26,9 @@
     },
     "name": {
       "en": "Bi-CGSTAB: A Fast and Smoothly Converging Variant of Bi-CG for the Solution of Nonsymmetric Linear Systems"
+    },
+    "original_metadata_description": {
+      "en": "Source-preserving metadata for bibliography c97b983e3fcc5558bc4b645d. See the original record for evidence and limitations."
     },
     "records": [
       {
@@ -59,7 +70,7 @@
     "urls": {},
     "verification_scope": "Metadata conversion only. Saved results are inherited evidence; no new scientific execution or full-text review."
   },
-  "description": "Metadata record describing an atlas bibliography resource. Source-preserving metadata for bibliography c97b983e3fcc5558bc4b645d. See the original record for evidence and limitations.",
+  "description": "NaN metadata entry for the bibliography \"Bi-CGSTAB: A Fast and Smoothly Converging Variant of Bi-CG for the Solution of Nonsymmetric Linear Systems\". Authors as recorded: H. A. van der Vorst. Publication year: 1992. Publication venue: SIAM Journal on Scientific and Statistical Computing. DOI: 10.1137/0913035. Recorded source review scope: Checked publisher metadata and abstract: vol.13(2), pp.631–644, 1992. No full-paper reading or numerical-reproduction claim. Equations were checked against the separately cited author lecture/Netlib material and dated published code. This is a bibliographic metadata record; it does not grant access or assert reproduction of the cited work.",
   "developed_by": [
     "Hiroshi Koyama (NaN metadata)"
   ],
@@ -72,6 +83,12 @@
         "access_level": "Open"
       }
     },
+    "citation": {
+      "scope": "Metadata entry; underlying sources retain their own authorship and citations.",
+      "title": "Bi-CGSTAB: A Fast and Smoothly Converging Variant of Bi-CG for the Solution of Nonsymmetric Linear Systems",
+      "url": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#nma-bibliography-c97b983e3fcc5558bc4b645d"
+    },
+    "coverage": "Resource metadata for bibliography c97b983e3fcc5558bc4b645d. Original Japanese/English records and scientific evidence scope are retained.",
     "discoverability": {
       "authors": [
         {
@@ -134,11 +151,12 @@
         "updated_date": "2026-12-21"
       },
       "dataset_description": {
-        "dataset_summary": "Metadata record for bibliography c97b983e3fcc5558bc4b645d. Original scientific scope and rights are retained.",
+        "dataset_summary": "NaN metadata entry for the bibliography \"Bi-CGSTAB: A Fast and Smoothly Converging Variant of Bi-CG for the Solution of Nonsymmetric Linear Systems\". Authors as recorded: H. A. van der Vorst. Publication year: 1992. Publication venue: SIAM Journal on Scientific and Statistical Computing. DOI: 10.1137/0913035. Recorded source review scope: Checked publisher metadata and abstract: vol.13(2), pp.631–644, 1992. No full-paper reading or numerical-reproduction claim. Equations were checked against the separately cited author lecture/Netlib material and dated published code. This is a bibliographic metadata record; it does not grant access or assert reproduction of the cited work.",
         "keywords": [
           "bibliography",
           "c97b983e3fcc5558bc4b645d",
-          "Bi-CGSTAB: A Fast and Smoothly Converging Variant of Bi-CG for the Solution of Nonsymmetric Linear Systems"
+          "Bi-CGSTAB: A Fast and Smoothly Converging Variant of Bi-CG for the Solution of Nonsymmetric Linear Systems",
+          "nma-bibliography-c97b983e3fcc5558bc4b645d"
         ]
       },
       "dataset_publisher": {
@@ -168,12 +186,36 @@
         "state": "Published"
       }
     },
+    "encoding": "UTF-8",
+    "formats": [
+      "JSON",
+      "Markdown"
+    ],
+    "product_type": "Data",
+    "schema_fields": [
+      "xCard",
+      "id",
+      "name",
+      "description",
+      "science",
+      "keywords",
+      "developed_by",
+      "persistent_id",
+      "relationships",
+      "io_contract",
+      "extension",
+      "atlas"
+    ],
     "supports_accessibility": "Yes",
     "supports_ai_usability": "No",
     "supports_discoverability": "Yes",
     "supports_governed_use": "No",
     "supports_interoperability": "No",
-    "supports_reusability": "No"
+    "supports_reusability": "No",
+    "use_governance": {
+      "policy_url": "https://hrkoyama.github.io/rights/",
+      "scope": "Consult original per-resource terms before reuse. No blanket permission for AI training or third-party redistribution is inferred."
+    }
   },
   "id": "nma-bibliography-c97b983e3fcc5558bc4b645d",
   "io_contract": {
@@ -193,11 +235,21 @@
   "keywords": [
     "bibliography",
     "c97b983e3fcc5558bc4b645d",
-    "Bi-CGSTAB: A Fast and Smoothly Converging Variant of Bi-CG for the Solution of Nonsymmetric Linear Systems"
+    "Bi-CGSTAB: A Fast and Smoothly Converging Variant of Bi-CG for the Solution of Nonsymmetric Linear Systems",
+    "nma-bibliography-c97b983e3fcc5558bc4b645d"
   ],
   "last_updated": "2026-12-21",
+  "license": {
+    "name": "Per-resource terms; no blanket license asserted",
+    "spdx_id": "NOASSERTION",
+    "url": "https://hrkoyama.github.io/rights/"
+  },
   "name": "Bi-CGSTAB: A Fast and Smoothly Converging Variant of Bi-CG for the Solution of Nonsymmetric Linear Systems",
   "persistent_id": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#nma-bibliography-c97b983e3fcc5558bc4b645d",
+  "provider": {
+    "organization": "NaN — Numerical Methods Atlas",
+    "url": "https://hrkoyama.github.io/numerical-methods-atlas/"
+  },
   "relationships": [],
   "science": [
     "applied-mathematics",
@@ -214,7 +266,7 @@
 
 # Bi-CGSTAB: A Fast and Smoothly Converging Variant of Bi-CG for the Solution of Nonsymmetric Linear Systems
 
-Metadata record describing an atlas bibliography resource. Source-preserving metadata for bibliography c97b983e3fcc5558bc4b645d. See the original record for evidence and limitations.
+NaN metadata entry for the bibliography "Bi-CGSTAB: A Fast and Smoothly Converging Variant of Bi-CG for the Solution of Nonsymmetric Linear Systems". Authors as recorded: H. A. van der Vorst. Publication year: 1992. Publication venue: SIAM Journal on Scientific and Statistical Computing. DOI: 10.1137/0913035. Recorded source review scope: Checked publisher metadata and abstract: vol.13(2), pp.631–644, 1992. No full-paper reading or numerical-reproduction claim. Equations were checked against the separately cited author lecture/Netlib material and dated published code. This is a bibliographic metadata record; it does not grant access or assert reproduction of the cited work.
 
 ## Identity and scope
 

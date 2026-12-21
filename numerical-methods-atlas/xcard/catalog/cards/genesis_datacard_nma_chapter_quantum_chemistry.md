@@ -2,8 +2,16 @@
 {
   "atlas": {
     "description": {
-      "en": "Source-preserving metadata for chapter quantum-chemistry. See the original record for evidence and limitations."
+      "en": "NaN metadata entry for the chapter \"Quantum chemistry and DFT: approximations and equations\". Linked methods: Schrodinger eigenproblems; Electronic-structure basis sets; Kohn–Sham density functional theory / DFT; Self-consistent field iteration / SCF; Coulomb and Hartree potentials; LDA, GGA and hybrid functionals; Band symmetry groups and irreducible representations; MP2 perturbation theory; Configuration interaction / CI; Born–Oppenheimer molecular dynamics / BOMD. Linked equations: Stationary electronic Schrödinger equation; Closed-shell Hartree–Fock equations; Local Kohn–Sham DFT; Time-dependent Kohn–Sham equations. Scope of linked resources: Fixed-nuclei nonrelativistic electronic eigenproblems; add nuclear repulsion separately. Preserve the existing hydrogenic radial examples. Additional examples are restricted to one-dimensional box/HO and two-electron FCI in at most3AOs, not general many-electron direct solvers or continuum-exact molecules. Linked code: Hydrogenic atoms: analytic references and grid refinement; Hydrogenic formulas and immutable finite-basis helium reference cards; Small 1D box and quantum harmonic-oscillator eigenpairs; A three-wave periodic projector and Fermi-occupation model; Schrodinger eigenproblems — code and checks; H₂ molecular RHF: independent reference, SCF and s-basis refinement; Periodic-He KS-LDA: Gamma, k meshes, basis and SCF; Periodic-He₂ forces: analytic derivatives, finite differences and BOMD interface; Electronic-structure basis sets — code and checks; Helium: closed-shell HF and exchange-only LDA; Immutable periodic-helium energy and force reference audit; Kohn–Sham density functional theory / DFT — code and checks; Minimal-basis H2: RHF, broken-spin UHF and finite-basis FCI; A tiny three-center H3+ RHF / MP2 / FCI example; Self-consistent field iteration / SCF — code and checks; Coulomb and Hartree potentials — code and checks; LDA, GGA and hybrid functionals — code and checks; MP2 perturbation theory — code and checks; Configuration interaction / CI — code and checks; A two-state BO / CP-type model with a short nuclear thermostat coupling; Born–Oppenheimer molecular dynamics / BOMD — code and checks. Scope of linked resources: Isolated one-electron H and He⁺: compare 1s, 2s, 2p and 3d energies and radial orbitals against analytic solutions. Not a direct many-electron or molecular solver."
     },
+    "discovery_description_sources": [
+      "/atlas/name",
+      "/atlas/records/0/resource_navigation/groups/methods",
+      "/atlas/records/0/resource_navigation/groups/equations",
+      "/atlas/records/0/resource_navigation/groups/equations",
+      "/atlas/records/0/resource_navigation/groups/code",
+      "/atlas/records/0/resource_navigation/groups/code"
+    ],
     "legacy_id": "quantum-chemistry",
     "metadata_author_scope": "Authors/contact describe the atlas metadata, not authorship of third-party publications or software.",
     "missing_metadata": [
@@ -18,6 +26,9 @@
     "name": {
       "en": "Quantum chemistry and DFT: approximations and equations",
       "ja": "量子化学・DFT：何を近似し、何を解くか"
+    },
+    "original_metadata_description": {
+      "en": "Source-preserving metadata for chapter quantum-chemistry. See the original record for evidence and limitations."
     },
     "records": [
       {
@@ -730,7 +741,7 @@
     },
     "verification_scope": "Metadata conversion only. Saved results are inherited evidence; no new scientific execution or full-text review."
   },
-  "description": "Metadata record describing an atlas chapter resource. Source-preserving metadata for chapter quantum-chemistry. See the original record for evidence and limitations.",
+  "description": "NaN metadata entry for the chapter \"Quantum chemistry and DFT: approximations and equations\". Linked methods: Schrodinger eigenproblems; Electronic-structure basis sets; Kohn–Sham density functional theory / DFT; Self-consistent field iteration / SCF; Coulomb and Hartree potentials; LDA, GGA and hybrid functionals; Band symmetry groups and irreducible representations; MP2 perturbation theory; Configuration interaction / CI; Born–Oppenheimer molecular dynamics / BOMD. Linked equations: Stationary electronic Schrödinger equation; Closed-shell Hartree–Fock equations; Local Kohn–Sham DFT; Time-dependent Kohn–Sham equations. Scope of linked resources: Fixed-nuclei nonrelativistic electronic eigenproblems; add nuclear repulsion separately. Preserve the existing hydrogenic radial examples. Additional examples are restricted to one-dimensional box/HO and two-electron FCI in at most3AOs, not general many-electron direct solvers or continuum-exact molecules. Linked code: Hydrogenic atoms: analytic references and grid refinement; Hydrogenic formulas and immutable finite-basis helium reference cards; Small 1D box and quantum harmonic-oscillator eigenpairs; A three-wave periodic projector and Fermi-occupation model; Schrodinger eigenproblems — code and checks; H₂ molecular RHF: independent reference, SCF and s-basis refinement; Periodic-He KS-LDA: Gamma, k meshes, basis and SCF; Periodic-He₂ forces: analytic derivatives, finite differences and BOMD interface; Electronic-structure basis sets — code and checks; Helium: closed-shell HF and exchange-only LDA; Immutable periodic-helium energy and force reference audit; Kohn–Sham density functional theory / DFT — code and checks; Minimal-basis H2: RHF, broken-spin UHF and finite-basis FCI; A tiny three-center H3+ RHF / MP2 / FCI example; Self-consistent field iteration / SCF — code and checks; Coulomb and Hartree potentials — code and checks; LDA, GGA and hybrid functionals — code and checks; MP2 perturbation theory — code and checks; Configuration interaction / CI — code and checks; A two-state BO / CP-type model with a short nuclear thermostat coupling; Born–Oppenheimer molecular dynamics / BOMD — code and checks. Scope of linked resources: Isolated one-electron H and He⁺: compare 1s, 2s, 2p and 3d energies and radial orbitals against analytic solutions. Not a direct many-electron or molecular solver.",
   "developed_by": [
     "Hiroshi Koyama (NaN metadata)"
   ],
@@ -743,6 +754,12 @@
         "access_level": "Open"
       }
     },
+    "citation": {
+      "scope": "Metadata entry; underlying sources retain their own authorship and citations.",
+      "title": "Quantum chemistry and DFT: approximations and equations",
+      "url": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#nma-chapter-quantum-chemistry"
+    },
+    "coverage": "Resource metadata for chapter quantum-chemistry. Original Japanese/English records and scientific evidence scope are retained.",
     "discoverability": {
       "authors": [
         {
@@ -805,12 +822,13 @@
         "updated_date": "2026-12-21"
       },
       "dataset_description": {
-        "dataset_summary": "Metadata record for chapter quantum-chemistry. Original scientific scope and rights are retained.",
+        "dataset_summary": "NaN metadata entry for the chapter \"Quantum chemistry and DFT: approximations and equations\". Linked methods: Schrodinger eigenproblems; Electronic-structure basis sets; Kohn–Sham density functional theory / DFT; Self-consistent field iteration / SCF; Coulomb and Hartree potentials; LDA, GGA and hybrid functionals; Band symmetry groups and irreducible representations; MP2 perturbation theory; Configuration interaction / CI; Born–Oppenheimer molecular dynamics / BOMD. Linked equations: Stationary electronic Schrödinger equation; Closed-shell Hartree–Fock equations; Local Kohn–Sham DFT; Time-dependent Kohn–Sham equations. Scope of linked resources: Fixed-nuclei nonrelativistic electronic eigenproblems; add nuclear repulsion separately. Preserve the existing hydrogenic radial examples. Additional examples are restricted to one-dimensional box/HO and two-electron FCI in at most3AOs, not general many-electron direct solvers or continuum-exact molecules. Linked code: Hydrogenic atoms: analytic references and grid refinement; Hydrogenic formulas and immutable finite-basis helium reference cards; Small 1D box and quantum harmonic-oscillator eigenpairs; A three-wave periodic projector and Fermi-occupation model; Schrodinger eigenproblems — code and checks; H₂ molecular RHF: independent reference, SCF and s-basis refinement; Periodic-He KS-LDA: Gamma, k meshes, basis and SCF; Periodic-He₂ forces: analytic derivatives, finite differences and BOMD interface; Electronic-structure basis sets — code and checks; Helium: closed-shell HF and exchange-only LDA; Immutable periodic-helium energy and force reference audit; Kohn–Sham density functional theory / DFT — code and checks; Minimal-basis H2: RHF, broken-spin UHF and finite-basis FCI; A tiny three-center H3+ RHF / MP2 / FCI example; Self-consistent field iteration / SCF — code and checks; Coulomb and Hartree potentials — code and checks; LDA, GGA and hybrid functionals — code and checks; MP2 perturbation theory — code and checks; Configuration interaction / CI — code and checks; A two-state BO / CP-type model with a short nuclear thermostat coupling; Born–Oppenheimer molecular dynamics / BOMD — code and checks. Scope of linked resources: Isolated one-electron H and He⁺: compare 1s, 2s, 2p and 3d energies and radial orbitals against analytic solutions. Not a direct many-electron or molecular solver.",
         "keywords": [
           "chapter",
           "quantum-chemistry",
           "量子化学・DFT：何を近似し、何を解くか",
-          "Quantum chemistry and DFT: approximations and equations"
+          "Quantum chemistry and DFT: approximations and equations",
+          "nma-chapter-quantum-chemistry"
         ]
       },
       "dataset_publisher": {
@@ -840,12 +858,36 @@
         "state": "Published"
       }
     },
+    "encoding": "UTF-8",
+    "formats": [
+      "JSON",
+      "Markdown"
+    ],
+    "product_type": "Data",
+    "schema_fields": [
+      "xCard",
+      "id",
+      "name",
+      "description",
+      "science",
+      "keywords",
+      "developed_by",
+      "persistent_id",
+      "relationships",
+      "io_contract",
+      "extension",
+      "atlas"
+    ],
     "supports_accessibility": "Yes",
     "supports_ai_usability": "No",
     "supports_discoverability": "Yes",
     "supports_governed_use": "No",
     "supports_interoperability": "No",
-    "supports_reusability": "No"
+    "supports_reusability": "No",
+    "use_governance": {
+      "policy_url": "https://hrkoyama.github.io/rights/",
+      "scope": "Consult original per-resource terms before reuse. No blanket permission for AI training or third-party redistribution is inferred."
+    }
   },
   "id": "nma-chapter-quantum-chemistry",
   "io_contract": {
@@ -866,11 +908,21 @@
     "chapter",
     "quantum-chemistry",
     "量子化学・DFT：何を近似し、何を解くか",
-    "Quantum chemistry and DFT: approximations and equations"
+    "Quantum chemistry and DFT: approximations and equations",
+    "nma-chapter-quantum-chemistry"
   ],
   "last_updated": "2026-12-21",
+  "license": {
+    "name": "Per-resource terms; no blanket license asserted",
+    "spdx_id": "NOASSERTION",
+    "url": "https://hrkoyama.github.io/rights/"
+  },
   "name": "Quantum chemistry and DFT: approximations and equations",
   "persistent_id": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#nma-chapter-quantum-chemistry",
+  "provider": {
+    "organization": "NaN — Numerical Methods Atlas",
+    "url": "https://hrkoyama.github.io/numerical-methods-atlas/"
+  },
   "relationships": [],
   "science": [
     "applied-mathematics",
@@ -887,7 +939,7 @@
 
 # Quantum chemistry and DFT: approximations and equations
 
-Metadata record describing an atlas chapter resource. Source-preserving metadata for chapter quantum-chemistry. See the original record for evidence and limitations.
+NaN metadata entry for the chapter "Quantum chemistry and DFT: approximations and equations". Linked methods: Schrodinger eigenproblems; Electronic-structure basis sets; Kohn–Sham density functional theory / DFT; Self-consistent field iteration / SCF; Coulomb and Hartree potentials; LDA, GGA and hybrid functionals; Band symmetry groups and irreducible representations; MP2 perturbation theory; Configuration interaction / CI; Born–Oppenheimer molecular dynamics / BOMD. Linked equations: Stationary electronic Schrödinger equation; Closed-shell Hartree–Fock equations; Local Kohn–Sham DFT; Time-dependent Kohn–Sham equations. Scope of linked resources: Fixed-nuclei nonrelativistic electronic eigenproblems; add nuclear repulsion separately. Preserve the existing hydrogenic radial examples. Additional examples are restricted to one-dimensional box/HO and two-electron FCI in at most3AOs, not general many-electron direct solvers or continuum-exact molecules. Linked code: Hydrogenic atoms: analytic references and grid refinement; Hydrogenic formulas and immutable finite-basis helium reference cards; Small 1D box and quantum harmonic-oscillator eigenpairs; A three-wave periodic projector and Fermi-occupation model; Schrodinger eigenproblems — code and checks; H₂ molecular RHF: independent reference, SCF and s-basis refinement; Periodic-He KS-LDA: Gamma, k meshes, basis and SCF; Periodic-He₂ forces: analytic derivatives, finite differences and BOMD interface; Electronic-structure basis sets — code and checks; Helium: closed-shell HF and exchange-only LDA; Immutable periodic-helium energy and force reference audit; Kohn–Sham density functional theory / DFT — code and checks; Minimal-basis H2: RHF, broken-spin UHF and finite-basis FCI; A tiny three-center H3+ RHF / MP2 / FCI example; Self-consistent field iteration / SCF — code and checks; Coulomb and Hartree potentials — code and checks; LDA, GGA and hybrid functionals — code and checks; MP2 perturbation theory — code and checks; Configuration interaction / CI — code and checks; A two-state BO / CP-type model with a short nuclear thermostat coupling; Born–Oppenheimer molecular dynamics / BOMD — code and checks. Scope of linked resources: Isolated one-electron H and He⁺: compare 1s, 2s, 2p and 3d energies and radial orbitals against analytic solutions. Not a direct many-electron or molecular solver.
 
 ## Identity and scope
 

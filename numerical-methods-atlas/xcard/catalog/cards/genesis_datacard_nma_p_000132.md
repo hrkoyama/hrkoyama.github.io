@@ -2,8 +2,17 @@
 {
   "atlas": {
     "description": {
-      "en": "Source-preserving metadata for problem robertson-stiff-kinetics. See the original record for evidence and limitations."
+      "en": "NaN metadata entry for the problem \"Robertson kinetics: ODE and conservation DAE\". Problem family: time. Reading chapter: validation-ode-adaptivity. Published availability label: saved-output. Related fixed execution: Robertson kinetics: initial stiffness and actual error. Related fixed execution: Robertson conservation DAE and stored official IDA values. Related execution scope (not a general validation claim): Robertson conservation DAE and stored official IDA values: Compare the Robertson conservation DAE and full ODE on the same fixed time grids, with a separate check of stored official IDA values. The first retained run missed four original time-accuracy and refinement goals."
     },
+    "discovery_description_sources": [
+      "/atlas/name",
+      "/atlas/records/0/group",
+      "/atlas/records/0/chapter",
+      "/atlas/records/0/availability",
+      "/atlas/records/0/supplemental_examples/0/name",
+      "/atlas/records/0/supplemental_examples/1/name",
+      "card:NMA-C-000137#/atlas/original_metadata_description/en"
+    ],
     "identity": {
       "current_revision": "00",
       "id": "NMA-P-000132",
@@ -45,6 +54,9 @@
     "name": {
       "en": "Robertson kinetics: ODE and conservation DAE",
       "ja": "Robertson反応系：ODEと保存則DAE"
+    },
+    "original_metadata_description": {
+      "en": "Source-preserving metadata for problem robertson-stiff-kinetics. See the original record for evidence and limitations."
     },
     "records": [
       {
@@ -120,7 +132,7 @@
     "urls": {},
     "verification_scope": "Metadata conversion only. Saved results are inherited evidence; no new scientific execution or full-text review."
   },
-  "description": "Metadata record describing an atlas problem resource. Source-preserving metadata for problem robertson-stiff-kinetics. See the original record for evidence and limitations.",
+  "description": "NaN metadata entry for the problem \"Robertson kinetics: ODE and conservation DAE\". Problem family: time. Reading chapter: validation-ode-adaptivity. Published availability label: saved-output. Related fixed execution: Robertson kinetics: initial stiffness and actual error. Related fixed execution: Robertson conservation DAE and stored official IDA values. Related execution scope (not a general validation claim): Robertson conservation DAE and stored official IDA values: Compare the Robertson conservation DAE and full ODE on the same fixed time grids, with a separate check of stored official IDA values. The first retained run missed four original time-accuracy and refinement goals.",
   "developed_by": [
     "Hiroshi Koyama (NaN metadata)"
   ],
@@ -133,6 +145,12 @@
         "access_level": "Open"
       }
     },
+    "citation": {
+      "scope": "Metadata entry; underlying sources retain their own authorship and citations.",
+      "title": "Robertson kinetics: ODE and conservation DAE",
+      "url": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#NMA-P-000132"
+    },
+    "coverage": "Resource metadata for problem robertson-stiff-kinetics. Original Japanese/English records and scientific evidence scope are retained.",
     "discoverability": {
       "authors": [
         {
@@ -195,12 +213,13 @@
         "updated_date": "2026-12-21"
       },
       "dataset_description": {
-        "dataset_summary": "Metadata record for problem robertson-stiff-kinetics. Original scientific scope and rights are retained.",
+        "dataset_summary": "NaN metadata entry for the problem \"Robertson kinetics: ODE and conservation DAE\". Problem family: time. Reading chapter: validation-ode-adaptivity. Published availability label: saved-output. Related fixed execution: Robertson kinetics: initial stiffness and actual error. Related fixed execution: Robertson conservation DAE and stored official IDA values. Related execution scope (not a general validation claim): Robertson conservation DAE and stored official IDA values: Compare the Robertson conservation DAE and full ODE on the same fixed time grids, with a separate check of stored official IDA values. The first retained run missed four original time-accuracy and refinement goals.",
         "keywords": [
           "problem",
           "robertson-stiff-kinetics",
           "Robertson反応系：ODEと保存則DAE",
-          "Robertson kinetics: ODE and conservation DAE"
+          "Robertson kinetics: ODE and conservation DAE",
+          "NMA-P-000132"
         ]
       },
       "dataset_publisher": {
@@ -230,12 +249,36 @@
         "state": "Published"
       }
     },
+    "encoding": "UTF-8",
+    "formats": [
+      "JSON",
+      "Markdown"
+    ],
+    "product_type": "Data",
+    "schema_fields": [
+      "xCard",
+      "id",
+      "name",
+      "description",
+      "science",
+      "keywords",
+      "developed_by",
+      "persistent_id",
+      "relationships",
+      "io_contract",
+      "extension",
+      "atlas"
+    ],
     "supports_accessibility": "Yes",
     "supports_ai_usability": "No",
     "supports_discoverability": "Yes",
     "supports_governed_use": "No",
     "supports_interoperability": "No",
-    "supports_reusability": "No"
+    "supports_reusability": "No",
+    "use_governance": {
+      "policy_url": "https://hrkoyama.github.io/rights/",
+      "scope": "Consult original per-resource terms before reuse. No blanket permission for AI training or third-party redistribution is inferred."
+    }
   },
   "id": "NMA-P-000132",
   "io_contract": {
@@ -256,11 +299,21 @@
     "problem",
     "robertson-stiff-kinetics",
     "Robertson反応系：ODEと保存則DAE",
-    "Robertson kinetics: ODE and conservation DAE"
+    "Robertson kinetics: ODE and conservation DAE",
+    "NMA-P-000132"
   ],
   "last_updated": "2026-12-21",
+  "license": {
+    "name": "Per-resource terms; no blanket license asserted",
+    "spdx_id": "NOASSERTION",
+    "url": "https://hrkoyama.github.io/rights/"
+  },
   "name": "Robertson kinetics: ODE and conservation DAE",
   "persistent_id": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#NMA-P-000132",
+  "provider": {
+    "organization": "NaN — Numerical Methods Atlas",
+    "url": "https://hrkoyama.github.io/numerical-methods-atlas/"
+  },
   "relationships": [
     {
       "target": "NMA-C-000137",
@@ -288,7 +341,7 @@
 
 # Robertson kinetics: ODE and conservation DAE
 
-Metadata record describing an atlas problem resource. Source-preserving metadata for problem robertson-stiff-kinetics. See the original record for evidence and limitations.
+NaN metadata entry for the problem "Robertson kinetics: ODE and conservation DAE". Problem family: time. Reading chapter: validation-ode-adaptivity. Published availability label: saved-output. Related fixed execution: Robertson kinetics: initial stiffness and actual error. Related fixed execution: Robertson conservation DAE and stored official IDA values. Related execution scope (not a general validation claim): Robertson conservation DAE and stored official IDA values: Compare the Robertson conservation DAE and full ODE on the same fixed time grids, with a separate check of stored official IDA values. The first retained run missed four original time-accuracy and refinement goals.
 
 ## Identity and scope
 

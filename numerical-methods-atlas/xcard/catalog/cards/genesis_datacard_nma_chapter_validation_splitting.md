@@ -2,8 +2,18 @@
 {
   "atlas": {
     "description": {
-      "en": "Source-preserving metadata for chapter validation-splitting. See the original record for evidence and limitations."
+      "en": "NaN metadata entry for the chapter \"Operator splitting: Lie–Trotter and Strang on the same reaction–diffusion problem\". Linked methods: Lie–Trotter splitting; Strang splitting. Linked equations: This execution’s formulation and conditions. Scope of linked resources: Lie–Trotter uses diffusion(h) then reaction(h); Strang uses diffusion(h/2), reaction(h), diffusion(h/2), always passing the updated state. Both apply the exact exponential of the centered-FD diffusion matrix by FFT and the same implicit-midpoint reaction/Newton tolerance 2e−13 with at most 12 residual evaluations. The reaction flow is a second-order approximation, not exact. No clipping, adaptive steps or fallback; nonconvergence is failure. Linked references: Lie–Trotter versus Strang on the same nonlinear reaction–diffusion input — references and checks. Scope of linked resources: The reference independently assembles the SAME FD semidiscretization with a real-space sparse matrix and separately written reaction RHS, then integrates it unsplit with Radau. Tighter Radau and separate DOP853 runs measure reference sensitivity relative to the finest Strang error. Norms are per-species mean L1, RMS L2 and maximum L∞, then the worse species; refinement uses the maximum across the four common positive observation times. Also record Newton-tolerance sensitivity, positive tested substeps, reaction source/sink balance and reversed-Lie ordering. Scope of linked resources: Advance a 32-point Schnakenberg reaction–diffusion problem to T=1 with matched inputs and subsolvers. Four step sizes check first-/second-order temporal convergence, reference sensitivity, reaction balance and failure on nonconvergence in a lightweight comparison. Scope of linked resources: The saved validation figure for this execution itself."
     },
+    "discovery_description_sources": [
+      "/atlas/name",
+      "/atlas/records/0/resource_navigation/groups/methods",
+      "/atlas/records/0/resource_navigation/groups/equations",
+      "/atlas/records/0/resource_navigation/groups/equations",
+      "/atlas/records/0/resource_navigation/groups/references",
+      "/atlas/records/0/resource_navigation/groups/references",
+      "/atlas/records/0/resource_navigation/groups/code",
+      "/atlas/records/0/resource_navigation/groups/figures"
+    ],
     "legacy_id": "validation-splitting",
     "metadata_author_scope": "Authors/contact describe the atlas metadata, not authorship of third-party publications or software.",
     "missing_metadata": [
@@ -18,6 +28,9 @@
     "name": {
       "en": "Operator splitting: Lie–Trotter and Strang on the same reaction–diffusion problem",
       "ja": "作用素分割：同じ反応拡散でLie–TrotterとStrangを比較"
+    },
+    "original_metadata_description": {
+      "en": "Source-preserving metadata for chapter validation-splitting. See the original record for evidence and limitations."
     },
     "records": [
       {
@@ -230,7 +243,7 @@
     },
     "verification_scope": "Metadata conversion only. Saved results are inherited evidence; no new scientific execution or full-text review."
   },
-  "description": "Metadata record describing an atlas chapter resource. Source-preserving metadata for chapter validation-splitting. See the original record for evidence and limitations.",
+  "description": "NaN metadata entry for the chapter \"Operator splitting: Lie–Trotter and Strang on the same reaction–diffusion problem\". Linked methods: Lie–Trotter splitting; Strang splitting. Linked equations: This execution’s formulation and conditions. Scope of linked resources: Lie–Trotter uses diffusion(h) then reaction(h); Strang uses diffusion(h/2), reaction(h), diffusion(h/2), always passing the updated state. Both apply the exact exponential of the centered-FD diffusion matrix by FFT and the same implicit-midpoint reaction/Newton tolerance 2e−13 with at most 12 residual evaluations. The reaction flow is a second-order approximation, not exact. No clipping, adaptive steps or fallback; nonconvergence is failure. Linked references: Lie–Trotter versus Strang on the same nonlinear reaction–diffusion input — references and checks. Scope of linked resources: The reference independently assembles the SAME FD semidiscretization with a real-space sparse matrix and separately written reaction RHS, then integrates it unsplit with Radau. Tighter Radau and separate DOP853 runs measure reference sensitivity relative to the finest Strang error. Norms are per-species mean L1, RMS L2 and maximum L∞, then the worse species; refinement uses the maximum across the four common positive observation times. Also record Newton-tolerance sensitivity, positive tested substeps, reaction source/sink balance and reversed-Lie ordering. Scope of linked resources: Advance a 32-point Schnakenberg reaction–diffusion problem to T=1 with matched inputs and subsolvers. Four step sizes check first-/second-order temporal convergence, reference sensitivity, reaction balance and failure on nonconvergence in a lightweight comparison. Scope of linked resources: The saved validation figure for this execution itself.",
   "developed_by": [
     "Hiroshi Koyama (NaN metadata)"
   ],
@@ -243,6 +256,12 @@
         "access_level": "Open"
       }
     },
+    "citation": {
+      "scope": "Metadata entry; underlying sources retain their own authorship and citations.",
+      "title": "Operator splitting: Lie–Trotter and Strang on the same reaction–diffusion problem",
+      "url": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#nma-chapter-validation-splitting"
+    },
+    "coverage": "Resource metadata for chapter validation-splitting. Original Japanese/English records and scientific evidence scope are retained.",
     "discoverability": {
       "authors": [
         {
@@ -305,12 +324,13 @@
         "updated_date": "2026-12-21"
       },
       "dataset_description": {
-        "dataset_summary": "Metadata record for chapter validation-splitting. Original scientific scope and rights are retained.",
+        "dataset_summary": "NaN metadata entry for the chapter \"Operator splitting: Lie–Trotter and Strang on the same reaction–diffusion problem\". Linked methods: Lie–Trotter splitting; Strang splitting. Linked equations: This execution’s formulation and conditions. Scope of linked resources: Lie–Trotter uses diffusion(h) then reaction(h); Strang uses diffusion(h/2), reaction(h), diffusion(h/2), always passing the updated state. Both apply the exact exponential of the centered-FD diffusion matrix by FFT and the same implicit-midpoint reaction/Newton tolerance 2e−13 with at most 12 residual evaluations. The reaction flow is a second-order approximation, not exact. No clipping, adaptive steps or fallback; nonconvergence is failure. Linked references: Lie–Trotter versus Strang on the same nonlinear reaction–diffusion input — references and checks. Scope of linked resources: The reference independently assembles the SAME FD semidiscretization with a real-space sparse matrix and separately written reaction RHS, then integrates it unsplit with Radau. Tighter Radau and separate DOP853 runs measure reference sensitivity relative to the finest Strang error. Norms are per-species mean L1, RMS L2 and maximum L∞, then the worse species; refinement uses the maximum across the four common positive observation times. Also record Newton-tolerance sensitivity, positive tested substeps, reaction source/sink balance and reversed-Lie ordering. Scope of linked resources: Advance a 32-point Schnakenberg reaction–diffusion problem to T=1 with matched inputs and subsolvers. Four step sizes check first-/second-order temporal convergence, reference sensitivity, reaction balance and failure on nonconvergence in a lightweight comparison. Scope of linked resources: The saved validation figure for this execution itself.",
         "keywords": [
           "chapter",
           "validation-splitting",
           "作用素分割：同じ反応拡散でLie–TrotterとStrangを比較",
-          "Operator splitting: Lie–Trotter and Strang on the same reaction–diffusion problem"
+          "Operator splitting: Lie–Trotter and Strang on the same reaction–diffusion problem",
+          "nma-chapter-validation-splitting"
         ]
       },
       "dataset_publisher": {
@@ -340,12 +360,36 @@
         "state": "Published"
       }
     },
+    "encoding": "UTF-8",
+    "formats": [
+      "JSON",
+      "Markdown"
+    ],
+    "product_type": "Data",
+    "schema_fields": [
+      "xCard",
+      "id",
+      "name",
+      "description",
+      "science",
+      "keywords",
+      "developed_by",
+      "persistent_id",
+      "relationships",
+      "io_contract",
+      "extension",
+      "atlas"
+    ],
     "supports_accessibility": "Yes",
     "supports_ai_usability": "No",
     "supports_discoverability": "Yes",
     "supports_governed_use": "No",
     "supports_interoperability": "No",
-    "supports_reusability": "No"
+    "supports_reusability": "No",
+    "use_governance": {
+      "policy_url": "https://hrkoyama.github.io/rights/",
+      "scope": "Consult original per-resource terms before reuse. No blanket permission for AI training or third-party redistribution is inferred."
+    }
   },
   "id": "nma-chapter-validation-splitting",
   "io_contract": {
@@ -366,11 +410,21 @@
     "chapter",
     "validation-splitting",
     "作用素分割：同じ反応拡散でLie–TrotterとStrangを比較",
-    "Operator splitting: Lie–Trotter and Strang on the same reaction–diffusion problem"
+    "Operator splitting: Lie–Trotter and Strang on the same reaction–diffusion problem",
+    "nma-chapter-validation-splitting"
   ],
   "last_updated": "2026-12-21",
+  "license": {
+    "name": "Per-resource terms; no blanket license asserted",
+    "spdx_id": "NOASSERTION",
+    "url": "https://hrkoyama.github.io/rights/"
+  },
   "name": "Operator splitting: Lie–Trotter and Strang on the same reaction–diffusion problem",
   "persistent_id": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#nma-chapter-validation-splitting",
+  "provider": {
+    "organization": "NaN — Numerical Methods Atlas",
+    "url": "https://hrkoyama.github.io/numerical-methods-atlas/"
+  },
   "relationships": [],
   "science": [
     "applied-mathematics",
@@ -387,7 +441,7 @@
 
 # Operator splitting: Lie–Trotter and Strang on the same reaction–diffusion problem
 
-Metadata record describing an atlas chapter resource. Source-preserving metadata for chapter validation-splitting. See the original record for evidence and limitations.
+NaN metadata entry for the chapter "Operator splitting: Lie–Trotter and Strang on the same reaction–diffusion problem". Linked methods: Lie–Trotter splitting; Strang splitting. Linked equations: This execution’s formulation and conditions. Scope of linked resources: Lie–Trotter uses diffusion(h) then reaction(h); Strang uses diffusion(h/2), reaction(h), diffusion(h/2), always passing the updated state. Both apply the exact exponential of the centered-FD diffusion matrix by FFT and the same implicit-midpoint reaction/Newton tolerance 2e−13 with at most 12 residual evaluations. The reaction flow is a second-order approximation, not exact. No clipping, adaptive steps or fallback; nonconvergence is failure. Linked references: Lie–Trotter versus Strang on the same nonlinear reaction–diffusion input — references and checks. Scope of linked resources: The reference independently assembles the SAME FD semidiscretization with a real-space sparse matrix and separately written reaction RHS, then integrates it unsplit with Radau. Tighter Radau and separate DOP853 runs measure reference sensitivity relative to the finest Strang error. Norms are per-species mean L1, RMS L2 and maximum L∞, then the worse species; refinement uses the maximum across the four common positive observation times. Also record Newton-tolerance sensitivity, positive tested substeps, reaction source/sink balance and reversed-Lie ordering. Scope of linked resources: Advance a 32-point Schnakenberg reaction–diffusion problem to T=1 with matched inputs and subsolvers. Four step sizes check first-/second-order temporal convergence, reference sensitivity, reaction balance and failure on nonconvergence in a lightweight comparison. Scope of linked resources: The saved validation figure for this execution itself.
 
 ## Identity and scope
 

@@ -2,8 +2,20 @@
 {
   "atlas": {
     "description": {
-      "en": "Source-preserving metadata for chapter flux-reconstruction. See the original record for evidence and limitations."
+      "en": "NaN metadata entry for the chapter \"Flux reconstruction: flux correction, DG and 1D periodic advection\". Linked methods: Flux reconstruction (FR); Discontinuous Galerkin / Legendre; WENO5-JS. Linked equations: Linear advection; This execution’s formulation and conditions. Scope of linked resources: Explicitly connects the newly executed fixed inputs to methods, equations, existing physical problems, analytic/manufactured references and release code. It does not validate related external software. Transport at constant speed a: translation, numerical diffusion and stability. Linked references: FR/DG periodic sine advection: analytic reference at mean0.4 andT=.25; Periodic sine-wave advection — references and comparison conditions; Advection / sine translation; WENO critical points: polynomial cell means and analytic periodic transport; FR/DG periodic sine advection: analytic reference at mean0.4 andT=.25; 1D periodic FR advection: Radau correction and published DG comparison — references and checks; Advection / sine translation; WENO critical points: polynomial cell means and analytic periodic transport; FR/DG periodic sine advection: analytic reference at mean0.4 andT=.25. Scope of linked resources: Analytic reference Dimensionless u_t+u_x=0 on[0,1), periodic boundary, initial0.4+sin(2pi x), analytic0.4+sin(2pi(x-t)). Constant positive speed1 and uniform affine intervals. Linked code: 1D periodic FR advection: Radau correction and published DG comparison; Flux reconstruction (FR) — code and checks. Scope of linked resources: Transport0.4+sin(2pi x) toT=.25. Execute Gauss-node/Radau FR and the existing modal DG for p=1/2 and8/16/32 cells; measure analytic error, mass and time-integration error. Linked figures: Periodic sine-wave advection; 1D periodic FR advection: Radau correction and published DG comparison. Scope of linked resources: Explicitly connects the newly executed fixed inputs to methods, equations, existing physical problems, analytic/manufactured references and release code. It does not validate related external software. Representative test-problem figure; the problem page records conditions and provenance."
     },
+    "discovery_description_sources": [
+      "/atlas/name",
+      "/atlas/records/0/resource_navigation/groups/methods",
+      "/atlas/records/0/resource_navigation/groups/equations",
+      "/atlas/records/0/resource_navigation/groups/equations",
+      "/atlas/records/0/resource_navigation/groups/references",
+      "/atlas/records/0/resource_navigation/groups/references",
+      "/atlas/records/0/resource_navigation/groups/code",
+      "/atlas/records/0/resource_navigation/groups/code",
+      "/atlas/records/0/resource_navigation/groups/figures",
+      "/atlas/records/0/resource_navigation/groups/figures"
+    ],
     "legacy_id": "flux-reconstruction",
     "metadata_author_scope": "Authors/contact describe the atlas metadata, not authorship of third-party publications or software.",
     "missing_metadata": [
@@ -18,6 +30,9 @@
     "name": {
       "en": "Flux reconstruction: flux correction, DG and 1D periodic advection",
       "ja": "Flux Reconstruction法：流束補正とDG・1D周期移流"
+    },
+    "original_metadata_description": {
+      "en": "Source-preserving metadata for chapter flux-reconstruction. See the original record for evidence and limitations."
     },
     "records": [
       {
@@ -463,7 +478,7 @@
     },
     "verification_scope": "Metadata conversion only. Saved results are inherited evidence; no new scientific execution or full-text review."
   },
-  "description": "Metadata record describing an atlas chapter resource. Source-preserving metadata for chapter flux-reconstruction. See the original record for evidence and limitations.",
+  "description": "NaN metadata entry for the chapter \"Flux reconstruction: flux correction, DG and 1D periodic advection\". Linked methods: Flux reconstruction (FR); Discontinuous Galerkin / Legendre; WENO5-JS. Linked equations: Linear advection; This execution’s formulation and conditions. Scope of linked resources: Explicitly connects the newly executed fixed inputs to methods, equations, existing physical problems, analytic/manufactured references and release code. It does not validate related external software. Transport at constant speed a: translation, numerical diffusion and stability. Linked references: FR/DG periodic sine advection: analytic reference at mean0.4 andT=.25; Periodic sine-wave advection — references and comparison conditions; Advection / sine translation; WENO critical points: polynomial cell means and analytic periodic transport; FR/DG periodic sine advection: analytic reference at mean0.4 andT=.25; 1D periodic FR advection: Radau correction and published DG comparison — references and checks; Advection / sine translation; WENO critical points: polynomial cell means and analytic periodic transport; FR/DG periodic sine advection: analytic reference at mean0.4 andT=.25. Scope of linked resources: Analytic reference Dimensionless u_t+u_x=0 on[0,1), periodic boundary, initial0.4+sin(2pi x), analytic0.4+sin(2pi(x-t)). Constant positive speed1 and uniform affine intervals. Linked code: 1D periodic FR advection: Radau correction and published DG comparison; Flux reconstruction (FR) — code and checks. Scope of linked resources: Transport0.4+sin(2pi x) toT=.25. Execute Gauss-node/Radau FR and the existing modal DG for p=1/2 and8/16/32 cells; measure analytic error, mass and time-integration error. Linked figures: Periodic sine-wave advection; 1D periodic FR advection: Radau correction and published DG comparison. Scope of linked resources: Explicitly connects the newly executed fixed inputs to methods, equations, existing physical problems, analytic/manufactured references and release code. It does not validate related external software. Representative test-problem figure; the problem page records conditions and provenance.",
   "developed_by": [
     "Hiroshi Koyama (NaN metadata)"
   ],
@@ -476,6 +491,12 @@
         "access_level": "Open"
       }
     },
+    "citation": {
+      "scope": "Metadata entry; underlying sources retain their own authorship and citations.",
+      "title": "Flux reconstruction: flux correction, DG and 1D periodic advection",
+      "url": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#nma-chapter-flux-reconstruction"
+    },
+    "coverage": "Resource metadata for chapter flux-reconstruction. Original Japanese/English records and scientific evidence scope are retained.",
     "discoverability": {
       "authors": [
         {
@@ -538,12 +559,13 @@
         "updated_date": "2026-12-21"
       },
       "dataset_description": {
-        "dataset_summary": "Metadata record for chapter flux-reconstruction. Original scientific scope and rights are retained.",
+        "dataset_summary": "NaN metadata entry for the chapter \"Flux reconstruction: flux correction, DG and 1D periodic advection\". Linked methods: Flux reconstruction (FR); Discontinuous Galerkin / Legendre; WENO5-JS. Linked equations: Linear advection; This execution’s formulation and conditions. Scope of linked resources: Explicitly connects the newly executed fixed inputs to methods, equations, existing physical problems, analytic/manufactured references and release code. It does not validate related external software. Transport at constant speed a: translation, numerical diffusion and stability. Linked references: FR/DG periodic sine advection: analytic reference at mean0.4 andT=.25; Periodic sine-wave advection — references and comparison conditions; Advection / sine translation; WENO critical points: polynomial cell means and analytic periodic transport; FR/DG periodic sine advection: analytic reference at mean0.4 andT=.25; 1D periodic FR advection: Radau correction and published DG comparison — references and checks; Advection / sine translation; WENO critical points: polynomial cell means and analytic periodic transport; FR/DG periodic sine advection: analytic reference at mean0.4 andT=.25. Scope of linked resources: Analytic reference Dimensionless u_t+u_x=0 on[0,1), periodic boundary, initial0.4+sin(2pi x), analytic0.4+sin(2pi(x-t)). Constant positive speed1 and uniform affine intervals. Linked code: 1D periodic FR advection: Radau correction and published DG comparison; Flux reconstruction (FR) — code and checks. Scope of linked resources: Transport0.4+sin(2pi x) toT=.25. Execute Gauss-node/Radau FR and the existing modal DG for p=1/2 and8/16/32 cells; measure analytic error, mass and time-integration error. Linked figures: Periodic sine-wave advection; 1D periodic FR advection: Radau correction and published DG comparison. Scope of linked resources: Explicitly connects the newly executed fixed inputs to methods, equations, existing physical problems, analytic/manufactured references and release code. It does not validate related external software. Representative test-problem figure; the problem page records conditions and provenance.",
         "keywords": [
           "chapter",
           "flux-reconstruction",
           "Flux Reconstruction法：流束補正とDG・1D周期移流",
-          "Flux reconstruction: flux correction, DG and 1D periodic advection"
+          "Flux reconstruction: flux correction, DG and 1D periodic advection",
+          "nma-chapter-flux-reconstruction"
         ]
       },
       "dataset_publisher": {
@@ -573,12 +595,36 @@
         "state": "Published"
       }
     },
+    "encoding": "UTF-8",
+    "formats": [
+      "JSON",
+      "Markdown"
+    ],
+    "product_type": "Data",
+    "schema_fields": [
+      "xCard",
+      "id",
+      "name",
+      "description",
+      "science",
+      "keywords",
+      "developed_by",
+      "persistent_id",
+      "relationships",
+      "io_contract",
+      "extension",
+      "atlas"
+    ],
     "supports_accessibility": "Yes",
     "supports_ai_usability": "No",
     "supports_discoverability": "Yes",
     "supports_governed_use": "No",
     "supports_interoperability": "No",
-    "supports_reusability": "No"
+    "supports_reusability": "No",
+    "use_governance": {
+      "policy_url": "https://hrkoyama.github.io/rights/",
+      "scope": "Consult original per-resource terms before reuse. No blanket permission for AI training or third-party redistribution is inferred."
+    }
   },
   "id": "nma-chapter-flux-reconstruction",
   "io_contract": {
@@ -599,11 +645,21 @@
     "chapter",
     "flux-reconstruction",
     "Flux Reconstruction法：流束補正とDG・1D周期移流",
-    "Flux reconstruction: flux correction, DG and 1D periodic advection"
+    "Flux reconstruction: flux correction, DG and 1D periodic advection",
+    "nma-chapter-flux-reconstruction"
   ],
   "last_updated": "2026-12-21",
+  "license": {
+    "name": "Per-resource terms; no blanket license asserted",
+    "spdx_id": "NOASSERTION",
+    "url": "https://hrkoyama.github.io/rights/"
+  },
   "name": "Flux reconstruction: flux correction, DG and 1D periodic advection",
   "persistent_id": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#nma-chapter-flux-reconstruction",
+  "provider": {
+    "organization": "NaN — Numerical Methods Atlas",
+    "url": "https://hrkoyama.github.io/numerical-methods-atlas/"
+  },
   "relationships": [],
   "science": [
     "applied-mathematics",
@@ -620,7 +676,7 @@
 
 # Flux reconstruction: flux correction, DG and 1D periodic advection
 
-Metadata record describing an atlas chapter resource. Source-preserving metadata for chapter flux-reconstruction. See the original record for evidence and limitations.
+NaN metadata entry for the chapter "Flux reconstruction: flux correction, DG and 1D periodic advection". Linked methods: Flux reconstruction (FR); Discontinuous Galerkin / Legendre; WENO5-JS. Linked equations: Linear advection; This execution’s formulation and conditions. Scope of linked resources: Explicitly connects the newly executed fixed inputs to methods, equations, existing physical problems, analytic/manufactured references and release code. It does not validate related external software. Transport at constant speed a: translation, numerical diffusion and stability. Linked references: FR/DG periodic sine advection: analytic reference at mean0.4 andT=.25; Periodic sine-wave advection — references and comparison conditions; Advection / sine translation; WENO critical points: polynomial cell means and analytic periodic transport; FR/DG periodic sine advection: analytic reference at mean0.4 andT=.25; 1D periodic FR advection: Radau correction and published DG comparison — references and checks; Advection / sine translation; WENO critical points: polynomial cell means and analytic periodic transport; FR/DG periodic sine advection: analytic reference at mean0.4 andT=.25. Scope of linked resources: Analytic reference Dimensionless u_t+u_x=0 on[0,1), periodic boundary, initial0.4+sin(2pi x), analytic0.4+sin(2pi(x-t)). Constant positive speed1 and uniform affine intervals. Linked code: 1D periodic FR advection: Radau correction and published DG comparison; Flux reconstruction (FR) — code and checks. Scope of linked resources: Transport0.4+sin(2pi x) toT=.25. Execute Gauss-node/Radau FR and the existing modal DG for p=1/2 and8/16/32 cells; measure analytic error, mass and time-integration error. Linked figures: Periodic sine-wave advection; 1D periodic FR advection: Radau correction and published DG comparison. Scope of linked resources: Explicitly connects the newly executed fixed inputs to methods, equations, existing physical problems, analytic/manufactured references and release code. It does not validate related external software. Representative test-problem figure; the problem page records conditions and provenance.
 
 ## Identity and scope
 

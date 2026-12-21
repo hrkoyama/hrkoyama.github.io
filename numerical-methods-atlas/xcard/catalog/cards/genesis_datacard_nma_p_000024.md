@@ -2,8 +2,17 @@
 {
   "atlas": {
     "description": {
-      "en": "Source-preserving metadata for problem cold-plasma-pic. See the original record for evidence and limitations."
+      "en": "NaN metadata entry for the problem \"Cold-plasma oscillation with electrostatic CIC PIC\". Problem family: kinetic. Reading chapter: validation-particles. Published availability label: saved-output. Related fixed execution: PIC: mesh/time convergence, invariants and particle noise. Related fixed execution: Independently coded PIC spatial pipeline. Related execution scope (not a general validation claim): Cold-plasma oscillation with electrostatic CIC PIC: Couple electrons to a 1D periodic grid by CIC, solving Poisson and particle motion self-consistently."
     },
+    "discovery_description_sources": [
+      "/atlas/name",
+      "/atlas/records/0/group",
+      "/atlas/records/0/chapter",
+      "/atlas/records/0/availability",
+      "/atlas/records/0/supplemental_examples/1/name",
+      "/atlas/records/0/supplemental_examples/2/name",
+      "card:NMA-C-000115#/atlas/original_metadata_description/en"
+    ],
     "identity": {
       "current_revision": "00",
       "id": "NMA-P-000024",
@@ -45,6 +54,9 @@
     "name": {
       "en": "Cold-plasma oscillation with electrostatic CIC PIC",
       "ja": "CIC静電PICの冷たいプラズマ振動"
+    },
+    "original_metadata_description": {
+      "en": "Source-preserving metadata for problem cold-plasma-pic. See the original record for evidence and limitations."
     },
     "records": [
       {
@@ -144,7 +156,7 @@
     "urls": {},
     "verification_scope": "Metadata conversion only. Saved results are inherited evidence; no new scientific execution or full-text review."
   },
-  "description": "Metadata record describing an atlas problem resource. Source-preserving metadata for problem cold-plasma-pic. See the original record for evidence and limitations.",
+  "description": "NaN metadata entry for the problem \"Cold-plasma oscillation with electrostatic CIC PIC\". Problem family: kinetic. Reading chapter: validation-particles. Published availability label: saved-output. Related fixed execution: PIC: mesh/time convergence, invariants and particle noise. Related fixed execution: Independently coded PIC spatial pipeline. Related execution scope (not a general validation claim): Cold-plasma oscillation with electrostatic CIC PIC: Couple electrons to a 1D periodic grid by CIC, solving Poisson and particle motion self-consistently.",
   "developed_by": [
     "Hiroshi Koyama (NaN metadata)"
   ],
@@ -157,6 +169,12 @@
         "access_level": "Open"
       }
     },
+    "citation": {
+      "scope": "Metadata entry; underlying sources retain their own authorship and citations.",
+      "title": "Cold-plasma oscillation with electrostatic CIC PIC",
+      "url": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#NMA-P-000024"
+    },
+    "coverage": "Resource metadata for problem cold-plasma-pic. Original Japanese/English records and scientific evidence scope are retained.",
     "discoverability": {
       "authors": [
         {
@@ -219,12 +237,13 @@
         "updated_date": "2026-12-21"
       },
       "dataset_description": {
-        "dataset_summary": "Metadata record for problem cold-plasma-pic. Original scientific scope and rights are retained.",
+        "dataset_summary": "NaN metadata entry for the problem \"Cold-plasma oscillation with electrostatic CIC PIC\". Problem family: kinetic. Reading chapter: validation-particles. Published availability label: saved-output. Related fixed execution: PIC: mesh/time convergence, invariants and particle noise. Related fixed execution: Independently coded PIC spatial pipeline. Related execution scope (not a general validation claim): Cold-plasma oscillation with electrostatic CIC PIC: Couple electrons to a 1D periodic grid by CIC, solving Poisson and particle motion self-consistently.",
         "keywords": [
           "problem",
           "cold-plasma-pic",
           "CIC静電PICの冷たいプラズマ振動",
-          "Cold-plasma oscillation with electrostatic CIC PIC"
+          "Cold-plasma oscillation with electrostatic CIC PIC",
+          "NMA-P-000024"
         ]
       },
       "dataset_publisher": {
@@ -254,12 +273,36 @@
         "state": "Published"
       }
     },
+    "encoding": "UTF-8",
+    "formats": [
+      "JSON",
+      "Markdown"
+    ],
+    "product_type": "Data",
+    "schema_fields": [
+      "xCard",
+      "id",
+      "name",
+      "description",
+      "science",
+      "keywords",
+      "developed_by",
+      "persistent_id",
+      "relationships",
+      "io_contract",
+      "extension",
+      "atlas"
+    ],
     "supports_accessibility": "Yes",
     "supports_ai_usability": "No",
     "supports_discoverability": "Yes",
     "supports_governed_use": "No",
     "supports_interoperability": "No",
-    "supports_reusability": "No"
+    "supports_reusability": "No",
+    "use_governance": {
+      "policy_url": "https://hrkoyama.github.io/rights/",
+      "scope": "Consult original per-resource terms before reuse. No blanket permission for AI training or third-party redistribution is inferred."
+    }
   },
   "id": "NMA-P-000024",
   "io_contract": {
@@ -280,11 +323,21 @@
     "problem",
     "cold-plasma-pic",
     "CIC静電PICの冷たいプラズマ振動",
-    "Cold-plasma oscillation with electrostatic CIC PIC"
+    "Cold-plasma oscillation with electrostatic CIC PIC",
+    "NMA-P-000024"
   ],
   "last_updated": "2026-12-21",
+  "license": {
+    "name": "Per-resource terms; no blanket license asserted",
+    "spdx_id": "NOASSERTION",
+    "url": "https://hrkoyama.github.io/rights/"
+  },
   "name": "Cold-plasma oscillation with electrostatic CIC PIC",
   "persistent_id": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#NMA-P-000024",
+  "provider": {
+    "organization": "NaN — Numerical Methods Atlas",
+    "url": "https://hrkoyama.github.io/numerical-methods-atlas/"
+  },
   "relationships": [
     {
       "target": "NMA-C-000115",
@@ -317,7 +370,7 @@
 
 # Cold-plasma oscillation with electrostatic CIC PIC
 
-Metadata record describing an atlas problem resource. Source-preserving metadata for problem cold-plasma-pic. See the original record for evidence and limitations.
+NaN metadata entry for the problem "Cold-plasma oscillation with electrostatic CIC PIC". Problem family: kinetic. Reading chapter: validation-particles. Published availability label: saved-output. Related fixed execution: PIC: mesh/time convergence, invariants and particle noise. Related fixed execution: Independently coded PIC spatial pipeline. Related execution scope (not a general validation claim): Cold-plasma oscillation with electrostatic CIC PIC: Couple electrons to a 1D periodic grid by CIC, solving Poisson and particle motion self-consistently.
 
 ## Identity and scope
 

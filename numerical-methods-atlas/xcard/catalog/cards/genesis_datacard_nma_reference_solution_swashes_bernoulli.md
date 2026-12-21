@@ -2,8 +2,17 @@
 {
   "atlas": {
     "description": {
-      "en": "Source-preserving metadata for reference-solution swashes-bernoulli. See the original record for evidence and limitations."
+      "en": "NaN metadata entry for the reference solution \"SWASHES steady flow: subcritical Bernoulli root\". Use g9.81,[0,25]m, the parabolic bed, discharge q4.42m²/s and downstream depth2m. Independently bisect the subcritical root of h+z+q²/(2gh²)=2+q²/(8g) and qualify cell quadrature. PDE runs on100/200/400cells start from the steady reference and advance to t2; they do not reproduce the original rest-to-steady transient. Semi-analytic steady Bernoulli roots and cell quadrature from a separately written evaluator. SWASHES software is not executed; this is not an independent numerical PDE engine. Reference type: semi-analytic. Model identifier: shallow-water-bed. Reference formula: q=4.42; h+z+q²/(2gh²)=2+q²/(8g); h>(q²/g)^(1/3). Published parameters: {\"discharge\": 4.42, \"downstream_depth\": 2.0, \"g\": 9.81, \"grids\": [100, 200, 400], \"time\": 2.0}."
     },
+    "discovery_description_sources": [
+      "/atlas/name",
+      "/atlas/records/0/assumptions",
+      "/atlas/records/0/reference_scope",
+      "/atlas/records/0/kind",
+      "/atlas/records/0/model",
+      "/atlas/records/0/formula",
+      "/atlas/records/0/parameters"
+    ],
     "legacy_id": "swashes-bernoulli",
     "metadata_author_scope": "Authors/contact describe the atlas metadata, not authorship of third-party publications or software.",
     "missing_metadata": [
@@ -18,6 +27,9 @@
     "name": {
       "en": "SWASHES steady flow: subcritical Bernoulli root",
       "ja": "SWASHES定常流：非射流Bernoulli根"
+    },
+    "original_metadata_description": {
+      "en": "Source-preserving metadata for reference-solution swashes-bernoulli. See the original record for evidence and limitations."
     },
     "records": [
       {
@@ -161,7 +173,7 @@
     },
     "verification_scope": "Metadata conversion only. Saved results are inherited evidence; no new scientific execution or full-text review."
   },
-  "description": "Metadata record describing an atlas reference-solution resource. Source-preserving metadata for reference-solution swashes-bernoulli. See the original record for evidence and limitations.",
+  "description": "NaN metadata entry for the reference solution \"SWASHES steady flow: subcritical Bernoulli root\". Use g9.81,[0,25]m, the parabolic bed, discharge q4.42m²/s and downstream depth2m. Independently bisect the subcritical root of h+z+q²/(2gh²)=2+q²/(8g) and qualify cell quadrature. PDE runs on100/200/400cells start from the steady reference and advance to t2; they do not reproduce the original rest-to-steady transient. Semi-analytic steady Bernoulli roots and cell quadrature from a separately written evaluator. SWASHES software is not executed; this is not an independent numerical PDE engine. Reference type: semi-analytic. Model identifier: shallow-water-bed. Reference formula: q=4.42; h+z+q²/(2gh²)=2+q²/(8g); h>(q²/g)^(1/3). Published parameters: {\"discharge\": 4.42, \"downstream_depth\": 2.0, \"g\": 9.81, \"grids\": [100, 200, 400], \"time\": 2.0}.",
   "developed_by": [
     "Hiroshi Koyama (NaN metadata)"
   ],
@@ -174,6 +186,12 @@
         "access_level": "Open"
       }
     },
+    "citation": {
+      "scope": "Metadata entry; underlying sources retain their own authorship and citations.",
+      "title": "SWASHES steady flow: subcritical Bernoulli root",
+      "url": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#nma-reference-solution-swashes-bernoulli"
+    },
+    "coverage": "Resource metadata for reference-solution swashes-bernoulli. Original Japanese/English records and scientific evidence scope are retained.",
     "discoverability": {
       "authors": [
         {
@@ -236,12 +254,13 @@
         "updated_date": "2026-12-21"
       },
       "dataset_description": {
-        "dataset_summary": "Metadata record for reference-solution swashes-bernoulli. Original scientific scope and rights are retained.",
+        "dataset_summary": "NaN metadata entry for the reference solution \"SWASHES steady flow: subcritical Bernoulli root\". Use g9.81,[0,25]m, the parabolic bed, discharge q4.42m²/s and downstream depth2m. Independently bisect the subcritical root of h+z+q²/(2gh²)=2+q²/(8g) and qualify cell quadrature. PDE runs on100/200/400cells start from the steady reference and advance to t2; they do not reproduce the original rest-to-steady transient. Semi-analytic steady Bernoulli roots and cell quadrature from a separately written evaluator. SWASHES software is not executed; this is not an independent numerical PDE engine. Reference type: semi-analytic. Model identifier: shallow-water-bed. Reference formula: q=4.42; h+z+q²/(2gh²)=2+q²/(8g); h>(q²/g)^(1/3). Published parameters: {\"discharge\": 4.42, \"downstream_depth\": 2.0, \"g\": 9.81, \"grids\": [100, 200, 400], \"time\": 2.0}.",
         "keywords": [
           "reference-solution",
           "swashes-bernoulli",
           "SWASHES定常流：非射流Bernoulli根",
-          "SWASHES steady flow: subcritical Bernoulli root"
+          "SWASHES steady flow: subcritical Bernoulli root",
+          "nma-reference-solution-swashes-bernoulli"
         ]
       },
       "dataset_publisher": {
@@ -271,12 +290,36 @@
         "state": "Published"
       }
     },
+    "encoding": "UTF-8",
+    "formats": [
+      "JSON",
+      "Markdown"
+    ],
+    "product_type": "Data",
+    "schema_fields": [
+      "xCard",
+      "id",
+      "name",
+      "description",
+      "science",
+      "keywords",
+      "developed_by",
+      "persistent_id",
+      "relationships",
+      "io_contract",
+      "extension",
+      "atlas"
+    ],
     "supports_accessibility": "Yes",
     "supports_ai_usability": "No",
     "supports_discoverability": "Yes",
     "supports_governed_use": "No",
     "supports_interoperability": "No",
-    "supports_reusability": "No"
+    "supports_reusability": "No",
+    "use_governance": {
+      "policy_url": "https://hrkoyama.github.io/rights/",
+      "scope": "Consult original per-resource terms before reuse. No blanket permission for AI training or third-party redistribution is inferred."
+    }
   },
   "id": "nma-reference-solution-swashes-bernoulli",
   "io_contract": {
@@ -297,11 +340,21 @@
     "reference-solution",
     "swashes-bernoulli",
     "SWASHES定常流：非射流Bernoulli根",
-    "SWASHES steady flow: subcritical Bernoulli root"
+    "SWASHES steady flow: subcritical Bernoulli root",
+    "nma-reference-solution-swashes-bernoulli"
   ],
   "last_updated": "2026-12-21",
+  "license": {
+    "name": "Per-resource terms; no blanket license asserted",
+    "spdx_id": "NOASSERTION",
+    "url": "https://hrkoyama.github.io/rights/"
+  },
   "name": "SWASHES steady flow: subcritical Bernoulli root",
   "persistent_id": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#nma-reference-solution-swashes-bernoulli",
+  "provider": {
+    "organization": "NaN — Numerical Methods Atlas",
+    "url": "https://hrkoyama.github.io/numerical-methods-atlas/"
+  },
   "relationships": [],
   "science": [
     "applied-mathematics",
@@ -318,7 +371,7 @@
 
 # SWASHES steady flow: subcritical Bernoulli root
 
-Metadata record describing an atlas reference-solution resource. Source-preserving metadata for reference-solution swashes-bernoulli. See the original record for evidence and limitations.
+NaN metadata entry for the reference solution "SWASHES steady flow: subcritical Bernoulli root". Use g9.81,[0,25]m, the parabolic bed, discharge q4.42m²/s and downstream depth2m. Independently bisect the subcritical root of h+z+q²/(2gh²)=2+q²/(8g) and qualify cell quadrature. PDE runs on100/200/400cells start from the steady reference and advance to t2; they do not reproduce the original rest-to-steady transient. Semi-analytic steady Bernoulli roots and cell quadrature from a separately written evaluator. SWASHES software is not executed; this is not an independent numerical PDE engine. Reference type: semi-analytic. Model identifier: shallow-water-bed. Reference formula: q=4.42; h+z+q²/(2gh²)=2+q²/(8g); h>(q²/g)^(1/3). Published parameters: {"discharge": 4.42, "downstream_depth": 2.0, "g": 9.81, "grids": [100, 200, 400], "time": 2.0}.
 
 ## Identity and scope
 

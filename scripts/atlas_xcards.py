@@ -11,7 +11,7 @@ import io
 import tarfile
 import gzip
 import calendar
-from atlas_xcard_contract import markdown_document, parse_document, keywords as card_keywords
+from atlas_xcard_contract import markdown_document, parse_document, keywords as card_keywords, enrich_native
 
 ROOT = Path(__file__).resolve().parents[1]
 BASE = 'https://hrkoyama.github.io/'
@@ -44,6 +44,7 @@ def primary_outputs(root=ROOT):
     card['relationships']=[{'type':'references','target':'nma-collection-published-files','target_label':'Published NaN files and attachments'}]
     dc=card['extension']['discoverability']['datacard'];dc['updated_date']=DATE;dc['datacard_version']='1.1.0'
     dc['change_log'].append({'change_date':DATE,'datacard_version':'1.1.0','summary':'Registry-native NaN overview; linked to the complete native resource-card collection.'})
+    enrich_native(card)
     stem='cards/genesis_datacard_nan_atlas_agent_resource_catalog'
     return {stem+'.json':raw(card),stem+'.yaml':raw(card),stem+'.md':markdown_document(card)}
 
@@ -147,6 +148,7 @@ def generate(root=ROOT):
         card['relationships']=[{'type':'references','target':target,'target_label':cards[target]['name']} for target in a['related_cards']]
         card['atlas']['modcon']={'registry_type':contract['registry_type'],'content_type':contract['media_type'],'schema_sha256':contract['spine_schema_sha256'],'upstream_commit':contract['upstream_commit']}
         card['extension']['discoverability']['dataset_description']['keywords']=card['keywords']
+    for card in cards.values():enrich_native(card,cards,load)
     bindings=defaultdict(set)
     for card in cards.values():
         for source in card['atlas']['sources']:bindings[source['path']].add(card['id'])

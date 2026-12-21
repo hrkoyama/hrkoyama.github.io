@@ -2,8 +2,17 @@
 {
   "atlas": {
     "description": {
-      "en": "Source-preserving metadata for reference-solution normal-tail-importance. See the original record for evidence and limitations."
+      "en": "NaN metadata entry for the reference solution \"Ordinary importance sampling of a normal rare tail\". Standard normal tailsa3/6;proposalN(a,1);64independent seeds;fixedN2048/8192prefixes. Known exact normal-tail contribution moments independently quadrature-qualified;64independent seed batches. Finite repeated interval coverage is descriptive,not a general coverage theorem. State distributions have unbounded support; listed bounds are time interval or finite viewing windows,not imposed state boundaries. Reference type: analytic. Model identifier: gaussian-probability-model. Reference formula: \\widehat p=N^{-1}\\sum_i\\mathbf1_{X_i>a}e^{-aX_i+a^2/2}; \\mathbb E_q[Y^r]=e^{r(r-1)a^2/2}\\overline\\Phi(ra). Published parameters: {\"coverage_interval\": \"known-analytic-variance normal95 IS; Clopper-Pearson95 direct; per-threshold/per-prefix separate64replications\", \"samples\": [2048, 8192], \"seeds\": [45001, 45002, 45003, 45004, 45005, 45006, 45007, 45008, 45009, 45010, 45011, 45012, 45013, 45014, 45015, 45016, 45017, 45018, 45019, 45020, 45021, 45022, 45023, 45024, 45025, 45026, 45027, 45028, 45029, 45030, 45031, 45032, 45033, 45034, 45035, 45036, 45037, 45038, 45039, 45040, 45041, 45042, 45043, 45044, 45045, 45046, 45047, 45048, 45049, 45050, 45051, 45052, 45053, 45054, 45055, 45056, 45057, 45058, 45059, 45060, 45061, 45062, 45063, 45064], \"thresholds\": [3.0, 6.0]}."
     },
+    "discovery_description_sources": [
+      "/atlas/name",
+      "/atlas/records/0/assumptions",
+      "/atlas/records/0/reference_scope",
+      "/atlas/records/0/kind",
+      "/atlas/records/0/model",
+      "/atlas/records/0/formula",
+      "/atlas/records/0/parameters"
+    ],
     "legacy_id": "normal-tail-importance",
     "metadata_author_scope": "Authors/contact describe the atlas metadata, not authorship of third-party publications or software.",
     "missing_metadata": [
@@ -18,6 +27,9 @@
     "name": {
       "en": "Ordinary importance sampling of a normal rare tail",
       "ja": "正規稀少尾の通常importance sampling"
+    },
+    "original_metadata_description": {
+      "en": "Source-preserving metadata for reference-solution normal-tail-importance. See the original record for evidence and limitations."
     },
     "records": [
       {
@@ -226,7 +238,7 @@
     },
     "verification_scope": "Metadata conversion only. Saved results are inherited evidence; no new scientific execution or full-text review."
   },
-  "description": "Metadata record describing an atlas reference-solution resource. Source-preserving metadata for reference-solution normal-tail-importance. See the original record for evidence and limitations.",
+  "description": "NaN metadata entry for the reference solution \"Ordinary importance sampling of a normal rare tail\". Standard normal tailsa3/6;proposalN(a,1);64independent seeds;fixedN2048/8192prefixes. Known exact normal-tail contribution moments independently quadrature-qualified;64independent seed batches. Finite repeated interval coverage is descriptive,not a general coverage theorem. State distributions have unbounded support; listed bounds are time interval or finite viewing windows,not imposed state boundaries. Reference type: analytic. Model identifier: gaussian-probability-model. Reference formula: \\widehat p=N^{-1}\\sum_i\\mathbf1_{X_i>a}e^{-aX_i+a^2/2}; \\mathbb E_q[Y^r]=e^{r(r-1)a^2/2}\\overline\\Phi(ra). Published parameters: {\"coverage_interval\": \"known-analytic-variance normal95 IS; Clopper-Pearson95 direct; per-threshold/per-prefix separate64replications\", \"samples\": [2048, 8192], \"seeds\": [45001, 45002, 45003, 45004, 45005, 45006, 45007, 45008, 45009, 45010, 45011, 45012, 45013, 45014, 45015, 45016, 45017, 45018, 45019, 45020, 45021, 45022, 45023, 45024, 45025, 45026, 45027, 45028, 45029, 45030, 45031, 45032, 45033, 45034, 45035, 45036, 45037, 45038, 45039, 45040, 45041, 45042, 45043, 45044, 45045, 45046, 45047, 45048, 45049, 45050, 45051, 45052, 45053, 45054, 45055, 45056, 45057, 45058, 45059, 45060, 45061, 45062, 45063, 45064], \"thresholds\": [3.0, 6.0]}.",
   "developed_by": [
     "Hiroshi Koyama (NaN metadata)"
   ],
@@ -239,6 +251,12 @@
         "access_level": "Open"
       }
     },
+    "citation": {
+      "scope": "Metadata entry; underlying sources retain their own authorship and citations.",
+      "title": "Ordinary importance sampling of a normal rare tail",
+      "url": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#nma-reference-solution-normal-tail-importance"
+    },
+    "coverage": "Resource metadata for reference-solution normal-tail-importance. Original Japanese/English records and scientific evidence scope are retained.",
     "discoverability": {
       "authors": [
         {
@@ -301,12 +319,13 @@
         "updated_date": "2026-12-21"
       },
       "dataset_description": {
-        "dataset_summary": "Metadata record for reference-solution normal-tail-importance. Original scientific scope and rights are retained.",
+        "dataset_summary": "NaN metadata entry for the reference solution \"Ordinary importance sampling of a normal rare tail\". Standard normal tailsa3/6;proposalN(a,1);64independent seeds;fixedN2048/8192prefixes. Known exact normal-tail contribution moments independently quadrature-qualified;64independent seed batches. Finite repeated interval coverage is descriptive,not a general coverage theorem. State distributions have unbounded support; listed bounds are time interval or finite viewing windows,not imposed state boundaries. Reference type: analytic. Model identifier: gaussian-probability-model. Reference formula: \\widehat p=N^{-1}\\sum_i\\mathbf1_{X_i>a}e^{-aX_i+a^2/2}; \\mathbb E_q[Y^r]=e^{r(r-1)a^2/2}\\overline\\Phi(ra). Published parameters: {\"coverage_interval\": \"known-analytic-variance normal95 IS; Clopper-Pearson95 direct; per-threshold/per-prefix separate64replications\", \"samples\": [2048, 8192], \"seeds\": [45001, 45002, 45003, 45004, 45005, 45006, 45007, 45008, 45009, 45010, 45011, 45012, 45013, 45014, 45015, 45016, 45017, 45018, 45019, 45020, 45021, 45022, 45023, 45024, 45025, 45026, 45027, 45028, 45029, 45030, 45031, 45032, 45033, 45034, 45035, 45036, 45037, 45038, 45039, 45040, 45041, 45042, 45043, 45044, 45045, 45046, 45047, 45048, 45049, 45050, 45051, 45052, 45053, 45054, 45055, 45056, 45057, 45058, 45059, 45060, 45061, 45062, 45063, 45064], \"thresholds\": [3.0, 6.0]}.",
         "keywords": [
           "reference-solution",
           "normal-tail-importance",
           "正規稀少尾の通常importance sampling",
-          "Ordinary importance sampling of a normal rare tail"
+          "Ordinary importance sampling of a normal rare tail",
+          "nma-reference-solution-normal-tail-importance"
         ]
       },
       "dataset_publisher": {
@@ -336,12 +355,36 @@
         "state": "Published"
       }
     },
+    "encoding": "UTF-8",
+    "formats": [
+      "JSON",
+      "Markdown"
+    ],
+    "product_type": "Data",
+    "schema_fields": [
+      "xCard",
+      "id",
+      "name",
+      "description",
+      "science",
+      "keywords",
+      "developed_by",
+      "persistent_id",
+      "relationships",
+      "io_contract",
+      "extension",
+      "atlas"
+    ],
     "supports_accessibility": "Yes",
     "supports_ai_usability": "No",
     "supports_discoverability": "Yes",
     "supports_governed_use": "No",
     "supports_interoperability": "No",
-    "supports_reusability": "No"
+    "supports_reusability": "No",
+    "use_governance": {
+      "policy_url": "https://hrkoyama.github.io/rights/",
+      "scope": "Consult original per-resource terms before reuse. No blanket permission for AI training or third-party redistribution is inferred."
+    }
   },
   "id": "nma-reference-solution-normal-tail-importance",
   "io_contract": {
@@ -362,11 +405,21 @@
     "reference-solution",
     "normal-tail-importance",
     "正規稀少尾の通常importance sampling",
-    "Ordinary importance sampling of a normal rare tail"
+    "Ordinary importance sampling of a normal rare tail",
+    "nma-reference-solution-normal-tail-importance"
   ],
   "last_updated": "2026-12-21",
+  "license": {
+    "name": "Per-resource terms; no blanket license asserted",
+    "spdx_id": "NOASSERTION",
+    "url": "https://hrkoyama.github.io/rights/"
+  },
   "name": "Ordinary importance sampling of a normal rare tail",
   "persistent_id": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#nma-reference-solution-normal-tail-importance",
+  "provider": {
+    "organization": "NaN — Numerical Methods Atlas",
+    "url": "https://hrkoyama.github.io/numerical-methods-atlas/"
+  },
   "relationships": [],
   "science": [
     "applied-mathematics",
@@ -383,7 +436,7 @@
 
 # Ordinary importance sampling of a normal rare tail
 
-Metadata record describing an atlas reference-solution resource. Source-preserving metadata for reference-solution normal-tail-importance. See the original record for evidence and limitations.
+NaN metadata entry for the reference solution "Ordinary importance sampling of a normal rare tail". Standard normal tailsa3/6;proposalN(a,1);64independent seeds;fixedN2048/8192prefixes. Known exact normal-tail contribution moments independently quadrature-qualified;64independent seed batches. Finite repeated interval coverage is descriptive,not a general coverage theorem. State distributions have unbounded support; listed bounds are time interval or finite viewing windows,not imposed state boundaries. Reference type: analytic. Model identifier: gaussian-probability-model. Reference formula: \widehat p=N^{-1}\sum_i\mathbf1_{X_i>a}e^{-aX_i+a^2/2}; \mathbb E_q[Y^r]=e^{r(r-1)a^2/2}\overline\Phi(ra). Published parameters: {"coverage_interval": "known-analytic-variance normal95 IS; Clopper-Pearson95 direct; per-threshold/per-prefix separate64replications", "samples": [2048, 8192], "seeds": [45001, 45002, 45003, 45004, 45005, 45006, 45007, 45008, 45009, 45010, 45011, 45012, 45013, 45014, 45015, 45016, 45017, 45018, 45019, 45020, 45021, 45022, 45023, 45024, 45025, 45026, 45027, 45028, 45029, 45030, 45031, 45032, 45033, 45034, 45035, 45036, 45037, 45038, 45039, 45040, 45041, 45042, 45043, 45044, 45045, 45046, 45047, 45048, 45049, 45050, 45051, 45052, 45053, 45054, 45055, 45056, 45057, 45058, 45059, 45060, 45061, 45062, 45063, 45064], "thresholds": [3.0, 6.0]}.
 
 ## Identity and scope
 

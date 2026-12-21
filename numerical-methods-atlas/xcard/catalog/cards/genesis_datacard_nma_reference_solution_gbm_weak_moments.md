@@ -2,8 +2,16 @@
 {
   "atlas": {
     "description": {
-      "en": "Source-preserving metadata for reference-solution gbm-weak-moments. See the original record for evidence and limitations."
+      "en": "NaN metadata entry for the reference solution \"GBM weak bias and Monte Carlo error\". dX=.5Xdt+.4XdW,X0=1;dimensionlessT1;8/16/32/64steps;32independent seeds×1024paths. Unbounded state,no clipping. Independent authored analytic continuous/discrete/mixed moments; Decimal80/120 and independent positive integral/covariance qualifiers. Shared Brownian coupling is declared. Scalar state×time, not2Dphysical space; finite stochastic precision is not a deterministic bound. State distributions have unbounded support; listed bounds are time interval or finite viewing windows,not imposed state boundaries. Model identifier: scalar-ito-diffusion. Reference formula: dX_t=\\mu X_t\\,dt+\\sigma X_t\\,dW_t; b_p(h)=\\mathbb E[X_h(T)^p]-\\mathbb E[X(T)^p],\\quad p=1,2; \\mathbb E[X_h(T)]=X_0(1+\\mu h)^n. Published parameters: {\"T\": 1.0, \"initial\": 1.0, \"kind\": \"gbm\", \"mu\": 0.5, \"paths_per_batch\": 1024, \"seeds\": [44001, 44002, 44003, 44004, 44005, 44006, 44007, 44008, 44009, 44010, 44011, 44012, 44013, 44014, 44015, 44016, 44017, 44018, 44019, 44020, 44021, 44022, 44023, 44024, 44025, 44026, 44027, 44028, 44029, 44030, 44031, 44032], \"sigma\": 0.4, \"steps\": [8, 16, 32, 64]}."
     },
+    "discovery_description_sources": [
+      "/atlas/name",
+      "/atlas/records/0/assumptions",
+      "/atlas/records/0/reference_scope",
+      "/atlas/records/0/model",
+      "/atlas/records/0/formula",
+      "/atlas/records/0/parameters"
+    ],
     "legacy_id": "gbm-weak-moments",
     "metadata_author_scope": "Authors/contact describe the atlas metadata, not authorship of third-party publications or software.",
     "missing_metadata": [
@@ -18,6 +26,9 @@
     "name": {
       "en": "GBM weak bias and Monte Carlo error",
       "ja": "GBMのweak誤差とMonte Carlo標準誤差"
+    },
+    "original_metadata_description": {
+      "en": "Source-preserving metadata for reference-solution gbm-weak-moments. See the original record for evidence and limitations."
     },
     "records": [
       {
@@ -241,7 +252,7 @@
     },
     "verification_scope": "Metadata conversion only. Saved results are inherited evidence; no new scientific execution or full-text review."
   },
-  "description": "Metadata record describing an atlas reference-solution resource. Source-preserving metadata for reference-solution gbm-weak-moments. See the original record for evidence and limitations.",
+  "description": "NaN metadata entry for the reference solution \"GBM weak bias and Monte Carlo error\". dX=.5Xdt+.4XdW,X0=1;dimensionlessT1;8/16/32/64steps;32independent seeds×1024paths. Unbounded state,no clipping. Independent authored analytic continuous/discrete/mixed moments; Decimal80/120 and independent positive integral/covariance qualifiers. Shared Brownian coupling is declared. Scalar state×time, not2Dphysical space; finite stochastic precision is not a deterministic bound. State distributions have unbounded support; listed bounds are time interval or finite viewing windows,not imposed state boundaries. Model identifier: scalar-ito-diffusion. Reference formula: dX_t=\\mu X_t\\,dt+\\sigma X_t\\,dW_t; b_p(h)=\\mathbb E[X_h(T)^p]-\\mathbb E[X(T)^p],\\quad p=1,2; \\mathbb E[X_h(T)]=X_0(1+\\mu h)^n. Published parameters: {\"T\": 1.0, \"initial\": 1.0, \"kind\": \"gbm\", \"mu\": 0.5, \"paths_per_batch\": 1024, \"seeds\": [44001, 44002, 44003, 44004, 44005, 44006, 44007, 44008, 44009, 44010, 44011, 44012, 44013, 44014, 44015, 44016, 44017, 44018, 44019, 44020, 44021, 44022, 44023, 44024, 44025, 44026, 44027, 44028, 44029, 44030, 44031, 44032], \"sigma\": 0.4, \"steps\": [8, 16, 32, 64]}.",
   "developed_by": [
     "Hiroshi Koyama (NaN metadata)"
   ],
@@ -254,6 +265,12 @@
         "access_level": "Open"
       }
     },
+    "citation": {
+      "scope": "Metadata entry; underlying sources retain their own authorship and citations.",
+      "title": "GBM weak bias and Monte Carlo error",
+      "url": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#nma-reference-solution-gbm-weak-moments"
+    },
+    "coverage": "Resource metadata for reference-solution gbm-weak-moments. Original Japanese/English records and scientific evidence scope are retained.",
     "discoverability": {
       "authors": [
         {
@@ -316,12 +333,13 @@
         "updated_date": "2026-12-21"
       },
       "dataset_description": {
-        "dataset_summary": "Metadata record for reference-solution gbm-weak-moments. Original scientific scope and rights are retained.",
+        "dataset_summary": "NaN metadata entry for the reference solution \"GBM weak bias and Monte Carlo error\". dX=.5Xdt+.4XdW,X0=1;dimensionlessT1;8/16/32/64steps;32independent seeds×1024paths. Unbounded state,no clipping. Independent authored analytic continuous/discrete/mixed moments; Decimal80/120 and independent positive integral/covariance qualifiers. Shared Brownian coupling is declared. Scalar state×time, not2Dphysical space; finite stochastic precision is not a deterministic bound. State distributions have unbounded support; listed bounds are time interval or finite viewing windows,not imposed state boundaries. Model identifier: scalar-ito-diffusion. Reference formula: dX_t=\\mu X_t\\,dt+\\sigma X_t\\,dW_t; b_p(h)=\\mathbb E[X_h(T)^p]-\\mathbb E[X(T)^p],\\quad p=1,2; \\mathbb E[X_h(T)]=X_0(1+\\mu h)^n. Published parameters: {\"T\": 1.0, \"initial\": 1.0, \"kind\": \"gbm\", \"mu\": 0.5, \"paths_per_batch\": 1024, \"seeds\": [44001, 44002, 44003, 44004, 44005, 44006, 44007, 44008, 44009, 44010, 44011, 44012, 44013, 44014, 44015, 44016, 44017, 44018, 44019, 44020, 44021, 44022, 44023, 44024, 44025, 44026, 44027, 44028, 44029, 44030, 44031, 44032], \"sigma\": 0.4, \"steps\": [8, 16, 32, 64]}.",
         "keywords": [
           "reference-solution",
           "gbm-weak-moments",
           "GBMのweak誤差とMonte Carlo標準誤差",
-          "GBM weak bias and Monte Carlo error"
+          "GBM weak bias and Monte Carlo error",
+          "nma-reference-solution-gbm-weak-moments"
         ]
       },
       "dataset_publisher": {
@@ -351,12 +369,36 @@
         "state": "Published"
       }
     },
+    "encoding": "UTF-8",
+    "formats": [
+      "JSON",
+      "Markdown"
+    ],
+    "product_type": "Data",
+    "schema_fields": [
+      "xCard",
+      "id",
+      "name",
+      "description",
+      "science",
+      "keywords",
+      "developed_by",
+      "persistent_id",
+      "relationships",
+      "io_contract",
+      "extension",
+      "atlas"
+    ],
     "supports_accessibility": "Yes",
     "supports_ai_usability": "No",
     "supports_discoverability": "Yes",
     "supports_governed_use": "No",
     "supports_interoperability": "No",
-    "supports_reusability": "No"
+    "supports_reusability": "No",
+    "use_governance": {
+      "policy_url": "https://hrkoyama.github.io/rights/",
+      "scope": "Consult original per-resource terms before reuse. No blanket permission for AI training or third-party redistribution is inferred."
+    }
   },
   "id": "nma-reference-solution-gbm-weak-moments",
   "io_contract": {
@@ -377,11 +419,21 @@
     "reference-solution",
     "gbm-weak-moments",
     "GBMのweak誤差とMonte Carlo標準誤差",
-    "GBM weak bias and Monte Carlo error"
+    "GBM weak bias and Monte Carlo error",
+    "nma-reference-solution-gbm-weak-moments"
   ],
   "last_updated": "2026-12-21",
+  "license": {
+    "name": "Per-resource terms; no blanket license asserted",
+    "spdx_id": "NOASSERTION",
+    "url": "https://hrkoyama.github.io/rights/"
+  },
   "name": "GBM weak bias and Monte Carlo error",
   "persistent_id": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#nma-reference-solution-gbm-weak-moments",
+  "provider": {
+    "organization": "NaN — Numerical Methods Atlas",
+    "url": "https://hrkoyama.github.io/numerical-methods-atlas/"
+  },
   "relationships": [],
   "science": [
     "applied-mathematics",
@@ -398,7 +450,7 @@
 
 # GBM weak bias and Monte Carlo error
 
-Metadata record describing an atlas reference-solution resource. Source-preserving metadata for reference-solution gbm-weak-moments. See the original record for evidence and limitations.
+NaN metadata entry for the reference solution "GBM weak bias and Monte Carlo error". dX=.5Xdt+.4XdW,X0=1;dimensionlessT1;8/16/32/64steps;32independent seeds×1024paths. Unbounded state,no clipping. Independent authored analytic continuous/discrete/mixed moments; Decimal80/120 and independent positive integral/covariance qualifiers. Shared Brownian coupling is declared. Scalar state×time, not2Dphysical space; finite stochastic precision is not a deterministic bound. State distributions have unbounded support; listed bounds are time interval or finite viewing windows,not imposed state boundaries. Model identifier: scalar-ito-diffusion. Reference formula: dX_t=\mu X_t\,dt+\sigma X_t\,dW_t; b_p(h)=\mathbb E[X_h(T)^p]-\mathbb E[X(T)^p],\quad p=1,2; \mathbb E[X_h(T)]=X_0(1+\mu h)^n. Published parameters: {"T": 1.0, "initial": 1.0, "kind": "gbm", "mu": 0.5, "paths_per_batch": 1024, "seeds": [44001, 44002, 44003, 44004, 44005, 44006, 44007, 44008, 44009, 44010, 44011, 44012, 44013, 44014, 44015, 44016, 44017, 44018, 44019, 44020, 44021, 44022, 44023, 44024, 44025, 44026, 44027, 44028, 44029, 44030, 44031, 44032], "sigma": 0.4, "steps": [8, 16, 32, 64]}.
 
 ## Identity and scope
 

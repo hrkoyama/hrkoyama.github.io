@@ -2,8 +2,19 @@
 {
   "atlas": {
     "description": {
-      "en": "Source-preserving metadata for chapter validation-lbm-curved-boundary. See the original record for evidence and limitations."
+      "en": "NaN metadata entry for the chapter \"LBM curved walls and a Re20 cylinder\". Linked methods: D2Q9–BGK collision and streaming; D2Q9–BGK collision and streaming. Scope of linked resources: StandardBGK,true-circle quadratic links,halfwaychannelwalls,nonperiodic openstreaming. Setall9outlet populations tofeq(1,ua)+fa−feq(rhoa,ua); ledgerchanges include theknown6. Evolve fromaPoiseuille pressureguess; normalizeactual momentumexchange bymean speed. Linked equations: Isothermal lattice BGK; Incompressible Navier–Stokes; This execution’s formulation and conditions; Isothermal lattice BGK; Incompressible Navier–Stokes. Scope of linked resources: Collision/streaming in lattice units Δx=Δt=1. Examples cover D2Q9 isothermal low-Mach shear waves and Poiseuille flow. [0,2.2]x[0,.41],center(.2,.2),R.05,nu.001,rho1,mean.2/peak.3/Re20. dx.01/.005,xwet221/441,yhalfway41/82,dt=dx/6,T30,18k/36ksteps. Parabolic inlet;all-nine poststream NEE outletwithrho1andadjacent-interiorvelocity. Linked references: Actual LBM cylinderRe20: Schäfer–Turek geometry anddeclared outlet — references and comparison conditions; Actual LBM cylinderRe20: Schäfer–Turek geometry anddeclared outlet; Actual LBM cylinderRe20: Schäfer–Turek geometry anddeclared outlet; Actual LBM cylinderRe20: Schäfer–Turek geometry anddeclared outlet — references and checks; Actual LBM cylinderRe20: Schäfer–Turek geometry anddeclared outlet. Scope of linked resources: Group28pytest;33cylinder gates. Score distance fromoriginalTable3estimated ranges usingseparate frozen coarse-grid tolerances:CD5%,CLabsolute.01,dp10%,Laabsolute.025. Check26/28/30field/force/dp stationarity,twogrid difference,Ma andwall/open budgets. Retain prior outletinstability anddistinguish the87boundarycomponent qualifiers frommain acceptance. Scope of linked resources: Evolve the full-length original2D-1channel andoff-center cylinder on twogrids,checking drag,lift,surface pressure difference,recirculation length andstationarity. Scope of linked resources: Representative test-problem figure; the problem page records conditions and provenance."
     },
+    "discovery_description_sources": [
+      "/atlas/name",
+      "/atlas/records/0/resource_navigation/groups/methods",
+      "/atlas/records/0/resource_navigation/groups/methods",
+      "/atlas/records/0/resource_navigation/groups/equations",
+      "/atlas/records/0/resource_navigation/groups/equations",
+      "/atlas/records/0/resource_navigation/groups/references",
+      "/atlas/records/0/resource_navigation/groups/references",
+      "/atlas/records/0/resource_navigation/groups/code",
+      "/atlas/records/0/resource_navigation/groups/figures"
+    ],
     "legacy_id": "validation-lbm-curved-boundary",
     "metadata_author_scope": "Authors/contact describe the atlas metadata, not authorship of third-party publications or software.",
     "missing_metadata": [
@@ -18,6 +29,9 @@
     "name": {
       "en": "LBM curved walls and a Re20 cylinder",
       "ja": "LBMの曲面壁とRe20円柱"
+    },
+    "original_metadata_description": {
+      "en": "Source-preserving metadata for chapter validation-lbm-curved-boundary. See the original record for evidence and limitations."
     },
     "records": [
       {
@@ -389,7 +403,7 @@
     },
     "verification_scope": "Metadata conversion only. Saved results are inherited evidence; no new scientific execution or full-text review."
   },
-  "description": "Metadata record describing an atlas chapter resource. Source-preserving metadata for chapter validation-lbm-curved-boundary. See the original record for evidence and limitations.",
+  "description": "NaN metadata entry for the chapter \"LBM curved walls and a Re20 cylinder\". Linked methods: D2Q9–BGK collision and streaming; D2Q9–BGK collision and streaming. Scope of linked resources: StandardBGK,true-circle quadratic links,halfwaychannelwalls,nonperiodic openstreaming. Setall9outlet populations tofeq(1,ua)+fa−feq(rhoa,ua); ledgerchanges include theknown6. Evolve fromaPoiseuille pressureguess; normalizeactual momentumexchange bymean speed. Linked equations: Isothermal lattice BGK; Incompressible Navier–Stokes; This execution’s formulation and conditions; Isothermal lattice BGK; Incompressible Navier–Stokes. Scope of linked resources: Collision/streaming in lattice units Δx=Δt=1. Examples cover D2Q9 isothermal low-Mach shear waves and Poiseuille flow. [0,2.2]x[0,.41],center(.2,.2),R.05,nu.001,rho1,mean.2/peak.3/Re20. dx.01/.005,xwet221/441,yhalfway41/82,dt=dx/6,T30,18k/36ksteps. Parabolic inlet;all-nine poststream NEE outletwithrho1andadjacent-interiorvelocity. Linked references: Actual LBM cylinderRe20: Schäfer–Turek geometry anddeclared outlet — references and comparison conditions; Actual LBM cylinderRe20: Schäfer–Turek geometry anddeclared outlet; Actual LBM cylinderRe20: Schäfer–Turek geometry anddeclared outlet; Actual LBM cylinderRe20: Schäfer–Turek geometry anddeclared outlet — references and checks; Actual LBM cylinderRe20: Schäfer–Turek geometry anddeclared outlet. Scope of linked resources: Group28pytest;33cylinder gates. Score distance fromoriginalTable3estimated ranges usingseparate frozen coarse-grid tolerances:CD5%,CLabsolute.01,dp10%,Laabsolute.025. Check26/28/30field/force/dp stationarity,twogrid difference,Ma andwall/open budgets. Retain prior outletinstability anddistinguish the87boundarycomponent qualifiers frommain acceptance. Scope of linked resources: Evolve the full-length original2D-1channel andoff-center cylinder on twogrids,checking drag,lift,surface pressure difference,recirculation length andstationarity. Scope of linked resources: Representative test-problem figure; the problem page records conditions and provenance.",
   "developed_by": [
     "Hiroshi Koyama (NaN metadata)"
   ],
@@ -402,6 +416,12 @@
         "access_level": "Open"
       }
     },
+    "citation": {
+      "scope": "Metadata entry; underlying sources retain their own authorship and citations.",
+      "title": "LBM curved walls and a Re20 cylinder",
+      "url": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#nma-chapter-validation-lbm-curved-boundary"
+    },
+    "coverage": "Resource metadata for chapter validation-lbm-curved-boundary. Original Japanese/English records and scientific evidence scope are retained.",
     "discoverability": {
       "authors": [
         {
@@ -464,12 +484,13 @@
         "updated_date": "2026-12-21"
       },
       "dataset_description": {
-        "dataset_summary": "Metadata record for chapter validation-lbm-curved-boundary. Original scientific scope and rights are retained.",
+        "dataset_summary": "NaN metadata entry for the chapter \"LBM curved walls and a Re20 cylinder\". Linked methods: D2Q9–BGK collision and streaming; D2Q9–BGK collision and streaming. Scope of linked resources: StandardBGK,true-circle quadratic links,halfwaychannelwalls,nonperiodic openstreaming. Setall9outlet populations tofeq(1,ua)+fa−feq(rhoa,ua); ledgerchanges include theknown6. Evolve fromaPoiseuille pressureguess; normalizeactual momentumexchange bymean speed. Linked equations: Isothermal lattice BGK; Incompressible Navier–Stokes; This execution’s formulation and conditions; Isothermal lattice BGK; Incompressible Navier–Stokes. Scope of linked resources: Collision/streaming in lattice units Δx=Δt=1. Examples cover D2Q9 isothermal low-Mach shear waves and Poiseuille flow. [0,2.2]x[0,.41],center(.2,.2),R.05,nu.001,rho1,mean.2/peak.3/Re20. dx.01/.005,xwet221/441,yhalfway41/82,dt=dx/6,T30,18k/36ksteps. Parabolic inlet;all-nine poststream NEE outletwithrho1andadjacent-interiorvelocity. Linked references: Actual LBM cylinderRe20: Schäfer–Turek geometry anddeclared outlet — references and comparison conditions; Actual LBM cylinderRe20: Schäfer–Turek geometry anddeclared outlet; Actual LBM cylinderRe20: Schäfer–Turek geometry anddeclared outlet; Actual LBM cylinderRe20: Schäfer–Turek geometry anddeclared outlet — references and checks; Actual LBM cylinderRe20: Schäfer–Turek geometry anddeclared outlet. Scope of linked resources: Group28pytest;33cylinder gates. Score distance fromoriginalTable3estimated ranges usingseparate frozen coarse-grid tolerances:CD5%,CLabsolute.01,dp10%,Laabsolute.025. Check26/28/30field/force/dp stationarity,twogrid difference,Ma andwall/open budgets. Retain prior outletinstability anddistinguish the87boundarycomponent qualifiers frommain acceptance. Scope of linked resources: Evolve the full-length original2D-1channel andoff-center cylinder on twogrids,checking drag,lift,surface pressure difference,recirculation length andstationarity. Scope of linked resources: Representative test-problem figure; the problem page records conditions and provenance.",
         "keywords": [
           "chapter",
           "validation-lbm-curved-boundary",
           "LBMの曲面壁とRe20円柱",
-          "LBM curved walls and a Re20 cylinder"
+          "LBM curved walls and a Re20 cylinder",
+          "nma-chapter-validation-lbm-curved-boundary"
         ]
       },
       "dataset_publisher": {
@@ -499,12 +520,36 @@
         "state": "Published"
       }
     },
+    "encoding": "UTF-8",
+    "formats": [
+      "JSON",
+      "Markdown"
+    ],
+    "product_type": "Data",
+    "schema_fields": [
+      "xCard",
+      "id",
+      "name",
+      "description",
+      "science",
+      "keywords",
+      "developed_by",
+      "persistent_id",
+      "relationships",
+      "io_contract",
+      "extension",
+      "atlas"
+    ],
     "supports_accessibility": "Yes",
     "supports_ai_usability": "No",
     "supports_discoverability": "Yes",
     "supports_governed_use": "No",
     "supports_interoperability": "No",
-    "supports_reusability": "No"
+    "supports_reusability": "No",
+    "use_governance": {
+      "policy_url": "https://hrkoyama.github.io/rights/",
+      "scope": "Consult original per-resource terms before reuse. No blanket permission for AI training or third-party redistribution is inferred."
+    }
   },
   "id": "nma-chapter-validation-lbm-curved-boundary",
   "io_contract": {
@@ -525,11 +570,21 @@
     "chapter",
     "validation-lbm-curved-boundary",
     "LBMの曲面壁とRe20円柱",
-    "LBM curved walls and a Re20 cylinder"
+    "LBM curved walls and a Re20 cylinder",
+    "nma-chapter-validation-lbm-curved-boundary"
   ],
   "last_updated": "2026-12-21",
+  "license": {
+    "name": "Per-resource terms; no blanket license asserted",
+    "spdx_id": "NOASSERTION",
+    "url": "https://hrkoyama.github.io/rights/"
+  },
   "name": "LBM curved walls and a Re20 cylinder",
   "persistent_id": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#nma-chapter-validation-lbm-curved-boundary",
+  "provider": {
+    "organization": "NaN — Numerical Methods Atlas",
+    "url": "https://hrkoyama.github.io/numerical-methods-atlas/"
+  },
   "relationships": [],
   "science": [
     "applied-mathematics",
@@ -546,7 +601,7 @@
 
 # LBM curved walls and a Re20 cylinder
 
-Metadata record describing an atlas chapter resource. Source-preserving metadata for chapter validation-lbm-curved-boundary. See the original record for evidence and limitations.
+NaN metadata entry for the chapter "LBM curved walls and a Re20 cylinder". Linked methods: D2Q9–BGK collision and streaming; D2Q9–BGK collision and streaming. Scope of linked resources: StandardBGK,true-circle quadratic links,halfwaychannelwalls,nonperiodic openstreaming. Setall9outlet populations tofeq(1,ua)+fa−feq(rhoa,ua); ledgerchanges include theknown6. Evolve fromaPoiseuille pressureguess; normalizeactual momentumexchange bymean speed. Linked equations: Isothermal lattice BGK; Incompressible Navier–Stokes; This execution’s formulation and conditions; Isothermal lattice BGK; Incompressible Navier–Stokes. Scope of linked resources: Collision/streaming in lattice units Δx=Δt=1. Examples cover D2Q9 isothermal low-Mach shear waves and Poiseuille flow. [0,2.2]x[0,.41],center(.2,.2),R.05,nu.001,rho1,mean.2/peak.3/Re20. dx.01/.005,xwet221/441,yhalfway41/82,dt=dx/6,T30,18k/36ksteps. Parabolic inlet;all-nine poststream NEE outletwithrho1andadjacent-interiorvelocity. Linked references: Actual LBM cylinderRe20: Schäfer–Turek geometry anddeclared outlet — references and comparison conditions; Actual LBM cylinderRe20: Schäfer–Turek geometry anddeclared outlet; Actual LBM cylinderRe20: Schäfer–Turek geometry anddeclared outlet; Actual LBM cylinderRe20: Schäfer–Turek geometry anddeclared outlet — references and checks; Actual LBM cylinderRe20: Schäfer–Turek geometry anddeclared outlet. Scope of linked resources: Group28pytest;33cylinder gates. Score distance fromoriginalTable3estimated ranges usingseparate frozen coarse-grid tolerances:CD5%,CLabsolute.01,dp10%,Laabsolute.025. Check26/28/30field/force/dp stationarity,twogrid difference,Ma andwall/open budgets. Retain prior outletinstability anddistinguish the87boundarycomponent qualifiers frommain acceptance. Scope of linked resources: Evolve the full-length original2D-1channel andoff-center cylinder on twogrids,checking drag,lift,surface pressure difference,recirculation length andstationarity. Scope of linked resources: Representative test-problem figure; the problem page records conditions and provenance.
 
 ## Identity and scope
 

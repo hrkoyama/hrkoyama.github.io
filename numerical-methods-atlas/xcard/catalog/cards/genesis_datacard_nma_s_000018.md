@@ -2,8 +2,14 @@
 {
   "atlas": {
     "description": {
-      "en": "Source-preserving metadata for source code/validated-examples/2026-11-24/adjoint/atlas-adjoint-2026-11-24.zip. See the original record for evidence and limitations."
+      "en": "NaN metadata entry for the source \"Adjoints through time steps, folds and distributed coefficients\". Persistent source revision: 00. Published source bindings (selected paths): code/validated-examples/2026-11-24/adjoint/balanced_operator.py; code/validated-examples/2026-11-24/adjoint/distributed.py; code/validated-examples/2026-11-24/adjoint/fold_study.py; code/validated-examples/2026-11-24/adjoint/io_contract.py. Explicitly associated problem records: Matrix-free VJP for distributed Bratu coefficients; Bratu sensitivity near the discrete fold; Discrete diffusion adjoint and checkpoint replay. Bindings retain their own hashes and historical revision; this entry does not run the code."
     },
+    "discovery_description_sources": [
+      "/atlas/name",
+      "/atlas/records/0/current_revision",
+      "/atlas/records/0/revisions",
+      "/atlas/records/0/revisions"
+    ],
     "identity": {
       "current_revision": "00",
       "id": "NMA-S-000018",
@@ -173,6 +179,9 @@
     "name": {
       "en": "Adjoints through time steps, folds and distributed coefficients",
       "ja": "時間離散・fold近傍・分布係数の随伴"
+    },
+    "original_metadata_description": {
+      "en": "Source-preserving metadata for source code/validated-examples/2026-11-24/adjoint/atlas-adjoint-2026-11-24.zip. See the original record for evidence and limitations."
     },
     "records": [
       {
@@ -352,7 +361,7 @@
     "urls": {},
     "verification_scope": "Metadata conversion only. Saved results are inherited evidence; no new scientific execution or full-text review."
   },
-  "description": "Metadata record describing an atlas source resource. Source-preserving metadata for source code/validated-examples/2026-11-24/adjoint/atlas-adjoint-2026-11-24.zip. See the original record for evidence and limitations.",
+  "description": "NaN metadata entry for the source \"Adjoints through time steps, folds and distributed coefficients\". Persistent source revision: 00. Published source bindings (selected paths): code/validated-examples/2026-11-24/adjoint/balanced_operator.py; code/validated-examples/2026-11-24/adjoint/distributed.py; code/validated-examples/2026-11-24/adjoint/fold_study.py; code/validated-examples/2026-11-24/adjoint/io_contract.py. Explicitly associated problem records: Matrix-free VJP for distributed Bratu coefficients; Bratu sensitivity near the discrete fold; Discrete diffusion adjoint and checkpoint replay. Bindings retain their own hashes and historical revision; this entry does not run the code.",
   "developed_by": [
     "Hiroshi Koyama (NaN metadata)"
   ],
@@ -365,6 +374,12 @@
         "access_level": "Open"
       }
     },
+    "citation": {
+      "scope": "Metadata entry; underlying sources retain their own authorship and citations.",
+      "title": "Adjoints through time steps, folds and distributed coefficients",
+      "url": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#NMA-S-000018"
+    },
+    "coverage": "Resource metadata for source code/validated-examples/2026-11-24/adjoint/atlas-adjoint-2026-11-24.zip. Original Japanese/English records and scientific evidence scope are retained.",
     "discoverability": {
       "authors": [
         {
@@ -427,12 +442,13 @@
         "updated_date": "2026-12-21"
       },
       "dataset_description": {
-        "dataset_summary": "Metadata record for source code/validated-examples/2026-11-24/adjoint/atlas-adjoint-2026-11-24.zip. Original scientific scope and rights are retained.",
+        "dataset_summary": "NaN metadata entry for the source \"Adjoints through time steps, folds and distributed coefficients\". Persistent source revision: 00. Published source bindings (selected paths): code/validated-examples/2026-11-24/adjoint/balanced_operator.py; code/validated-examples/2026-11-24/adjoint/distributed.py; code/validated-examples/2026-11-24/adjoint/fold_study.py; code/validated-examples/2026-11-24/adjoint/io_contract.py. Explicitly associated problem records: Matrix-free VJP for distributed Bratu coefficients; Bratu sensitivity near the discrete fold; Discrete diffusion adjoint and checkpoint replay. Bindings retain their own hashes and historical revision; this entry does not run the code.",
         "keywords": [
           "source",
           "code/validated-examples/2026-11-24/adjoint/atlas-adjoint-2026-11-24.zip",
           "時間離散・fold近傍・分布係数の随伴",
-          "Adjoints through time steps, folds and distributed coefficients"
+          "Adjoints through time steps, folds and distributed coefficients",
+          "NMA-S-000018"
         ]
       },
       "dataset_publisher": {
@@ -462,12 +478,36 @@
         "state": "Published"
       }
     },
+    "encoding": "UTF-8",
+    "formats": [
+      "JSON",
+      "Markdown"
+    ],
+    "product_type": "Data",
+    "schema_fields": [
+      "xCard",
+      "id",
+      "name",
+      "description",
+      "science",
+      "keywords",
+      "developed_by",
+      "persistent_id",
+      "relationships",
+      "io_contract",
+      "extension",
+      "atlas"
+    ],
     "supports_accessibility": "Yes",
     "supports_ai_usability": "No",
     "supports_discoverability": "Yes",
     "supports_governed_use": "No",
     "supports_interoperability": "No",
-    "supports_reusability": "No"
+    "supports_reusability": "No",
+    "use_governance": {
+      "policy_url": "https://hrkoyama.github.io/rights/",
+      "scope": "Consult original per-resource terms before reuse. No blanket permission for AI training or third-party redistribution is inferred."
+    }
   },
   "id": "NMA-S-000018",
   "io_contract": {
@@ -488,11 +528,21 @@
     "source",
     "code/validated-examples/2026-11-24/adjoint/atlas-adjoint-2026-11-24.zip",
     "時間離散・fold近傍・分布係数の随伴",
-    "Adjoints through time steps, folds and distributed coefficients"
+    "Adjoints through time steps, folds and distributed coefficients",
+    "NMA-S-000018"
   ],
   "last_updated": "2026-12-21",
+  "license": {
+    "name": "Per-resource terms; no blanket license asserted",
+    "spdx_id": "NOASSERTION",
+    "url": "https://hrkoyama.github.io/rights/"
+  },
   "name": "Adjoints through time steps, folds and distributed coefficients",
   "persistent_id": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#NMA-S-000018",
+  "provider": {
+    "organization": "NaN — Numerical Methods Atlas",
+    "url": "https://hrkoyama.github.io/numerical-methods-atlas/"
+  },
   "relationships": [
     {
       "target": "NMA-P-000011",
@@ -525,7 +575,7 @@
 
 # Adjoints through time steps, folds and distributed coefficients
 
-Metadata record describing an atlas source resource. Source-preserving metadata for source code/validated-examples/2026-11-24/adjoint/atlas-adjoint-2026-11-24.zip. See the original record for evidence and limitations.
+NaN metadata entry for the source "Adjoints through time steps, folds and distributed coefficients". Persistent source revision: 00. Published source bindings (selected paths): code/validated-examples/2026-11-24/adjoint/balanced_operator.py; code/validated-examples/2026-11-24/adjoint/distributed.py; code/validated-examples/2026-11-24/adjoint/fold_study.py; code/validated-examples/2026-11-24/adjoint/io_contract.py. Explicitly associated problem records: Matrix-free VJP for distributed Bratu coefficients; Bratu sensitivity near the discrete fold; Discrete diffusion adjoint and checkpoint replay. Bindings retain their own hashes and historical revision; this entry does not run the code.
 
 ## Identity and scope
 

@@ -2,8 +2,14 @@
 {
   "atlas": {
     "description": {
-      "en": "Source-preserving metadata for chapter reconstruction-flux-steps. See the original record for evidence and limitations."
+      "en": "NaN metadata entry for the chapter \"Separate reconstruction and flux: PPM, characteristics, AUSM and rotation\". Linked methods: Rotated-hybrid Riemann solver; Limited PPM reconstruction; Euler characteristic reconstruction; AUSM-family flux splitting. Linked code: Rotated-hybrid Riemann solver — code and checks; Limited PPM reconstruction — code and checks; Euler characteristic reconstruction — code and checks; AUSM-family flux splitting — code and checks. Scope of linked resources: Method-specific editions and related sources; fixed-input runs are listed separately."
     },
+    "discovery_description_sources": [
+      "/atlas/name",
+      "/atlas/records/0/resource_navigation/groups/methods",
+      "/atlas/records/0/resource_navigation/groups/code",
+      "/atlas/records/0/resource_navigation/groups/code"
+    ],
     "legacy_id": "reconstruction-flux-steps",
     "metadata_author_scope": "Authors/contact describe the atlas metadata, not authorship of third-party publications or software.",
     "missing_metadata": [
@@ -18,6 +24,9 @@
     "name": {
       "en": "Separate reconstruction and flux: PPM, characteristics, AUSM and rotation",
       "ja": "再構成と流束を式で分ける：PPM・特性基底・AUSM・回転"
+    },
+    "original_metadata_description": {
+      "en": "Source-preserving metadata for chapter reconstruction-flux-steps. See the original record for evidence and limitations."
     },
     "records": [
       {
@@ -246,7 +255,7 @@
     },
     "verification_scope": "Metadata conversion only. Saved results are inherited evidence; no new scientific execution or full-text review."
   },
-  "description": "Metadata record describing an atlas chapter resource. Source-preserving metadata for chapter reconstruction-flux-steps. See the original record for evidence and limitations.",
+  "description": "NaN metadata entry for the chapter \"Separate reconstruction and flux: PPM, characteristics, AUSM and rotation\". Linked methods: Rotated-hybrid Riemann solver; Limited PPM reconstruction; Euler characteristic reconstruction; AUSM-family flux splitting. Linked code: Rotated-hybrid Riemann solver — code and checks; Limited PPM reconstruction — code and checks; Euler characteristic reconstruction — code and checks; AUSM-family flux splitting — code and checks. Scope of linked resources: Method-specific editions and related sources; fixed-input runs are listed separately.",
   "developed_by": [
     "Hiroshi Koyama (NaN metadata)"
   ],
@@ -259,6 +268,12 @@
         "access_level": "Open"
       }
     },
+    "citation": {
+      "scope": "Metadata entry; underlying sources retain their own authorship and citations.",
+      "title": "Separate reconstruction and flux: PPM, characteristics, AUSM and rotation",
+      "url": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#nma-chapter-reconstruction-flux-steps"
+    },
+    "coverage": "Resource metadata for chapter reconstruction-flux-steps. Original Japanese/English records and scientific evidence scope are retained.",
     "discoverability": {
       "authors": [
         {
@@ -321,12 +336,13 @@
         "updated_date": "2026-12-21"
       },
       "dataset_description": {
-        "dataset_summary": "Metadata record for chapter reconstruction-flux-steps. Original scientific scope and rights are retained.",
+        "dataset_summary": "NaN metadata entry for the chapter \"Separate reconstruction and flux: PPM, characteristics, AUSM and rotation\". Linked methods: Rotated-hybrid Riemann solver; Limited PPM reconstruction; Euler characteristic reconstruction; AUSM-family flux splitting. Linked code: Rotated-hybrid Riemann solver — code and checks; Limited PPM reconstruction — code and checks; Euler characteristic reconstruction — code and checks; AUSM-family flux splitting — code and checks. Scope of linked resources: Method-specific editions and related sources; fixed-input runs are listed separately.",
         "keywords": [
           "chapter",
           "reconstruction-flux-steps",
           "再構成と流束を式で分ける：PPM・特性基底・AUSM・回転",
-          "Separate reconstruction and flux: PPM, characteristics, AUSM and rotation"
+          "Separate reconstruction and flux: PPM, characteristics, AUSM and rotation",
+          "nma-chapter-reconstruction-flux-steps"
         ]
       },
       "dataset_publisher": {
@@ -356,12 +372,36 @@
         "state": "Published"
       }
     },
+    "encoding": "UTF-8",
+    "formats": [
+      "JSON",
+      "Markdown"
+    ],
+    "product_type": "Data",
+    "schema_fields": [
+      "xCard",
+      "id",
+      "name",
+      "description",
+      "science",
+      "keywords",
+      "developed_by",
+      "persistent_id",
+      "relationships",
+      "io_contract",
+      "extension",
+      "atlas"
+    ],
     "supports_accessibility": "Yes",
     "supports_ai_usability": "No",
     "supports_discoverability": "Yes",
     "supports_governed_use": "No",
     "supports_interoperability": "No",
-    "supports_reusability": "No"
+    "supports_reusability": "No",
+    "use_governance": {
+      "policy_url": "https://hrkoyama.github.io/rights/",
+      "scope": "Consult original per-resource terms before reuse. No blanket permission for AI training or third-party redistribution is inferred."
+    }
   },
   "id": "nma-chapter-reconstruction-flux-steps",
   "io_contract": {
@@ -382,11 +422,21 @@
     "chapter",
     "reconstruction-flux-steps",
     "再構成と流束を式で分ける：PPM・特性基底・AUSM・回転",
-    "Separate reconstruction and flux: PPM, characteristics, AUSM and rotation"
+    "Separate reconstruction and flux: PPM, characteristics, AUSM and rotation",
+    "nma-chapter-reconstruction-flux-steps"
   ],
   "last_updated": "2026-12-21",
+  "license": {
+    "name": "Per-resource terms; no blanket license asserted",
+    "spdx_id": "NOASSERTION",
+    "url": "https://hrkoyama.github.io/rights/"
+  },
   "name": "Separate reconstruction and flux: PPM, characteristics, AUSM and rotation",
   "persistent_id": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#nma-chapter-reconstruction-flux-steps",
+  "provider": {
+    "organization": "NaN — Numerical Methods Atlas",
+    "url": "https://hrkoyama.github.io/numerical-methods-atlas/"
+  },
   "relationships": [],
   "science": [
     "applied-mathematics",
@@ -403,7 +453,7 @@
 
 # Separate reconstruction and flux: PPM, characteristics, AUSM and rotation
 
-Metadata record describing an atlas chapter resource. Source-preserving metadata for chapter reconstruction-flux-steps. See the original record for evidence and limitations.
+NaN metadata entry for the chapter "Separate reconstruction and flux: PPM, characteristics, AUSM and rotation". Linked methods: Rotated-hybrid Riemann solver; Limited PPM reconstruction; Euler characteristic reconstruction; AUSM-family flux splitting. Linked code: Rotated-hybrid Riemann solver — code and checks; Limited PPM reconstruction — code and checks; Euler characteristic reconstruction — code and checks; AUSM-family flux splitting — code and checks. Scope of linked resources: Method-specific editions and related sources; fixed-input runs are listed separately.
 
 ## Identity and scope
 

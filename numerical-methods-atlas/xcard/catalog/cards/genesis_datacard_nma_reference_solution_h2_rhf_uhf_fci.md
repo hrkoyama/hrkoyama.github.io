@@ -2,8 +2,17 @@
 {
   "atlas": {
     "description": {
-      "en": "Source-preserving metadata for reference-solution h2-rhf-uhf-fci. See the original record for evidence and limitations."
+      "en": "NaN metadata entry for the reference solution \"Minimal-basis H2: RHF, broken-spin UHF and finite-basis FCI\". Explicit unchanged STO-3G s contraction, R1.4/3.0bohr, finite-basis FCI and broken-spin UHF; not exact continuum chemistry. Distances1.4/3.0bohr and total energies in hartree. Two electrons in2AOs, each an explicitly supplied three-primitive contracted Hs function. Check two saved PySCF RHF energies, an analytic paired g/u variational polynomial, the even2x2 FCI block and independent fermion assembly. Only2fixed distances. Finite-basis FCI is not continuum exactness, and UHF stationarity is not a general global-minimum guarantee. Angular/complete-basis convergence and a broad dissociation curve remain untested. Reference type: semi-analytic. Model identifier: stationary-schrodinger. Reference formula: F^\\sigma=h+J[P^\\alpha+P^\\beta]-K[P^\\sigma],\\quad F^\\sigma C^\\sigma=SC^\\sigma\\varepsilon^\\sigma;\\quad \\langle S^2\\rangle_{1\\alpha,1\\beta}=1-|c_\\alpha^\\dagger S c_\\beta|^2;\\quad H_{pq,rs}=h_{pr}\\delta_{qs}+h_{qs}\\delta_{pr}+(pr|qs),\\quad E_{\\rm tot}=E_{\\rm el}+E_{NN}. Published parameters: {\"case_id\": \"h2-rhf-uhf-fci\", \"case_input_keys\": [\"molecule98\"], \"inputs_sha256\": \"36f9b4b9293e5b34d554014134fbce6c31ec11a09a50d1bb5179e9dcb1cee21a\", \"public_inputs\": {\"edition\": \"2026-11-25\", \"json_pointer\": \"/molecule98\", \"member\": \"inputs.json\", \"registry_group\": \"quantum-small\", \"sha256\": \"36f9b4b9293e5b34d554014134fbce6c31ec11a09a50d1bb5179e9dcb1cee21a\", \"url\": \"https://hrkoyama.github.io/code/validated-examples/2026-11-25/quantum-small/inputs.json\"}}."
     },
+    "discovery_description_sources": [
+      "/atlas/name",
+      "/atlas/records/0/assumptions",
+      "/atlas/records/0/reference_scope",
+      "/atlas/records/0/kind",
+      "/atlas/records/0/model",
+      "/atlas/records/0/formula",
+      "/atlas/records/0/parameters"
+    ],
     "legacy_id": "h2-rhf-uhf-fci",
     "metadata_author_scope": "Authors/contact describe the atlas metadata, not authorship of third-party publications or software.",
     "missing_metadata": [
@@ -18,6 +27,9 @@
     "name": {
       "en": "Minimal-basis H2: RHF, broken-spin UHF and finite-basis FCI",
       "ja": "最小基底H2のRHF/UHF/FCI・2固定幾何"
+    },
+    "original_metadata_description": {
+      "en": "Source-preserving metadata for reference-solution h2-rhf-uhf-fci. See the original record for evidence and limitations."
     },
     "records": [
       {
@@ -205,7 +217,7 @@
     },
     "verification_scope": "Metadata conversion only. Saved results are inherited evidence; no new scientific execution or full-text review."
   },
-  "description": "Metadata record describing an atlas reference-solution resource. Source-preserving metadata for reference-solution h2-rhf-uhf-fci. See the original record for evidence and limitations.",
+  "description": "NaN metadata entry for the reference solution \"Minimal-basis H2: RHF, broken-spin UHF and finite-basis FCI\". Explicit unchanged STO-3G s contraction, R1.4/3.0bohr, finite-basis FCI and broken-spin UHF; not exact continuum chemistry. Distances1.4/3.0bohr and total energies in hartree. Two electrons in2AOs, each an explicitly supplied three-primitive contracted Hs function. Check two saved PySCF RHF energies, an analytic paired g/u variational polynomial, the even2x2 FCI block and independent fermion assembly. Only2fixed distances. Finite-basis FCI is not continuum exactness, and UHF stationarity is not a general global-minimum guarantee. Angular/complete-basis convergence and a broad dissociation curve remain untested. Reference type: semi-analytic. Model identifier: stationary-schrodinger. Reference formula: F^\\sigma=h+J[P^\\alpha+P^\\beta]-K[P^\\sigma],\\quad F^\\sigma C^\\sigma=SC^\\sigma\\varepsilon^\\sigma;\\quad \\langle S^2\\rangle_{1\\alpha,1\\beta}=1-|c_\\alpha^\\dagger S c_\\beta|^2;\\quad H_{pq,rs}=h_{pr}\\delta_{qs}+h_{qs}\\delta_{pr}+(pr|qs),\\quad E_{\\rm tot}=E_{\\rm el}+E_{NN}. Published parameters: {\"case_id\": \"h2-rhf-uhf-fci\", \"case_input_keys\": [\"molecule98\"], \"inputs_sha256\": \"36f9b4b9293e5b34d554014134fbce6c31ec11a09a50d1bb5179e9dcb1cee21a\", \"public_inputs\": {\"edition\": \"2026-11-25\", \"json_pointer\": \"/molecule98\", \"member\": \"inputs.json\", \"registry_group\": \"quantum-small\", \"sha256\": \"36f9b4b9293e5b34d554014134fbce6c31ec11a09a50d1bb5179e9dcb1cee21a\", \"url\": \"https://hrkoyama.github.io/code/validated-examples/2026-11-25/quantum-small/inputs.json\"}}.",
   "developed_by": [
     "Hiroshi Koyama (NaN metadata)"
   ],
@@ -218,6 +230,12 @@
         "access_level": "Open"
       }
     },
+    "citation": {
+      "scope": "Metadata entry; underlying sources retain their own authorship and citations.",
+      "title": "Minimal-basis H2: RHF, broken-spin UHF and finite-basis FCI",
+      "url": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#nma-reference-solution-h2-rhf-uhf-fci"
+    },
+    "coverage": "Resource metadata for reference-solution h2-rhf-uhf-fci. Original Japanese/English records and scientific evidence scope are retained.",
     "discoverability": {
       "authors": [
         {
@@ -280,12 +298,13 @@
         "updated_date": "2026-12-21"
       },
       "dataset_description": {
-        "dataset_summary": "Metadata record for reference-solution h2-rhf-uhf-fci. Original scientific scope and rights are retained.",
+        "dataset_summary": "NaN metadata entry for the reference solution \"Minimal-basis H2: RHF, broken-spin UHF and finite-basis FCI\". Explicit unchanged STO-3G s contraction, R1.4/3.0bohr, finite-basis FCI and broken-spin UHF; not exact continuum chemistry. Distances1.4/3.0bohr and total energies in hartree. Two electrons in2AOs, each an explicitly supplied three-primitive contracted Hs function. Check two saved PySCF RHF energies, an analytic paired g/u variational polynomial, the even2x2 FCI block and independent fermion assembly. Only2fixed distances. Finite-basis FCI is not continuum exactness, and UHF stationarity is not a general global-minimum guarantee. Angular/complete-basis convergence and a broad dissociation curve remain untested. Reference type: semi-analytic. Model identifier: stationary-schrodinger. Reference formula: F^\\sigma=h+J[P^\\alpha+P^\\beta]-K[P^\\sigma],\\quad F^\\sigma C^\\sigma=SC^\\sigma\\varepsilon^\\sigma;\\quad \\langle S^2\\rangle_{1\\alpha,1\\beta}=1-|c_\\alpha^\\dagger S c_\\beta|^2;\\quad H_{pq,rs}=h_{pr}\\delta_{qs}+h_{qs}\\delta_{pr}+(pr|qs),\\quad E_{\\rm tot}=E_{\\rm el}+E_{NN}. Published parameters: {\"case_id\": \"h2-rhf-uhf-fci\", \"case_input_keys\": [\"molecule98\"], \"inputs_sha256\": \"36f9b4b9293e5b34d554014134fbce6c31ec11a09a50d1bb5179e9dcb1cee21a\", \"public_inputs\": {\"edition\": \"2026-11-25\", \"json_pointer\": \"/molecule98\", \"member\": \"inputs.json\", \"registry_group\": \"quantum-small\", \"sha256\": \"36f9b4b9293e5b34d554014134fbce6c31ec11a09a50d1bb5179e9dcb1cee21a\", \"url\": \"https://hrkoyama.github.io/code/validated-examples/2026-11-25/quantum-small/inputs.json\"}}.",
         "keywords": [
           "reference-solution",
           "h2-rhf-uhf-fci",
           "最小基底H2のRHF/UHF/FCI・2固定幾何",
-          "Minimal-basis H2: RHF, broken-spin UHF and finite-basis FCI"
+          "Minimal-basis H2: RHF, broken-spin UHF and finite-basis FCI",
+          "nma-reference-solution-h2-rhf-uhf-fci"
         ]
       },
       "dataset_publisher": {
@@ -315,12 +334,36 @@
         "state": "Published"
       }
     },
+    "encoding": "UTF-8",
+    "formats": [
+      "JSON",
+      "Markdown"
+    ],
+    "product_type": "Data",
+    "schema_fields": [
+      "xCard",
+      "id",
+      "name",
+      "description",
+      "science",
+      "keywords",
+      "developed_by",
+      "persistent_id",
+      "relationships",
+      "io_contract",
+      "extension",
+      "atlas"
+    ],
     "supports_accessibility": "Yes",
     "supports_ai_usability": "No",
     "supports_discoverability": "Yes",
     "supports_governed_use": "No",
     "supports_interoperability": "No",
-    "supports_reusability": "No"
+    "supports_reusability": "No",
+    "use_governance": {
+      "policy_url": "https://hrkoyama.github.io/rights/",
+      "scope": "Consult original per-resource terms before reuse. No blanket permission for AI training or third-party redistribution is inferred."
+    }
   },
   "id": "nma-reference-solution-h2-rhf-uhf-fci",
   "io_contract": {
@@ -341,11 +384,21 @@
     "reference-solution",
     "h2-rhf-uhf-fci",
     "最小基底H2のRHF/UHF/FCI・2固定幾何",
-    "Minimal-basis H2: RHF, broken-spin UHF and finite-basis FCI"
+    "Minimal-basis H2: RHF, broken-spin UHF and finite-basis FCI",
+    "nma-reference-solution-h2-rhf-uhf-fci"
   ],
   "last_updated": "2026-12-21",
+  "license": {
+    "name": "Per-resource terms; no blanket license asserted",
+    "spdx_id": "NOASSERTION",
+    "url": "https://hrkoyama.github.io/rights/"
+  },
   "name": "Minimal-basis H2: RHF, broken-spin UHF and finite-basis FCI",
   "persistent_id": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#nma-reference-solution-h2-rhf-uhf-fci",
+  "provider": {
+    "organization": "NaN — Numerical Methods Atlas",
+    "url": "https://hrkoyama.github.io/numerical-methods-atlas/"
+  },
   "relationships": [],
   "science": [
     "applied-mathematics",
@@ -362,7 +415,7 @@
 
 # Minimal-basis H2: RHF, broken-spin UHF and finite-basis FCI
 
-Metadata record describing an atlas reference-solution resource. Source-preserving metadata for reference-solution h2-rhf-uhf-fci. See the original record for evidence and limitations.
+NaN metadata entry for the reference solution "Minimal-basis H2: RHF, broken-spin UHF and finite-basis FCI". Explicit unchanged STO-3G s contraction, R1.4/3.0bohr, finite-basis FCI and broken-spin UHF; not exact continuum chemistry. Distances1.4/3.0bohr and total energies in hartree. Two electrons in2AOs, each an explicitly supplied three-primitive contracted Hs function. Check two saved PySCF RHF energies, an analytic paired g/u variational polynomial, the even2x2 FCI block and independent fermion assembly. Only2fixed distances. Finite-basis FCI is not continuum exactness, and UHF stationarity is not a general global-minimum guarantee. Angular/complete-basis convergence and a broad dissociation curve remain untested. Reference type: semi-analytic. Model identifier: stationary-schrodinger. Reference formula: F^\sigma=h+J[P^\alpha+P^\beta]-K[P^\sigma],\quad F^\sigma C^\sigma=SC^\sigma\varepsilon^\sigma;\quad \langle S^2\rangle_{1\alpha,1\beta}=1-|c_\alpha^\dagger S c_\beta|^2;\quad H_{pq,rs}=h_{pr}\delta_{qs}+h_{qs}\delta_{pr}+(pr|qs),\quad E_{\rm tot}=E_{\rm el}+E_{NN}. Published parameters: {"case_id": "h2-rhf-uhf-fci", "case_input_keys": ["molecule98"], "inputs_sha256": "36f9b4b9293e5b34d554014134fbce6c31ec11a09a50d1bb5179e9dcb1cee21a", "public_inputs": {"edition": "2026-11-25", "json_pointer": "/molecule98", "member": "inputs.json", "registry_group": "quantum-small", "sha256": "36f9b4b9293e5b34d554014134fbce6c31ec11a09a50d1bb5179e9dcb1cee21a", "url": "https://hrkoyama.github.io/code/validated-examples/2026-11-25/quantum-small/inputs.json"}}.
 
 ## Identity and scope
 

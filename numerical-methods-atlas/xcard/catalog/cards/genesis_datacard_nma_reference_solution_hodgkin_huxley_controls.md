@@ -2,8 +2,17 @@
 {
   "atlas": {
     "description": {
-      "en": "Source-preserving metadata for reference-solution hodgkin-huxley-controls. See the original record for evidence and limitations."
+      "en": "NaN metadata entry for the reference solution \"Hodgkin–Huxley: clamps, rest and firing\". Fix6.3°C and the NEURON8.2.6 analytic absolute-voltage convention in ms/mV/µA cm⁻². Use four clamp voltages, three steps, a20ms rest and a10–11ms pulse. ms, mV, microampere/cm², 6.3°C; dimensionless gates. Spatially uniform single membrane; voltage clamp or segment-current initial-value problem. Retain errors over all accepted times, voltage/gate ranges and Hermite firing events from fresh accepted-endpoint derivatives. Preserve the original1e-8clamp goal even when unmet. This educational membrane model does not reproduce the original voltage convention, TABLE/cnexp, cable propagation or measured physiology. Missing/unresolved events remain explicit; rest-root uniqueness and interval-Hurwitz stability are unclaimed. Reference type: semi-analytic. Model identifier: bio-hodgkin-huxley. Reference formula: C_m\\dot V=I-g_{Na}m^3h(V-E_{Na})-g_Kn^4(V-E_K)-g_L(V-E_L);\\quad \\dot z=\\alpha_z(V)(1-z)-\\beta_z(V)z. Published parameters: {\"case_id\": \"hodgkin-huxley-controls\", \"case_input_keys\": [\"HH\", \"HH_reference_rows\"], \"inputs_sha256\": \"f15bd046bb65798a49c2e1f5ef75e7aedfb23a7aec0c09f2d11cec5a3a6b58a8\", \"public_inputs\": {\"edition\": \"2026-11-25\", \"json_pointer\": \"/HH\", \"member\": \"inputs.json\", \"registry_group\": \"biology-ode-controls\", \"sha256\": \"f15bd046bb65798a49c2e1f5ef75e7aedfb23a7aec0c09f2d11cec5a3a6b58a8\", \"url\": \"https://hrkoyama.github.io/code/validated-examples/2026-11-25/biology-ode-controls/inputs.json\"}}."
     },
+    "discovery_description_sources": [
+      "/atlas/name",
+      "/atlas/records/0/assumptions",
+      "/atlas/records/0/reference_scope",
+      "/atlas/records/0/kind",
+      "/atlas/records/0/model",
+      "/atlas/records/0/formula",
+      "/atlas/records/0/parameters"
+    ],
     "legacy_id": "hodgkin-huxley-controls",
     "metadata_author_scope": "Authors/contact describe the atlas metadata, not authorship of third-party publications or software.",
     "missing_metadata": [
@@ -18,6 +27,9 @@
     "name": {
       "en": "Hodgkin–Huxley: clamps, rest and firing",
       "ja": "Hodgkin–Huxley：電位固定・静止平衡・発火"
+    },
+    "original_metadata_description": {
+      "en": "Source-preserving metadata for reference-solution hodgkin-huxley-controls. See the original record for evidence and limitations."
     },
     "records": [
       {
@@ -170,7 +182,7 @@
     },
     "verification_scope": "Metadata conversion only. Saved results are inherited evidence; no new scientific execution or full-text review."
   },
-  "description": "Metadata record describing an atlas reference-solution resource. Source-preserving metadata for reference-solution hodgkin-huxley-controls. See the original record for evidence and limitations.",
+  "description": "NaN metadata entry for the reference solution \"Hodgkin–Huxley: clamps, rest and firing\". Fix6.3°C and the NEURON8.2.6 analytic absolute-voltage convention in ms/mV/µA cm⁻². Use four clamp voltages, three steps, a20ms rest and a10–11ms pulse. ms, mV, microampere/cm², 6.3°C; dimensionless gates. Spatially uniform single membrane; voltage clamp or segment-current initial-value problem. Retain errors over all accepted times, voltage/gate ranges and Hermite firing events from fresh accepted-endpoint derivatives. Preserve the original1e-8clamp goal even when unmet. This educational membrane model does not reproduce the original voltage convention, TABLE/cnexp, cable propagation or measured physiology. Missing/unresolved events remain explicit; rest-root uniqueness and interval-Hurwitz stability are unclaimed. Reference type: semi-analytic. Model identifier: bio-hodgkin-huxley. Reference formula: C_m\\dot V=I-g_{Na}m^3h(V-E_{Na})-g_Kn^4(V-E_K)-g_L(V-E_L);\\quad \\dot z=\\alpha_z(V)(1-z)-\\beta_z(V)z. Published parameters: {\"case_id\": \"hodgkin-huxley-controls\", \"case_input_keys\": [\"HH\", \"HH_reference_rows\"], \"inputs_sha256\": \"f15bd046bb65798a49c2e1f5ef75e7aedfb23a7aec0c09f2d11cec5a3a6b58a8\", \"public_inputs\": {\"edition\": \"2026-11-25\", \"json_pointer\": \"/HH\", \"member\": \"inputs.json\", \"registry_group\": \"biology-ode-controls\", \"sha256\": \"f15bd046bb65798a49c2e1f5ef75e7aedfb23a7aec0c09f2d11cec5a3a6b58a8\", \"url\": \"https://hrkoyama.github.io/code/validated-examples/2026-11-25/biology-ode-controls/inputs.json\"}}.",
   "developed_by": [
     "Hiroshi Koyama (NaN metadata)"
   ],
@@ -183,6 +195,12 @@
         "access_level": "Open"
       }
     },
+    "citation": {
+      "scope": "Metadata entry; underlying sources retain their own authorship and citations.",
+      "title": "Hodgkin–Huxley: clamps, rest and firing",
+      "url": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#nma-reference-solution-hodgkin-huxley-controls"
+    },
+    "coverage": "Resource metadata for reference-solution hodgkin-huxley-controls. Original Japanese/English records and scientific evidence scope are retained.",
     "discoverability": {
       "authors": [
         {
@@ -245,12 +263,13 @@
         "updated_date": "2026-12-21"
       },
       "dataset_description": {
-        "dataset_summary": "Metadata record for reference-solution hodgkin-huxley-controls. Original scientific scope and rights are retained.",
+        "dataset_summary": "NaN metadata entry for the reference solution \"Hodgkin–Huxley: clamps, rest and firing\". Fix6.3°C and the NEURON8.2.6 analytic absolute-voltage convention in ms/mV/µA cm⁻². Use four clamp voltages, three steps, a20ms rest and a10–11ms pulse. ms, mV, microampere/cm², 6.3°C; dimensionless gates. Spatially uniform single membrane; voltage clamp or segment-current initial-value problem. Retain errors over all accepted times, voltage/gate ranges and Hermite firing events from fresh accepted-endpoint derivatives. Preserve the original1e-8clamp goal even when unmet. This educational membrane model does not reproduce the original voltage convention, TABLE/cnexp, cable propagation or measured physiology. Missing/unresolved events remain explicit; rest-root uniqueness and interval-Hurwitz stability are unclaimed. Reference type: semi-analytic. Model identifier: bio-hodgkin-huxley. Reference formula: C_m\\dot V=I-g_{Na}m^3h(V-E_{Na})-g_Kn^4(V-E_K)-g_L(V-E_L);\\quad \\dot z=\\alpha_z(V)(1-z)-\\beta_z(V)z. Published parameters: {\"case_id\": \"hodgkin-huxley-controls\", \"case_input_keys\": [\"HH\", \"HH_reference_rows\"], \"inputs_sha256\": \"f15bd046bb65798a49c2e1f5ef75e7aedfb23a7aec0c09f2d11cec5a3a6b58a8\", \"public_inputs\": {\"edition\": \"2026-11-25\", \"json_pointer\": \"/HH\", \"member\": \"inputs.json\", \"registry_group\": \"biology-ode-controls\", \"sha256\": \"f15bd046bb65798a49c2e1f5ef75e7aedfb23a7aec0c09f2d11cec5a3a6b58a8\", \"url\": \"https://hrkoyama.github.io/code/validated-examples/2026-11-25/biology-ode-controls/inputs.json\"}}.",
         "keywords": [
           "reference-solution",
           "hodgkin-huxley-controls",
           "Hodgkin–Huxley：電位固定・静止平衡・発火",
-          "Hodgkin–Huxley: clamps, rest and firing"
+          "Hodgkin–Huxley: clamps, rest and firing",
+          "nma-reference-solution-hodgkin-huxley-controls"
         ]
       },
       "dataset_publisher": {
@@ -280,12 +299,36 @@
         "state": "Published"
       }
     },
+    "encoding": "UTF-8",
+    "formats": [
+      "JSON",
+      "Markdown"
+    ],
+    "product_type": "Data",
+    "schema_fields": [
+      "xCard",
+      "id",
+      "name",
+      "description",
+      "science",
+      "keywords",
+      "developed_by",
+      "persistent_id",
+      "relationships",
+      "io_contract",
+      "extension",
+      "atlas"
+    ],
     "supports_accessibility": "Yes",
     "supports_ai_usability": "No",
     "supports_discoverability": "Yes",
     "supports_governed_use": "No",
     "supports_interoperability": "No",
-    "supports_reusability": "No"
+    "supports_reusability": "No",
+    "use_governance": {
+      "policy_url": "https://hrkoyama.github.io/rights/",
+      "scope": "Consult original per-resource terms before reuse. No blanket permission for AI training or third-party redistribution is inferred."
+    }
   },
   "id": "nma-reference-solution-hodgkin-huxley-controls",
   "io_contract": {
@@ -306,11 +349,21 @@
     "reference-solution",
     "hodgkin-huxley-controls",
     "Hodgkin–Huxley：電位固定・静止平衡・発火",
-    "Hodgkin–Huxley: clamps, rest and firing"
+    "Hodgkin–Huxley: clamps, rest and firing",
+    "nma-reference-solution-hodgkin-huxley-controls"
   ],
   "last_updated": "2026-12-21",
+  "license": {
+    "name": "Per-resource terms; no blanket license asserted",
+    "spdx_id": "NOASSERTION",
+    "url": "https://hrkoyama.github.io/rights/"
+  },
   "name": "Hodgkin–Huxley: clamps, rest and firing",
   "persistent_id": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#nma-reference-solution-hodgkin-huxley-controls",
+  "provider": {
+    "organization": "NaN — Numerical Methods Atlas",
+    "url": "https://hrkoyama.github.io/numerical-methods-atlas/"
+  },
   "relationships": [],
   "science": [
     "applied-mathematics",
@@ -327,7 +380,7 @@
 
 # Hodgkin–Huxley: clamps, rest and firing
 
-Metadata record describing an atlas reference-solution resource. Source-preserving metadata for reference-solution hodgkin-huxley-controls. See the original record for evidence and limitations.
+NaN metadata entry for the reference solution "Hodgkin–Huxley: clamps, rest and firing". Fix6.3°C and the NEURON8.2.6 analytic absolute-voltage convention in ms/mV/µA cm⁻². Use four clamp voltages, three steps, a20ms rest and a10–11ms pulse. ms, mV, microampere/cm², 6.3°C; dimensionless gates. Spatially uniform single membrane; voltage clamp or segment-current initial-value problem. Retain errors over all accepted times, voltage/gate ranges and Hermite firing events from fresh accepted-endpoint derivatives. Preserve the original1e-8clamp goal even when unmet. This educational membrane model does not reproduce the original voltage convention, TABLE/cnexp, cable propagation or measured physiology. Missing/unresolved events remain explicit; rest-root uniqueness and interval-Hurwitz stability are unclaimed. Reference type: semi-analytic. Model identifier: bio-hodgkin-huxley. Reference formula: C_m\dot V=I-g_{Na}m^3h(V-E_{Na})-g_Kn^4(V-E_K)-g_L(V-E_L);\quad \dot z=\alpha_z(V)(1-z)-\beta_z(V)z. Published parameters: {"case_id": "hodgkin-huxley-controls", "case_input_keys": ["HH", "HH_reference_rows"], "inputs_sha256": "f15bd046bb65798a49c2e1f5ef75e7aedfb23a7aec0c09f2d11cec5a3a6b58a8", "public_inputs": {"edition": "2026-11-25", "json_pointer": "/HH", "member": "inputs.json", "registry_group": "biology-ode-controls", "sha256": "f15bd046bb65798a49c2e1f5ef75e7aedfb23a7aec0c09f2d11cec5a3a6b58a8", "url": "https://hrkoyama.github.io/code/validated-examples/2026-11-25/biology-ode-controls/inputs.json"}}.
 
 ## Identity and scope
 

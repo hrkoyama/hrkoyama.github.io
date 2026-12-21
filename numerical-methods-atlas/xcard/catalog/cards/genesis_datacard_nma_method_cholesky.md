@@ -2,9 +2,13 @@
 {
   "atlas": {
     "description": {
-      "en": "Original lower Cholesky factorization and substitution are checked on fixed real SPD systems, then used for refinement and exact stiffness inversion in the small string example.",
+      "en": "Metadata record describing an atlas method resource. Original lower Cholesky factorization and substitution are checked on fixed real SPD systems, then used for refinement and exact stiffness inversion in the small string example. No indefinite or complex systems, pivoted Cholesky, or arbitrary extreme-scaling capability is claimed.",
       "ja": "自作の下三角Choleskyと代入を実SPD固定例で検査し、混合精度改良と小弦の厳密剛性逆に使います。"
     },
+    "discovery_description_sources": [
+      "/atlas/name",
+      "/atlas/records/0/limitations"
+    ],
     "legacy_id": "cholesky",
     "metadata_author_scope": "Authors/contact describe the atlas metadata, not authorship of third-party publications or software.",
     "missing_metadata": [
@@ -19,6 +23,10 @@
     "name": {
       "en": "Cholesky factorization and triangular solves",
       "ja": "Cholesky分解と三角代入"
+    },
+    "original_metadata_description": {
+      "en": "Original lower Cholesky factorization and substitution are checked on fixed real SPD systems, then used for refinement and exact stiffness inversion in the small string example.",
+      "ja": "自作の下三角Choleskyと代入を実SPD固定例で検査し、混合精度改良と小弦の厳密剛性逆に使います。"
     },
     "records": [
       {
@@ -132,7 +140,7 @@
     },
     "verification_scope": "Metadata conversion only. Saved results are inherited evidence; no new scientific execution or full-text review."
   },
-  "description": "Metadata record describing an atlas method resource. Original lower Cholesky factorization and substitution are checked on fixed real SPD systems, then used for refinement and exact stiffness inversion in the small string example.",
+  "description": "Metadata record describing an atlas method resource. Original lower Cholesky factorization and substitution are checked on fixed real SPD systems, then used for refinement and exact stiffness inversion in the small string example. No indefinite or complex systems, pivoted Cholesky, or arbitrary extreme-scaling capability is claimed.",
   "developed_by": [
     "Hiroshi Koyama (NaN metadata)"
   ],
@@ -145,6 +153,12 @@
         "access_level": "Open"
       }
     },
+    "citation": {
+      "scope": "Metadata entry; underlying sources retain their own authorship and citations.",
+      "title": "Cholesky factorization and triangular solves",
+      "url": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#nma-method-cholesky"
+    },
+    "coverage": "Resource metadata for method cholesky. Original Japanese/English records and scientific evidence scope are retained.",
     "discoverability": {
       "authors": [
         {
@@ -207,14 +221,15 @@
         "updated_date": "2026-12-21"
       },
       "dataset_description": {
-        "dataset_summary": "Metadata record for method cholesky. Original scientific scope and rights are retained.",
+        "dataset_summary": "Metadata record describing an atlas method resource. Original lower Cholesky factorization and substitution are checked on fixed real SPD systems, then used for refinement and exact stiffness inversion in the small string example. No indefinite or complex systems, pivoted Cholesky, or arbitrary extreme-scaling capability is claimed.",
         "keywords": [
           "method",
           "cholesky",
           "Cholesky分解と三角代入",
           "Cholesky factorization and triangular solves",
           "コレスキー分解",
-          "平方根法"
+          "平方根法",
+          "nma-method-cholesky"
         ]
       },
       "dataset_publisher": {
@@ -244,12 +259,36 @@
         "state": "Published"
       }
     },
+    "encoding": "UTF-8",
+    "formats": [
+      "JSON",
+      "Markdown"
+    ],
+    "product_type": "Data",
+    "schema_fields": [
+      "xCard",
+      "id",
+      "name",
+      "description",
+      "science",
+      "keywords",
+      "developed_by",
+      "persistent_id",
+      "relationships",
+      "io_contract",
+      "extension",
+      "atlas"
+    ],
     "supports_accessibility": "Yes",
     "supports_ai_usability": "No",
     "supports_discoverability": "Yes",
     "supports_governed_use": "No",
     "supports_interoperability": "No",
-    "supports_reusability": "No"
+    "supports_reusability": "No",
+    "use_governance": {
+      "policy_url": "https://hrkoyama.github.io/rights/",
+      "scope": "Consult original per-resource terms before reuse. No blanket permission for AI training or third-party redistribution is inferred."
+    }
   },
   "id": "nma-method-cholesky",
   "io_contract": {
@@ -272,11 +311,21 @@
     "Cholesky分解と三角代入",
     "Cholesky factorization and triangular solves",
     "コレスキー分解",
-    "平方根法"
+    "平方根法",
+    "nma-method-cholesky"
   ],
   "last_updated": "2026-12-21",
+  "license": {
+    "name": "Per-resource terms; no blanket license asserted",
+    "spdx_id": "NOASSERTION",
+    "url": "https://hrkoyama.github.io/rights/"
+  },
   "name": "Cholesky factorization and triangular solves",
   "persistent_id": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#nma-method-cholesky",
+  "provider": {
+    "organization": "NaN — Numerical Methods Atlas",
+    "url": "https://hrkoyama.github.io/numerical-methods-atlas/"
+  },
   "relationships": [],
   "science": [
     "applied-mathematics",
@@ -293,7 +342,7 @@
 
 # Cholesky factorization and triangular solves
 
-Metadata record describing an atlas method resource. Original lower Cholesky factorization and substitution are checked on fixed real SPD systems, then used for refinement and exact stiffness inversion in the small string example.
+Metadata record describing an atlas method resource. Original lower Cholesky factorization and substitution are checked on fixed real SPD systems, then used for refinement and exact stiffness inversion in the small string example. No indefinite or complex systems, pivoted Cholesky, or arbitrary extreme-scaling capability is claimed.
 
 ## Identity and scope
 

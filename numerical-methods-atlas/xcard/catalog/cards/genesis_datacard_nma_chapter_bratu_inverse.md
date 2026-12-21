@@ -2,8 +2,14 @@
 {
   "atlas": {
     "description": {
-      "en": "Source-preserving metadata for chapter bratu-inverse. See the original record for evidence and limitations."
+      "en": "NaN metadata entry for the chapter \"Bratu inverse problem: estimate λ from synthetic observations with adjoint gradients\". Linked methods: Gradient and quasi-Newton optimization; Implicit differentiation and adjoint methods; Automatic differentiation; Armijo-damped Newton. Linked code: Bratu comparisons of GN, LM and bounded least squares; BFGS and three-pair L-BFGS at known minima; Noise, model discrepancy and finite gamma paths; Gradient and quasi-Newton optimization — code and checks; Discrete diffusion adjoint and checkpoint replay; Bratu sensitivity near the discrete fold; Matrix-free VJP for distributed Bratu coefficients; Implicit differentiation and adjoint methods — code and checks. Scope of linked resources: Seventeen fixed fits separate parameter scaling, weights, bounds and physical-coordinate stopping conditions."
     },
+    "discovery_description_sources": [
+      "/atlas/name",
+      "/atlas/records/0/resource_navigation/groups/methods",
+      "/atlas/records/0/resource_navigation/groups/code",
+      "/atlas/records/0/resource_navigation/groups/code"
+    ],
     "legacy_id": "bratu-inverse",
     "metadata_author_scope": "Authors/contact describe the atlas metadata, not authorship of third-party publications or software.",
     "missing_metadata": [
@@ -18,6 +24,9 @@
     "name": {
       "en": "Bratu inverse problem: estimate λ from synthetic observations with adjoint gradients",
       "ja": "Bratu逆問題：合成観測からλを随伴勾配で推定する"
+    },
+    "original_metadata_description": {
+      "en": "Source-preserving metadata for chapter bratu-inverse. See the original record for evidence and limitations."
     },
     "records": [
       {
@@ -332,7 +341,7 @@
     },
     "verification_scope": "Metadata conversion only. Saved results are inherited evidence; no new scientific execution or full-text review."
   },
-  "description": "Metadata record describing an atlas chapter resource. Source-preserving metadata for chapter bratu-inverse. See the original record for evidence and limitations.",
+  "description": "NaN metadata entry for the chapter \"Bratu inverse problem: estimate λ from synthetic observations with adjoint gradients\". Linked methods: Gradient and quasi-Newton optimization; Implicit differentiation and adjoint methods; Automatic differentiation; Armijo-damped Newton. Linked code: Bratu comparisons of GN, LM and bounded least squares; BFGS and three-pair L-BFGS at known minima; Noise, model discrepancy and finite gamma paths; Gradient and quasi-Newton optimization — code and checks; Discrete diffusion adjoint and checkpoint replay; Bratu sensitivity near the discrete fold; Matrix-free VJP for distributed Bratu coefficients; Implicit differentiation and adjoint methods — code and checks. Scope of linked resources: Seventeen fixed fits separate parameter scaling, weights, bounds and physical-coordinate stopping conditions.",
   "developed_by": [
     "Hiroshi Koyama (NaN metadata)"
   ],
@@ -345,6 +354,12 @@
         "access_level": "Open"
       }
     },
+    "citation": {
+      "scope": "Metadata entry; underlying sources retain their own authorship and citations.",
+      "title": "Bratu inverse problem: estimate λ from synthetic observations with adjoint gradients",
+      "url": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#nma-chapter-bratu-inverse"
+    },
+    "coverage": "Resource metadata for chapter bratu-inverse. Original Japanese/English records and scientific evidence scope are retained.",
     "discoverability": {
       "authors": [
         {
@@ -407,12 +422,13 @@
         "updated_date": "2026-12-21"
       },
       "dataset_description": {
-        "dataset_summary": "Metadata record for chapter bratu-inverse. Original scientific scope and rights are retained.",
+        "dataset_summary": "NaN metadata entry for the chapter \"Bratu inverse problem: estimate λ from synthetic observations with adjoint gradients\". Linked methods: Gradient and quasi-Newton optimization; Implicit differentiation and adjoint methods; Automatic differentiation; Armijo-damped Newton. Linked code: Bratu comparisons of GN, LM and bounded least squares; BFGS and three-pair L-BFGS at known minima; Noise, model discrepancy and finite gamma paths; Gradient and quasi-Newton optimization — code and checks; Discrete diffusion adjoint and checkpoint replay; Bratu sensitivity near the discrete fold; Matrix-free VJP for distributed Bratu coefficients; Implicit differentiation and adjoint methods — code and checks. Scope of linked resources: Seventeen fixed fits separate parameter scaling, weights, bounds and physical-coordinate stopping conditions.",
         "keywords": [
           "chapter",
           "bratu-inverse",
           "Bratu逆問題：合成観測からλを随伴勾配で推定する",
-          "Bratu inverse problem: estimate λ from synthetic observations with adjoint gradients"
+          "Bratu inverse problem: estimate λ from synthetic observations with adjoint gradients",
+          "nma-chapter-bratu-inverse"
         ]
       },
       "dataset_publisher": {
@@ -442,12 +458,36 @@
         "state": "Published"
       }
     },
+    "encoding": "UTF-8",
+    "formats": [
+      "JSON",
+      "Markdown"
+    ],
+    "product_type": "Data",
+    "schema_fields": [
+      "xCard",
+      "id",
+      "name",
+      "description",
+      "science",
+      "keywords",
+      "developed_by",
+      "persistent_id",
+      "relationships",
+      "io_contract",
+      "extension",
+      "atlas"
+    ],
     "supports_accessibility": "Yes",
     "supports_ai_usability": "No",
     "supports_discoverability": "Yes",
     "supports_governed_use": "No",
     "supports_interoperability": "No",
-    "supports_reusability": "No"
+    "supports_reusability": "No",
+    "use_governance": {
+      "policy_url": "https://hrkoyama.github.io/rights/",
+      "scope": "Consult original per-resource terms before reuse. No blanket permission for AI training or third-party redistribution is inferred."
+    }
   },
   "id": "nma-chapter-bratu-inverse",
   "io_contract": {
@@ -468,11 +508,21 @@
     "chapter",
     "bratu-inverse",
     "Bratu逆問題：合成観測からλを随伴勾配で推定する",
-    "Bratu inverse problem: estimate λ from synthetic observations with adjoint gradients"
+    "Bratu inverse problem: estimate λ from synthetic observations with adjoint gradients",
+    "nma-chapter-bratu-inverse"
   ],
   "last_updated": "2026-12-21",
+  "license": {
+    "name": "Per-resource terms; no blanket license asserted",
+    "spdx_id": "NOASSERTION",
+    "url": "https://hrkoyama.github.io/rights/"
+  },
   "name": "Bratu inverse problem: estimate λ from synthetic observations with adjoint gradients",
   "persistent_id": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#nma-chapter-bratu-inverse",
+  "provider": {
+    "organization": "NaN — Numerical Methods Atlas",
+    "url": "https://hrkoyama.github.io/numerical-methods-atlas/"
+  },
   "relationships": [],
   "science": [
     "applied-mathematics",
@@ -489,7 +539,7 @@
 
 # Bratu inverse problem: estimate λ from synthetic observations with adjoint gradients
 
-Metadata record describing an atlas chapter resource. Source-preserving metadata for chapter bratu-inverse. See the original record for evidence and limitations.
+NaN metadata entry for the chapter "Bratu inverse problem: estimate λ from synthetic observations with adjoint gradients". Linked methods: Gradient and quasi-Newton optimization; Implicit differentiation and adjoint methods; Automatic differentiation; Armijo-damped Newton. Linked code: Bratu comparisons of GN, LM and bounded least squares; BFGS and three-pair L-BFGS at known minima; Noise, model discrepancy and finite gamma paths; Gradient and quasi-Newton optimization — code and checks; Discrete diffusion adjoint and checkpoint replay; Bratu sensitivity near the discrete fold; Matrix-free VJP for distributed Bratu coefficients; Implicit differentiation and adjoint methods — code and checks. Scope of linked resources: Seventeen fixed fits separate parameter scaling, weights, bounds and physical-coordinate stopping conditions.
 
 ## Identity and scope
 

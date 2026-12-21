@@ -2,8 +2,21 @@
 {
   "atlas": {
     "description": {
-      "en": "Source-preserving metadata for chapter reconstruction. See the original record for evidence and limitations."
+      "en": "NaN metadata entry for the chapter \"Euler reconstruction: PPM, characteristics, WENO-Z and AUSM\". Linked methods: FD WENO5-Z; MUSCL reconstruction; MUSCL reconstruction; Limited PPM reconstruction; WENO5-JS; FD WENO5-Z; Euler characteristic reconstruction; HLL; MUSCL reconstruction; Minmod; Monotonized central / MC; FD WENO5-Z. Scope of linked resources: Methods from explicitly bound supplementary examples and, where present, the common execution example. No release for a different problem is borrowed. Linked equations: Compressible Euler equations; Compressible Euler equations; Compressible Euler equations; This execution’s formulation and conditions; Compressible Euler equations. Scope of linked resources: The one-dimensional conservative form. Consult each test for its equation of state, initial data and boundaries. Representative equations related to this problem. See the image/problem conditions and each execution example for initial conditions, boundary conditions and parameters. Linked references: Shu–Osher shock/entropy interaction — references and comparison conditions; Moving contact discontinuity — references and comparison conditions; Smooth two-dimensional Euler entropy wave — references and comparison conditions; Shu–Osher: characteristic WENO-Z and a numerical reference — references and checks. Scope of linked resources: Distinguish the stored high-resolution WENO-Z numerical reference from the separately distributed independent Athena++ reference. Neither is claimed as an exact solution of this shock–density-wave interaction. Linked code: Shu–Osher: characteristic WENO-Z and a numerical reference; Shu–Osher: independent reference and mesh refinement; Smooth two-dimensional Euler entropy wave — code and validation status. Scope of linked resources: Evolve shock/entropy-wave interaction on [-5,5] to t=1.8. Compare characteristic FD WENO-Z at 100/200 points with the same implementation at 800 points, separately recording reference disagreement and approximate boundary balance. Linked figures: Shu–Osher shock/entropy interaction; Moving contact discontinuity; Smooth two-dimensional Euler entropy wave. Scope of linked resources: Representative test-problem figure; the problem page records conditions and provenance."
     },
+    "discovery_description_sources": [
+      "/atlas/name",
+      "/atlas/records/0/resource_navigation/groups/methods",
+      "/atlas/records/0/resource_navigation/groups/methods",
+      "/atlas/records/0/resource_navigation/groups/equations",
+      "/atlas/records/0/resource_navigation/groups/equations",
+      "/atlas/records/0/resource_navigation/groups/references",
+      "/atlas/records/0/resource_navigation/groups/references",
+      "/atlas/records/0/resource_navigation/groups/code",
+      "/atlas/records/0/resource_navigation/groups/code",
+      "/atlas/records/0/resource_navigation/groups/figures",
+      "/atlas/records/0/resource_navigation/groups/figures"
+    ],
     "legacy_id": "reconstruction",
     "metadata_author_scope": "Authors/contact describe the atlas metadata, not authorship of third-party publications or software.",
     "missing_metadata": [
@@ -18,6 +31,9 @@
     "name": {
       "en": "Euler reconstruction: PPM, characteristics, WENO-Z and AUSM",
       "ja": "Euler再構成：PPM・特性変数・WENO-Z・AUSM"
+    },
+    "original_metadata_description": {
+      "en": "Source-preserving metadata for chapter reconstruction. See the original record for evidence and limitations."
     },
     "records": [
       {
@@ -608,7 +624,7 @@
     },
     "verification_scope": "Metadata conversion only. Saved results are inherited evidence; no new scientific execution or full-text review."
   },
-  "description": "Metadata record describing an atlas chapter resource. Source-preserving metadata for chapter reconstruction. See the original record for evidence and limitations.",
+  "description": "NaN metadata entry for the chapter \"Euler reconstruction: PPM, characteristics, WENO-Z and AUSM\". Linked methods: FD WENO5-Z; MUSCL reconstruction; MUSCL reconstruction; Limited PPM reconstruction; WENO5-JS; FD WENO5-Z; Euler characteristic reconstruction; HLL; MUSCL reconstruction; Minmod; Monotonized central / MC; FD WENO5-Z. Scope of linked resources: Methods from explicitly bound supplementary examples and, where present, the common execution example. No release for a different problem is borrowed. Linked equations: Compressible Euler equations; Compressible Euler equations; Compressible Euler equations; This execution’s formulation and conditions; Compressible Euler equations. Scope of linked resources: The one-dimensional conservative form. Consult each test for its equation of state, initial data and boundaries. Representative equations related to this problem. See the image/problem conditions and each execution example for initial conditions, boundary conditions and parameters. Linked references: Shu–Osher shock/entropy interaction — references and comparison conditions; Moving contact discontinuity — references and comparison conditions; Smooth two-dimensional Euler entropy wave — references and comparison conditions; Shu–Osher: characteristic WENO-Z and a numerical reference — references and checks. Scope of linked resources: Distinguish the stored high-resolution WENO-Z numerical reference from the separately distributed independent Athena++ reference. Neither is claimed as an exact solution of this shock–density-wave interaction. Linked code: Shu–Osher: characteristic WENO-Z and a numerical reference; Shu–Osher: independent reference and mesh refinement; Smooth two-dimensional Euler entropy wave — code and validation status. Scope of linked resources: Evolve shock/entropy-wave interaction on [-5,5] to t=1.8. Compare characteristic FD WENO-Z at 100/200 points with the same implementation at 800 points, separately recording reference disagreement and approximate boundary balance. Linked figures: Shu–Osher shock/entropy interaction; Moving contact discontinuity; Smooth two-dimensional Euler entropy wave. Scope of linked resources: Representative test-problem figure; the problem page records conditions and provenance.",
   "developed_by": [
     "Hiroshi Koyama (NaN metadata)"
   ],
@@ -621,6 +637,12 @@
         "access_level": "Open"
       }
     },
+    "citation": {
+      "scope": "Metadata entry; underlying sources retain their own authorship and citations.",
+      "title": "Euler reconstruction: PPM, characteristics, WENO-Z and AUSM",
+      "url": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#nma-chapter-reconstruction"
+    },
+    "coverage": "Resource metadata for chapter reconstruction. Original Japanese/English records and scientific evidence scope are retained.",
     "discoverability": {
       "authors": [
         {
@@ -683,12 +705,13 @@
         "updated_date": "2026-12-21"
       },
       "dataset_description": {
-        "dataset_summary": "Metadata record for chapter reconstruction. Original scientific scope and rights are retained.",
+        "dataset_summary": "NaN metadata entry for the chapter \"Euler reconstruction: PPM, characteristics, WENO-Z and AUSM\". Linked methods: FD WENO5-Z; MUSCL reconstruction; MUSCL reconstruction; Limited PPM reconstruction; WENO5-JS; FD WENO5-Z; Euler characteristic reconstruction; HLL; MUSCL reconstruction; Minmod; Monotonized central / MC; FD WENO5-Z. Scope of linked resources: Methods from explicitly bound supplementary examples and, where present, the common execution example. No release for a different problem is borrowed. Linked equations: Compressible Euler equations; Compressible Euler equations; Compressible Euler equations; This execution’s formulation and conditions; Compressible Euler equations. Scope of linked resources: The one-dimensional conservative form. Consult each test for its equation of state, initial data and boundaries. Representative equations related to this problem. See the image/problem conditions and each execution example for initial conditions, boundary conditions and parameters. Linked references: Shu–Osher shock/entropy interaction — references and comparison conditions; Moving contact discontinuity — references and comparison conditions; Smooth two-dimensional Euler entropy wave — references and comparison conditions; Shu–Osher: characteristic WENO-Z and a numerical reference — references and checks. Scope of linked resources: Distinguish the stored high-resolution WENO-Z numerical reference from the separately distributed independent Athena++ reference. Neither is claimed as an exact solution of this shock–density-wave interaction. Linked code: Shu–Osher: characteristic WENO-Z and a numerical reference; Shu–Osher: independent reference and mesh refinement; Smooth two-dimensional Euler entropy wave — code and validation status. Scope of linked resources: Evolve shock/entropy-wave interaction on [-5,5] to t=1.8. Compare characteristic FD WENO-Z at 100/200 points with the same implementation at 800 points, separately recording reference disagreement and approximate boundary balance. Linked figures: Shu–Osher shock/entropy interaction; Moving contact discontinuity; Smooth two-dimensional Euler entropy wave. Scope of linked resources: Representative test-problem figure; the problem page records conditions and provenance.",
         "keywords": [
           "chapter",
           "reconstruction",
           "Euler再構成：PPM・特性変数・WENO-Z・AUSM",
-          "Euler reconstruction: PPM, characteristics, WENO-Z and AUSM"
+          "Euler reconstruction: PPM, characteristics, WENO-Z and AUSM",
+          "nma-chapter-reconstruction"
         ]
       },
       "dataset_publisher": {
@@ -718,12 +741,36 @@
         "state": "Published"
       }
     },
+    "encoding": "UTF-8",
+    "formats": [
+      "JSON",
+      "Markdown"
+    ],
+    "product_type": "Data",
+    "schema_fields": [
+      "xCard",
+      "id",
+      "name",
+      "description",
+      "science",
+      "keywords",
+      "developed_by",
+      "persistent_id",
+      "relationships",
+      "io_contract",
+      "extension",
+      "atlas"
+    ],
     "supports_accessibility": "Yes",
     "supports_ai_usability": "No",
     "supports_discoverability": "Yes",
     "supports_governed_use": "No",
     "supports_interoperability": "No",
-    "supports_reusability": "No"
+    "supports_reusability": "No",
+    "use_governance": {
+      "policy_url": "https://hrkoyama.github.io/rights/",
+      "scope": "Consult original per-resource terms before reuse. No blanket permission for AI training or third-party redistribution is inferred."
+    }
   },
   "id": "nma-chapter-reconstruction",
   "io_contract": {
@@ -744,11 +791,21 @@
     "chapter",
     "reconstruction",
     "Euler再構成：PPM・特性変数・WENO-Z・AUSM",
-    "Euler reconstruction: PPM, characteristics, WENO-Z and AUSM"
+    "Euler reconstruction: PPM, characteristics, WENO-Z and AUSM",
+    "nma-chapter-reconstruction"
   ],
   "last_updated": "2026-12-21",
+  "license": {
+    "name": "Per-resource terms; no blanket license asserted",
+    "spdx_id": "NOASSERTION",
+    "url": "https://hrkoyama.github.io/rights/"
+  },
   "name": "Euler reconstruction: PPM, characteristics, WENO-Z and AUSM",
   "persistent_id": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#nma-chapter-reconstruction",
+  "provider": {
+    "organization": "NaN — Numerical Methods Atlas",
+    "url": "https://hrkoyama.github.io/numerical-methods-atlas/"
+  },
   "relationships": [],
   "science": [
     "applied-mathematics",
@@ -765,7 +822,7 @@
 
 # Euler reconstruction: PPM, characteristics, WENO-Z and AUSM
 
-Metadata record describing an atlas chapter resource. Source-preserving metadata for chapter reconstruction. See the original record for evidence and limitations.
+NaN metadata entry for the chapter "Euler reconstruction: PPM, characteristics, WENO-Z and AUSM". Linked methods: FD WENO5-Z; MUSCL reconstruction; MUSCL reconstruction; Limited PPM reconstruction; WENO5-JS; FD WENO5-Z; Euler characteristic reconstruction; HLL; MUSCL reconstruction; Minmod; Monotonized central / MC; FD WENO5-Z. Scope of linked resources: Methods from explicitly bound supplementary examples and, where present, the common execution example. No release for a different problem is borrowed. Linked equations: Compressible Euler equations; Compressible Euler equations; Compressible Euler equations; This execution’s formulation and conditions; Compressible Euler equations. Scope of linked resources: The one-dimensional conservative form. Consult each test for its equation of state, initial data and boundaries. Representative equations related to this problem. See the image/problem conditions and each execution example for initial conditions, boundary conditions and parameters. Linked references: Shu–Osher shock/entropy interaction — references and comparison conditions; Moving contact discontinuity — references and comparison conditions; Smooth two-dimensional Euler entropy wave — references and comparison conditions; Shu–Osher: characteristic WENO-Z and a numerical reference — references and checks. Scope of linked resources: Distinguish the stored high-resolution WENO-Z numerical reference from the separately distributed independent Athena++ reference. Neither is claimed as an exact solution of this shock–density-wave interaction. Linked code: Shu–Osher: characteristic WENO-Z and a numerical reference; Shu–Osher: independent reference and mesh refinement; Smooth two-dimensional Euler entropy wave — code and validation status. Scope of linked resources: Evolve shock/entropy-wave interaction on [-5,5] to t=1.8. Compare characteristic FD WENO-Z at 100/200 points with the same implementation at 800 points, separately recording reference disagreement and approximate boundary balance. Linked figures: Shu–Osher shock/entropy interaction; Moving contact discontinuity; Smooth two-dimensional Euler entropy wave. Scope of linked resources: Representative test-problem figure; the problem page records conditions and provenance.
 
 ## Identity and scope
 

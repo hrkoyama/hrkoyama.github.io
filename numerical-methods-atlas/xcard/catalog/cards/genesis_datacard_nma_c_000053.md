@@ -2,9 +2,14 @@
 {
   "atlas": {
     "description": {
-      "en": "Evaluate the same learned weights on 32/64-point grids, held-out functions and separate OOD inputs.",
+      "en": "Metadata record describing an atlas case resource. Evaluate the same learned weights on 32/64-point grids, held-out functions and separate OOD inputs. These additional validation supplements are managed separately from the common 22-example registry. Receipts cover independent ZIP extraction, tests and every fixed input within each group. Changes of settings, methods or step sizes do not add independent physical problems. Use periodic heat flow uₜ=νuₓₓ on [0,2π) to T=0.25. Split 46 whole problems into 24 training, 6 validation, 8 held-out ID, 4 viscosity-OOD and 4 spectrum-OOD problems. Use two fixed seeds and 93 real parameters.",
       "ja": "同じ重みで32/64点・未見関数・OODを分けて評価します。"
     },
+    "discovery_description_sources": [
+      "/atlas/name",
+      "/atlas/records/0/scope",
+      "/atlas/records/0/assumptions"
+    ],
     "identity": {
       "current_revision": "00",
       "id": "NMA-C-000053",
@@ -98,6 +103,10 @@
     "name": {
       "en": "Tiny FNO on held-out heat problems",
       "ja": "小型FNOの問題単位検証"
+    },
+    "original_metadata_description": {
+      "en": "Evaluate the same learned weights on 32/64-point grids, held-out functions and separate OOD inputs.",
+      "ja": "同じ重みで32/64点・未見関数・OODを分けて評価します。"
     },
     "records": [
       {
@@ -1416,7 +1425,7 @@
     },
     "verification_scope": "Metadata conversion only. Saved results are inherited evidence; no new scientific execution or full-text review."
   },
-  "description": "Metadata record describing an atlas case resource. Evaluate the same learned weights on 32/64-point grids, held-out functions and separate OOD inputs.",
+  "description": "Metadata record describing an atlas case resource. Evaluate the same learned weights on 32/64-point grids, held-out functions and separate OOD inputs. These additional validation supplements are managed separately from the common 22-example registry. Receipts cover independent ZIP extraction, tests and every fixed input within each group. Changes of settings, methods or step sizes do not add independent physical problems. Use periodic heat flow uₜ=νuₓₓ on [0,2π) to T=0.25. Split 46 whole problems into 24 training, 6 validation, 8 held-out ID, 4 viscosity-OOD and 4 spectrum-OOD problems. Use two fixed seeds and 93 real parameters.",
   "developed_by": [
     "Hiroshi Koyama (NaN metadata)"
   ],
@@ -1429,6 +1438,12 @@
         "access_level": "Open"
       }
     },
+    "citation": {
+      "scope": "Metadata entry; underlying sources retain their own authorship and citations.",
+      "title": "Tiny FNO on held-out heat problems",
+      "url": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#NMA-C-000053"
+    },
+    "coverage": "Resource metadata for case fno-periodic-heat. Original Japanese/English records and scientific evidence scope are retained.",
     "discoverability": {
       "authors": [
         {
@@ -1491,13 +1506,14 @@
         "updated_date": "2026-12-21"
       },
       "dataset_description": {
-        "dataset_summary": "Metadata record for case fno-periodic-heat. Original scientific scope and rights are retained.",
+        "dataset_summary": "Metadata record describing an atlas case resource. Evaluate the same learned weights on 32/64-point grids, held-out functions and separate OOD inputs. These additional validation supplements are managed separately from the common 22-example registry. Receipts cover independent ZIP extraction, tests and every fixed input within each group. Changes of settings, methods or step sizes do not add independent physical problems. Use periodic heat flow uₜ=νuₓₓ on [0,2π) to T=0.25. Split 46 whole problems into 24 training, 6 validation, 8 held-out ID, 4 viscosity-OOD and 4 spectrum-OOD problems. Use two fixed seeds and 93 real parameters.",
         "keywords": [
           "case",
           "fno-periodic-heat",
           "小型FNOの問題単位検証",
           "Tiny FNO on held-out heat problems",
-          "pinn-operators"
+          "pinn-operators",
+          "NMA-C-000053"
         ]
       },
       "dataset_publisher": {
@@ -1527,12 +1543,36 @@
         "state": "Published"
       }
     },
+    "encoding": "UTF-8",
+    "formats": [
+      "JSON",
+      "Markdown"
+    ],
+    "product_type": "Data",
+    "schema_fields": [
+      "xCard",
+      "id",
+      "name",
+      "description",
+      "science",
+      "keywords",
+      "developed_by",
+      "persistent_id",
+      "relationships",
+      "io_contract",
+      "extension",
+      "atlas"
+    ],
     "supports_accessibility": "Yes",
     "supports_ai_usability": "No",
     "supports_discoverability": "Yes",
     "supports_governed_use": "No",
     "supports_interoperability": "No",
-    "supports_reusability": "No"
+    "supports_reusability": "No",
+    "use_governance": {
+      "policy_url": "https://hrkoyama.github.io/rights/",
+      "scope": "Consult original per-resource terms before reuse. No blanket permission for AI training or third-party redistribution is inferred."
+    }
   },
   "id": "NMA-C-000053",
   "io_contract": {
@@ -1554,11 +1594,21 @@
     "fno-periodic-heat",
     "小型FNOの問題単位検証",
     "Tiny FNO on held-out heat problems",
-    "pinn-operators"
+    "pinn-operators",
+    "NMA-C-000053"
   ],
   "last_updated": "2026-12-21",
+  "license": {
+    "name": "Per-resource terms; no blanket license asserted",
+    "spdx_id": "NOASSERTION",
+    "url": "https://hrkoyama.github.io/rights/"
+  },
   "name": "Tiny FNO on held-out heat problems",
   "persistent_id": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#NMA-C-000053",
+  "provider": {
+    "organization": "NaN — Numerical Methods Atlas",
+    "url": "https://hrkoyama.github.io/numerical-methods-atlas/"
+  },
   "relationships": [
     {
       "target": "NMA-P-000059",
@@ -1591,7 +1641,7 @@
 
 # Tiny FNO on held-out heat problems
 
-Metadata record describing an atlas case resource. Evaluate the same learned weights on 32/64-point grids, held-out functions and separate OOD inputs.
+Metadata record describing an atlas case resource. Evaluate the same learned weights on 32/64-point grids, held-out functions and separate OOD inputs. These additional validation supplements are managed separately from the common 22-example registry. Receipts cover independent ZIP extraction, tests and every fixed input within each group. Changes of settings, methods or step sizes do not add independent physical problems. Use periodic heat flow uₜ=νuₓₓ on [0,2π) to T=0.25. Split 46 whole problems into 24 training, 6 validation, 8 held-out ID, 4 viscosity-OOD and 4 spectrum-OOD problems. Use two fixed seeds and 93 real parameters.
 
 ## Identity and scope
 

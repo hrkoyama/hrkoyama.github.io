@@ -2,8 +2,14 @@
 {
   "atlas": {
     "description": {
-      "en": "Source-preserving metadata for chapter particles-sph. See the original record for evidence and limitations."
+      "en": "NaN metadata entry for the chapter \"Particle methods and smoothed particle hydrodynamics\". Linked methods: SPH kernel reconstruction. Linked code: Sod-type particle shock tube with Gaussian-convolution GSPH; Uniform pressure and acoustics: particle-layout effects in SPH/GSPH; SPH kernel reconstruction — code and checks. Scope of linked resources: ActualInutsuka-linear-overlap variablehGSPH approximation withfirstorderpair states, comparedwithdistinctstandardSPHcontrol. Periodictwointerfaces; centralwindowbeforeouterwaves. Not cubic/MUSCLpaperreproduction or plainSPH-pressure-star surrogate."
     },
+    "discovery_description_sources": [
+      "/atlas/name",
+      "/atlas/records/0/resource_navigation/groups/methods",
+      "/atlas/records/0/resource_navigation/groups/code",
+      "/atlas/records/0/resource_navigation/groups/code"
+    ],
     "legacy_id": "particles-sph",
     "metadata_author_scope": "Authors/contact describe the atlas metadata, not authorship of third-party publications or software.",
     "missing_metadata": [
@@ -18,6 +24,9 @@
     "name": {
       "en": "Particle methods and smoothed particle hydrodynamics",
       "ja": "粒子法とSmoothed Particle Hydrodynamics（SPH）"
+    },
+    "original_metadata_description": {
+      "en": "Source-preserving metadata for chapter particles-sph. See the original record for evidence and limitations."
     },
     "records": [
       {
@@ -193,7 +202,7 @@
     },
     "verification_scope": "Metadata conversion only. Saved results are inherited evidence; no new scientific execution or full-text review."
   },
-  "description": "Metadata record describing an atlas chapter resource. Source-preserving metadata for chapter particles-sph. See the original record for evidence and limitations.",
+  "description": "NaN metadata entry for the chapter \"Particle methods and smoothed particle hydrodynamics\". Linked methods: SPH kernel reconstruction. Linked code: Sod-type particle shock tube with Gaussian-convolution GSPH; Uniform pressure and acoustics: particle-layout effects in SPH/GSPH; SPH kernel reconstruction — code and checks. Scope of linked resources: ActualInutsuka-linear-overlap variablehGSPH approximation withfirstorderpair states, comparedwithdistinctstandardSPHcontrol. Periodictwointerfaces; centralwindowbeforeouterwaves. Not cubic/MUSCLpaperreproduction or plainSPH-pressure-star surrogate.",
   "developed_by": [
     "Hiroshi Koyama (NaN metadata)"
   ],
@@ -206,6 +215,12 @@
         "access_level": "Open"
       }
     },
+    "citation": {
+      "scope": "Metadata entry; underlying sources retain their own authorship and citations.",
+      "title": "Particle methods and smoothed particle hydrodynamics",
+      "url": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#nma-chapter-particles-sph"
+    },
+    "coverage": "Resource metadata for chapter particles-sph. Original Japanese/English records and scientific evidence scope are retained.",
     "discoverability": {
       "authors": [
         {
@@ -268,12 +283,13 @@
         "updated_date": "2026-12-21"
       },
       "dataset_description": {
-        "dataset_summary": "Metadata record for chapter particles-sph. Original scientific scope and rights are retained.",
+        "dataset_summary": "NaN metadata entry for the chapter \"Particle methods and smoothed particle hydrodynamics\". Linked methods: SPH kernel reconstruction. Linked code: Sod-type particle shock tube with Gaussian-convolution GSPH; Uniform pressure and acoustics: particle-layout effects in SPH/GSPH; SPH kernel reconstruction — code and checks. Scope of linked resources: ActualInutsuka-linear-overlap variablehGSPH approximation withfirstorderpair states, comparedwithdistinctstandardSPHcontrol. Periodictwointerfaces; centralwindowbeforeouterwaves. Not cubic/MUSCLpaperreproduction or plainSPH-pressure-star surrogate.",
         "keywords": [
           "chapter",
           "particles-sph",
           "粒子法とSmoothed Particle Hydrodynamics（SPH）",
-          "Particle methods and smoothed particle hydrodynamics"
+          "Particle methods and smoothed particle hydrodynamics",
+          "nma-chapter-particles-sph"
         ]
       },
       "dataset_publisher": {
@@ -303,12 +319,36 @@
         "state": "Published"
       }
     },
+    "encoding": "UTF-8",
+    "formats": [
+      "JSON",
+      "Markdown"
+    ],
+    "product_type": "Data",
+    "schema_fields": [
+      "xCard",
+      "id",
+      "name",
+      "description",
+      "science",
+      "keywords",
+      "developed_by",
+      "persistent_id",
+      "relationships",
+      "io_contract",
+      "extension",
+      "atlas"
+    ],
     "supports_accessibility": "Yes",
     "supports_ai_usability": "No",
     "supports_discoverability": "Yes",
     "supports_governed_use": "No",
     "supports_interoperability": "No",
-    "supports_reusability": "No"
+    "supports_reusability": "No",
+    "use_governance": {
+      "policy_url": "https://hrkoyama.github.io/rights/",
+      "scope": "Consult original per-resource terms before reuse. No blanket permission for AI training or third-party redistribution is inferred."
+    }
   },
   "id": "nma-chapter-particles-sph",
   "io_contract": {
@@ -329,11 +369,21 @@
     "chapter",
     "particles-sph",
     "粒子法とSmoothed Particle Hydrodynamics（SPH）",
-    "Particle methods and smoothed particle hydrodynamics"
+    "Particle methods and smoothed particle hydrodynamics",
+    "nma-chapter-particles-sph"
   ],
   "last_updated": "2026-12-21",
+  "license": {
+    "name": "Per-resource terms; no blanket license asserted",
+    "spdx_id": "NOASSERTION",
+    "url": "https://hrkoyama.github.io/rights/"
+  },
   "name": "Particle methods and smoothed particle hydrodynamics",
   "persistent_id": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#nma-chapter-particles-sph",
+  "provider": {
+    "organization": "NaN — Numerical Methods Atlas",
+    "url": "https://hrkoyama.github.io/numerical-methods-atlas/"
+  },
   "relationships": [],
   "science": [
     "applied-mathematics",
@@ -350,7 +400,7 @@
 
 # Particle methods and smoothed particle hydrodynamics
 
-Metadata record describing an atlas chapter resource. Source-preserving metadata for chapter particles-sph. See the original record for evidence and limitations.
+NaN metadata entry for the chapter "Particle methods and smoothed particle hydrodynamics". Linked methods: SPH kernel reconstruction. Linked code: Sod-type particle shock tube with Gaussian-convolution GSPH; Uniform pressure and acoustics: particle-layout effects in SPH/GSPH; SPH kernel reconstruction — code and checks. Scope of linked resources: ActualInutsuka-linear-overlap variablehGSPH approximation withfirstorderpair states, comparedwithdistinctstandardSPHcontrol. Periodictwointerfaces; centralwindowbeforeouterwaves. Not cubic/MUSCLpaperreproduction or plainSPH-pressure-star surrogate.
 
 ## Identity and scope
 

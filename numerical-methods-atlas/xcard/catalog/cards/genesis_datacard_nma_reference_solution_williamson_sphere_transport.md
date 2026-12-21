@@ -2,8 +2,16 @@
 {
   "atlas": {
     "description": {
-      "en": "Source-preserving metadata for reference-solution williamson-sphere-transport. See the original record for evidence and limitations."
+      "en": "NaN metadata entry for the reference solution \"Williamson-type spherical rotation: tilted axes and pole crossing\". Only prescribed scalar solid-body rotation on a unit sphere. Original W92 equations remain unread; selected Nair author formulas cross-check conventions. Both grids use eleven noncommensurate remaps. Bilinear interpolation is nonconservative; report mass drift and do not claim temporal convergence or a nonlinear global SWE core. Reference type: analytic. Model identifier: sphere-scalar-advection. Reference formula: q_t+\\mathbf v\\cdot\\nabla_{\\mathbb S^2}q=0,\\quad q(\\mathbf r,t)=q_0(R_{\\mathbf n}(-2\\pi t/T)\\mathbf r); \\mathbf n=(-\\sin\\alpha,0,\\cos\\alpha),\\quad q_0(r)=\\tfrac12[1+\\cos(\\pi r/R)]\\ (r<R),\\quad q_0=0\\ (r\\ge R). Published parameters: {\"case_id\": \"williamson-sphere-transport\", \"input_binding\": {\"json_pointer\": \"/groups/continuum-moving/cases/1\", \"sha256\": \"5f49881f37b07c47f674979a4886e6da0421be06ddb6bb213ab7dfea6bf6e0f5\", \"url\": \"https://hrkoyama.github.io/code/validated-examples/2026-11-25/continuum-particle-controls/inputs.json\"}}."
     },
+    "discovery_description_sources": [
+      "/atlas/name",
+      "/atlas/records/0/assumptions",
+      "/atlas/records/0/kind",
+      "/atlas/records/0/model",
+      "/atlas/records/0/formula",
+      "/atlas/records/0/parameters"
+    ],
     "legacy_id": "williamson-sphere-transport",
     "metadata_author_scope": "Authors/contact describe the atlas metadata, not authorship of third-party publications or software.",
     "missing_metadata": [
@@ -18,6 +26,9 @@
     "name": {
       "en": "Williamson-type spherical rotation: tilted axes and pole crossing",
       "ja": "Williamson型の球面固体回転輸送：傾いた軸と極通過"
+    },
+    "original_metadata_description": {
+      "en": "Source-preserving metadata for reference-solution williamson-sphere-transport. See the original record for evidence and limitations."
     },
     "records": [
       {
@@ -187,7 +198,7 @@
     },
     "verification_scope": "Metadata conversion only. Saved results are inherited evidence; no new scientific execution or full-text review."
   },
-  "description": "Metadata record describing an atlas reference-solution resource. Source-preserving metadata for reference-solution williamson-sphere-transport. See the original record for evidence and limitations.",
+  "description": "NaN metadata entry for the reference solution \"Williamson-type spherical rotation: tilted axes and pole crossing\". Only prescribed scalar solid-body rotation on a unit sphere. Original W92 equations remain unread; selected Nair author formulas cross-check conventions. Both grids use eleven noncommensurate remaps. Bilinear interpolation is nonconservative; report mass drift and do not claim temporal convergence or a nonlinear global SWE core. Reference type: analytic. Model identifier: sphere-scalar-advection. Reference formula: q_t+\\mathbf v\\cdot\\nabla_{\\mathbb S^2}q=0,\\quad q(\\mathbf r,t)=q_0(R_{\\mathbf n}(-2\\pi t/T)\\mathbf r); \\mathbf n=(-\\sin\\alpha,0,\\cos\\alpha),\\quad q_0(r)=\\tfrac12[1+\\cos(\\pi r/R)]\\ (r<R),\\quad q_0=0\\ (r\\ge R). Published parameters: {\"case_id\": \"williamson-sphere-transport\", \"input_binding\": {\"json_pointer\": \"/groups/continuum-moving/cases/1\", \"sha256\": \"5f49881f37b07c47f674979a4886e6da0421be06ddb6bb213ab7dfea6bf6e0f5\", \"url\": \"https://hrkoyama.github.io/code/validated-examples/2026-11-25/continuum-particle-controls/inputs.json\"}}.",
   "developed_by": [
     "Hiroshi Koyama (NaN metadata)"
   ],
@@ -200,6 +211,12 @@
         "access_level": "Open"
       }
     },
+    "citation": {
+      "scope": "Metadata entry; underlying sources retain their own authorship and citations.",
+      "title": "Williamson-type spherical rotation: tilted axes and pole crossing",
+      "url": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#nma-reference-solution-williamson-sphere-transport"
+    },
+    "coverage": "Resource metadata for reference-solution williamson-sphere-transport. Original Japanese/English records and scientific evidence scope are retained.",
     "discoverability": {
       "authors": [
         {
@@ -262,12 +279,13 @@
         "updated_date": "2026-12-21"
       },
       "dataset_description": {
-        "dataset_summary": "Metadata record for reference-solution williamson-sphere-transport. Original scientific scope and rights are retained.",
+        "dataset_summary": "NaN metadata entry for the reference solution \"Williamson-type spherical rotation: tilted axes and pole crossing\". Only prescribed scalar solid-body rotation on a unit sphere. Original W92 equations remain unread; selected Nair author formulas cross-check conventions. Both grids use eleven noncommensurate remaps. Bilinear interpolation is nonconservative; report mass drift and do not claim temporal convergence or a nonlinear global SWE core. Reference type: analytic. Model identifier: sphere-scalar-advection. Reference formula: q_t+\\mathbf v\\cdot\\nabla_{\\mathbb S^2}q=0,\\quad q(\\mathbf r,t)=q_0(R_{\\mathbf n}(-2\\pi t/T)\\mathbf r); \\mathbf n=(-\\sin\\alpha,0,\\cos\\alpha),\\quad q_0(r)=\\tfrac12[1+\\cos(\\pi r/R)]\\ (r<R),\\quad q_0=0\\ (r\\ge R). Published parameters: {\"case_id\": \"williamson-sphere-transport\", \"input_binding\": {\"json_pointer\": \"/groups/continuum-moving/cases/1\", \"sha256\": \"5f49881f37b07c47f674979a4886e6da0421be06ddb6bb213ab7dfea6bf6e0f5\", \"url\": \"https://hrkoyama.github.io/code/validated-examples/2026-11-25/continuum-particle-controls/inputs.json\"}}.",
         "keywords": [
           "reference-solution",
           "williamson-sphere-transport",
           "Williamson型の球面固体回転輸送：傾いた軸と極通過",
-          "Williamson-type spherical rotation: tilted axes and pole crossing"
+          "Williamson-type spherical rotation: tilted axes and pole crossing",
+          "nma-reference-solution-williamson-sphere-transport"
         ]
       },
       "dataset_publisher": {
@@ -297,12 +315,36 @@
         "state": "Published"
       }
     },
+    "encoding": "UTF-8",
+    "formats": [
+      "JSON",
+      "Markdown"
+    ],
+    "product_type": "Data",
+    "schema_fields": [
+      "xCard",
+      "id",
+      "name",
+      "description",
+      "science",
+      "keywords",
+      "developed_by",
+      "persistent_id",
+      "relationships",
+      "io_contract",
+      "extension",
+      "atlas"
+    ],
     "supports_accessibility": "Yes",
     "supports_ai_usability": "No",
     "supports_discoverability": "Yes",
     "supports_governed_use": "No",
     "supports_interoperability": "No",
-    "supports_reusability": "No"
+    "supports_reusability": "No",
+    "use_governance": {
+      "policy_url": "https://hrkoyama.github.io/rights/",
+      "scope": "Consult original per-resource terms before reuse. No blanket permission for AI training or third-party redistribution is inferred."
+    }
   },
   "id": "nma-reference-solution-williamson-sphere-transport",
   "io_contract": {
@@ -323,11 +365,21 @@
     "reference-solution",
     "williamson-sphere-transport",
     "Williamson型の球面固体回転輸送：傾いた軸と極通過",
-    "Williamson-type spherical rotation: tilted axes and pole crossing"
+    "Williamson-type spherical rotation: tilted axes and pole crossing",
+    "nma-reference-solution-williamson-sphere-transport"
   ],
   "last_updated": "2026-12-21",
+  "license": {
+    "name": "Per-resource terms; no blanket license asserted",
+    "spdx_id": "NOASSERTION",
+    "url": "https://hrkoyama.github.io/rights/"
+  },
   "name": "Williamson-type spherical rotation: tilted axes and pole crossing",
   "persistent_id": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#nma-reference-solution-williamson-sphere-transport",
+  "provider": {
+    "organization": "NaN — Numerical Methods Atlas",
+    "url": "https://hrkoyama.github.io/numerical-methods-atlas/"
+  },
   "relationships": [],
   "science": [
     "applied-mathematics",
@@ -344,7 +396,7 @@
 
 # Williamson-type spherical rotation: tilted axes and pole crossing
 
-Metadata record describing an atlas reference-solution resource. Source-preserving metadata for reference-solution williamson-sphere-transport. See the original record for evidence and limitations.
+NaN metadata entry for the reference solution "Williamson-type spherical rotation: tilted axes and pole crossing". Only prescribed scalar solid-body rotation on a unit sphere. Original W92 equations remain unread; selected Nair author formulas cross-check conventions. Both grids use eleven noncommensurate remaps. Bilinear interpolation is nonconservative; report mass drift and do not claim temporal convergence or a nonlinear global SWE core. Reference type: analytic. Model identifier: sphere-scalar-advection. Reference formula: q_t+\mathbf v\cdot\nabla_{\mathbb S^2}q=0,\quad q(\mathbf r,t)=q_0(R_{\mathbf n}(-2\pi t/T)\mathbf r); \mathbf n=(-\sin\alpha,0,\cos\alpha),\quad q_0(r)=\tfrac12[1+\cos(\pi r/R)]\ (r<R),\quad q_0=0\ (r\ge R). Published parameters: {"case_id": "williamson-sphere-transport", "input_binding": {"json_pointer": "/groups/continuum-moving/cases/1", "sha256": "5f49881f37b07c47f674979a4886e6da0421be06ddb6bb213ab7dfea6bf6e0f5", "url": "https://hrkoyama.github.io/code/validated-examples/2026-11-25/continuum-particle-controls/inputs.json"}}.
 
 ## Identity and scope
 

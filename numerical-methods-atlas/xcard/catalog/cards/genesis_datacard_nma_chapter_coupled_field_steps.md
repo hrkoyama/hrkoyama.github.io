@@ -2,8 +2,14 @@
 {
   "atlas": {
     "description": {
-      "en": "Source-preserving metadata for chapter coupled-field-steps. See the original record for evidence and limitations."
+      "en": "NaN metadata entry for the chapter \"Coupled fields and particles: shared edges, walls, forces and collisions\". Linked methods: Constrained transport / CT; GLM divergence cleaning; Half-way bounce-back; Godunov SPH / GSPH; Particle-in-cell / PIC; Radiation transport and moment methods; DSMC and kinetic transport. Linked code: Orszag–Tang: CT, GLM and independent Athena++; Orszag–Tang: matched CT/GLM and converged independent references; Late Orszag-Tang: independent reference and compression structure; Magnetic loop: independent 2D reference and refinement; CT and GLM: mesh/time convergence of a moving magnetostatic equilibrium; Constrained transport / CT — code and checks; GLM divergence cleaning — code and checks; Half-way bounce-back — code and checks; Sod-type particle shock tube with Gaussian-convolution GSPH; Uniform pressure and acoustics: particle-layout effects in SPH/GSPH; Godunov SPH / GSPH — code and checks; Cold-plasma oscillation with electrostatic CIC PIC; PIC: mesh/time convergence, invariants and particle noise; Independently coded PIC spatial pipeline; Warm PIC linear Landau damping; Warm PIC two-stream initial growth; Particle-in-cell / PIC — code and checks; Discrete-ordinate radiation transport through an absorbing slab; Radiation transport: space/angle convergence and photon statistics; Isotropic scattering in a finite slab; Su–Olson1996 non-equilibrium diffusion; Su–Olson transport with an independently published analytical table; Two-dimensional absorber shadow and M1 transport; Opposing beams and information loss in the M1 closure; Radiation transport and moment methods — code and checks; Conservation and Maxwell relaxation in a homogeneous DSMC collision component; DSMC collision component: finite-N equilibrium, invariants and statistical error; Hard-sphere DSMC finite-Kn Couette flow; Hard-sphere DSMC finite-Kn Fourier heat conduction; Hard-sphere DSMC Mach2 planar shock; DSMC and kinetic transport — code and checks. Scope of linked resources: Compare CT and GLM density, magnetic field, conservation and div B for the same periodic Orszag–Tang data, against separately executed Athena++."
     },
+    "discovery_description_sources": [
+      "/atlas/name",
+      "/atlas/records/0/resource_navigation/groups/methods",
+      "/atlas/records/0/resource_navigation/groups/code",
+      "/atlas/records/0/resource_navigation/groups/code"
+    ],
     "legacy_id": "coupled-field-steps",
     "metadata_author_scope": "Authors/contact describe the atlas metadata, not authorship of third-party publications or software.",
     "missing_metadata": [
@@ -18,6 +24,9 @@
     "name": {
       "en": "Coupled fields and particles: shared edges, walls, forces and collisions",
       "ja": "連成場と粒子：共有する辺・壁・力・衝突"
+    },
+    "original_metadata_description": {
+      "en": "Source-preserving metadata for chapter coupled-field-steps. See the original record for evidence and limitations."
     },
     "records": [
       {
@@ -822,7 +831,7 @@
     },
     "verification_scope": "Metadata conversion only. Saved results are inherited evidence; no new scientific execution or full-text review."
   },
-  "description": "Metadata record describing an atlas chapter resource. Source-preserving metadata for chapter coupled-field-steps. See the original record for evidence and limitations.",
+  "description": "NaN metadata entry for the chapter \"Coupled fields and particles: shared edges, walls, forces and collisions\". Linked methods: Constrained transport / CT; GLM divergence cleaning; Half-way bounce-back; Godunov SPH / GSPH; Particle-in-cell / PIC; Radiation transport and moment methods; DSMC and kinetic transport. Linked code: Orszag–Tang: CT, GLM and independent Athena++; Orszag–Tang: matched CT/GLM and converged independent references; Late Orszag-Tang: independent reference and compression structure; Magnetic loop: independent 2D reference and refinement; CT and GLM: mesh/time convergence of a moving magnetostatic equilibrium; Constrained transport / CT — code and checks; GLM divergence cleaning — code and checks; Half-way bounce-back — code and checks; Sod-type particle shock tube with Gaussian-convolution GSPH; Uniform pressure and acoustics: particle-layout effects in SPH/GSPH; Godunov SPH / GSPH — code and checks; Cold-plasma oscillation with electrostatic CIC PIC; PIC: mesh/time convergence, invariants and particle noise; Independently coded PIC spatial pipeline; Warm PIC linear Landau damping; Warm PIC two-stream initial growth; Particle-in-cell / PIC — code and checks; Discrete-ordinate radiation transport through an absorbing slab; Radiation transport: space/angle convergence and photon statistics; Isotropic scattering in a finite slab; Su–Olson1996 non-equilibrium diffusion; Su–Olson transport with an independently published analytical table; Two-dimensional absorber shadow and M1 transport; Opposing beams and information loss in the M1 closure; Radiation transport and moment methods — code and checks; Conservation and Maxwell relaxation in a homogeneous DSMC collision component; DSMC collision component: finite-N equilibrium, invariants and statistical error; Hard-sphere DSMC finite-Kn Couette flow; Hard-sphere DSMC finite-Kn Fourier heat conduction; Hard-sphere DSMC Mach2 planar shock; DSMC and kinetic transport — code and checks. Scope of linked resources: Compare CT and GLM density, magnetic field, conservation and div B for the same periodic Orszag–Tang data, against separately executed Athena++.",
   "developed_by": [
     "Hiroshi Koyama (NaN metadata)"
   ],
@@ -835,6 +844,12 @@
         "access_level": "Open"
       }
     },
+    "citation": {
+      "scope": "Metadata entry; underlying sources retain their own authorship and citations.",
+      "title": "Coupled fields and particles: shared edges, walls, forces and collisions",
+      "url": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#nma-chapter-coupled-field-steps"
+    },
+    "coverage": "Resource metadata for chapter coupled-field-steps. Original Japanese/English records and scientific evidence scope are retained.",
     "discoverability": {
       "authors": [
         {
@@ -897,12 +912,13 @@
         "updated_date": "2026-12-21"
       },
       "dataset_description": {
-        "dataset_summary": "Metadata record for chapter coupled-field-steps. Original scientific scope and rights are retained.",
+        "dataset_summary": "NaN metadata entry for the chapter \"Coupled fields and particles: shared edges, walls, forces and collisions\". Linked methods: Constrained transport / CT; GLM divergence cleaning; Half-way bounce-back; Godunov SPH / GSPH; Particle-in-cell / PIC; Radiation transport and moment methods; DSMC and kinetic transport. Linked code: Orszag–Tang: CT, GLM and independent Athena++; Orszag–Tang: matched CT/GLM and converged independent references; Late Orszag-Tang: independent reference and compression structure; Magnetic loop: independent 2D reference and refinement; CT and GLM: mesh/time convergence of a moving magnetostatic equilibrium; Constrained transport / CT — code and checks; GLM divergence cleaning — code and checks; Half-way bounce-back — code and checks; Sod-type particle shock tube with Gaussian-convolution GSPH; Uniform pressure and acoustics: particle-layout effects in SPH/GSPH; Godunov SPH / GSPH — code and checks; Cold-plasma oscillation with electrostatic CIC PIC; PIC: mesh/time convergence, invariants and particle noise; Independently coded PIC spatial pipeline; Warm PIC linear Landau damping; Warm PIC two-stream initial growth; Particle-in-cell / PIC — code and checks; Discrete-ordinate radiation transport through an absorbing slab; Radiation transport: space/angle convergence and photon statistics; Isotropic scattering in a finite slab; Su–Olson1996 non-equilibrium diffusion; Su–Olson transport with an independently published analytical table; Two-dimensional absorber shadow and M1 transport; Opposing beams and information loss in the M1 closure; Radiation transport and moment methods — code and checks; Conservation and Maxwell relaxation in a homogeneous DSMC collision component; DSMC collision component: finite-N equilibrium, invariants and statistical error; Hard-sphere DSMC finite-Kn Couette flow; Hard-sphere DSMC finite-Kn Fourier heat conduction; Hard-sphere DSMC Mach2 planar shock; DSMC and kinetic transport — code and checks. Scope of linked resources: Compare CT and GLM density, magnetic field, conservation and div B for the same periodic Orszag–Tang data, against separately executed Athena++.",
         "keywords": [
           "chapter",
           "coupled-field-steps",
           "連成場と粒子：共有する辺・壁・力・衝突",
-          "Coupled fields and particles: shared edges, walls, forces and collisions"
+          "Coupled fields and particles: shared edges, walls, forces and collisions",
+          "nma-chapter-coupled-field-steps"
         ]
       },
       "dataset_publisher": {
@@ -932,12 +948,36 @@
         "state": "Published"
       }
     },
+    "encoding": "UTF-8",
+    "formats": [
+      "JSON",
+      "Markdown"
+    ],
+    "product_type": "Data",
+    "schema_fields": [
+      "xCard",
+      "id",
+      "name",
+      "description",
+      "science",
+      "keywords",
+      "developed_by",
+      "persistent_id",
+      "relationships",
+      "io_contract",
+      "extension",
+      "atlas"
+    ],
     "supports_accessibility": "Yes",
     "supports_ai_usability": "No",
     "supports_discoverability": "Yes",
     "supports_governed_use": "No",
     "supports_interoperability": "No",
-    "supports_reusability": "No"
+    "supports_reusability": "No",
+    "use_governance": {
+      "policy_url": "https://hrkoyama.github.io/rights/",
+      "scope": "Consult original per-resource terms before reuse. No blanket permission for AI training or third-party redistribution is inferred."
+    }
   },
   "id": "nma-chapter-coupled-field-steps",
   "io_contract": {
@@ -958,11 +998,21 @@
     "chapter",
     "coupled-field-steps",
     "連成場と粒子：共有する辺・壁・力・衝突",
-    "Coupled fields and particles: shared edges, walls, forces and collisions"
+    "Coupled fields and particles: shared edges, walls, forces and collisions",
+    "nma-chapter-coupled-field-steps"
   ],
   "last_updated": "2026-12-21",
+  "license": {
+    "name": "Per-resource terms; no blanket license asserted",
+    "spdx_id": "NOASSERTION",
+    "url": "https://hrkoyama.github.io/rights/"
+  },
   "name": "Coupled fields and particles: shared edges, walls, forces and collisions",
   "persistent_id": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#nma-chapter-coupled-field-steps",
+  "provider": {
+    "organization": "NaN — Numerical Methods Atlas",
+    "url": "https://hrkoyama.github.io/numerical-methods-atlas/"
+  },
   "relationships": [],
   "science": [
     "applied-mathematics",
@@ -979,7 +1029,7 @@
 
 # Coupled fields and particles: shared edges, walls, forces and collisions
 
-Metadata record describing an atlas chapter resource. Source-preserving metadata for chapter coupled-field-steps. See the original record for evidence and limitations.
+NaN metadata entry for the chapter "Coupled fields and particles: shared edges, walls, forces and collisions". Linked methods: Constrained transport / CT; GLM divergence cleaning; Half-way bounce-back; Godunov SPH / GSPH; Particle-in-cell / PIC; Radiation transport and moment methods; DSMC and kinetic transport. Linked code: Orszag–Tang: CT, GLM and independent Athena++; Orszag–Tang: matched CT/GLM and converged independent references; Late Orszag-Tang: independent reference and compression structure; Magnetic loop: independent 2D reference and refinement; CT and GLM: mesh/time convergence of a moving magnetostatic equilibrium; Constrained transport / CT — code and checks; GLM divergence cleaning — code and checks; Half-way bounce-back — code and checks; Sod-type particle shock tube with Gaussian-convolution GSPH; Uniform pressure and acoustics: particle-layout effects in SPH/GSPH; Godunov SPH / GSPH — code and checks; Cold-plasma oscillation with electrostatic CIC PIC; PIC: mesh/time convergence, invariants and particle noise; Independently coded PIC spatial pipeline; Warm PIC linear Landau damping; Warm PIC two-stream initial growth; Particle-in-cell / PIC — code and checks; Discrete-ordinate radiation transport through an absorbing slab; Radiation transport: space/angle convergence and photon statistics; Isotropic scattering in a finite slab; Su–Olson1996 non-equilibrium diffusion; Su–Olson transport with an independently published analytical table; Two-dimensional absorber shadow and M1 transport; Opposing beams and information loss in the M1 closure; Radiation transport and moment methods — code and checks; Conservation and Maxwell relaxation in a homogeneous DSMC collision component; DSMC collision component: finite-N equilibrium, invariants and statistical error; Hard-sphere DSMC finite-Kn Couette flow; Hard-sphere DSMC finite-Kn Fourier heat conduction; Hard-sphere DSMC Mach2 planar shock; DSMC and kinetic transport — code and checks. Scope of linked resources: Compare CT and GLM density, magnetic field, conservation and div B for the same periodic Orszag–Tang data, against separately executed Athena++.
 
 ## Identity and scope
 

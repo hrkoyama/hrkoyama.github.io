@@ -65,5 +65,15 @@
         "size": 9829
       }
     ]
-  }
+  },
+  "extension_layout": "Complete Genesis DataCard fields plus native Engine data fields in the open xCard extension envelope.",
+  "genesis_projection_excludes": [
+    "formats",
+    "encoding",
+    "schema_fields",
+    "coverage",
+    "product_type",
+    "citation",
+    "use_governance"
+  ]
 }

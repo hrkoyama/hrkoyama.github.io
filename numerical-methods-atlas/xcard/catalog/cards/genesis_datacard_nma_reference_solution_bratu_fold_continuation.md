@@ -2,8 +2,16 @@
 {
   "atlas": {
     "description": {
-      "en": "Source-preserving metadata for reference-solution bratu-fold-continuation. See the original record for evidence and limitations."
+      "en": "NaN metadata entry for the reference solution \"Crossing the Bratu fold with pseudo-arclength continuation\". Same dimensionless1D Bratu on[0,1] with zero endpoints. The continuous family is evaluated independently in Decimal80;it is not an exact discrete root or Newton/GMRES trajectory. Continuous analytic fields,family lambda/fold and original fixed ODE/endpoint qualifications. Neither the computed continuation path nor JFNK iteration trajectory is an analytic reference. Model identifier: bratu. Reference formula: u_\\theta=2\\log\\frac{\\cosh(\\theta/2)}{\\cosh(\\theta(x-1/2))},\\quad\\lambda(\\theta)=2\\theta^2/\\cosh^2(\\theta/2). Published parameters: {\"fixed_lambda\": 2, \"interior_nodes\": [31, 63, 127], \"reference_decimal_precision\": 80}."
     },
+    "discovery_description_sources": [
+      "/atlas/name",
+      "/atlas/records/0/assumptions",
+      "/atlas/records/0/reference_scope",
+      "/atlas/records/0/model",
+      "/atlas/records/0/formula",
+      "/atlas/records/0/parameters"
+    ],
     "legacy_id": "bratu-fold-continuation",
     "metadata_author_scope": "Authors/contact describe the atlas metadata, not authorship of third-party publications or software.",
     "missing_metadata": [
@@ -18,6 +26,9 @@
     "name": {
       "en": "Crossing the Bratu fold with pseudo-arclength continuation",
       "ja": "擬似弧長継続でBratuのfoldを越える"
+    },
+    "original_metadata_description": {
+      "en": "Source-preserving metadata for reference-solution bratu-fold-continuation. See the original record for evidence and limitations."
     },
     "records": [
       {
@@ -185,7 +196,7 @@
     },
     "verification_scope": "Metadata conversion only. Saved results are inherited evidence; no new scientific execution or full-text review."
   },
-  "description": "Metadata record describing an atlas reference-solution resource. Source-preserving metadata for reference-solution bratu-fold-continuation. See the original record for evidence and limitations.",
+  "description": "NaN metadata entry for the reference solution \"Crossing the Bratu fold with pseudo-arclength continuation\". Same dimensionless1D Bratu on[0,1] with zero endpoints. The continuous family is evaluated independently in Decimal80;it is not an exact discrete root or Newton/GMRES trajectory. Continuous analytic fields,family lambda/fold and original fixed ODE/endpoint qualifications. Neither the computed continuation path nor JFNK iteration trajectory is an analytic reference. Model identifier: bratu. Reference formula: u_\\theta=2\\log\\frac{\\cosh(\\theta/2)}{\\cosh(\\theta(x-1/2))},\\quad\\lambda(\\theta)=2\\theta^2/\\cosh^2(\\theta/2). Published parameters: {\"fixed_lambda\": 2, \"interior_nodes\": [31, 63, 127], \"reference_decimal_precision\": 80}.",
   "developed_by": [
     "Hiroshi Koyama (NaN metadata)"
   ],
@@ -198,6 +209,12 @@
         "access_level": "Open"
       }
     },
+    "citation": {
+      "scope": "Metadata entry; underlying sources retain their own authorship and citations.",
+      "title": "Crossing the Bratu fold with pseudo-arclength continuation",
+      "url": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#nma-reference-solution-bratu-fold-continuation"
+    },
+    "coverage": "Resource metadata for reference-solution bratu-fold-continuation. Original Japanese/English records and scientific evidence scope are retained.",
     "discoverability": {
       "authors": [
         {
@@ -260,12 +277,13 @@
         "updated_date": "2026-12-21"
       },
       "dataset_description": {
-        "dataset_summary": "Metadata record for reference-solution bratu-fold-continuation. Original scientific scope and rights are retained.",
+        "dataset_summary": "NaN metadata entry for the reference solution \"Crossing the Bratu fold with pseudo-arclength continuation\". Same dimensionless1D Bratu on[0,1] with zero endpoints. The continuous family is evaluated independently in Decimal80;it is not an exact discrete root or Newton/GMRES trajectory. Continuous analytic fields,family lambda/fold and original fixed ODE/endpoint qualifications. Neither the computed continuation path nor JFNK iteration trajectory is an analytic reference. Model identifier: bratu. Reference formula: u_\\theta=2\\log\\frac{\\cosh(\\theta/2)}{\\cosh(\\theta(x-1/2))},\\quad\\lambda(\\theta)=2\\theta^2/\\cosh^2(\\theta/2). Published parameters: {\"fixed_lambda\": 2, \"interior_nodes\": [31, 63, 127], \"reference_decimal_precision\": 80}.",
         "keywords": [
           "reference-solution",
           "bratu-fold-continuation",
           "擬似弧長継続でBratuのfoldを越える",
-          "Crossing the Bratu fold with pseudo-arclength continuation"
+          "Crossing the Bratu fold with pseudo-arclength continuation",
+          "nma-reference-solution-bratu-fold-continuation"
         ]
       },
       "dataset_publisher": {
@@ -295,12 +313,36 @@
         "state": "Published"
       }
     },
+    "encoding": "UTF-8",
+    "formats": [
+      "JSON",
+      "Markdown"
+    ],
+    "product_type": "Data",
+    "schema_fields": [
+      "xCard",
+      "id",
+      "name",
+      "description",
+      "science",
+      "keywords",
+      "developed_by",
+      "persistent_id",
+      "relationships",
+      "io_contract",
+      "extension",
+      "atlas"
+    ],
     "supports_accessibility": "Yes",
     "supports_ai_usability": "No",
     "supports_discoverability": "Yes",
     "supports_governed_use": "No",
     "supports_interoperability": "No",
-    "supports_reusability": "No"
+    "supports_reusability": "No",
+    "use_governance": {
+      "policy_url": "https://hrkoyama.github.io/rights/",
+      "scope": "Consult original per-resource terms before reuse. No blanket permission for AI training or third-party redistribution is inferred."
+    }
   },
   "id": "nma-reference-solution-bratu-fold-continuation",
   "io_contract": {
@@ -321,11 +363,21 @@
     "reference-solution",
     "bratu-fold-continuation",
     "擬似弧長継続でBratuのfoldを越える",
-    "Crossing the Bratu fold with pseudo-arclength continuation"
+    "Crossing the Bratu fold with pseudo-arclength continuation",
+    "nma-reference-solution-bratu-fold-continuation"
   ],
   "last_updated": "2026-12-21",
+  "license": {
+    "name": "Per-resource terms; no blanket license asserted",
+    "spdx_id": "NOASSERTION",
+    "url": "https://hrkoyama.github.io/rights/"
+  },
   "name": "Crossing the Bratu fold with pseudo-arclength continuation",
   "persistent_id": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#nma-reference-solution-bratu-fold-continuation",
+  "provider": {
+    "organization": "NaN — Numerical Methods Atlas",
+    "url": "https://hrkoyama.github.io/numerical-methods-atlas/"
+  },
   "relationships": [],
   "science": [
     "applied-mathematics",
@@ -342,7 +394,7 @@
 
 # Crossing the Bratu fold with pseudo-arclength continuation
 
-Metadata record describing an atlas reference-solution resource. Source-preserving metadata for reference-solution bratu-fold-continuation. See the original record for evidence and limitations.
+NaN metadata entry for the reference solution "Crossing the Bratu fold with pseudo-arclength continuation". Same dimensionless1D Bratu on[0,1] with zero endpoints. The continuous family is evaluated independently in Decimal80;it is not an exact discrete root or Newton/GMRES trajectory. Continuous analytic fields,family lambda/fold and original fixed ODE/endpoint qualifications. Neither the computed continuation path nor JFNK iteration trajectory is an analytic reference. Model identifier: bratu. Reference formula: u_\theta=2\log\frac{\cosh(\theta/2)}{\cosh(\theta(x-1/2))},\quad\lambda(\theta)=2\theta^2/\cosh^2(\theta/2). Published parameters: {"fixed_lambda": 2, "interior_nodes": [31, 63, 127], "reference_decimal_precision": 80}.
 
 ## Identity and scope
 

@@ -2,8 +2,21 @@
 {
   "atlas": {
     "description": {
-      "en": "Source-preserving metadata for chapter basis-functions. See the original record for evidence and limitations."
+      "en": "NaN metadata entry for the chapter \"Orthogonal polynomials and mesh basis functions\". Linked methods: Legendre modal basis / orthonormal scaling; Lagrange nodal basis / GLL collocation; Legendre modal basis / orthonormal scaling; Lagrange nodal basis / GLL collocation; Legendre modal basis / orthonormal scaling; Lagrange nodal basis / GLL collocation. Scope of linked resources: Methods explicitly bound to this problem by the common fixed-input execution example. Inspect its input for differences from the figure’s conditions. Linked equations: This execution’s formulation and conditions. Scope of linked resources: Unit-weight interval projection and GLL interpolation, not a PDE. The 32-point projection is checked by a separate Legendre recurrence and 64/96-point rules; example formulas do not add to the 46 model entries. Linked references: Polynomial interpolation and projection of a smooth function — references and comparison conditions; Polynomial interpolation and projection of a jump function — references and comparison conditions; Smooth function: Legendre projection and GLL interpolation — references and checks. Scope of linked resources: Compare Legendre-projection and nodal-interpolation errors against known values of the specified smooth function. These data do not solve a governing equation. Linked code: Smooth function: Legendre projection and GLL interpolation; Legendre modal basis / orthonormal scaling — code and checks; Lagrange nodal basis / GLL collocation — code and checks. Scope of linked resources: L2-project exp(x) at degrees 2/4/6/8 and compare GLL interpolation at the same degrees. Check coefficients, orthogonality and errors using separate 64/96-point rules and an independent Legendre recurrence, versus 32-point projection quadrature. Linked figures: Polynomial interpolation and projection of a smooth function; Polynomial interpolation and projection of a jump function. Scope of linked resources: Representative test-problem figure; the problem page records conditions and provenance."
     },
+    "discovery_description_sources": [
+      "/atlas/name",
+      "/atlas/records/0/resource_navigation/groups/methods",
+      "/atlas/records/0/resource_navigation/groups/methods",
+      "/atlas/records/0/resource_navigation/groups/equations",
+      "/atlas/records/0/resource_navigation/groups/equations",
+      "/atlas/records/0/resource_navigation/groups/references",
+      "/atlas/records/0/resource_navigation/groups/references",
+      "/atlas/records/0/resource_navigation/groups/code",
+      "/atlas/records/0/resource_navigation/groups/code",
+      "/atlas/records/0/resource_navigation/groups/figures",
+      "/atlas/records/0/resource_navigation/groups/figures"
+    ],
     "legacy_id": "basis-functions",
     "metadata_author_scope": "Authors/contact describe the atlas metadata, not authorship of third-party publications or software.",
     "missing_metadata": [
@@ -18,6 +31,9 @@
     "name": {
       "en": "Orthogonal polynomials and mesh basis functions",
       "ja": "直交多項式と格子上の基底関数"
+    },
+    "original_metadata_description": {
+      "en": "Source-preserving metadata for chapter basis-functions. See the original record for evidence and limitations."
     },
     "records": [
       {
@@ -393,7 +409,7 @@
     },
     "verification_scope": "Metadata conversion only. Saved results are inherited evidence; no new scientific execution or full-text review."
   },
-  "description": "Metadata record describing an atlas chapter resource. Source-preserving metadata for chapter basis-functions. See the original record for evidence and limitations.",
+  "description": "NaN metadata entry for the chapter \"Orthogonal polynomials and mesh basis functions\". Linked methods: Legendre modal basis / orthonormal scaling; Lagrange nodal basis / GLL collocation; Legendre modal basis / orthonormal scaling; Lagrange nodal basis / GLL collocation; Legendre modal basis / orthonormal scaling; Lagrange nodal basis / GLL collocation. Scope of linked resources: Methods explicitly bound to this problem by the common fixed-input execution example. Inspect its input for differences from the figure’s conditions. Linked equations: This execution’s formulation and conditions. Scope of linked resources: Unit-weight interval projection and GLL interpolation, not a PDE. The 32-point projection is checked by a separate Legendre recurrence and 64/96-point rules; example formulas do not add to the 46 model entries. Linked references: Polynomial interpolation and projection of a smooth function — references and comparison conditions; Polynomial interpolation and projection of a jump function — references and comparison conditions; Smooth function: Legendre projection and GLL interpolation — references and checks. Scope of linked resources: Compare Legendre-projection and nodal-interpolation errors against known values of the specified smooth function. These data do not solve a governing equation. Linked code: Smooth function: Legendre projection and GLL interpolation; Legendre modal basis / orthonormal scaling — code and checks; Lagrange nodal basis / GLL collocation — code and checks. Scope of linked resources: L2-project exp(x) at degrees 2/4/6/8 and compare GLL interpolation at the same degrees. Check coefficients, orthogonality and errors using separate 64/96-point rules and an independent Legendre recurrence, versus 32-point projection quadrature. Linked figures: Polynomial interpolation and projection of a smooth function; Polynomial interpolation and projection of a jump function. Scope of linked resources: Representative test-problem figure; the problem page records conditions and provenance.",
   "developed_by": [
     "Hiroshi Koyama (NaN metadata)"
   ],
@@ -406,6 +422,12 @@
         "access_level": "Open"
       }
     },
+    "citation": {
+      "scope": "Metadata entry; underlying sources retain their own authorship and citations.",
+      "title": "Orthogonal polynomials and mesh basis functions",
+      "url": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#nma-chapter-basis-functions"
+    },
+    "coverage": "Resource metadata for chapter basis-functions. Original Japanese/English records and scientific evidence scope are retained.",
     "discoverability": {
       "authors": [
         {
@@ -468,12 +490,13 @@
         "updated_date": "2026-12-21"
       },
       "dataset_description": {
-        "dataset_summary": "Metadata record for chapter basis-functions. Original scientific scope and rights are retained.",
+        "dataset_summary": "NaN metadata entry for the chapter \"Orthogonal polynomials and mesh basis functions\". Linked methods: Legendre modal basis / orthonormal scaling; Lagrange nodal basis / GLL collocation; Legendre modal basis / orthonormal scaling; Lagrange nodal basis / GLL collocation; Legendre modal basis / orthonormal scaling; Lagrange nodal basis / GLL collocation. Scope of linked resources: Methods explicitly bound to this problem by the common fixed-input execution example. Inspect its input for differences from the figure’s conditions. Linked equations: This execution’s formulation and conditions. Scope of linked resources: Unit-weight interval projection and GLL interpolation, not a PDE. The 32-point projection is checked by a separate Legendre recurrence and 64/96-point rules; example formulas do not add to the 46 model entries. Linked references: Polynomial interpolation and projection of a smooth function — references and comparison conditions; Polynomial interpolation and projection of a jump function — references and comparison conditions; Smooth function: Legendre projection and GLL interpolation — references and checks. Scope of linked resources: Compare Legendre-projection and nodal-interpolation errors against known values of the specified smooth function. These data do not solve a governing equation. Linked code: Smooth function: Legendre projection and GLL interpolation; Legendre modal basis / orthonormal scaling — code and checks; Lagrange nodal basis / GLL collocation — code and checks. Scope of linked resources: L2-project exp(x) at degrees 2/4/6/8 and compare GLL interpolation at the same degrees. Check coefficients, orthogonality and errors using separate 64/96-point rules and an independent Legendre recurrence, versus 32-point projection quadrature. Linked figures: Polynomial interpolation and projection of a smooth function; Polynomial interpolation and projection of a jump function. Scope of linked resources: Representative test-problem figure; the problem page records conditions and provenance.",
         "keywords": [
           "chapter",
           "basis-functions",
           "直交多項式と格子上の基底関数",
-          "Orthogonal polynomials and mesh basis functions"
+          "Orthogonal polynomials and mesh basis functions",
+          "nma-chapter-basis-functions"
         ]
       },
       "dataset_publisher": {
@@ -503,12 +526,36 @@
         "state": "Published"
       }
     },
+    "encoding": "UTF-8",
+    "formats": [
+      "JSON",
+      "Markdown"
+    ],
+    "product_type": "Data",
+    "schema_fields": [
+      "xCard",
+      "id",
+      "name",
+      "description",
+      "science",
+      "keywords",
+      "developed_by",
+      "persistent_id",
+      "relationships",
+      "io_contract",
+      "extension",
+      "atlas"
+    ],
     "supports_accessibility": "Yes",
     "supports_ai_usability": "No",
     "supports_discoverability": "Yes",
     "supports_governed_use": "No",
     "supports_interoperability": "No",
-    "supports_reusability": "No"
+    "supports_reusability": "No",
+    "use_governance": {
+      "policy_url": "https://hrkoyama.github.io/rights/",
+      "scope": "Consult original per-resource terms before reuse. No blanket permission for AI training or third-party redistribution is inferred."
+    }
   },
   "id": "nma-chapter-basis-functions",
   "io_contract": {
@@ -529,11 +576,21 @@
     "chapter",
     "basis-functions",
     "直交多項式と格子上の基底関数",
-    "Orthogonal polynomials and mesh basis functions"
+    "Orthogonal polynomials and mesh basis functions",
+    "nma-chapter-basis-functions"
   ],
   "last_updated": "2026-12-21",
+  "license": {
+    "name": "Per-resource terms; no blanket license asserted",
+    "spdx_id": "NOASSERTION",
+    "url": "https://hrkoyama.github.io/rights/"
+  },
   "name": "Orthogonal polynomials and mesh basis functions",
   "persistent_id": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#nma-chapter-basis-functions",
+  "provider": {
+    "organization": "NaN — Numerical Methods Atlas",
+    "url": "https://hrkoyama.github.io/numerical-methods-atlas/"
+  },
   "relationships": [],
   "science": [
     "applied-mathematics",
@@ -550,7 +607,7 @@
 
 # Orthogonal polynomials and mesh basis functions
 
-Metadata record describing an atlas chapter resource. Source-preserving metadata for chapter basis-functions. See the original record for evidence and limitations.
+NaN metadata entry for the chapter "Orthogonal polynomials and mesh basis functions". Linked methods: Legendre modal basis / orthonormal scaling; Lagrange nodal basis / GLL collocation; Legendre modal basis / orthonormal scaling; Lagrange nodal basis / GLL collocation; Legendre modal basis / orthonormal scaling; Lagrange nodal basis / GLL collocation. Scope of linked resources: Methods explicitly bound to this problem by the common fixed-input execution example. Inspect its input for differences from the figure’s conditions. Linked equations: This execution’s formulation and conditions. Scope of linked resources: Unit-weight interval projection and GLL interpolation, not a PDE. The 32-point projection is checked by a separate Legendre recurrence and 64/96-point rules; example formulas do not add to the 46 model entries. Linked references: Polynomial interpolation and projection of a smooth function — references and comparison conditions; Polynomial interpolation and projection of a jump function — references and comparison conditions; Smooth function: Legendre projection and GLL interpolation — references and checks. Scope of linked resources: Compare Legendre-projection and nodal-interpolation errors against known values of the specified smooth function. These data do not solve a governing equation. Linked code: Smooth function: Legendre projection and GLL interpolation; Legendre modal basis / orthonormal scaling — code and checks; Lagrange nodal basis / GLL collocation — code and checks. Scope of linked resources: L2-project exp(x) at degrees 2/4/6/8 and compare GLL interpolation at the same degrees. Check coefficients, orthogonality and errors using separate 64/96-point rules and an independent Legendre recurrence, versus 32-point projection quadrature. Linked figures: Polynomial interpolation and projection of a smooth function; Polynomial interpolation and projection of a jump function. Scope of linked resources: Representative test-problem figure; the problem page records conditions and provenance.
 
 ## Identity and scope
 

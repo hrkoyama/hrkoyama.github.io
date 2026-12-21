@@ -2,8 +2,21 @@
 {
   "atlas": {
     "description": {
-      "en": "Source-preserving metadata for chapter validation-adjoint. See the original record for evidence and limitations."
+      "en": "NaN metadata entry for the chapter \"Adjoints through time steps, folds and distributed coefficients\". Linked methods: Implicit differentiation and adjoint methods; Backward Euler; Thomas tridiagonal elimination; Implicit differentiation and adjoint methods; Restarted GMRES; Centered spatial difference; Armijo-damped Newton; Implicit differentiation and adjoint methods; Restarted GMRES; Centered spatial difference; Armijo-damped Newton; Implicit differentiation and adjoint methods; Backward Euler; Thomas tridiagonal elimination; Restarted GMRES; Centered spatial difference; Armijo-damped Newton. Scope of linked resources: Thomas solves B u_next=u_current+dt theta b; reverse solves use B transpose. Save checkpoints every16steps and replay one block in the original order. Serialize and release the full trajectory before the separate checkpoint ownership window. Linked equations: Heat / diffusion equation; Bratu nonlinear boundary-value problem; Bratu nonlinear boundary-value problem; This execution’s formulation and conditions; Heat / diffusion equation; This execution’s formulation and conditions; Bratu nonlinear boundary-value problem; This execution’s formulation and conditions. Scope of linked resources: A representative constant-diffusivity form: mode decay, time integration and boundaries. Dimensionless x in [0,1], fixed zero Dirichlet endpoints, 7/15 interior nodes and 64/128/256 time steps to T=.1; kappa=.1 and theta=.2. Coordinate transposes include explicit objective h weights. Linked references: Discrete diffusion adjoint and checkpoint replay — references and comparison conditions; Backward-Euler discrete modes and time-exact semidiscrete diffusion references; Bratu sensitivity near the discrete fold — references and comparison conditions; Discrete Bratu shooting, tangent and adjoint references near a fold; Matrix-free VJP for distributed Bratu coefficients — references and comparison conditions; Independent dense sensitivities and matrix-free VJPs for distributed Bratu coefficients; Backward-Euler discrete modes and time-exact semidiscrete diffusion references; Discrete Bratu shooting, tangent and adjoint references near a fold; Independent dense sensitivities and matrix-free VJPs for distributed Bratu coefficients; Discrete diffusion adjoint and checkpoint replay — references and checks; Backward-Euler discrete modes and time-exact semidiscrete diffusion references; Bratu sensitivity near the discrete fold — references and checks; Discrete Bratu shooting, tangent and adjoint references near a fold; Matrix-free VJP for distributed Bratu coefficients — references and checks; Independent dense sensitivities and matrix-free VJPs for distributed Bratu coefficients. Scope of linked resources: Pre-run freeze:independent67-check reference qualification, then shared32pytest and141fixed group gates. Retain all inputs, tolerances and failures. Actual outcomes are recorded in the bundled result/verification. Initial attempt retained32passing tests and59diffusion/45fold gates before an unmet inner target. R2 general Jv association has separate96component checks; this does not imply primary success. R2 primary failure is also retained. R3 state-onlyhi+lo has separate20component checks;actual three-caseoutcomes are inresult/verification. Linked code: Discrete diffusion adjoint and checkpoint replay; Bratu sensitivity near the discrete fold; Matrix-free VJP for distributed Bratu coefficients. Scope of linked resources: Reverse the actual backward-Euler map and compare tangent derivatives, independent high-precision modes and block replay. Linked figures: Discrete diffusion adjoint and checkpoint replay; Bratu sensitivity near the discrete fold; Matrix-free VJP for distributed Bratu coefficients; Discrete diffusion adjoint and checkpoint replay; Bratu sensitivity near the discrete fold; Matrix-free VJP for distributed Bratu coefficients. Scope of linked resources: Representative test-problem figure; the problem page records conditions and provenance."
     },
+    "discovery_description_sources": [
+      "/atlas/name",
+      "/atlas/records/0/resource_navigation/groups/methods",
+      "/atlas/records/0/resource_navigation/groups/methods",
+      "/atlas/records/0/resource_navigation/groups/equations",
+      "/atlas/records/0/resource_navigation/groups/equations",
+      "/atlas/records/0/resource_navigation/groups/references",
+      "/atlas/records/0/resource_navigation/groups/references",
+      "/atlas/records/0/resource_navigation/groups/code",
+      "/atlas/records/0/resource_navigation/groups/code",
+      "/atlas/records/0/resource_navigation/groups/figures",
+      "/atlas/records/0/resource_navigation/groups/figures"
+    ],
     "legacy_id": "validation-adjoint",
     "metadata_author_scope": "Authors/contact describe the atlas metadata, not authorship of third-party publications or software.",
     "missing_metadata": [
@@ -18,6 +31,9 @@
     "name": {
       "en": "Adjoints through time steps, folds and distributed coefficients",
       "ja": "時間離散・fold近傍・分布係数の随伴"
+    },
+    "original_metadata_description": {
+      "en": "Source-preserving metadata for chapter validation-adjoint. See the original record for evidence and limitations."
     },
     "records": [
       {
@@ -1000,7 +1016,7 @@
     },
     "verification_scope": "Metadata conversion only. Saved results are inherited evidence; no new scientific execution or full-text review."
   },
-  "description": "Metadata record describing an atlas chapter resource. Source-preserving metadata for chapter validation-adjoint. See the original record for evidence and limitations.",
+  "description": "NaN metadata entry for the chapter \"Adjoints through time steps, folds and distributed coefficients\". Linked methods: Implicit differentiation and adjoint methods; Backward Euler; Thomas tridiagonal elimination; Implicit differentiation and adjoint methods; Restarted GMRES; Centered spatial difference; Armijo-damped Newton; Implicit differentiation and adjoint methods; Restarted GMRES; Centered spatial difference; Armijo-damped Newton; Implicit differentiation and adjoint methods; Backward Euler; Thomas tridiagonal elimination; Restarted GMRES; Centered spatial difference; Armijo-damped Newton. Scope of linked resources: Thomas solves B u_next=u_current+dt theta b; reverse solves use B transpose. Save checkpoints every16steps and replay one block in the original order. Serialize and release the full trajectory before the separate checkpoint ownership window. Linked equations: Heat / diffusion equation; Bratu nonlinear boundary-value problem; Bratu nonlinear boundary-value problem; This execution’s formulation and conditions; Heat / diffusion equation; This execution’s formulation and conditions; Bratu nonlinear boundary-value problem; This execution’s formulation and conditions. Scope of linked resources: A representative constant-diffusivity form: mode decay, time integration and boundaries. Dimensionless x in [0,1], fixed zero Dirichlet endpoints, 7/15 interior nodes and 64/128/256 time steps to T=.1; kappa=.1 and theta=.2. Coordinate transposes include explicit objective h weights. Linked references: Discrete diffusion adjoint and checkpoint replay — references and comparison conditions; Backward-Euler discrete modes and time-exact semidiscrete diffusion references; Bratu sensitivity near the discrete fold — references and comparison conditions; Discrete Bratu shooting, tangent and adjoint references near a fold; Matrix-free VJP for distributed Bratu coefficients — references and comparison conditions; Independent dense sensitivities and matrix-free VJPs for distributed Bratu coefficients; Backward-Euler discrete modes and time-exact semidiscrete diffusion references; Discrete Bratu shooting, tangent and adjoint references near a fold; Independent dense sensitivities and matrix-free VJPs for distributed Bratu coefficients; Discrete diffusion adjoint and checkpoint replay — references and checks; Backward-Euler discrete modes and time-exact semidiscrete diffusion references; Bratu sensitivity near the discrete fold — references and checks; Discrete Bratu shooting, tangent and adjoint references near a fold; Matrix-free VJP for distributed Bratu coefficients — references and checks; Independent dense sensitivities and matrix-free VJPs for distributed Bratu coefficients. Scope of linked resources: Pre-run freeze:independent67-check reference qualification, then shared32pytest and141fixed group gates. Retain all inputs, tolerances and failures. Actual outcomes are recorded in the bundled result/verification. Initial attempt retained32passing tests and59diffusion/45fold gates before an unmet inner target. R2 general Jv association has separate96component checks; this does not imply primary success. R2 primary failure is also retained. R3 state-onlyhi+lo has separate20component checks;actual three-caseoutcomes are inresult/verification. Linked code: Discrete diffusion adjoint and checkpoint replay; Bratu sensitivity near the discrete fold; Matrix-free VJP for distributed Bratu coefficients. Scope of linked resources: Reverse the actual backward-Euler map and compare tangent derivatives, independent high-precision modes and block replay. Linked figures: Discrete diffusion adjoint and checkpoint replay; Bratu sensitivity near the discrete fold; Matrix-free VJP for distributed Bratu coefficients; Discrete diffusion adjoint and checkpoint replay; Bratu sensitivity near the discrete fold; Matrix-free VJP for distributed Bratu coefficients. Scope of linked resources: Representative test-problem figure; the problem page records conditions and provenance.",
   "developed_by": [
     "Hiroshi Koyama (NaN metadata)"
   ],
@@ -1013,6 +1029,12 @@
         "access_level": "Open"
       }
     },
+    "citation": {
+      "scope": "Metadata entry; underlying sources retain their own authorship and citations.",
+      "title": "Adjoints through time steps, folds and distributed coefficients",
+      "url": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#nma-chapter-validation-adjoint"
+    },
+    "coverage": "Resource metadata for chapter validation-adjoint. Original Japanese/English records and scientific evidence scope are retained.",
     "discoverability": {
       "authors": [
         {
@@ -1075,12 +1097,13 @@
         "updated_date": "2026-12-21"
       },
       "dataset_description": {
-        "dataset_summary": "Metadata record for chapter validation-adjoint. Original scientific scope and rights are retained.",
+        "dataset_summary": "NaN metadata entry for the chapter \"Adjoints through time steps, folds and distributed coefficients\". Linked methods: Implicit differentiation and adjoint methods; Backward Euler; Thomas tridiagonal elimination; Implicit differentiation and adjoint methods; Restarted GMRES; Centered spatial difference; Armijo-damped Newton; Implicit differentiation and adjoint methods; Restarted GMRES; Centered spatial difference; Armijo-damped Newton; Implicit differentiation and adjoint methods; Backward Euler; Thomas tridiagonal elimination; Restarted GMRES; Centered spatial difference; Armijo-damped Newton. Scope of linked resources: Thomas solves B u_next=u_current+dt theta b; reverse solves use B transpose. Save checkpoints every16steps and replay one block in the original order. Serialize and release the full trajectory before the separate checkpoint ownership window. Linked equations: Heat / diffusion equation; Bratu nonlinear boundary-value problem; Bratu nonlinear boundary-value problem; This execution’s formulation and conditions; Heat / diffusion equation; This execution’s formulation and conditions; Bratu nonlinear boundary-value problem; This execution’s formulation and conditions. Scope of linked resources: A representative constant-diffusivity form: mode decay, time integration and boundaries. Dimensionless x in [0,1], fixed zero Dirichlet endpoints, 7/15 interior nodes and 64/128/256 time steps to T=.1; kappa=.1 and theta=.2. Coordinate transposes include explicit objective h weights. Linked references: Discrete diffusion adjoint and checkpoint replay — references and comparison conditions; Backward-Euler discrete modes and time-exact semidiscrete diffusion references; Bratu sensitivity near the discrete fold — references and comparison conditions; Discrete Bratu shooting, tangent and adjoint references near a fold; Matrix-free VJP for distributed Bratu coefficients — references and comparison conditions; Independent dense sensitivities and matrix-free VJPs for distributed Bratu coefficients; Backward-Euler discrete modes and time-exact semidiscrete diffusion references; Discrete Bratu shooting, tangent and adjoint references near a fold; Independent dense sensitivities and matrix-free VJPs for distributed Bratu coefficients; Discrete diffusion adjoint and checkpoint replay — references and checks; Backward-Euler discrete modes and time-exact semidiscrete diffusion references; Bratu sensitivity near the discrete fold — references and checks; Discrete Bratu shooting, tangent and adjoint references near a fold; Matrix-free VJP for distributed Bratu coefficients — references and checks; Independent dense sensitivities and matrix-free VJPs for distributed Bratu coefficients. Scope of linked resources: Pre-run freeze:independent67-check reference qualification, then shared32pytest and141fixed group gates. Retain all inputs, tolerances and failures. Actual outcomes are recorded in the bundled result/verification. Initial attempt retained32passing tests and59diffusion/45fold gates before an unmet inner target. R2 general Jv association has separate96component checks; this does not imply primary success. R2 primary failure is also retained. R3 state-onlyhi+lo has separate20component checks;actual three-caseoutcomes are inresult/verification. Linked code: Discrete diffusion adjoint and checkpoint replay; Bratu sensitivity near the discrete fold; Matrix-free VJP for distributed Bratu coefficients. Scope of linked resources: Reverse the actual backward-Euler map and compare tangent derivatives, independent high-precision modes and block replay. Linked figures: Discrete diffusion adjoint and checkpoint replay; Bratu sensitivity near the discrete fold; Matrix-free VJP for distributed Bratu coefficients; Discrete diffusion adjoint and checkpoint replay; Bratu sensitivity near the discrete fold; Matrix-free VJP for distributed Bratu coefficients. Scope of linked resources: Representative test-problem figure; the problem page records conditions and provenance.",
         "keywords": [
           "chapter",
           "validation-adjoint",
           "時間離散・fold近傍・分布係数の随伴",
-          "Adjoints through time steps, folds and distributed coefficients"
+          "Adjoints through time steps, folds and distributed coefficients",
+          "nma-chapter-validation-adjoint"
         ]
       },
       "dataset_publisher": {
@@ -1110,12 +1133,36 @@
         "state": "Published"
       }
     },
+    "encoding": "UTF-8",
+    "formats": [
+      "JSON",
+      "Markdown"
+    ],
+    "product_type": "Data",
+    "schema_fields": [
+      "xCard",
+      "id",
+      "name",
+      "description",
+      "science",
+      "keywords",
+      "developed_by",
+      "persistent_id",
+      "relationships",
+      "io_contract",
+      "extension",
+      "atlas"
+    ],
     "supports_accessibility": "Yes",
     "supports_ai_usability": "No",
     "supports_discoverability": "Yes",
     "supports_governed_use": "No",
     "supports_interoperability": "No",
-    "supports_reusability": "No"
+    "supports_reusability": "No",
+    "use_governance": {
+      "policy_url": "https://hrkoyama.github.io/rights/",
+      "scope": "Consult original per-resource terms before reuse. No blanket permission for AI training or third-party redistribution is inferred."
+    }
   },
   "id": "nma-chapter-validation-adjoint",
   "io_contract": {
@@ -1136,11 +1183,21 @@
     "chapter",
     "validation-adjoint",
     "時間離散・fold近傍・分布係数の随伴",
-    "Adjoints through time steps, folds and distributed coefficients"
+    "Adjoints through time steps, folds and distributed coefficients",
+    "nma-chapter-validation-adjoint"
   ],
   "last_updated": "2026-12-21",
+  "license": {
+    "name": "Per-resource terms; no blanket license asserted",
+    "spdx_id": "NOASSERTION",
+    "url": "https://hrkoyama.github.io/rights/"
+  },
   "name": "Adjoints through time steps, folds and distributed coefficients",
   "persistent_id": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#nma-chapter-validation-adjoint",
+  "provider": {
+    "organization": "NaN — Numerical Methods Atlas",
+    "url": "https://hrkoyama.github.io/numerical-methods-atlas/"
+  },
   "relationships": [],
   "science": [
     "applied-mathematics",
@@ -1157,7 +1214,7 @@
 
 # Adjoints through time steps, folds and distributed coefficients
 
-Metadata record describing an atlas chapter resource. Source-preserving metadata for chapter validation-adjoint. See the original record for evidence and limitations.
+NaN metadata entry for the chapter "Adjoints through time steps, folds and distributed coefficients". Linked methods: Implicit differentiation and adjoint methods; Backward Euler; Thomas tridiagonal elimination; Implicit differentiation and adjoint methods; Restarted GMRES; Centered spatial difference; Armijo-damped Newton; Implicit differentiation and adjoint methods; Restarted GMRES; Centered spatial difference; Armijo-damped Newton; Implicit differentiation and adjoint methods; Backward Euler; Thomas tridiagonal elimination; Restarted GMRES; Centered spatial difference; Armijo-damped Newton. Scope of linked resources: Thomas solves B u_next=u_current+dt theta b; reverse solves use B transpose. Save checkpoints every16steps and replay one block in the original order. Serialize and release the full trajectory before the separate checkpoint ownership window. Linked equations: Heat / diffusion equation; Bratu nonlinear boundary-value problem; Bratu nonlinear boundary-value problem; This execution’s formulation and conditions; Heat / diffusion equation; This execution’s formulation and conditions; Bratu nonlinear boundary-value problem; This execution’s formulation and conditions. Scope of linked resources: A representative constant-diffusivity form: mode decay, time integration and boundaries. Dimensionless x in [0,1], fixed zero Dirichlet endpoints, 7/15 interior nodes and 64/128/256 time steps to T=.1; kappa=.1 and theta=.2. Coordinate transposes include explicit objective h weights. Linked references: Discrete diffusion adjoint and checkpoint replay — references and comparison conditions; Backward-Euler discrete modes and time-exact semidiscrete diffusion references; Bratu sensitivity near the discrete fold — references and comparison conditions; Discrete Bratu shooting, tangent and adjoint references near a fold; Matrix-free VJP for distributed Bratu coefficients — references and comparison conditions; Independent dense sensitivities and matrix-free VJPs for distributed Bratu coefficients; Backward-Euler discrete modes and time-exact semidiscrete diffusion references; Discrete Bratu shooting, tangent and adjoint references near a fold; Independent dense sensitivities and matrix-free VJPs for distributed Bratu coefficients; Discrete diffusion adjoint and checkpoint replay — references and checks; Backward-Euler discrete modes and time-exact semidiscrete diffusion references; Bratu sensitivity near the discrete fold — references and checks; Discrete Bratu shooting, tangent and adjoint references near a fold; Matrix-free VJP for distributed Bratu coefficients — references and checks; Independent dense sensitivities and matrix-free VJPs for distributed Bratu coefficients. Scope of linked resources: Pre-run freeze:independent67-check reference qualification, then shared32pytest and141fixed group gates. Retain all inputs, tolerances and failures. Actual outcomes are recorded in the bundled result/verification. Initial attempt retained32passing tests and59diffusion/45fold gates before an unmet inner target. R2 general Jv association has separate96component checks; this does not imply primary success. R2 primary failure is also retained. R3 state-onlyhi+lo has separate20component checks;actual three-caseoutcomes are inresult/verification. Linked code: Discrete diffusion adjoint and checkpoint replay; Bratu sensitivity near the discrete fold; Matrix-free VJP for distributed Bratu coefficients. Scope of linked resources: Reverse the actual backward-Euler map and compare tangent derivatives, independent high-precision modes and block replay. Linked figures: Discrete diffusion adjoint and checkpoint replay; Bratu sensitivity near the discrete fold; Matrix-free VJP for distributed Bratu coefficients; Discrete diffusion adjoint and checkpoint replay; Bratu sensitivity near the discrete fold; Matrix-free VJP for distributed Bratu coefficients. Scope of linked resources: Representative test-problem figure; the problem page records conditions and provenance.
 
 ## Identity and scope
 

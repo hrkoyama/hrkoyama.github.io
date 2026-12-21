@@ -2,9 +2,13 @@
 {
   "atlas": {
     "description": {
-      "en": "Connect random samples, variance and integration error. Additional fixed examples: Ordinary importance sampling of a normal rare tail. See each release for assumptions and checked scope.",
+      "en": "Metadata record describing an atlas method resource. Connect random samples, variance and integration error. Additional fixed examples: Ordinary importance sampling of a normal rare tail. See each release for assumptions and checked scope. Integrate x² under U[0,1]. Compare 256 independent seeds with analytic integral and variance, checking N^-1/2 RMS scaling and interval coverage. Excludes MCMC and rare events. Additional fixed examples: Bernoulli exact intervals are not applied to weighted IS.64trials do not prove general95%coverage;nested prefixes are not extra independent replicates. Global weightESS and eventESS are distinct.",
       "ja": "乱数・標本数・分散と積分誤差をつなぐ。 追加固定例：正規稀少尾の通常importance sampling。条件と検証範囲は各配布版で確認してください。"
     },
+    "discovery_description_sources": [
+      "/atlas/name",
+      "/atlas/records/0/limitations"
+    ],
     "legacy_id": "monte-carlo",
     "metadata_author_scope": "Authors/contact describe the atlas metadata, not authorship of third-party publications or software.",
     "missing_metadata": [
@@ -19,6 +23,10 @@
     "name": {
       "en": "Monte Carlo integration",
       "ja": "Monte Carlo積分"
+    },
+    "original_metadata_description": {
+      "en": "Connect random samples, variance and integration error. Additional fixed examples: Ordinary importance sampling of a normal rare tail. See each release for assumptions and checked scope.",
+      "ja": "乱数・標本数・分散と積分誤差をつなぐ。 追加固定例：正規稀少尾の通常importance sampling。条件と検証範囲は各配布版で確認してください。"
     },
     "records": [
       {
@@ -137,7 +145,7 @@
     },
     "verification_scope": "Metadata conversion only. Saved results are inherited evidence; no new scientific execution or full-text review."
   },
-  "description": "Metadata record describing an atlas method resource. Connect random samples, variance and integration error. Additional fixed examples: Ordinary importance sampling of a normal rare tail. See each release for assumptions and checked scope.",
+  "description": "Metadata record describing an atlas method resource. Connect random samples, variance and integration error. Additional fixed examples: Ordinary importance sampling of a normal rare tail. See each release for assumptions and checked scope. Integrate x² under U[0,1]. Compare 256 independent seeds with analytic integral and variance, checking N^-1/2 RMS scaling and interval coverage. Excludes MCMC and rare events. Additional fixed examples: Bernoulli exact intervals are not applied to weighted IS.64trials do not prove general95%coverage;nested prefixes are not extra independent replicates. Global weightESS and eventESS are distinct.",
   "developed_by": [
     "Hiroshi Koyama (NaN metadata)"
   ],
@@ -150,6 +158,12 @@
         "access_level": "Open"
       }
     },
+    "citation": {
+      "scope": "Metadata entry; underlying sources retain their own authorship and citations.",
+      "title": "Monte Carlo integration",
+      "url": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#nma-method-monte-carlo"
+    },
+    "coverage": "Resource metadata for method monte-carlo. Original Japanese/English records and scientific evidence scope are retained.",
     "discoverability": {
       "authors": [
         {
@@ -212,7 +226,7 @@
         "updated_date": "2026-12-21"
       },
       "dataset_description": {
-        "dataset_summary": "Metadata record for method monte-carlo. Original scientific scope and rights are retained.",
+        "dataset_summary": "Metadata record describing an atlas method resource. Connect random samples, variance and integration error. Additional fixed examples: Ordinary importance sampling of a normal rare tail. See each release for assumptions and checked scope. Integrate x² under U[0,1]. Compare 256 independent seeds with analytic integral and variance, checking N^-1/2 RMS scaling and interval coverage. Excludes MCMC and rare events. Additional fixed examples: Bernoulli exact intervals are not applied to weighted IS.64trials do not prove general95%coverage;nested prefixes are not extra independent replicates. Global weightESS and eventESS are distinct.",
         "keywords": [
           "method",
           "monte-carlo",
@@ -220,7 +234,8 @@
           "Monte Carlo integration",
           "モンテカルロ法",
           "モンテカルロ積分",
-          "Monte Carlo method"
+          "Monte Carlo method",
+          "nma-method-monte-carlo"
         ]
       },
       "dataset_publisher": {
@@ -250,12 +265,36 @@
         "state": "Published"
       }
     },
+    "encoding": "UTF-8",
+    "formats": [
+      "JSON",
+      "Markdown"
+    ],
+    "product_type": "Data",
+    "schema_fields": [
+      "xCard",
+      "id",
+      "name",
+      "description",
+      "science",
+      "keywords",
+      "developed_by",
+      "persistent_id",
+      "relationships",
+      "io_contract",
+      "extension",
+      "atlas"
+    ],
     "supports_accessibility": "Yes",
     "supports_ai_usability": "No",
     "supports_discoverability": "Yes",
     "supports_governed_use": "No",
     "supports_interoperability": "No",
-    "supports_reusability": "No"
+    "supports_reusability": "No",
+    "use_governance": {
+      "policy_url": "https://hrkoyama.github.io/rights/",
+      "scope": "Consult original per-resource terms before reuse. No blanket permission for AI training or third-party redistribution is inferred."
+    }
   },
   "id": "nma-method-monte-carlo",
   "io_contract": {
@@ -279,11 +318,21 @@
     "Monte Carlo integration",
     "モンテカルロ法",
     "モンテカルロ積分",
-    "Monte Carlo method"
+    "Monte Carlo method",
+    "nma-method-monte-carlo"
   ],
   "last_updated": "2026-12-21",
+  "license": {
+    "name": "Per-resource terms; no blanket license asserted",
+    "spdx_id": "NOASSERTION",
+    "url": "https://hrkoyama.github.io/rights/"
+  },
   "name": "Monte Carlo integration",
   "persistent_id": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#nma-method-monte-carlo",
+  "provider": {
+    "organization": "NaN — Numerical Methods Atlas",
+    "url": "https://hrkoyama.github.io/numerical-methods-atlas/"
+  },
   "relationships": [],
   "science": [
     "applied-mathematics",
@@ -300,7 +349,7 @@
 
 # Monte Carlo integration
 
-Metadata record describing an atlas method resource. Connect random samples, variance and integration error. Additional fixed examples: Ordinary importance sampling of a normal rare tail. See each release for assumptions and checked scope.
+Metadata record describing an atlas method resource. Connect random samples, variance and integration error. Additional fixed examples: Ordinary importance sampling of a normal rare tail. See each release for assumptions and checked scope. Integrate x² under U[0,1]. Compare 256 independent seeds with analytic integral and variance, checking N^-1/2 RMS scaling and interval coverage. Excludes MCMC and rare events. Additional fixed examples: Bernoulli exact intervals are not applied to weighted IS.64trials do not prove general95%coverage;nested prefixes are not extra independent replicates. Global weightESS and eventESS are distinct.
 
 ## Identity and scope
 

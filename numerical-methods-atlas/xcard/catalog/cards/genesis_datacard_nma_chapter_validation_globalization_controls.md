@@ -2,8 +2,20 @@
 {
   "atlas": {
     "description": {
-      "en": "Source-preserving metadata for chapter validation-globalization-controls. See the original record for evidence and limitations."
+      "en": "NaN metadata entry for the chapter \"Line searches and trust regions from identical starts\". Linked methods: Armijo-damped Newton; Dogleg trust regions for fixed small systems; Armijo-damped Newton; Dogleg trust regions for fixed small systems. Scope of linked resources: Separate the original residual from the scaled merit and retain Euclidean dogleg and trial ledgers. Linked equations: Finite-dimensional nonlinear maps, roots and differential actions; Bratu nonlinear boundary-value problem; This execution’s formulation and conditions; Finite-dimensional nonlinear maps, roots and differential actions; Bratu nonlinear boundary-value problem. Scope of linked resources: Roots, JVP/VJP, HVP and branch conventions for finite algebraic maps. The variable count n is not a spatial dimension, and a classical derivative is not imposed at nonsmooth points. Small fixed real dimensionless inputs; assumptions and scope are limited to the matching contract. Linked references: Line search and trust regions from the same difficult starts — references and comparison conditions; Globalization from identical starts: analytic controls and discrete Bratu corrections; Globalization from identical starts: analytic controls and discrete Bratu corrections; Line search and trust regions from the same difficult starts — references and checks; Globalization from identical starts: analytic controls and discrete Bratu corrections. Scope of linked resources: Check fixed inputs, independent references, retained candidates and every gate within the same120-second budget. Numerical success and diagnostic nonconvergence are distinct. Scope of linked resources: Compare Newton, Armijo and dogleg from identical fixed starts, distinguishing roots from stationary nonroots and budget exhaustion. Linked figures: Line search and trust regions from the same difficult starts; Line search and trust regions from the same difficult starts. Scope of linked resources: Representative test-problem figure; the problem page records conditions and provenance."
     },
+    "discovery_description_sources": [
+      "/atlas/name",
+      "/atlas/records/0/resource_navigation/groups/methods",
+      "/atlas/records/0/resource_navigation/groups/methods",
+      "/atlas/records/0/resource_navigation/groups/equations",
+      "/atlas/records/0/resource_navigation/groups/equations",
+      "/atlas/records/0/resource_navigation/groups/references",
+      "/atlas/records/0/resource_navigation/groups/references",
+      "/atlas/records/0/resource_navigation/groups/code",
+      "/atlas/records/0/resource_navigation/groups/figures",
+      "/atlas/records/0/resource_navigation/groups/figures"
+    ],
     "legacy_id": "validation-globalization-controls",
     "metadata_author_scope": "Authors/contact describe the atlas metadata, not authorship of third-party publications or software.",
     "missing_metadata": [
@@ -18,6 +30,9 @@
     "name": {
       "en": "Line searches and trust regions from identical starts",
       "ja": "同じ初期値から線探索と信頼領域を比べる"
+    },
+    "original_metadata_description": {
+      "en": "Source-preserving metadata for chapter validation-globalization-controls. See the original record for evidence and limitations."
     },
     "records": [
       {
@@ -421,7 +436,7 @@
     },
     "verification_scope": "Metadata conversion only. Saved results are inherited evidence; no new scientific execution or full-text review."
   },
-  "description": "Metadata record describing an atlas chapter resource. Source-preserving metadata for chapter validation-globalization-controls. See the original record for evidence and limitations.",
+  "description": "NaN metadata entry for the chapter \"Line searches and trust regions from identical starts\". Linked methods: Armijo-damped Newton; Dogleg trust regions for fixed small systems; Armijo-damped Newton; Dogleg trust regions for fixed small systems. Scope of linked resources: Separate the original residual from the scaled merit and retain Euclidean dogleg and trial ledgers. Linked equations: Finite-dimensional nonlinear maps, roots and differential actions; Bratu nonlinear boundary-value problem; This execution’s formulation and conditions; Finite-dimensional nonlinear maps, roots and differential actions; Bratu nonlinear boundary-value problem. Scope of linked resources: Roots, JVP/VJP, HVP and branch conventions for finite algebraic maps. The variable count n is not a spatial dimension, and a classical derivative is not imposed at nonsmooth points. Small fixed real dimensionless inputs; assumptions and scope are limited to the matching contract. Linked references: Line search and trust regions from the same difficult starts — references and comparison conditions; Globalization from identical starts: analytic controls and discrete Bratu corrections; Globalization from identical starts: analytic controls and discrete Bratu corrections; Line search and trust regions from the same difficult starts — references and checks; Globalization from identical starts: analytic controls and discrete Bratu corrections. Scope of linked resources: Check fixed inputs, independent references, retained candidates and every gate within the same120-second budget. Numerical success and diagnostic nonconvergence are distinct. Scope of linked resources: Compare Newton, Armijo and dogleg from identical fixed starts, distinguishing roots from stationary nonroots and budget exhaustion. Linked figures: Line search and trust regions from the same difficult starts; Line search and trust regions from the same difficult starts. Scope of linked resources: Representative test-problem figure; the problem page records conditions and provenance.",
   "developed_by": [
     "Hiroshi Koyama (NaN metadata)"
   ],
@@ -434,6 +449,12 @@
         "access_level": "Open"
       }
     },
+    "citation": {
+      "scope": "Metadata entry; underlying sources retain their own authorship and citations.",
+      "title": "Line searches and trust regions from identical starts",
+      "url": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#nma-chapter-validation-globalization-controls"
+    },
+    "coverage": "Resource metadata for chapter validation-globalization-controls. Original Japanese/English records and scientific evidence scope are retained.",
     "discoverability": {
       "authors": [
         {
@@ -496,12 +517,13 @@
         "updated_date": "2026-12-21"
       },
       "dataset_description": {
-        "dataset_summary": "Metadata record for chapter validation-globalization-controls. Original scientific scope and rights are retained.",
+        "dataset_summary": "NaN metadata entry for the chapter \"Line searches and trust regions from identical starts\". Linked methods: Armijo-damped Newton; Dogleg trust regions for fixed small systems; Armijo-damped Newton; Dogleg trust regions for fixed small systems. Scope of linked resources: Separate the original residual from the scaled merit and retain Euclidean dogleg and trial ledgers. Linked equations: Finite-dimensional nonlinear maps, roots and differential actions; Bratu nonlinear boundary-value problem; This execution’s formulation and conditions; Finite-dimensional nonlinear maps, roots and differential actions; Bratu nonlinear boundary-value problem. Scope of linked resources: Roots, JVP/VJP, HVP and branch conventions for finite algebraic maps. The variable count n is not a spatial dimension, and a classical derivative is not imposed at nonsmooth points. Small fixed real dimensionless inputs; assumptions and scope are limited to the matching contract. Linked references: Line search and trust regions from the same difficult starts — references and comparison conditions; Globalization from identical starts: analytic controls and discrete Bratu corrections; Globalization from identical starts: analytic controls and discrete Bratu corrections; Line search and trust regions from the same difficult starts — references and checks; Globalization from identical starts: analytic controls and discrete Bratu corrections. Scope of linked resources: Check fixed inputs, independent references, retained candidates and every gate within the same120-second budget. Numerical success and diagnostic nonconvergence are distinct. Scope of linked resources: Compare Newton, Armijo and dogleg from identical fixed starts, distinguishing roots from stationary nonroots and budget exhaustion. Linked figures: Line search and trust regions from the same difficult starts; Line search and trust regions from the same difficult starts. Scope of linked resources: Representative test-problem figure; the problem page records conditions and provenance.",
         "keywords": [
           "chapter",
           "validation-globalization-controls",
           "同じ初期値から線探索と信頼領域を比べる",
-          "Line searches and trust regions from identical starts"
+          "Line searches and trust regions from identical starts",
+          "nma-chapter-validation-globalization-controls"
         ]
       },
       "dataset_publisher": {
@@ -531,12 +553,36 @@
         "state": "Published"
       }
     },
+    "encoding": "UTF-8",
+    "formats": [
+      "JSON",
+      "Markdown"
+    ],
+    "product_type": "Data",
+    "schema_fields": [
+      "xCard",
+      "id",
+      "name",
+      "description",
+      "science",
+      "keywords",
+      "developed_by",
+      "persistent_id",
+      "relationships",
+      "io_contract",
+      "extension",
+      "atlas"
+    ],
     "supports_accessibility": "Yes",
     "supports_ai_usability": "No",
     "supports_discoverability": "Yes",
     "supports_governed_use": "No",
     "supports_interoperability": "No",
-    "supports_reusability": "No"
+    "supports_reusability": "No",
+    "use_governance": {
+      "policy_url": "https://hrkoyama.github.io/rights/",
+      "scope": "Consult original per-resource terms before reuse. No blanket permission for AI training or third-party redistribution is inferred."
+    }
   },
   "id": "nma-chapter-validation-globalization-controls",
   "io_contract": {
@@ -557,11 +603,21 @@
     "chapter",
     "validation-globalization-controls",
     "同じ初期値から線探索と信頼領域を比べる",
-    "Line searches and trust regions from identical starts"
+    "Line searches and trust regions from identical starts",
+    "nma-chapter-validation-globalization-controls"
   ],
   "last_updated": "2026-12-21",
+  "license": {
+    "name": "Per-resource terms; no blanket license asserted",
+    "spdx_id": "NOASSERTION",
+    "url": "https://hrkoyama.github.io/rights/"
+  },
   "name": "Line searches and trust regions from identical starts",
   "persistent_id": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#nma-chapter-validation-globalization-controls",
+  "provider": {
+    "organization": "NaN — Numerical Methods Atlas",
+    "url": "https://hrkoyama.github.io/numerical-methods-atlas/"
+  },
   "relationships": [],
   "science": [
     "applied-mathematics",
@@ -578,7 +634,7 @@
 
 # Line searches and trust regions from identical starts
 
-Metadata record describing an atlas chapter resource. Source-preserving metadata for chapter validation-globalization-controls. See the original record for evidence and limitations.
+NaN metadata entry for the chapter "Line searches and trust regions from identical starts". Linked methods: Armijo-damped Newton; Dogleg trust regions for fixed small systems; Armijo-damped Newton; Dogleg trust regions for fixed small systems. Scope of linked resources: Separate the original residual from the scaled merit and retain Euclidean dogleg and trial ledgers. Linked equations: Finite-dimensional nonlinear maps, roots and differential actions; Bratu nonlinear boundary-value problem; This execution’s formulation and conditions; Finite-dimensional nonlinear maps, roots and differential actions; Bratu nonlinear boundary-value problem. Scope of linked resources: Roots, JVP/VJP, HVP and branch conventions for finite algebraic maps. The variable count n is not a spatial dimension, and a classical derivative is not imposed at nonsmooth points. Small fixed real dimensionless inputs; assumptions and scope are limited to the matching contract. Linked references: Line search and trust regions from the same difficult starts — references and comparison conditions; Globalization from identical starts: analytic controls and discrete Bratu corrections; Globalization from identical starts: analytic controls and discrete Bratu corrections; Line search and trust regions from the same difficult starts — references and checks; Globalization from identical starts: analytic controls and discrete Bratu corrections. Scope of linked resources: Check fixed inputs, independent references, retained candidates and every gate within the same120-second budget. Numerical success and diagnostic nonconvergence are distinct. Scope of linked resources: Compare Newton, Armijo and dogleg from identical fixed starts, distinguishing roots from stationary nonroots and budget exhaustion. Linked figures: Line search and trust regions from the same difficult starts; Line search and trust regions from the same difficult starts. Scope of linked resources: Representative test-problem figure; the problem page records conditions and provenance.
 
 ## Identity and scope
 

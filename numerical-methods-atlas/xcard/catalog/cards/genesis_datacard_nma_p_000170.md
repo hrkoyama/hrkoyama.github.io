@@ -2,8 +2,15 @@
 {
   "atlas": {
     "description": {
-      "en": "Source-preserving metadata for problem vef-fourier-scattering1d. See the original record for evidence and limitations."
+      "en": "NaN metadata entry for the problem \"Variable Eddington factor: a periodic 1D scattering-source control\". Problem family: transport. Reading chapter: validation-variable-eddington-controls. Published availability label: saved-output. Related execution scope (not a general validation claim): Variable Eddington factor: a periodic 1D scattering-source control: Iteratively couple formal angular transport to independent moment equations and compare the spatially varying factor f with a closed-form reference."
     },
+    "discovery_description_sources": [
+      "/atlas/name",
+      "/atlas/records/0/group",
+      "/atlas/records/0/chapter",
+      "/atlas/records/0/availability",
+      "card:NMA-C-000176#/atlas/original_metadata_description/en"
+    ],
     "identity": {
       "current_revision": "00",
       "id": "NMA-P-000170",
@@ -45,6 +52,9 @@
     "name": {
       "en": "Variable Eddington factor: a periodic 1D scattering-source control",
       "ja": "可変エディントン因子：周期1D散乱源の固定検証"
+    },
+    "original_metadata_description": {
+      "en": "Source-preserving metadata for problem vef-fourier-scattering1d. See the original record for evidence and limitations."
     },
     "records": [
       {
@@ -111,7 +121,7 @@
     "urls": {},
     "verification_scope": "Metadata conversion only. Saved results are inherited evidence; no new scientific execution or full-text review."
   },
-  "description": "Metadata record describing an atlas problem resource. Source-preserving metadata for problem vef-fourier-scattering1d. See the original record for evidence and limitations.",
+  "description": "NaN metadata entry for the problem \"Variable Eddington factor: a periodic 1D scattering-source control\". Problem family: transport. Reading chapter: validation-variable-eddington-controls. Published availability label: saved-output. Related execution scope (not a general validation claim): Variable Eddington factor: a periodic 1D scattering-source control: Iteratively couple formal angular transport to independent moment equations and compare the spatially varying factor f with a closed-form reference.",
   "developed_by": [
     "Hiroshi Koyama (NaN metadata)"
   ],
@@ -124,6 +134,12 @@
         "access_level": "Open"
       }
     },
+    "citation": {
+      "scope": "Metadata entry; underlying sources retain their own authorship and citations.",
+      "title": "Variable Eddington factor: a periodic 1D scattering-source control",
+      "url": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#NMA-P-000170"
+    },
+    "coverage": "Resource metadata for problem vef-fourier-scattering1d. Original Japanese/English records and scientific evidence scope are retained.",
     "discoverability": {
       "authors": [
         {
@@ -186,12 +202,13 @@
         "updated_date": "2026-12-21"
       },
       "dataset_description": {
-        "dataset_summary": "Metadata record for problem vef-fourier-scattering1d. Original scientific scope and rights are retained.",
+        "dataset_summary": "NaN metadata entry for the problem \"Variable Eddington factor: a periodic 1D scattering-source control\". Problem family: transport. Reading chapter: validation-variable-eddington-controls. Published availability label: saved-output. Related execution scope (not a general validation claim): Variable Eddington factor: a periodic 1D scattering-source control: Iteratively couple formal angular transport to independent moment equations and compare the spatially varying factor f with a closed-form reference.",
         "keywords": [
           "problem",
           "vef-fourier-scattering1d",
           "可変エディントン因子：周期1D散乱源の固定検証",
-          "Variable Eddington factor: a periodic 1D scattering-source control"
+          "Variable Eddington factor: a periodic 1D scattering-source control",
+          "NMA-P-000170"
         ]
       },
       "dataset_publisher": {
@@ -221,12 +238,36 @@
         "state": "Published"
       }
     },
+    "encoding": "UTF-8",
+    "formats": [
+      "JSON",
+      "Markdown"
+    ],
+    "product_type": "Data",
+    "schema_fields": [
+      "xCard",
+      "id",
+      "name",
+      "description",
+      "science",
+      "keywords",
+      "developed_by",
+      "persistent_id",
+      "relationships",
+      "io_contract",
+      "extension",
+      "atlas"
+    ],
     "supports_accessibility": "Yes",
     "supports_ai_usability": "No",
     "supports_discoverability": "Yes",
     "supports_governed_use": "No",
     "supports_interoperability": "No",
-    "supports_reusability": "No"
+    "supports_reusability": "No",
+    "use_governance": {
+      "policy_url": "https://hrkoyama.github.io/rights/",
+      "scope": "Consult original per-resource terms before reuse. No blanket permission for AI training or third-party redistribution is inferred."
+    }
   },
   "id": "NMA-P-000170",
   "io_contract": {
@@ -247,11 +288,21 @@
     "problem",
     "vef-fourier-scattering1d",
     "可変エディントン因子：周期1D散乱源の固定検証",
-    "Variable Eddington factor: a periodic 1D scattering-source control"
+    "Variable Eddington factor: a periodic 1D scattering-source control",
+    "NMA-P-000170"
   ],
   "last_updated": "2026-12-21",
+  "license": {
+    "name": "Per-resource terms; no blanket license asserted",
+    "spdx_id": "NOASSERTION",
+    "url": "https://hrkoyama.github.io/rights/"
+  },
   "name": "Variable Eddington factor: a periodic 1D scattering-source control",
   "persistent_id": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#NMA-P-000170",
+  "provider": {
+    "organization": "NaN — Numerical Methods Atlas",
+    "url": "https://hrkoyama.github.io/numerical-methods-atlas/"
+  },
   "relationships": [
     {
       "target": "NMA-C-000176",
@@ -274,7 +325,7 @@
 
 # Variable Eddington factor: a periodic 1D scattering-source control
 
-Metadata record describing an atlas problem resource. Source-preserving metadata for problem vef-fourier-scattering1d. See the original record for evidence and limitations.
+NaN metadata entry for the problem "Variable Eddington factor: a periodic 1D scattering-source control". Problem family: transport. Reading chapter: validation-variable-eddington-controls. Published availability label: saved-output. Related execution scope (not a general validation claim): Variable Eddington factor: a periodic 1D scattering-source control: Iteratively couple formal angular transport to independent moment equations and compare the spatially varying factor f with a closed-form reference.
 
 ## Identity and scope
 

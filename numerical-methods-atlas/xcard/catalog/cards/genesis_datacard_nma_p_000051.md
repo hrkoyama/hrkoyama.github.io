@@ -2,8 +2,16 @@
 {
   "atlas": {
     "description": {
-      "en": "Source-preserving metadata for problem gravity-kepler. See the original record for evidence and limitations."
+      "en": "NaN metadata entry for the problem \"Unsoftened Kepler two-body time error\". Problem family: gravity. Reading chapter: validation-gravity-dynamics. Published availability label: saved-output. Related fixed execution: Kepler eccentricity and time-step controls. Related execution scope (not a general validation claim): Unsoftened Kepler two-body time error: Advance an unequal-mass binary for one orbit with KDK and compare independent Kepler positions/velocities and conservation."
     },
+    "discovery_description_sources": [
+      "/atlas/name",
+      "/atlas/records/0/group",
+      "/atlas/records/0/chapter",
+      "/atlas/records/0/availability",
+      "/atlas/records/0/supplemental_examples/1/name",
+      "card:NMA-C-000063#/atlas/original_metadata_description/en"
+    ],
     "identity": {
       "current_revision": "00",
       "id": "NMA-P-000051",
@@ -45,6 +53,9 @@
     "name": {
       "en": "Unsoftened Kepler two-body time error",
       "ja": "無軟化Kepler二体の時間誤差"
+    },
+    "original_metadata_description": {
+      "en": "Source-preserving metadata for problem gravity-kepler. See the original record for evidence and limitations."
     },
     "records": [
       {
@@ -120,7 +131,7 @@
     "urls": {},
     "verification_scope": "Metadata conversion only. Saved results are inherited evidence; no new scientific execution or full-text review."
   },
-  "description": "Metadata record describing an atlas problem resource. Source-preserving metadata for problem gravity-kepler. See the original record for evidence and limitations.",
+  "description": "NaN metadata entry for the problem \"Unsoftened Kepler two-body time error\". Problem family: gravity. Reading chapter: validation-gravity-dynamics. Published availability label: saved-output. Related fixed execution: Kepler eccentricity and time-step controls. Related execution scope (not a general validation claim): Unsoftened Kepler two-body time error: Advance an unequal-mass binary for one orbit with KDK and compare independent Kepler positions/velocities and conservation.",
   "developed_by": [
     "Hiroshi Koyama (NaN metadata)"
   ],
@@ -133,6 +144,12 @@
         "access_level": "Open"
       }
     },
+    "citation": {
+      "scope": "Metadata entry; underlying sources retain their own authorship and citations.",
+      "title": "Unsoftened Kepler two-body time error",
+      "url": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#NMA-P-000051"
+    },
+    "coverage": "Resource metadata for problem gravity-kepler. Original Japanese/English records and scientific evidence scope are retained.",
     "discoverability": {
       "authors": [
         {
@@ -195,12 +212,13 @@
         "updated_date": "2026-12-21"
       },
       "dataset_description": {
-        "dataset_summary": "Metadata record for problem gravity-kepler. Original scientific scope and rights are retained.",
+        "dataset_summary": "NaN metadata entry for the problem \"Unsoftened Kepler two-body time error\". Problem family: gravity. Reading chapter: validation-gravity-dynamics. Published availability label: saved-output. Related fixed execution: Kepler eccentricity and time-step controls. Related execution scope (not a general validation claim): Unsoftened Kepler two-body time error: Advance an unequal-mass binary for one orbit with KDK and compare independent Kepler positions/velocities and conservation.",
         "keywords": [
           "problem",
           "gravity-kepler",
           "無軟化Kepler二体の時間誤差",
-          "Unsoftened Kepler two-body time error"
+          "Unsoftened Kepler two-body time error",
+          "NMA-P-000051"
         ]
       },
       "dataset_publisher": {
@@ -230,12 +248,36 @@
         "state": "Published"
       }
     },
+    "encoding": "UTF-8",
+    "formats": [
+      "JSON",
+      "Markdown"
+    ],
+    "product_type": "Data",
+    "schema_fields": [
+      "xCard",
+      "id",
+      "name",
+      "description",
+      "science",
+      "keywords",
+      "developed_by",
+      "persistent_id",
+      "relationships",
+      "io_contract",
+      "extension",
+      "atlas"
+    ],
     "supports_accessibility": "Yes",
     "supports_ai_usability": "No",
     "supports_discoverability": "Yes",
     "supports_governed_use": "No",
     "supports_interoperability": "No",
-    "supports_reusability": "No"
+    "supports_reusability": "No",
+    "use_governance": {
+      "policy_url": "https://hrkoyama.github.io/rights/",
+      "scope": "Consult original per-resource terms before reuse. No blanket permission for AI training or third-party redistribution is inferred."
+    }
   },
   "id": "NMA-P-000051",
   "io_contract": {
@@ -256,11 +298,21 @@
     "problem",
     "gravity-kepler",
     "無軟化Kepler二体の時間誤差",
-    "Unsoftened Kepler two-body time error"
+    "Unsoftened Kepler two-body time error",
+    "NMA-P-000051"
   ],
   "last_updated": "2026-12-21",
+  "license": {
+    "name": "Per-resource terms; no blanket license asserted",
+    "spdx_id": "NOASSERTION",
+    "url": "https://hrkoyama.github.io/rights/"
+  },
   "name": "Unsoftened Kepler two-body time error",
   "persistent_id": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#NMA-P-000051",
+  "provider": {
+    "organization": "NaN — Numerical Methods Atlas",
+    "url": "https://hrkoyama.github.io/numerical-methods-atlas/"
+  },
   "relationships": [
     {
       "target": "NMA-C-000063",
@@ -288,7 +340,7 @@
 
 # Unsoftened Kepler two-body time error
 
-Metadata record describing an atlas problem resource. Source-preserving metadata for problem gravity-kepler. See the original record for evidence and limitations.
+NaN metadata entry for the problem "Unsoftened Kepler two-body time error". Problem family: gravity. Reading chapter: validation-gravity-dynamics. Published availability label: saved-output. Related fixed execution: Kepler eccentricity and time-step controls. Related execution scope (not a general validation claim): Unsoftened Kepler two-body time error: Advance an unequal-mass binary for one orbit with KDK and compare independent Kepler positions/velocities and conservation.
 
 ## Identity and scope
 

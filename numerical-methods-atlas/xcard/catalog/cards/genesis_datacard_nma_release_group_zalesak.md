@@ -2,8 +2,14 @@
 {
   "atlas": {
     "description": {
-      "en": "Source-preserving metadata for release-group zalesak. See the original record for evidence and limitations."
+      "en": "NaN metadata entry for the release group \"Zalesak-type 2D rotation: conservation, bounds and shape error\". A two-dimensional scalar conservation law transports a slotted disk in a prescribed rigid-rotation velocity. Compare donor-cell upwinding and minmod MUSCL with the same SSPRK(3,3), checking full-turn mass, bounds, shape error and dependence on grid placement and initial angle. The base refinements use64²,128² and256² cells, with separate placement and initial-angle diagnostics at64². Published edition: 2026-11-23. Fixed case identifiers: zalesak-rotation."
     },
+    "discovery_description_sources": [
+      "/atlas/name",
+      "/atlas/records/0/intro",
+      "/atlas/records/0/edition",
+      "/atlas/records/0/case_ids"
+    ],
     "legacy_id": "zalesak",
     "metadata_author_scope": "Authors/contact describe the atlas metadata, not authorship of third-party publications or software.",
     "missing_metadata": [
@@ -18,6 +24,9 @@
     "name": {
       "en": "Zalesak-type 2D rotation: conservation, bounds and shape error",
       "ja": "Zalesak型2D回転輸送：保存・有界性・形状誤差"
+    },
+    "original_metadata_description": {
+      "en": "Source-preserving metadata for release-group zalesak. See the original record for evidence and limitations."
     },
     "records": [
       {
@@ -60,7 +69,7 @@
     "urls": {},
     "verification_scope": "Metadata conversion only. Saved results are inherited evidence; no new scientific execution or full-text review."
   },
-  "description": "Metadata record describing an atlas release-group resource. Source-preserving metadata for release-group zalesak. See the original record for evidence and limitations.",
+  "description": "NaN metadata entry for the release group \"Zalesak-type 2D rotation: conservation, bounds and shape error\". A two-dimensional scalar conservation law transports a slotted disk in a prescribed rigid-rotation velocity. Compare donor-cell upwinding and minmod MUSCL with the same SSPRK(3,3), checking full-turn mass, bounds, shape error and dependence on grid placement and initial angle. The base refinements use64²,128² and256² cells, with separate placement and initial-angle diagnostics at64². Published edition: 2026-11-23. Fixed case identifiers: zalesak-rotation.",
   "developed_by": [
     "Hiroshi Koyama (NaN metadata)"
   ],
@@ -73,6 +82,12 @@
         "access_level": "Open"
       }
     },
+    "citation": {
+      "scope": "Metadata entry; underlying sources retain their own authorship and citations.",
+      "title": "Zalesak-type 2D rotation: conservation, bounds and shape error",
+      "url": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#nma-release-group-zalesak"
+    },
+    "coverage": "Resource metadata for release-group zalesak. Original Japanese/English records and scientific evidence scope are retained.",
     "discoverability": {
       "authors": [
         {
@@ -135,12 +150,13 @@
         "updated_date": "2026-12-21"
       },
       "dataset_description": {
-        "dataset_summary": "Metadata record for release-group zalesak. Original scientific scope and rights are retained.",
+        "dataset_summary": "NaN metadata entry for the release group \"Zalesak-type 2D rotation: conservation, bounds and shape error\". A two-dimensional scalar conservation law transports a slotted disk in a prescribed rigid-rotation velocity. Compare donor-cell upwinding and minmod MUSCL with the same SSPRK(3,3), checking full-turn mass, bounds, shape error and dependence on grid placement and initial angle. The base refinements use64²,128² and256² cells, with separate placement and initial-angle diagnostics at64². Published edition: 2026-11-23. Fixed case identifiers: zalesak-rotation.",
         "keywords": [
           "release-group",
           "zalesak",
           "Zalesak型2D回転輸送：保存・有界性・形状誤差",
-          "Zalesak-type 2D rotation: conservation, bounds and shape error"
+          "Zalesak-type 2D rotation: conservation, bounds and shape error",
+          "nma-release-group-zalesak"
         ]
       },
       "dataset_publisher": {
@@ -170,12 +186,36 @@
         "state": "Published"
       }
     },
+    "encoding": "UTF-8",
+    "formats": [
+      "JSON",
+      "Markdown"
+    ],
+    "product_type": "Data",
+    "schema_fields": [
+      "xCard",
+      "id",
+      "name",
+      "description",
+      "science",
+      "keywords",
+      "developed_by",
+      "persistent_id",
+      "relationships",
+      "io_contract",
+      "extension",
+      "atlas"
+    ],
     "supports_accessibility": "Yes",
     "supports_ai_usability": "No",
     "supports_discoverability": "Yes",
     "supports_governed_use": "No",
     "supports_interoperability": "No",
-    "supports_reusability": "No"
+    "supports_reusability": "No",
+    "use_governance": {
+      "policy_url": "https://hrkoyama.github.io/rights/",
+      "scope": "Consult original per-resource terms before reuse. No blanket permission for AI training or third-party redistribution is inferred."
+    }
   },
   "id": "nma-release-group-zalesak",
   "io_contract": {
@@ -196,11 +236,21 @@
     "release-group",
     "zalesak",
     "Zalesak型2D回転輸送：保存・有界性・形状誤差",
-    "Zalesak-type 2D rotation: conservation, bounds and shape error"
+    "Zalesak-type 2D rotation: conservation, bounds and shape error",
+    "nma-release-group-zalesak"
   ],
   "last_updated": "2026-12-21",
+  "license": {
+    "name": "Per-resource terms; no blanket license asserted",
+    "spdx_id": "NOASSERTION",
+    "url": "https://hrkoyama.github.io/rights/"
+  },
   "name": "Zalesak-type 2D rotation: conservation, bounds and shape error",
   "persistent_id": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#nma-release-group-zalesak",
+  "provider": {
+    "organization": "NaN — Numerical Methods Atlas",
+    "url": "https://hrkoyama.github.io/numerical-methods-atlas/"
+  },
   "relationships": [],
   "science": [
     "applied-mathematics",
@@ -217,7 +267,7 @@
 
 # Zalesak-type 2D rotation: conservation, bounds and shape error
 
-Metadata record describing an atlas release-group resource. Source-preserving metadata for release-group zalesak. See the original record for evidence and limitations.
+NaN metadata entry for the release group "Zalesak-type 2D rotation: conservation, bounds and shape error". A two-dimensional scalar conservation law transports a slotted disk in a prescribed rigid-rotation velocity. Compare donor-cell upwinding and minmod MUSCL with the same SSPRK(3,3), checking full-turn mass, bounds, shape error and dependence on grid placement and initial angle. The base refinements use64²,128² and256² cells, with separate placement and initial-angle diagnostics at64². Published edition: 2026-11-23. Fixed case identifiers: zalesak-rotation.
 
 ## Identity and scope
 

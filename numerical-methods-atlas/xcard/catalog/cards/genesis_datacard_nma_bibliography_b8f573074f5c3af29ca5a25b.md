@@ -3,8 +3,14 @@
   "atlas": {
     "bibliographic_key": "https://docs.scipy.org/doc/scipy/reference/generated/scipy.interpolate.pchipinterpolator.html",
     "description": {
-      "en": "Source-preserving metadata for bibliography b8f573074f5c3af29ca5a25b. See the original record for evidence and limitations."
+      "en": "NaN metadata entry for the bibliography \"PchipInterpolator: weighted harmonic slopes and shape conditions\". Authors as recorded: SciPy developers. Publication year: 2026. Recorded source review scope: 2026 is the access year. Consulted Notes on sign tests, weighted harmonic slopes and C1 versus C2. The interpolant is constructed from the displayed Hermite basis. This is a bibliographic metadata record; it does not grant access or assert reproduction of the cited work."
     },
+    "discovery_description_sources": [
+      "/atlas/name",
+      "/atlas/records/0/author",
+      "/atlas/records/0/year",
+      "/atlas/records/0/source_review/scope"
+    ],
     "legacy_id": "b8f573074f5c3af29ca5a25b",
     "metadata_author_scope": "Authors/contact describe the atlas metadata, not authorship of third-party publications or software.",
     "missing_metadata": [
@@ -18,6 +24,9 @@
     },
     "name": {
       "en": "PchipInterpolator: weighted harmonic slopes and shape conditions"
+    },
+    "original_metadata_description": {
+      "en": "Source-preserving metadata for bibliography b8f573074f5c3af29ca5a25b. See the original record for evidence and limitations."
     },
     "records": [
       {
@@ -55,7 +64,7 @@
     "urls": {},
     "verification_scope": "Metadata conversion only. Saved results are inherited evidence; no new scientific execution or full-text review."
   },
-  "description": "Metadata record describing an atlas bibliography resource. Source-preserving metadata for bibliography b8f573074f5c3af29ca5a25b. See the original record for evidence and limitations.",
+  "description": "NaN metadata entry for the bibliography \"PchipInterpolator: weighted harmonic slopes and shape conditions\". Authors as recorded: SciPy developers. Publication year: 2026. Recorded source review scope: 2026 is the access year. Consulted Notes on sign tests, weighted harmonic slopes and C1 versus C2. The interpolant is constructed from the displayed Hermite basis. This is a bibliographic metadata record; it does not grant access or assert reproduction of the cited work.",
   "developed_by": [
     "Hiroshi Koyama (NaN metadata)"
   ],
@@ -68,6 +77,12 @@
         "access_level": "Open"
       }
     },
+    "citation": {
+      "scope": "Metadata entry; underlying sources retain their own authorship and citations.",
+      "title": "PchipInterpolator: weighted harmonic slopes and shape conditions",
+      "url": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#nma-bibliography-b8f573074f5c3af29ca5a25b"
+    },
+    "coverage": "Resource metadata for bibliography b8f573074f5c3af29ca5a25b. Original Japanese/English records and scientific evidence scope are retained.",
     "discoverability": {
       "authors": [
         {
@@ -130,11 +145,12 @@
         "updated_date": "2026-12-21"
       },
       "dataset_description": {
-        "dataset_summary": "Metadata record for bibliography b8f573074f5c3af29ca5a25b. Original scientific scope and rights are retained.",
+        "dataset_summary": "NaN metadata entry for the bibliography \"PchipInterpolator: weighted harmonic slopes and shape conditions\". Authors as recorded: SciPy developers. Publication year: 2026. Recorded source review scope: 2026 is the access year. Consulted Notes on sign tests, weighted harmonic slopes and C1 versus C2. The interpolant is constructed from the displayed Hermite basis. This is a bibliographic metadata record; it does not grant access or assert reproduction of the cited work.",
         "keywords": [
           "bibliography",
           "b8f573074f5c3af29ca5a25b",
-          "PchipInterpolator: weighted harmonic slopes and shape conditions"
+          "PchipInterpolator: weighted harmonic slopes and shape conditions",
+          "nma-bibliography-b8f573074f5c3af29ca5a25b"
         ]
       },
       "dataset_publisher": {
@@ -164,12 +180,36 @@
         "state": "Published"
       }
     },
+    "encoding": "UTF-8",
+    "formats": [
+      "JSON",
+      "Markdown"
+    ],
+    "product_type": "Data",
+    "schema_fields": [
+      "xCard",
+      "id",
+      "name",
+      "description",
+      "science",
+      "keywords",
+      "developed_by",
+      "persistent_id",
+      "relationships",
+      "io_contract",
+      "extension",
+      "atlas"
+    ],
     "supports_accessibility": "Yes",
     "supports_ai_usability": "No",
     "supports_discoverability": "Yes",
     "supports_governed_use": "No",
     "supports_interoperability": "No",
-    "supports_reusability": "No"
+    "supports_reusability": "No",
+    "use_governance": {
+      "policy_url": "https://hrkoyama.github.io/rights/",
+      "scope": "Consult original per-resource terms before reuse. No blanket permission for AI training or third-party redistribution is inferred."
+    }
   },
   "id": "nma-bibliography-b8f573074f5c3af29ca5a25b",
   "io_contract": {
@@ -189,11 +229,21 @@
   "keywords": [
     "bibliography",
     "b8f573074f5c3af29ca5a25b",
-    "PchipInterpolator: weighted harmonic slopes and shape conditions"
+    "PchipInterpolator: weighted harmonic slopes and shape conditions",
+    "nma-bibliography-b8f573074f5c3af29ca5a25b"
   ],
   "last_updated": "2026-12-21",
+  "license": {
+    "name": "Per-resource terms; no blanket license asserted",
+    "spdx_id": "NOASSERTION",
+    "url": "https://hrkoyama.github.io/rights/"
+  },
   "name": "PchipInterpolator: weighted harmonic slopes and shape conditions",
   "persistent_id": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#nma-bibliography-b8f573074f5c3af29ca5a25b",
+  "provider": {
+    "organization": "NaN — Numerical Methods Atlas",
+    "url": "https://hrkoyama.github.io/numerical-methods-atlas/"
+  },
   "relationships": [],
   "science": [
     "applied-mathematics",
@@ -210,7 +260,7 @@
 
 # PchipInterpolator: weighted harmonic slopes and shape conditions
 
-Metadata record describing an atlas bibliography resource. Source-preserving metadata for bibliography b8f573074f5c3af29ca5a25b. See the original record for evidence and limitations.
+NaN metadata entry for the bibliography "PchipInterpolator: weighted harmonic slopes and shape conditions". Authors as recorded: SciPy developers. Publication year: 2026. Recorded source review scope: 2026 is the access year. Consulted Notes on sign tests, weighted harmonic slopes and C1 versus C2. The interpolant is constructed from the displayed Hermite basis. This is a bibliographic metadata record; it does not grant access or assert reproduction of the cited work.
 
 ## Identity and scope
 

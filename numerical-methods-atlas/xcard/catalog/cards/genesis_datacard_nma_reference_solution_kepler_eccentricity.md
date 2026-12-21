@@ -2,8 +2,17 @@
 {
   "atlas": {
     "description": {
-      "en": "Source-preserving metadata for reference-solution kepler-eccentricity. See the original record for evidence and limitations."
+      "en": "NaN metadata entry for the reference solution \"Kepler eccentricity and time-step controls\". a=mu=reduced mass=1, without softening. One-period runs use 512/1024/2048 steps; ten-period controls use h0=2π/2048. Variable steps use h=h0|q| at the current state, with only the final step shortened to the physical endpoint. An independent Kepler-equation family, qualified with brentq and bisection, supports 92 main decisions: full-state error, energy/angular momentum, at least eight periapses, finite-window order and reversal defects. Small invariant errors do not establish phase accuracy. No canonical symplectic-defect measurement is claimed for the variable-step map, and fixed-h properties are not transferred automatically. R1 resolution was revised to R2 using pre-execution asymptotic planning, not measured calibration. Reference type: semi-analytic. Model identifier: kepler-two-body. Reference formula: \\ddot q=-q/\\|q\\|^3;\\quad E-e\\sin E=t,\\quad q=(\\cos E-e,\\sqrt{1-e^2}\\sin E);\\quad H=\\tfrac12\\|p\\|^2-1/\\|q\\|. Published parameters: {\"case_id\": \"kepler-eccentricity\", \"inputs_sha256\": \"3f5ae2a9e57f8f420dc3e0916414c33dbcb7ad575974f3122aa13385473da31b\", \"public_inputs\": {\"edition\": \"2026-11-24\", \"json_pointer\": \"/kepler\", \"member\": \"inputs.json\", \"registry_group\": \"geometric-controls\", \"sha256\": \"3f5ae2a9e57f8f420dc3e0916414c33dbcb7ad575974f3122aa13385473da31b\", \"url\": \"https://hrkoyama.github.io/code/validated-examples/2026-11-24/geometric-controls/inputs.json\"}}."
     },
+    "discovery_description_sources": [
+      "/atlas/name",
+      "/atlas/records/0/assumptions",
+      "/atlas/records/0/reference_scope",
+      "/atlas/records/0/kind",
+      "/atlas/records/0/model",
+      "/atlas/records/0/formula",
+      "/atlas/records/0/parameters"
+    ],
     "legacy_id": "kepler-eccentricity",
     "metadata_author_scope": "Authors/contact describe the atlas metadata, not authorship of third-party publications or software.",
     "missing_metadata": [
@@ -18,6 +27,9 @@
     "name": {
       "en": "Kepler eccentricity and time-step controls",
       "ja": "離心率を変えたKepler軌道と時間刻み"
+    },
+    "original_metadata_description": {
+      "en": "Source-preserving metadata for reference-solution kepler-eccentricity. See the original record for evidence and limitations."
     },
     "records": [
       {
@@ -198,7 +210,7 @@
     },
     "verification_scope": "Metadata conversion only. Saved results are inherited evidence; no new scientific execution or full-text review."
   },
-  "description": "Metadata record describing an atlas reference-solution resource. Source-preserving metadata for reference-solution kepler-eccentricity. See the original record for evidence and limitations.",
+  "description": "NaN metadata entry for the reference solution \"Kepler eccentricity and time-step controls\". a=mu=reduced mass=1, without softening. One-period runs use 512/1024/2048 steps; ten-period controls use h0=2π/2048. Variable steps use h=h0|q| at the current state, with only the final step shortened to the physical endpoint. An independent Kepler-equation family, qualified with brentq and bisection, supports 92 main decisions: full-state error, energy/angular momentum, at least eight periapses, finite-window order and reversal defects. Small invariant errors do not establish phase accuracy. No canonical symplectic-defect measurement is claimed for the variable-step map, and fixed-h properties are not transferred automatically. R1 resolution was revised to R2 using pre-execution asymptotic planning, not measured calibration. Reference type: semi-analytic. Model identifier: kepler-two-body. Reference formula: \\ddot q=-q/\\|q\\|^3;\\quad E-e\\sin E=t,\\quad q=(\\cos E-e,\\sqrt{1-e^2}\\sin E);\\quad H=\\tfrac12\\|p\\|^2-1/\\|q\\|. Published parameters: {\"case_id\": \"kepler-eccentricity\", \"inputs_sha256\": \"3f5ae2a9e57f8f420dc3e0916414c33dbcb7ad575974f3122aa13385473da31b\", \"public_inputs\": {\"edition\": \"2026-11-24\", \"json_pointer\": \"/kepler\", \"member\": \"inputs.json\", \"registry_group\": \"geometric-controls\", \"sha256\": \"3f5ae2a9e57f8f420dc3e0916414c33dbcb7ad575974f3122aa13385473da31b\", \"url\": \"https://hrkoyama.github.io/code/validated-examples/2026-11-24/geometric-controls/inputs.json\"}}.",
   "developed_by": [
     "Hiroshi Koyama (NaN metadata)"
   ],
@@ -211,6 +223,12 @@
         "access_level": "Open"
       }
     },
+    "citation": {
+      "scope": "Metadata entry; underlying sources retain their own authorship and citations.",
+      "title": "Kepler eccentricity and time-step controls",
+      "url": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#nma-reference-solution-kepler-eccentricity"
+    },
+    "coverage": "Resource metadata for reference-solution kepler-eccentricity. Original Japanese/English records and scientific evidence scope are retained.",
     "discoverability": {
       "authors": [
         {
@@ -273,12 +291,13 @@
         "updated_date": "2026-12-21"
       },
       "dataset_description": {
-        "dataset_summary": "Metadata record for reference-solution kepler-eccentricity. Original scientific scope and rights are retained.",
+        "dataset_summary": "NaN metadata entry for the reference solution \"Kepler eccentricity and time-step controls\". a=mu=reduced mass=1, without softening. One-period runs use 512/1024/2048 steps; ten-period controls use h0=2π/2048. Variable steps use h=h0|q| at the current state, with only the final step shortened to the physical endpoint. An independent Kepler-equation family, qualified with brentq and bisection, supports 92 main decisions: full-state error, energy/angular momentum, at least eight periapses, finite-window order and reversal defects. Small invariant errors do not establish phase accuracy. No canonical symplectic-defect measurement is claimed for the variable-step map, and fixed-h properties are not transferred automatically. R1 resolution was revised to R2 using pre-execution asymptotic planning, not measured calibration. Reference type: semi-analytic. Model identifier: kepler-two-body. Reference formula: \\ddot q=-q/\\|q\\|^3;\\quad E-e\\sin E=t,\\quad q=(\\cos E-e,\\sqrt{1-e^2}\\sin E);\\quad H=\\tfrac12\\|p\\|^2-1/\\|q\\|. Published parameters: {\"case_id\": \"kepler-eccentricity\", \"inputs_sha256\": \"3f5ae2a9e57f8f420dc3e0916414c33dbcb7ad575974f3122aa13385473da31b\", \"public_inputs\": {\"edition\": \"2026-11-24\", \"json_pointer\": \"/kepler\", \"member\": \"inputs.json\", \"registry_group\": \"geometric-controls\", \"sha256\": \"3f5ae2a9e57f8f420dc3e0916414c33dbcb7ad575974f3122aa13385473da31b\", \"url\": \"https://hrkoyama.github.io/code/validated-examples/2026-11-24/geometric-controls/inputs.json\"}}.",
         "keywords": [
           "reference-solution",
           "kepler-eccentricity",
           "離心率を変えたKepler軌道と時間刻み",
-          "Kepler eccentricity and time-step controls"
+          "Kepler eccentricity and time-step controls",
+          "nma-reference-solution-kepler-eccentricity"
         ]
       },
       "dataset_publisher": {
@@ -308,12 +327,36 @@
         "state": "Published"
       }
     },
+    "encoding": "UTF-8",
+    "formats": [
+      "JSON",
+      "Markdown"
+    ],
+    "product_type": "Data",
+    "schema_fields": [
+      "xCard",
+      "id",
+      "name",
+      "description",
+      "science",
+      "keywords",
+      "developed_by",
+      "persistent_id",
+      "relationships",
+      "io_contract",
+      "extension",
+      "atlas"
+    ],
     "supports_accessibility": "Yes",
     "supports_ai_usability": "No",
     "supports_discoverability": "Yes",
     "supports_governed_use": "No",
     "supports_interoperability": "No",
-    "supports_reusability": "No"
+    "supports_reusability": "No",
+    "use_governance": {
+      "policy_url": "https://hrkoyama.github.io/rights/",
+      "scope": "Consult original per-resource terms before reuse. No blanket permission for AI training or third-party redistribution is inferred."
+    }
   },
   "id": "nma-reference-solution-kepler-eccentricity",
   "io_contract": {
@@ -334,11 +377,21 @@
     "reference-solution",
     "kepler-eccentricity",
     "離心率を変えたKepler軌道と時間刻み",
-    "Kepler eccentricity and time-step controls"
+    "Kepler eccentricity and time-step controls",
+    "nma-reference-solution-kepler-eccentricity"
   ],
   "last_updated": "2026-12-21",
+  "license": {
+    "name": "Per-resource terms; no blanket license asserted",
+    "spdx_id": "NOASSERTION",
+    "url": "https://hrkoyama.github.io/rights/"
+  },
   "name": "Kepler eccentricity and time-step controls",
   "persistent_id": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#nma-reference-solution-kepler-eccentricity",
+  "provider": {
+    "organization": "NaN — Numerical Methods Atlas",
+    "url": "https://hrkoyama.github.io/numerical-methods-atlas/"
+  },
   "relationships": [],
   "science": [
     "applied-mathematics",
@@ -355,7 +408,7 @@
 
 # Kepler eccentricity and time-step controls
 
-Metadata record describing an atlas reference-solution resource. Source-preserving metadata for reference-solution kepler-eccentricity. See the original record for evidence and limitations.
+NaN metadata entry for the reference solution "Kepler eccentricity and time-step controls". a=mu=reduced mass=1, without softening. One-period runs use 512/1024/2048 steps; ten-period controls use h0=2π/2048. Variable steps use h=h0|q| at the current state, with only the final step shortened to the physical endpoint. An independent Kepler-equation family, qualified with brentq and bisection, supports 92 main decisions: full-state error, energy/angular momentum, at least eight periapses, finite-window order and reversal defects. Small invariant errors do not establish phase accuracy. No canonical symplectic-defect measurement is claimed for the variable-step map, and fixed-h properties are not transferred automatically. R1 resolution was revised to R2 using pre-execution asymptotic planning, not measured calibration. Reference type: semi-analytic. Model identifier: kepler-two-body. Reference formula: \ddot q=-q/\|q\|^3;\quad E-e\sin E=t,\quad q=(\cos E-e,\sqrt{1-e^2}\sin E);\quad H=\tfrac12\|p\|^2-1/\|q\|. Published parameters: {"case_id": "kepler-eccentricity", "inputs_sha256": "3f5ae2a9e57f8f420dc3e0916414c33dbcb7ad575974f3122aa13385473da31b", "public_inputs": {"edition": "2026-11-24", "json_pointer": "/kepler", "member": "inputs.json", "registry_group": "geometric-controls", "sha256": "3f5ae2a9e57f8f420dc3e0916414c33dbcb7ad575974f3122aa13385473da31b", "url": "https://hrkoyama.github.io/code/validated-examples/2026-11-24/geometric-controls/inputs.json"}}.
 
 ## Identity and scope
 

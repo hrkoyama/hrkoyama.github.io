@@ -35,7 +35,49 @@
       "minLength": 1
     },
     "extension": {
-      "type": "object"
+      "type": "object",
+      "required": [
+        "formats",
+        "encoding",
+        "schema_fields",
+        "coverage",
+        "product_type",
+        "citation",
+        "use_governance"
+      ],
+      "properties": {
+        "formats": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "encoding": {
+          "const": "UTF-8"
+        },
+        "schema_fields": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "type": "string"
+          }
+        },
+        "coverage": {
+          "type": "string",
+          "minLength": 1
+        },
+        "product_type": {
+          "const": "Data"
+        },
+        "citation": {
+          "type": "object"
+        },
+        "use_governance": {
+          "type": "object"
+        }
+      }
     },
     "atlas": {
       "type": "object",

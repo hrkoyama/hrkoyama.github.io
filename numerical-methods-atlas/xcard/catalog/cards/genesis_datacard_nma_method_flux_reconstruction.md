@@ -2,9 +2,14 @@
 {
   "atlas": {
     "description": {
-      "en": "A high-order framework correcting element-local fluxes at interfaces. A small1D periodic-advection example checks Radau/DG agreement, conservation and convergence; PyFR is a related implementation.",
+      "en": "Metadata record describing an atlas method resource. A high-order framework correcting element-local fluxes at interfaces. A small1D periodic-advection example checks Radau/DG agreement, conservation and convergence; PyFR is a related implementation. Dimensionless u_t+u_x=0 on[0,1), periodic boundary, initial0.4+sin(2pi x), analytic0.4+sin(2pi(x-t)). Constant positive speed1 and uniform affine intervals. DG correspondence is for these Radau/Gauss choices, a constant linear flux and affine elements. No all-FR/all-DG equivalence, nonlinear flux, shock, limiter or multidimensional FR claim. Distinguish coupled h/dt refinement from the exponential spatial result; the exponential is not an independent spatial PDE solver. PyFR itself is not run.",
       "ja": "要素内の流束に界面補正を加える高次離散化の枠組み。1D周期移流のRadau補正と既存DGの一致・保存・収束を軽量例で確かめ、PyFRを関連実装として紹介。"
     },
+    "discovery_description_sources": [
+      "/atlas/name",
+      "/atlas/records/0/assumptions",
+      "/atlas/records/0/limitations"
+    ],
     "legacy_id": "flux-reconstruction",
     "metadata_author_scope": "Authors/contact describe the atlas metadata, not authorship of third-party publications or software.",
     "missing_metadata": [
@@ -19,6 +24,10 @@
     "name": {
       "en": "Flux reconstruction (FR)",
       "ja": "Flux Reconstruction法（FR法）"
+    },
+    "original_metadata_description": {
+      "en": "A high-order framework correcting element-local fluxes at interfaces. A small1D periodic-advection example checks Radau/DG agreement, conservation and convergence; PyFR is a related implementation.",
+      "ja": "要素内の流束に界面補正を加える高次離散化の枠組み。1D周期移流のRadau補正と既存DGの一致・保存・収束を軽量例で確かめ、PyFRを関連実装として紹介。"
     },
     "records": [
       {
@@ -157,7 +166,7 @@
     },
     "verification_scope": "Metadata conversion only. Saved results are inherited evidence; no new scientific execution or full-text review."
   },
-  "description": "Metadata record describing an atlas method resource. A high-order framework correcting element-local fluxes at interfaces. A small1D periodic-advection example checks Radau/DG agreement, conservation and convergence; PyFR is a related implementation.",
+  "description": "Metadata record describing an atlas method resource. A high-order framework correcting element-local fluxes at interfaces. A small1D periodic-advection example checks Radau/DG agreement, conservation and convergence; PyFR is a related implementation. Dimensionless u_t+u_x=0 on[0,1), periodic boundary, initial0.4+sin(2pi x), analytic0.4+sin(2pi(x-t)). Constant positive speed1 and uniform affine intervals. DG correspondence is for these Radau/Gauss choices, a constant linear flux and affine elements. No all-FR/all-DG equivalence, nonlinear flux, shock, limiter or multidimensional FR claim. Distinguish coupled h/dt refinement from the exponential spatial result; the exponential is not an independent spatial PDE solver. PyFR itself is not run.",
   "developed_by": [
     "Hiroshi Koyama (NaN metadata)"
   ],
@@ -170,6 +179,12 @@
         "access_level": "Open"
       }
     },
+    "citation": {
+      "scope": "Metadata entry; underlying sources retain their own authorship and citations.",
+      "title": "Flux reconstruction (FR)",
+      "url": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#nma-method-flux-reconstruction"
+    },
+    "coverage": "Resource metadata for method flux-reconstruction. Original Japanese/English records and scientific evidence scope are retained.",
     "discoverability": {
       "authors": [
         {
@@ -232,7 +247,7 @@
         "updated_date": "2026-12-21"
       },
       "dataset_description": {
-        "dataset_summary": "Metadata record for method flux-reconstruction. Original scientific scope and rights are retained.",
+        "dataset_summary": "Metadata record describing an atlas method resource. A high-order framework correcting element-local fluxes at interfaces. A small1D periodic-advection example checks Radau/DG agreement, conservation and convergence; PyFR is a related implementation. Dimensionless u_t+u_x=0 on[0,1), periodic boundary, initial0.4+sin(2pi x), analytic0.4+sin(2pi(x-t)). Constant positive speed1 and uniform affine intervals. DG correspondence is for these Radau/Gauss choices, a constant linear flux and affine elements. No all-FR/all-DG equivalence, nonlinear flux, shock, limiter or multidimensional FR claim. Distinguish coupled h/dt refinement from the exponential spatial result; the exponential is not an independent spatial PDE solver. PyFR itself is not run.",
         "keywords": [
           "method",
           "flux-reconstruction",
@@ -244,7 +259,8 @@
           "flux reconstruction method",
           "流束再構成法",
           "CPR",
-          "correction procedure via reconstruction"
+          "correction procedure via reconstruction",
+          "nma-method-flux-reconstruction"
         ]
       },
       "dataset_publisher": {
@@ -274,12 +290,36 @@
         "state": "Published"
       }
     },
+    "encoding": "UTF-8",
+    "formats": [
+      "JSON",
+      "Markdown"
+    ],
+    "product_type": "Data",
+    "schema_fields": [
+      "xCard",
+      "id",
+      "name",
+      "description",
+      "science",
+      "keywords",
+      "developed_by",
+      "persistent_id",
+      "relationships",
+      "io_contract",
+      "extension",
+      "atlas"
+    ],
     "supports_accessibility": "Yes",
     "supports_ai_usability": "No",
     "supports_discoverability": "Yes",
     "supports_governed_use": "No",
     "supports_interoperability": "No",
-    "supports_reusability": "No"
+    "supports_reusability": "No",
+    "use_governance": {
+      "policy_url": "https://hrkoyama.github.io/rights/",
+      "scope": "Consult original per-resource terms before reuse. No blanket permission for AI training or third-party redistribution is inferred."
+    }
   },
   "id": "nma-method-flux-reconstruction",
   "io_contract": {
@@ -307,11 +347,21 @@
     "flux reconstruction method",
     "流束再構成法",
     "CPR",
-    "correction procedure via reconstruction"
+    "correction procedure via reconstruction",
+    "nma-method-flux-reconstruction"
   ],
   "last_updated": "2026-12-21",
+  "license": {
+    "name": "Per-resource terms; no blanket license asserted",
+    "spdx_id": "NOASSERTION",
+    "url": "https://hrkoyama.github.io/rights/"
+  },
   "name": "Flux reconstruction (FR)",
   "persistent_id": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#nma-method-flux-reconstruction",
+  "provider": {
+    "organization": "NaN — Numerical Methods Atlas",
+    "url": "https://hrkoyama.github.io/numerical-methods-atlas/"
+  },
   "relationships": [],
   "science": [
     "applied-mathematics",
@@ -328,7 +378,7 @@
 
 # Flux reconstruction (FR)
 
-Metadata record describing an atlas method resource. A high-order framework correcting element-local fluxes at interfaces. A small1D periodic-advection example checks Radau/DG agreement, conservation and convergence; PyFR is a related implementation.
+Metadata record describing an atlas method resource. A high-order framework correcting element-local fluxes at interfaces. A small1D periodic-advection example checks Radau/DG agreement, conservation and convergence; PyFR is a related implementation. Dimensionless u_t+u_x=0 on[0,1), periodic boundary, initial0.4+sin(2pi x), analytic0.4+sin(2pi(x-t)). Constant positive speed1 and uniform affine intervals. DG correspondence is for these Radau/Gauss choices, a constant linear flux and affine elements. No all-FR/all-DG equivalence, nonlinear flux, shock, limiter or multidimensional FR claim. Distinguish coupled h/dt refinement from the exponential spatial result; the exponential is not an independent spatial PDE solver. PyFR itself is not run.
 
 ## Identity and scope
 

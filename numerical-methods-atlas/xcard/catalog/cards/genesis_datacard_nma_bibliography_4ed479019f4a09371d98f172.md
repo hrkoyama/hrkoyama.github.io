@@ -3,8 +3,16 @@
   "atlas": {
     "bibliographic_key": "10.1016/0021-9991(83)90136-5",
     "description": {
-      "en": "Original publication for the detailed discussion. Bibliographic identity checked; access scope is stated in the bilingual chapter."
+      "en": "Metadata record describing an atlas bibliography resource. Original publication for the detailed discussion. Bibliographic identity checked; access scope is stated in the bilingual chapter. Authors as recorded: Ami Harten. Publication year: 1983. Publication venue: Journal of Computational Physics. DOI: 10.1016/0021-9991(83)90136-5. Recorded source review scope: DOI registration checked against title and authors; this is not a full-paper audit. This is a bibliographic metadata record; it does not grant access or assert reproduction of the cited work."
     },
+    "discovery_description_sources": [
+      "/atlas/name",
+      "/atlas/records/0/author",
+      "/atlas/records/0/year",
+      "/atlas/records/0/journal",
+      "/atlas/records/0/doi",
+      "/atlas/records/0/source_review/scope"
+    ],
     "legacy_id": "4ed479019f4a09371d98f172",
     "metadata_author_scope": "Authors/contact describe the atlas metadata, not authorship of third-party publications or software.",
     "missing_metadata": [
@@ -18,6 +26,9 @@
     },
     "name": {
       "en": "High resolution schemes for hyperbolic conservation laws"
+    },
+    "original_metadata_description": {
+      "en": "Original publication for the detailed discussion. Bibliographic identity checked; access scope is stated in the bilingual chapter."
     },
     "records": [
       {
@@ -85,7 +96,7 @@
     "urls": {},
     "verification_scope": "Metadata conversion only. Saved results are inherited evidence; no new scientific execution or full-text review."
   },
-  "description": "Metadata record describing an atlas bibliography resource. Original publication for the detailed discussion. Bibliographic identity checked; access scope is stated in the bilingual chapter.",
+  "description": "Metadata record describing an atlas bibliography resource. Original publication for the detailed discussion. Bibliographic identity checked; access scope is stated in the bilingual chapter. Authors as recorded: Ami Harten. Publication year: 1983. Publication venue: Journal of Computational Physics. DOI: 10.1016/0021-9991(83)90136-5. Recorded source review scope: DOI registration checked against title and authors; this is not a full-paper audit. This is a bibliographic metadata record; it does not grant access or assert reproduction of the cited work.",
   "developed_by": [
     "Hiroshi Koyama (NaN metadata)"
   ],
@@ -98,6 +109,12 @@
         "access_level": "Open"
       }
     },
+    "citation": {
+      "scope": "Metadata entry; underlying sources retain their own authorship and citations.",
+      "title": "High resolution schemes for hyperbolic conservation laws",
+      "url": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#nma-bibliography-4ed479019f4a09371d98f172"
+    },
+    "coverage": "Resource metadata for bibliography 4ed479019f4a09371d98f172. Original Japanese/English records and scientific evidence scope are retained.",
     "discoverability": {
       "authors": [
         {
@@ -160,11 +177,12 @@
         "updated_date": "2026-12-21"
       },
       "dataset_description": {
-        "dataset_summary": "Metadata record for bibliography 4ed479019f4a09371d98f172. Original scientific scope and rights are retained.",
+        "dataset_summary": "Metadata record describing an atlas bibliography resource. Original publication for the detailed discussion. Bibliographic identity checked; access scope is stated in the bilingual chapter. Authors as recorded: Ami Harten. Publication year: 1983. Publication venue: Journal of Computational Physics. DOI: 10.1016/0021-9991(83)90136-5. Recorded source review scope: DOI registration checked against title and authors; this is not a full-paper audit. This is a bibliographic metadata record; it does not grant access or assert reproduction of the cited work.",
         "keywords": [
           "bibliography",
           "4ed479019f4a09371d98f172",
-          "High resolution schemes for hyperbolic conservation laws"
+          "High resolution schemes for hyperbolic conservation laws",
+          "nma-bibliography-4ed479019f4a09371d98f172"
         ]
       },
       "dataset_publisher": {
@@ -194,12 +212,36 @@
         "state": "Published"
       }
     },
+    "encoding": "UTF-8",
+    "formats": [
+      "JSON",
+      "Markdown"
+    ],
+    "product_type": "Data",
+    "schema_fields": [
+      "xCard",
+      "id",
+      "name",
+      "description",
+      "science",
+      "keywords",
+      "developed_by",
+      "persistent_id",
+      "relationships",
+      "io_contract",
+      "extension",
+      "atlas"
+    ],
     "supports_accessibility": "Yes",
     "supports_ai_usability": "No",
     "supports_discoverability": "Yes",
     "supports_governed_use": "No",
     "supports_interoperability": "No",
-    "supports_reusability": "No"
+    "supports_reusability": "No",
+    "use_governance": {
+      "policy_url": "https://hrkoyama.github.io/rights/",
+      "scope": "Consult original per-resource terms before reuse. No blanket permission for AI training or third-party redistribution is inferred."
+    }
   },
   "id": "nma-bibliography-4ed479019f4a09371d98f172",
   "io_contract": {
@@ -219,11 +261,21 @@
   "keywords": [
     "bibliography",
     "4ed479019f4a09371d98f172",
-    "High resolution schemes for hyperbolic conservation laws"
+    "High resolution schemes for hyperbolic conservation laws",
+    "nma-bibliography-4ed479019f4a09371d98f172"
   ],
   "last_updated": "2026-12-21",
+  "license": {
+    "name": "Per-resource terms; no blanket license asserted",
+    "spdx_id": "NOASSERTION",
+    "url": "https://hrkoyama.github.io/rights/"
+  },
   "name": "High resolution schemes for hyperbolic conservation laws",
   "persistent_id": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#nma-bibliography-4ed479019f4a09371d98f172",
+  "provider": {
+    "organization": "NaN — Numerical Methods Atlas",
+    "url": "https://hrkoyama.github.io/numerical-methods-atlas/"
+  },
   "relationships": [],
   "science": [
     "applied-mathematics",
@@ -240,7 +292,7 @@
 
 # High resolution schemes for hyperbolic conservation laws
 
-Metadata record describing an atlas bibliography resource. Original publication for the detailed discussion. Bibliographic identity checked; access scope is stated in the bilingual chapter.
+Metadata record describing an atlas bibliography resource. Original publication for the detailed discussion. Bibliographic identity checked; access scope is stated in the bilingual chapter. Authors as recorded: Ami Harten. Publication year: 1983. Publication venue: Journal of Computational Physics. DOI: 10.1016/0021-9991(83)90136-5. Recorded source review scope: DOI registration checked against title and authors; this is not a full-paper audit. This is a bibliographic metadata record; it does not grant access or assert reproduction of the cited work.
 
 ## Identity and scope
 

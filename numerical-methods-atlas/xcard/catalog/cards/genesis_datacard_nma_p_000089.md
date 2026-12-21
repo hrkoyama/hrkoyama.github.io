@@ -2,8 +2,15 @@
 {
   "atlas": {
     "description": {
-      "en": "Source-preserving metadata for problem lshape-fem. See the original record for evidence and limitations."
+      "en": "NaN metadata entry for the problem \"L-corner P1 FEM: grading and separate mesh distortion\". Problem family: elliptic. Reading chapter: validation-mesh-boundary. Published availability label: saved-output. Related execution scope (not a general validation claim): L-corner P1 FEM: grading and separate mesh distortion: Solve a harmonic reentrant-corner field with actual2D P1 FEM; compare matched-DOF uniform/grading and separate smooth-square mesh distortion."
     },
+    "discovery_description_sources": [
+      "/atlas/name",
+      "/atlas/records/0/group",
+      "/atlas/records/0/chapter",
+      "/atlas/records/0/availability",
+      "card:NMA-C-000098#/atlas/original_metadata_description/en"
+    ],
     "identity": {
       "current_revision": "00",
       "id": "NMA-P-000089",
@@ -45,6 +52,9 @@
     "name": {
       "en": "L-corner P1 FEM: grading and separate mesh distortion",
       "ja": "L字領域P1特異解：graded格子と歪みの分離"
+    },
+    "original_metadata_description": {
+      "en": "Source-preserving metadata for problem lshape-fem. See the original record for evidence and limitations."
     },
     "records": [
       {
@@ -111,7 +121,7 @@
     "urls": {},
     "verification_scope": "Metadata conversion only. Saved results are inherited evidence; no new scientific execution or full-text review."
   },
-  "description": "Metadata record describing an atlas problem resource. Source-preserving metadata for problem lshape-fem. See the original record for evidence and limitations.",
+  "description": "NaN metadata entry for the problem \"L-corner P1 FEM: grading and separate mesh distortion\". Problem family: elliptic. Reading chapter: validation-mesh-boundary. Published availability label: saved-output. Related execution scope (not a general validation claim): L-corner P1 FEM: grading and separate mesh distortion: Solve a harmonic reentrant-corner field with actual2D P1 FEM; compare matched-DOF uniform/grading and separate smooth-square mesh distortion.",
   "developed_by": [
     "Hiroshi Koyama (NaN metadata)"
   ],
@@ -124,6 +134,12 @@
         "access_level": "Open"
       }
     },
+    "citation": {
+      "scope": "Metadata entry; underlying sources retain their own authorship and citations.",
+      "title": "L-corner P1 FEM: grading and separate mesh distortion",
+      "url": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#NMA-P-000089"
+    },
+    "coverage": "Resource metadata for problem lshape-fem. Original Japanese/English records and scientific evidence scope are retained.",
     "discoverability": {
       "authors": [
         {
@@ -186,12 +202,13 @@
         "updated_date": "2026-12-21"
       },
       "dataset_description": {
-        "dataset_summary": "Metadata record for problem lshape-fem. Original scientific scope and rights are retained.",
+        "dataset_summary": "NaN metadata entry for the problem \"L-corner P1 FEM: grading and separate mesh distortion\". Problem family: elliptic. Reading chapter: validation-mesh-boundary. Published availability label: saved-output. Related execution scope (not a general validation claim): L-corner P1 FEM: grading and separate mesh distortion: Solve a harmonic reentrant-corner field with actual2D P1 FEM; compare matched-DOF uniform/grading and separate smooth-square mesh distortion.",
         "keywords": [
           "problem",
           "lshape-fem",
           "L字領域P1特異解：graded格子と歪みの分離",
-          "L-corner P1 FEM: grading and separate mesh distortion"
+          "L-corner P1 FEM: grading and separate mesh distortion",
+          "NMA-P-000089"
         ]
       },
       "dataset_publisher": {
@@ -221,12 +238,36 @@
         "state": "Published"
       }
     },
+    "encoding": "UTF-8",
+    "formats": [
+      "JSON",
+      "Markdown"
+    ],
+    "product_type": "Data",
+    "schema_fields": [
+      "xCard",
+      "id",
+      "name",
+      "description",
+      "science",
+      "keywords",
+      "developed_by",
+      "persistent_id",
+      "relationships",
+      "io_contract",
+      "extension",
+      "atlas"
+    ],
     "supports_accessibility": "Yes",
     "supports_ai_usability": "No",
     "supports_discoverability": "Yes",
     "supports_governed_use": "No",
     "supports_interoperability": "No",
-    "supports_reusability": "No"
+    "supports_reusability": "No",
+    "use_governance": {
+      "policy_url": "https://hrkoyama.github.io/rights/",
+      "scope": "Consult original per-resource terms before reuse. No blanket permission for AI training or third-party redistribution is inferred."
+    }
   },
   "id": "NMA-P-000089",
   "io_contract": {
@@ -247,11 +288,21 @@
     "problem",
     "lshape-fem",
     "L字領域P1特異解：graded格子と歪みの分離",
-    "L-corner P1 FEM: grading and separate mesh distortion"
+    "L-corner P1 FEM: grading and separate mesh distortion",
+    "NMA-P-000089"
   ],
   "last_updated": "2026-12-21",
+  "license": {
+    "name": "Per-resource terms; no blanket license asserted",
+    "spdx_id": "NOASSERTION",
+    "url": "https://hrkoyama.github.io/rights/"
+  },
   "name": "L-corner P1 FEM: grading and separate mesh distortion",
   "persistent_id": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#NMA-P-000089",
+  "provider": {
+    "organization": "NaN — Numerical Methods Atlas",
+    "url": "https://hrkoyama.github.io/numerical-methods-atlas/"
+  },
   "relationships": [
     {
       "target": "NMA-C-000098",
@@ -274,7 +325,7 @@
 
 # L-corner P1 FEM: grading and separate mesh distortion
 
-Metadata record describing an atlas problem resource. Source-preserving metadata for problem lshape-fem. See the original record for evidence and limitations.
+NaN metadata entry for the problem "L-corner P1 FEM: grading and separate mesh distortion". Problem family: elliptic. Reading chapter: validation-mesh-boundary. Published availability label: saved-output. Related execution scope (not a general validation claim): L-corner P1 FEM: grading and separate mesh distortion: Solve a harmonic reentrant-corner field with actual2D P1 FEM; compare matched-DOF uniform/grading and separate smooth-square mesh distortion.
 
 ## Identity and scope
 

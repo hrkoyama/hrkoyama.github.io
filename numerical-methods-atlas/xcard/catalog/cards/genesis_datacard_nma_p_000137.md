@@ -2,8 +2,15 @@
 {
   "atlas": {
     "description": {
-      "en": "Source-preserving metadata for problem schnakenberg-2d-boundary-modes. See the original record for evidence and limitations."
+      "en": "NaN metadata entry for the problem \"Schnakenberg:2D boundaries and initial modes\". Problem family: biology. Reading chapter: validation-biology-space-controls. Published availability label: saved-output. Related execution scope (not a general validation claim): Schnakenberg:2D boundaries and initial modes: Compare two Neumann perturbations and a Dirichlet perturbation against nonlinear Galerkin references."
     },
+    "discovery_description_sources": [
+      "/atlas/name",
+      "/atlas/records/0/group",
+      "/atlas/records/0/chapter",
+      "/atlas/records/0/availability",
+      "card:NMA-C-000144#/atlas/original_metadata_description/en"
+    ],
     "identity": {
       "current_revision": "00",
       "id": "NMA-P-000137",
@@ -45,6 +52,9 @@
     "name": {
       "en": "Schnakenberg:2D boundaries and initial modes",
       "ja": "Schnakenberg：2D境界と初期モード"
+    },
+    "original_metadata_description": {
+      "en": "Source-preserving metadata for problem schnakenberg-2d-boundary-modes. See the original record for evidence and limitations."
     },
     "records": [
       {
@@ -111,7 +121,7 @@
     "urls": {},
     "verification_scope": "Metadata conversion only. Saved results are inherited evidence; no new scientific execution or full-text review."
   },
-  "description": "Metadata record describing an atlas problem resource. Source-preserving metadata for problem schnakenberg-2d-boundary-modes. See the original record for evidence and limitations.",
+  "description": "NaN metadata entry for the problem \"Schnakenberg:2D boundaries and initial modes\". Problem family: biology. Reading chapter: validation-biology-space-controls. Published availability label: saved-output. Related execution scope (not a general validation claim): Schnakenberg:2D boundaries and initial modes: Compare two Neumann perturbations and a Dirichlet perturbation against nonlinear Galerkin references.",
   "developed_by": [
     "Hiroshi Koyama (NaN metadata)"
   ],
@@ -124,6 +134,12 @@
         "access_level": "Open"
       }
     },
+    "citation": {
+      "scope": "Metadata entry; underlying sources retain their own authorship and citations.",
+      "title": "Schnakenberg:2D boundaries and initial modes",
+      "url": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#NMA-P-000137"
+    },
+    "coverage": "Resource metadata for problem schnakenberg-2d-boundary-modes. Original Japanese/English records and scientific evidence scope are retained.",
     "discoverability": {
       "authors": [
         {
@@ -186,12 +202,13 @@
         "updated_date": "2026-12-21"
       },
       "dataset_description": {
-        "dataset_summary": "Metadata record for problem schnakenberg-2d-boundary-modes. Original scientific scope and rights are retained.",
+        "dataset_summary": "NaN metadata entry for the problem \"Schnakenberg:2D boundaries and initial modes\". Problem family: biology. Reading chapter: validation-biology-space-controls. Published availability label: saved-output. Related execution scope (not a general validation claim): Schnakenberg:2D boundaries and initial modes: Compare two Neumann perturbations and a Dirichlet perturbation against nonlinear Galerkin references.",
         "keywords": [
           "problem",
           "schnakenberg-2d-boundary-modes",
           "Schnakenberg：2D境界と初期モード",
-          "Schnakenberg:2D boundaries and initial modes"
+          "Schnakenberg:2D boundaries and initial modes",
+          "NMA-P-000137"
         ]
       },
       "dataset_publisher": {
@@ -221,12 +238,36 @@
         "state": "Published"
       }
     },
+    "encoding": "UTF-8",
+    "formats": [
+      "JSON",
+      "Markdown"
+    ],
+    "product_type": "Data",
+    "schema_fields": [
+      "xCard",
+      "id",
+      "name",
+      "description",
+      "science",
+      "keywords",
+      "developed_by",
+      "persistent_id",
+      "relationships",
+      "io_contract",
+      "extension",
+      "atlas"
+    ],
     "supports_accessibility": "Yes",
     "supports_ai_usability": "No",
     "supports_discoverability": "Yes",
     "supports_governed_use": "No",
     "supports_interoperability": "No",
-    "supports_reusability": "No"
+    "supports_reusability": "No",
+    "use_governance": {
+      "policy_url": "https://hrkoyama.github.io/rights/",
+      "scope": "Consult original per-resource terms before reuse. No blanket permission for AI training or third-party redistribution is inferred."
+    }
   },
   "id": "NMA-P-000137",
   "io_contract": {
@@ -247,11 +288,21 @@
     "problem",
     "schnakenberg-2d-boundary-modes",
     "Schnakenberg：2D境界と初期モード",
-    "Schnakenberg:2D boundaries and initial modes"
+    "Schnakenberg:2D boundaries and initial modes",
+    "NMA-P-000137"
   ],
   "last_updated": "2026-12-21",
+  "license": {
+    "name": "Per-resource terms; no blanket license asserted",
+    "spdx_id": "NOASSERTION",
+    "url": "https://hrkoyama.github.io/rights/"
+  },
   "name": "Schnakenberg:2D boundaries and initial modes",
   "persistent_id": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#NMA-P-000137",
+  "provider": {
+    "organization": "NaN — Numerical Methods Atlas",
+    "url": "https://hrkoyama.github.io/numerical-methods-atlas/"
+  },
   "relationships": [
     {
       "target": "NMA-C-000144",
@@ -274,7 +325,7 @@
 
 # Schnakenberg:2D boundaries and initial modes
 
-Metadata record describing an atlas problem resource. Source-preserving metadata for problem schnakenberg-2d-boundary-modes. See the original record for evidence and limitations.
+NaN metadata entry for the problem "Schnakenberg:2D boundaries and initial modes". Problem family: biology. Reading chapter: validation-biology-space-controls. Published availability label: saved-output. Related execution scope (not a general validation claim): Schnakenberg:2D boundaries and initial modes: Compare two Neumann perturbations and a Dirichlet perturbation against nonlinear Galerkin references.
 
 ## Identity and scope
 

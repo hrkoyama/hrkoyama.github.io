@@ -2,8 +2,18 @@
 {
   "atlas": {
     "description": {
-      "en": "Source-preserving metadata for chapter validation-lbm-cavity. See the original record for evidence and limitations."
+      "en": "NaN metadata entry for the chapter \"LBM lid-driven cavity at Re100\". Linked methods: D2Q9–BGK collision and streaming. Linked equations: This execution’s formulation and conditions; Isothermal lattice BGK; Incompressible Navier–Stokes. Scope of linked resources: Standard D2Q9equilibrium/BGK collision, nonperiodic link streaming and moving halfway reflection atq=.5. Sum actual population wall impulses without density repair/interior reset. Compile shipped C++17temporarily and call fromPython. Linked references: LBM Re100 cavity: actual2D fields and Ghia centerlines; LBM Re100 cavity: actual2D fields and Ghia centerlines — references and checks; Ghia Re100: original finite-grid velocity centerlines; LBM Re100 cavity: actual2D fields and Ghia centerlines; Re100 lid-driven cavity — references and comparison conditions; Ghia Re100: original finite-grid velocity centerlines; LBM Re100 cavity: actual2D fields and Ghia centerlines. Scope of linked resources: Finite-grid numerical reference Physical unit square, lid1, viscosity.01, Re100; N24/32/48, lattice lid.04, dt=.04/N. Three stationary walls/rightward lid; stationary side owns a simultaneous top/side link. Initialrho1/rest. Scope of linked resources: Advance genuine four-wall BGK flow on three fixed grids, checking nominal-lid Ghia centerlines, primary vortex, stationarity and wall momentum budgets. Scope of linked resources: The saved validation figure for this execution itself."
     },
+    "discovery_description_sources": [
+      "/atlas/name",
+      "/atlas/records/0/resource_navigation/groups/methods",
+      "/atlas/records/0/resource_navigation/groups/equations",
+      "/atlas/records/0/resource_navigation/groups/equations",
+      "/atlas/records/0/resource_navigation/groups/references",
+      "/atlas/records/0/resource_navigation/groups/references",
+      "/atlas/records/0/resource_navigation/groups/code",
+      "/atlas/records/0/resource_navigation/groups/figures"
+    ],
     "legacy_id": "validation-lbm-cavity",
     "metadata_author_scope": "Authors/contact describe the atlas metadata, not authorship of third-party publications or software.",
     "missing_metadata": [
@@ -18,6 +28,9 @@
     "name": {
       "en": "LBM lid-driven cavity at Re100",
       "ja": "LBMのRe100蓋駆動キャビティ"
+    },
+    "original_metadata_description": {
+      "en": "Source-preserving metadata for chapter validation-lbm-cavity. See the original record for evidence and limitations."
     },
     "records": [
       {
@@ -383,7 +396,7 @@
     },
     "verification_scope": "Metadata conversion only. Saved results are inherited evidence; no new scientific execution or full-text review."
   },
-  "description": "Metadata record describing an atlas chapter resource. Source-preserving metadata for chapter validation-lbm-cavity. See the original record for evidence and limitations.",
+  "description": "NaN metadata entry for the chapter \"LBM lid-driven cavity at Re100\". Linked methods: D2Q9–BGK collision and streaming. Linked equations: This execution’s formulation and conditions; Isothermal lattice BGK; Incompressible Navier–Stokes. Scope of linked resources: Standard D2Q9equilibrium/BGK collision, nonperiodic link streaming and moving halfway reflection atq=.5. Sum actual population wall impulses without density repair/interior reset. Compile shipped C++17temporarily and call fromPython. Linked references: LBM Re100 cavity: actual2D fields and Ghia centerlines; LBM Re100 cavity: actual2D fields and Ghia centerlines — references and checks; Ghia Re100: original finite-grid velocity centerlines; LBM Re100 cavity: actual2D fields and Ghia centerlines; Re100 lid-driven cavity — references and comparison conditions; Ghia Re100: original finite-grid velocity centerlines; LBM Re100 cavity: actual2D fields and Ghia centerlines. Scope of linked resources: Finite-grid numerical reference Physical unit square, lid1, viscosity.01, Re100; N24/32/48, lattice lid.04, dt=.04/N. Three stationary walls/rightward lid; stationary side owns a simultaneous top/side link. Initialrho1/rest. Scope of linked resources: Advance genuine four-wall BGK flow on three fixed grids, checking nominal-lid Ghia centerlines, primary vortex, stationarity and wall momentum budgets. Scope of linked resources: The saved validation figure for this execution itself.",
   "developed_by": [
     "Hiroshi Koyama (NaN metadata)"
   ],
@@ -396,6 +409,12 @@
         "access_level": "Open"
       }
     },
+    "citation": {
+      "scope": "Metadata entry; underlying sources retain their own authorship and citations.",
+      "title": "LBM lid-driven cavity at Re100",
+      "url": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#nma-chapter-validation-lbm-cavity"
+    },
+    "coverage": "Resource metadata for chapter validation-lbm-cavity. Original Japanese/English records and scientific evidence scope are retained.",
     "discoverability": {
       "authors": [
         {
@@ -458,12 +477,13 @@
         "updated_date": "2026-12-21"
       },
       "dataset_description": {
-        "dataset_summary": "Metadata record for chapter validation-lbm-cavity. Original scientific scope and rights are retained.",
+        "dataset_summary": "NaN metadata entry for the chapter \"LBM lid-driven cavity at Re100\". Linked methods: D2Q9–BGK collision and streaming. Linked equations: This execution’s formulation and conditions; Isothermal lattice BGK; Incompressible Navier–Stokes. Scope of linked resources: Standard D2Q9equilibrium/BGK collision, nonperiodic link streaming and moving halfway reflection atq=.5. Sum actual population wall impulses without density repair/interior reset. Compile shipped C++17temporarily and call fromPython. Linked references: LBM Re100 cavity: actual2D fields and Ghia centerlines; LBM Re100 cavity: actual2D fields and Ghia centerlines — references and checks; Ghia Re100: original finite-grid velocity centerlines; LBM Re100 cavity: actual2D fields and Ghia centerlines; Re100 lid-driven cavity — references and comparison conditions; Ghia Re100: original finite-grid velocity centerlines; LBM Re100 cavity: actual2D fields and Ghia centerlines. Scope of linked resources: Finite-grid numerical reference Physical unit square, lid1, viscosity.01, Re100; N24/32/48, lattice lid.04, dt=.04/N. Three stationary walls/rightward lid; stationary side owns a simultaneous top/side link. Initialrho1/rest. Scope of linked resources: Advance genuine four-wall BGK flow on three fixed grids, checking nominal-lid Ghia centerlines, primary vortex, stationarity and wall momentum budgets. Scope of linked resources: The saved validation figure for this execution itself.",
         "keywords": [
           "chapter",
           "validation-lbm-cavity",
           "LBMのRe100蓋駆動キャビティ",
-          "LBM lid-driven cavity at Re100"
+          "LBM lid-driven cavity at Re100",
+          "nma-chapter-validation-lbm-cavity"
         ]
       },
       "dataset_publisher": {
@@ -493,12 +513,36 @@
         "state": "Published"
       }
     },
+    "encoding": "UTF-8",
+    "formats": [
+      "JSON",
+      "Markdown"
+    ],
+    "product_type": "Data",
+    "schema_fields": [
+      "xCard",
+      "id",
+      "name",
+      "description",
+      "science",
+      "keywords",
+      "developed_by",
+      "persistent_id",
+      "relationships",
+      "io_contract",
+      "extension",
+      "atlas"
+    ],
     "supports_accessibility": "Yes",
     "supports_ai_usability": "No",
     "supports_discoverability": "Yes",
     "supports_governed_use": "No",
     "supports_interoperability": "No",
-    "supports_reusability": "No"
+    "supports_reusability": "No",
+    "use_governance": {
+      "policy_url": "https://hrkoyama.github.io/rights/",
+      "scope": "Consult original per-resource terms before reuse. No blanket permission for AI training or third-party redistribution is inferred."
+    }
   },
   "id": "nma-chapter-validation-lbm-cavity",
   "io_contract": {
@@ -519,11 +563,21 @@
     "chapter",
     "validation-lbm-cavity",
     "LBMのRe100蓋駆動キャビティ",
-    "LBM lid-driven cavity at Re100"
+    "LBM lid-driven cavity at Re100",
+    "nma-chapter-validation-lbm-cavity"
   ],
   "last_updated": "2026-12-21",
+  "license": {
+    "name": "Per-resource terms; no blanket license asserted",
+    "spdx_id": "NOASSERTION",
+    "url": "https://hrkoyama.github.io/rights/"
+  },
   "name": "LBM lid-driven cavity at Re100",
   "persistent_id": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#nma-chapter-validation-lbm-cavity",
+  "provider": {
+    "organization": "NaN — Numerical Methods Atlas",
+    "url": "https://hrkoyama.github.io/numerical-methods-atlas/"
+  },
   "relationships": [],
   "science": [
     "applied-mathematics",
@@ -540,7 +594,7 @@
 
 # LBM lid-driven cavity at Re100
 
-Metadata record describing an atlas chapter resource. Source-preserving metadata for chapter validation-lbm-cavity. See the original record for evidence and limitations.
+NaN metadata entry for the chapter "LBM lid-driven cavity at Re100". Linked methods: D2Q9–BGK collision and streaming. Linked equations: This execution’s formulation and conditions; Isothermal lattice BGK; Incompressible Navier–Stokes. Scope of linked resources: Standard D2Q9equilibrium/BGK collision, nonperiodic link streaming and moving halfway reflection atq=.5. Sum actual population wall impulses without density repair/interior reset. Compile shipped C++17temporarily and call fromPython. Linked references: LBM Re100 cavity: actual2D fields and Ghia centerlines; LBM Re100 cavity: actual2D fields and Ghia centerlines — references and checks; Ghia Re100: original finite-grid velocity centerlines; LBM Re100 cavity: actual2D fields and Ghia centerlines; Re100 lid-driven cavity — references and comparison conditions; Ghia Re100: original finite-grid velocity centerlines; LBM Re100 cavity: actual2D fields and Ghia centerlines. Scope of linked resources: Finite-grid numerical reference Physical unit square, lid1, viscosity.01, Re100; N24/32/48, lattice lid.04, dt=.04/N. Three stationary walls/rightward lid; stationary side owns a simultaneous top/side link. Initialrho1/rest. Scope of linked resources: Advance genuine four-wall BGK flow on three fixed grids, checking nominal-lid Ghia centerlines, primary vortex, stationarity and wall momentum budgets. Scope of linked resources: The saved validation figure for this execution itself.
 
 ## Identity and scope
 

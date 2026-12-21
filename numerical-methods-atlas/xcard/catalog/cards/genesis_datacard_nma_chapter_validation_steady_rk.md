@@ -2,8 +2,19 @@
 {
   "atlas": {
     "description": {
-      "en": "Source-preserving metadata for chapter validation-steady-rk. See the original record for evidence and limitations."
+      "en": "NaN metadata entry for the chapter \"Modal damping of steady multistage RK\". Linked methods: Jameson-type steady multistage Runge–Kutta; Jameson-type steady multistage Runge–Kutta. Scope of linked resources: Use the same base state in every stage and retain complete fields, stage residuals and evaluation counts. Linked equations: Finite-dimensional linear evolution systems; Finite-dimensional linear systems and factorizations; This execution’s formulation and conditions; Finite-dimensional linear evolution systems; Finite-dimensional linear systems and factorizations. Scope of linked resources: Each example distinguishes physical time in damped rotation from pseudo-time used to reduce steady residuals. A fixed dimensionless sixteen-node periodic linear residual; pseudo-time is an iteration parameter. Linked references: Real-space mode damping with steady multistage RK — references and comparison conditions; Real-space mode damping with steady multistage RK; Real-space mode damping with steady multistage RK; Real-space mode damping with steady multistage RK — references and checks; Real-space mode damping with steady multistage RK. Scope of linked resources: Retain all 41 original numerical targets and their actual decisions. Only the expanding-control absolute residual goal is a separate study outcome; the other 40 requirements and faithful recomputation from saved arrays remain mandatory. Scope of linked resources: Apply four steady residual stages on a periodic grid, separating damping, neutrality and amplification of discrete modes. The retained first run missed the original absolute residual goal in the expanding control. Scope of linked resources: Representative test-problem figure; the problem page records conditions and provenance."
     },
+    "discovery_description_sources": [
+      "/atlas/name",
+      "/atlas/records/0/resource_navigation/groups/methods",
+      "/atlas/records/0/resource_navigation/groups/methods",
+      "/atlas/records/0/resource_navigation/groups/equations",
+      "/atlas/records/0/resource_navigation/groups/equations",
+      "/atlas/records/0/resource_navigation/groups/references",
+      "/atlas/records/0/resource_navigation/groups/references",
+      "/atlas/records/0/resource_navigation/groups/code",
+      "/atlas/records/0/resource_navigation/groups/figures"
+    ],
     "legacy_id": "validation-steady-rk",
     "metadata_author_scope": "Authors/contact describe the atlas metadata, not authorship of third-party publications or software.",
     "missing_metadata": [
@@ -18,6 +29,9 @@
     "name": {
       "en": "Modal damping of steady multistage RK",
       "ja": "定常多段RKのモード減衰"
+    },
+    "original_metadata_description": {
+      "en": "Source-preserving metadata for chapter validation-steady-rk. See the original record for evidence and limitations."
     },
     "records": [
       {
@@ -389,7 +403,7 @@
     },
     "verification_scope": "Metadata conversion only. Saved results are inherited evidence; no new scientific execution or full-text review."
   },
-  "description": "Metadata record describing an atlas chapter resource. Source-preserving metadata for chapter validation-steady-rk. See the original record for evidence and limitations.",
+  "description": "NaN metadata entry for the chapter \"Modal damping of steady multistage RK\". Linked methods: Jameson-type steady multistage Runge–Kutta; Jameson-type steady multistage Runge–Kutta. Scope of linked resources: Use the same base state in every stage and retain complete fields, stage residuals and evaluation counts. Linked equations: Finite-dimensional linear evolution systems; Finite-dimensional linear systems and factorizations; This execution’s formulation and conditions; Finite-dimensional linear evolution systems; Finite-dimensional linear systems and factorizations. Scope of linked resources: Each example distinguishes physical time in damped rotation from pseudo-time used to reduce steady residuals. A fixed dimensionless sixteen-node periodic linear residual; pseudo-time is an iteration parameter. Linked references: Real-space mode damping with steady multistage RK — references and comparison conditions; Real-space mode damping with steady multistage RK; Real-space mode damping with steady multistage RK; Real-space mode damping with steady multistage RK — references and checks; Real-space mode damping with steady multistage RK. Scope of linked resources: Retain all 41 original numerical targets and their actual decisions. Only the expanding-control absolute residual goal is a separate study outcome; the other 40 requirements and faithful recomputation from saved arrays remain mandatory. Scope of linked resources: Apply four steady residual stages on a periodic grid, separating damping, neutrality and amplification of discrete modes. The retained first run missed the original absolute residual goal in the expanding control. Scope of linked resources: Representative test-problem figure; the problem page records conditions and provenance.",
   "developed_by": [
     "Hiroshi Koyama (NaN metadata)"
   ],
@@ -402,6 +416,12 @@
         "access_level": "Open"
       }
     },
+    "citation": {
+      "scope": "Metadata entry; underlying sources retain their own authorship and citations.",
+      "title": "Modal damping of steady multistage RK",
+      "url": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#nma-chapter-validation-steady-rk"
+    },
+    "coverage": "Resource metadata for chapter validation-steady-rk. Original Japanese/English records and scientific evidence scope are retained.",
     "discoverability": {
       "authors": [
         {
@@ -464,12 +484,13 @@
         "updated_date": "2026-12-21"
       },
       "dataset_description": {
-        "dataset_summary": "Metadata record for chapter validation-steady-rk. Original scientific scope and rights are retained.",
+        "dataset_summary": "NaN metadata entry for the chapter \"Modal damping of steady multistage RK\". Linked methods: Jameson-type steady multistage Runge–Kutta; Jameson-type steady multistage Runge–Kutta. Scope of linked resources: Use the same base state in every stage and retain complete fields, stage residuals and evaluation counts. Linked equations: Finite-dimensional linear evolution systems; Finite-dimensional linear systems and factorizations; This execution’s formulation and conditions; Finite-dimensional linear evolution systems; Finite-dimensional linear systems and factorizations. Scope of linked resources: Each example distinguishes physical time in damped rotation from pseudo-time used to reduce steady residuals. A fixed dimensionless sixteen-node periodic linear residual; pseudo-time is an iteration parameter. Linked references: Real-space mode damping with steady multistage RK — references and comparison conditions; Real-space mode damping with steady multistage RK; Real-space mode damping with steady multistage RK; Real-space mode damping with steady multistage RK — references and checks; Real-space mode damping with steady multistage RK. Scope of linked resources: Retain all 41 original numerical targets and their actual decisions. Only the expanding-control absolute residual goal is a separate study outcome; the other 40 requirements and faithful recomputation from saved arrays remain mandatory. Scope of linked resources: Apply four steady residual stages on a periodic grid, separating damping, neutrality and amplification of discrete modes. The retained first run missed the original absolute residual goal in the expanding control. Scope of linked resources: Representative test-problem figure; the problem page records conditions and provenance.",
         "keywords": [
           "chapter",
           "validation-steady-rk",
           "定常多段RKのモード減衰",
-          "Modal damping of steady multistage RK"
+          "Modal damping of steady multistage RK",
+          "nma-chapter-validation-steady-rk"
         ]
       },
       "dataset_publisher": {
@@ -499,12 +520,36 @@
         "state": "Published"
       }
     },
+    "encoding": "UTF-8",
+    "formats": [
+      "JSON",
+      "Markdown"
+    ],
+    "product_type": "Data",
+    "schema_fields": [
+      "xCard",
+      "id",
+      "name",
+      "description",
+      "science",
+      "keywords",
+      "developed_by",
+      "persistent_id",
+      "relationships",
+      "io_contract",
+      "extension",
+      "atlas"
+    ],
     "supports_accessibility": "Yes",
     "supports_ai_usability": "No",
     "supports_discoverability": "Yes",
     "supports_governed_use": "No",
     "supports_interoperability": "No",
-    "supports_reusability": "No"
+    "supports_reusability": "No",
+    "use_governance": {
+      "policy_url": "https://hrkoyama.github.io/rights/",
+      "scope": "Consult original per-resource terms before reuse. No blanket permission for AI training or third-party redistribution is inferred."
+    }
   },
   "id": "nma-chapter-validation-steady-rk",
   "io_contract": {
@@ -525,11 +570,21 @@
     "chapter",
     "validation-steady-rk",
     "定常多段RKのモード減衰",
-    "Modal damping of steady multistage RK"
+    "Modal damping of steady multistage RK",
+    "nma-chapter-validation-steady-rk"
   ],
   "last_updated": "2026-12-21",
+  "license": {
+    "name": "Per-resource terms; no blanket license asserted",
+    "spdx_id": "NOASSERTION",
+    "url": "https://hrkoyama.github.io/rights/"
+  },
   "name": "Modal damping of steady multistage RK",
   "persistent_id": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#nma-chapter-validation-steady-rk",
+  "provider": {
+    "organization": "NaN — Numerical Methods Atlas",
+    "url": "https://hrkoyama.github.io/numerical-methods-atlas/"
+  },
   "relationships": [],
   "science": [
     "applied-mathematics",
@@ -546,7 +601,7 @@
 
 # Modal damping of steady multistage RK
 
-Metadata record describing an atlas chapter resource. Source-preserving metadata for chapter validation-steady-rk. See the original record for evidence and limitations.
+NaN metadata entry for the chapter "Modal damping of steady multistage RK". Linked methods: Jameson-type steady multistage Runge–Kutta; Jameson-type steady multistage Runge–Kutta. Scope of linked resources: Use the same base state in every stage and retain complete fields, stage residuals and evaluation counts. Linked equations: Finite-dimensional linear evolution systems; Finite-dimensional linear systems and factorizations; This execution’s formulation and conditions; Finite-dimensional linear evolution systems; Finite-dimensional linear systems and factorizations. Scope of linked resources: Each example distinguishes physical time in damped rotation from pseudo-time used to reduce steady residuals. A fixed dimensionless sixteen-node periodic linear residual; pseudo-time is an iteration parameter. Linked references: Real-space mode damping with steady multistage RK — references and comparison conditions; Real-space mode damping with steady multistage RK; Real-space mode damping with steady multistage RK; Real-space mode damping with steady multistage RK — references and checks; Real-space mode damping with steady multistage RK. Scope of linked resources: Retain all 41 original numerical targets and their actual decisions. Only the expanding-control absolute residual goal is a separate study outcome; the other 40 requirements and faithful recomputation from saved arrays remain mandatory. Scope of linked resources: Apply four steady residual stages on a periodic grid, separating damping, neutrality and amplification of discrete modes. The retained first run missed the original absolute residual goal in the expanding control. Scope of linked resources: Representative test-problem figure; the problem page records conditions and provenance.
 
 ## Identity and scope
 

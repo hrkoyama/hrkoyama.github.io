@@ -2,9 +2,12 @@
 {
   "atlas": {
     "description": {
-      "en": "Existing releases: Read about Cloud-in-cell assignment and interpolation, follow the original references and inspect related educational code and checks. Additional fixed examples: Warm PIC linear Landau damping, Warm PIC two-stream initial growth. See each release for assumptions and checked scope. Additional fixed examples: Independently coded PIC spatial pipeline. See each release for assumptions and checked scope.",
+      "en": "Metadata record describing an atlas method resource. Existing releases: Read about Cloud-in-cell assignment and interpolation, follow the original references and inspect related educational code and checks. Additional fixed examples: Warm PIC linear Landau damping, Warm PIC two-stream initial growth. See each release for assumptions and checked scope. Additional fixed examples: Independently coded PIC spatial pipeline. See each release for assumptions and checked scope.",
       "ja": "既存配布版：「Cloud-in-cellの割当てと補間」の考え方と適用範囲を、解説章・一次文献・関連する教育用コードからたどります。 追加固定例：温かいPICの線形Landau減衰、温かいPICの二流初期成長。条件と検証範囲は各配布版で確認してください。 追加固定例：PIC空間演算の独立実装照合。条件と検証範囲は各配布版で確認してください。"
     },
+    "discovery_description_sources": [
+      "/atlas/name"
+    ],
     "legacy_id": "cic",
     "metadata_author_scope": "Authors/contact describe the atlas metadata, not authorship of third-party publications or software.",
     "missing_metadata": [
@@ -19,6 +22,10 @@
     "name": {
       "en": "Cloud-in-cell assignment and interpolation",
       "ja": "Cloud-in-cellの割当てと補間"
+    },
+    "original_metadata_description": {
+      "en": "Existing releases: Read about Cloud-in-cell assignment and interpolation, follow the original references and inspect related educational code and checks. Additional fixed examples: Warm PIC linear Landau damping, Warm PIC two-stream initial growth. See each release for assumptions and checked scope. Additional fixed examples: Independently coded PIC spatial pipeline. See each release for assumptions and checked scope.",
+      "ja": "既存配布版：「Cloud-in-cellの割当てと補間」の考え方と適用範囲を、解説章・一次文献・関連する教育用コードからたどります。 追加固定例：温かいPICの線形Landau減衰、温かいPICの二流初期成長。条件と検証範囲は各配布版で確認してください。 追加固定例：PIC空間演算の独立実装照合。条件と検証範囲は各配布版で確認してください。"
     },
     "records": [
       {
@@ -187,6 +194,12 @@
         "access_level": "Open"
       }
     },
+    "citation": {
+      "scope": "Metadata entry; underlying sources retain their own authorship and citations.",
+      "title": "Cloud-in-cell assignment and interpolation",
+      "url": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#nma-method-cic"
+    },
+    "coverage": "Resource metadata for method cic. Original Japanese/English records and scientific evidence scope are retained.",
     "discoverability": {
       "authors": [
         {
@@ -249,14 +262,15 @@
         "updated_date": "2026-12-21"
       },
       "dataset_description": {
-        "dataset_summary": "Metadata record for method cic. Original scientific scope and rights are retained.",
+        "dataset_summary": "Metadata record describing an atlas method resource. Existing releases: Read about Cloud-in-cell assignment and interpolation, follow the original references and inspect related educational code and checks. Additional fixed examples: Warm PIC linear Landau damping, Warm PIC two-stream initial growth. See each release for assumptions and checked scope. Additional fixed examples: Independently coded PIC spatial pipeline. See each release for assumptions and checked scope.",
         "keywords": [
           "method",
           "cic",
           "Cloud-in-cellの割当てと補間",
           "Cloud-in-cell assignment and interpolation",
           "CIC法",
-          "cloud in cell"
+          "cloud in cell",
+          "nma-method-cic"
         ]
       },
       "dataset_publisher": {
@@ -286,12 +300,36 @@
         "state": "Published"
       }
     },
+    "encoding": "UTF-8",
+    "formats": [
+      "JSON",
+      "Markdown"
+    ],
+    "product_type": "Data",
+    "schema_fields": [
+      "xCard",
+      "id",
+      "name",
+      "description",
+      "science",
+      "keywords",
+      "developed_by",
+      "persistent_id",
+      "relationships",
+      "io_contract",
+      "extension",
+      "atlas"
+    ],
     "supports_accessibility": "Yes",
     "supports_ai_usability": "No",
     "supports_discoverability": "Yes",
     "supports_governed_use": "No",
     "supports_interoperability": "No",
-    "supports_reusability": "No"
+    "supports_reusability": "No",
+    "use_governance": {
+      "policy_url": "https://hrkoyama.github.io/rights/",
+      "scope": "Consult original per-resource terms before reuse. No blanket permission for AI training or third-party redistribution is inferred."
+    }
   },
   "id": "nma-method-cic",
   "io_contract": {
@@ -314,11 +352,21 @@
     "Cloud-in-cellの割当てと補間",
     "Cloud-in-cell assignment and interpolation",
     "CIC法",
-    "cloud in cell"
+    "cloud in cell",
+    "nma-method-cic"
   ],
   "last_updated": "2026-12-21",
+  "license": {
+    "name": "Per-resource terms; no blanket license asserted",
+    "spdx_id": "NOASSERTION",
+    "url": "https://hrkoyama.github.io/rights/"
+  },
   "name": "Cloud-in-cell assignment and interpolation",
   "persistent_id": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#nma-method-cic",
+  "provider": {
+    "organization": "NaN — Numerical Methods Atlas",
+    "url": "https://hrkoyama.github.io/numerical-methods-atlas/"
+  },
   "relationships": [],
   "science": [
     "applied-mathematics",

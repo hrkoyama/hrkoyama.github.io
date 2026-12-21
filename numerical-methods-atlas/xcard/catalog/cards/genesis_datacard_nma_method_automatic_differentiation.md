@@ -2,9 +2,13 @@
 {
   "atlas": {
     "description": {
-      "en": "A shared foundation for the chain rule, forward/reverse modes and JVPs, with analytic, finite-difference and forward-AD verification on the same Bratu equation. Additional fixed examples: Jacobian-free Newton–Krylov with analytic, central-FD and directional-AD products. See each release for assumptions and checked scope. Additional fixed examples: Original reverse-mode VJP and JVP/VJP duality, Hessian-vector products and fixed-state versus implicit derivatives, Derivative scope at kinks, branches and stopping decisions. See each release for assumptions and checked scope.",
+      "en": "Metadata record describing an atlas method resource. A shared foundation for the chain rule, forward/reverse modes and JVPs, with analytic, finite-difference and forward-AD verification on the same Bratu equation. Additional fixed examples: Jacobian-free Newton–Krylov with analytic, central-FD and directional-AD products. See each release for assumptions and checked scope. Additional fixed examples: Original reverse-mode VJP and JVP/VJP duality, Hessian-vector products and fixed-state versus implicit derivatives, Derivative scope at kinks, branches and stopping decisions. See each release for assumptions and checked scope. Limited to educational real forward mode and small dense-Newton Bratu comparisons. Reverse mode, HVPs and matrix-free Newton–Krylov remain explanatory only. A separate dedicated supplement verifies implicit sensitivities and discrete adjoints. Additional fixed examples: An educational small1D BVP. AD covers only elementary arithmetic, exp and linear boundary padding. Small Hessenberg matrices and Krylov bases are stored. The fixed eta floor precludes claiming the unmodified EW asymptotic theorem. No general-AD/PETSc equivalence, speedup or global-convergence guarantee. The preceding limitations describe earlier editions. This additional release: Not a general NumPy/JAX replacement or complex AD system. No general reduced inverse Hessian or identification of finite Newton traces with implicit derivatives. An executed-branch derivative is not a universal subgradient or a linear derivative of a nonsmooth map.",
       "ja": "共通基盤として連鎖律・前進／逆モード・JVPを学び、同じBratu方程式で解析微分・有限差分・前進モード自動微分を検証する。 追加固定例：解析・中央差分・方向ADによるJacobian不要Newton–Krylov。条件と検証範囲は各配布版で確認してください。 追加固定例：独自逆モードVJPとJVP/VJP双対性、HVPと状態固定・陰関数全微分の区別、非滑らか点・分岐・停止条件の微分範囲。条件と検証範囲は各配布版で確認してください。"
     },
+    "discovery_description_sources": [
+      "/atlas/name",
+      "/atlas/records/0/limitations"
+    ],
     "legacy_id": "automatic-differentiation",
     "metadata_author_scope": "Authors/contact describe the atlas metadata, not authorship of third-party publications or software.",
     "missing_metadata": [
@@ -19,6 +23,10 @@
     "name": {
       "en": "Automatic differentiation",
       "ja": "自動微分"
+    },
+    "original_metadata_description": {
+      "en": "A shared foundation for the chain rule, forward/reverse modes and JVPs, with analytic, finite-difference and forward-AD verification on the same Bratu equation. Additional fixed examples: Jacobian-free Newton–Krylov with analytic, central-FD and directional-AD products. See each release for assumptions and checked scope. Additional fixed examples: Original reverse-mode VJP and JVP/VJP duality, Hessian-vector products and fixed-state versus implicit derivatives, Derivative scope at kinks, branches and stopping decisions. See each release for assumptions and checked scope.",
+      "ja": "共通基盤として連鎖律・前進／逆モード・JVPを学び、同じBratu方程式で解析微分・有限差分・前進モード自動微分を検証する。 追加固定例：解析・中央差分・方向ADによるJacobian不要Newton–Krylov。条件と検証範囲は各配布版で確認してください。 追加固定例：独自逆モードVJPとJVP/VJP双対性、HVPと状態固定・陰関数全微分の区別、非滑らか点・分岐・停止条件の微分範囲。条件と検証範囲は各配布版で確認してください。"
     },
     "records": [
       {
@@ -185,7 +193,7 @@
     },
     "verification_scope": "Metadata conversion only. Saved results are inherited evidence; no new scientific execution or full-text review."
   },
-  "description": "Metadata record describing an atlas method resource. A shared foundation for the chain rule, forward/reverse modes and JVPs, with analytic, finite-difference and forward-AD verification on the same Bratu equation. Additional fixed examples: Jacobian-free Newton–Krylov with analytic, central-FD and directional-AD products. See each release for assumptions and checked scope. Additional fixed examples: Original reverse-mode VJP and JVP/VJP duality, Hessian-vector products and fixed-state versus implicit derivatives, Derivative scope at kinks, branches and stopping decisions. See each release for assumptions and checked scope.",
+  "description": "Metadata record describing an atlas method resource. A shared foundation for the chain rule, forward/reverse modes and JVPs, with analytic, finite-difference and forward-AD verification on the same Bratu equation. Additional fixed examples: Jacobian-free Newton–Krylov with analytic, central-FD and directional-AD products. See each release for assumptions and checked scope. Additional fixed examples: Original reverse-mode VJP and JVP/VJP duality, Hessian-vector products and fixed-state versus implicit derivatives, Derivative scope at kinks, branches and stopping decisions. See each release for assumptions and checked scope. Limited to educational real forward mode and small dense-Newton Bratu comparisons. Reverse mode, HVPs and matrix-free Newton–Krylov remain explanatory only. A separate dedicated supplement verifies implicit sensitivities and discrete adjoints. Additional fixed examples: An educational small1D BVP. AD covers only elementary arithmetic, exp and linear boundary padding. Small Hessenberg matrices and Krylov bases are stored. The fixed eta floor precludes claiming the unmodified EW asymptotic theorem. No general-AD/PETSc equivalence, speedup or global-convergence guarantee. The preceding limitations describe earlier editions. This additional release: Not a general NumPy/JAX replacement or complex AD system. No general reduced inverse Hessian or identification of finite Newton traces with implicit derivatives. An executed-branch derivative is not a universal subgradient or a linear derivative of a nonsmooth map.",
   "developed_by": [
     "Hiroshi Koyama (NaN metadata)"
   ],
@@ -198,6 +206,12 @@
         "access_level": "Open"
       }
     },
+    "citation": {
+      "scope": "Metadata entry; underlying sources retain their own authorship and citations.",
+      "title": "Automatic differentiation",
+      "url": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#nma-method-automatic-differentiation"
+    },
+    "coverage": "Resource metadata for method automatic-differentiation. Original Japanese/English records and scientific evidence scope are retained.",
     "discoverability": {
       "authors": [
         {
@@ -260,7 +274,7 @@
         "updated_date": "2026-12-21"
       },
       "dataset_description": {
-        "dataset_summary": "Metadata record for method automatic-differentiation. Original scientific scope and rights are retained.",
+        "dataset_summary": "Metadata record describing an atlas method resource. A shared foundation for the chain rule, forward/reverse modes and JVPs, with analytic, finite-difference and forward-AD verification on the same Bratu equation. Additional fixed examples: Jacobian-free Newton–Krylov with analytic, central-FD and directional-AD products. See each release for assumptions and checked scope. Additional fixed examples: Original reverse-mode VJP and JVP/VJP duality, Hessian-vector products and fixed-state versus implicit derivatives, Derivative scope at kinks, branches and stopping decisions. See each release for assumptions and checked scope. Limited to educational real forward mode and small dense-Newton Bratu comparisons. Reverse mode, HVPs and matrix-free Newton–Krylov remain explanatory only. A separate dedicated supplement verifies implicit sensitivities and discrete adjoints. Additional fixed examples: An educational small1D BVP. AD covers only elementary arithmetic, exp and linear boundary padding. Small Hessenberg matrices and Krylov bases are stored. The fixed eta floor precludes claiming the unmodified EW asymptotic theorem. No general-AD/PETSc equivalence, speedup or global-convergence guarantee. The preceding limitations describe earlier editions. This additional release: Not a general NumPy/JAX replacement or complex AD system. No general reduced inverse Hessian or identification of finite Newton traces with implicit derivatives. An executed-branch derivative is not a universal subgradient or a linear derivative of a nonsmooth map.",
         "keywords": [
           "method",
           "automatic-differentiation",
@@ -274,7 +288,8 @@
           "JVP",
           "forward mode",
           "前進モード",
-          "双対数"
+          "双対数",
+          "nma-method-automatic-differentiation"
         ]
       },
       "dataset_publisher": {
@@ -304,12 +319,36 @@
         "state": "Published"
       }
     },
+    "encoding": "UTF-8",
+    "formats": [
+      "JSON",
+      "Markdown"
+    ],
+    "product_type": "Data",
+    "schema_fields": [
+      "xCard",
+      "id",
+      "name",
+      "description",
+      "science",
+      "keywords",
+      "developed_by",
+      "persistent_id",
+      "relationships",
+      "io_contract",
+      "extension",
+      "atlas"
+    ],
     "supports_accessibility": "Yes",
     "supports_ai_usability": "No",
     "supports_discoverability": "Yes",
     "supports_governed_use": "No",
     "supports_interoperability": "No",
-    "supports_reusability": "No"
+    "supports_reusability": "No",
+    "use_governance": {
+      "policy_url": "https://hrkoyama.github.io/rights/",
+      "scope": "Consult original per-resource terms before reuse. No blanket permission for AI training or third-party redistribution is inferred."
+    }
   },
   "id": "nma-method-automatic-differentiation",
   "io_contract": {
@@ -339,11 +378,21 @@
     "JVP",
     "forward mode",
     "前進モード",
-    "双対数"
+    "双対数",
+    "nma-method-automatic-differentiation"
   ],
   "last_updated": "2026-12-21",
+  "license": {
+    "name": "Per-resource terms; no blanket license asserted",
+    "spdx_id": "NOASSERTION",
+    "url": "https://hrkoyama.github.io/rights/"
+  },
   "name": "Automatic differentiation",
   "persistent_id": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#nma-method-automatic-differentiation",
+  "provider": {
+    "organization": "NaN — Numerical Methods Atlas",
+    "url": "https://hrkoyama.github.io/numerical-methods-atlas/"
+  },
   "relationships": [],
   "science": [
     "applied-mathematics",
@@ -360,7 +409,7 @@
 
 # Automatic differentiation
 
-Metadata record describing an atlas method resource. A shared foundation for the chain rule, forward/reverse modes and JVPs, with analytic, finite-difference and forward-AD verification on the same Bratu equation. Additional fixed examples: Jacobian-free Newton–Krylov with analytic, central-FD and directional-AD products. See each release for assumptions and checked scope. Additional fixed examples: Original reverse-mode VJP and JVP/VJP duality, Hessian-vector products and fixed-state versus implicit derivatives, Derivative scope at kinks, branches and stopping decisions. See each release for assumptions and checked scope.
+Metadata record describing an atlas method resource. A shared foundation for the chain rule, forward/reverse modes and JVPs, with analytic, finite-difference and forward-AD verification on the same Bratu equation. Additional fixed examples: Jacobian-free Newton–Krylov with analytic, central-FD and directional-AD products. See each release for assumptions and checked scope. Additional fixed examples: Original reverse-mode VJP and JVP/VJP duality, Hessian-vector products and fixed-state versus implicit derivatives, Derivative scope at kinks, branches and stopping decisions. See each release for assumptions and checked scope. Limited to educational real forward mode and small dense-Newton Bratu comparisons. Reverse mode, HVPs and matrix-free Newton–Krylov remain explanatory only. A separate dedicated supplement verifies implicit sensitivities and discrete adjoints. Additional fixed examples: An educational small1D BVP. AD covers only elementary arithmetic, exp and linear boundary padding. Small Hessenberg matrices and Krylov bases are stored. The fixed eta floor precludes claiming the unmodified EW asymptotic theorem. No general-AD/PETSc equivalence, speedup or global-convergence guarantee. The preceding limitations describe earlier editions. This additional release: Not a general NumPy/JAX replacement or complex AD system. No general reduced inverse Hessian or identification of finite Newton traces with implicit derivatives. An executed-branch derivative is not a universal subgradient or a linear derivative of a nonsmooth map.
 
 ## Identity and scope
 

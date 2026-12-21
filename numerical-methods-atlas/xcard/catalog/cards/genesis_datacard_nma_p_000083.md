@@ -2,8 +2,16 @@
 {
   "atlas": {
     "description": {
-      "en": "Source-preserving metadata for problem level-set-circle. See the original record for evidence and limitations."
+      "en": "NaN metadata entry for the problem \"Advection of a level-set circle\". Problem family: transport. Published availability label: saved-output. Related fixed execution: 2D level-set circle translation: interface, area and redistancing. Related fixed execution: 2D rigid rotation of an off-center level-set circle. Related execution scope (not a general validation claim): 2D rigid rotation of an off-center level-set circle: Rotate a radius.15 circle initially centered at(.68,.5) once about(.5,.5), with angular speed2pi. ENO2/Heun on32²/64²/128² grids compares optional redistancing, intermediate interfaces, geometric area and coupled grid/time refinement."
     },
+    "discovery_description_sources": [
+      "/atlas/name",
+      "/atlas/records/0/group",
+      "/atlas/records/0/availability",
+      "/atlas/records/0/supplemental_examples/0/name",
+      "/atlas/records/0/supplemental_examples/1/name",
+      "card:NMA-C-000092#/atlas/original_metadata_description/en"
+    ],
     "identity": {
       "current_revision": "00",
       "id": "NMA-P-000083",
@@ -45,6 +53,9 @@
     "name": {
       "en": "Advection of a level-set circle",
       "ja": "レベルセットで表した円の移流"
+    },
+    "original_metadata_description": {
+      "en": "Source-preserving metadata for problem level-set-circle. See the original record for evidence and limitations."
     },
     "records": [
       {
@@ -134,7 +145,7 @@
     "urls": {},
     "verification_scope": "Metadata conversion only. Saved results are inherited evidence; no new scientific execution or full-text review."
   },
-  "description": "Metadata record describing an atlas problem resource. Source-preserving metadata for problem level-set-circle. See the original record for evidence and limitations.",
+  "description": "NaN metadata entry for the problem \"Advection of a level-set circle\". Problem family: transport. Published availability label: saved-output. Related fixed execution: 2D level-set circle translation: interface, area and redistancing. Related fixed execution: 2D rigid rotation of an off-center level-set circle. Related execution scope (not a general validation claim): 2D rigid rotation of an off-center level-set circle: Rotate a radius.15 circle initially centered at(.68,.5) once about(.5,.5), with angular speed2pi. ENO2/Heun on32²/64²/128² grids compares optional redistancing, intermediate interfaces, geometric area and coupled grid/time refinement.",
   "developed_by": [
     "Hiroshi Koyama (NaN metadata)"
   ],
@@ -147,6 +158,12 @@
         "access_level": "Open"
       }
     },
+    "citation": {
+      "scope": "Metadata entry; underlying sources retain their own authorship and citations.",
+      "title": "Advection of a level-set circle",
+      "url": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#NMA-P-000083"
+    },
+    "coverage": "Resource metadata for problem level-set-circle. Original Japanese/English records and scientific evidence scope are retained.",
     "discoverability": {
       "authors": [
         {
@@ -209,12 +226,13 @@
         "updated_date": "2026-12-21"
       },
       "dataset_description": {
-        "dataset_summary": "Metadata record for problem level-set-circle. Original scientific scope and rights are retained.",
+        "dataset_summary": "NaN metadata entry for the problem \"Advection of a level-set circle\". Problem family: transport. Published availability label: saved-output. Related fixed execution: 2D level-set circle translation: interface, area and redistancing. Related fixed execution: 2D rigid rotation of an off-center level-set circle. Related execution scope (not a general validation claim): 2D rigid rotation of an off-center level-set circle: Rotate a radius.15 circle initially centered at(.68,.5) once about(.5,.5), with angular speed2pi. ENO2/Heun on32²/64²/128² grids compares optional redistancing, intermediate interfaces, geometric area and coupled grid/time refinement.",
         "keywords": [
           "problem",
           "level-set-circle",
           "レベルセットで表した円の移流",
-          "Advection of a level-set circle"
+          "Advection of a level-set circle",
+          "NMA-P-000083"
         ]
       },
       "dataset_publisher": {
@@ -244,12 +262,36 @@
         "state": "Published"
       }
     },
+    "encoding": "UTF-8",
+    "formats": [
+      "JSON",
+      "Markdown"
+    ],
+    "product_type": "Data",
+    "schema_fields": [
+      "xCard",
+      "id",
+      "name",
+      "description",
+      "science",
+      "keywords",
+      "developed_by",
+      "persistent_id",
+      "relationships",
+      "io_contract",
+      "extension",
+      "atlas"
+    ],
     "supports_accessibility": "Yes",
     "supports_ai_usability": "No",
     "supports_discoverability": "Yes",
     "supports_governed_use": "No",
     "supports_interoperability": "No",
-    "supports_reusability": "No"
+    "supports_reusability": "No",
+    "use_governance": {
+      "policy_url": "https://hrkoyama.github.io/rights/",
+      "scope": "Consult original per-resource terms before reuse. No blanket permission for AI training or third-party redistribution is inferred."
+    }
   },
   "id": "NMA-P-000083",
   "io_contract": {
@@ -270,11 +312,21 @@
     "problem",
     "level-set-circle",
     "レベルセットで表した円の移流",
-    "Advection of a level-set circle"
+    "Advection of a level-set circle",
+    "NMA-P-000083"
   ],
   "last_updated": "2026-12-21",
+  "license": {
+    "name": "Per-resource terms; no blanket license asserted",
+    "spdx_id": "NOASSERTION",
+    "url": "https://hrkoyama.github.io/rights/"
+  },
   "name": "Advection of a level-set circle",
   "persistent_id": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#NMA-P-000083",
+  "provider": {
+    "organization": "NaN — Numerical Methods Atlas",
+    "url": "https://hrkoyama.github.io/numerical-methods-atlas/"
+  },
   "relationships": [
     {
       "target": "NMA-C-000092",
@@ -302,7 +354,7 @@
 
 # Advection of a level-set circle
 
-Metadata record describing an atlas problem resource. Source-preserving metadata for problem level-set-circle. See the original record for evidence and limitations.
+NaN metadata entry for the problem "Advection of a level-set circle". Problem family: transport. Published availability label: saved-output. Related fixed execution: 2D level-set circle translation: interface, area and redistancing. Related fixed execution: 2D rigid rotation of an off-center level-set circle. Related execution scope (not a general validation claim): 2D rigid rotation of an off-center level-set circle: Rotate a radius.15 circle initially centered at(.68,.5) once about(.5,.5), with angular speed2pi. ENO2/Heun on32²/64²/128² grids compares optional redistancing, intermediate interfaces, geometric area and coupled grid/time refinement.
 
 ## Identity and scope
 

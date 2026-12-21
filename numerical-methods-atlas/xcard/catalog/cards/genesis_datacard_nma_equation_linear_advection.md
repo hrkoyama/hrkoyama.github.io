@@ -2,9 +2,12 @@
 {
   "atlas": {
     "description": {
-      "en": "Transport at constant speed a: translation, numerical diffusion and stability.",
+      "en": "Metadata record describing an atlas equation resource. Transport at constant speed a: translation, numerical diffusion and stability.",
       "ja": "一定速度aによる輸送。波形の移動、数値拡散、安定性へ。"
     },
+    "discovery_description_sources": [
+      "/atlas/name"
+    ],
     "legacy_id": "linear-advection",
     "metadata_author_scope": "Authors/contact describe the atlas metadata, not authorship of third-party publications or software.",
     "missing_metadata": [
@@ -19,6 +22,10 @@
     "name": {
       "en": "Linear advection",
       "ja": "線形移流"
+    },
+    "original_metadata_description": {
+      "en": "Transport at constant speed a: translation, numerical diffusion and stability.",
+      "ja": "一定速度aによる輸送。波形の移動、数値拡散、安定性へ。"
     },
     "records": [
       {
@@ -82,6 +89,12 @@
         "access_level": "Open"
       }
     },
+    "citation": {
+      "scope": "Metadata entry; underlying sources retain their own authorship and citations.",
+      "title": "Linear advection",
+      "url": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#nma-equation-linear-advection"
+    },
+    "coverage": "Resource metadata for equation linear-advection. Original Japanese/English records and scientific evidence scope are retained.",
     "discoverability": {
       "authors": [
         {
@@ -144,12 +157,13 @@
         "updated_date": "2026-12-21"
       },
       "dataset_description": {
-        "dataset_summary": "Metadata record for equation linear-advection. Original scientific scope and rights are retained.",
+        "dataset_summary": "Metadata record describing an atlas equation resource. Transport at constant speed a: translation, numerical diffusion and stability.",
         "keywords": [
           "equation",
           "linear-advection",
           "線形移流",
-          "Linear advection"
+          "Linear advection",
+          "nma-equation-linear-advection"
         ]
       },
       "dataset_publisher": {
@@ -179,12 +193,36 @@
         "state": "Published"
       }
     },
+    "encoding": "UTF-8",
+    "formats": [
+      "JSON",
+      "Markdown"
+    ],
+    "product_type": "Data",
+    "schema_fields": [
+      "xCard",
+      "id",
+      "name",
+      "description",
+      "science",
+      "keywords",
+      "developed_by",
+      "persistent_id",
+      "relationships",
+      "io_contract",
+      "extension",
+      "atlas"
+    ],
     "supports_accessibility": "Yes",
     "supports_ai_usability": "No",
     "supports_discoverability": "Yes",
     "supports_governed_use": "No",
     "supports_interoperability": "No",
-    "supports_reusability": "No"
+    "supports_reusability": "No",
+    "use_governance": {
+      "policy_url": "https://hrkoyama.github.io/rights/",
+      "scope": "Consult original per-resource terms before reuse. No blanket permission for AI training or third-party redistribution is inferred."
+    }
   },
   "id": "nma-equation-linear-advection",
   "io_contract": {
@@ -205,11 +243,21 @@
     "equation",
     "linear-advection",
     "線形移流",
-    "Linear advection"
+    "Linear advection",
+    "nma-equation-linear-advection"
   ],
   "last_updated": "2026-12-21",
+  "license": {
+    "name": "Per-resource terms; no blanket license asserted",
+    "spdx_id": "NOASSERTION",
+    "url": "https://hrkoyama.github.io/rights/"
+  },
   "name": "Linear advection",
   "persistent_id": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#nma-equation-linear-advection",
+  "provider": {
+    "organization": "NaN — Numerical Methods Atlas",
+    "url": "https://hrkoyama.github.io/numerical-methods-atlas/"
+  },
   "relationships": [
     {
       "target": "NMA-C-000179",

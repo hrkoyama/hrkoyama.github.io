@@ -9,7 +9,7 @@ NaN の全1376資源と概要1件を、公式Registryが受け付ける **YAML�
 
 全件を `data`（資源メタデータ）として扱います。手法・方程式・問題・コード等の区別は `atlas.resource_kind`、日本語原文・改訂・元台帳は `atlas`、標準Data Cardは `extension` に保持。恒久IDは変更せず、明示された関連資源は標準の `relationships` (`references`) にも収録します。実行可能エージェント、学習済みモデル、今回の科学的な再検証を意味しません。
 
-Every card describes resource metadata, with `xCard.card_type: data`. Original Japanese records, persistent IDs, revision history and evidence scope are retained. The `atlas` namespace distinguishes resource kinds; `extension` contains the full Genesis Data Card. Explicit source relationships are exposed as standard `references` edges. No new scientific result, executable agent or trained model is asserted.
+Every card describes resource metadata, with `xCard.card_type: data`. Original Japanese records, persistent IDs, revision history and evidence scope are retained. The `atlas` namespace distinguishes resource kinds; `extension` retains all Genesis Data Card fields and also supplies the native flat data fields read by the pinned Engine. The strict Genesis Data Card projection excludes only the seven documented Engine keys (`formats`, `encoding`, `schema_fields`, `coverage`, `product_type`, `citation`, `use_governance`) and is validated independently; the full envelope is validated against the official xCard spine and the native fields against the Atlas profile. Explicit source relationships are exposed as standard `references` edges. No new scientific result, executable agent or trained model is asserted.
 
 ## Contract / 仕様の固定
 
@@ -39,7 +39,7 @@ Resync once after the batch, then search for `NMA-P-000001`, `Periodic sine-wave
 
 ## Validation / 検証範囲
 
-CI verifies every resource and overview against the pinned official xCard schema and full LinkML-derived Data Card schema. It checks JSON/Markdown parity, tar.gz member hashes, preserved source records/identities, and relationship closure. It then fetches only digest-verified source layers (under 2 MB compressed) of the pinned official OCI images and runs their unchanged code:
+CI verifies every resource and overview against the pinned official xCard schema, the native Engine data fields, and the strict LinkML-derived Genesis Data Card projection. It checks JSON/Markdown parity, tar.gz member hashes, preserved source records/identities, and relationship closure. It then fetches only digest-verified source layers (under 2 MB compressed) of the pinned official OCI images and runs their unchanged code:
 
 1. Official Registry FastAPI controller/validator: POST each of 1377 documents, GET the original bytes, retry idempotently, and reject missing attribution, wrong card type and missing front matter. Storage is the official **in-memory test repository**; no external Registry, S3 or network service receives cards.
 2. Official Discovery Engine parser/schema: preserve stable IDs, type, attribution, sensitivity, I/O, indexable text and typed relationship targets.
@@ -51,3 +51,9 @@ Reports are retained in the `modcon-xcard-validation` CI artifact for the exact 
 Generate once per source batch with `python3 -B scripts/build-atlas-xcards.py`. Routine `--check` verifies source/output receipts without rebuilding the whole website. Generator changes also require `--regenerate-check`. The existing Atlas-only CI lane and exact-commit result reuse are preserved. The xCard metadata archive uses tar.gz so the complete reviewed scientific ZIP inventory is unchanged. Unknown/scientific archives still require full scientific selection.
 
 The vendored spine schema is distributed with its upstream [Apache-2.0 LICENSE](licenses/genesis-xcard-LICENSE.txt) and [NOTICE](licenses/genesis-xcard-NOTICE.txt). Each scientific source retains its own rights; this does not relicense the Atlas contents as a whole.
+
+## Distinctive strengths and comparison scope / 特色と比較範囲
+
+NaN links numerical methods, equations, test problems, reference solutions, versioned implementations and saved verification records. Persistent IDs, original Japanese source records, revisions, source hashes and resource-specific limitations are retained. English discovery descriptions quote declared source fields and explicitly linked execution scopes, with source-field pointers; earlier generated descriptions are retained under `atlas.original_metadata_description`. The Engine receives the stable ID as a keyword, JSON/Markdown formats, UTF-8 encoding, metadata schema fields, provider, citation URL and an explicit `NOASSERTION` license rather than an invented blanket license.
+
+A pinned-image review examined the 330 cards bundled with the official Discovery API; 325 supported-type cards were accepted by the actual Registry implementation. Most are models (177) and agents (129); only one is a data card. This is a concrete seed-corpus comparison, not a claim to have inspected every card in a live central Registry. NaN's source/revision/evidence traceability and bilingual numerical-method coverage are useful differentiators. Matching semantic-search relevance, ranking quality and automatic workflow execution have not been demonstrated by schema/parser tests. Explicit relationships remain conservative `references`; they do not assert executable dependencies or universal numerical validation.

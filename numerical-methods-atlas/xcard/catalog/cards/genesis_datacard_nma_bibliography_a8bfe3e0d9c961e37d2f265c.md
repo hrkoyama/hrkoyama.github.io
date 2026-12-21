@@ -3,8 +3,11 @@
   "atlas": {
     "bibliographic_key": "https://persson.berkeley.edu/math228b/html/finite_difference_methods_for_pdes.html",
     "description": {
-      "en": "Relevant sections of the author's lecture notes were consulted for finite differences, consistency, uniform finite-time stability, the Lax equivalence theorem, and the method of lines for heat diffusion. This is distinct from reading the original research paper or auditing the complete notes."
+      "en": "Metadata record describing an atlas bibliography resource. Relevant sections of the author's lecture notes were consulted for finite differences, consistency, uniform finite-time stability, the Lax equivalence theorem, and the method of lines for heat diffusion. This is distinct from reading the original research paper or auditing the complete notes. This is a bibliographic metadata record; it does not grant access or assert reproduction of the cited work."
     },
+    "discovery_description_sources": [
+      "/atlas/name"
+    ],
     "legacy_id": "a8bfe3e0d9c961e37d2f265c",
     "metadata_author_scope": "Authors/contact describe the atlas metadata, not authorship of third-party publications or software.",
     "missing_metadata": [
@@ -18,6 +21,9 @@
     },
     "name": {
       "en": "Per-Olof Persson, Finite Difference Methods for PDEs"
+    },
+    "original_metadata_description": {
+      "en": "Relevant sections of the author's lecture notes were consulted for finite differences, consistency, uniform finite-time stability, the Lax equivalence theorem, and the method of lines for heat diffusion. This is distinct from reading the original research paper or auditing the complete notes."
     },
     "records": [
       {
@@ -57,7 +63,7 @@
     "urls": {},
     "verification_scope": "Metadata conversion only. Saved results are inherited evidence; no new scientific execution or full-text review."
   },
-  "description": "Metadata record describing an atlas bibliography resource. Relevant sections of the author's lecture notes were consulted for finite differences, consistency, uniform finite-time stability, the Lax equivalence theorem, and the method of lines for heat diffusion. This is distinct from reading the original research paper or auditing the complete notes.",
+  "description": "Metadata record describing an atlas bibliography resource. Relevant sections of the author's lecture notes were consulted for finite differences, consistency, uniform finite-time stability, the Lax equivalence theorem, and the method of lines for heat diffusion. This is distinct from reading the original research paper or auditing the complete notes. This is a bibliographic metadata record; it does not grant access or assert reproduction of the cited work.",
   "developed_by": [
     "Hiroshi Koyama (NaN metadata)"
   ],
@@ -70,6 +76,12 @@
         "access_level": "Open"
       }
     },
+    "citation": {
+      "scope": "Metadata entry; underlying sources retain their own authorship and citations.",
+      "title": "Per-Olof Persson, Finite Difference Methods for PDEs",
+      "url": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#nma-bibliography-a8bfe3e0d9c961e37d2f265c"
+    },
+    "coverage": "Resource metadata for bibliography a8bfe3e0d9c961e37d2f265c. Original Japanese/English records and scientific evidence scope are retained.",
     "discoverability": {
       "authors": [
         {
@@ -132,11 +144,12 @@
         "updated_date": "2026-12-21"
       },
       "dataset_description": {
-        "dataset_summary": "Metadata record for bibliography a8bfe3e0d9c961e37d2f265c. Original scientific scope and rights are retained.",
+        "dataset_summary": "Metadata record describing an atlas bibliography resource. Relevant sections of the author's lecture notes were consulted for finite differences, consistency, uniform finite-time stability, the Lax equivalence theorem, and the method of lines for heat diffusion. This is distinct from reading the original research paper or auditing the complete notes. This is a bibliographic metadata record; it does not grant access or assert reproduction of the cited work.",
         "keywords": [
           "bibliography",
           "a8bfe3e0d9c961e37d2f265c",
-          "Per-Olof Persson, Finite Difference Methods for PDEs"
+          "Per-Olof Persson, Finite Difference Methods for PDEs",
+          "nma-bibliography-a8bfe3e0d9c961e37d2f265c"
         ]
       },
       "dataset_publisher": {
@@ -166,12 +179,36 @@
         "state": "Published"
       }
     },
+    "encoding": "UTF-8",
+    "formats": [
+      "JSON",
+      "Markdown"
+    ],
+    "product_type": "Data",
+    "schema_fields": [
+      "xCard",
+      "id",
+      "name",
+      "description",
+      "science",
+      "keywords",
+      "developed_by",
+      "persistent_id",
+      "relationships",
+      "io_contract",
+      "extension",
+      "atlas"
+    ],
     "supports_accessibility": "Yes",
     "supports_ai_usability": "No",
     "supports_discoverability": "Yes",
     "supports_governed_use": "No",
     "supports_interoperability": "No",
-    "supports_reusability": "No"
+    "supports_reusability": "No",
+    "use_governance": {
+      "policy_url": "https://hrkoyama.github.io/rights/",
+      "scope": "Consult original per-resource terms before reuse. No blanket permission for AI training or third-party redistribution is inferred."
+    }
   },
   "id": "nma-bibliography-a8bfe3e0d9c961e37d2f265c",
   "io_contract": {
@@ -191,11 +228,21 @@
   "keywords": [
     "bibliography",
     "a8bfe3e0d9c961e37d2f265c",
-    "Per-Olof Persson, Finite Difference Methods for PDEs"
+    "Per-Olof Persson, Finite Difference Methods for PDEs",
+    "nma-bibliography-a8bfe3e0d9c961e37d2f265c"
   ],
   "last_updated": "2026-12-21",
+  "license": {
+    "name": "Per-resource terms; no blanket license asserted",
+    "spdx_id": "NOASSERTION",
+    "url": "https://hrkoyama.github.io/rights/"
+  },
   "name": "Per-Olof Persson, Finite Difference Methods for PDEs",
   "persistent_id": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#nma-bibliography-a8bfe3e0d9c961e37d2f265c",
+  "provider": {
+    "organization": "NaN — Numerical Methods Atlas",
+    "url": "https://hrkoyama.github.io/numerical-methods-atlas/"
+  },
   "relationships": [],
   "science": [
     "applied-mathematics",
@@ -212,7 +259,7 @@
 
 # Per-Olof Persson, Finite Difference Methods for PDEs
 
-Metadata record describing an atlas bibliography resource. Relevant sections of the author's lecture notes were consulted for finite differences, consistency, uniform finite-time stability, the Lax equivalence theorem, and the method of lines for heat diffusion. This is distinct from reading the original research paper or auditing the complete notes.
+Metadata record describing an atlas bibliography resource. Relevant sections of the author's lecture notes were consulted for finite differences, consistency, uniform finite-time stability, the Lax equivalence theorem, and the method of lines for heat diffusion. This is distinct from reading the original research paper or auditing the complete notes. This is a bibliographic metadata record; it does not grant access or assert reproduction of the cited work.
 
 ## Identity and scope
 

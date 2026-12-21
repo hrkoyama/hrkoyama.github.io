@@ -2,8 +2,15 @@
 {
   "atlas": {
     "description": {
-      "en": "Source-preserving metadata for release-group stochastic-estimation. See the original record for evidence and limitations."
+      "en": "NaN metadata entry for the release group \"Importance sampling and correlated-Gaussian diagnostics\". Study importance-weighted tails and 2D correlated-Gaussian MCMC, separating analytic targets, same-data diagnostic comparisons and fresh-sample checks. Published edition: 2026-11-24. Fixed case identifiers: normal-tail-importance; correlated-gaussian-mcmc. Tests reported by the existing release record: 21."
     },
+    "discovery_description_sources": [
+      "/atlas/name",
+      "/atlas/records/0/intro",
+      "/atlas/records/0/edition",
+      "/atlas/records/0/case_ids",
+      "/atlas/records/0/passed_tests"
+    ],
     "legacy_id": "stochastic-estimation",
     "metadata_author_scope": "Authors/contact describe the atlas metadata, not authorship of third-party publications or software.",
     "missing_metadata": [
@@ -18,6 +25,9 @@
     "name": {
       "en": "Importance sampling and correlated-Gaussian diagnostics",
       "ja": "重要度サンプリングと相関Gaussian診断"
+    },
+    "original_metadata_description": {
+      "en": "Source-preserving metadata for release-group stochastic-estimation. See the original record for evidence and limitations."
     },
     "records": [
       {
@@ -61,7 +71,7 @@
     "urls": {},
     "verification_scope": "Metadata conversion only. Saved results are inherited evidence; no new scientific execution or full-text review."
   },
-  "description": "Metadata record describing an atlas release-group resource. Source-preserving metadata for release-group stochastic-estimation. See the original record for evidence and limitations.",
+  "description": "NaN metadata entry for the release group \"Importance sampling and correlated-Gaussian diagnostics\". Study importance-weighted tails and 2D correlated-Gaussian MCMC, separating analytic targets, same-data diagnostic comparisons and fresh-sample checks. Published edition: 2026-11-24. Fixed case identifiers: normal-tail-importance; correlated-gaussian-mcmc. Tests reported by the existing release record: 21.",
   "developed_by": [
     "Hiroshi Koyama (NaN metadata)"
   ],
@@ -74,6 +84,12 @@
         "access_level": "Open"
       }
     },
+    "citation": {
+      "scope": "Metadata entry; underlying sources retain their own authorship and citations.",
+      "title": "Importance sampling and correlated-Gaussian diagnostics",
+      "url": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#nma-release-group-stochastic-estimation"
+    },
+    "coverage": "Resource metadata for release-group stochastic-estimation. Original Japanese/English records and scientific evidence scope are retained.",
     "discoverability": {
       "authors": [
         {
@@ -136,12 +152,13 @@
         "updated_date": "2026-12-21"
       },
       "dataset_description": {
-        "dataset_summary": "Metadata record for release-group stochastic-estimation. Original scientific scope and rights are retained.",
+        "dataset_summary": "NaN metadata entry for the release group \"Importance sampling and correlated-Gaussian diagnostics\". Study importance-weighted tails and 2D correlated-Gaussian MCMC, separating analytic targets, same-data diagnostic comparisons and fresh-sample checks. Published edition: 2026-11-24. Fixed case identifiers: normal-tail-importance; correlated-gaussian-mcmc. Tests reported by the existing release record: 21.",
         "keywords": [
           "release-group",
           "stochastic-estimation",
           "重要度サンプリングと相関Gaussian診断",
-          "Importance sampling and correlated-Gaussian diagnostics"
+          "Importance sampling and correlated-Gaussian diagnostics",
+          "nma-release-group-stochastic-estimation"
         ]
       },
       "dataset_publisher": {
@@ -171,12 +188,36 @@
         "state": "Published"
       }
     },
+    "encoding": "UTF-8",
+    "formats": [
+      "JSON",
+      "Markdown"
+    ],
+    "product_type": "Data",
+    "schema_fields": [
+      "xCard",
+      "id",
+      "name",
+      "description",
+      "science",
+      "keywords",
+      "developed_by",
+      "persistent_id",
+      "relationships",
+      "io_contract",
+      "extension",
+      "atlas"
+    ],
     "supports_accessibility": "Yes",
     "supports_ai_usability": "No",
     "supports_discoverability": "Yes",
     "supports_governed_use": "No",
     "supports_interoperability": "No",
-    "supports_reusability": "No"
+    "supports_reusability": "No",
+    "use_governance": {
+      "policy_url": "https://hrkoyama.github.io/rights/",
+      "scope": "Consult original per-resource terms before reuse. No blanket permission for AI training or third-party redistribution is inferred."
+    }
   },
   "id": "nma-release-group-stochastic-estimation",
   "io_contract": {
@@ -197,11 +238,21 @@
     "release-group",
     "stochastic-estimation",
     "重要度サンプリングと相関Gaussian診断",
-    "Importance sampling and correlated-Gaussian diagnostics"
+    "Importance sampling and correlated-Gaussian diagnostics",
+    "nma-release-group-stochastic-estimation"
   ],
   "last_updated": "2026-12-21",
+  "license": {
+    "name": "Per-resource terms; no blanket license asserted",
+    "spdx_id": "NOASSERTION",
+    "url": "https://hrkoyama.github.io/rights/"
+  },
   "name": "Importance sampling and correlated-Gaussian diagnostics",
   "persistent_id": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#nma-release-group-stochastic-estimation",
+  "provider": {
+    "organization": "NaN — Numerical Methods Atlas",
+    "url": "https://hrkoyama.github.io/numerical-methods-atlas/"
+  },
   "relationships": [],
   "science": [
     "applied-mathematics",
@@ -218,7 +269,7 @@
 
 # Importance sampling and correlated-Gaussian diagnostics
 
-Metadata record describing an atlas release-group resource. Source-preserving metadata for release-group stochastic-estimation. See the original record for evidence and limitations.
+NaN metadata entry for the release group "Importance sampling and correlated-Gaussian diagnostics". Study importance-weighted tails and 2D correlated-Gaussian MCMC, separating analytic targets, same-data diagnostic comparisons and fresh-sample checks. Published edition: 2026-11-24. Fixed case identifiers: normal-tail-importance; correlated-gaussian-mcmc. Tests reported by the existing release record: 21.
 
 ## Identity and scope
 

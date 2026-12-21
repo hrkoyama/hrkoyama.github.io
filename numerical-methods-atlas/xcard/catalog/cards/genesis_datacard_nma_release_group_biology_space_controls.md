@@ -2,8 +2,14 @@
 {
   "atlas": {
     "description": {
-      "en": "Source-preserving metadata for release-group biology-space-controls. See the original record for evidence and limitations."
+      "en": "NaN metadata entry for the release group \"Biological reaction–diffusion: two-dimensional and boundary controls\". Compare a special-speed Fisher front, boundary-specific two-dimensional Schnakenberg transients and forced Keller–Segel cell averages and fluxes with independent references. Published edition: 2026-11-25. Fixed case identifiers: fisher-kpp-special-front; schnakenberg-2d-boundary-modes; keller-segel-forced-flux."
     },
+    "discovery_description_sources": [
+      "/atlas/name",
+      "/atlas/records/0/intro",
+      "/atlas/records/0/edition",
+      "/atlas/records/0/case_ids"
+    ],
     "legacy_id": "biology-space-controls",
     "metadata_author_scope": "Authors/contact describe the atlas metadata, not authorship of third-party publications or software.",
     "missing_metadata": [
@@ -18,6 +24,9 @@
     "name": {
       "en": "Biological reaction–diffusion: two-dimensional and boundary controls",
       "ja": "生物反応拡散の2次元・境界検証"
+    },
+    "original_metadata_description": {
+      "en": "Source-preserving metadata for release-group biology-space-controls. See the original record for evidence and limitations."
     },
     "records": [
       {
@@ -62,7 +71,7 @@
     "urls": {},
     "verification_scope": "Metadata conversion only. Saved results are inherited evidence; no new scientific execution or full-text review."
   },
-  "description": "Metadata record describing an atlas release-group resource. Source-preserving metadata for release-group biology-space-controls. See the original record for evidence and limitations.",
+  "description": "NaN metadata entry for the release group \"Biological reaction–diffusion: two-dimensional and boundary controls\". Compare a special-speed Fisher front, boundary-specific two-dimensional Schnakenberg transients and forced Keller–Segel cell averages and fluxes with independent references. Published edition: 2026-11-25. Fixed case identifiers: fisher-kpp-special-front; schnakenberg-2d-boundary-modes; keller-segel-forced-flux.",
   "developed_by": [
     "Hiroshi Koyama (NaN metadata)"
   ],
@@ -75,6 +84,12 @@
         "access_level": "Open"
       }
     },
+    "citation": {
+      "scope": "Metadata entry; underlying sources retain their own authorship and citations.",
+      "title": "Biological reaction–diffusion: two-dimensional and boundary controls",
+      "url": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#nma-release-group-biology-space-controls"
+    },
+    "coverage": "Resource metadata for release-group biology-space-controls. Original Japanese/English records and scientific evidence scope are retained.",
     "discoverability": {
       "authors": [
         {
@@ -137,12 +152,13 @@
         "updated_date": "2026-12-21"
       },
       "dataset_description": {
-        "dataset_summary": "Metadata record for release-group biology-space-controls. Original scientific scope and rights are retained.",
+        "dataset_summary": "NaN metadata entry for the release group \"Biological reaction–diffusion: two-dimensional and boundary controls\". Compare a special-speed Fisher front, boundary-specific two-dimensional Schnakenberg transients and forced Keller–Segel cell averages and fluxes with independent references. Published edition: 2026-11-25. Fixed case identifiers: fisher-kpp-special-front; schnakenberg-2d-boundary-modes; keller-segel-forced-flux.",
         "keywords": [
           "release-group",
           "biology-space-controls",
           "生物反応拡散の2次元・境界検証",
-          "Biological reaction–diffusion: two-dimensional and boundary controls"
+          "Biological reaction–diffusion: two-dimensional and boundary controls",
+          "nma-release-group-biology-space-controls"
         ]
       },
       "dataset_publisher": {
@@ -172,12 +188,36 @@
         "state": "Published"
       }
     },
+    "encoding": "UTF-8",
+    "formats": [
+      "JSON",
+      "Markdown"
+    ],
+    "product_type": "Data",
+    "schema_fields": [
+      "xCard",
+      "id",
+      "name",
+      "description",
+      "science",
+      "keywords",
+      "developed_by",
+      "persistent_id",
+      "relationships",
+      "io_contract",
+      "extension",
+      "atlas"
+    ],
     "supports_accessibility": "Yes",
     "supports_ai_usability": "No",
     "supports_discoverability": "Yes",
     "supports_governed_use": "No",
     "supports_interoperability": "No",
-    "supports_reusability": "No"
+    "supports_reusability": "No",
+    "use_governance": {
+      "policy_url": "https://hrkoyama.github.io/rights/",
+      "scope": "Consult original per-resource terms before reuse. No blanket permission for AI training or third-party redistribution is inferred."
+    }
   },
   "id": "nma-release-group-biology-space-controls",
   "io_contract": {
@@ -198,11 +238,21 @@
     "release-group",
     "biology-space-controls",
     "生物反応拡散の2次元・境界検証",
-    "Biological reaction–diffusion: two-dimensional and boundary controls"
+    "Biological reaction–diffusion: two-dimensional and boundary controls",
+    "nma-release-group-biology-space-controls"
   ],
   "last_updated": "2026-12-21",
+  "license": {
+    "name": "Per-resource terms; no blanket license asserted",
+    "spdx_id": "NOASSERTION",
+    "url": "https://hrkoyama.github.io/rights/"
+  },
   "name": "Biological reaction–diffusion: two-dimensional and boundary controls",
   "persistent_id": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#nma-release-group-biology-space-controls",
+  "provider": {
+    "organization": "NaN — Numerical Methods Atlas",
+    "url": "https://hrkoyama.github.io/numerical-methods-atlas/"
+  },
   "relationships": [],
   "science": [
     "applied-mathematics",
@@ -219,7 +269,7 @@
 
 # Biological reaction–diffusion: two-dimensional and boundary controls
 
-Metadata record describing an atlas release-group resource. Source-preserving metadata for release-group biology-space-controls. See the original record for evidence and limitations.
+NaN metadata entry for the release group "Biological reaction–diffusion: two-dimensional and boundary controls". Compare a special-speed Fisher front, boundary-specific two-dimensional Schnakenberg transients and forced Keller–Segel cell averages and fluxes with independent references. Published edition: 2026-11-25. Fixed case identifiers: fisher-kpp-special-front; schnakenberg-2d-boundary-modes; keller-segel-forced-flux.
 
 ## Identity and scope
 

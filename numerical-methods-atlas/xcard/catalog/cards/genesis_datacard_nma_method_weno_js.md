@@ -2,9 +2,13 @@
 {
   "atlas": {
     "description": {
-      "en": "Read about WENO5-JS, follow the original references and inspect related educational code and checks.",
+      "en": "Metadata record describing an atlas method resource. Read about WENO5-JS, follow the original references and inspect related educational code and checks. See the chapter and implementation for equations, boundaries and checked scope. Educational examples are not complete general-purpose solvers.",
       "ja": "「WENO5-JS」の考え方と適用範囲を、解説章・一次文献・関連する教育用コードからたどります。"
     },
+    "discovery_description_sources": [
+      "/atlas/name",
+      "/atlas/records/0/limitations"
+    ],
     "legacy_id": "weno-js",
     "metadata_author_scope": "Authors/contact describe the atlas metadata, not authorship of third-party publications or software.",
     "missing_metadata": [
@@ -19,6 +23,10 @@
     "name": {
       "en": "WENO5-JS",
       "ja": "WENO5-JS"
+    },
+    "original_metadata_description": {
+      "en": "Read about WENO5-JS, follow the original references and inspect related educational code and checks.",
+      "ja": "「WENO5-JS」の考え方と適用範囲を、解説章・一次文献・関連する教育用コードからたどります。"
     },
     "records": [
       {
@@ -128,7 +136,7 @@
     },
     "verification_scope": "Metadata conversion only. Saved results are inherited evidence; no new scientific execution or full-text review."
   },
-  "description": "Metadata record describing an atlas method resource. Read about WENO5-JS, follow the original references and inspect related educational code and checks.",
+  "description": "Metadata record describing an atlas method resource. Read about WENO5-JS, follow the original references and inspect related educational code and checks. See the chapter and implementation for equations, boundaries and checked scope. Educational examples are not complete general-purpose solvers.",
   "developed_by": [
     "Hiroshi Koyama (NaN metadata)"
   ],
@@ -141,6 +149,12 @@
         "access_level": "Open"
       }
     },
+    "citation": {
+      "scope": "Metadata entry; underlying sources retain their own authorship and citations.",
+      "title": "WENO5-JS",
+      "url": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#nma-method-weno-js"
+    },
+    "coverage": "Resource metadata for method weno-js. Original Japanese/English records and scientific evidence scope are retained.",
     "discoverability": {
       "authors": [
         {
@@ -203,7 +217,7 @@
         "updated_date": "2026-12-21"
       },
       "dataset_description": {
-        "dataset_summary": "Metadata record for method weno-js. Original scientific scope and rights are retained.",
+        "dataset_summary": "Metadata record describing an atlas method resource. Read about WENO5-JS, follow the original references and inspect related educational code and checks. See the chapter and implementation for equations, boundaries and checked scope. Educational examples are not complete general-purpose solvers.",
         "keywords": [
           "method",
           "weno-js",
@@ -214,7 +228,8 @@
           "WENO",
           "WENO法",
           "WENOスキーム",
-          "Jiang-Shu WENO"
+          "Jiang-Shu WENO",
+          "nma-method-weno-js"
         ]
       },
       "dataset_publisher": {
@@ -244,12 +259,36 @@
         "state": "Published"
       }
     },
+    "encoding": "UTF-8",
+    "formats": [
+      "JSON",
+      "Markdown"
+    ],
+    "product_type": "Data",
+    "schema_fields": [
+      "xCard",
+      "id",
+      "name",
+      "description",
+      "science",
+      "keywords",
+      "developed_by",
+      "persistent_id",
+      "relationships",
+      "io_contract",
+      "extension",
+      "atlas"
+    ],
     "supports_accessibility": "Yes",
     "supports_ai_usability": "No",
     "supports_discoverability": "Yes",
     "supports_governed_use": "No",
     "supports_interoperability": "No",
-    "supports_reusability": "No"
+    "supports_reusability": "No",
+    "use_governance": {
+      "policy_url": "https://hrkoyama.github.io/rights/",
+      "scope": "Consult original per-resource terms before reuse. No blanket permission for AI training or third-party redistribution is inferred."
+    }
   },
   "id": "nma-method-weno-js",
   "io_contract": {
@@ -276,11 +315,21 @@
     "WENO",
     "WENO法",
     "WENOスキーム",
-    "Jiang-Shu WENO"
+    "Jiang-Shu WENO",
+    "nma-method-weno-js"
   ],
   "last_updated": "2026-12-21",
+  "license": {
+    "name": "Per-resource terms; no blanket license asserted",
+    "spdx_id": "NOASSERTION",
+    "url": "https://hrkoyama.github.io/rights/"
+  },
   "name": "WENO5-JS",
   "persistent_id": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#nma-method-weno-js",
+  "provider": {
+    "organization": "NaN — Numerical Methods Atlas",
+    "url": "https://hrkoyama.github.io/numerical-methods-atlas/"
+  },
   "relationships": [],
   "science": [
     "applied-mathematics",
@@ -297,7 +346,7 @@
 
 # WENO5-JS
 
-Metadata record describing an atlas method resource. Read about WENO5-JS, follow the original references and inspect related educational code and checks.
+Metadata record describing an atlas method resource. Read about WENO5-JS, follow the original references and inspect related educational code and checks. See the chapter and implementation for equations, boundaries and checked scope. Educational examples are not complete general-purpose solvers.
 
 ## Identity and scope
 

@@ -2,9 +2,12 @@
 {
   "atlas": {
     "description": {
-      "en": "Distinguish the stiff three-species ODE from an index-one DAE obtained by replacing one equation with conservation.",
+      "en": "Metadata record describing an atlas equation resource. Distinguish the stiff three-species ODE from an index-one DAE obtained by replacing one equation with conservation.",
       "ja": "3成分の硬い反応ODEと、保存則を代数式に置き換えたindex-1 DAEを区別して比較します。"
     },
+    "discovery_description_sources": [
+      "/atlas/name"
+    ],
     "legacy_id": "robertson-kinetics",
     "metadata_author_scope": "Authors/contact describe the atlas metadata, not authorship of third-party publications or software.",
     "missing_metadata": [
@@ -19,6 +22,10 @@
     "name": {
       "en": "Robertson chemical kinetics",
       "ja": "Robertson反応系"
+    },
+    "original_metadata_description": {
+      "en": "Distinguish the stiff three-species ODE from an index-one DAE obtained by replacing one equation with conservation.",
+      "ja": "3成分の硬い反応ODEと、保存則を代数式に置き換えたindex-1 DAEを区別して比較します。"
     },
     "records": [
       {
@@ -94,6 +101,12 @@
         "access_level": "Open"
       }
     },
+    "citation": {
+      "scope": "Metadata entry; underlying sources retain their own authorship and citations.",
+      "title": "Robertson chemical kinetics",
+      "url": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#nma-equation-robertson-kinetics"
+    },
+    "coverage": "Resource metadata for equation robertson-kinetics. Original Japanese/English records and scientific evidence scope are retained.",
     "discoverability": {
       "authors": [
         {
@@ -156,12 +169,13 @@
         "updated_date": "2026-12-21"
       },
       "dataset_description": {
-        "dataset_summary": "Metadata record for equation robertson-kinetics. Original scientific scope and rights are retained.",
+        "dataset_summary": "Metadata record describing an atlas equation resource. Distinguish the stiff three-species ODE from an index-one DAE obtained by replacing one equation with conservation.",
         "keywords": [
           "equation",
           "robertson-kinetics",
           "Robertson反応系",
-          "Robertson chemical kinetics"
+          "Robertson chemical kinetics",
+          "nma-equation-robertson-kinetics"
         ]
       },
       "dataset_publisher": {
@@ -191,12 +205,36 @@
         "state": "Published"
       }
     },
+    "encoding": "UTF-8",
+    "formats": [
+      "JSON",
+      "Markdown"
+    ],
+    "product_type": "Data",
+    "schema_fields": [
+      "xCard",
+      "id",
+      "name",
+      "description",
+      "science",
+      "keywords",
+      "developed_by",
+      "persistent_id",
+      "relationships",
+      "io_contract",
+      "extension",
+      "atlas"
+    ],
     "supports_accessibility": "Yes",
     "supports_ai_usability": "No",
     "supports_discoverability": "Yes",
     "supports_governed_use": "No",
     "supports_interoperability": "No",
-    "supports_reusability": "No"
+    "supports_reusability": "No",
+    "use_governance": {
+      "policy_url": "https://hrkoyama.github.io/rights/",
+      "scope": "Consult original per-resource terms before reuse. No blanket permission for AI training or third-party redistribution is inferred."
+    }
   },
   "id": "nma-equation-robertson-kinetics",
   "io_contract": {
@@ -217,11 +255,21 @@
     "equation",
     "robertson-kinetics",
     "Robertson反応系",
-    "Robertson chemical kinetics"
+    "Robertson chemical kinetics",
+    "nma-equation-robertson-kinetics"
   ],
   "last_updated": "2026-12-21",
+  "license": {
+    "name": "Per-resource terms; no blanket license asserted",
+    "spdx_id": "NOASSERTION",
+    "url": "https://hrkoyama.github.io/rights/"
+  },
   "name": "Robertson chemical kinetics",
   "persistent_id": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#nma-equation-robertson-kinetics",
+  "provider": {
+    "organization": "NaN — Numerical Methods Atlas",
+    "url": "https://hrkoyama.github.io/numerical-methods-atlas/"
+  },
   "relationships": [
     {
       "target": "NMA-C-000137",

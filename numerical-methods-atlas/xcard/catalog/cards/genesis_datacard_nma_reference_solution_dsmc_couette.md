@@ -2,8 +2,17 @@
 {
   "atlas": {
     "description": {
-      "en": "Source-preserving metadata for reference-solution dsmc-couette. See the original record for evidence and limitations."
+      "en": "NaN metadata entry for the reference solution \"Finite-Kn hard-sphere Couette flow\". H=2lambda0; diffuse Twalls1, tangential Uwalls+/-0.5; nonlinear viscous heating retained. All velocities3D; physical position1D. Four independent SPARTA seeds per configuration, fixed native inputs. Genuine independently evolved SPARTA HS finite-grid stochastic fields;36fixed reference runs across3cases and87qualifiers passed on the first attempt. Grid/time/seed precision and stationary block/centroid diagnostics qualified. Moment/statistical arithmetic is shared explicitly; evolution/collision/boundary implementations are independent. Empirical finite-reference qualification is not a rigorous continuum or infinite-domain bound. RH constrains far states/full fluxes,not shock interior. Primary wall packet18pytest/14runs/117gates PASS. This case uses4whole-run seeds plus separate fixed-weight grid,particle-weight and timestep companions. Four-seed t95 df3 is separate from3SE precision gates; no iid particle/time/bin inference or spatial-order claim. Reference type: numerical-reference. Model identifier: hard-sphere-boltzmann. Reference formula: partial_t f+v_x partial_x f=Q_HS(f,f); sigma=pi*d^2=1/sqrt(2); lambda0=1; n,u,T,Pxx,Pxy,qx from pooled molecular moments. Published parameters: {\"SPARTA_commit\": \"1ae18f3646e7c89f86e965f0f3c13fcc5f32e399\", \"T0\": 1, \"kB\": 1, \"m\": 1, \"n0\": 1, \"primary_independent_seeds\": 4, \"primary_t95_df\": 3, \"reference_configurations\": [\"base\", \"fine_grid\", \"half_dt\"], \"reference_seeds\": [931001, 931002, 931003, 931004], \"reference_t95_df\": 3, \"sigma\": \"1/sqrt(2)\"}."
     },
+    "discovery_description_sources": [
+      "/atlas/name",
+      "/atlas/records/0/assumptions",
+      "/atlas/records/0/reference_scope",
+      "/atlas/records/0/kind",
+      "/atlas/records/0/model",
+      "/atlas/records/0/formula",
+      "/atlas/records/0/parameters"
+    ],
     "legacy_id": "dsmc-couette",
     "metadata_author_scope": "Authors/contact describe the atlas metadata, not authorship of third-party publications or software.",
     "missing_metadata": [
@@ -18,6 +27,9 @@
     "name": {
       "en": "Finite-Kn hard-sphere Couette flow",
       "ja": "硬球DSMCの有限Kn Couette流"
+    },
+    "original_metadata_description": {
+      "en": "Source-preserving metadata for reference-solution dsmc-couette. See the original record for evidence and limitations."
     },
     "records": [
       {
@@ -181,7 +193,7 @@
     },
     "verification_scope": "Metadata conversion only. Saved results are inherited evidence; no new scientific execution or full-text review."
   },
-  "description": "Metadata record describing an atlas reference-solution resource. Source-preserving metadata for reference-solution dsmc-couette. See the original record for evidence and limitations.",
+  "description": "NaN metadata entry for the reference solution \"Finite-Kn hard-sphere Couette flow\". H=2lambda0; diffuse Twalls1, tangential Uwalls+/-0.5; nonlinear viscous heating retained. All velocities3D; physical position1D. Four independent SPARTA seeds per configuration, fixed native inputs. Genuine independently evolved SPARTA HS finite-grid stochastic fields;36fixed reference runs across3cases and87qualifiers passed on the first attempt. Grid/time/seed precision and stationary block/centroid diagnostics qualified. Moment/statistical arithmetic is shared explicitly; evolution/collision/boundary implementations are independent. Empirical finite-reference qualification is not a rigorous continuum or infinite-domain bound. RH constrains far states/full fluxes,not shock interior. Primary wall packet18pytest/14runs/117gates PASS. This case uses4whole-run seeds plus separate fixed-weight grid,particle-weight and timestep companions. Four-seed t95 df3 is separate from3SE precision gates; no iid particle/time/bin inference or spatial-order claim. Reference type: numerical-reference. Model identifier: hard-sphere-boltzmann. Reference formula: partial_t f+v_x partial_x f=Q_HS(f,f); sigma=pi*d^2=1/sqrt(2); lambda0=1; n,u,T,Pxx,Pxy,qx from pooled molecular moments. Published parameters: {\"SPARTA_commit\": \"1ae18f3646e7c89f86e965f0f3c13fcc5f32e399\", \"T0\": 1, \"kB\": 1, \"m\": 1, \"n0\": 1, \"primary_independent_seeds\": 4, \"primary_t95_df\": 3, \"reference_configurations\": [\"base\", \"fine_grid\", \"half_dt\"], \"reference_seeds\": [931001, 931002, 931003, 931004], \"reference_t95_df\": 3, \"sigma\": \"1/sqrt(2)\"}.",
   "developed_by": [
     "Hiroshi Koyama (NaN metadata)"
   ],
@@ -194,6 +206,12 @@
         "access_level": "Open"
       }
     },
+    "citation": {
+      "scope": "Metadata entry; underlying sources retain their own authorship and citations.",
+      "title": "Finite-Kn hard-sphere Couette flow",
+      "url": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#nma-reference-solution-dsmc-couette"
+    },
+    "coverage": "Resource metadata for reference-solution dsmc-couette. Original Japanese/English records and scientific evidence scope are retained.",
     "discoverability": {
       "authors": [
         {
@@ -256,12 +274,13 @@
         "updated_date": "2026-12-21"
       },
       "dataset_description": {
-        "dataset_summary": "Metadata record for reference-solution dsmc-couette. Original scientific scope and rights are retained.",
+        "dataset_summary": "NaN metadata entry for the reference solution \"Finite-Kn hard-sphere Couette flow\". H=2lambda0; diffuse Twalls1, tangential Uwalls+/-0.5; nonlinear viscous heating retained. All velocities3D; physical position1D. Four independent SPARTA seeds per configuration, fixed native inputs. Genuine independently evolved SPARTA HS finite-grid stochastic fields;36fixed reference runs across3cases and87qualifiers passed on the first attempt. Grid/time/seed precision and stationary block/centroid diagnostics qualified. Moment/statistical arithmetic is shared explicitly; evolution/collision/boundary implementations are independent. Empirical finite-reference qualification is not a rigorous continuum or infinite-domain bound. RH constrains far states/full fluxes,not shock interior. Primary wall packet18pytest/14runs/117gates PASS. This case uses4whole-run seeds plus separate fixed-weight grid,particle-weight and timestep companions. Four-seed t95 df3 is separate from3SE precision gates; no iid particle/time/bin inference or spatial-order claim. Reference type: numerical-reference. Model identifier: hard-sphere-boltzmann. Reference formula: partial_t f+v_x partial_x f=Q_HS(f,f); sigma=pi*d^2=1/sqrt(2); lambda0=1; n,u,T,Pxx,Pxy,qx from pooled molecular moments. Published parameters: {\"SPARTA_commit\": \"1ae18f3646e7c89f86e965f0f3c13fcc5f32e399\", \"T0\": 1, \"kB\": 1, \"m\": 1, \"n0\": 1, \"primary_independent_seeds\": 4, \"primary_t95_df\": 3, \"reference_configurations\": [\"base\", \"fine_grid\", \"half_dt\"], \"reference_seeds\": [931001, 931002, 931003, 931004], \"reference_t95_df\": 3, \"sigma\": \"1/sqrt(2)\"}.",
         "keywords": [
           "reference-solution",
           "dsmc-couette",
           "硬球DSMCの有限Kn Couette流",
-          "Finite-Kn hard-sphere Couette flow"
+          "Finite-Kn hard-sphere Couette flow",
+          "nma-reference-solution-dsmc-couette"
         ]
       },
       "dataset_publisher": {
@@ -291,12 +310,36 @@
         "state": "Published"
       }
     },
+    "encoding": "UTF-8",
+    "formats": [
+      "JSON",
+      "Markdown"
+    ],
+    "product_type": "Data",
+    "schema_fields": [
+      "xCard",
+      "id",
+      "name",
+      "description",
+      "science",
+      "keywords",
+      "developed_by",
+      "persistent_id",
+      "relationships",
+      "io_contract",
+      "extension",
+      "atlas"
+    ],
     "supports_accessibility": "Yes",
     "supports_ai_usability": "No",
     "supports_discoverability": "Yes",
     "supports_governed_use": "No",
     "supports_interoperability": "No",
-    "supports_reusability": "No"
+    "supports_reusability": "No",
+    "use_governance": {
+      "policy_url": "https://hrkoyama.github.io/rights/",
+      "scope": "Consult original per-resource terms before reuse. No blanket permission for AI training or third-party redistribution is inferred."
+    }
   },
   "id": "nma-reference-solution-dsmc-couette",
   "io_contract": {
@@ -317,11 +360,21 @@
     "reference-solution",
     "dsmc-couette",
     "硬球DSMCの有限Kn Couette流",
-    "Finite-Kn hard-sphere Couette flow"
+    "Finite-Kn hard-sphere Couette flow",
+    "nma-reference-solution-dsmc-couette"
   ],
   "last_updated": "2026-12-21",
+  "license": {
+    "name": "Per-resource terms; no blanket license asserted",
+    "spdx_id": "NOASSERTION",
+    "url": "https://hrkoyama.github.io/rights/"
+  },
   "name": "Finite-Kn hard-sphere Couette flow",
   "persistent_id": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#nma-reference-solution-dsmc-couette",
+  "provider": {
+    "organization": "NaN — Numerical Methods Atlas",
+    "url": "https://hrkoyama.github.io/numerical-methods-atlas/"
+  },
   "relationships": [],
   "science": [
     "applied-mathematics",
@@ -338,7 +391,7 @@
 
 # Finite-Kn hard-sphere Couette flow
 
-Metadata record describing an atlas reference-solution resource. Source-preserving metadata for reference-solution dsmc-couette. See the original record for evidence and limitations.
+NaN metadata entry for the reference solution "Finite-Kn hard-sphere Couette flow". H=2lambda0; diffuse Twalls1, tangential Uwalls+/-0.5; nonlinear viscous heating retained. All velocities3D; physical position1D. Four independent SPARTA seeds per configuration, fixed native inputs. Genuine independently evolved SPARTA HS finite-grid stochastic fields;36fixed reference runs across3cases and87qualifiers passed on the first attempt. Grid/time/seed precision and stationary block/centroid diagnostics qualified. Moment/statistical arithmetic is shared explicitly; evolution/collision/boundary implementations are independent. Empirical finite-reference qualification is not a rigorous continuum or infinite-domain bound. RH constrains far states/full fluxes,not shock interior. Primary wall packet18pytest/14runs/117gates PASS. This case uses4whole-run seeds plus separate fixed-weight grid,particle-weight and timestep companions. Four-seed t95 df3 is separate from3SE precision gates; no iid particle/time/bin inference or spatial-order claim. Reference type: numerical-reference. Model identifier: hard-sphere-boltzmann. Reference formula: partial_t f+v_x partial_x f=Q_HS(f,f); sigma=pi*d^2=1/sqrt(2); lambda0=1; n,u,T,Pxx,Pxy,qx from pooled molecular moments. Published parameters: {"SPARTA_commit": "1ae18f3646e7c89f86e965f0f3c13fcc5f32e399", "T0": 1, "kB": 1, "m": 1, "n0": 1, "primary_independent_seeds": 4, "primary_t95_df": 3, "reference_configurations": ["base", "fine_grid", "half_dt"], "reference_seeds": [931001, 931002, 931003, 931004], "reference_t95_df": 3, "sigma": "1/sqrt(2)"}.
 
 ## Identity and scope
 

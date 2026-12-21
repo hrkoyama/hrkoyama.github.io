@@ -3,8 +3,16 @@
   "atlas": {
     "bibliographic_key": "10.1016/0022-4073(84)90112-2",
     "description": {
-      "en": "Bibliographic identity checked against the DOI registration on 2026-11-22. Relevant abstracts or selected passages are separately identified in the detailed-reading source notes; this is not a claim of a full-paper audit or numerical reproduction."
+      "en": "Metadata record describing an atlas bibliography resource. Bibliographic identity checked against the DOI registration on 2026-11-22. Relevant abstracts or selected passages are separately identified in the detailed-reading source notes; this is not a claim of a full-paper audit or numerical reproduction. Authors as recorded: C.D. Levermore. Publication year: 1984. Publication venue: Journal of Quantitative Spectroscopy and Radiative Transfer. DOI: 10.1016/0022-4073(84)90112-2. Recorded source review scope: Publisher abstract for distinctions between Eddington closure and flux limiting. This is a bibliographic metadata record; it does not grant access or assert reproduction of the cited work."
     },
+    "discovery_description_sources": [
+      "/atlas/name",
+      "/atlas/records/0/author",
+      "/atlas/records/0/year",
+      "/atlas/records/0/journal",
+      "/atlas/records/0/doi",
+      "/atlas/records/0/source_review/scope"
+    ],
     "legacy_id": "21fdfa180b89e0f081844ef8",
     "metadata_author_scope": "Authors/contact describe the atlas metadata, not authorship of third-party publications or software.",
     "missing_metadata": [
@@ -18,6 +26,9 @@
     },
     "name": {
       "en": "Relating Eddington factors to flux limiters"
+    },
+    "original_metadata_description": {
+      "en": "Bibliographic identity checked against the DOI registration on 2026-11-22. Relevant abstracts or selected passages are separately identified in the detailed-reading source notes; this is not a claim of a full-paper audit or numerical reproduction."
     },
     "records": [
       {
@@ -84,7 +95,7 @@
     "urls": {},
     "verification_scope": "Metadata conversion only. Saved results are inherited evidence; no new scientific execution or full-text review."
   },
-  "description": "Metadata record describing an atlas bibliography resource. Bibliographic identity checked against the DOI registration on 2026-11-22. Relevant abstracts or selected passages are separately identified in the detailed-reading source notes; this is not a claim of a full-paper audit or numerical reproduction.",
+  "description": "Metadata record describing an atlas bibliography resource. Bibliographic identity checked against the DOI registration on 2026-11-22. Relevant abstracts or selected passages are separately identified in the detailed-reading source notes; this is not a claim of a full-paper audit or numerical reproduction. Authors as recorded: C.D. Levermore. Publication year: 1984. Publication venue: Journal of Quantitative Spectroscopy and Radiative Transfer. DOI: 10.1016/0022-4073(84)90112-2. Recorded source review scope: Publisher abstract for distinctions between Eddington closure and flux limiting. This is a bibliographic metadata record; it does not grant access or assert reproduction of the cited work.",
   "developed_by": [
     "Hiroshi Koyama (NaN metadata)"
   ],
@@ -97,6 +108,12 @@
         "access_level": "Open"
       }
     },
+    "citation": {
+      "scope": "Metadata entry; underlying sources retain their own authorship and citations.",
+      "title": "Relating Eddington factors to flux limiters",
+      "url": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#nma-bibliography-21fdfa180b89e0f081844ef8"
+    },
+    "coverage": "Resource metadata for bibliography 21fdfa180b89e0f081844ef8. Original Japanese/English records and scientific evidence scope are retained.",
     "discoverability": {
       "authors": [
         {
@@ -159,11 +176,12 @@
         "updated_date": "2026-12-21"
       },
       "dataset_description": {
-        "dataset_summary": "Metadata record for bibliography 21fdfa180b89e0f081844ef8. Original scientific scope and rights are retained.",
+        "dataset_summary": "Metadata record describing an atlas bibliography resource. Bibliographic identity checked against the DOI registration on 2026-11-22. Relevant abstracts or selected passages are separately identified in the detailed-reading source notes; this is not a claim of a full-paper audit or numerical reproduction. Authors as recorded: C.D. Levermore. Publication year: 1984. Publication venue: Journal of Quantitative Spectroscopy and Radiative Transfer. DOI: 10.1016/0022-4073(84)90112-2. Recorded source review scope: Publisher abstract for distinctions between Eddington closure and flux limiting. This is a bibliographic metadata record; it does not grant access or assert reproduction of the cited work.",
         "keywords": [
           "bibliography",
           "21fdfa180b89e0f081844ef8",
-          "Relating Eddington factors to flux limiters"
+          "Relating Eddington factors to flux limiters",
+          "nma-bibliography-21fdfa180b89e0f081844ef8"
         ]
       },
       "dataset_publisher": {
@@ -193,12 +211,36 @@
         "state": "Published"
       }
     },
+    "encoding": "UTF-8",
+    "formats": [
+      "JSON",
+      "Markdown"
+    ],
+    "product_type": "Data",
+    "schema_fields": [
+      "xCard",
+      "id",
+      "name",
+      "description",
+      "science",
+      "keywords",
+      "developed_by",
+      "persistent_id",
+      "relationships",
+      "io_contract",
+      "extension",
+      "atlas"
+    ],
     "supports_accessibility": "Yes",
     "supports_ai_usability": "No",
     "supports_discoverability": "Yes",
     "supports_governed_use": "No",
     "supports_interoperability": "No",
-    "supports_reusability": "No"
+    "supports_reusability": "No",
+    "use_governance": {
+      "policy_url": "https://hrkoyama.github.io/rights/",
+      "scope": "Consult original per-resource terms before reuse. No blanket permission for AI training or third-party redistribution is inferred."
+    }
   },
   "id": "nma-bibliography-21fdfa180b89e0f081844ef8",
   "io_contract": {
@@ -218,11 +260,21 @@
   "keywords": [
     "bibliography",
     "21fdfa180b89e0f081844ef8",
-    "Relating Eddington factors to flux limiters"
+    "Relating Eddington factors to flux limiters",
+    "nma-bibliography-21fdfa180b89e0f081844ef8"
   ],
   "last_updated": "2026-12-21",
+  "license": {
+    "name": "Per-resource terms; no blanket license asserted",
+    "spdx_id": "NOASSERTION",
+    "url": "https://hrkoyama.github.io/rights/"
+  },
   "name": "Relating Eddington factors to flux limiters",
   "persistent_id": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#nma-bibliography-21fdfa180b89e0f081844ef8",
+  "provider": {
+    "organization": "NaN — Numerical Methods Atlas",
+    "url": "https://hrkoyama.github.io/numerical-methods-atlas/"
+  },
   "relationships": [],
   "science": [
     "applied-mathematics",
@@ -239,7 +291,7 @@
 
 # Relating Eddington factors to flux limiters
 
-Metadata record describing an atlas bibliography resource. Bibliographic identity checked against the DOI registration on 2026-11-22. Relevant abstracts or selected passages are separately identified in the detailed-reading source notes; this is not a claim of a full-paper audit or numerical reproduction.
+Metadata record describing an atlas bibliography resource. Bibliographic identity checked against the DOI registration on 2026-11-22. Relevant abstracts or selected passages are separately identified in the detailed-reading source notes; this is not a claim of a full-paper audit or numerical reproduction. Authors as recorded: C.D. Levermore. Publication year: 1984. Publication venue: Journal of Quantitative Spectroscopy and Radiative Transfer. DOI: 10.1016/0022-4073(84)90112-2. Recorded source review scope: Publisher abstract for distinctions between Eddington closure and flux limiting. This is a bibliographic metadata record; it does not grant access or assert reproduction of the cited work.
 
 ## Identity and scope
 

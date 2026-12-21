@@ -2,9 +2,13 @@
 {
   "atlas": {
     "description": {
-      "en": "Compute the repulsive Hartree field and energy from positive electron-number density. The released implementation evaluates spherical Coulomb integrals using inward/outward cumulative sums, not a general three-dimensional Poisson solver.",
+      "en": "Metadata record describing an atlas method resource. Compute the repulsive Hartree field and energy from positive electron-number density. The released implementation evaluates spherical Coulomb integrals using inward/outward cumulative sums, not a general three-dimensional Poisson solver. An integral evaluator for spherical isolated densities truncated in a finite box. It does not treat nonspherical/general boundaries, periodicity, Ewald/background charges or singular point-charge self-energies. Avoiding a double-counted same-radius sample is quadrature bookkeeping, not removal of DFT self-interaction; the helium-HF cancellation comes from the separate exchange reduction.",
       "ja": "正の電子数密度から電子間反発のHartree場とエネルギーを求める。公開実装は球対称密度のCoulomb積分を内側・外側の累積和で評価し、汎用の3次元Poissonソルバーは用いない。"
     },
+    "discovery_description_sources": [
+      "/atlas/name",
+      "/atlas/records/0/limitations"
+    ],
     "legacy_id": "hartree-poisson",
     "metadata_author_scope": "Authors/contact describe the atlas metadata, not authorship of third-party publications or software.",
     "missing_metadata": [
@@ -19,6 +23,10 @@
     "name": {
       "en": "Coulomb and Hartree potentials",
       "ja": "Coulomb・Hartreeポテンシャル"
+    },
+    "original_metadata_description": {
+      "en": "Compute the repulsive Hartree field and energy from positive electron-number density. The released implementation evaluates spherical Coulomb integrals using inward/outward cumulative sums, not a general three-dimensional Poisson solver.",
+      "ja": "正の電子数密度から電子間反発のHartree場とエネルギーを求める。公開実装は球対称密度のCoulomb積分を内側・外側の累積和で評価し、汎用の3次元Poissonソルバーは用いない。"
     },
     "records": [
       {
@@ -265,7 +273,7 @@
     },
     "verification_scope": "Metadata conversion only. Saved results are inherited evidence; no new scientific execution or full-text review."
   },
-  "description": "Metadata record describing an atlas method resource. Compute the repulsive Hartree field and energy from positive electron-number density. The released implementation evaluates spherical Coulomb integrals using inward/outward cumulative sums, not a general three-dimensional Poisson solver.",
+  "description": "Metadata record describing an atlas method resource. Compute the repulsive Hartree field and energy from positive electron-number density. The released implementation evaluates spherical Coulomb integrals using inward/outward cumulative sums, not a general three-dimensional Poisson solver. An integral evaluator for spherical isolated densities truncated in a finite box. It does not treat nonspherical/general boundaries, periodicity, Ewald/background charges or singular point-charge self-energies. Avoiding a double-counted same-radius sample is quadrature bookkeeping, not removal of DFT self-interaction; the helium-HF cancellation comes from the separate exchange reduction.",
   "developed_by": [
     "Hiroshi Koyama (NaN metadata)"
   ],
@@ -278,6 +286,12 @@
         "access_level": "Open"
       }
     },
+    "citation": {
+      "scope": "Metadata entry; underlying sources retain their own authorship and citations.",
+      "title": "Coulomb and Hartree potentials",
+      "url": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#nma-method-hartree-poisson"
+    },
+    "coverage": "Resource metadata for method hartree-poisson. Original Japanese/English records and scientific evidence scope are retained.",
     "discoverability": {
       "authors": [
         {
@@ -340,7 +354,7 @@
         "updated_date": "2026-12-21"
       },
       "dataset_description": {
-        "dataset_summary": "Metadata record for method hartree-poisson. Original scientific scope and rights are retained.",
+        "dataset_summary": "Metadata record describing an atlas method resource. Compute the repulsive Hartree field and energy from positive electron-number density. The released implementation evaluates spherical Coulomb integrals using inward/outward cumulative sums, not a general three-dimensional Poisson solver. An integral evaluator for spherical isolated densities truncated in a finite box. It does not treat nonspherical/general boundaries, periodicity, Ewald/background charges or singular point-charge self-energies. Avoiding a double-counted same-radius sample is quadrature bookkeeping, not removal of DFT self-interaction; the helium-HF cancellation comes from the separate exchange reduction.",
         "keywords": [
           "method",
           "hartree-poisson",
@@ -348,7 +362,8 @@
           "Coulomb and Hartree potentials",
           "Hartree potential",
           "電子密度",
-          "Coulomb"
+          "Coulomb",
+          "nma-method-hartree-poisson"
         ]
       },
       "dataset_publisher": {
@@ -378,12 +393,36 @@
         "state": "Published"
       }
     },
+    "encoding": "UTF-8",
+    "formats": [
+      "JSON",
+      "Markdown"
+    ],
+    "product_type": "Data",
+    "schema_fields": [
+      "xCard",
+      "id",
+      "name",
+      "description",
+      "science",
+      "keywords",
+      "developed_by",
+      "persistent_id",
+      "relationships",
+      "io_contract",
+      "extension",
+      "atlas"
+    ],
     "supports_accessibility": "Yes",
     "supports_ai_usability": "No",
     "supports_discoverability": "Yes",
     "supports_governed_use": "No",
     "supports_interoperability": "No",
-    "supports_reusability": "No"
+    "supports_reusability": "No",
+    "use_governance": {
+      "policy_url": "https://hrkoyama.github.io/rights/",
+      "scope": "Consult original per-resource terms before reuse. No blanket permission for AI training or third-party redistribution is inferred."
+    }
   },
   "id": "nma-method-hartree-poisson",
   "io_contract": {
@@ -407,11 +446,21 @@
     "Coulomb and Hartree potentials",
     "Hartree potential",
     "電子密度",
-    "Coulomb"
+    "Coulomb",
+    "nma-method-hartree-poisson"
   ],
   "last_updated": "2026-12-21",
+  "license": {
+    "name": "Per-resource terms; no blanket license asserted",
+    "spdx_id": "NOASSERTION",
+    "url": "https://hrkoyama.github.io/rights/"
+  },
   "name": "Coulomb and Hartree potentials",
   "persistent_id": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#nma-method-hartree-poisson",
+  "provider": {
+    "organization": "NaN — Numerical Methods Atlas",
+    "url": "https://hrkoyama.github.io/numerical-methods-atlas/"
+  },
   "relationships": [],
   "science": [
     "applied-mathematics",
@@ -428,7 +477,7 @@
 
 # Coulomb and Hartree potentials
 
-Metadata record describing an atlas method resource. Compute the repulsive Hartree field and energy from positive electron-number density. The released implementation evaluates spherical Coulomb integrals using inward/outward cumulative sums, not a general three-dimensional Poisson solver.
+Metadata record describing an atlas method resource. Compute the repulsive Hartree field and energy from positive electron-number density. The released implementation evaluates spherical Coulomb integrals using inward/outward cumulative sums, not a general three-dimensional Poisson solver. An integral evaluator for spherical isolated densities truncated in a finite box. It does not treat nonspherical/general boundaries, periodicity, Ewald/background charges or singular point-charge self-energies. Avoiding a double-counted same-radius sample is quadrature bookkeeping, not removal of DFT self-interaction; the helium-HF cancellation comes from the separate exchange reduction.
 
 ## Identity and scope
 

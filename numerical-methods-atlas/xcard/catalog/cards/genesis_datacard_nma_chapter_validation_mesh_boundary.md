@@ -2,8 +2,21 @@
 {
   "atlas": {
     "description": {
-      "en": "Source-preserving metadata for chapter validation-mesh-boundary. See the original record for evidence and limitations."
+      "en": "NaN metadata entry for the chapter \"Corner singularities, curved coordinates and Neumann/Robin boundaries\". Linked methods: Continuous P1 Galerkin FEM; Q1 FEM for scalar diffusion and mapped vector BVPs; Centered spatial difference; Conjugate gradients; Centered spatial difference; Continuous P1 Galerkin FEM; Q1 FEM for scalar diffusion and mapped vector BVPs; Centered spatial difference; Conjugate gradients. Scope of linked resources: Assemble physical P1 gradients/areas, eliminate boundary data and solve sparse systems. Corner triangles use origin-based Duffy quadrature48/96. Linked equations: Poisson / Laplace equations; Variable-viscosity vector stress boundary-value problem; Poisson / Laplace equations; Poisson / Laplace equations; Variable-viscosity vector stress boundary-value problem; This execution’s formulation and conditions; Poisson / Laplace equations; This execution’s formulation and conditions; This execution’s formulation and conditions; This execution’s formulation and conditions. Scope of linked resources: Elliptic boundary-value problems: check sign conventions, iterative solvers, sparse matrices and boundaries. L-shaped[-1,1]² minus quadrantIV, theta0..3pi/2, analytic Dirichlet harmonic corner field. N8/16/32, fixed map x→x max(|x|,|y|). Separate unit-square sine MMS uses regular/warped grids. Linked references: L-corner P1 FEM: grading and separate mesh distortion — references and comparison conditions; L-corner singularity: harmonic field and separate smooth MMS; Annular variable-viscosity vector PDE MMS — references and comparison conditions; Annular vector-viscous MMS: force qualified by independent stress differentiation; Pure Neumann compatibility and mean gauge — references and comparison conditions; Pure Neumann: analytic field, compatibility and mean gauge; 2D mixed Robin MMS and boundary flux — references and comparison conditions; Mixed Robin: 2D analytic field and independent normal flux; L-corner singularity: harmonic field and separate smooth MMS; Annular vector-viscous MMS: force qualified by independent stress differentiation; Pure Neumann: analytic field, compatibility and mean gauge; Mixed Robin: 2D analytic field and independent normal flux; L-corner P1 FEM: grading and separate mesh distortion — references and checks; L-corner singularity: harmonic field and separate smooth MMS; Annular variable-viscosity vector PDE MMS — references and checks; Annular vector-viscous MMS: force qualified by independent stress differentiation; Pure Neumann compatibility and mean gauge — references and checks; Pure Neumann: analytic field, compatibility and mean gauge; 2D mixed Robin MMS and boundary flux — references and checks; Mixed Robin: 2D analytic field and independent normal flux. Scope of linked resources: Retain integrated L2/H1 errors, quadrature gaps, matched-DOF grading improvement, separate square/warp errors, minimum angle/aspect, estimated1-norm conditioning and true residuals. Linked code: L-corner P1 FEM: grading and separate mesh distortion; Annular variable-viscosity vector PDE MMS; Pure Neumann compatibility and mean gauge; 2D mixed Robin MMS and boundary flux. Scope of linked resources: Solve a harmonic reentrant-corner field with actual2D P1 FEM; compare matched-DOF uniform/grading and separate smooth-square mesh distortion. Linked figures: L-corner P1 FEM: grading and separate mesh distortion; Annular variable-viscosity vector PDE MMS; Pure Neumann compatibility and mean gauge; 2D mixed Robin MMS and boundary flux; L-corner P1 FEM: grading and separate mesh distortion; Annular variable-viscosity vector PDE MMS; Pure Neumann compatibility and mean gauge; 2D mixed Robin MMS and boundary flux. Scope of linked resources: Representative test-problem figure; the problem page records conditions and provenance."
     },
+    "discovery_description_sources": [
+      "/atlas/name",
+      "/atlas/records/0/resource_navigation/groups/methods",
+      "/atlas/records/0/resource_navigation/groups/methods",
+      "/atlas/records/0/resource_navigation/groups/equations",
+      "/atlas/records/0/resource_navigation/groups/equations",
+      "/atlas/records/0/resource_navigation/groups/references",
+      "/atlas/records/0/resource_navigation/groups/references",
+      "/atlas/records/0/resource_navigation/groups/code",
+      "/atlas/records/0/resource_navigation/groups/code",
+      "/atlas/records/0/resource_navigation/groups/figures",
+      "/atlas/records/0/resource_navigation/groups/figures"
+    ],
     "legacy_id": "validation-mesh-boundary",
     "metadata_author_scope": "Authors/contact describe the atlas metadata, not authorship of third-party publications or software.",
     "missing_metadata": [
@@ -18,6 +31,9 @@
     "name": {
       "en": "Corner singularities, curved coordinates and Neumann/Robin boundaries",
       "ja": "角特異性・曲線座標・Neumann／Robin境界"
+    },
+    "original_metadata_description": {
+      "en": "Source-preserving metadata for chapter validation-mesh-boundary. See the original record for evidence and limitations."
     },
     "records": [
       {
@@ -1046,7 +1062,7 @@
     },
     "verification_scope": "Metadata conversion only. Saved results are inherited evidence; no new scientific execution or full-text review."
   },
-  "description": "Metadata record describing an atlas chapter resource. Source-preserving metadata for chapter validation-mesh-boundary. See the original record for evidence and limitations.",
+  "description": "NaN metadata entry for the chapter \"Corner singularities, curved coordinates and Neumann/Robin boundaries\". Linked methods: Continuous P1 Galerkin FEM; Q1 FEM for scalar diffusion and mapped vector BVPs; Centered spatial difference; Conjugate gradients; Centered spatial difference; Continuous P1 Galerkin FEM; Q1 FEM for scalar diffusion and mapped vector BVPs; Centered spatial difference; Conjugate gradients. Scope of linked resources: Assemble physical P1 gradients/areas, eliminate boundary data and solve sparse systems. Corner triangles use origin-based Duffy quadrature48/96. Linked equations: Poisson / Laplace equations; Variable-viscosity vector stress boundary-value problem; Poisson / Laplace equations; Poisson / Laplace equations; Variable-viscosity vector stress boundary-value problem; This execution’s formulation and conditions; Poisson / Laplace equations; This execution’s formulation and conditions; This execution’s formulation and conditions; This execution’s formulation and conditions. Scope of linked resources: Elliptic boundary-value problems: check sign conventions, iterative solvers, sparse matrices and boundaries. L-shaped[-1,1]² minus quadrantIV, theta0..3pi/2, analytic Dirichlet harmonic corner field. N8/16/32, fixed map x→x max(|x|,|y|). Separate unit-square sine MMS uses regular/warped grids. Linked references: L-corner P1 FEM: grading and separate mesh distortion — references and comparison conditions; L-corner singularity: harmonic field and separate smooth MMS; Annular variable-viscosity vector PDE MMS — references and comparison conditions; Annular vector-viscous MMS: force qualified by independent stress differentiation; Pure Neumann compatibility and mean gauge — references and comparison conditions; Pure Neumann: analytic field, compatibility and mean gauge; 2D mixed Robin MMS and boundary flux — references and comparison conditions; Mixed Robin: 2D analytic field and independent normal flux; L-corner singularity: harmonic field and separate smooth MMS; Annular vector-viscous MMS: force qualified by independent stress differentiation; Pure Neumann: analytic field, compatibility and mean gauge; Mixed Robin: 2D analytic field and independent normal flux; L-corner P1 FEM: grading and separate mesh distortion — references and checks; L-corner singularity: harmonic field and separate smooth MMS; Annular variable-viscosity vector PDE MMS — references and checks; Annular vector-viscous MMS: force qualified by independent stress differentiation; Pure Neumann compatibility and mean gauge — references and checks; Pure Neumann: analytic field, compatibility and mean gauge; 2D mixed Robin MMS and boundary flux — references and checks; Mixed Robin: 2D analytic field and independent normal flux. Scope of linked resources: Retain integrated L2/H1 errors, quadrature gaps, matched-DOF grading improvement, separate square/warp errors, minimum angle/aspect, estimated1-norm conditioning and true residuals. Linked code: L-corner P1 FEM: grading and separate mesh distortion; Annular variable-viscosity vector PDE MMS; Pure Neumann compatibility and mean gauge; 2D mixed Robin MMS and boundary flux. Scope of linked resources: Solve a harmonic reentrant-corner field with actual2D P1 FEM; compare matched-DOF uniform/grading and separate smooth-square mesh distortion. Linked figures: L-corner P1 FEM: grading and separate mesh distortion; Annular variable-viscosity vector PDE MMS; Pure Neumann compatibility and mean gauge; 2D mixed Robin MMS and boundary flux; L-corner P1 FEM: grading and separate mesh distortion; Annular variable-viscosity vector PDE MMS; Pure Neumann compatibility and mean gauge; 2D mixed Robin MMS and boundary flux. Scope of linked resources: Representative test-problem figure; the problem page records conditions and provenance.",
   "developed_by": [
     "Hiroshi Koyama (NaN metadata)"
   ],
@@ -1059,6 +1075,12 @@
         "access_level": "Open"
       }
     },
+    "citation": {
+      "scope": "Metadata entry; underlying sources retain their own authorship and citations.",
+      "title": "Corner singularities, curved coordinates and Neumann/Robin boundaries",
+      "url": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#nma-chapter-validation-mesh-boundary"
+    },
+    "coverage": "Resource metadata for chapter validation-mesh-boundary. Original Japanese/English records and scientific evidence scope are retained.",
     "discoverability": {
       "authors": [
         {
@@ -1121,12 +1143,13 @@
         "updated_date": "2026-12-21"
       },
       "dataset_description": {
-        "dataset_summary": "Metadata record for chapter validation-mesh-boundary. Original scientific scope and rights are retained.",
+        "dataset_summary": "NaN metadata entry for the chapter \"Corner singularities, curved coordinates and Neumann/Robin boundaries\". Linked methods: Continuous P1 Galerkin FEM; Q1 FEM for scalar diffusion and mapped vector BVPs; Centered spatial difference; Conjugate gradients; Centered spatial difference; Continuous P1 Galerkin FEM; Q1 FEM for scalar diffusion and mapped vector BVPs; Centered spatial difference; Conjugate gradients. Scope of linked resources: Assemble physical P1 gradients/areas, eliminate boundary data and solve sparse systems. Corner triangles use origin-based Duffy quadrature48/96. Linked equations: Poisson / Laplace equations; Variable-viscosity vector stress boundary-value problem; Poisson / Laplace equations; Poisson / Laplace equations; Variable-viscosity vector stress boundary-value problem; This execution’s formulation and conditions; Poisson / Laplace equations; This execution’s formulation and conditions; This execution’s formulation and conditions; This execution’s formulation and conditions. Scope of linked resources: Elliptic boundary-value problems: check sign conventions, iterative solvers, sparse matrices and boundaries. L-shaped[-1,1]² minus quadrantIV, theta0..3pi/2, analytic Dirichlet harmonic corner field. N8/16/32, fixed map x→x max(|x|,|y|). Separate unit-square sine MMS uses regular/warped grids. Linked references: L-corner P1 FEM: grading and separate mesh distortion — references and comparison conditions; L-corner singularity: harmonic field and separate smooth MMS; Annular variable-viscosity vector PDE MMS — references and comparison conditions; Annular vector-viscous MMS: force qualified by independent stress differentiation; Pure Neumann compatibility and mean gauge — references and comparison conditions; Pure Neumann: analytic field, compatibility and mean gauge; 2D mixed Robin MMS and boundary flux — references and comparison conditions; Mixed Robin: 2D analytic field and independent normal flux; L-corner singularity: harmonic field and separate smooth MMS; Annular vector-viscous MMS: force qualified by independent stress differentiation; Pure Neumann: analytic field, compatibility and mean gauge; Mixed Robin: 2D analytic field and independent normal flux; L-corner P1 FEM: grading and separate mesh distortion — references and checks; L-corner singularity: harmonic field and separate smooth MMS; Annular variable-viscosity vector PDE MMS — references and checks; Annular vector-viscous MMS: force qualified by independent stress differentiation; Pure Neumann compatibility and mean gauge — references and checks; Pure Neumann: analytic field, compatibility and mean gauge; 2D mixed Robin MMS and boundary flux — references and checks; Mixed Robin: 2D analytic field and independent normal flux. Scope of linked resources: Retain integrated L2/H1 errors, quadrature gaps, matched-DOF grading improvement, separate square/warp errors, minimum angle/aspect, estimated1-norm conditioning and true residuals. Linked code: L-corner P1 FEM: grading and separate mesh distortion; Annular variable-viscosity vector PDE MMS; Pure Neumann compatibility and mean gauge; 2D mixed Robin MMS and boundary flux. Scope of linked resources: Solve a harmonic reentrant-corner field with actual2D P1 FEM; compare matched-DOF uniform/grading and separate smooth-square mesh distortion. Linked figures: L-corner P1 FEM: grading and separate mesh distortion; Annular variable-viscosity vector PDE MMS; Pure Neumann compatibility and mean gauge; 2D mixed Robin MMS and boundary flux; L-corner P1 FEM: grading and separate mesh distortion; Annular variable-viscosity vector PDE MMS; Pure Neumann compatibility and mean gauge; 2D mixed Robin MMS and boundary flux. Scope of linked resources: Representative test-problem figure; the problem page records conditions and provenance.",
         "keywords": [
           "chapter",
           "validation-mesh-boundary",
           "角特異性・曲線座標・Neumann／Robin境界",
-          "Corner singularities, curved coordinates and Neumann/Robin boundaries"
+          "Corner singularities, curved coordinates and Neumann/Robin boundaries",
+          "nma-chapter-validation-mesh-boundary"
         ]
       },
       "dataset_publisher": {
@@ -1156,12 +1179,36 @@
         "state": "Published"
       }
     },
+    "encoding": "UTF-8",
+    "formats": [
+      "JSON",
+      "Markdown"
+    ],
+    "product_type": "Data",
+    "schema_fields": [
+      "xCard",
+      "id",
+      "name",
+      "description",
+      "science",
+      "keywords",
+      "developed_by",
+      "persistent_id",
+      "relationships",
+      "io_contract",
+      "extension",
+      "atlas"
+    ],
     "supports_accessibility": "Yes",
     "supports_ai_usability": "No",
     "supports_discoverability": "Yes",
     "supports_governed_use": "No",
     "supports_interoperability": "No",
-    "supports_reusability": "No"
+    "supports_reusability": "No",
+    "use_governance": {
+      "policy_url": "https://hrkoyama.github.io/rights/",
+      "scope": "Consult original per-resource terms before reuse. No blanket permission for AI training or third-party redistribution is inferred."
+    }
   },
   "id": "nma-chapter-validation-mesh-boundary",
   "io_contract": {
@@ -1182,11 +1229,21 @@
     "chapter",
     "validation-mesh-boundary",
     "角特異性・曲線座標・Neumann／Robin境界",
-    "Corner singularities, curved coordinates and Neumann/Robin boundaries"
+    "Corner singularities, curved coordinates and Neumann/Robin boundaries",
+    "nma-chapter-validation-mesh-boundary"
   ],
   "last_updated": "2026-12-21",
+  "license": {
+    "name": "Per-resource terms; no blanket license asserted",
+    "spdx_id": "NOASSERTION",
+    "url": "https://hrkoyama.github.io/rights/"
+  },
   "name": "Corner singularities, curved coordinates and Neumann/Robin boundaries",
   "persistent_id": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#nma-chapter-validation-mesh-boundary",
+  "provider": {
+    "organization": "NaN — Numerical Methods Atlas",
+    "url": "https://hrkoyama.github.io/numerical-methods-atlas/"
+  },
   "relationships": [],
   "science": [
     "applied-mathematics",
@@ -1203,7 +1260,7 @@
 
 # Corner singularities, curved coordinates and Neumann/Robin boundaries
 
-Metadata record describing an atlas chapter resource. Source-preserving metadata for chapter validation-mesh-boundary. See the original record for evidence and limitations.
+NaN metadata entry for the chapter "Corner singularities, curved coordinates and Neumann/Robin boundaries". Linked methods: Continuous P1 Galerkin FEM; Q1 FEM for scalar diffusion and mapped vector BVPs; Centered spatial difference; Conjugate gradients; Centered spatial difference; Continuous P1 Galerkin FEM; Q1 FEM for scalar diffusion and mapped vector BVPs; Centered spatial difference; Conjugate gradients. Scope of linked resources: Assemble physical P1 gradients/areas, eliminate boundary data and solve sparse systems. Corner triangles use origin-based Duffy quadrature48/96. Linked equations: Poisson / Laplace equations; Variable-viscosity vector stress boundary-value problem; Poisson / Laplace equations; Poisson / Laplace equations; Variable-viscosity vector stress boundary-value problem; This execution’s formulation and conditions; Poisson / Laplace equations; This execution’s formulation and conditions; This execution’s formulation and conditions; This execution’s formulation and conditions. Scope of linked resources: Elliptic boundary-value problems: check sign conventions, iterative solvers, sparse matrices and boundaries. L-shaped[-1,1]² minus quadrantIV, theta0..3pi/2, analytic Dirichlet harmonic corner field. N8/16/32, fixed map x→x max(|x|,|y|). Separate unit-square sine MMS uses regular/warped grids. Linked references: L-corner P1 FEM: grading and separate mesh distortion — references and comparison conditions; L-corner singularity: harmonic field and separate smooth MMS; Annular variable-viscosity vector PDE MMS — references and comparison conditions; Annular vector-viscous MMS: force qualified by independent stress differentiation; Pure Neumann compatibility and mean gauge — references and comparison conditions; Pure Neumann: analytic field, compatibility and mean gauge; 2D mixed Robin MMS and boundary flux — references and comparison conditions; Mixed Robin: 2D analytic field and independent normal flux; L-corner singularity: harmonic field and separate smooth MMS; Annular vector-viscous MMS: force qualified by independent stress differentiation; Pure Neumann: analytic field, compatibility and mean gauge; Mixed Robin: 2D analytic field and independent normal flux; L-corner P1 FEM: grading and separate mesh distortion — references and checks; L-corner singularity: harmonic field and separate smooth MMS; Annular variable-viscosity vector PDE MMS — references and checks; Annular vector-viscous MMS: force qualified by independent stress differentiation; Pure Neumann compatibility and mean gauge — references and checks; Pure Neumann: analytic field, compatibility and mean gauge; 2D mixed Robin MMS and boundary flux — references and checks; Mixed Robin: 2D analytic field and independent normal flux. Scope of linked resources: Retain integrated L2/H1 errors, quadrature gaps, matched-DOF grading improvement, separate square/warp errors, minimum angle/aspect, estimated1-norm conditioning and true residuals. Linked code: L-corner P1 FEM: grading and separate mesh distortion; Annular variable-viscosity vector PDE MMS; Pure Neumann compatibility and mean gauge; 2D mixed Robin MMS and boundary flux. Scope of linked resources: Solve a harmonic reentrant-corner field with actual2D P1 FEM; compare matched-DOF uniform/grading and separate smooth-square mesh distortion. Linked figures: L-corner P1 FEM: grading and separate mesh distortion; Annular variable-viscosity vector PDE MMS; Pure Neumann compatibility and mean gauge; 2D mixed Robin MMS and boundary flux; L-corner P1 FEM: grading and separate mesh distortion; Annular variable-viscosity vector PDE MMS; Pure Neumann compatibility and mean gauge; 2D mixed Robin MMS and boundary flux. Scope of linked resources: Representative test-problem figure; the problem page records conditions and provenance.
 
 ## Identity and scope
 

@@ -2,9 +2,12 @@
 {
   "atlas": {
     "description": {
-      "en": "A finite map including odd-length padding and cropping; global orthogonality is not assumed for redundant extensions.",
+      "en": "Metadata record describing an atlas equation resource. A finite map including odd-length padding and cropping; global orthogonality is not assumed for redundant extensions.",
       "ja": "奇数長の追加標本と切戻しを含む有限写像です。冗長拡張全体の直交性は仮定しません。"
     },
+    "discovery_description_sources": [
+      "/atlas/name"
+    ],
     "legacy_id": "discrete-haar-transform",
     "metadata_author_scope": "Authors/contact describe the atlas metadata, not authorship of third-party publications or software.",
     "missing_metadata": [
@@ -19,6 +22,10 @@
     "name": {
       "en": "Discrete Haar transforms of finite signals",
       "ja": "有限長信号の離散Haar変換"
+    },
+    "original_metadata_description": {
+      "en": "A finite map including odd-length padding and cropping; global orthogonality is not assumed for redundant extensions.",
+      "ja": "奇数長の追加標本と切戻しを含む有限写像です。冗長拡張全体の直交性は仮定しません。"
     },
     "records": [
       {
@@ -76,6 +83,12 @@
         "access_level": "Open"
       }
     },
+    "citation": {
+      "scope": "Metadata entry; underlying sources retain their own authorship and citations.",
+      "title": "Discrete Haar transforms of finite signals",
+      "url": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#nma-equation-discrete-haar-transform"
+    },
+    "coverage": "Resource metadata for equation discrete-haar-transform. Original Japanese/English records and scientific evidence scope are retained.",
     "discoverability": {
       "authors": [
         {
@@ -138,12 +151,13 @@
         "updated_date": "2026-12-21"
       },
       "dataset_description": {
-        "dataset_summary": "Metadata record for equation discrete-haar-transform. Original scientific scope and rights are retained.",
+        "dataset_summary": "Metadata record describing an atlas equation resource. A finite map including odd-length padding and cropping; global orthogonality is not assumed for redundant extensions.",
         "keywords": [
           "equation",
           "discrete-haar-transform",
           "有限長信号の離散Haar変換",
-          "Discrete Haar transforms of finite signals"
+          "Discrete Haar transforms of finite signals",
+          "nma-equation-discrete-haar-transform"
         ]
       },
       "dataset_publisher": {
@@ -173,12 +187,36 @@
         "state": "Published"
       }
     },
+    "encoding": "UTF-8",
+    "formats": [
+      "JSON",
+      "Markdown"
+    ],
+    "product_type": "Data",
+    "schema_fields": [
+      "xCard",
+      "id",
+      "name",
+      "description",
+      "science",
+      "keywords",
+      "developed_by",
+      "persistent_id",
+      "relationships",
+      "io_contract",
+      "extension",
+      "atlas"
+    ],
     "supports_accessibility": "Yes",
     "supports_ai_usability": "No",
     "supports_discoverability": "Yes",
     "supports_governed_use": "No",
     "supports_interoperability": "No",
-    "supports_reusability": "No"
+    "supports_reusability": "No",
+    "use_governance": {
+      "policy_url": "https://hrkoyama.github.io/rights/",
+      "scope": "Consult original per-resource terms before reuse. No blanket permission for AI training or third-party redistribution is inferred."
+    }
   },
   "id": "nma-equation-discrete-haar-transform",
   "io_contract": {
@@ -199,11 +237,21 @@
     "equation",
     "discrete-haar-transform",
     "有限長信号の離散Haar変換",
-    "Discrete Haar transforms of finite signals"
+    "Discrete Haar transforms of finite signals",
+    "nma-equation-discrete-haar-transform"
   ],
   "last_updated": "2026-12-21",
+  "license": {
+    "name": "Per-resource terms; no blanket license asserted",
+    "spdx_id": "NOASSERTION",
+    "url": "https://hrkoyama.github.io/rights/"
+  },
   "name": "Discrete Haar transforms of finite signals",
   "persistent_id": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#nma-equation-discrete-haar-transform",
+  "provider": {
+    "organization": "NaN — Numerical Methods Atlas",
+    "url": "https://hrkoyama.github.io/numerical-methods-atlas/"
+  },
   "relationships": [
     {
       "target": "NMA-C-000070",

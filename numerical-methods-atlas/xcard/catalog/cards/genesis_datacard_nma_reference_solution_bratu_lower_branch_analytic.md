@@ -2,8 +2,16 @@
 {
   "atlas": {
     "description": {
-      "en": "Source-preserving metadata for reference-solution bratu-lower-branch-analytic. See the original record for evidence and limitations."
+      "en": "NaN metadata entry for the reference solution \"1D Bratu: Newton–GMRES on the lower branch\". Existing residual-decrease damped Newton and ILU(0)-GMRES. Analytic u=2log[cosh(β/2)/cosh(β(x−1/2))]. βtanh(β/2)<2 selects the lower branch and all initial unknowns are zero. Nonlinear tolerance is 1e-10 with at most 30 Newton iterations. Registration linking existing fixed inputs, analytic references, figures and verification records; no new scientific run. Finite-grid and finite-domain errors remain distinct from exact continuous solutions. Model identifier: bratu. Reference formula: u(x)=2 log[cosh(beta/2)/cosh(beta(x-1/2))], lambda=2 beta^2/cosh(beta/2)^2; beta=1. Published parameters: {\"beta\": 1, \"boundary_values\": [0, 0], \"branch\": \"lower\", \"domain\": [0, 1], \"initial_guess\": 0, \"interior_nodes\": [31, 63, 127], \"lambda_definition\": \"2*beta^2/cosh(beta/2)^2\", \"linear_solver\": \"gmres\", \"max_iterations\": 30, \"nonlinear_tolerance\": 1e-10}."
     },
+    "discovery_description_sources": [
+      "/atlas/name",
+      "/atlas/records/0/assumptions",
+      "/atlas/records/0/reference_scope",
+      "/atlas/records/0/model",
+      "/atlas/records/0/formula",
+      "/atlas/records/0/parameters"
+    ],
     "legacy_id": "bratu-lower-branch-analytic",
     "metadata_author_scope": "Authors/contact describe the atlas metadata, not authorship of third-party publications or software.",
     "missing_metadata": [
@@ -18,6 +26,9 @@
     "name": {
       "en": "1D Bratu: Newton–GMRES on the lower branch",
       "ja": "1次元Bratu：小さい枝のNewton–GMRES"
+    },
+    "original_metadata_description": {
+      "en": "Source-preserving metadata for reference-solution bratu-lower-branch-analytic. See the original record for evidence and limitations."
     },
     "records": [
       {
@@ -262,7 +273,7 @@
     },
     "verification_scope": "Metadata conversion only. Saved results are inherited evidence; no new scientific execution or full-text review."
   },
-  "description": "Metadata record describing an atlas reference-solution resource. Source-preserving metadata for reference-solution bratu-lower-branch-analytic. See the original record for evidence and limitations.",
+  "description": "NaN metadata entry for the reference solution \"1D Bratu: Newton–GMRES on the lower branch\". Existing residual-decrease damped Newton and ILU(0)-GMRES. Analytic u=2log[cosh(β/2)/cosh(β(x−1/2))]. βtanh(β/2)<2 selects the lower branch and all initial unknowns are zero. Nonlinear tolerance is 1e-10 with at most 30 Newton iterations. Registration linking existing fixed inputs, analytic references, figures and verification records; no new scientific run. Finite-grid and finite-domain errors remain distinct from exact continuous solutions. Model identifier: bratu. Reference formula: u(x)=2 log[cosh(beta/2)/cosh(beta(x-1/2))], lambda=2 beta^2/cosh(beta/2)^2; beta=1. Published parameters: {\"beta\": 1, \"boundary_values\": [0, 0], \"branch\": \"lower\", \"domain\": [0, 1], \"initial_guess\": 0, \"interior_nodes\": [31, 63, 127], \"lambda_definition\": \"2*beta^2/cosh(beta/2)^2\", \"linear_solver\": \"gmres\", \"max_iterations\": 30, \"nonlinear_tolerance\": 1e-10}.",
   "developed_by": [
     "Hiroshi Koyama (NaN metadata)"
   ],
@@ -275,6 +286,12 @@
         "access_level": "Open"
       }
     },
+    "citation": {
+      "scope": "Metadata entry; underlying sources retain their own authorship and citations.",
+      "title": "1D Bratu: Newton–GMRES on the lower branch",
+      "url": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#nma-reference-solution-bratu-lower-branch-analytic"
+    },
+    "coverage": "Resource metadata for reference-solution bratu-lower-branch-analytic. Original Japanese/English records and scientific evidence scope are retained.",
     "discoverability": {
       "authors": [
         {
@@ -337,12 +354,13 @@
         "updated_date": "2026-12-21"
       },
       "dataset_description": {
-        "dataset_summary": "Metadata record for reference-solution bratu-lower-branch-analytic. Original scientific scope and rights are retained.",
+        "dataset_summary": "NaN metadata entry for the reference solution \"1D Bratu: Newton–GMRES on the lower branch\". Existing residual-decrease damped Newton and ILU(0)-GMRES. Analytic u=2log[cosh(β/2)/cosh(β(x−1/2))]. βtanh(β/2)<2 selects the lower branch and all initial unknowns are zero. Nonlinear tolerance is 1e-10 with at most 30 Newton iterations. Registration linking existing fixed inputs, analytic references, figures and verification records; no new scientific run. Finite-grid and finite-domain errors remain distinct from exact continuous solutions. Model identifier: bratu. Reference formula: u(x)=2 log[cosh(beta/2)/cosh(beta(x-1/2))], lambda=2 beta^2/cosh(beta/2)^2; beta=1. Published parameters: {\"beta\": 1, \"boundary_values\": [0, 0], \"branch\": \"lower\", \"domain\": [0, 1], \"initial_guess\": 0, \"interior_nodes\": [31, 63, 127], \"lambda_definition\": \"2*beta^2/cosh(beta/2)^2\", \"linear_solver\": \"gmres\", \"max_iterations\": 30, \"nonlinear_tolerance\": 1e-10}.",
         "keywords": [
           "reference-solution",
           "bratu-lower-branch-analytic",
           "1次元Bratu：小さい枝のNewton–GMRES",
-          "1D Bratu: Newton–GMRES on the lower branch"
+          "1D Bratu: Newton–GMRES on the lower branch",
+          "nma-reference-solution-bratu-lower-branch-analytic"
         ]
       },
       "dataset_publisher": {
@@ -372,12 +390,36 @@
         "state": "Published"
       }
     },
+    "encoding": "UTF-8",
+    "formats": [
+      "JSON",
+      "Markdown"
+    ],
+    "product_type": "Data",
+    "schema_fields": [
+      "xCard",
+      "id",
+      "name",
+      "description",
+      "science",
+      "keywords",
+      "developed_by",
+      "persistent_id",
+      "relationships",
+      "io_contract",
+      "extension",
+      "atlas"
+    ],
     "supports_accessibility": "Yes",
     "supports_ai_usability": "No",
     "supports_discoverability": "Yes",
     "supports_governed_use": "No",
     "supports_interoperability": "No",
-    "supports_reusability": "No"
+    "supports_reusability": "No",
+    "use_governance": {
+      "policy_url": "https://hrkoyama.github.io/rights/",
+      "scope": "Consult original per-resource terms before reuse. No blanket permission for AI training or third-party redistribution is inferred."
+    }
   },
   "id": "nma-reference-solution-bratu-lower-branch-analytic",
   "io_contract": {
@@ -398,11 +440,21 @@
     "reference-solution",
     "bratu-lower-branch-analytic",
     "1次元Bratu：小さい枝のNewton–GMRES",
-    "1D Bratu: Newton–GMRES on the lower branch"
+    "1D Bratu: Newton–GMRES on the lower branch",
+    "nma-reference-solution-bratu-lower-branch-analytic"
   ],
   "last_updated": "2026-12-21",
+  "license": {
+    "name": "Per-resource terms; no blanket license asserted",
+    "spdx_id": "NOASSERTION",
+    "url": "https://hrkoyama.github.io/rights/"
+  },
   "name": "1D Bratu: Newton–GMRES on the lower branch",
   "persistent_id": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#nma-reference-solution-bratu-lower-branch-analytic",
+  "provider": {
+    "organization": "NaN — Numerical Methods Atlas",
+    "url": "https://hrkoyama.github.io/numerical-methods-atlas/"
+  },
   "relationships": [],
   "science": [
     "applied-mathematics",
@@ -419,7 +471,7 @@
 
 # 1D Bratu: Newton–GMRES on the lower branch
 
-Metadata record describing an atlas reference-solution resource. Source-preserving metadata for reference-solution bratu-lower-branch-analytic. See the original record for evidence and limitations.
+NaN metadata entry for the reference solution "1D Bratu: Newton–GMRES on the lower branch". Existing residual-decrease damped Newton and ILU(0)-GMRES. Analytic u=2log[cosh(β/2)/cosh(β(x−1/2))]. βtanh(β/2)<2 selects the lower branch and all initial unknowns are zero. Nonlinear tolerance is 1e-10 with at most 30 Newton iterations. Registration linking existing fixed inputs, analytic references, figures and verification records; no new scientific run. Finite-grid and finite-domain errors remain distinct from exact continuous solutions. Model identifier: bratu. Reference formula: u(x)=2 log[cosh(beta/2)/cosh(beta(x-1/2))], lambda=2 beta^2/cosh(beta/2)^2; beta=1. Published parameters: {"beta": 1, "boundary_values": [0, 0], "branch": "lower", "domain": [0, 1], "initial_guess": 0, "interior_nodes": [31, 63, 127], "lambda_definition": "2*beta^2/cosh(beta/2)^2", "linear_solver": "gmres", "max_iterations": 30, "nonlinear_tolerance": 1e-10}.
 
 ## Identity and scope
 

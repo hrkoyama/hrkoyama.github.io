@@ -2,8 +2,16 @@
 {
   "atlas": {
     "description": {
-      "en": "Source-preserving metadata for reference-solution circular-alfven-refinement. See the original record for evidence and limitations."
+      "en": "NaN metadata entry for the reference solution \"Circular Alfven wave: analytic full-state conserved cell means\". gamma5/3, periodic[0,1], rho1,p.1,Bx1,amplitude.1, speed1,T1,32/64/128 cells. Initialize/reference conserved analytic cell means; pressure recovered from means differs from constant pointwise pressure. Apply sinc(h) to transverse magnetic fields and momenta, retaining E=.66, and qualify against independent Gauss16 quadrature. The x-t picture shows one spatial dimension and saved times, not oblique2D propagation. Analytic conserved means qualified by independent point-function quadrature. Pressure recovered from averaged U differs from constant pointwise p.1. The selected aligned wave has last observed order1.62943; no exact second-order or general-MHD order claim. Model identifier: mhd. Reference formula: sinc(h)=sin(pi*h)/(pi*h); theta=2*pi*(x-t); (Bybar,Bzbar)=.1*sinc(h)*(cos(theta),sin(theta)); (mybar,mzbar)=-(Bybar,Bzbar); rhobar=Bxbar=1; Ebar=.66. Published parameters: {\"amplitude\": 0.1, \"finest_time_probe_steps\": 1024, \"gamma\": 1.6666666666666667, \"grids\": [32, 64, 128], \"representation\": \"analytic conserved cell means\", \"spatial_dimension\": 1, \"steps\": 512, \"time\": 1}."
     },
+    "discovery_description_sources": [
+      "/atlas/name",
+      "/atlas/records/0/assumptions",
+      "/atlas/records/0/reference_scope",
+      "/atlas/records/0/model",
+      "/atlas/records/0/formula",
+      "/atlas/records/0/parameters"
+    ],
     "legacy_id": "circular-alfven-refinement",
     "metadata_author_scope": "Authors/contact describe the atlas metadata, not authorship of third-party publications or software.",
     "missing_metadata": [
@@ -18,6 +26,9 @@
     "name": {
       "en": "Circular Alfven wave: analytic full-state conserved cell means",
       "ja": "円偏波Alfvén波：全保存変数の解析セル平均"
+    },
+    "original_metadata_description": {
+      "en": "Source-preserving metadata for reference-solution circular-alfven-refinement. See the original record for evidence and limitations."
     },
     "records": [
       {
@@ -184,7 +195,7 @@
     },
     "verification_scope": "Metadata conversion only. Saved results are inherited evidence; no new scientific execution or full-text review."
   },
-  "description": "Metadata record describing an atlas reference-solution resource. Source-preserving metadata for reference-solution circular-alfven-refinement. See the original record for evidence and limitations.",
+  "description": "NaN metadata entry for the reference solution \"Circular Alfven wave: analytic full-state conserved cell means\". gamma5/3, periodic[0,1], rho1,p.1,Bx1,amplitude.1, speed1,T1,32/64/128 cells. Initialize/reference conserved analytic cell means; pressure recovered from means differs from constant pointwise pressure. Apply sinc(h) to transverse magnetic fields and momenta, retaining E=.66, and qualify against independent Gauss16 quadrature. The x-t picture shows one spatial dimension and saved times, not oblique2D propagation. Analytic conserved means qualified by independent point-function quadrature. Pressure recovered from averaged U differs from constant pointwise p.1. The selected aligned wave has last observed order1.62943; no exact second-order or general-MHD order claim. Model identifier: mhd. Reference formula: sinc(h)=sin(pi*h)/(pi*h); theta=2*pi*(x-t); (Bybar,Bzbar)=.1*sinc(h)*(cos(theta),sin(theta)); (mybar,mzbar)=-(Bybar,Bzbar); rhobar=Bxbar=1; Ebar=.66. Published parameters: {\"amplitude\": 0.1, \"finest_time_probe_steps\": 1024, \"gamma\": 1.6666666666666667, \"grids\": [32, 64, 128], \"representation\": \"analytic conserved cell means\", \"spatial_dimension\": 1, \"steps\": 512, \"time\": 1}.",
   "developed_by": [
     "Hiroshi Koyama (NaN metadata)"
   ],
@@ -197,6 +208,12 @@
         "access_level": "Open"
       }
     },
+    "citation": {
+      "scope": "Metadata entry; underlying sources retain their own authorship and citations.",
+      "title": "Circular Alfven wave: analytic full-state conserved cell means",
+      "url": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#nma-reference-solution-circular-alfven-refinement"
+    },
+    "coverage": "Resource metadata for reference-solution circular-alfven-refinement. Original Japanese/English records and scientific evidence scope are retained.",
     "discoverability": {
       "authors": [
         {
@@ -259,12 +276,13 @@
         "updated_date": "2026-12-21"
       },
       "dataset_description": {
-        "dataset_summary": "Metadata record for reference-solution circular-alfven-refinement. Original scientific scope and rights are retained.",
+        "dataset_summary": "NaN metadata entry for the reference solution \"Circular Alfven wave: analytic full-state conserved cell means\". gamma5/3, periodic[0,1], rho1,p.1,Bx1,amplitude.1, speed1,T1,32/64/128 cells. Initialize/reference conserved analytic cell means; pressure recovered from means differs from constant pointwise pressure. Apply sinc(h) to transverse magnetic fields and momenta, retaining E=.66, and qualify against independent Gauss16 quadrature. The x-t picture shows one spatial dimension and saved times, not oblique2D propagation. Analytic conserved means qualified by independent point-function quadrature. Pressure recovered from averaged U differs from constant pointwise p.1. The selected aligned wave has last observed order1.62943; no exact second-order or general-MHD order claim. Model identifier: mhd. Reference formula: sinc(h)=sin(pi*h)/(pi*h); theta=2*pi*(x-t); (Bybar,Bzbar)=.1*sinc(h)*(cos(theta),sin(theta)); (mybar,mzbar)=-(Bybar,Bzbar); rhobar=Bxbar=1; Ebar=.66. Published parameters: {\"amplitude\": 0.1, \"finest_time_probe_steps\": 1024, \"gamma\": 1.6666666666666667, \"grids\": [32, 64, 128], \"representation\": \"analytic conserved cell means\", \"spatial_dimension\": 1, \"steps\": 512, \"time\": 1}.",
         "keywords": [
           "reference-solution",
           "circular-alfven-refinement",
           "円偏波Alfvén波：全保存変数の解析セル平均",
-          "Circular Alfven wave: analytic full-state conserved cell means"
+          "Circular Alfven wave: analytic full-state conserved cell means",
+          "nma-reference-solution-circular-alfven-refinement"
         ]
       },
       "dataset_publisher": {
@@ -294,12 +312,36 @@
         "state": "Published"
       }
     },
+    "encoding": "UTF-8",
+    "formats": [
+      "JSON",
+      "Markdown"
+    ],
+    "product_type": "Data",
+    "schema_fields": [
+      "xCard",
+      "id",
+      "name",
+      "description",
+      "science",
+      "keywords",
+      "developed_by",
+      "persistent_id",
+      "relationships",
+      "io_contract",
+      "extension",
+      "atlas"
+    ],
     "supports_accessibility": "Yes",
     "supports_ai_usability": "No",
     "supports_discoverability": "Yes",
     "supports_governed_use": "No",
     "supports_interoperability": "No",
-    "supports_reusability": "No"
+    "supports_reusability": "No",
+    "use_governance": {
+      "policy_url": "https://hrkoyama.github.io/rights/",
+      "scope": "Consult original per-resource terms before reuse. No blanket permission for AI training or third-party redistribution is inferred."
+    }
   },
   "id": "nma-reference-solution-circular-alfven-refinement",
   "io_contract": {
@@ -320,11 +362,21 @@
     "reference-solution",
     "circular-alfven-refinement",
     "円偏波Alfvén波：全保存変数の解析セル平均",
-    "Circular Alfven wave: analytic full-state conserved cell means"
+    "Circular Alfven wave: analytic full-state conserved cell means",
+    "nma-reference-solution-circular-alfven-refinement"
   ],
   "last_updated": "2026-12-21",
+  "license": {
+    "name": "Per-resource terms; no blanket license asserted",
+    "spdx_id": "NOASSERTION",
+    "url": "https://hrkoyama.github.io/rights/"
+  },
   "name": "Circular Alfven wave: analytic full-state conserved cell means",
   "persistent_id": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#nma-reference-solution-circular-alfven-refinement",
+  "provider": {
+    "organization": "NaN — Numerical Methods Atlas",
+    "url": "https://hrkoyama.github.io/numerical-methods-atlas/"
+  },
   "relationships": [],
   "science": [
     "applied-mathematics",
@@ -341,7 +393,7 @@
 
 # Circular Alfven wave: analytic full-state conserved cell means
 
-Metadata record describing an atlas reference-solution resource. Source-preserving metadata for reference-solution circular-alfven-refinement. See the original record for evidence and limitations.
+NaN metadata entry for the reference solution "Circular Alfven wave: analytic full-state conserved cell means". gamma5/3, periodic[0,1], rho1,p.1,Bx1,amplitude.1, speed1,T1,32/64/128 cells. Initialize/reference conserved analytic cell means; pressure recovered from means differs from constant pointwise pressure. Apply sinc(h) to transverse magnetic fields and momenta, retaining E=.66, and qualify against independent Gauss16 quadrature. The x-t picture shows one spatial dimension and saved times, not oblique2D propagation. Analytic conserved means qualified by independent point-function quadrature. Pressure recovered from averaged U differs from constant pointwise p.1. The selected aligned wave has last observed order1.62943; no exact second-order or general-MHD order claim. Model identifier: mhd. Reference formula: sinc(h)=sin(pi*h)/(pi*h); theta=2*pi*(x-t); (Bybar,Bzbar)=.1*sinc(h)*(cos(theta),sin(theta)); (mybar,mzbar)=-(Bybar,Bzbar); rhobar=Bxbar=1; Ebar=.66. Published parameters: {"amplitude": 0.1, "finest_time_probe_steps": 1024, "gamma": 1.6666666666666667, "grids": [32, 64, 128], "representation": "analytic conserved cell means", "spatial_dimension": 1, "steps": 512, "time": 1}.
 
 ## Identity and scope
 

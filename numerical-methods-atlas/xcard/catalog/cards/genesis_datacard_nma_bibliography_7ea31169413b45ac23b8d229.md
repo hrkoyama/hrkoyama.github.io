@@ -3,8 +3,16 @@
   "atlas": {
     "bibliographic_key": "10.1090/s0002-9939-1959-0108732-6",
     "description": {
-      "en": "Source-preserving metadata for bibliography 7ea31169413b45ac23b8d229. See the original record for evidence and limitations."
+      "en": "NaN metadata entry for the bibliography \"On the product of semi-groups of operators\". Authors as recorded: H. F. Trotter. Publication year: 1959. Publication venue: Proceedings of the American Mathematical Society. DOI: 10.1090/S0002-9939-1959-0108732-6. Recorded source review scope: AMS bibliographic record checked. Original semigroup product-limit reference; no audit of unbounded-operator hypotheses. Finite-dimensional order calculations are derived in the chapter. This is a bibliographic metadata record; it does not grant access or assert reproduction of the cited work."
     },
+    "discovery_description_sources": [
+      "/atlas/name",
+      "/atlas/records/0/author",
+      "/atlas/records/0/year",
+      "/atlas/records/0/journal",
+      "/atlas/records/0/doi",
+      "/atlas/records/0/source_review/scope"
+    ],
     "legacy_id": "7ea31169413b45ac23b8d229",
     "metadata_author_scope": "Authors/contact describe the atlas metadata, not authorship of third-party publications or software.",
     "missing_metadata": [
@@ -18,6 +26,9 @@
     },
     "name": {
       "en": "On the product of semi-groups of operators"
+    },
+    "original_metadata_description": {
+      "en": "Source-preserving metadata for bibliography 7ea31169413b45ac23b8d229. See the original record for evidence and limitations."
     },
     "records": [
       {
@@ -83,7 +94,7 @@
     "urls": {},
     "verification_scope": "Metadata conversion only. Saved results are inherited evidence; no new scientific execution or full-text review."
   },
-  "description": "Metadata record describing an atlas bibliography resource. Source-preserving metadata for bibliography 7ea31169413b45ac23b8d229. See the original record for evidence and limitations.",
+  "description": "NaN metadata entry for the bibliography \"On the product of semi-groups of operators\". Authors as recorded: H. F. Trotter. Publication year: 1959. Publication venue: Proceedings of the American Mathematical Society. DOI: 10.1090/S0002-9939-1959-0108732-6. Recorded source review scope: AMS bibliographic record checked. Original semigroup product-limit reference; no audit of unbounded-operator hypotheses. Finite-dimensional order calculations are derived in the chapter. This is a bibliographic metadata record; it does not grant access or assert reproduction of the cited work.",
   "developed_by": [
     "Hiroshi Koyama (NaN metadata)"
   ],
@@ -96,6 +107,12 @@
         "access_level": "Open"
       }
     },
+    "citation": {
+      "scope": "Metadata entry; underlying sources retain their own authorship and citations.",
+      "title": "On the product of semi-groups of operators",
+      "url": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#nma-bibliography-7ea31169413b45ac23b8d229"
+    },
+    "coverage": "Resource metadata for bibliography 7ea31169413b45ac23b8d229. Original Japanese/English records and scientific evidence scope are retained.",
     "discoverability": {
       "authors": [
         {
@@ -158,11 +175,12 @@
         "updated_date": "2026-12-21"
       },
       "dataset_description": {
-        "dataset_summary": "Metadata record for bibliography 7ea31169413b45ac23b8d229. Original scientific scope and rights are retained.",
+        "dataset_summary": "NaN metadata entry for the bibliography \"On the product of semi-groups of operators\". Authors as recorded: H. F. Trotter. Publication year: 1959. Publication venue: Proceedings of the American Mathematical Society. DOI: 10.1090/S0002-9939-1959-0108732-6. Recorded source review scope: AMS bibliographic record checked. Original semigroup product-limit reference; no audit of unbounded-operator hypotheses. Finite-dimensional order calculations are derived in the chapter. This is a bibliographic metadata record; it does not grant access or assert reproduction of the cited work.",
         "keywords": [
           "bibliography",
           "7ea31169413b45ac23b8d229",
-          "On the product of semi-groups of operators"
+          "On the product of semi-groups of operators",
+          "nma-bibliography-7ea31169413b45ac23b8d229"
         ]
       },
       "dataset_publisher": {
@@ -192,12 +210,36 @@
         "state": "Published"
       }
     },
+    "encoding": "UTF-8",
+    "formats": [
+      "JSON",
+      "Markdown"
+    ],
+    "product_type": "Data",
+    "schema_fields": [
+      "xCard",
+      "id",
+      "name",
+      "description",
+      "science",
+      "keywords",
+      "developed_by",
+      "persistent_id",
+      "relationships",
+      "io_contract",
+      "extension",
+      "atlas"
+    ],
     "supports_accessibility": "Yes",
     "supports_ai_usability": "No",
     "supports_discoverability": "Yes",
     "supports_governed_use": "No",
     "supports_interoperability": "No",
-    "supports_reusability": "No"
+    "supports_reusability": "No",
+    "use_governance": {
+      "policy_url": "https://hrkoyama.github.io/rights/",
+      "scope": "Consult original per-resource terms before reuse. No blanket permission for AI training or third-party redistribution is inferred."
+    }
   },
   "id": "nma-bibliography-7ea31169413b45ac23b8d229",
   "io_contract": {
@@ -217,11 +259,21 @@
   "keywords": [
     "bibliography",
     "7ea31169413b45ac23b8d229",
-    "On the product of semi-groups of operators"
+    "On the product of semi-groups of operators",
+    "nma-bibliography-7ea31169413b45ac23b8d229"
   ],
   "last_updated": "2026-12-21",
+  "license": {
+    "name": "Per-resource terms; no blanket license asserted",
+    "spdx_id": "NOASSERTION",
+    "url": "https://hrkoyama.github.io/rights/"
+  },
   "name": "On the product of semi-groups of operators",
   "persistent_id": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#nma-bibliography-7ea31169413b45ac23b8d229",
+  "provider": {
+    "organization": "NaN — Numerical Methods Atlas",
+    "url": "https://hrkoyama.github.io/numerical-methods-atlas/"
+  },
   "relationships": [],
   "science": [
     "applied-mathematics",
@@ -238,7 +290,7 @@
 
 # On the product of semi-groups of operators
 
-Metadata record describing an atlas bibliography resource. Source-preserving metadata for bibliography 7ea31169413b45ac23b8d229. See the original record for evidence and limitations.
+NaN metadata entry for the bibliography "On the product of semi-groups of operators". Authors as recorded: H. F. Trotter. Publication year: 1959. Publication venue: Proceedings of the American Mathematical Society. DOI: 10.1090/S0002-9939-1959-0108732-6. Recorded source review scope: AMS bibliographic record checked. Original semigroup product-limit reference; no audit of unbounded-operator hypotheses. Finite-dimensional order calculations are derived in the chapter. This is a bibliographic metadata record; it does not grant access or assert reproduction of the cited work.
 
 ## Identity and scope
 

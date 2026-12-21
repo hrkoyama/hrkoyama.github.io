@@ -2,8 +2,20 @@
 {
   "atlas": {
     "description": {
-      "en": "Source-preserving metadata for chapter validation-gravity-dynamics. See the original record for evidence and limitations."
+      "en": "NaN metadata entry for the chapter \"Gravitational trajectories: Kepler and softened finite particles\". Linked methods: Velocity Verlet / particle leapfrog; Velocity Verlet / particle leapfrog; Barnes–Hut octree; Velocity Verlet / particle leapfrog; Barnes–Hut octree. Scope of linked resources: Position-only kick-half/drift/kick-half; separate bracketed Kepler root and analytic velocities. Original central-force KDK Verlet. Fixed, replayed and regenerated schedules are distinct. Positive radial crossings of cubic Hermite trajectories are localized by brentq. Linked equations: Gravitational particle model; Kepler two-body problem; Hamiltonian systems and oscillators; Gravitational particle model; This execution’s formulation and conditions; Gravitational particle model; This execution’s formulation and conditions. Scope of linked resources: Isolated Plummer-softened forces and periodic mean-subtracted Poisson are distinct boundary problems. Public examples check static forces and kernels, not coupled self-gravitating flow evolution. G=M=a1,e.4,masses.6/.4,epsilon0,128/256/512steps,initialCOM/P0. a=mu=reduced mass=1, without softening. One-period runs use 512/1024/2048 steps; ten-period controls use h0=2π/2048. Variable steps use h=h0|q| at the current state, with only the final step shortened to the physical endpoint. Linked references: Unsoftened Kepler two-body time error — references and comparison conditions; Unsoftened Kepler two-body time error; Kepler eccentricity and time-step controls; Short-time32body dynamics from a cold Plummer-density sample — references and comparison conditions; Short-time32body dynamics from a cold Plummer-density sample; Unsoftened Kepler two-body time error; Short-time32body dynamics from a cold Plummer-density sample; Unsoftened Kepler two-body time error — references and checks; Unsoftened Kepler two-body time error; Kepler eccentricity and time-step controls; Short-time32body dynamics from a cold Plummer-density sample — references and checks; Short-time32body dynamics from a cold Plummer-density sample. Scope of linked resources: Time refinement/phase, synchronized all-step energy,P/L/COM,independent pair force and root residuals. An independent Kepler-equation family, qualified with brentq and bisection, supports 92 main decisions: full-state error, energy/angular momentum, at least eight periapses, finite-window order and reversal defects. Scope of linked resources: Advance an unequal-mass binary for one orbit with KDK and compare independent Kepler positions/velocities and conservation. Linked figures: Unsoftened Kepler two-body time error; Short-time32body dynamics from a cold Plummer-density sample; Unsoftened Kepler two-body time error; Short-time32body dynamics from a cold Plummer-density sample. Scope of linked resources: Representative test-problem figure; the problem page records conditions and provenance."
     },
+    "discovery_description_sources": [
+      "/atlas/name",
+      "/atlas/records/0/resource_navigation/groups/methods",
+      "/atlas/records/0/resource_navigation/groups/methods",
+      "/atlas/records/0/resource_navigation/groups/equations",
+      "/atlas/records/0/resource_navigation/groups/equations",
+      "/atlas/records/0/resource_navigation/groups/references",
+      "/atlas/records/0/resource_navigation/groups/references",
+      "/atlas/records/0/resource_navigation/groups/code",
+      "/atlas/records/0/resource_navigation/groups/figures",
+      "/atlas/records/0/resource_navigation/groups/figures"
+    ],
     "legacy_id": "validation-gravity-dynamics",
     "metadata_author_scope": "Authors/contact describe the atlas metadata, not authorship of third-party publications or software.",
     "missing_metadata": [
@@ -18,6 +30,9 @@
     "name": {
       "en": "Gravitational trajectories: Kepler and softened finite particles",
       "ja": "重力軌道：Keplerと軟化有限粒子"
+    },
+    "original_metadata_description": {
+      "en": "Source-preserving metadata for chapter validation-gravity-dynamics. See the original record for evidence and limitations."
     },
     "records": [
       {
@@ -682,7 +697,7 @@
     },
     "verification_scope": "Metadata conversion only. Saved results are inherited evidence; no new scientific execution or full-text review."
   },
-  "description": "Metadata record describing an atlas chapter resource. Source-preserving metadata for chapter validation-gravity-dynamics. See the original record for evidence and limitations.",
+  "description": "NaN metadata entry for the chapter \"Gravitational trajectories: Kepler and softened finite particles\". Linked methods: Velocity Verlet / particle leapfrog; Velocity Verlet / particle leapfrog; Barnes–Hut octree; Velocity Verlet / particle leapfrog; Barnes–Hut octree. Scope of linked resources: Position-only kick-half/drift/kick-half; separate bracketed Kepler root and analytic velocities. Original central-force KDK Verlet. Fixed, replayed and regenerated schedules are distinct. Positive radial crossings of cubic Hermite trajectories are localized by brentq. Linked equations: Gravitational particle model; Kepler two-body problem; Hamiltonian systems and oscillators; Gravitational particle model; This execution’s formulation and conditions; Gravitational particle model; This execution’s formulation and conditions. Scope of linked resources: Isolated Plummer-softened forces and periodic mean-subtracted Poisson are distinct boundary problems. Public examples check static forces and kernels, not coupled self-gravitating flow evolution. G=M=a1,e.4,masses.6/.4,epsilon0,128/256/512steps,initialCOM/P0. a=mu=reduced mass=1, without softening. One-period runs use 512/1024/2048 steps; ten-period controls use h0=2π/2048. Variable steps use h=h0|q| at the current state, with only the final step shortened to the physical endpoint. Linked references: Unsoftened Kepler two-body time error — references and comparison conditions; Unsoftened Kepler two-body time error; Kepler eccentricity and time-step controls; Short-time32body dynamics from a cold Plummer-density sample — references and comparison conditions; Short-time32body dynamics from a cold Plummer-density sample; Unsoftened Kepler two-body time error; Short-time32body dynamics from a cold Plummer-density sample; Unsoftened Kepler two-body time error — references and checks; Unsoftened Kepler two-body time error; Kepler eccentricity and time-step controls; Short-time32body dynamics from a cold Plummer-density sample — references and checks; Short-time32body dynamics from a cold Plummer-density sample. Scope of linked resources: Time refinement/phase, synchronized all-step energy,P/L/COM,independent pair force and root residuals. An independent Kepler-equation family, qualified with brentq and bisection, supports 92 main decisions: full-state error, energy/angular momentum, at least eight periapses, finite-window order and reversal defects. Scope of linked resources: Advance an unequal-mass binary for one orbit with KDK and compare independent Kepler positions/velocities and conservation. Linked figures: Unsoftened Kepler two-body time error; Short-time32body dynamics from a cold Plummer-density sample; Unsoftened Kepler two-body time error; Short-time32body dynamics from a cold Plummer-density sample. Scope of linked resources: Representative test-problem figure; the problem page records conditions and provenance.",
   "developed_by": [
     "Hiroshi Koyama (NaN metadata)"
   ],
@@ -695,6 +710,12 @@
         "access_level": "Open"
       }
     },
+    "citation": {
+      "scope": "Metadata entry; underlying sources retain their own authorship and citations.",
+      "title": "Gravitational trajectories: Kepler and softened finite particles",
+      "url": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#nma-chapter-validation-gravity-dynamics"
+    },
+    "coverage": "Resource metadata for chapter validation-gravity-dynamics. Original Japanese/English records and scientific evidence scope are retained.",
     "discoverability": {
       "authors": [
         {
@@ -757,12 +778,13 @@
         "updated_date": "2026-12-21"
       },
       "dataset_description": {
-        "dataset_summary": "Metadata record for chapter validation-gravity-dynamics. Original scientific scope and rights are retained.",
+        "dataset_summary": "NaN metadata entry for the chapter \"Gravitational trajectories: Kepler and softened finite particles\". Linked methods: Velocity Verlet / particle leapfrog; Velocity Verlet / particle leapfrog; Barnes–Hut octree; Velocity Verlet / particle leapfrog; Barnes–Hut octree. Scope of linked resources: Position-only kick-half/drift/kick-half; separate bracketed Kepler root and analytic velocities. Original central-force KDK Verlet. Fixed, replayed and regenerated schedules are distinct. Positive radial crossings of cubic Hermite trajectories are localized by brentq. Linked equations: Gravitational particle model; Kepler two-body problem; Hamiltonian systems and oscillators; Gravitational particle model; This execution’s formulation and conditions; Gravitational particle model; This execution’s formulation and conditions. Scope of linked resources: Isolated Plummer-softened forces and periodic mean-subtracted Poisson are distinct boundary problems. Public examples check static forces and kernels, not coupled self-gravitating flow evolution. G=M=a1,e.4,masses.6/.4,epsilon0,128/256/512steps,initialCOM/P0. a=mu=reduced mass=1, without softening. One-period runs use 512/1024/2048 steps; ten-period controls use h0=2π/2048. Variable steps use h=h0|q| at the current state, with only the final step shortened to the physical endpoint. Linked references: Unsoftened Kepler two-body time error — references and comparison conditions; Unsoftened Kepler two-body time error; Kepler eccentricity and time-step controls; Short-time32body dynamics from a cold Plummer-density sample — references and comparison conditions; Short-time32body dynamics from a cold Plummer-density sample; Unsoftened Kepler two-body time error; Short-time32body dynamics from a cold Plummer-density sample; Unsoftened Kepler two-body time error — references and checks; Unsoftened Kepler two-body time error; Kepler eccentricity and time-step controls; Short-time32body dynamics from a cold Plummer-density sample — references and checks; Short-time32body dynamics from a cold Plummer-density sample. Scope of linked resources: Time refinement/phase, synchronized all-step energy,P/L/COM,independent pair force and root residuals. An independent Kepler-equation family, qualified with brentq and bisection, supports 92 main decisions: full-state error, energy/angular momentum, at least eight periapses, finite-window order and reversal defects. Scope of linked resources: Advance an unequal-mass binary for one orbit with KDK and compare independent Kepler positions/velocities and conservation. Linked figures: Unsoftened Kepler two-body time error; Short-time32body dynamics from a cold Plummer-density sample; Unsoftened Kepler two-body time error; Short-time32body dynamics from a cold Plummer-density sample. Scope of linked resources: Representative test-problem figure; the problem page records conditions and provenance.",
         "keywords": [
           "chapter",
           "validation-gravity-dynamics",
           "重力軌道：Keplerと軟化有限粒子",
-          "Gravitational trajectories: Kepler and softened finite particles"
+          "Gravitational trajectories: Kepler and softened finite particles",
+          "nma-chapter-validation-gravity-dynamics"
         ]
       },
       "dataset_publisher": {
@@ -792,12 +814,36 @@
         "state": "Published"
       }
     },
+    "encoding": "UTF-8",
+    "formats": [
+      "JSON",
+      "Markdown"
+    ],
+    "product_type": "Data",
+    "schema_fields": [
+      "xCard",
+      "id",
+      "name",
+      "description",
+      "science",
+      "keywords",
+      "developed_by",
+      "persistent_id",
+      "relationships",
+      "io_contract",
+      "extension",
+      "atlas"
+    ],
     "supports_accessibility": "Yes",
     "supports_ai_usability": "No",
     "supports_discoverability": "Yes",
     "supports_governed_use": "No",
     "supports_interoperability": "No",
-    "supports_reusability": "No"
+    "supports_reusability": "No",
+    "use_governance": {
+      "policy_url": "https://hrkoyama.github.io/rights/",
+      "scope": "Consult original per-resource terms before reuse. No blanket permission for AI training or third-party redistribution is inferred."
+    }
   },
   "id": "nma-chapter-validation-gravity-dynamics",
   "io_contract": {
@@ -818,11 +864,21 @@
     "chapter",
     "validation-gravity-dynamics",
     "重力軌道：Keplerと軟化有限粒子",
-    "Gravitational trajectories: Kepler and softened finite particles"
+    "Gravitational trajectories: Kepler and softened finite particles",
+    "nma-chapter-validation-gravity-dynamics"
   ],
   "last_updated": "2026-12-21",
+  "license": {
+    "name": "Per-resource terms; no blanket license asserted",
+    "spdx_id": "NOASSERTION",
+    "url": "https://hrkoyama.github.io/rights/"
+  },
   "name": "Gravitational trajectories: Kepler and softened finite particles",
   "persistent_id": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#nma-chapter-validation-gravity-dynamics",
+  "provider": {
+    "organization": "NaN — Numerical Methods Atlas",
+    "url": "https://hrkoyama.github.io/numerical-methods-atlas/"
+  },
   "relationships": [],
   "science": [
     "applied-mathematics",
@@ -839,7 +895,7 @@
 
 # Gravitational trajectories: Kepler and softened finite particles
 
-Metadata record describing an atlas chapter resource. Source-preserving metadata for chapter validation-gravity-dynamics. See the original record for evidence and limitations.
+NaN metadata entry for the chapter "Gravitational trajectories: Kepler and softened finite particles". Linked methods: Velocity Verlet / particle leapfrog; Velocity Verlet / particle leapfrog; Barnes–Hut octree; Velocity Verlet / particle leapfrog; Barnes–Hut octree. Scope of linked resources: Position-only kick-half/drift/kick-half; separate bracketed Kepler root and analytic velocities. Original central-force KDK Verlet. Fixed, replayed and regenerated schedules are distinct. Positive radial crossings of cubic Hermite trajectories are localized by brentq. Linked equations: Gravitational particle model; Kepler two-body problem; Hamiltonian systems and oscillators; Gravitational particle model; This execution’s formulation and conditions; Gravitational particle model; This execution’s formulation and conditions. Scope of linked resources: Isolated Plummer-softened forces and periodic mean-subtracted Poisson are distinct boundary problems. Public examples check static forces and kernels, not coupled self-gravitating flow evolution. G=M=a1,e.4,masses.6/.4,epsilon0,128/256/512steps,initialCOM/P0. a=mu=reduced mass=1, without softening. One-period runs use 512/1024/2048 steps; ten-period controls use h0=2π/2048. Variable steps use h=h0|q| at the current state, with only the final step shortened to the physical endpoint. Linked references: Unsoftened Kepler two-body time error — references and comparison conditions; Unsoftened Kepler two-body time error; Kepler eccentricity and time-step controls; Short-time32body dynamics from a cold Plummer-density sample — references and comparison conditions; Short-time32body dynamics from a cold Plummer-density sample; Unsoftened Kepler two-body time error; Short-time32body dynamics from a cold Plummer-density sample; Unsoftened Kepler two-body time error — references and checks; Unsoftened Kepler two-body time error; Kepler eccentricity and time-step controls; Short-time32body dynamics from a cold Plummer-density sample — references and checks; Short-time32body dynamics from a cold Plummer-density sample. Scope of linked resources: Time refinement/phase, synchronized all-step energy,P/L/COM,independent pair force and root residuals. An independent Kepler-equation family, qualified with brentq and bisection, supports 92 main decisions: full-state error, energy/angular momentum, at least eight periapses, finite-window order and reversal defects. Scope of linked resources: Advance an unequal-mass binary for one orbit with KDK and compare independent Kepler positions/velocities and conservation. Linked figures: Unsoftened Kepler two-body time error; Short-time32body dynamics from a cold Plummer-density sample; Unsoftened Kepler two-body time error; Short-time32body dynamics from a cold Plummer-density sample. Scope of linked resources: Representative test-problem figure; the problem page records conditions and provenance.
 
 ## Identity and scope
 

@@ -2,8 +2,14 @@
 {
   "atlas": {
     "description": {
-      "en": "Source-preserving metadata for source code/quantum-atoms/2026-11-21/quantum-atoms-2026-11-21.zip. See the original record for evidence and limitations."
+      "en": "NaN metadata entry for the source \"Shared numerical-methods package\". Persistent source revision: 00. Published source bindings (selected paths): code/quantum-atoms/2026-11-21/atomic_radial.py; code/quantum-atoms/2026-11-21/reference_pyscf.py; code/quantum-atoms/2026-11-21/run.py; code/quantum-atoms/2026-11-21/test_atomic_radial.py. Explicitly associated problem records: Helium ground state: closed-shell HF and exchange-only LDA; Hydrogenic radial eigenproblems. Bindings retain their own hashes and historical revision; this entry does not run the code."
     },
+    "discovery_description_sources": [
+      "/atlas/name",
+      "/atlas/records/0/current_revision",
+      "/atlas/records/0/revisions",
+      "/atlas/records/0/revisions"
+    ],
     "identity": {
       "current_revision": "00",
       "id": "NMA-S-000015",
@@ -87,6 +93,9 @@
     "name": {
       "en": "Shared numerical-methods package",
       "ja": "共通数値計算パッケージ"
+    },
+    "original_metadata_description": {
+      "en": "Source-preserving metadata for source code/quantum-atoms/2026-11-21/quantum-atoms-2026-11-21.zip. See the original record for evidence and limitations."
     },
     "records": [
       {
@@ -179,7 +188,7 @@
     "urls": {},
     "verification_scope": "Metadata conversion only. Saved results are inherited evidence; no new scientific execution or full-text review."
   },
-  "description": "Metadata record describing an atlas source resource. Source-preserving metadata for source code/quantum-atoms/2026-11-21/quantum-atoms-2026-11-21.zip. See the original record for evidence and limitations.",
+  "description": "NaN metadata entry for the source \"Shared numerical-methods package\". Persistent source revision: 00. Published source bindings (selected paths): code/quantum-atoms/2026-11-21/atomic_radial.py; code/quantum-atoms/2026-11-21/reference_pyscf.py; code/quantum-atoms/2026-11-21/run.py; code/quantum-atoms/2026-11-21/test_atomic_radial.py. Explicitly associated problem records: Helium ground state: closed-shell HF and exchange-only LDA; Hydrogenic radial eigenproblems. Bindings retain their own hashes and historical revision; this entry does not run the code.",
   "developed_by": [
     "Hiroshi Koyama (NaN metadata)"
   ],
@@ -192,6 +201,12 @@
         "access_level": "Open"
       }
     },
+    "citation": {
+      "scope": "Metadata entry; underlying sources retain their own authorship and citations.",
+      "title": "Shared numerical-methods package",
+      "url": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#NMA-S-000015"
+    },
+    "coverage": "Resource metadata for source code/quantum-atoms/2026-11-21/quantum-atoms-2026-11-21.zip. Original Japanese/English records and scientific evidence scope are retained.",
     "discoverability": {
       "authors": [
         {
@@ -254,12 +269,13 @@
         "updated_date": "2026-12-21"
       },
       "dataset_description": {
-        "dataset_summary": "Metadata record for source code/quantum-atoms/2026-11-21/quantum-atoms-2026-11-21.zip. Original scientific scope and rights are retained.",
+        "dataset_summary": "NaN metadata entry for the source \"Shared numerical-methods package\". Persistent source revision: 00. Published source bindings (selected paths): code/quantum-atoms/2026-11-21/atomic_radial.py; code/quantum-atoms/2026-11-21/reference_pyscf.py; code/quantum-atoms/2026-11-21/run.py; code/quantum-atoms/2026-11-21/test_atomic_radial.py. Explicitly associated problem records: Helium ground state: closed-shell HF and exchange-only LDA; Hydrogenic radial eigenproblems. Bindings retain their own hashes and historical revision; this entry does not run the code.",
         "keywords": [
           "source",
           "code/quantum-atoms/2026-11-21/quantum-atoms-2026-11-21.zip",
           "共通数値計算パッケージ",
-          "Shared numerical-methods package"
+          "Shared numerical-methods package",
+          "NMA-S-000015"
         ]
       },
       "dataset_publisher": {
@@ -289,12 +305,36 @@
         "state": "Published"
       }
     },
+    "encoding": "UTF-8",
+    "formats": [
+      "JSON",
+      "Markdown"
+    ],
+    "product_type": "Data",
+    "schema_fields": [
+      "xCard",
+      "id",
+      "name",
+      "description",
+      "science",
+      "keywords",
+      "developed_by",
+      "persistent_id",
+      "relationships",
+      "io_contract",
+      "extension",
+      "atlas"
+    ],
     "supports_accessibility": "Yes",
     "supports_ai_usability": "No",
     "supports_discoverability": "Yes",
     "supports_governed_use": "No",
     "supports_interoperability": "No",
-    "supports_reusability": "No"
+    "supports_reusability": "No",
+    "use_governance": {
+      "policy_url": "https://hrkoyama.github.io/rights/",
+      "scope": "Consult original per-resource terms before reuse. No blanket permission for AI training or third-party redistribution is inferred."
+    }
   },
   "id": "NMA-S-000015",
   "io_contract": {
@@ -315,11 +355,21 @@
     "source",
     "code/quantum-atoms/2026-11-21/quantum-atoms-2026-11-21.zip",
     "共通数値計算パッケージ",
-    "Shared numerical-methods package"
+    "Shared numerical-methods package",
+    "NMA-S-000015"
   ],
   "last_updated": "2026-12-21",
+  "license": {
+    "name": "Per-resource terms; no blanket license asserted",
+    "spdx_id": "NOASSERTION",
+    "url": "https://hrkoyama.github.io/rights/"
+  },
   "name": "Shared numerical-methods package",
   "persistent_id": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#NMA-S-000015",
+  "provider": {
+    "organization": "NaN — Numerical Methods Atlas",
+    "url": "https://hrkoyama.github.io/numerical-methods-atlas/"
+  },
   "relationships": [
     {
       "target": "NMA-P-000060",
@@ -347,7 +397,7 @@
 
 # Shared numerical-methods package
 
-Metadata record describing an atlas source resource. Source-preserving metadata for source code/quantum-atoms/2026-11-21/quantum-atoms-2026-11-21.zip. See the original record for evidence and limitations.
+NaN metadata entry for the source "Shared numerical-methods package". Persistent source revision: 00. Published source bindings (selected paths): code/quantum-atoms/2026-11-21/atomic_radial.py; code/quantum-atoms/2026-11-21/reference_pyscf.py; code/quantum-atoms/2026-11-21/run.py; code/quantum-atoms/2026-11-21/test_atomic_radial.py. Explicitly associated problem records: Helium ground state: closed-shell HF and exchange-only LDA; Hydrogenic radial eigenproblems. Bindings retain their own hashes and historical revision; this entry does not run the code.
 
 ## Identity and scope
 

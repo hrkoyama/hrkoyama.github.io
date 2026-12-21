@@ -2,8 +2,21 @@
 {
   "atlas": {
     "description": {
-      "en": "Source-preserving metadata for chapter validation-moving-waves. See the original record for evidence and limitations."
+      "en": "NaN metadata entry for the chapter \"Nonuniform ALE transport and2D rotating shallow-water waves\". Linked methods: ALE uniform-state / geometric-conservation model; Upwind finite differences; Heun / SSPRK(2,2); Centered spatial difference; Classical RK4; ALE uniform-state / geometric-conservation model; Upwind finite differences; Heun / SSPRK(2,2); Centered spatial difference; Classical RK4. Scope of linked resources: Upwind relative flux(a-w)q advances actual masses with identical predictor/corrector face geometry; record stage volumes and Courant numbers. Linked equations: ALE scalar conservation on moving cells; Linear rotating shallow-water equations; ALE scalar conservation on moving cells; Linear rotating shallow-water equations; This execution’s formulation and conditions; This execution’s formulation and conditions. Scope of linked resources: Prescribed nonuniform face positions and cell masses share Heun stages. Evaluate geometric conservation and nonuniform-wave transport separately; this is not an Euler-fluid Lagrange/remap scheme. Periodic unit interval, speed.7,q0=1+.2sin(2pi x), grid speed .2sin(2pi xi)cos(2pi t),N40/80/160,T1. Separate N40,T.25 time series32/64/128steps. Linked references: ALE scalar transport on genuinely nonuniform moving cells — references and comparison conditions; ALE: analytic moving-cell integrals and separate time reference; Actual2D C-grid rotating shallow-water time advance — references and comparison conditions; C-grid: continuous Fourier solution and discrete-symbol exponential; ALE: analytic moving-cell integrals and separate time reference; C-grid: continuous Fourier solution and discrete-symbol exponential; ALE scalar transport on genuinely nonuniform moving cells — references and checks; ALE: analytic moving-cell integrals and separate time reference; Actual2D C-grid rotating shallow-water time advance — references and checks; C-grid: continuous Fourier solution and discrete-symbol exponential. Scope of linked resources: Separate analytic moving-cell-integral error, global/stage mass, constant GCL and geometry error. Qualify an independent DOP853 integration of the same FV ODE with two tolerances. Linked code: ALE scalar transport on genuinely nonuniform moving cells; Actual2D C-grid rotating shallow-water time advance. Scope of linked resources: Advance cell integrals and face positions with identical Heun stages, transporting a nonuniform analytic wave beyond a uniform GCL check. Linked figures: ALE scalar transport on genuinely nonuniform moving cells; Actual2D C-grid rotating shallow-water time advance; ALE scalar transport on genuinely nonuniform moving cells; Actual2D C-grid rotating shallow-water time advance. Scope of linked resources: Representative test-problem figure; the problem page records conditions and provenance."
     },
+    "discovery_description_sources": [
+      "/atlas/name",
+      "/atlas/records/0/resource_navigation/groups/methods",
+      "/atlas/records/0/resource_navigation/groups/methods",
+      "/atlas/records/0/resource_navigation/groups/equations",
+      "/atlas/records/0/resource_navigation/groups/equations",
+      "/atlas/records/0/resource_navigation/groups/references",
+      "/atlas/records/0/resource_navigation/groups/references",
+      "/atlas/records/0/resource_navigation/groups/code",
+      "/atlas/records/0/resource_navigation/groups/code",
+      "/atlas/records/0/resource_navigation/groups/figures",
+      "/atlas/records/0/resource_navigation/groups/figures"
+    ],
     "legacy_id": "validation-moving-waves",
     "metadata_author_scope": "Authors/contact describe the atlas metadata, not authorship of third-party publications or software.",
     "missing_metadata": [
@@ -18,6 +31,9 @@
     "name": {
       "en": "Nonuniform ALE transport and2D rotating shallow-water waves",
       "ja": "非一様ALE輸送・2次元回転浅水波"
+    },
+    "original_metadata_description": {
+      "en": "Source-preserving metadata for chapter validation-moving-waves. See the original record for evidence and limitations."
     },
     "records": [
       {
@@ -687,7 +703,7 @@
     },
     "verification_scope": "Metadata conversion only. Saved results are inherited evidence; no new scientific execution or full-text review."
   },
-  "description": "Metadata record describing an atlas chapter resource. Source-preserving metadata for chapter validation-moving-waves. See the original record for evidence and limitations.",
+  "description": "NaN metadata entry for the chapter \"Nonuniform ALE transport and2D rotating shallow-water waves\". Linked methods: ALE uniform-state / geometric-conservation model; Upwind finite differences; Heun / SSPRK(2,2); Centered spatial difference; Classical RK4; ALE uniform-state / geometric-conservation model; Upwind finite differences; Heun / SSPRK(2,2); Centered spatial difference; Classical RK4. Scope of linked resources: Upwind relative flux(a-w)q advances actual masses with identical predictor/corrector face geometry; record stage volumes and Courant numbers. Linked equations: ALE scalar conservation on moving cells; Linear rotating shallow-water equations; ALE scalar conservation on moving cells; Linear rotating shallow-water equations; This execution’s formulation and conditions; This execution’s formulation and conditions. Scope of linked resources: Prescribed nonuniform face positions and cell masses share Heun stages. Evaluate geometric conservation and nonuniform-wave transport separately; this is not an Euler-fluid Lagrange/remap scheme. Periodic unit interval, speed.7,q0=1+.2sin(2pi x), grid speed .2sin(2pi xi)cos(2pi t),N40/80/160,T1. Separate N40,T.25 time series32/64/128steps. Linked references: ALE scalar transport on genuinely nonuniform moving cells — references and comparison conditions; ALE: analytic moving-cell integrals and separate time reference; Actual2D C-grid rotating shallow-water time advance — references and comparison conditions; C-grid: continuous Fourier solution and discrete-symbol exponential; ALE: analytic moving-cell integrals and separate time reference; C-grid: continuous Fourier solution and discrete-symbol exponential; ALE scalar transport on genuinely nonuniform moving cells — references and checks; ALE: analytic moving-cell integrals and separate time reference; Actual2D C-grid rotating shallow-water time advance — references and checks; C-grid: continuous Fourier solution and discrete-symbol exponential. Scope of linked resources: Separate analytic moving-cell-integral error, global/stage mass, constant GCL and geometry error. Qualify an independent DOP853 integration of the same FV ODE with two tolerances. Linked code: ALE scalar transport on genuinely nonuniform moving cells; Actual2D C-grid rotating shallow-water time advance. Scope of linked resources: Advance cell integrals and face positions with identical Heun stages, transporting a nonuniform analytic wave beyond a uniform GCL check. Linked figures: ALE scalar transport on genuinely nonuniform moving cells; Actual2D C-grid rotating shallow-water time advance; ALE scalar transport on genuinely nonuniform moving cells; Actual2D C-grid rotating shallow-water time advance. Scope of linked resources: Representative test-problem figure; the problem page records conditions and provenance.",
   "developed_by": [
     "Hiroshi Koyama (NaN metadata)"
   ],
@@ -700,6 +716,12 @@
         "access_level": "Open"
       }
     },
+    "citation": {
+      "scope": "Metadata entry; underlying sources retain their own authorship and citations.",
+      "title": "Nonuniform ALE transport and2D rotating shallow-water waves",
+      "url": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#nma-chapter-validation-moving-waves"
+    },
+    "coverage": "Resource metadata for chapter validation-moving-waves. Original Japanese/English records and scientific evidence scope are retained.",
     "discoverability": {
       "authors": [
         {
@@ -762,12 +784,13 @@
         "updated_date": "2026-12-21"
       },
       "dataset_description": {
-        "dataset_summary": "Metadata record for chapter validation-moving-waves. Original scientific scope and rights are retained.",
+        "dataset_summary": "NaN metadata entry for the chapter \"Nonuniform ALE transport and2D rotating shallow-water waves\". Linked methods: ALE uniform-state / geometric-conservation model; Upwind finite differences; Heun / SSPRK(2,2); Centered spatial difference; Classical RK4; ALE uniform-state / geometric-conservation model; Upwind finite differences; Heun / SSPRK(2,2); Centered spatial difference; Classical RK4. Scope of linked resources: Upwind relative flux(a-w)q advances actual masses with identical predictor/corrector face geometry; record stage volumes and Courant numbers. Linked equations: ALE scalar conservation on moving cells; Linear rotating shallow-water equations; ALE scalar conservation on moving cells; Linear rotating shallow-water equations; This execution’s formulation and conditions; This execution’s formulation and conditions. Scope of linked resources: Prescribed nonuniform face positions and cell masses share Heun stages. Evaluate geometric conservation and nonuniform-wave transport separately; this is not an Euler-fluid Lagrange/remap scheme. Periodic unit interval, speed.7,q0=1+.2sin(2pi x), grid speed .2sin(2pi xi)cos(2pi t),N40/80/160,T1. Separate N40,T.25 time series32/64/128steps. Linked references: ALE scalar transport on genuinely nonuniform moving cells — references and comparison conditions; ALE: analytic moving-cell integrals and separate time reference; Actual2D C-grid rotating shallow-water time advance — references and comparison conditions; C-grid: continuous Fourier solution and discrete-symbol exponential; ALE: analytic moving-cell integrals and separate time reference; C-grid: continuous Fourier solution and discrete-symbol exponential; ALE scalar transport on genuinely nonuniform moving cells — references and checks; ALE: analytic moving-cell integrals and separate time reference; Actual2D C-grid rotating shallow-water time advance — references and checks; C-grid: continuous Fourier solution and discrete-symbol exponential. Scope of linked resources: Separate analytic moving-cell-integral error, global/stage mass, constant GCL and geometry error. Qualify an independent DOP853 integration of the same FV ODE with two tolerances. Linked code: ALE scalar transport on genuinely nonuniform moving cells; Actual2D C-grid rotating shallow-water time advance. Scope of linked resources: Advance cell integrals and face positions with identical Heun stages, transporting a nonuniform analytic wave beyond a uniform GCL check. Linked figures: ALE scalar transport on genuinely nonuniform moving cells; Actual2D C-grid rotating shallow-water time advance; ALE scalar transport on genuinely nonuniform moving cells; Actual2D C-grid rotating shallow-water time advance. Scope of linked resources: Representative test-problem figure; the problem page records conditions and provenance.",
         "keywords": [
           "chapter",
           "validation-moving-waves",
           "非一様ALE輸送・2次元回転浅水波",
-          "Nonuniform ALE transport and2D rotating shallow-water waves"
+          "Nonuniform ALE transport and2D rotating shallow-water waves",
+          "nma-chapter-validation-moving-waves"
         ]
       },
       "dataset_publisher": {
@@ -797,12 +820,36 @@
         "state": "Published"
       }
     },
+    "encoding": "UTF-8",
+    "formats": [
+      "JSON",
+      "Markdown"
+    ],
+    "product_type": "Data",
+    "schema_fields": [
+      "xCard",
+      "id",
+      "name",
+      "description",
+      "science",
+      "keywords",
+      "developed_by",
+      "persistent_id",
+      "relationships",
+      "io_contract",
+      "extension",
+      "atlas"
+    ],
     "supports_accessibility": "Yes",
     "supports_ai_usability": "No",
     "supports_discoverability": "Yes",
     "supports_governed_use": "No",
     "supports_interoperability": "No",
-    "supports_reusability": "No"
+    "supports_reusability": "No",
+    "use_governance": {
+      "policy_url": "https://hrkoyama.github.io/rights/",
+      "scope": "Consult original per-resource terms before reuse. No blanket permission for AI training or third-party redistribution is inferred."
+    }
   },
   "id": "nma-chapter-validation-moving-waves",
   "io_contract": {
@@ -823,11 +870,21 @@
     "chapter",
     "validation-moving-waves",
     "非一様ALE輸送・2次元回転浅水波",
-    "Nonuniform ALE transport and2D rotating shallow-water waves"
+    "Nonuniform ALE transport and2D rotating shallow-water waves",
+    "nma-chapter-validation-moving-waves"
   ],
   "last_updated": "2026-12-21",
+  "license": {
+    "name": "Per-resource terms; no blanket license asserted",
+    "spdx_id": "NOASSERTION",
+    "url": "https://hrkoyama.github.io/rights/"
+  },
   "name": "Nonuniform ALE transport and2D rotating shallow-water waves",
   "persistent_id": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#nma-chapter-validation-moving-waves",
+  "provider": {
+    "organization": "NaN — Numerical Methods Atlas",
+    "url": "https://hrkoyama.github.io/numerical-methods-atlas/"
+  },
   "relationships": [],
   "science": [
     "applied-mathematics",
@@ -844,7 +901,7 @@
 
 # Nonuniform ALE transport and2D rotating shallow-water waves
 
-Metadata record describing an atlas chapter resource. Source-preserving metadata for chapter validation-moving-waves. See the original record for evidence and limitations.
+NaN metadata entry for the chapter "Nonuniform ALE transport and2D rotating shallow-water waves". Linked methods: ALE uniform-state / geometric-conservation model; Upwind finite differences; Heun / SSPRK(2,2); Centered spatial difference; Classical RK4; ALE uniform-state / geometric-conservation model; Upwind finite differences; Heun / SSPRK(2,2); Centered spatial difference; Classical RK4. Scope of linked resources: Upwind relative flux(a-w)q advances actual masses with identical predictor/corrector face geometry; record stage volumes and Courant numbers. Linked equations: ALE scalar conservation on moving cells; Linear rotating shallow-water equations; ALE scalar conservation on moving cells; Linear rotating shallow-water equations; This execution’s formulation and conditions; This execution’s formulation and conditions. Scope of linked resources: Prescribed nonuniform face positions and cell masses share Heun stages. Evaluate geometric conservation and nonuniform-wave transport separately; this is not an Euler-fluid Lagrange/remap scheme. Periodic unit interval, speed.7,q0=1+.2sin(2pi x), grid speed .2sin(2pi xi)cos(2pi t),N40/80/160,T1. Separate N40,T.25 time series32/64/128steps. Linked references: ALE scalar transport on genuinely nonuniform moving cells — references and comparison conditions; ALE: analytic moving-cell integrals and separate time reference; Actual2D C-grid rotating shallow-water time advance — references and comparison conditions; C-grid: continuous Fourier solution and discrete-symbol exponential; ALE: analytic moving-cell integrals and separate time reference; C-grid: continuous Fourier solution and discrete-symbol exponential; ALE scalar transport on genuinely nonuniform moving cells — references and checks; ALE: analytic moving-cell integrals and separate time reference; Actual2D C-grid rotating shallow-water time advance — references and checks; C-grid: continuous Fourier solution and discrete-symbol exponential. Scope of linked resources: Separate analytic moving-cell-integral error, global/stage mass, constant GCL and geometry error. Qualify an independent DOP853 integration of the same FV ODE with two tolerances. Linked code: ALE scalar transport on genuinely nonuniform moving cells; Actual2D C-grid rotating shallow-water time advance. Scope of linked resources: Advance cell integrals and face positions with identical Heun stages, transporting a nonuniform analytic wave beyond a uniform GCL check. Linked figures: ALE scalar transport on genuinely nonuniform moving cells; Actual2D C-grid rotating shallow-water time advance; ALE scalar transport on genuinely nonuniform moving cells; Actual2D C-grid rotating shallow-water time advance. Scope of linked resources: Representative test-problem figure; the problem page records conditions and provenance.
 
 ## Identity and scope
 

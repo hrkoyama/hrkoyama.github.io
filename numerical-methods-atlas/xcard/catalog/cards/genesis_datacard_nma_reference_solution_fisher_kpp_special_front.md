@@ -2,8 +2,17 @@
 {
   "atlas": {
     "description": {
-      "en": "Source-preserving metadata for reference-solution fisher-kpp-special-front. See the original record for evidence and limitations."
+      "en": "NaN metadata entry for the reference solution \"Fisher–KPP: a special-speed exact front\". Use D=r=1,T=1 and the special speed5/√6. Fix spatial/time series on L12 and constant-endpoint boundary rows at L6/12/24. Dimensionless; diffusion coefficient and reaction rate equal 1. Separate exact-front and constant boundary experiments; retain finite-domain effects. Save exact-profile and quarter-contour errors, same-grid time convergence and full/core boundary errors. Distinguish a real-arithmetic discrete barrier from the observed floating-point margin. The special front is distinct from the minimum linear speed2. This is not a steep-data speed-selection study, long-time propagation result or certified machine-error barrier proof. Reference type: analytic. Model identifier: bio-fisher-kpp. Reference formula: u_t=u_{xx}+u(1-u);\\quad u(x,t)=[1+\\exp((x-5t/\\sqrt6)/\\sqrt6)]^{-2}. Published parameters: {\"case_id\": \"fisher-kpp-special-front\", \"case_input_keys\": [\"Fisher\"], \"inputs_sha256\": \"96095517a632f1706713360c82ce01c6d4b68682faa96fecae11e46cb87a1b80\", \"public_inputs\": {\"edition\": \"2026-11-25\", \"json_pointer\": \"/Fisher\", \"member\": \"inputs.json\", \"registry_group\": \"biology-space-controls\", \"sha256\": \"96095517a632f1706713360c82ce01c6d4b68682faa96fecae11e46cb87a1b80\", \"url\": \"https://hrkoyama.github.io/code/validated-examples/2026-11-25/biology-space-controls/inputs.json\"}}."
     },
+    "discovery_description_sources": [
+      "/atlas/name",
+      "/atlas/records/0/assumptions",
+      "/atlas/records/0/reference_scope",
+      "/atlas/records/0/kind",
+      "/atlas/records/0/model",
+      "/atlas/records/0/formula",
+      "/atlas/records/0/parameters"
+    ],
     "legacy_id": "fisher-kpp-special-front",
     "metadata_author_scope": "Authors/contact describe the atlas metadata, not authorship of third-party publications or software.",
     "missing_metadata": [
@@ -18,6 +27,9 @@
     "name": {
       "en": "Fisher–KPP: a special-speed exact front",
       "ja": "Fisher–KPP：特殊波速の厳密前線"
+    },
+    "original_metadata_description": {
+      "en": "Source-preserving metadata for reference-solution fisher-kpp-special-front. See the original record for evidence and limitations."
     },
     "records": [
       {
@@ -168,7 +180,7 @@
     },
     "verification_scope": "Metadata conversion only. Saved results are inherited evidence; no new scientific execution or full-text review."
   },
-  "description": "Metadata record describing an atlas reference-solution resource. Source-preserving metadata for reference-solution fisher-kpp-special-front. See the original record for evidence and limitations.",
+  "description": "NaN metadata entry for the reference solution \"Fisher–KPP: a special-speed exact front\". Use D=r=1,T=1 and the special speed5/√6. Fix spatial/time series on L12 and constant-endpoint boundary rows at L6/12/24. Dimensionless; diffusion coefficient and reaction rate equal 1. Separate exact-front and constant boundary experiments; retain finite-domain effects. Save exact-profile and quarter-contour errors, same-grid time convergence and full/core boundary errors. Distinguish a real-arithmetic discrete barrier from the observed floating-point margin. The special front is distinct from the minimum linear speed2. This is not a steep-data speed-selection study, long-time propagation result or certified machine-error barrier proof. Reference type: analytic. Model identifier: bio-fisher-kpp. Reference formula: u_t=u_{xx}+u(1-u);\\quad u(x,t)=[1+\\exp((x-5t/\\sqrt6)/\\sqrt6)]^{-2}. Published parameters: {\"case_id\": \"fisher-kpp-special-front\", \"case_input_keys\": [\"Fisher\"], \"inputs_sha256\": \"96095517a632f1706713360c82ce01c6d4b68682faa96fecae11e46cb87a1b80\", \"public_inputs\": {\"edition\": \"2026-11-25\", \"json_pointer\": \"/Fisher\", \"member\": \"inputs.json\", \"registry_group\": \"biology-space-controls\", \"sha256\": \"96095517a632f1706713360c82ce01c6d4b68682faa96fecae11e46cb87a1b80\", \"url\": \"https://hrkoyama.github.io/code/validated-examples/2026-11-25/biology-space-controls/inputs.json\"}}.",
   "developed_by": [
     "Hiroshi Koyama (NaN metadata)"
   ],
@@ -181,6 +193,12 @@
         "access_level": "Open"
       }
     },
+    "citation": {
+      "scope": "Metadata entry; underlying sources retain their own authorship and citations.",
+      "title": "Fisher–KPP: a special-speed exact front",
+      "url": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#nma-reference-solution-fisher-kpp-special-front"
+    },
+    "coverage": "Resource metadata for reference-solution fisher-kpp-special-front. Original Japanese/English records and scientific evidence scope are retained.",
     "discoverability": {
       "authors": [
         {
@@ -243,12 +261,13 @@
         "updated_date": "2026-12-21"
       },
       "dataset_description": {
-        "dataset_summary": "Metadata record for reference-solution fisher-kpp-special-front. Original scientific scope and rights are retained.",
+        "dataset_summary": "NaN metadata entry for the reference solution \"Fisher–KPP: a special-speed exact front\". Use D=r=1,T=1 and the special speed5/√6. Fix spatial/time series on L12 and constant-endpoint boundary rows at L6/12/24. Dimensionless; diffusion coefficient and reaction rate equal 1. Separate exact-front and constant boundary experiments; retain finite-domain effects. Save exact-profile and quarter-contour errors, same-grid time convergence and full/core boundary errors. Distinguish a real-arithmetic discrete barrier from the observed floating-point margin. The special front is distinct from the minimum linear speed2. This is not a steep-data speed-selection study, long-time propagation result or certified machine-error barrier proof. Reference type: analytic. Model identifier: bio-fisher-kpp. Reference formula: u_t=u_{xx}+u(1-u);\\quad u(x,t)=[1+\\exp((x-5t/\\sqrt6)/\\sqrt6)]^{-2}. Published parameters: {\"case_id\": \"fisher-kpp-special-front\", \"case_input_keys\": [\"Fisher\"], \"inputs_sha256\": \"96095517a632f1706713360c82ce01c6d4b68682faa96fecae11e46cb87a1b80\", \"public_inputs\": {\"edition\": \"2026-11-25\", \"json_pointer\": \"/Fisher\", \"member\": \"inputs.json\", \"registry_group\": \"biology-space-controls\", \"sha256\": \"96095517a632f1706713360c82ce01c6d4b68682faa96fecae11e46cb87a1b80\", \"url\": \"https://hrkoyama.github.io/code/validated-examples/2026-11-25/biology-space-controls/inputs.json\"}}.",
         "keywords": [
           "reference-solution",
           "fisher-kpp-special-front",
           "Fisher–KPP：特殊波速の厳密前線",
-          "Fisher–KPP: a special-speed exact front"
+          "Fisher–KPP: a special-speed exact front",
+          "nma-reference-solution-fisher-kpp-special-front"
         ]
       },
       "dataset_publisher": {
@@ -278,12 +297,36 @@
         "state": "Published"
       }
     },
+    "encoding": "UTF-8",
+    "formats": [
+      "JSON",
+      "Markdown"
+    ],
+    "product_type": "Data",
+    "schema_fields": [
+      "xCard",
+      "id",
+      "name",
+      "description",
+      "science",
+      "keywords",
+      "developed_by",
+      "persistent_id",
+      "relationships",
+      "io_contract",
+      "extension",
+      "atlas"
+    ],
     "supports_accessibility": "Yes",
     "supports_ai_usability": "No",
     "supports_discoverability": "Yes",
     "supports_governed_use": "No",
     "supports_interoperability": "No",
-    "supports_reusability": "No"
+    "supports_reusability": "No",
+    "use_governance": {
+      "policy_url": "https://hrkoyama.github.io/rights/",
+      "scope": "Consult original per-resource terms before reuse. No blanket permission for AI training or third-party redistribution is inferred."
+    }
   },
   "id": "nma-reference-solution-fisher-kpp-special-front",
   "io_contract": {
@@ -304,11 +347,21 @@
     "reference-solution",
     "fisher-kpp-special-front",
     "Fisher–KPP：特殊波速の厳密前線",
-    "Fisher–KPP: a special-speed exact front"
+    "Fisher–KPP: a special-speed exact front",
+    "nma-reference-solution-fisher-kpp-special-front"
   ],
   "last_updated": "2026-12-21",
+  "license": {
+    "name": "Per-resource terms; no blanket license asserted",
+    "spdx_id": "NOASSERTION",
+    "url": "https://hrkoyama.github.io/rights/"
+  },
   "name": "Fisher–KPP: a special-speed exact front",
   "persistent_id": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#nma-reference-solution-fisher-kpp-special-front",
+  "provider": {
+    "organization": "NaN — Numerical Methods Atlas",
+    "url": "https://hrkoyama.github.io/numerical-methods-atlas/"
+  },
   "relationships": [],
   "science": [
     "applied-mathematics",
@@ -325,7 +378,7 @@
 
 # Fisher–KPP: a special-speed exact front
 
-Metadata record describing an atlas reference-solution resource. Source-preserving metadata for reference-solution fisher-kpp-special-front. See the original record for evidence and limitations.
+NaN metadata entry for the reference solution "Fisher–KPP: a special-speed exact front". Use D=r=1,T=1 and the special speed5/√6. Fix spatial/time series on L12 and constant-endpoint boundary rows at L6/12/24. Dimensionless; diffusion coefficient and reaction rate equal 1. Separate exact-front and constant boundary experiments; retain finite-domain effects. Save exact-profile and quarter-contour errors, same-grid time convergence and full/core boundary errors. Distinguish a real-arithmetic discrete barrier from the observed floating-point margin. The special front is distinct from the minimum linear speed2. This is not a steep-data speed-selection study, long-time propagation result or certified machine-error barrier proof. Reference type: analytic. Model identifier: bio-fisher-kpp. Reference formula: u_t=u_{xx}+u(1-u);\quad u(x,t)=[1+\exp((x-5t/\sqrt6)/\sqrt6)]^{-2}. Published parameters: {"case_id": "fisher-kpp-special-front", "case_input_keys": ["Fisher"], "inputs_sha256": "96095517a632f1706713360c82ce01c6d4b68682faa96fecae11e46cb87a1b80", "public_inputs": {"edition": "2026-11-25", "json_pointer": "/Fisher", "member": "inputs.json", "registry_group": "biology-space-controls", "sha256": "96095517a632f1706713360c82ce01c6d4b68682faa96fecae11e46cb87a1b80", "url": "https://hrkoyama.github.io/code/validated-examples/2026-11-25/biology-space-controls/inputs.json"}}.
 
 ## Identity and scope
 

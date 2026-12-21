@@ -2,8 +2,19 @@
 {
   "atlas": {
     "description": {
-      "en": "Source-preserving metadata for chapter validation-particle-transport. See the original record for evidence and limitations."
+      "en": "NaN metadata entry for the chapter \"Particles and transport: independent references, conservation and statistical error\". Linked methods: Ewald summation; Particle mesh Ewald / PME; Smooth particle mesh Ewald / SPME; Fast multipole translations; Particle-in-cell / PIC; DSMC and kinetic transport; Radiation transport and moment methods. Linked equations: This execution’s formulation and conditions; This execution’s formulation and conditions; This execution’s formulation and conditions; This execution’s formulation and conditions; This execution’s formulation and conditions; This execution’s formulation and conditions. Scope of linked resources: Independently integrate the Gaussian representation of 1/r and products of one-dimensional theta sums. Use a Poisson transform and analytic neutrality cancellation at small integration arguments, and self-subtracted image sums at large arguments. Integrate analytic theta derivatives for forces. Linked references: Ewald: asymmetric-cell energies and forces versus independent theta integration — references and checks; SPME: mesh, interpolation order, mesh phase and conservation — references and checks; FMM: direct and analytic references, order and tree depth — references and checks; PIC: mesh/time convergence, invariants and particle noise — references and checks; Independently coded PIC spatial pipeline; DSMC collision component: finite-N equilibrium, invariants and statistical error — references and checks; Radiation transport: space/angle convergence and photon statistics — references and checks. Scope of linked resources: Record combined refinement of reference quadrature/theta/image/switch controls and a separate upper-limit 32-to-40 sensitivity. Compare three alpha values, four real and five reciprocal cutoffs, translation/permutation, net force and three energy-difference derivatives. Retain an intentionally inaccurate coarse-cutoff control. Linked code: Ewald: asymmetric-cell energies and forces versus independent theta integration; SPME: mesh, interpolation order, mesh phase and conservation; FMM: direct and analytic references, order and tree depth; PIC: mesh/time convergence, invariants and particle noise; DSMC collision component: finite-N equilibrium, invariants and statistical error; Radiation transport: space/angle convergence and photon statistics. Scope of linked resources: Compare a neutral eight-charge cell energy and all 24 force components with a separately coded Gaussian/theta integral. Separate splitting and real/reciprocal truncation from invariants and conservation. Scope of linked resources: The saved validation figure for this execution itself."
     },
+    "discovery_description_sources": [
+      "/atlas/name",
+      "/atlas/records/0/resource_navigation/groups/methods",
+      "/atlas/records/0/resource_navigation/groups/equations",
+      "/atlas/records/0/resource_navigation/groups/equations",
+      "/atlas/records/0/resource_navigation/groups/references",
+      "/atlas/records/0/resource_navigation/groups/references",
+      "/atlas/records/0/resource_navigation/groups/code",
+      "/atlas/records/0/resource_navigation/groups/code",
+      "/atlas/records/0/resource_navigation/groups/figures"
+    ],
     "legacy_id": "validation-particle-transport",
     "metadata_author_scope": "Authors/contact describe the atlas metadata, not authorship of third-party publications or software.",
     "missing_metadata": [
@@ -18,6 +29,9 @@
     "name": {
       "en": "Particles and transport: independent references, conservation and statistical error",
       "ja": "粒子・輸送：独立参照・保存則・統計誤差"
+    },
+    "original_metadata_description": {
+      "en": "Source-preserving metadata for chapter validation-particle-transport. See the original record for evidence and limitations."
     },
     "records": [
       {
@@ -703,7 +717,7 @@
     },
     "verification_scope": "Metadata conversion only. Saved results are inherited evidence; no new scientific execution or full-text review."
   },
-  "description": "Metadata record describing an atlas chapter resource. Source-preserving metadata for chapter validation-particle-transport. See the original record for evidence and limitations.",
+  "description": "NaN metadata entry for the chapter \"Particles and transport: independent references, conservation and statistical error\". Linked methods: Ewald summation; Particle mesh Ewald / PME; Smooth particle mesh Ewald / SPME; Fast multipole translations; Particle-in-cell / PIC; DSMC and kinetic transport; Radiation transport and moment methods. Linked equations: This execution’s formulation and conditions; This execution’s formulation and conditions; This execution’s formulation and conditions; This execution’s formulation and conditions; This execution’s formulation and conditions; This execution’s formulation and conditions. Scope of linked resources: Independently integrate the Gaussian representation of 1/r and products of one-dimensional theta sums. Use a Poisson transform and analytic neutrality cancellation at small integration arguments, and self-subtracted image sums at large arguments. Integrate analytic theta derivatives for forces. Linked references: Ewald: asymmetric-cell energies and forces versus independent theta integration — references and checks; SPME: mesh, interpolation order, mesh phase and conservation — references and checks; FMM: direct and analytic references, order and tree depth — references and checks; PIC: mesh/time convergence, invariants and particle noise — references and checks; Independently coded PIC spatial pipeline; DSMC collision component: finite-N equilibrium, invariants and statistical error — references and checks; Radiation transport: space/angle convergence and photon statistics — references and checks. Scope of linked resources: Record combined refinement of reference quadrature/theta/image/switch controls and a separate upper-limit 32-to-40 sensitivity. Compare three alpha values, four real and five reciprocal cutoffs, translation/permutation, net force and three energy-difference derivatives. Retain an intentionally inaccurate coarse-cutoff control. Linked code: Ewald: asymmetric-cell energies and forces versus independent theta integration; SPME: mesh, interpolation order, mesh phase and conservation; FMM: direct and analytic references, order and tree depth; PIC: mesh/time convergence, invariants and particle noise; DSMC collision component: finite-N equilibrium, invariants and statistical error; Radiation transport: space/angle convergence and photon statistics. Scope of linked resources: Compare a neutral eight-charge cell energy and all 24 force components with a separately coded Gaussian/theta integral. Separate splitting and real/reciprocal truncation from invariants and conservation. Scope of linked resources: The saved validation figure for this execution itself.",
   "developed_by": [
     "Hiroshi Koyama (NaN metadata)"
   ],
@@ -716,6 +730,12 @@
         "access_level": "Open"
       }
     },
+    "citation": {
+      "scope": "Metadata entry; underlying sources retain their own authorship and citations.",
+      "title": "Particles and transport: independent references, conservation and statistical error",
+      "url": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#nma-chapter-validation-particle-transport"
+    },
+    "coverage": "Resource metadata for chapter validation-particle-transport. Original Japanese/English records and scientific evidence scope are retained.",
     "discoverability": {
       "authors": [
         {
@@ -778,12 +798,13 @@
         "updated_date": "2026-12-21"
       },
       "dataset_description": {
-        "dataset_summary": "Metadata record for chapter validation-particle-transport. Original scientific scope and rights are retained.",
+        "dataset_summary": "NaN metadata entry for the chapter \"Particles and transport: independent references, conservation and statistical error\". Linked methods: Ewald summation; Particle mesh Ewald / PME; Smooth particle mesh Ewald / SPME; Fast multipole translations; Particle-in-cell / PIC; DSMC and kinetic transport; Radiation transport and moment methods. Linked equations: This execution’s formulation and conditions; This execution’s formulation and conditions; This execution’s formulation and conditions; This execution’s formulation and conditions; This execution’s formulation and conditions; This execution’s formulation and conditions. Scope of linked resources: Independently integrate the Gaussian representation of 1/r and products of one-dimensional theta sums. Use a Poisson transform and analytic neutrality cancellation at small integration arguments, and self-subtracted image sums at large arguments. Integrate analytic theta derivatives for forces. Linked references: Ewald: asymmetric-cell energies and forces versus independent theta integration — references and checks; SPME: mesh, interpolation order, mesh phase and conservation — references and checks; FMM: direct and analytic references, order and tree depth — references and checks; PIC: mesh/time convergence, invariants and particle noise — references and checks; Independently coded PIC spatial pipeline; DSMC collision component: finite-N equilibrium, invariants and statistical error — references and checks; Radiation transport: space/angle convergence and photon statistics — references and checks. Scope of linked resources: Record combined refinement of reference quadrature/theta/image/switch controls and a separate upper-limit 32-to-40 sensitivity. Compare three alpha values, four real and five reciprocal cutoffs, translation/permutation, net force and three energy-difference derivatives. Retain an intentionally inaccurate coarse-cutoff control. Linked code: Ewald: asymmetric-cell energies and forces versus independent theta integration; SPME: mesh, interpolation order, mesh phase and conservation; FMM: direct and analytic references, order and tree depth; PIC: mesh/time convergence, invariants and particle noise; DSMC collision component: finite-N equilibrium, invariants and statistical error; Radiation transport: space/angle convergence and photon statistics. Scope of linked resources: Compare a neutral eight-charge cell energy and all 24 force components with a separately coded Gaussian/theta integral. Separate splitting and real/reciprocal truncation from invariants and conservation. Scope of linked resources: The saved validation figure for this execution itself.",
         "keywords": [
           "chapter",
           "validation-particle-transport",
           "粒子・輸送：独立参照・保存則・統計誤差",
-          "Particles and transport: independent references, conservation and statistical error"
+          "Particles and transport: independent references, conservation and statistical error",
+          "nma-chapter-validation-particle-transport"
         ]
       },
       "dataset_publisher": {
@@ -813,12 +834,36 @@
         "state": "Published"
       }
     },
+    "encoding": "UTF-8",
+    "formats": [
+      "JSON",
+      "Markdown"
+    ],
+    "product_type": "Data",
+    "schema_fields": [
+      "xCard",
+      "id",
+      "name",
+      "description",
+      "science",
+      "keywords",
+      "developed_by",
+      "persistent_id",
+      "relationships",
+      "io_contract",
+      "extension",
+      "atlas"
+    ],
     "supports_accessibility": "Yes",
     "supports_ai_usability": "No",
     "supports_discoverability": "Yes",
     "supports_governed_use": "No",
     "supports_interoperability": "No",
-    "supports_reusability": "No"
+    "supports_reusability": "No",
+    "use_governance": {
+      "policy_url": "https://hrkoyama.github.io/rights/",
+      "scope": "Consult original per-resource terms before reuse. No blanket permission for AI training or third-party redistribution is inferred."
+    }
   },
   "id": "nma-chapter-validation-particle-transport",
   "io_contract": {
@@ -839,11 +884,21 @@
     "chapter",
     "validation-particle-transport",
     "粒子・輸送：独立参照・保存則・統計誤差",
-    "Particles and transport: independent references, conservation and statistical error"
+    "Particles and transport: independent references, conservation and statistical error",
+    "nma-chapter-validation-particle-transport"
   ],
   "last_updated": "2026-12-21",
+  "license": {
+    "name": "Per-resource terms; no blanket license asserted",
+    "spdx_id": "NOASSERTION",
+    "url": "https://hrkoyama.github.io/rights/"
+  },
   "name": "Particles and transport: independent references, conservation and statistical error",
   "persistent_id": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#nma-chapter-validation-particle-transport",
+  "provider": {
+    "organization": "NaN — Numerical Methods Atlas",
+    "url": "https://hrkoyama.github.io/numerical-methods-atlas/"
+  },
   "relationships": [],
   "science": [
     "applied-mathematics",
@@ -860,7 +915,7 @@
 
 # Particles and transport: independent references, conservation and statistical error
 
-Metadata record describing an atlas chapter resource. Source-preserving metadata for chapter validation-particle-transport. See the original record for evidence and limitations.
+NaN metadata entry for the chapter "Particles and transport: independent references, conservation and statistical error". Linked methods: Ewald summation; Particle mesh Ewald / PME; Smooth particle mesh Ewald / SPME; Fast multipole translations; Particle-in-cell / PIC; DSMC and kinetic transport; Radiation transport and moment methods. Linked equations: This execution’s formulation and conditions; This execution’s formulation and conditions; This execution’s formulation and conditions; This execution’s formulation and conditions; This execution’s formulation and conditions; This execution’s formulation and conditions. Scope of linked resources: Independently integrate the Gaussian representation of 1/r and products of one-dimensional theta sums. Use a Poisson transform and analytic neutrality cancellation at small integration arguments, and self-subtracted image sums at large arguments. Integrate analytic theta derivatives for forces. Linked references: Ewald: asymmetric-cell energies and forces versus independent theta integration — references and checks; SPME: mesh, interpolation order, mesh phase and conservation — references and checks; FMM: direct and analytic references, order and tree depth — references and checks; PIC: mesh/time convergence, invariants and particle noise — references and checks; Independently coded PIC spatial pipeline; DSMC collision component: finite-N equilibrium, invariants and statistical error — references and checks; Radiation transport: space/angle convergence and photon statistics — references and checks. Scope of linked resources: Record combined refinement of reference quadrature/theta/image/switch controls and a separate upper-limit 32-to-40 sensitivity. Compare three alpha values, four real and five reciprocal cutoffs, translation/permutation, net force and three energy-difference derivatives. Retain an intentionally inaccurate coarse-cutoff control. Linked code: Ewald: asymmetric-cell energies and forces versus independent theta integration; SPME: mesh, interpolation order, mesh phase and conservation; FMM: direct and analytic references, order and tree depth; PIC: mesh/time convergence, invariants and particle noise; DSMC collision component: finite-N equilibrium, invariants and statistical error; Radiation transport: space/angle convergence and photon statistics. Scope of linked resources: Compare a neutral eight-charge cell energy and all 24 force components with a separately coded Gaussian/theta integral. Separate splitting and real/reciprocal truncation from invariants and conservation. Scope of linked resources: The saved validation figure for this execution itself.
 
 ## Identity and scope
 

@@ -2,8 +2,21 @@
 {
   "atlas": {
     "description": {
-      "en": "Source-preserving metadata for chapter validation-thermostats. See the original record for evidence and limitations."
+      "en": "NaN metadata entry for the chapter \"CSVR and Langevin: distributions, fluctuations and correlations\". Linked methods: Stochastic velocity rescaling (CSVR); Langevin thermostat; Nosé–Hoover thermostat; Nosé–Hoover chains; Berendsen weak-coupling thermostat; Direct velocity rescaling; Stochastic velocity rescaling (CSVR); Langevin thermostat. Scope of linked resources: Methods from explicitly bound supplementary examples and, where present, the common execution example. No release for a different problem is borrowed. Linked equations: Hamiltonian systems and oscillators; Two-mode deterministic thermostat model; This execution’s formulation and conditions; This execution’s formulation and conditions; This execution’s formulation and conditions. Scope of linked resources: Canonical equations and a representative separable Hamiltonian. Harmonic and quartic oscillators distinguish energy error from symplecticity. The Hamiltonian link identifies the anharmonic mechanical part; validation concerns distributions with added stochastic CSVR/Langevin heat baths. Linked references: Anharmonic CSVR versus Langevin: distribution checks against Boltzmann quadrature — references and comparison conditions; NH,chains,weak coupling and fixed-speed contrasts; Exact CSVR bath: conditional laws, fluctuations and kinetic correlation — references and checks; CSVR versus Langevin: distributions, fluctuations and correlations of two harmonic modes — references and checks; OU weak moments with joint Brownian coupling; Anharmonic CSVR versus Langevin: distribution checks against Boltzmann quadrature — references and checks; NH,chains,weak coupling and fixed-speed contrasts. Scope of linked resources: Independently integrate the anharmonic Boltzmann distribution and compare finite-step CSVR/Langevin distributions and moments, not exact stochastic trajectories. Linked code: Anharmonic CSVR versus Langevin: distribution checks against Boltzmann quadrature; NH,chains,weak coupling and fixed-speed contrasts; Exact CSVR bath: conditional laws, fluctuations and kinetic correlation; CSVR versus Langevin: distributions, fluctuations and correlations of two harmonic modes. Scope of linked resources: Compare CSVR and Langevin distributions, temperature/energy fluctuations and correlations for two weakly quartic modes. Independent Boltzmann quadrature provides equilibrium references. Linked figures: Anharmonic CSVR versus Langevin: distribution checks against Boltzmann quadrature; Exact CSVR bath: conditional laws, fluctuations and kinetic correlation; CSVR versus Langevin: distributions, fluctuations and correlations of two harmonic modes; Anharmonic CSVR versus Langevin: distribution checks against Boltzmann quadrature. Scope of linked resources: Representative test-problem figure; the problem page records conditions and provenance."
     },
+    "discovery_description_sources": [
+      "/atlas/name",
+      "/atlas/records/0/resource_navigation/groups/methods",
+      "/atlas/records/0/resource_navigation/groups/methods",
+      "/atlas/records/0/resource_navigation/groups/equations",
+      "/atlas/records/0/resource_navigation/groups/equations",
+      "/atlas/records/0/resource_navigation/groups/references",
+      "/atlas/records/0/resource_navigation/groups/references",
+      "/atlas/records/0/resource_navigation/groups/code",
+      "/atlas/records/0/resource_navigation/groups/code",
+      "/atlas/records/0/resource_navigation/groups/figures",
+      "/atlas/records/0/resource_navigation/groups/figures"
+    ],
     "legacy_id": "validation-thermostats",
     "metadata_author_scope": "Authors/contact describe the atlas metadata, not authorship of third-party publications or software.",
     "missing_metadata": [
@@ -18,6 +31,9 @@
     "name": {
       "en": "CSVR and Langevin: distributions, fluctuations and correlations",
       "ja": "CSVRとLangevin：分布・揺らぎ・相関"
+    },
+    "original_metadata_description": {
+      "en": "Source-preserving metadata for chapter validation-thermostats. See the original record for evidence and limitations."
     },
     "records": [
       {
@@ -644,7 +660,7 @@
     },
     "verification_scope": "Metadata conversion only. Saved results are inherited evidence; no new scientific execution or full-text review."
   },
-  "description": "Metadata record describing an atlas chapter resource. Source-preserving metadata for chapter validation-thermostats. See the original record for evidence and limitations.",
+  "description": "NaN metadata entry for the chapter \"CSVR and Langevin: distributions, fluctuations and correlations\". Linked methods: Stochastic velocity rescaling (CSVR); Langevin thermostat; Nosé–Hoover thermostat; Nosé–Hoover chains; Berendsen weak-coupling thermostat; Direct velocity rescaling; Stochastic velocity rescaling (CSVR); Langevin thermostat. Scope of linked resources: Methods from explicitly bound supplementary examples and, where present, the common execution example. No release for a different problem is borrowed. Linked equations: Hamiltonian systems and oscillators; Two-mode deterministic thermostat model; This execution’s formulation and conditions; This execution’s formulation and conditions; This execution’s formulation and conditions. Scope of linked resources: Canonical equations and a representative separable Hamiltonian. Harmonic and quartic oscillators distinguish energy error from symplecticity. The Hamiltonian link identifies the anharmonic mechanical part; validation concerns distributions with added stochastic CSVR/Langevin heat baths. Linked references: Anharmonic CSVR versus Langevin: distribution checks against Boltzmann quadrature — references and comparison conditions; NH,chains,weak coupling and fixed-speed contrasts; Exact CSVR bath: conditional laws, fluctuations and kinetic correlation — references and checks; CSVR versus Langevin: distributions, fluctuations and correlations of two harmonic modes — references and checks; OU weak moments with joint Brownian coupling; Anharmonic CSVR versus Langevin: distribution checks against Boltzmann quadrature — references and checks; NH,chains,weak coupling and fixed-speed contrasts. Scope of linked resources: Independently integrate the anharmonic Boltzmann distribution and compare finite-step CSVR/Langevin distributions and moments, not exact stochastic trajectories. Linked code: Anharmonic CSVR versus Langevin: distribution checks against Boltzmann quadrature; NH,chains,weak coupling and fixed-speed contrasts; Exact CSVR bath: conditional laws, fluctuations and kinetic correlation; CSVR versus Langevin: distributions, fluctuations and correlations of two harmonic modes. Scope of linked resources: Compare CSVR and Langevin distributions, temperature/energy fluctuations and correlations for two weakly quartic modes. Independent Boltzmann quadrature provides equilibrium references. Linked figures: Anharmonic CSVR versus Langevin: distribution checks against Boltzmann quadrature; Exact CSVR bath: conditional laws, fluctuations and kinetic correlation; CSVR versus Langevin: distributions, fluctuations and correlations of two harmonic modes; Anharmonic CSVR versus Langevin: distribution checks against Boltzmann quadrature. Scope of linked resources: Representative test-problem figure; the problem page records conditions and provenance.",
   "developed_by": [
     "Hiroshi Koyama (NaN metadata)"
   ],
@@ -657,6 +673,12 @@
         "access_level": "Open"
       }
     },
+    "citation": {
+      "scope": "Metadata entry; underlying sources retain their own authorship and citations.",
+      "title": "CSVR and Langevin: distributions, fluctuations and correlations",
+      "url": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#nma-chapter-validation-thermostats"
+    },
+    "coverage": "Resource metadata for chapter validation-thermostats. Original Japanese/English records and scientific evidence scope are retained.",
     "discoverability": {
       "authors": [
         {
@@ -719,12 +741,13 @@
         "updated_date": "2026-12-21"
       },
       "dataset_description": {
-        "dataset_summary": "Metadata record for chapter validation-thermostats. Original scientific scope and rights are retained.",
+        "dataset_summary": "NaN metadata entry for the chapter \"CSVR and Langevin: distributions, fluctuations and correlations\". Linked methods: Stochastic velocity rescaling (CSVR); Langevin thermostat; Nosé–Hoover thermostat; Nosé–Hoover chains; Berendsen weak-coupling thermostat; Direct velocity rescaling; Stochastic velocity rescaling (CSVR); Langevin thermostat. Scope of linked resources: Methods from explicitly bound supplementary examples and, where present, the common execution example. No release for a different problem is borrowed. Linked equations: Hamiltonian systems and oscillators; Two-mode deterministic thermostat model; This execution’s formulation and conditions; This execution’s formulation and conditions; This execution’s formulation and conditions. Scope of linked resources: Canonical equations and a representative separable Hamiltonian. Harmonic and quartic oscillators distinguish energy error from symplecticity. The Hamiltonian link identifies the anharmonic mechanical part; validation concerns distributions with added stochastic CSVR/Langevin heat baths. Linked references: Anharmonic CSVR versus Langevin: distribution checks against Boltzmann quadrature — references and comparison conditions; NH,chains,weak coupling and fixed-speed contrasts; Exact CSVR bath: conditional laws, fluctuations and kinetic correlation — references and checks; CSVR versus Langevin: distributions, fluctuations and correlations of two harmonic modes — references and checks; OU weak moments with joint Brownian coupling; Anharmonic CSVR versus Langevin: distribution checks against Boltzmann quadrature — references and checks; NH,chains,weak coupling and fixed-speed contrasts. Scope of linked resources: Independently integrate the anharmonic Boltzmann distribution and compare finite-step CSVR/Langevin distributions and moments, not exact stochastic trajectories. Linked code: Anharmonic CSVR versus Langevin: distribution checks against Boltzmann quadrature; NH,chains,weak coupling and fixed-speed contrasts; Exact CSVR bath: conditional laws, fluctuations and kinetic correlation; CSVR versus Langevin: distributions, fluctuations and correlations of two harmonic modes. Scope of linked resources: Compare CSVR and Langevin distributions, temperature/energy fluctuations and correlations for two weakly quartic modes. Independent Boltzmann quadrature provides equilibrium references. Linked figures: Anharmonic CSVR versus Langevin: distribution checks against Boltzmann quadrature; Exact CSVR bath: conditional laws, fluctuations and kinetic correlation; CSVR versus Langevin: distributions, fluctuations and correlations of two harmonic modes; Anharmonic CSVR versus Langevin: distribution checks against Boltzmann quadrature. Scope of linked resources: Representative test-problem figure; the problem page records conditions and provenance.",
         "keywords": [
           "chapter",
           "validation-thermostats",
           "CSVRとLangevin：分布・揺らぎ・相関",
-          "CSVR and Langevin: distributions, fluctuations and correlations"
+          "CSVR and Langevin: distributions, fluctuations and correlations",
+          "nma-chapter-validation-thermostats"
         ]
       },
       "dataset_publisher": {
@@ -754,12 +777,36 @@
         "state": "Published"
       }
     },
+    "encoding": "UTF-8",
+    "formats": [
+      "JSON",
+      "Markdown"
+    ],
+    "product_type": "Data",
+    "schema_fields": [
+      "xCard",
+      "id",
+      "name",
+      "description",
+      "science",
+      "keywords",
+      "developed_by",
+      "persistent_id",
+      "relationships",
+      "io_contract",
+      "extension",
+      "atlas"
+    ],
     "supports_accessibility": "Yes",
     "supports_ai_usability": "No",
     "supports_discoverability": "Yes",
     "supports_governed_use": "No",
     "supports_interoperability": "No",
-    "supports_reusability": "No"
+    "supports_reusability": "No",
+    "use_governance": {
+      "policy_url": "https://hrkoyama.github.io/rights/",
+      "scope": "Consult original per-resource terms before reuse. No blanket permission for AI training or third-party redistribution is inferred."
+    }
   },
   "id": "nma-chapter-validation-thermostats",
   "io_contract": {
@@ -780,11 +827,21 @@
     "chapter",
     "validation-thermostats",
     "CSVRとLangevin：分布・揺らぎ・相関",
-    "CSVR and Langevin: distributions, fluctuations and correlations"
+    "CSVR and Langevin: distributions, fluctuations and correlations",
+    "nma-chapter-validation-thermostats"
   ],
   "last_updated": "2026-12-21",
+  "license": {
+    "name": "Per-resource terms; no blanket license asserted",
+    "spdx_id": "NOASSERTION",
+    "url": "https://hrkoyama.github.io/rights/"
+  },
   "name": "CSVR and Langevin: distributions, fluctuations and correlations",
   "persistent_id": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#nma-chapter-validation-thermostats",
+  "provider": {
+    "organization": "NaN — Numerical Methods Atlas",
+    "url": "https://hrkoyama.github.io/numerical-methods-atlas/"
+  },
   "relationships": [],
   "science": [
     "applied-mathematics",
@@ -801,7 +858,7 @@
 
 # CSVR and Langevin: distributions, fluctuations and correlations
 
-Metadata record describing an atlas chapter resource. Source-preserving metadata for chapter validation-thermostats. See the original record for evidence and limitations.
+NaN metadata entry for the chapter "CSVR and Langevin: distributions, fluctuations and correlations". Linked methods: Stochastic velocity rescaling (CSVR); Langevin thermostat; Nosé–Hoover thermostat; Nosé–Hoover chains; Berendsen weak-coupling thermostat; Direct velocity rescaling; Stochastic velocity rescaling (CSVR); Langevin thermostat. Scope of linked resources: Methods from explicitly bound supplementary examples and, where present, the common execution example. No release for a different problem is borrowed. Linked equations: Hamiltonian systems and oscillators; Two-mode deterministic thermostat model; This execution’s formulation and conditions; This execution’s formulation and conditions; This execution’s formulation and conditions. Scope of linked resources: Canonical equations and a representative separable Hamiltonian. Harmonic and quartic oscillators distinguish energy error from symplecticity. The Hamiltonian link identifies the anharmonic mechanical part; validation concerns distributions with added stochastic CSVR/Langevin heat baths. Linked references: Anharmonic CSVR versus Langevin: distribution checks against Boltzmann quadrature — references and comparison conditions; NH,chains,weak coupling and fixed-speed contrasts; Exact CSVR bath: conditional laws, fluctuations and kinetic correlation — references and checks; CSVR versus Langevin: distributions, fluctuations and correlations of two harmonic modes — references and checks; OU weak moments with joint Brownian coupling; Anharmonic CSVR versus Langevin: distribution checks against Boltzmann quadrature — references and checks; NH,chains,weak coupling and fixed-speed contrasts. Scope of linked resources: Independently integrate the anharmonic Boltzmann distribution and compare finite-step CSVR/Langevin distributions and moments, not exact stochastic trajectories. Linked code: Anharmonic CSVR versus Langevin: distribution checks against Boltzmann quadrature; NH,chains,weak coupling and fixed-speed contrasts; Exact CSVR bath: conditional laws, fluctuations and kinetic correlation; CSVR versus Langevin: distributions, fluctuations and correlations of two harmonic modes. Scope of linked resources: Compare CSVR and Langevin distributions, temperature/energy fluctuations and correlations for two weakly quartic modes. Independent Boltzmann quadrature provides equilibrium references. Linked figures: Anharmonic CSVR versus Langevin: distribution checks against Boltzmann quadrature; Exact CSVR bath: conditional laws, fluctuations and kinetic correlation; CSVR versus Langevin: distributions, fluctuations and correlations of two harmonic modes; Anharmonic CSVR versus Langevin: distribution checks against Boltzmann quadrature. Scope of linked resources: Representative test-problem figure; the problem page records conditions and provenance.
 
 ## Identity and scope
 

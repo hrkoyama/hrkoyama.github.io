@@ -3,8 +3,16 @@
   "atlas": {
     "bibliographic_key": "10.1090/qam/42792",
     "description": {
-      "en": "Bibliographic identity checked against the DOI registration on 2026-11-22. Relevant abstracts or selected passages are separately identified in the detailed-reading source notes; this is not a claim of a full-paper audit or numerical reproduction."
+      "en": "Metadata record describing an atlas bibliography resource. Bibliographic identity checked against the DOI registration on 2026-11-22. Relevant abstracts or selected passages are separately identified in the detailed-reading source notes; this is not a claim of a full-paper audit or numerical reproduction. Authors as recorded: W. E. Arnoldi. Publication year: 1951. Publication venue: Quarterly of Applied Mathematics. DOI: 10.1090/qam/42792. Recorded source review scope: Selected original-paper OCR prose,pp25-26,section6,and28-29,section8: projection and orthogonality checks. Official PDF returned403; original scan and equation symbols remain unverified. Modern normalized algorithms are separately specified and tested. This is a bibliographic metadata record; it does not grant access or assert reproduction of the cited work."
     },
+    "discovery_description_sources": [
+      "/atlas/name",
+      "/atlas/records/0/author",
+      "/atlas/records/0/year",
+      "/atlas/records/0/journal",
+      "/atlas/records/0/doi",
+      "/atlas/records/0/source_review/scope"
+    ],
     "legacy_id": "d8592a45f597669a3b834b23",
     "metadata_author_scope": "Authors/contact describe the atlas metadata, not authorship of third-party publications or software.",
     "missing_metadata": [
@@ -18,6 +26,9 @@
     },
     "name": {
       "en": "The principle of minimized iterations in the solution of the matrix eigenvalue problem"
+    },
+    "original_metadata_description": {
+      "en": "Bibliographic identity checked against the DOI registration on 2026-11-22. Relevant abstracts or selected passages are separately identified in the detailed-reading source notes; this is not a claim of a full-paper audit or numerical reproduction."
     },
     "records": [
       {
@@ -100,7 +111,7 @@
     "urls": {},
     "verification_scope": "Metadata conversion only. Saved results are inherited evidence; no new scientific execution or full-text review."
   },
-  "description": "Metadata record describing an atlas bibliography resource. Bibliographic identity checked against the DOI registration on 2026-11-22. Relevant abstracts or selected passages are separately identified in the detailed-reading source notes; this is not a claim of a full-paper audit or numerical reproduction.",
+  "description": "Metadata record describing an atlas bibliography resource. Bibliographic identity checked against the DOI registration on 2026-11-22. Relevant abstracts or selected passages are separately identified in the detailed-reading source notes; this is not a claim of a full-paper audit or numerical reproduction. Authors as recorded: W. E. Arnoldi. Publication year: 1951. Publication venue: Quarterly of Applied Mathematics. DOI: 10.1090/qam/42792. Recorded source review scope: Selected original-paper OCR prose,pp25-26,section6,and28-29,section8: projection and orthogonality checks. Official PDF returned403; original scan and equation symbols remain unverified. Modern normalized algorithms are separately specified and tested. This is a bibliographic metadata record; it does not grant access or assert reproduction of the cited work.",
   "developed_by": [
     "Hiroshi Koyama (NaN metadata)"
   ],
@@ -113,6 +124,12 @@
         "access_level": "Open"
       }
     },
+    "citation": {
+      "scope": "Metadata entry; underlying sources retain their own authorship and citations.",
+      "title": "The principle of minimized iterations in the solution of the matrix eigenvalue problem",
+      "url": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#nma-bibliography-d8592a45f597669a3b834b23"
+    },
+    "coverage": "Resource metadata for bibliography d8592a45f597669a3b834b23. Original Japanese/English records and scientific evidence scope are retained.",
     "discoverability": {
       "authors": [
         {
@@ -175,11 +192,12 @@
         "updated_date": "2026-12-21"
       },
       "dataset_description": {
-        "dataset_summary": "Metadata record for bibliography d8592a45f597669a3b834b23. Original scientific scope and rights are retained.",
+        "dataset_summary": "Metadata record describing an atlas bibliography resource. Bibliographic identity checked against the DOI registration on 2026-11-22. Relevant abstracts or selected passages are separately identified in the detailed-reading source notes; this is not a claim of a full-paper audit or numerical reproduction. Authors as recorded: W. E. Arnoldi. Publication year: 1951. Publication venue: Quarterly of Applied Mathematics. DOI: 10.1090/qam/42792. Recorded source review scope: Selected original-paper OCR prose,pp25-26,section6,and28-29,section8: projection and orthogonality checks. Official PDF returned403; original scan and equation symbols remain unverified. Modern normalized algorithms are separately specified and tested. This is a bibliographic metadata record; it does not grant access or assert reproduction of the cited work.",
         "keywords": [
           "bibliography",
           "d8592a45f597669a3b834b23",
-          "The principle of minimized iterations in the solution of the matrix eigenvalue problem"
+          "The principle of minimized iterations in the solution of the matrix eigenvalue problem",
+          "nma-bibliography-d8592a45f597669a3b834b23"
         ]
       },
       "dataset_publisher": {
@@ -209,12 +227,36 @@
         "state": "Published"
       }
     },
+    "encoding": "UTF-8",
+    "formats": [
+      "JSON",
+      "Markdown"
+    ],
+    "product_type": "Data",
+    "schema_fields": [
+      "xCard",
+      "id",
+      "name",
+      "description",
+      "science",
+      "keywords",
+      "developed_by",
+      "persistent_id",
+      "relationships",
+      "io_contract",
+      "extension",
+      "atlas"
+    ],
     "supports_accessibility": "Yes",
     "supports_ai_usability": "No",
     "supports_discoverability": "Yes",
     "supports_governed_use": "No",
     "supports_interoperability": "No",
-    "supports_reusability": "No"
+    "supports_reusability": "No",
+    "use_governance": {
+      "policy_url": "https://hrkoyama.github.io/rights/",
+      "scope": "Consult original per-resource terms before reuse. No blanket permission for AI training or third-party redistribution is inferred."
+    }
   },
   "id": "nma-bibliography-d8592a45f597669a3b834b23",
   "io_contract": {
@@ -234,11 +276,21 @@
   "keywords": [
     "bibliography",
     "d8592a45f597669a3b834b23",
-    "The principle of minimized iterations in the solution of the matrix eigenvalue problem"
+    "The principle of minimized iterations in the solution of the matrix eigenvalue problem",
+    "nma-bibliography-d8592a45f597669a3b834b23"
   ],
   "last_updated": "2026-12-21",
+  "license": {
+    "name": "Per-resource terms; no blanket license asserted",
+    "spdx_id": "NOASSERTION",
+    "url": "https://hrkoyama.github.io/rights/"
+  },
   "name": "The principle of minimized iterations in the solution of the matrix eigenvalue problem",
   "persistent_id": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#nma-bibliography-d8592a45f597669a3b834b23",
+  "provider": {
+    "organization": "NaN — Numerical Methods Atlas",
+    "url": "https://hrkoyama.github.io/numerical-methods-atlas/"
+  },
   "relationships": [],
   "science": [
     "applied-mathematics",
@@ -255,7 +307,7 @@
 
 # The principle of minimized iterations in the solution of the matrix eigenvalue problem
 
-Metadata record describing an atlas bibliography resource. Bibliographic identity checked against the DOI registration on 2026-11-22. Relevant abstracts or selected passages are separately identified in the detailed-reading source notes; this is not a claim of a full-paper audit or numerical reproduction.
+Metadata record describing an atlas bibliography resource. Bibliographic identity checked against the DOI registration on 2026-11-22. Relevant abstracts or selected passages are separately identified in the detailed-reading source notes; this is not a claim of a full-paper audit or numerical reproduction. Authors as recorded: W. E. Arnoldi. Publication year: 1951. Publication venue: Quarterly of Applied Mathematics. DOI: 10.1090/qam/42792. Recorded source review scope: Selected original-paper OCR prose,pp25-26,section6,and28-29,section8: projection and orthogonality checks. Official PDF returned403; original scan and equation symbols remain unverified. Modern normalized algorithms are separately specified and tested. This is a bibliographic metadata record; it does not grant access or assert reproduction of the cited work.
 
 ## Identity and scope
 

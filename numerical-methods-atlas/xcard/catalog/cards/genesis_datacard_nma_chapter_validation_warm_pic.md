@@ -2,8 +2,20 @@
 {
   "atlas": {
     "description": {
-      "en": "Source-preserving metadata for chapter validation-warm-pic. See the original record for evidence and limitations."
+      "en": "NaN metadata entry for the chapter \"Warm PIC: Landau damping and two-stream instability\". Linked methods: Particle-in-cell / PIC; Cloud-in-cell assignment and interpolation; Velocity Verlet / particle leapfrog; Particle-in-cell / PIC; Cloud-in-cell assignment and interpolation; Velocity Verlet / particle leapfrog; Particle-in-cell / PIC; Cloud-in-cell assignment and interpolation; Velocity Verlet / particle leapfrog. Scope of linked resources: Positive Gaussian velocity weights and density-CDF inversion load the joint(x,v) distribution. Recompute CIC deposition, FFT Poisson and matched CIC gathering at every velocity-Verlet kick. Qualify the dielectric root using branch continuation/bracket checks and a separately derived, time-refined Volterra IVP with the same fixed-window estimator. Linked equations: Electrostatic Vlasov–Poisson equations; Electrostatic Vlasov–Poisson equations; Electrostatic Vlasov–Poisson equations; This execution’s formulation and conditions; This execution’s formulation and conditions. Scope of linked resources: 1D1V electrons and fixed neutralizing background. Separate weighted full-f particle,mesh and time approximations from the linear-reference scope. vth=omega_p=lambda_D=1,k.5,L4pi,alpha.01,grid32,256spatial strata×128velocity nodes,dt.04,T16,fit[4,12],seeds33001–33004. A separately evolved512-spatial-strata companion changes only particle-space resolution. Linked references: Warm PIC linear Landau damping — references and comparison conditions; Warm PIC linear Landau damping; Warm PIC two-stream initial growth — references and comparison conditions; Warm PIC two-stream initial growth; Warm PIC linear Landau damping; Warm PIC two-stream initial growth; Warm PIC linear Landau damping — references and checks; Warm PIC linear Landau damping; Warm PIC two-stream initial growth — references and checks; Warm PIC two-stream initial growth. Scope of linked resources: 31pytest,19self-consistent runs,140/140case gates and17/17independent linear-reference qualifiers passed; shared pytest+main7.283s. Landau256/512particle-space curve gap.001154 and amplitude-half gap.004376 meet the unchanged.03bound. Original64-strata130/131result (.05646>.03) remains an explicitly unmet retained example; amplitudes/all tolerances stayed fixed. Scope of linked resources: Advance thermal Maxwellian full-f particles and compare damping rate, frequency and signed-field history with qualified independent linear references. Linked figures: Warm PIC linear Landau damping; Warm PIC two-stream initial growth; Warm PIC linear Landau damping; Warm PIC two-stream initial growth. Scope of linked resources: Representative test-problem figure; the problem page records conditions and provenance."
     },
+    "discovery_description_sources": [
+      "/atlas/name",
+      "/atlas/records/0/resource_navigation/groups/methods",
+      "/atlas/records/0/resource_navigation/groups/methods",
+      "/atlas/records/0/resource_navigation/groups/equations",
+      "/atlas/records/0/resource_navigation/groups/equations",
+      "/atlas/records/0/resource_navigation/groups/references",
+      "/atlas/records/0/resource_navigation/groups/references",
+      "/atlas/records/0/resource_navigation/groups/code",
+      "/atlas/records/0/resource_navigation/groups/figures",
+      "/atlas/records/0/resource_navigation/groups/figures"
+    ],
     "legacy_id": "validation-warm-pic",
     "metadata_author_scope": "Authors/contact describe the atlas metadata, not authorship of third-party publications or software.",
     "missing_metadata": [
@@ -18,6 +30,9 @@
     "name": {
       "en": "Warm PIC: Landau damping and two-stream instability",
       "ja": "熱的PIC：Landau減衰と二流不安定性"
+    },
+    "original_metadata_description": {
+      "en": "Source-preserving metadata for chapter validation-warm-pic. See the original record for evidence and limitations."
     },
     "records": [
       {
@@ -665,7 +680,7 @@
     },
     "verification_scope": "Metadata conversion only. Saved results are inherited evidence; no new scientific execution or full-text review."
   },
-  "description": "Metadata record describing an atlas chapter resource. Source-preserving metadata for chapter validation-warm-pic. See the original record for evidence and limitations.",
+  "description": "NaN metadata entry for the chapter \"Warm PIC: Landau damping and two-stream instability\". Linked methods: Particle-in-cell / PIC; Cloud-in-cell assignment and interpolation; Velocity Verlet / particle leapfrog; Particle-in-cell / PIC; Cloud-in-cell assignment and interpolation; Velocity Verlet / particle leapfrog; Particle-in-cell / PIC; Cloud-in-cell assignment and interpolation; Velocity Verlet / particle leapfrog. Scope of linked resources: Positive Gaussian velocity weights and density-CDF inversion load the joint(x,v) distribution. Recompute CIC deposition, FFT Poisson and matched CIC gathering at every velocity-Verlet kick. Qualify the dielectric root using branch continuation/bracket checks and a separately derived, time-refined Volterra IVP with the same fixed-window estimator. Linked equations: Electrostatic Vlasov–Poisson equations; Electrostatic Vlasov–Poisson equations; Electrostatic Vlasov–Poisson equations; This execution’s formulation and conditions; This execution’s formulation and conditions. Scope of linked resources: 1D1V electrons and fixed neutralizing background. Separate weighted full-f particle,mesh and time approximations from the linear-reference scope. vth=omega_p=lambda_D=1,k.5,L4pi,alpha.01,grid32,256spatial strata×128velocity nodes,dt.04,T16,fit[4,12],seeds33001–33004. A separately evolved512-spatial-strata companion changes only particle-space resolution. Linked references: Warm PIC linear Landau damping — references and comparison conditions; Warm PIC linear Landau damping; Warm PIC two-stream initial growth — references and comparison conditions; Warm PIC two-stream initial growth; Warm PIC linear Landau damping; Warm PIC two-stream initial growth; Warm PIC linear Landau damping — references and checks; Warm PIC linear Landau damping; Warm PIC two-stream initial growth — references and checks; Warm PIC two-stream initial growth. Scope of linked resources: 31pytest,19self-consistent runs,140/140case gates and17/17independent linear-reference qualifiers passed; shared pytest+main7.283s. Landau256/512particle-space curve gap.001154 and amplitude-half gap.004376 meet the unchanged.03bound. Original64-strata130/131result (.05646>.03) remains an explicitly unmet retained example; amplitudes/all tolerances stayed fixed. Scope of linked resources: Advance thermal Maxwellian full-f particles and compare damping rate, frequency and signed-field history with qualified independent linear references. Linked figures: Warm PIC linear Landau damping; Warm PIC two-stream initial growth; Warm PIC linear Landau damping; Warm PIC two-stream initial growth. Scope of linked resources: Representative test-problem figure; the problem page records conditions and provenance.",
   "developed_by": [
     "Hiroshi Koyama (NaN metadata)"
   ],
@@ -678,6 +693,12 @@
         "access_level": "Open"
       }
     },
+    "citation": {
+      "scope": "Metadata entry; underlying sources retain their own authorship and citations.",
+      "title": "Warm PIC: Landau damping and two-stream instability",
+      "url": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#nma-chapter-validation-warm-pic"
+    },
+    "coverage": "Resource metadata for chapter validation-warm-pic. Original Japanese/English records and scientific evidence scope are retained.",
     "discoverability": {
       "authors": [
         {
@@ -740,12 +761,13 @@
         "updated_date": "2026-12-21"
       },
       "dataset_description": {
-        "dataset_summary": "Metadata record for chapter validation-warm-pic. Original scientific scope and rights are retained.",
+        "dataset_summary": "NaN metadata entry for the chapter \"Warm PIC: Landau damping and two-stream instability\". Linked methods: Particle-in-cell / PIC; Cloud-in-cell assignment and interpolation; Velocity Verlet / particle leapfrog; Particle-in-cell / PIC; Cloud-in-cell assignment and interpolation; Velocity Verlet / particle leapfrog; Particle-in-cell / PIC; Cloud-in-cell assignment and interpolation; Velocity Verlet / particle leapfrog. Scope of linked resources: Positive Gaussian velocity weights and density-CDF inversion load the joint(x,v) distribution. Recompute CIC deposition, FFT Poisson and matched CIC gathering at every velocity-Verlet kick. Qualify the dielectric root using branch continuation/bracket checks and a separately derived, time-refined Volterra IVP with the same fixed-window estimator. Linked equations: Electrostatic Vlasov–Poisson equations; Electrostatic Vlasov–Poisson equations; Electrostatic Vlasov–Poisson equations; This execution’s formulation and conditions; This execution’s formulation and conditions. Scope of linked resources: 1D1V electrons and fixed neutralizing background. Separate weighted full-f particle,mesh and time approximations from the linear-reference scope. vth=omega_p=lambda_D=1,k.5,L4pi,alpha.01,grid32,256spatial strata×128velocity nodes,dt.04,T16,fit[4,12],seeds33001–33004. A separately evolved512-spatial-strata companion changes only particle-space resolution. Linked references: Warm PIC linear Landau damping — references and comparison conditions; Warm PIC linear Landau damping; Warm PIC two-stream initial growth — references and comparison conditions; Warm PIC two-stream initial growth; Warm PIC linear Landau damping; Warm PIC two-stream initial growth; Warm PIC linear Landau damping — references and checks; Warm PIC linear Landau damping; Warm PIC two-stream initial growth — references and checks; Warm PIC two-stream initial growth. Scope of linked resources: 31pytest,19self-consistent runs,140/140case gates and17/17independent linear-reference qualifiers passed; shared pytest+main7.283s. Landau256/512particle-space curve gap.001154 and amplitude-half gap.004376 meet the unchanged.03bound. Original64-strata130/131result (.05646>.03) remains an explicitly unmet retained example; amplitudes/all tolerances stayed fixed. Scope of linked resources: Advance thermal Maxwellian full-f particles and compare damping rate, frequency and signed-field history with qualified independent linear references. Linked figures: Warm PIC linear Landau damping; Warm PIC two-stream initial growth; Warm PIC linear Landau damping; Warm PIC two-stream initial growth. Scope of linked resources: Representative test-problem figure; the problem page records conditions and provenance.",
         "keywords": [
           "chapter",
           "validation-warm-pic",
           "熱的PIC：Landau減衰と二流不安定性",
-          "Warm PIC: Landau damping and two-stream instability"
+          "Warm PIC: Landau damping and two-stream instability",
+          "nma-chapter-validation-warm-pic"
         ]
       },
       "dataset_publisher": {
@@ -775,12 +797,36 @@
         "state": "Published"
       }
     },
+    "encoding": "UTF-8",
+    "formats": [
+      "JSON",
+      "Markdown"
+    ],
+    "product_type": "Data",
+    "schema_fields": [
+      "xCard",
+      "id",
+      "name",
+      "description",
+      "science",
+      "keywords",
+      "developed_by",
+      "persistent_id",
+      "relationships",
+      "io_contract",
+      "extension",
+      "atlas"
+    ],
     "supports_accessibility": "Yes",
     "supports_ai_usability": "No",
     "supports_discoverability": "Yes",
     "supports_governed_use": "No",
     "supports_interoperability": "No",
-    "supports_reusability": "No"
+    "supports_reusability": "No",
+    "use_governance": {
+      "policy_url": "https://hrkoyama.github.io/rights/",
+      "scope": "Consult original per-resource terms before reuse. No blanket permission for AI training or third-party redistribution is inferred."
+    }
   },
   "id": "nma-chapter-validation-warm-pic",
   "io_contract": {
@@ -801,11 +847,21 @@
     "chapter",
     "validation-warm-pic",
     "熱的PIC：Landau減衰と二流不安定性",
-    "Warm PIC: Landau damping and two-stream instability"
+    "Warm PIC: Landau damping and two-stream instability",
+    "nma-chapter-validation-warm-pic"
   ],
   "last_updated": "2026-12-21",
+  "license": {
+    "name": "Per-resource terms; no blanket license asserted",
+    "spdx_id": "NOASSERTION",
+    "url": "https://hrkoyama.github.io/rights/"
+  },
   "name": "Warm PIC: Landau damping and two-stream instability",
   "persistent_id": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#nma-chapter-validation-warm-pic",
+  "provider": {
+    "organization": "NaN — Numerical Methods Atlas",
+    "url": "https://hrkoyama.github.io/numerical-methods-atlas/"
+  },
   "relationships": [],
   "science": [
     "applied-mathematics",
@@ -822,7 +878,7 @@
 
 # Warm PIC: Landau damping and two-stream instability
 
-Metadata record describing an atlas chapter resource. Source-preserving metadata for chapter validation-warm-pic. See the original record for evidence and limitations.
+NaN metadata entry for the chapter "Warm PIC: Landau damping and two-stream instability". Linked methods: Particle-in-cell / PIC; Cloud-in-cell assignment and interpolation; Velocity Verlet / particle leapfrog; Particle-in-cell / PIC; Cloud-in-cell assignment and interpolation; Velocity Verlet / particle leapfrog; Particle-in-cell / PIC; Cloud-in-cell assignment and interpolation; Velocity Verlet / particle leapfrog. Scope of linked resources: Positive Gaussian velocity weights and density-CDF inversion load the joint(x,v) distribution. Recompute CIC deposition, FFT Poisson and matched CIC gathering at every velocity-Verlet kick. Qualify the dielectric root using branch continuation/bracket checks and a separately derived, time-refined Volterra IVP with the same fixed-window estimator. Linked equations: Electrostatic Vlasov–Poisson equations; Electrostatic Vlasov–Poisson equations; Electrostatic Vlasov–Poisson equations; This execution’s formulation and conditions; This execution’s formulation and conditions. Scope of linked resources: 1D1V electrons and fixed neutralizing background. Separate weighted full-f particle,mesh and time approximations from the linear-reference scope. vth=omega_p=lambda_D=1,k.5,L4pi,alpha.01,grid32,256spatial strata×128velocity nodes,dt.04,T16,fit[4,12],seeds33001–33004. A separately evolved512-spatial-strata companion changes only particle-space resolution. Linked references: Warm PIC linear Landau damping — references and comparison conditions; Warm PIC linear Landau damping; Warm PIC two-stream initial growth — references and comparison conditions; Warm PIC two-stream initial growth; Warm PIC linear Landau damping; Warm PIC two-stream initial growth; Warm PIC linear Landau damping — references and checks; Warm PIC linear Landau damping; Warm PIC two-stream initial growth — references and checks; Warm PIC two-stream initial growth. Scope of linked resources: 31pytest,19self-consistent runs,140/140case gates and17/17independent linear-reference qualifiers passed; shared pytest+main7.283s. Landau256/512particle-space curve gap.001154 and amplitude-half gap.004376 meet the unchanged.03bound. Original64-strata130/131result (.05646>.03) remains an explicitly unmet retained example; amplitudes/all tolerances stayed fixed. Scope of linked resources: Advance thermal Maxwellian full-f particles and compare damping rate, frequency and signed-field history with qualified independent linear references. Linked figures: Warm PIC linear Landau damping; Warm PIC two-stream initial growth; Warm PIC linear Landau damping; Warm PIC two-stream initial growth. Scope of linked resources: Representative test-problem figure; the problem page records conditions and provenance.
 
 ## Identity and scope
 

@@ -2,8 +2,16 @@
 {
   "atlas": {
     "description": {
-      "en": "Source-preserving metadata for reference-solution stiff-cosine-exact. See the original record for evidence and limitations."
+      "en": "NaN metadata entry for the reference solution \"Stiff cosine-tracking ODE: SDIRK2\". rate=1000; 1000/2000/4000 steps give rate*h=1,0.5,0.25. Uses fixed gamma=1-1/sqrt(2) and the existing Newton stage solver. Separate decay: y'=-1e8*y, y(0)=1, h=1. No adaptive stepping. Registration linking existing fixed inputs, analytic references, figures and verification records; no new scientific run. Finite-grid and finite-domain errors remain distinct from exact continuous solutions. Model identifier: linear-relaxation. Reference formula: y(t)=cos(t)+(y0-1)exp(-rate*t); yprime=-rate*(y-cos(t))-sin(t). Published parameters: {\"decay_rate\": 100000000.0, \"decay_step\": 1.0, \"final_time\": 1.0, \"initial\": 1.0, \"method\": \"sdirk2\", \"rate\": 1000.0, \"step_counts\": [1000, 2000, 4000]}."
     },
+    "discovery_description_sources": [
+      "/atlas/name",
+      "/atlas/records/0/assumptions",
+      "/atlas/records/0/reference_scope",
+      "/atlas/records/0/model",
+      "/atlas/records/0/formula",
+      "/atlas/records/0/parameters"
+    ],
     "legacy_id": "stiff-cosine-exact",
     "metadata_author_scope": "Authors/contact describe the atlas metadata, not authorship of third-party publications or software.",
     "missing_metadata": [
@@ -18,6 +26,9 @@
     "name": {
       "en": "Stiff cosine-tracking ODE: SDIRK2",
       "ja": "硬い余弦追従ODE：SDIRK2"
+    },
+    "original_metadata_description": {
+      "en": "Source-preserving metadata for reference-solution stiff-cosine-exact. See the original record for evidence and limitations."
     },
     "records": [
       {
@@ -236,7 +247,7 @@
     },
     "verification_scope": "Metadata conversion only. Saved results are inherited evidence; no new scientific execution or full-text review."
   },
-  "description": "Metadata record describing an atlas reference-solution resource. Source-preserving metadata for reference-solution stiff-cosine-exact. See the original record for evidence and limitations.",
+  "description": "NaN metadata entry for the reference solution \"Stiff cosine-tracking ODE: SDIRK2\". rate=1000; 1000/2000/4000 steps give rate*h=1,0.5,0.25. Uses fixed gamma=1-1/sqrt(2) and the existing Newton stage solver. Separate decay: y'=-1e8*y, y(0)=1, h=1. No adaptive stepping. Registration linking existing fixed inputs, analytic references, figures and verification records; no new scientific run. Finite-grid and finite-domain errors remain distinct from exact continuous solutions. Model identifier: linear-relaxation. Reference formula: y(t)=cos(t)+(y0-1)exp(-rate*t); yprime=-rate*(y-cos(t))-sin(t). Published parameters: {\"decay_rate\": 100000000.0, \"decay_step\": 1.0, \"final_time\": 1.0, \"initial\": 1.0, \"method\": \"sdirk2\", \"rate\": 1000.0, \"step_counts\": [1000, 2000, 4000]}.",
   "developed_by": [
     "Hiroshi Koyama (NaN metadata)"
   ],
@@ -249,6 +260,12 @@
         "access_level": "Open"
       }
     },
+    "citation": {
+      "scope": "Metadata entry; underlying sources retain their own authorship and citations.",
+      "title": "Stiff cosine-tracking ODE: SDIRK2",
+      "url": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#nma-reference-solution-stiff-cosine-exact"
+    },
+    "coverage": "Resource metadata for reference-solution stiff-cosine-exact. Original Japanese/English records and scientific evidence scope are retained.",
     "discoverability": {
       "authors": [
         {
@@ -311,12 +328,13 @@
         "updated_date": "2026-12-21"
       },
       "dataset_description": {
-        "dataset_summary": "Metadata record for reference-solution stiff-cosine-exact. Original scientific scope and rights are retained.",
+        "dataset_summary": "NaN metadata entry for the reference solution \"Stiff cosine-tracking ODE: SDIRK2\". rate=1000; 1000/2000/4000 steps give rate*h=1,0.5,0.25. Uses fixed gamma=1-1/sqrt(2) and the existing Newton stage solver. Separate decay: y'=-1e8*y, y(0)=1, h=1. No adaptive stepping. Registration linking existing fixed inputs, analytic references, figures and verification records; no new scientific run. Finite-grid and finite-domain errors remain distinct from exact continuous solutions. Model identifier: linear-relaxation. Reference formula: y(t)=cos(t)+(y0-1)exp(-rate*t); yprime=-rate*(y-cos(t))-sin(t). Published parameters: {\"decay_rate\": 100000000.0, \"decay_step\": 1.0, \"final_time\": 1.0, \"initial\": 1.0, \"method\": \"sdirk2\", \"rate\": 1000.0, \"step_counts\": [1000, 2000, 4000]}.",
         "keywords": [
           "reference-solution",
           "stiff-cosine-exact",
           "硬い余弦追従ODE：SDIRK2",
-          "Stiff cosine-tracking ODE: SDIRK2"
+          "Stiff cosine-tracking ODE: SDIRK2",
+          "nma-reference-solution-stiff-cosine-exact"
         ]
       },
       "dataset_publisher": {
@@ -346,12 +364,36 @@
         "state": "Published"
       }
     },
+    "encoding": "UTF-8",
+    "formats": [
+      "JSON",
+      "Markdown"
+    ],
+    "product_type": "Data",
+    "schema_fields": [
+      "xCard",
+      "id",
+      "name",
+      "description",
+      "science",
+      "keywords",
+      "developed_by",
+      "persistent_id",
+      "relationships",
+      "io_contract",
+      "extension",
+      "atlas"
+    ],
     "supports_accessibility": "Yes",
     "supports_ai_usability": "No",
     "supports_discoverability": "Yes",
     "supports_governed_use": "No",
     "supports_interoperability": "No",
-    "supports_reusability": "No"
+    "supports_reusability": "No",
+    "use_governance": {
+      "policy_url": "https://hrkoyama.github.io/rights/",
+      "scope": "Consult original per-resource terms before reuse. No blanket permission for AI training or third-party redistribution is inferred."
+    }
   },
   "id": "nma-reference-solution-stiff-cosine-exact",
   "io_contract": {
@@ -372,11 +414,21 @@
     "reference-solution",
     "stiff-cosine-exact",
     "硬い余弦追従ODE：SDIRK2",
-    "Stiff cosine-tracking ODE: SDIRK2"
+    "Stiff cosine-tracking ODE: SDIRK2",
+    "nma-reference-solution-stiff-cosine-exact"
   ],
   "last_updated": "2026-12-21",
+  "license": {
+    "name": "Per-resource terms; no blanket license asserted",
+    "spdx_id": "NOASSERTION",
+    "url": "https://hrkoyama.github.io/rights/"
+  },
   "name": "Stiff cosine-tracking ODE: SDIRK2",
   "persistent_id": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#nma-reference-solution-stiff-cosine-exact",
+  "provider": {
+    "organization": "NaN — Numerical Methods Atlas",
+    "url": "https://hrkoyama.github.io/numerical-methods-atlas/"
+  },
   "relationships": [],
   "science": [
     "applied-mathematics",
@@ -393,7 +445,7 @@
 
 # Stiff cosine-tracking ODE: SDIRK2
 
-Metadata record describing an atlas reference-solution resource. Source-preserving metadata for reference-solution stiff-cosine-exact. See the original record for evidence and limitations.
+NaN metadata entry for the reference solution "Stiff cosine-tracking ODE: SDIRK2". rate=1000; 1000/2000/4000 steps give rate*h=1,0.5,0.25. Uses fixed gamma=1-1/sqrt(2) and the existing Newton stage solver. Separate decay: y'=-1e8*y, y(0)=1, h=1. No adaptive stepping. Registration linking existing fixed inputs, analytic references, figures and verification records; no new scientific run. Finite-grid and finite-domain errors remain distinct from exact continuous solutions. Model identifier: linear-relaxation. Reference formula: y(t)=cos(t)+(y0-1)exp(-rate*t); yprime=-rate*(y-cos(t))-sin(t). Published parameters: {"decay_rate": 100000000.0, "decay_step": 1.0, "final_time": 1.0, "initial": 1.0, "method": "sdirk2", "rate": 1000.0, "step_counts": [1000, 2000, 4000]}.
 
 ## Identity and scope
 

@@ -2,8 +2,16 @@
 {
   "atlas": {
     "description": {
-      "en": "Source-preserving metadata for reference-solution zalesak-rotation. See the original record for evidence and limitations."
+      "en": "NaN metadata entry for the reference solution \"Zalesak-type slotted disk: rigid rotation and geometric cell means\". Unit-square two-dimensional scalar transport with prescribed velocity (0.5-y,x-0.5), angular speed 1 and period2*pi. The baseline indicator is one inside the disk of radius 0.15 centered at (0.5,0.75), excluding 0.475<x<0.525 and y<0.85, and zero outside. This isolates the normalized slotted-cylinder component described in the official Firedrake setup; its bell, cone, background 1, DG discretization and inflow boundary are not copied. Periodic finite-volume normal velocities match on opposite faces; the compact exact body stays away from the boundary, while numerical tails are measured. Exact rigid characteristics and analytic disk/polygon intersection areas define the reference cell means, not rasterized point samples or a second numerical PDE solution. A full turn returns to the initial continuum shape; rotated/shifted variants are separate fixed diagnostics. The reference is inverse rigid rotation of a fixed discontinuous geometric set and analytic area integration over each cell. Full-turn return, total geometric area, rotated geometry and an independently evaluated quadrature comparison are checked by the dedicated release; actual execution is established by its saved qualification and test receipt. No Firedrake PDE or FCT algorithm is executed. The normalized shape component is distinguished from the combined Firedrake demonstration and the uninspected full Zalesak1979 numerical setup. Model identifier: rotational-advection. Reference formula: q(x,t)=1_D(c+R(-t)(x-c)); qbar_K(t)=area(K intersect [c+R(t)(D-c)])/area(K), c=(0.5,0.5), T=2*pi. D=disk((0.5,0.75),0.15) minus {0.475<x<0.525,y<0.85}. Published parameters: {\"angular_speed\": 1.0, \"boundary\": \"periodic finite volume; exact compact support stays inside\", \"disk_center\": [0.5, 0.75], \"disk_radius\": 0.15, \"grids\": [64, 128, 256], \"inside_value\": 1.0, \"outside_value\": 0.0, \"period\": \"2*pi\", \"rotation_center\": [0.5, 0.5], \"slot_x\": [0.475, 0.525], \"slot_y_upper\": 0.85}."
     },
+    "discovery_description_sources": [
+      "/atlas/name",
+      "/atlas/records/0/assumptions",
+      "/atlas/records/0/reference_scope",
+      "/atlas/records/0/model",
+      "/atlas/records/0/formula",
+      "/atlas/records/0/parameters"
+    ],
     "legacy_id": "zalesak-rotation",
     "metadata_author_scope": "Authors/contact describe the atlas metadata, not authorship of third-party publications or software.",
     "missing_metadata": [
@@ -18,6 +26,9 @@
     "name": {
       "en": "Zalesak-type slotted disk: rigid rotation and geometric cell means",
       "ja": "Zalesak型の切り欠き円盤：剛体回転と幾何学的セル平均"
+    },
+    "original_metadata_description": {
+      "en": "Source-preserving metadata for reference-solution zalesak-rotation. See the original record for evidence and limitations."
     },
     "records": [
       {
@@ -194,7 +205,7 @@
     },
     "verification_scope": "Metadata conversion only. Saved results are inherited evidence; no new scientific execution or full-text review."
   },
-  "description": "Metadata record describing an atlas reference-solution resource. Source-preserving metadata for reference-solution zalesak-rotation. See the original record for evidence and limitations.",
+  "description": "NaN metadata entry for the reference solution \"Zalesak-type slotted disk: rigid rotation and geometric cell means\". Unit-square two-dimensional scalar transport with prescribed velocity (0.5-y,x-0.5), angular speed 1 and period2*pi. The baseline indicator is one inside the disk of radius 0.15 centered at (0.5,0.75), excluding 0.475<x<0.525 and y<0.85, and zero outside. This isolates the normalized slotted-cylinder component described in the official Firedrake setup; its bell, cone, background 1, DG discretization and inflow boundary are not copied. Periodic finite-volume normal velocities match on opposite faces; the compact exact body stays away from the boundary, while numerical tails are measured. Exact rigid characteristics and analytic disk/polygon intersection areas define the reference cell means, not rasterized point samples or a second numerical PDE solution. A full turn returns to the initial continuum shape; rotated/shifted variants are separate fixed diagnostics. The reference is inverse rigid rotation of a fixed discontinuous geometric set and analytic area integration over each cell. Full-turn return, total geometric area, rotated geometry and an independently evaluated quadrature comparison are checked by the dedicated release; actual execution is established by its saved qualification and test receipt. No Firedrake PDE or FCT algorithm is executed. The normalized shape component is distinguished from the combined Firedrake demonstration and the uninspected full Zalesak1979 numerical setup. Model identifier: rotational-advection. Reference formula: q(x,t)=1_D(c+R(-t)(x-c)); qbar_K(t)=area(K intersect [c+R(t)(D-c)])/area(K), c=(0.5,0.5), T=2*pi. D=disk((0.5,0.75),0.15) minus {0.475<x<0.525,y<0.85}. Published parameters: {\"angular_speed\": 1.0, \"boundary\": \"periodic finite volume; exact compact support stays inside\", \"disk_center\": [0.5, 0.75], \"disk_radius\": 0.15, \"grids\": [64, 128, 256], \"inside_value\": 1.0, \"outside_value\": 0.0, \"period\": \"2*pi\", \"rotation_center\": [0.5, 0.5], \"slot_x\": [0.475, 0.525], \"slot_y_upper\": 0.85}.",
   "developed_by": [
     "Hiroshi Koyama (NaN metadata)"
   ],
@@ -207,6 +218,12 @@
         "access_level": "Open"
       }
     },
+    "citation": {
+      "scope": "Metadata entry; underlying sources retain their own authorship and citations.",
+      "title": "Zalesak-type slotted disk: rigid rotation and geometric cell means",
+      "url": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#nma-reference-solution-zalesak-rotation"
+    },
+    "coverage": "Resource metadata for reference-solution zalesak-rotation. Original Japanese/English records and scientific evidence scope are retained.",
     "discoverability": {
       "authors": [
         {
@@ -269,12 +286,13 @@
         "updated_date": "2026-12-21"
       },
       "dataset_description": {
-        "dataset_summary": "Metadata record for reference-solution zalesak-rotation. Original scientific scope and rights are retained.",
+        "dataset_summary": "NaN metadata entry for the reference solution \"Zalesak-type slotted disk: rigid rotation and geometric cell means\". Unit-square two-dimensional scalar transport with prescribed velocity (0.5-y,x-0.5), angular speed 1 and period2*pi. The baseline indicator is one inside the disk of radius 0.15 centered at (0.5,0.75), excluding 0.475<x<0.525 and y<0.85, and zero outside. This isolates the normalized slotted-cylinder component described in the official Firedrake setup; its bell, cone, background 1, DG discretization and inflow boundary are not copied. Periodic finite-volume normal velocities match on opposite faces; the compact exact body stays away from the boundary, while numerical tails are measured. Exact rigid characteristics and analytic disk/polygon intersection areas define the reference cell means, not rasterized point samples or a second numerical PDE solution. A full turn returns to the initial continuum shape; rotated/shifted variants are separate fixed diagnostics. The reference is inverse rigid rotation of a fixed discontinuous geometric set and analytic area integration over each cell. Full-turn return, total geometric area, rotated geometry and an independently evaluated quadrature comparison are checked by the dedicated release; actual execution is established by its saved qualification and test receipt. No Firedrake PDE or FCT algorithm is executed. The normalized shape component is distinguished from the combined Firedrake demonstration and the uninspected full Zalesak1979 numerical setup. Model identifier: rotational-advection. Reference formula: q(x,t)=1_D(c+R(-t)(x-c)); qbar_K(t)=area(K intersect [c+R(t)(D-c)])/area(K), c=(0.5,0.5), T=2*pi. D=disk((0.5,0.75),0.15) minus {0.475<x<0.525,y<0.85}. Published parameters: {\"angular_speed\": 1.0, \"boundary\": \"periodic finite volume; exact compact support stays inside\", \"disk_center\": [0.5, 0.75], \"disk_radius\": 0.15, \"grids\": [64, 128, 256], \"inside_value\": 1.0, \"outside_value\": 0.0, \"period\": \"2*pi\", \"rotation_center\": [0.5, 0.5], \"slot_x\": [0.475, 0.525], \"slot_y_upper\": 0.85}.",
         "keywords": [
           "reference-solution",
           "zalesak-rotation",
           "Zalesak型の切り欠き円盤：剛体回転と幾何学的セル平均",
-          "Zalesak-type slotted disk: rigid rotation and geometric cell means"
+          "Zalesak-type slotted disk: rigid rotation and geometric cell means",
+          "nma-reference-solution-zalesak-rotation"
         ]
       },
       "dataset_publisher": {
@@ -304,12 +322,36 @@
         "state": "Published"
       }
     },
+    "encoding": "UTF-8",
+    "formats": [
+      "JSON",
+      "Markdown"
+    ],
+    "product_type": "Data",
+    "schema_fields": [
+      "xCard",
+      "id",
+      "name",
+      "description",
+      "science",
+      "keywords",
+      "developed_by",
+      "persistent_id",
+      "relationships",
+      "io_contract",
+      "extension",
+      "atlas"
+    ],
     "supports_accessibility": "Yes",
     "supports_ai_usability": "No",
     "supports_discoverability": "Yes",
     "supports_governed_use": "No",
     "supports_interoperability": "No",
-    "supports_reusability": "No"
+    "supports_reusability": "No",
+    "use_governance": {
+      "policy_url": "https://hrkoyama.github.io/rights/",
+      "scope": "Consult original per-resource terms before reuse. No blanket permission for AI training or third-party redistribution is inferred."
+    }
   },
   "id": "nma-reference-solution-zalesak-rotation",
   "io_contract": {
@@ -330,11 +372,21 @@
     "reference-solution",
     "zalesak-rotation",
     "Zalesak型の切り欠き円盤：剛体回転と幾何学的セル平均",
-    "Zalesak-type slotted disk: rigid rotation and geometric cell means"
+    "Zalesak-type slotted disk: rigid rotation and geometric cell means",
+    "nma-reference-solution-zalesak-rotation"
   ],
   "last_updated": "2026-12-21",
+  "license": {
+    "name": "Per-resource terms; no blanket license asserted",
+    "spdx_id": "NOASSERTION",
+    "url": "https://hrkoyama.github.io/rights/"
+  },
   "name": "Zalesak-type slotted disk: rigid rotation and geometric cell means",
   "persistent_id": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#nma-reference-solution-zalesak-rotation",
+  "provider": {
+    "organization": "NaN — Numerical Methods Atlas",
+    "url": "https://hrkoyama.github.io/numerical-methods-atlas/"
+  },
   "relationships": [],
   "science": [
     "applied-mathematics",
@@ -351,7 +403,7 @@
 
 # Zalesak-type slotted disk: rigid rotation and geometric cell means
 
-Metadata record describing an atlas reference-solution resource. Source-preserving metadata for reference-solution zalesak-rotation. See the original record for evidence and limitations.
+NaN metadata entry for the reference solution "Zalesak-type slotted disk: rigid rotation and geometric cell means". Unit-square two-dimensional scalar transport with prescribed velocity (0.5-y,x-0.5), angular speed 1 and period2*pi. The baseline indicator is one inside the disk of radius 0.15 centered at (0.5,0.75), excluding 0.475<x<0.525 and y<0.85, and zero outside. This isolates the normalized slotted-cylinder component described in the official Firedrake setup; its bell, cone, background 1, DG discretization and inflow boundary are not copied. Periodic finite-volume normal velocities match on opposite faces; the compact exact body stays away from the boundary, while numerical tails are measured. Exact rigid characteristics and analytic disk/polygon intersection areas define the reference cell means, not rasterized point samples or a second numerical PDE solution. A full turn returns to the initial continuum shape; rotated/shifted variants are separate fixed diagnostics. The reference is inverse rigid rotation of a fixed discontinuous geometric set and analytic area integration over each cell. Full-turn return, total geometric area, rotated geometry and an independently evaluated quadrature comparison are checked by the dedicated release; actual execution is established by its saved qualification and test receipt. No Firedrake PDE or FCT algorithm is executed. The normalized shape component is distinguished from the combined Firedrake demonstration and the uninspected full Zalesak1979 numerical setup. Model identifier: rotational-advection. Reference formula: q(x,t)=1_D(c+R(-t)(x-c)); qbar_K(t)=area(K intersect [c+R(t)(D-c)])/area(K), c=(0.5,0.5), T=2*pi. D=disk((0.5,0.75),0.15) minus {0.475<x<0.525,y<0.85}. Published parameters: {"angular_speed": 1.0, "boundary": "periodic finite volume; exact compact support stays inside", "disk_center": [0.5, 0.75], "disk_radius": 0.15, "grids": [64, 128, 256], "inside_value": 1.0, "outside_value": 0.0, "period": "2*pi", "rotation_center": [0.5, 0.5], "slot_x": [0.475, 0.525], "slot_y_upper": 0.85}.
 
 ## Identity and scope
 

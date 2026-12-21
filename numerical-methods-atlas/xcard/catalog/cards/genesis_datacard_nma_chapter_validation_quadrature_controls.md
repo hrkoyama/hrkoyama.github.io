@@ -2,8 +2,20 @@
 {
   "atlas": {
     "description": {
-      "en": "Source-preserving metadata for chapter validation-quadrature-controls. See the original record for evidence and limitations."
+      "en": "NaN metadata entry for the chapter \"Domain-aware, double-exponential and sparse-grid quadrature\". Linked methods: Gaussian and adaptive quadrature; Gaussian and adaptive quadrature; Gauss–Kronrod G7/K15; Tanh–sinh double-exponential quadrature; Gaussian and adaptive quadrature; Smolyak sparse-grid quadrature; Gaussian and adaptive quadrature; Gauss–Kronrod G7/K15; Tanh–sinh double-exponential quadrature; Smolyak sparse-grid quadrature. Scope of linked resources: Explicit domain/weight dispatch retains active full_output prefixes. The existing Simpson function is unchanged. Linked equations: Finite, improper and multivariate definite integrals; Finite, improper and multivariate definite integrals; Finite, improper and multivariate definite integrals; Finite, improper and multivariate definite integrals; This execution’s formulation and conditions; This execution’s formulation and conditions; This execution’s formulation and conditions. Scope of linked resources: Mathematical quadrature problems with explicit domains, weights, singularities and finite transformed-sum conventions. Whole-line Gaussian, two finite frequencies, half-line Fourier and an internal singularity; absolute tolerances1e-6/1e-8/1e-10 and epsrel0. Linked references: QUADPACK dispatch and finite Simpson companions — references and comparison conditions; QUADPACK dispatch and finite Simpson companions; G7/K15 and finite-interval tanh-sinh — references and comparison conditions; G7/K15 and finite-interval tanh-sinh; Tensor and Smolyak controls in two to four dimensions — references and comparison conditions; Tensor and Smolyak controls in two to four dimensions; QUADPACK dispatch and finite Simpson companions; G7/K15 and finite-interval tanh-sinh; Tensor and Smolyak controls in two to four dimensions; QUADPACK dispatch and finite Simpson companions — references and checks; QUADPACK dispatch and finite Simpson companions; G7/K15 and finite-interval tanh-sinh — references and checks; G7/K15 and finite-interval tanh-sinh; Tensor and Smolyak controls in two to four dimensions — references and checks; Tensor and Smolyak controls in two to four dimensions. Scope of linked resources: Independent analytic interval references and actual callback counts are checked. The finite Gaussian target is an interval, not an invented erf value. Scope of linked resources: Fifteen specialized quadratures and fifteen Simpson companions use fixed inputs. Linked figures: QUADPACK dispatch and finite Simpson companions; G7/K15 and finite-interval tanh-sinh; Tensor and Smolyak controls in two to four dimensions; QUADPACK dispatch and finite Simpson companions; G7/K15 and finite-interval tanh-sinh; Tensor and Smolyak controls in two to four dimensions. Scope of linked resources: Representative test-problem figure; the problem page records conditions and provenance."
     },
+    "discovery_description_sources": [
+      "/atlas/name",
+      "/atlas/records/0/resource_navigation/groups/methods",
+      "/atlas/records/0/resource_navigation/groups/methods",
+      "/atlas/records/0/resource_navigation/groups/equations",
+      "/atlas/records/0/resource_navigation/groups/equations",
+      "/atlas/records/0/resource_navigation/groups/references",
+      "/atlas/records/0/resource_navigation/groups/references",
+      "/atlas/records/0/resource_navigation/groups/code",
+      "/atlas/records/0/resource_navigation/groups/figures",
+      "/atlas/records/0/resource_navigation/groups/figures"
+    ],
     "legacy_id": "validation-quadrature-controls",
     "metadata_author_scope": "Authors/contact describe the atlas metadata, not authorship of third-party publications or software.",
     "missing_metadata": [
@@ -18,6 +30,9 @@
     "name": {
       "en": "Domain-aware, double-exponential and sparse-grid quadrature",
       "ja": "領域別・二重指数・疎格子求積"
+    },
+    "original_metadata_description": {
+      "en": "Source-preserving metadata for chapter validation-quadrature-controls. See the original record for evidence and limitations."
     },
     "records": [
       {
@@ -864,7 +879,7 @@
     },
     "verification_scope": "Metadata conversion only. Saved results are inherited evidence; no new scientific execution or full-text review."
   },
-  "description": "Metadata record describing an atlas chapter resource. Source-preserving metadata for chapter validation-quadrature-controls. See the original record for evidence and limitations.",
+  "description": "NaN metadata entry for the chapter \"Domain-aware, double-exponential and sparse-grid quadrature\". Linked methods: Gaussian and adaptive quadrature; Gaussian and adaptive quadrature; Gauss–Kronrod G7/K15; Tanh–sinh double-exponential quadrature; Gaussian and adaptive quadrature; Smolyak sparse-grid quadrature; Gaussian and adaptive quadrature; Gauss–Kronrod G7/K15; Tanh–sinh double-exponential quadrature; Smolyak sparse-grid quadrature. Scope of linked resources: Explicit domain/weight dispatch retains active full_output prefixes. The existing Simpson function is unchanged. Linked equations: Finite, improper and multivariate definite integrals; Finite, improper and multivariate definite integrals; Finite, improper and multivariate definite integrals; Finite, improper and multivariate definite integrals; This execution’s formulation and conditions; This execution’s formulation and conditions; This execution’s formulation and conditions. Scope of linked resources: Mathematical quadrature problems with explicit domains, weights, singularities and finite transformed-sum conventions. Whole-line Gaussian, two finite frequencies, half-line Fourier and an internal singularity; absolute tolerances1e-6/1e-8/1e-10 and epsrel0. Linked references: QUADPACK dispatch and finite Simpson companions — references and comparison conditions; QUADPACK dispatch and finite Simpson companions; G7/K15 and finite-interval tanh-sinh — references and comparison conditions; G7/K15 and finite-interval tanh-sinh; Tensor and Smolyak controls in two to four dimensions — references and comparison conditions; Tensor and Smolyak controls in two to four dimensions; QUADPACK dispatch and finite Simpson companions; G7/K15 and finite-interval tanh-sinh; Tensor and Smolyak controls in two to four dimensions; QUADPACK dispatch and finite Simpson companions — references and checks; QUADPACK dispatch and finite Simpson companions; G7/K15 and finite-interval tanh-sinh — references and checks; G7/K15 and finite-interval tanh-sinh; Tensor and Smolyak controls in two to four dimensions — references and checks; Tensor and Smolyak controls in two to four dimensions. Scope of linked resources: Independent analytic interval references and actual callback counts are checked. The finite Gaussian target is an interval, not an invented erf value. Scope of linked resources: Fifteen specialized quadratures and fifteen Simpson companions use fixed inputs. Linked figures: QUADPACK dispatch and finite Simpson companions; G7/K15 and finite-interval tanh-sinh; Tensor and Smolyak controls in two to four dimensions; QUADPACK dispatch and finite Simpson companions; G7/K15 and finite-interval tanh-sinh; Tensor and Smolyak controls in two to four dimensions. Scope of linked resources: Representative test-problem figure; the problem page records conditions and provenance.",
   "developed_by": [
     "Hiroshi Koyama (NaN metadata)"
   ],
@@ -877,6 +892,12 @@
         "access_level": "Open"
       }
     },
+    "citation": {
+      "scope": "Metadata entry; underlying sources retain their own authorship and citations.",
+      "title": "Domain-aware, double-exponential and sparse-grid quadrature",
+      "url": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#nma-chapter-validation-quadrature-controls"
+    },
+    "coverage": "Resource metadata for chapter validation-quadrature-controls. Original Japanese/English records and scientific evidence scope are retained.",
     "discoverability": {
       "authors": [
         {
@@ -939,12 +960,13 @@
         "updated_date": "2026-12-21"
       },
       "dataset_description": {
-        "dataset_summary": "Metadata record for chapter validation-quadrature-controls. Original scientific scope and rights are retained.",
+        "dataset_summary": "NaN metadata entry for the chapter \"Domain-aware, double-exponential and sparse-grid quadrature\". Linked methods: Gaussian and adaptive quadrature; Gaussian and adaptive quadrature; Gauss–Kronrod G7/K15; Tanh–sinh double-exponential quadrature; Gaussian and adaptive quadrature; Smolyak sparse-grid quadrature; Gaussian and adaptive quadrature; Gauss–Kronrod G7/K15; Tanh–sinh double-exponential quadrature; Smolyak sparse-grid quadrature. Scope of linked resources: Explicit domain/weight dispatch retains active full_output prefixes. The existing Simpson function is unchanged. Linked equations: Finite, improper and multivariate definite integrals; Finite, improper and multivariate definite integrals; Finite, improper and multivariate definite integrals; Finite, improper and multivariate definite integrals; This execution’s formulation and conditions; This execution’s formulation and conditions; This execution’s formulation and conditions. Scope of linked resources: Mathematical quadrature problems with explicit domains, weights, singularities and finite transformed-sum conventions. Whole-line Gaussian, two finite frequencies, half-line Fourier and an internal singularity; absolute tolerances1e-6/1e-8/1e-10 and epsrel0. Linked references: QUADPACK dispatch and finite Simpson companions — references and comparison conditions; QUADPACK dispatch and finite Simpson companions; G7/K15 and finite-interval tanh-sinh — references and comparison conditions; G7/K15 and finite-interval tanh-sinh; Tensor and Smolyak controls in two to four dimensions — references and comparison conditions; Tensor and Smolyak controls in two to four dimensions; QUADPACK dispatch and finite Simpson companions; G7/K15 and finite-interval tanh-sinh; Tensor and Smolyak controls in two to four dimensions; QUADPACK dispatch and finite Simpson companions — references and checks; QUADPACK dispatch and finite Simpson companions; G7/K15 and finite-interval tanh-sinh — references and checks; G7/K15 and finite-interval tanh-sinh; Tensor and Smolyak controls in two to four dimensions — references and checks; Tensor and Smolyak controls in two to four dimensions. Scope of linked resources: Independent analytic interval references and actual callback counts are checked. The finite Gaussian target is an interval, not an invented erf value. Scope of linked resources: Fifteen specialized quadratures and fifteen Simpson companions use fixed inputs. Linked figures: QUADPACK dispatch and finite Simpson companions; G7/K15 and finite-interval tanh-sinh; Tensor and Smolyak controls in two to four dimensions; QUADPACK dispatch and finite Simpson companions; G7/K15 and finite-interval tanh-sinh; Tensor and Smolyak controls in two to four dimensions. Scope of linked resources: Representative test-problem figure; the problem page records conditions and provenance.",
         "keywords": [
           "chapter",
           "validation-quadrature-controls",
           "領域別・二重指数・疎格子求積",
-          "Domain-aware, double-exponential and sparse-grid quadrature"
+          "Domain-aware, double-exponential and sparse-grid quadrature",
+          "nma-chapter-validation-quadrature-controls"
         ]
       },
       "dataset_publisher": {
@@ -974,12 +996,36 @@
         "state": "Published"
       }
     },
+    "encoding": "UTF-8",
+    "formats": [
+      "JSON",
+      "Markdown"
+    ],
+    "product_type": "Data",
+    "schema_fields": [
+      "xCard",
+      "id",
+      "name",
+      "description",
+      "science",
+      "keywords",
+      "developed_by",
+      "persistent_id",
+      "relationships",
+      "io_contract",
+      "extension",
+      "atlas"
+    ],
     "supports_accessibility": "Yes",
     "supports_ai_usability": "No",
     "supports_discoverability": "Yes",
     "supports_governed_use": "No",
     "supports_interoperability": "No",
-    "supports_reusability": "No"
+    "supports_reusability": "No",
+    "use_governance": {
+      "policy_url": "https://hrkoyama.github.io/rights/",
+      "scope": "Consult original per-resource terms before reuse. No blanket permission for AI training or third-party redistribution is inferred."
+    }
   },
   "id": "nma-chapter-validation-quadrature-controls",
   "io_contract": {
@@ -1000,11 +1046,21 @@
     "chapter",
     "validation-quadrature-controls",
     "領域別・二重指数・疎格子求積",
-    "Domain-aware, double-exponential and sparse-grid quadrature"
+    "Domain-aware, double-exponential and sparse-grid quadrature",
+    "nma-chapter-validation-quadrature-controls"
   ],
   "last_updated": "2026-12-21",
+  "license": {
+    "name": "Per-resource terms; no blanket license asserted",
+    "spdx_id": "NOASSERTION",
+    "url": "https://hrkoyama.github.io/rights/"
+  },
   "name": "Domain-aware, double-exponential and sparse-grid quadrature",
   "persistent_id": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#nma-chapter-validation-quadrature-controls",
+  "provider": {
+    "organization": "NaN — Numerical Methods Atlas",
+    "url": "https://hrkoyama.github.io/numerical-methods-atlas/"
+  },
   "relationships": [],
   "science": [
     "applied-mathematics",
@@ -1021,7 +1077,7 @@
 
 # Domain-aware, double-exponential and sparse-grid quadrature
 
-Metadata record describing an atlas chapter resource. Source-preserving metadata for chapter validation-quadrature-controls. See the original record for evidence and limitations.
+NaN metadata entry for the chapter "Domain-aware, double-exponential and sparse-grid quadrature". Linked methods: Gaussian and adaptive quadrature; Gaussian and adaptive quadrature; Gauss–Kronrod G7/K15; Tanh–sinh double-exponential quadrature; Gaussian and adaptive quadrature; Smolyak sparse-grid quadrature; Gaussian and adaptive quadrature; Gauss–Kronrod G7/K15; Tanh–sinh double-exponential quadrature; Smolyak sparse-grid quadrature. Scope of linked resources: Explicit domain/weight dispatch retains active full_output prefixes. The existing Simpson function is unchanged. Linked equations: Finite, improper and multivariate definite integrals; Finite, improper and multivariate definite integrals; Finite, improper and multivariate definite integrals; Finite, improper and multivariate definite integrals; This execution’s formulation and conditions; This execution’s formulation and conditions; This execution’s formulation and conditions. Scope of linked resources: Mathematical quadrature problems with explicit domains, weights, singularities and finite transformed-sum conventions. Whole-line Gaussian, two finite frequencies, half-line Fourier and an internal singularity; absolute tolerances1e-6/1e-8/1e-10 and epsrel0. Linked references: QUADPACK dispatch and finite Simpson companions — references and comparison conditions; QUADPACK dispatch and finite Simpson companions; G7/K15 and finite-interval tanh-sinh — references and comparison conditions; G7/K15 and finite-interval tanh-sinh; Tensor and Smolyak controls in two to four dimensions — references and comparison conditions; Tensor and Smolyak controls in two to four dimensions; QUADPACK dispatch and finite Simpson companions; G7/K15 and finite-interval tanh-sinh; Tensor and Smolyak controls in two to four dimensions; QUADPACK dispatch and finite Simpson companions — references and checks; QUADPACK dispatch and finite Simpson companions; G7/K15 and finite-interval tanh-sinh — references and checks; G7/K15 and finite-interval tanh-sinh; Tensor and Smolyak controls in two to four dimensions — references and checks; Tensor and Smolyak controls in two to four dimensions. Scope of linked resources: Independent analytic interval references and actual callback counts are checked. The finite Gaussian target is an interval, not an invented erf value. Scope of linked resources: Fifteen specialized quadratures and fifteen Simpson companions use fixed inputs. Linked figures: QUADPACK dispatch and finite Simpson companions; G7/K15 and finite-interval tanh-sinh; Tensor and Smolyak controls in two to four dimensions; QUADPACK dispatch and finite Simpson companions; G7/K15 and finite-interval tanh-sinh; Tensor and Smolyak controls in two to four dimensions. Scope of linked resources: Representative test-problem figure; the problem page records conditions and provenance.
 
 ## Identity and scope
 

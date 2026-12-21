@@ -2,8 +2,20 @@
 {
   "atlas": {
     "description": {
-      "en": "Source-preserving metadata for chapter validation-mhd-transport. See the original record for evidence and limitations."
+      "en": "NaN metadata entry for the chapter \"Independent MHD transport, waves and compression comparisons\". Linked methods: HLLD MHD Riemann solver; MUSCL reconstruction; Heun / SSPRK(2,2); Constrained transport / CT. Linked equations: This execution’s formulation and conditions; Ideal magnetohydrodynamics; This execution’s formulation and conditions; This execution’s formulation and conditions. Scope of linked resources: Full-eight-state HLLD fluxes, MC-MUSCL reconstruction and fixed-step Heun. One-dimensional finite-volume update with constant Bx. Linked references: Circular Alfven wave: analytic full-state conserved cell means; Magnetic loop: pinned independent Athena++ final-field reference; Late Orszag-Tang: independent finite-grid density/pressure reference; Circular Alfven wave: full-state refinement — references and checks; Circular Alfven wave: analytic full-state conserved cell means; Magnetic loop: independent 2D reference and refinement — references and checks; Magnetic loop: pinned independent Athena++ final-field reference; Late Orszag-Tang: independent reference and compression structure — references and checks; Late Orszag-Tang: independent finite-grid density/pressure reference; Circularly polarized Alfvén wave — references and comparison conditions; Circular Alfven wave: analytic full-state conserved cell means; Magnetic field-loop advection — references and comparison conditions; Magnetic loop: pinned independent Athena++ final-field reference; Orszag–Tang vortex (CT/GLM/error variants merged) — references and comparison conditions; Late Orszag-Tang: independent finite-grid density/pressure reference. Scope of linked resources: Analytic reference gamma5/3, periodic[0,1], rho1,p.1,Bx1,amplitude.1, speed1,T1,32/64/128 cells. Initialize/reference conserved analytic cell means; pressure recovered from means differs from constant pointwise pressure. Apply sinc(h) to transverse magnetic fields and momenta, retaining E=.66, and qualify against independent Gauss16 quadrature. The x-t picture shows one spatial dimension and saved times, not oblique2D propagation. Linked code: Circular Alfven wave: full-state refinement; Magnetic loop: independent 2D reference and refinement; Late Orszag-Tang: independent reference and compression structure. Scope of linked resources: Evolve all eight conserved variables and compare circular polarization, including nonzero Bz/vz, against analytic cell means. Linked figures: Circular Alfven wave: full-state refinement; Magnetic loop: independent 2D reference and refinement; Late Orszag-Tang: independent reference and compression structure; Circularly polarized Alfvén wave; Magnetic field-loop advection; Orszag–Tang vortex (CT/GLM/error variants merged). Scope of linked resources: The saved validation figure for this execution itself."
     },
+    "discovery_description_sources": [
+      "/atlas/name",
+      "/atlas/records/0/resource_navigation/groups/methods",
+      "/atlas/records/0/resource_navigation/groups/equations",
+      "/atlas/records/0/resource_navigation/groups/equations",
+      "/atlas/records/0/resource_navigation/groups/references",
+      "/atlas/records/0/resource_navigation/groups/references",
+      "/atlas/records/0/resource_navigation/groups/code",
+      "/atlas/records/0/resource_navigation/groups/code",
+      "/atlas/records/0/resource_navigation/groups/figures",
+      "/atlas/records/0/resource_navigation/groups/figures"
+    ],
     "legacy_id": "validation-mhd-transport",
     "metadata_author_scope": "Authors/contact describe the atlas metadata, not authorship of third-party publications or software.",
     "missing_metadata": [
@@ -18,6 +30,9 @@
     "name": {
       "en": "Independent MHD transport, waves and compression comparisons",
       "ja": "MHD輸送・波・圧縮構造の独立比較"
+    },
+    "original_metadata_description": {
+      "en": "Source-preserving metadata for chapter validation-mhd-transport. See the original record for evidence and limitations."
     },
     "records": [
       {
@@ -731,7 +746,7 @@
     },
     "verification_scope": "Metadata conversion only. Saved results are inherited evidence; no new scientific execution or full-text review."
   },
-  "description": "Metadata record describing an atlas chapter resource. Source-preserving metadata for chapter validation-mhd-transport. See the original record for evidence and limitations.",
+  "description": "NaN metadata entry for the chapter \"Independent MHD transport, waves and compression comparisons\". Linked methods: HLLD MHD Riemann solver; MUSCL reconstruction; Heun / SSPRK(2,2); Constrained transport / CT. Linked equations: This execution’s formulation and conditions; Ideal magnetohydrodynamics; This execution’s formulation and conditions; This execution’s formulation and conditions. Scope of linked resources: Full-eight-state HLLD fluxes, MC-MUSCL reconstruction and fixed-step Heun. One-dimensional finite-volume update with constant Bx. Linked references: Circular Alfven wave: analytic full-state conserved cell means; Magnetic loop: pinned independent Athena++ final-field reference; Late Orszag-Tang: independent finite-grid density/pressure reference; Circular Alfven wave: full-state refinement — references and checks; Circular Alfven wave: analytic full-state conserved cell means; Magnetic loop: independent 2D reference and refinement — references and checks; Magnetic loop: pinned independent Athena++ final-field reference; Late Orszag-Tang: independent reference and compression structure — references and checks; Late Orszag-Tang: independent finite-grid density/pressure reference; Circularly polarized Alfvén wave — references and comparison conditions; Circular Alfven wave: analytic full-state conserved cell means; Magnetic field-loop advection — references and comparison conditions; Magnetic loop: pinned independent Athena++ final-field reference; Orszag–Tang vortex (CT/GLM/error variants merged) — references and comparison conditions; Late Orszag-Tang: independent finite-grid density/pressure reference. Scope of linked resources: Analytic reference gamma5/3, periodic[0,1], rho1,p.1,Bx1,amplitude.1, speed1,T1,32/64/128 cells. Initialize/reference conserved analytic cell means; pressure recovered from means differs from constant pointwise pressure. Apply sinc(h) to transverse magnetic fields and momenta, retaining E=.66, and qualify against independent Gauss16 quadrature. The x-t picture shows one spatial dimension and saved times, not oblique2D propagation. Linked code: Circular Alfven wave: full-state refinement; Magnetic loop: independent 2D reference and refinement; Late Orszag-Tang: independent reference and compression structure. Scope of linked resources: Evolve all eight conserved variables and compare circular polarization, including nonzero Bz/vz, against analytic cell means. Linked figures: Circular Alfven wave: full-state refinement; Magnetic loop: independent 2D reference and refinement; Late Orszag-Tang: independent reference and compression structure; Circularly polarized Alfvén wave; Magnetic field-loop advection; Orszag–Tang vortex (CT/GLM/error variants merged). Scope of linked resources: The saved validation figure for this execution itself.",
   "developed_by": [
     "Hiroshi Koyama (NaN metadata)"
   ],
@@ -744,6 +759,12 @@
         "access_level": "Open"
       }
     },
+    "citation": {
+      "scope": "Metadata entry; underlying sources retain their own authorship and citations.",
+      "title": "Independent MHD transport, waves and compression comparisons",
+      "url": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#nma-chapter-validation-mhd-transport"
+    },
+    "coverage": "Resource metadata for chapter validation-mhd-transport. Original Japanese/English records and scientific evidence scope are retained.",
     "discoverability": {
       "authors": [
         {
@@ -806,12 +827,13 @@
         "updated_date": "2026-12-21"
       },
       "dataset_description": {
-        "dataset_summary": "Metadata record for chapter validation-mhd-transport. Original scientific scope and rights are retained.",
+        "dataset_summary": "NaN metadata entry for the chapter \"Independent MHD transport, waves and compression comparisons\". Linked methods: HLLD MHD Riemann solver; MUSCL reconstruction; Heun / SSPRK(2,2); Constrained transport / CT. Linked equations: This execution’s formulation and conditions; Ideal magnetohydrodynamics; This execution’s formulation and conditions; This execution’s formulation and conditions. Scope of linked resources: Full-eight-state HLLD fluxes, MC-MUSCL reconstruction and fixed-step Heun. One-dimensional finite-volume update with constant Bx. Linked references: Circular Alfven wave: analytic full-state conserved cell means; Magnetic loop: pinned independent Athena++ final-field reference; Late Orszag-Tang: independent finite-grid density/pressure reference; Circular Alfven wave: full-state refinement — references and checks; Circular Alfven wave: analytic full-state conserved cell means; Magnetic loop: independent 2D reference and refinement — references and checks; Magnetic loop: pinned independent Athena++ final-field reference; Late Orszag-Tang: independent reference and compression structure — references and checks; Late Orszag-Tang: independent finite-grid density/pressure reference; Circularly polarized Alfvén wave — references and comparison conditions; Circular Alfven wave: analytic full-state conserved cell means; Magnetic field-loop advection — references and comparison conditions; Magnetic loop: pinned independent Athena++ final-field reference; Orszag–Tang vortex (CT/GLM/error variants merged) — references and comparison conditions; Late Orszag-Tang: independent finite-grid density/pressure reference. Scope of linked resources: Analytic reference gamma5/3, periodic[0,1], rho1,p.1,Bx1,amplitude.1, speed1,T1,32/64/128 cells. Initialize/reference conserved analytic cell means; pressure recovered from means differs from constant pointwise pressure. Apply sinc(h) to transverse magnetic fields and momenta, retaining E=.66, and qualify against independent Gauss16 quadrature. The x-t picture shows one spatial dimension and saved times, not oblique2D propagation. Linked code: Circular Alfven wave: full-state refinement; Magnetic loop: independent 2D reference and refinement; Late Orszag-Tang: independent reference and compression structure. Scope of linked resources: Evolve all eight conserved variables and compare circular polarization, including nonzero Bz/vz, against analytic cell means. Linked figures: Circular Alfven wave: full-state refinement; Magnetic loop: independent 2D reference and refinement; Late Orszag-Tang: independent reference and compression structure; Circularly polarized Alfvén wave; Magnetic field-loop advection; Orszag–Tang vortex (CT/GLM/error variants merged). Scope of linked resources: The saved validation figure for this execution itself.",
         "keywords": [
           "chapter",
           "validation-mhd-transport",
           "MHD輸送・波・圧縮構造の独立比較",
-          "Independent MHD transport, waves and compression comparisons"
+          "Independent MHD transport, waves and compression comparisons",
+          "nma-chapter-validation-mhd-transport"
         ]
       },
       "dataset_publisher": {
@@ -841,12 +863,36 @@
         "state": "Published"
       }
     },
+    "encoding": "UTF-8",
+    "formats": [
+      "JSON",
+      "Markdown"
+    ],
+    "product_type": "Data",
+    "schema_fields": [
+      "xCard",
+      "id",
+      "name",
+      "description",
+      "science",
+      "keywords",
+      "developed_by",
+      "persistent_id",
+      "relationships",
+      "io_contract",
+      "extension",
+      "atlas"
+    ],
     "supports_accessibility": "Yes",
     "supports_ai_usability": "No",
     "supports_discoverability": "Yes",
     "supports_governed_use": "No",
     "supports_interoperability": "No",
-    "supports_reusability": "No"
+    "supports_reusability": "No",
+    "use_governance": {
+      "policy_url": "https://hrkoyama.github.io/rights/",
+      "scope": "Consult original per-resource terms before reuse. No blanket permission for AI training or third-party redistribution is inferred."
+    }
   },
   "id": "nma-chapter-validation-mhd-transport",
   "io_contract": {
@@ -867,11 +913,21 @@
     "chapter",
     "validation-mhd-transport",
     "MHD輸送・波・圧縮構造の独立比較",
-    "Independent MHD transport, waves and compression comparisons"
+    "Independent MHD transport, waves and compression comparisons",
+    "nma-chapter-validation-mhd-transport"
   ],
   "last_updated": "2026-12-21",
+  "license": {
+    "name": "Per-resource terms; no blanket license asserted",
+    "spdx_id": "NOASSERTION",
+    "url": "https://hrkoyama.github.io/rights/"
+  },
   "name": "Independent MHD transport, waves and compression comparisons",
   "persistent_id": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#nma-chapter-validation-mhd-transport",
+  "provider": {
+    "organization": "NaN — Numerical Methods Atlas",
+    "url": "https://hrkoyama.github.io/numerical-methods-atlas/"
+  },
   "relationships": [],
   "science": [
     "applied-mathematics",
@@ -888,7 +944,7 @@
 
 # Independent MHD transport, waves and compression comparisons
 
-Metadata record describing an atlas chapter resource. Source-preserving metadata for chapter validation-mhd-transport. See the original record for evidence and limitations.
+NaN metadata entry for the chapter "Independent MHD transport, waves and compression comparisons". Linked methods: HLLD MHD Riemann solver; MUSCL reconstruction; Heun / SSPRK(2,2); Constrained transport / CT. Linked equations: This execution’s formulation and conditions; Ideal magnetohydrodynamics; This execution’s formulation and conditions; This execution’s formulation and conditions. Scope of linked resources: Full-eight-state HLLD fluxes, MC-MUSCL reconstruction and fixed-step Heun. One-dimensional finite-volume update with constant Bx. Linked references: Circular Alfven wave: analytic full-state conserved cell means; Magnetic loop: pinned independent Athena++ final-field reference; Late Orszag-Tang: independent finite-grid density/pressure reference; Circular Alfven wave: full-state refinement — references and checks; Circular Alfven wave: analytic full-state conserved cell means; Magnetic loop: independent 2D reference and refinement — references and checks; Magnetic loop: pinned independent Athena++ final-field reference; Late Orszag-Tang: independent reference and compression structure — references and checks; Late Orszag-Tang: independent finite-grid density/pressure reference; Circularly polarized Alfvén wave — references and comparison conditions; Circular Alfven wave: analytic full-state conserved cell means; Magnetic field-loop advection — references and comparison conditions; Magnetic loop: pinned independent Athena++ final-field reference; Orszag–Tang vortex (CT/GLM/error variants merged) — references and comparison conditions; Late Orszag-Tang: independent finite-grid density/pressure reference. Scope of linked resources: Analytic reference gamma5/3, periodic[0,1], rho1,p.1,Bx1,amplitude.1, speed1,T1,32/64/128 cells. Initialize/reference conserved analytic cell means; pressure recovered from means differs from constant pointwise pressure. Apply sinc(h) to transverse magnetic fields and momenta, retaining E=.66, and qualify against independent Gauss16 quadrature. The x-t picture shows one spatial dimension and saved times, not oblique2D propagation. Linked code: Circular Alfven wave: full-state refinement; Magnetic loop: independent 2D reference and refinement; Late Orszag-Tang: independent reference and compression structure. Scope of linked resources: Evolve all eight conserved variables and compare circular polarization, including nonzero Bz/vz, against analytic cell means. Linked figures: Circular Alfven wave: full-state refinement; Magnetic loop: independent 2D reference and refinement; Late Orszag-Tang: independent reference and compression structure; Circularly polarized Alfvén wave; Magnetic field-loop advection; Orszag–Tang vortex (CT/GLM/error variants merged). Scope of linked resources: The saved validation figure for this execution itself.
 
 ## Identity and scope
 

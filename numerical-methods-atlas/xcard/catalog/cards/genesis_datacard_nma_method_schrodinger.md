@@ -2,9 +2,13 @@
 {
   "atlas": {
     "description": {
-      "en": "Study fixed-nucleus quantum eigenproblems. The released example solves isolated hydrogenic radial equations by second-order differences and compares eigenvalues and orbitals with analytic solutions.",
+      "en": "Metadata record describing an atlas method resource. Study fixed-nucleus quantum eigenproblems. The released example solves isolated hydrogenic radial equations by second-order differences and compares eigenvalues and orbitals with analytic solutions. Not a general many-electron, time-dependent, molecular, periodic or relativistic solver; nuclear motion and spin–orbit effects are absent. Small discrete eigenpair residuals do not remove grid/domain error, and finite-difference eigenvalues are not guaranteed variational upper bounds to continuum energies.",
       "ja": "固定核の量子固有値問題を扱う。公開例は孤立水素型原子の動径方程式を2次差分で解き、解析的固有値・軌道と比較する。"
     },
+    "discovery_description_sources": [
+      "/atlas/name",
+      "/atlas/records/0/limitations"
+    ],
     "legacy_id": "schrodinger",
     "metadata_author_scope": "Authors/contact describe the atlas metadata, not authorship of third-party publications or software.",
     "missing_metadata": [
@@ -19,6 +23,10 @@
     "name": {
       "en": "Schrodinger eigenproblems",
       "ja": "Schrödinger固有値問題"
+    },
+    "original_metadata_description": {
+      "en": "Study fixed-nucleus quantum eigenproblems. The released example solves isolated hydrogenic radial equations by second-order differences and compares eigenvalues and orbitals with analytic solutions.",
+      "ja": "固定核の量子固有値問題を扱う。公開例は孤立水素型原子の動径方程式を2次差分で解き、解析的固有値・軌道と比較する。"
     },
     "records": [
       {
@@ -291,7 +299,7 @@
     },
     "verification_scope": "Metadata conversion only. Saved results are inherited evidence; no new scientific execution or full-text review."
   },
-  "description": "Metadata record describing an atlas method resource. Study fixed-nucleus quantum eigenproblems. The released example solves isolated hydrogenic radial equations by second-order differences and compares eigenvalues and orbitals with analytic solutions.",
+  "description": "Metadata record describing an atlas method resource. Study fixed-nucleus quantum eigenproblems. The released example solves isolated hydrogenic radial equations by second-order differences and compares eigenvalues and orbitals with analytic solutions. Not a general many-electron, time-dependent, molecular, periodic or relativistic solver; nuclear motion and spin–orbit effects are absent. Small discrete eigenpair residuals do not remove grid/domain error, and finite-difference eigenvalues are not guaranteed variational upper bounds to continuum energies.",
   "developed_by": [
     "Hiroshi Koyama (NaN metadata)"
   ],
@@ -304,6 +312,12 @@
         "access_level": "Open"
       }
     },
+    "citation": {
+      "scope": "Metadata entry; underlying sources retain their own authorship and citations.",
+      "title": "Schrodinger eigenproblems",
+      "url": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#nma-method-schrodinger"
+    },
+    "coverage": "Resource metadata for method schrodinger. Original Japanese/English records and scientific evidence scope are retained.",
     "discoverability": {
       "authors": [
         {
@@ -366,7 +380,7 @@
         "updated_date": "2026-12-21"
       },
       "dataset_description": {
-        "dataset_summary": "Metadata record for method schrodinger. Original scientific scope and rights are retained.",
+        "dataset_summary": "Metadata record describing an atlas method resource. Study fixed-nucleus quantum eigenproblems. The released example solves isolated hydrogenic radial equations by second-order differences and compares eigenvalues and orbitals with analytic solutions. Not a general many-electron, time-dependent, molecular, periodic or relativistic solver; nuclear motion and spin–orbit effects are absent. Small discrete eigenpair residuals do not remove grid/domain error, and finite-difference eigenvalues are not guaranteed variational upper bounds to continuum energies.",
         "keywords": [
           "method",
           "schrodinger",
@@ -374,7 +388,8 @@
           "Schrodinger eigenproblems",
           "シュレーディンガー",
           "Schrödinger equation",
-          "electronic Hamiltonian"
+          "electronic Hamiltonian",
+          "nma-method-schrodinger"
         ]
       },
       "dataset_publisher": {
@@ -404,12 +419,36 @@
         "state": "Published"
       }
     },
+    "encoding": "UTF-8",
+    "formats": [
+      "JSON",
+      "Markdown"
+    ],
+    "product_type": "Data",
+    "schema_fields": [
+      "xCard",
+      "id",
+      "name",
+      "description",
+      "science",
+      "keywords",
+      "developed_by",
+      "persistent_id",
+      "relationships",
+      "io_contract",
+      "extension",
+      "atlas"
+    ],
     "supports_accessibility": "Yes",
     "supports_ai_usability": "No",
     "supports_discoverability": "Yes",
     "supports_governed_use": "No",
     "supports_interoperability": "No",
-    "supports_reusability": "No"
+    "supports_reusability": "No",
+    "use_governance": {
+      "policy_url": "https://hrkoyama.github.io/rights/",
+      "scope": "Consult original per-resource terms before reuse. No blanket permission for AI training or third-party redistribution is inferred."
+    }
   },
   "id": "nma-method-schrodinger",
   "io_contract": {
@@ -433,11 +472,21 @@
     "Schrodinger eigenproblems",
     "シュレーディンガー",
     "Schrödinger equation",
-    "electronic Hamiltonian"
+    "electronic Hamiltonian",
+    "nma-method-schrodinger"
   ],
   "last_updated": "2026-12-21",
+  "license": {
+    "name": "Per-resource terms; no blanket license asserted",
+    "spdx_id": "NOASSERTION",
+    "url": "https://hrkoyama.github.io/rights/"
+  },
   "name": "Schrodinger eigenproblems",
   "persistent_id": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#nma-method-schrodinger",
+  "provider": {
+    "organization": "NaN — Numerical Methods Atlas",
+    "url": "https://hrkoyama.github.io/numerical-methods-atlas/"
+  },
   "relationships": [],
   "science": [
     "applied-mathematics",
@@ -454,7 +503,7 @@
 
 # Schrodinger eigenproblems
 
-Metadata record describing an atlas method resource. Study fixed-nucleus quantum eigenproblems. The released example solves isolated hydrogenic radial equations by second-order differences and compares eigenvalues and orbitals with analytic solutions.
+Metadata record describing an atlas method resource. Study fixed-nucleus quantum eigenproblems. The released example solves isolated hydrogenic radial equations by second-order differences and compares eigenvalues and orbitals with analytic solutions. Not a general many-electron, time-dependent, molecular, periodic or relativistic solver; nuclear motion and spin–orbit effects are absent. Small discrete eigenpair residuals do not remove grid/domain error, and finite-difference eigenvalues are not guaranteed variational upper bounds to continuum energies.
 
 ## Identity and scope
 

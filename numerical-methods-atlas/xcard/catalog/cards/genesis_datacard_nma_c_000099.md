@@ -2,9 +2,14 @@
 {
   "atlas": {
     "description": {
-      "en": "Compare genuine 2D magnetic-loop transport with final conserved fields from independent Athena++, qualified in space and time.",
+      "en": "Metadata record describing an atlas case resource. Compare genuine 2D magnetic-loop transport with final conserved fields from independent Athena++, qualified in space and time. These additional validation supplements are managed separately from the common 22-example registry. Receipts cover independent ZIP extraction, tests and every fixed input within each group. Changes of settings, methods or step sizes do not add independent physical problems. Periodic[-1,1]x[-.5,.5],rho=p1,Az=.001max(.3-r,0),T1,(Nx,Ny)=(16,8),(32,16),(64,32). Use unchanged official-generator v=(2,1,2), explicitly distinct from old vz0 inputs.",
       "ja": "実際の2次元磁場ループ輸送を、別実装Athena++の空間・時間感度を検査した終端保存場と比較します。"
     },
+    "discovery_description_sources": [
+      "/atlas/name",
+      "/atlas/records/0/scope",
+      "/atlas/records/0/assumptions"
+    ],
     "identity": {
       "current_revision": "00",
       "id": "NMA-C-000099",
@@ -83,6 +88,10 @@
     "name": {
       "en": "Magnetic loop: independent 2D reference and refinement",
       "ja": "磁場ループ：独立2次元参照と細分化"
+    },
+    "original_metadata_description": {
+      "en": "Compare genuine 2D magnetic-loop transport with final conserved fields from independent Athena++, qualified in space and time.",
+      "ja": "実際の2次元磁場ループ輸送を、別実装Athena++の空間・時間感度を検査した終端保存場と比較します。"
     },
     "records": [
       {
@@ -1927,7 +1936,7 @@
     },
     "verification_scope": "Metadata conversion only. Saved results are inherited evidence; no new scientific execution or full-text review."
   },
-  "description": "Metadata record describing an atlas case resource. Compare genuine 2D magnetic-loop transport with final conserved fields from independent Athena++, qualified in space and time.",
+  "description": "Metadata record describing an atlas case resource. Compare genuine 2D magnetic-loop transport with final conserved fields from independent Athena++, qualified in space and time. These additional validation supplements are managed separately from the common 22-example registry. Receipts cover independent ZIP extraction, tests and every fixed input within each group. Changes of settings, methods or step sizes do not add independent physical problems. Periodic[-1,1]x[-.5,.5],rho=p1,Az=.001max(.3-r,0),T1,(Nx,Ny)=(16,8),(32,16),(64,32). Use unchanged official-generator v=(2,1,2), explicitly distinct from old vz0 inputs.",
   "developed_by": [
     "Hiroshi Koyama (NaN metadata)"
   ],
@@ -1940,6 +1949,12 @@
         "access_level": "Open"
       }
     },
+    "citation": {
+      "scope": "Metadata entry; underlying sources retain their own authorship and citations.",
+      "title": "Magnetic loop: independent 2D reference and refinement",
+      "url": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#NMA-C-000099"
+    },
+    "coverage": "Resource metadata for case magnetic-loop-independent. Original Japanese/English records and scientific evidence scope are retained.",
     "discoverability": {
       "authors": [
         {
@@ -2002,7 +2017,7 @@
         "updated_date": "2026-12-21"
       },
       "dataset_description": {
-        "dataset_summary": "Metadata record for case magnetic-loop-independent. Original scientific scope and rights are retained.",
+        "dataset_summary": "Metadata record describing an atlas case resource. Compare genuine 2D magnetic-loop transport with final conserved fields from independent Athena++, qualified in space and time. These additional validation supplements are managed separately from the common 22-example registry. Receipts cover independent ZIP extraction, tests and every fixed input within each group. Changes of settings, methods or step sizes do not add independent physical problems. Periodic[-1,1]x[-.5,.5],rho=p1,Az=.001max(.3-r,0),T1,(Nx,Ny)=(16,8),(32,16),(64,32). Use unchanged official-generator v=(2,1,2), explicitly distinct from old vz0 inputs.",
         "keywords": [
           "case",
           "magnetic-loop-independent",
@@ -2011,7 +2026,8 @@
           "hlld",
           "muscl",
           "heun",
-          "ct"
+          "ct",
+          "NMA-C-000099"
         ]
       },
       "dataset_publisher": {
@@ -2041,12 +2057,36 @@
         "state": "Published"
       }
     },
+    "encoding": "UTF-8",
+    "formats": [
+      "JSON",
+      "Markdown"
+    ],
+    "product_type": "Data",
+    "schema_fields": [
+      "xCard",
+      "id",
+      "name",
+      "description",
+      "science",
+      "keywords",
+      "developed_by",
+      "persistent_id",
+      "relationships",
+      "io_contract",
+      "extension",
+      "atlas"
+    ],
     "supports_accessibility": "Yes",
     "supports_ai_usability": "No",
     "supports_discoverability": "Yes",
     "supports_governed_use": "No",
     "supports_interoperability": "No",
-    "supports_reusability": "No"
+    "supports_reusability": "No",
+    "use_governance": {
+      "policy_url": "https://hrkoyama.github.io/rights/",
+      "scope": "Consult original per-resource terms before reuse. No blanket permission for AI training or third-party redistribution is inferred."
+    }
   },
   "id": "NMA-C-000099",
   "io_contract": {
@@ -2071,11 +2111,21 @@
     "hlld",
     "muscl",
     "heun",
-    "ct"
+    "ct",
+    "NMA-C-000099"
   ],
   "last_updated": "2026-12-21",
+  "license": {
+    "name": "Per-resource terms; no blanket license asserted",
+    "spdx_id": "NOASSERTION",
+    "url": "https://hrkoyama.github.io/rights/"
+  },
   "name": "Magnetic loop: independent 2D reference and refinement",
   "persistent_id": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#NMA-C-000099",
+  "provider": {
+    "organization": "NaN — Numerical Methods Atlas",
+    "url": "https://hrkoyama.github.io/numerical-methods-atlas/"
+  },
   "relationships": [
     {
       "target": "NMA-P-000090",
@@ -2123,7 +2173,7 @@
 
 # Magnetic loop: independent 2D reference and refinement
 
-Metadata record describing an atlas case resource. Compare genuine 2D magnetic-loop transport with final conserved fields from independent Athena++, qualified in space and time.
+Metadata record describing an atlas case resource. Compare genuine 2D magnetic-loop transport with final conserved fields from independent Athena++, qualified in space and time. These additional validation supplements are managed separately from the common 22-example registry. Receipts cover independent ZIP extraction, tests and every fixed input within each group. Changes of settings, methods or step sizes do not add independent physical problems. Periodic[-1,1]x[-.5,.5],rho=p1,Az=.001max(.3-r,0),T1,(Nx,Ny)=(16,8),(32,16),(64,32). Use unchanged official-generator v=(2,1,2), explicitly distinct from old vz0 inputs.
 
 ## Identity and scope
 

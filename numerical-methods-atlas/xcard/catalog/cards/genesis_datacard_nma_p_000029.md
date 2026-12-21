@@ -2,8 +2,14 @@
 {
   "atlas": {
     "description": {
-      "en": "Source-preserving metadata for problem dam-break. See the original record for evidence and limitations."
+      "en": "NaN metadata entry for the problem \"Wet-bed dam break\". Problem family: fluid. Reading chapter: benchmarks. Published availability label: saved-output."
     },
+    "discovery_description_sources": [
+      "/atlas/name",
+      "/atlas/records/0/group",
+      "/atlas/records/0/chapter",
+      "/atlas/records/0/availability"
+    ],
     "identity": {
       "current_revision": "00",
       "id": "NMA-P-000029",
@@ -45,6 +51,9 @@
     "name": {
       "en": "Wet-bed dam break",
       "ja": "湿潤床ダム崩壊"
+    },
+    "original_metadata_description": {
+      "en": "Source-preserving metadata for problem dam-break. See the original record for evidence and limitations."
     },
     "records": [
       {
@@ -88,7 +97,7 @@
     "urls": {},
     "verification_scope": "Metadata conversion only. Saved results are inherited evidence; no new scientific execution or full-text review."
   },
-  "description": "Metadata record describing an atlas problem resource. Source-preserving metadata for problem dam-break. See the original record for evidence and limitations.",
+  "description": "NaN metadata entry for the problem \"Wet-bed dam break\". Problem family: fluid. Reading chapter: benchmarks. Published availability label: saved-output.",
   "developed_by": [
     "Hiroshi Koyama (NaN metadata)"
   ],
@@ -101,6 +110,12 @@
         "access_level": "Open"
       }
     },
+    "citation": {
+      "scope": "Metadata entry; underlying sources retain their own authorship and citations.",
+      "title": "Wet-bed dam break",
+      "url": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#NMA-P-000029"
+    },
+    "coverage": "Resource metadata for problem dam-break. Original Japanese/English records and scientific evidence scope are retained.",
     "discoverability": {
       "authors": [
         {
@@ -163,12 +178,13 @@
         "updated_date": "2026-12-21"
       },
       "dataset_description": {
-        "dataset_summary": "Metadata record for problem dam-break. Original scientific scope and rights are retained.",
+        "dataset_summary": "NaN metadata entry for the problem \"Wet-bed dam break\". Problem family: fluid. Reading chapter: benchmarks. Published availability label: saved-output.",
         "keywords": [
           "problem",
           "dam-break",
           "湿潤床ダム崩壊",
-          "Wet-bed dam break"
+          "Wet-bed dam break",
+          "NMA-P-000029"
         ]
       },
       "dataset_publisher": {
@@ -198,12 +214,36 @@
         "state": "Published"
       }
     },
+    "encoding": "UTF-8",
+    "formats": [
+      "JSON",
+      "Markdown"
+    ],
+    "product_type": "Data",
+    "schema_fields": [
+      "xCard",
+      "id",
+      "name",
+      "description",
+      "science",
+      "keywords",
+      "developed_by",
+      "persistent_id",
+      "relationships",
+      "io_contract",
+      "extension",
+      "atlas"
+    ],
     "supports_accessibility": "Yes",
     "supports_ai_usability": "No",
     "supports_discoverability": "Yes",
     "supports_governed_use": "No",
     "supports_interoperability": "No",
-    "supports_reusability": "No"
+    "supports_reusability": "No",
+    "use_governance": {
+      "policy_url": "https://hrkoyama.github.io/rights/",
+      "scope": "Consult original per-resource terms before reuse. No blanket permission for AI training or third-party redistribution is inferred."
+    }
   },
   "id": "NMA-P-000029",
   "io_contract": {
@@ -224,11 +264,21 @@
     "problem",
     "dam-break",
     "湿潤床ダム崩壊",
-    "Wet-bed dam break"
+    "Wet-bed dam break",
+    "NMA-P-000029"
   ],
   "last_updated": "2026-12-21",
+  "license": {
+    "name": "Per-resource terms; no blanket license asserted",
+    "spdx_id": "NOASSERTION",
+    "url": "https://hrkoyama.github.io/rights/"
+  },
   "name": "Wet-bed dam break",
   "persistent_id": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#NMA-P-000029",
+  "provider": {
+    "organization": "NaN — Numerical Methods Atlas",
+    "url": "https://hrkoyama.github.io/numerical-methods-atlas/"
+  },
   "relationships": [],
   "science": [
     "applied-mathematics",
@@ -245,7 +295,7 @@
 
 # Wet-bed dam break
 
-Metadata record describing an atlas problem resource. Source-preserving metadata for problem dam-break. See the original record for evidence and limitations.
+NaN metadata entry for the problem "Wet-bed dam break". Problem family: fluid. Reading chapter: benchmarks. Published availability label: saved-output.
 
 ## Identity and scope
 

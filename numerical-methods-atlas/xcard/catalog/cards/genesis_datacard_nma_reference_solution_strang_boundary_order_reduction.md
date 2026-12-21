@@ -2,8 +2,17 @@
 {
   "atlas": {
     "description": {
-      "en": "Source-preserving metadata for reference-solution strang-boundary-order-reduction. See the original record for evidence and limitations."
+      "en": "NaN metadata entry for the reference solution \"Strang splitting: Dirichlet boundary order reduction and correction\". Solve u_t = u_xx + u on [0, 1] with both boundary values equal to 1, an analytic steady state plus a 0.1 sine perturbation, and T = 0.1. Use 31, 63 and 127 interior nodes with 8, 16, 32 and 64 steps, plus four Lie controls: 28 runs. First qualify an independent sparse affine exponential action against separately written sine sums. Then separate temporal error against the same finite-difference system, spatial error against the analytic continuum field, and observed order in the fixed regime. This is an authored linear specialization, not a reproduction of the original nonlinear tables. It makes no general claim for nonautonomous boundaries or universal order loss. The final reaction-trace mismatch of Lie splitting is disclosed separately. Reference type: semi-analytic. Model identifier: inhomogeneous-reaction-diffusion. Reference formula: u_t=u_{xx}+u,\\quad u(0,t)=u(1,t)=1,\\quad w=u-1;\\quad A_{\\rm raw}(w)=L_hw,\\ B_{\\rm raw}(w)=w+1;\\quad A_{\\rm corr}(w)=L_hw+1,\\ B_{\\rm corr}(w)=w. Published parameters: {\"case_id\": \"strang-boundary-order-reduction\", \"inputs_sha256\": \"08841a5698329c02021434dc4f1784cb1dbbd428de7e493dda6a3014e85315d3\", \"public_inputs\": {\"edition\": \"2026-11-24-r2\", \"json_pointer\": \"/cases/strang-boundary-order-reduction\", \"member\": \"inputs.json\", \"registry_group\": \"ode-adaptivity\", \"sha256\": \"08841a5698329c02021434dc4f1784cb1dbbd428de7e493dda6a3014e85315d3\", \"url\": \"https://hrkoyama.github.io/code/validated-examples/2026-11-24-r2/ode-adaptivity/inputs.json\"}}."
     },
+    "discovery_description_sources": [
+      "/atlas/name",
+      "/atlas/records/0/assumptions",
+      "/atlas/records/0/reference_scope",
+      "/atlas/records/0/kind",
+      "/atlas/records/0/model",
+      "/atlas/records/0/formula",
+      "/atlas/records/0/parameters"
+    ],
     "legacy_id": "strang-boundary-order-reduction",
     "metadata_author_scope": "Authors/contact describe the atlas metadata, not authorship of third-party publications or software.",
     "missing_metadata": [
@@ -18,6 +27,9 @@
     "name": {
       "en": "Strang splitting: Dirichlet boundary order reduction and correction",
       "ja": "Dirichlet境界でのStrang次数低下と補正"
+    },
+    "original_metadata_description": {
+      "en": "Source-preserving metadata for reference-solution strang-boundary-order-reduction. See the original record for evidence and limitations."
     },
     "records": [
       {
@@ -168,7 +180,7 @@
     },
     "verification_scope": "Metadata conversion only. Saved results are inherited evidence; no new scientific execution or full-text review."
   },
-  "description": "Metadata record describing an atlas reference-solution resource. Source-preserving metadata for reference-solution strang-boundary-order-reduction. See the original record for evidence and limitations.",
+  "description": "NaN metadata entry for the reference solution \"Strang splitting: Dirichlet boundary order reduction and correction\". Solve u_t = u_xx + u on [0, 1] with both boundary values equal to 1, an analytic steady state plus a 0.1 sine perturbation, and T = 0.1. Use 31, 63 and 127 interior nodes with 8, 16, 32 and 64 steps, plus four Lie controls: 28 runs. First qualify an independent sparse affine exponential action against separately written sine sums. Then separate temporal error against the same finite-difference system, spatial error against the analytic continuum field, and observed order in the fixed regime. This is an authored linear specialization, not a reproduction of the original nonlinear tables. It makes no general claim for nonautonomous boundaries or universal order loss. The final reaction-trace mismatch of Lie splitting is disclosed separately. Reference type: semi-analytic. Model identifier: inhomogeneous-reaction-diffusion. Reference formula: u_t=u_{xx}+u,\\quad u(0,t)=u(1,t)=1,\\quad w=u-1;\\quad A_{\\rm raw}(w)=L_hw,\\ B_{\\rm raw}(w)=w+1;\\quad A_{\\rm corr}(w)=L_hw+1,\\ B_{\\rm corr}(w)=w. Published parameters: {\"case_id\": \"strang-boundary-order-reduction\", \"inputs_sha256\": \"08841a5698329c02021434dc4f1784cb1dbbd428de7e493dda6a3014e85315d3\", \"public_inputs\": {\"edition\": \"2026-11-24-r2\", \"json_pointer\": \"/cases/strang-boundary-order-reduction\", \"member\": \"inputs.json\", \"registry_group\": \"ode-adaptivity\", \"sha256\": \"08841a5698329c02021434dc4f1784cb1dbbd428de7e493dda6a3014e85315d3\", \"url\": \"https://hrkoyama.github.io/code/validated-examples/2026-11-24-r2/ode-adaptivity/inputs.json\"}}.",
   "developed_by": [
     "Hiroshi Koyama (NaN metadata)"
   ],
@@ -181,6 +193,12 @@
         "access_level": "Open"
       }
     },
+    "citation": {
+      "scope": "Metadata entry; underlying sources retain their own authorship and citations.",
+      "title": "Strang splitting: Dirichlet boundary order reduction and correction",
+      "url": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#nma-reference-solution-strang-boundary-order-reduction"
+    },
+    "coverage": "Resource metadata for reference-solution strang-boundary-order-reduction. Original Japanese/English records and scientific evidence scope are retained.",
     "discoverability": {
       "authors": [
         {
@@ -243,12 +261,13 @@
         "updated_date": "2026-12-21"
       },
       "dataset_description": {
-        "dataset_summary": "Metadata record for reference-solution strang-boundary-order-reduction. Original scientific scope and rights are retained.",
+        "dataset_summary": "NaN metadata entry for the reference solution \"Strang splitting: Dirichlet boundary order reduction and correction\". Solve u_t = u_xx + u on [0, 1] with both boundary values equal to 1, an analytic steady state plus a 0.1 sine perturbation, and T = 0.1. Use 31, 63 and 127 interior nodes with 8, 16, 32 and 64 steps, plus four Lie controls: 28 runs. First qualify an independent sparse affine exponential action against separately written sine sums. Then separate temporal error against the same finite-difference system, spatial error against the analytic continuum field, and observed order in the fixed regime. This is an authored linear specialization, not a reproduction of the original nonlinear tables. It makes no general claim for nonautonomous boundaries or universal order loss. The final reaction-trace mismatch of Lie splitting is disclosed separately. Reference type: semi-analytic. Model identifier: inhomogeneous-reaction-diffusion. Reference formula: u_t=u_{xx}+u,\\quad u(0,t)=u(1,t)=1,\\quad w=u-1;\\quad A_{\\rm raw}(w)=L_hw,\\ B_{\\rm raw}(w)=w+1;\\quad A_{\\rm corr}(w)=L_hw+1,\\ B_{\\rm corr}(w)=w. Published parameters: {\"case_id\": \"strang-boundary-order-reduction\", \"inputs_sha256\": \"08841a5698329c02021434dc4f1784cb1dbbd428de7e493dda6a3014e85315d3\", \"public_inputs\": {\"edition\": \"2026-11-24-r2\", \"json_pointer\": \"/cases/strang-boundary-order-reduction\", \"member\": \"inputs.json\", \"registry_group\": \"ode-adaptivity\", \"sha256\": \"08841a5698329c02021434dc4f1784cb1dbbd428de7e493dda6a3014e85315d3\", \"url\": \"https://hrkoyama.github.io/code/validated-examples/2026-11-24-r2/ode-adaptivity/inputs.json\"}}.",
         "keywords": [
           "reference-solution",
           "strang-boundary-order-reduction",
           "Dirichlet境界でのStrang次数低下と補正",
-          "Strang splitting: Dirichlet boundary order reduction and correction"
+          "Strang splitting: Dirichlet boundary order reduction and correction",
+          "nma-reference-solution-strang-boundary-order-reduction"
         ]
       },
       "dataset_publisher": {
@@ -278,12 +297,36 @@
         "state": "Published"
       }
     },
+    "encoding": "UTF-8",
+    "formats": [
+      "JSON",
+      "Markdown"
+    ],
+    "product_type": "Data",
+    "schema_fields": [
+      "xCard",
+      "id",
+      "name",
+      "description",
+      "science",
+      "keywords",
+      "developed_by",
+      "persistent_id",
+      "relationships",
+      "io_contract",
+      "extension",
+      "atlas"
+    ],
     "supports_accessibility": "Yes",
     "supports_ai_usability": "No",
     "supports_discoverability": "Yes",
     "supports_governed_use": "No",
     "supports_interoperability": "No",
-    "supports_reusability": "No"
+    "supports_reusability": "No",
+    "use_governance": {
+      "policy_url": "https://hrkoyama.github.io/rights/",
+      "scope": "Consult original per-resource terms before reuse. No blanket permission for AI training or third-party redistribution is inferred."
+    }
   },
   "id": "nma-reference-solution-strang-boundary-order-reduction",
   "io_contract": {
@@ -304,11 +347,21 @@
     "reference-solution",
     "strang-boundary-order-reduction",
     "Dirichlet境界でのStrang次数低下と補正",
-    "Strang splitting: Dirichlet boundary order reduction and correction"
+    "Strang splitting: Dirichlet boundary order reduction and correction",
+    "nma-reference-solution-strang-boundary-order-reduction"
   ],
   "last_updated": "2026-12-21",
+  "license": {
+    "name": "Per-resource terms; no blanket license asserted",
+    "spdx_id": "NOASSERTION",
+    "url": "https://hrkoyama.github.io/rights/"
+  },
   "name": "Strang splitting: Dirichlet boundary order reduction and correction",
   "persistent_id": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#nma-reference-solution-strang-boundary-order-reduction",
+  "provider": {
+    "organization": "NaN — Numerical Methods Atlas",
+    "url": "https://hrkoyama.github.io/numerical-methods-atlas/"
+  },
   "relationships": [],
   "science": [
     "applied-mathematics",
@@ -325,7 +378,7 @@
 
 # Strang splitting: Dirichlet boundary order reduction and correction
 
-Metadata record describing an atlas reference-solution resource. Source-preserving metadata for reference-solution strang-boundary-order-reduction. See the original record for evidence and limitations.
+NaN metadata entry for the reference solution "Strang splitting: Dirichlet boundary order reduction and correction". Solve u_t = u_xx + u on [0, 1] with both boundary values equal to 1, an analytic steady state plus a 0.1 sine perturbation, and T = 0.1. Use 31, 63 and 127 interior nodes with 8, 16, 32 and 64 steps, plus four Lie controls: 28 runs. First qualify an independent sparse affine exponential action against separately written sine sums. Then separate temporal error against the same finite-difference system, spatial error against the analytic continuum field, and observed order in the fixed regime. This is an authored linear specialization, not a reproduction of the original nonlinear tables. It makes no general claim for nonautonomous boundaries or universal order loss. The final reaction-trace mismatch of Lie splitting is disclosed separately. Reference type: semi-analytic. Model identifier: inhomogeneous-reaction-diffusion. Reference formula: u_t=u_{xx}+u,\quad u(0,t)=u(1,t)=1,\quad w=u-1;\quad A_{\rm raw}(w)=L_hw,\ B_{\rm raw}(w)=w+1;\quad A_{\rm corr}(w)=L_hw+1,\ B_{\rm corr}(w)=w. Published parameters: {"case_id": "strang-boundary-order-reduction", "inputs_sha256": "08841a5698329c02021434dc4f1784cb1dbbd428de7e493dda6a3014e85315d3", "public_inputs": {"edition": "2026-11-24-r2", "json_pointer": "/cases/strang-boundary-order-reduction", "member": "inputs.json", "registry_group": "ode-adaptivity", "sha256": "08841a5698329c02021434dc4f1784cb1dbbd428de7e493dda6a3014e85315d3", "url": "https://hrkoyama.github.io/code/validated-examples/2026-11-24-r2/ode-adaptivity/inputs.json"}}.
 
 ## Identity and scope
 

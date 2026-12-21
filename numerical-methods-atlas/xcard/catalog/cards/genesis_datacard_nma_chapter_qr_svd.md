@@ -2,8 +2,13 @@
 {
   "atlas": {
     "description": {
-      "en": "Source-preserving metadata for chapter qr-svd. See the original record for evidence and limitations."
+      "en": "NaN metadata entry for the chapter \"QR, SVD and least squares\". Linked code: Householder QR and one-sided Jacobi SVD: orthogonality, rank and least squares; QR/SVD: prescribed spectra, perturbation gain and numerical rank; QR, SVD and least squares — code and checks. Scope of linked resources: Original Householder QR and one-sided Jacobi SVD for real tall matrices are checked on ordinary, 10⁶-column-scaled and rank-deficient inputs, against separate LAPACK singular values and minimum-norm least-squares solutions."
     },
+    "discovery_description_sources": [
+      "/atlas/name",
+      "/atlas/records/0/resource_navigation/groups/code",
+      "/atlas/records/0/resource_navigation/groups/code"
+    ],
     "legacy_id": "qr-svd",
     "metadata_author_scope": "Authors/contact describe the atlas metadata, not authorship of third-party publications or software.",
     "missing_metadata": [
@@ -18,6 +23,9 @@
     "name": {
       "en": "QR, SVD and least squares",
       "ja": "QR・SVD・最小二乗"
+    },
+    "original_metadata_description": {
+      "en": "Source-preserving metadata for chapter qr-svd. See the original record for evidence and limitations."
     },
     "records": [
       {
@@ -191,7 +199,7 @@
     },
     "verification_scope": "Metadata conversion only. Saved results are inherited evidence; no new scientific execution or full-text review."
   },
-  "description": "Metadata record describing an atlas chapter resource. Source-preserving metadata for chapter qr-svd. See the original record for evidence and limitations.",
+  "description": "NaN metadata entry for the chapter \"QR, SVD and least squares\". Linked code: Householder QR and one-sided Jacobi SVD: orthogonality, rank and least squares; QR/SVD: prescribed spectra, perturbation gain and numerical rank; QR, SVD and least squares — code and checks. Scope of linked resources: Original Householder QR and one-sided Jacobi SVD for real tall matrices are checked on ordinary, 10⁶-column-scaled and rank-deficient inputs, against separate LAPACK singular values and minimum-norm least-squares solutions.",
   "developed_by": [
     "Hiroshi Koyama (NaN metadata)"
   ],
@@ -204,6 +212,12 @@
         "access_level": "Open"
       }
     },
+    "citation": {
+      "scope": "Metadata entry; underlying sources retain their own authorship and citations.",
+      "title": "QR, SVD and least squares",
+      "url": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#nma-chapter-qr-svd"
+    },
+    "coverage": "Resource metadata for chapter qr-svd. Original Japanese/English records and scientific evidence scope are retained.",
     "discoverability": {
       "authors": [
         {
@@ -266,12 +280,13 @@
         "updated_date": "2026-12-21"
       },
       "dataset_description": {
-        "dataset_summary": "Metadata record for chapter qr-svd. Original scientific scope and rights are retained.",
+        "dataset_summary": "NaN metadata entry for the chapter \"QR, SVD and least squares\". Linked code: Householder QR and one-sided Jacobi SVD: orthogonality, rank and least squares; QR/SVD: prescribed spectra, perturbation gain and numerical rank; QR, SVD and least squares — code and checks. Scope of linked resources: Original Householder QR and one-sided Jacobi SVD for real tall matrices are checked on ordinary, 10⁶-column-scaled and rank-deficient inputs, against separate LAPACK singular values and minimum-norm least-squares solutions.",
         "keywords": [
           "chapter",
           "qr-svd",
           "QR・SVD・最小二乗",
-          "QR, SVD and least squares"
+          "QR, SVD and least squares",
+          "nma-chapter-qr-svd"
         ]
       },
       "dataset_publisher": {
@@ -301,12 +316,36 @@
         "state": "Published"
       }
     },
+    "encoding": "UTF-8",
+    "formats": [
+      "JSON",
+      "Markdown"
+    ],
+    "product_type": "Data",
+    "schema_fields": [
+      "xCard",
+      "id",
+      "name",
+      "description",
+      "science",
+      "keywords",
+      "developed_by",
+      "persistent_id",
+      "relationships",
+      "io_contract",
+      "extension",
+      "atlas"
+    ],
     "supports_accessibility": "Yes",
     "supports_ai_usability": "No",
     "supports_discoverability": "Yes",
     "supports_governed_use": "No",
     "supports_interoperability": "No",
-    "supports_reusability": "No"
+    "supports_reusability": "No",
+    "use_governance": {
+      "policy_url": "https://hrkoyama.github.io/rights/",
+      "scope": "Consult original per-resource terms before reuse. No blanket permission for AI training or third-party redistribution is inferred."
+    }
   },
   "id": "nma-chapter-qr-svd",
   "io_contract": {
@@ -327,11 +366,21 @@
     "chapter",
     "qr-svd",
     "QR・SVD・最小二乗",
-    "QR, SVD and least squares"
+    "QR, SVD and least squares",
+    "nma-chapter-qr-svd"
   ],
   "last_updated": "2026-12-21",
+  "license": {
+    "name": "Per-resource terms; no blanket license asserted",
+    "spdx_id": "NOASSERTION",
+    "url": "https://hrkoyama.github.io/rights/"
+  },
   "name": "QR, SVD and least squares",
   "persistent_id": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#nma-chapter-qr-svd",
+  "provider": {
+    "organization": "NaN — Numerical Methods Atlas",
+    "url": "https://hrkoyama.github.io/numerical-methods-atlas/"
+  },
   "relationships": [],
   "science": [
     "applied-mathematics",
@@ -348,7 +397,7 @@
 
 # QR, SVD and least squares
 
-Metadata record describing an atlas chapter resource. Source-preserving metadata for chapter qr-svd. See the original record for evidence and limitations.
+NaN metadata entry for the chapter "QR, SVD and least squares". Linked code: Householder QR and one-sided Jacobi SVD: orthogonality, rank and least squares; QR/SVD: prescribed spectra, perturbation gain and numerical rank; QR, SVD and least squares — code and checks. Scope of linked resources: Original Householder QR and one-sided Jacobi SVD for real tall matrices are checked on ordinary, 10⁶-column-scaled and rank-deficient inputs, against separate LAPACK singular values and minimum-norm least-squares solutions.
 
 ## Identity and scope
 

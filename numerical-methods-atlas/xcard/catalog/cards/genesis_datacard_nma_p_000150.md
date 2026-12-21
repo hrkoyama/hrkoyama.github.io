@@ -2,8 +2,15 @@
 {
   "atlas": {
     "description": {
-      "en": "Source-preserving metadata for problem srhd-collision. See the original record for evidence and limitations."
+      "en": "NaN metadata entry for the problem \"SRHD symmetric two-shock collision\". Problem family: fluid. Reading chapter: validation-relativistic. Published availability label: saved-output. Related execution scope (not a general validation claim): SRHD symmetric two-shock collision: Compare a relativistic symmetric collision with independent exact Taub-based conserved cell means; save actual1D x–t fields."
     },
+    "discovery_description_sources": [
+      "/atlas/name",
+      "/atlas/records/0/group",
+      "/atlas/records/0/chapter",
+      "/atlas/records/0/availability",
+      "card:NMA-C-000161#/atlas/original_metadata_description/en"
+    ],
     "identity": {
       "current_revision": "00",
       "id": "NMA-P-000150",
@@ -45,6 +52,9 @@
     "name": {
       "en": "SRHD symmetric two-shock collision",
       "ja": "SRHDの対称二衝撃波衝突"
+    },
+    "original_metadata_description": {
+      "en": "Source-preserving metadata for problem srhd-collision. See the original record for evidence and limitations."
     },
     "records": [
       {
@@ -111,7 +121,7 @@
     "urls": {},
     "verification_scope": "Metadata conversion only. Saved results are inherited evidence; no new scientific execution or full-text review."
   },
-  "description": "Metadata record describing an atlas problem resource. Source-preserving metadata for problem srhd-collision. See the original record for evidence and limitations.",
+  "description": "NaN metadata entry for the problem \"SRHD symmetric two-shock collision\". Problem family: fluid. Reading chapter: validation-relativistic. Published availability label: saved-output. Related execution scope (not a general validation claim): SRHD symmetric two-shock collision: Compare a relativistic symmetric collision with independent exact Taub-based conserved cell means; save actual1D x–t fields.",
   "developed_by": [
     "Hiroshi Koyama (NaN metadata)"
   ],
@@ -124,6 +134,12 @@
         "access_level": "Open"
       }
     },
+    "citation": {
+      "scope": "Metadata entry; underlying sources retain their own authorship and citations.",
+      "title": "SRHD symmetric two-shock collision",
+      "url": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#NMA-P-000150"
+    },
+    "coverage": "Resource metadata for problem srhd-collision. Original Japanese/English records and scientific evidence scope are retained.",
     "discoverability": {
       "authors": [
         {
@@ -186,12 +202,13 @@
         "updated_date": "2026-12-21"
       },
       "dataset_description": {
-        "dataset_summary": "Metadata record for problem srhd-collision. Original scientific scope and rights are retained.",
+        "dataset_summary": "NaN metadata entry for the problem \"SRHD symmetric two-shock collision\". Problem family: fluid. Reading chapter: validation-relativistic. Published availability label: saved-output. Related execution scope (not a general validation claim): SRHD symmetric two-shock collision: Compare a relativistic symmetric collision with independent exact Taub-based conserved cell means; save actual1D x–t fields.",
         "keywords": [
           "problem",
           "srhd-collision",
           "SRHDの対称二衝撃波衝突",
-          "SRHD symmetric two-shock collision"
+          "SRHD symmetric two-shock collision",
+          "NMA-P-000150"
         ]
       },
       "dataset_publisher": {
@@ -221,12 +238,36 @@
         "state": "Published"
       }
     },
+    "encoding": "UTF-8",
+    "formats": [
+      "JSON",
+      "Markdown"
+    ],
+    "product_type": "Data",
+    "schema_fields": [
+      "xCard",
+      "id",
+      "name",
+      "description",
+      "science",
+      "keywords",
+      "developed_by",
+      "persistent_id",
+      "relationships",
+      "io_contract",
+      "extension",
+      "atlas"
+    ],
     "supports_accessibility": "Yes",
     "supports_ai_usability": "No",
     "supports_discoverability": "Yes",
     "supports_governed_use": "No",
     "supports_interoperability": "No",
-    "supports_reusability": "No"
+    "supports_reusability": "No",
+    "use_governance": {
+      "policy_url": "https://hrkoyama.github.io/rights/",
+      "scope": "Consult original per-resource terms before reuse. No blanket permission for AI training or third-party redistribution is inferred."
+    }
   },
   "id": "NMA-P-000150",
   "io_contract": {
@@ -247,11 +288,21 @@
     "problem",
     "srhd-collision",
     "SRHDの対称二衝撃波衝突",
-    "SRHD symmetric two-shock collision"
+    "SRHD symmetric two-shock collision",
+    "NMA-P-000150"
   ],
   "last_updated": "2026-12-21",
+  "license": {
+    "name": "Per-resource terms; no blanket license asserted",
+    "spdx_id": "NOASSERTION",
+    "url": "https://hrkoyama.github.io/rights/"
+  },
   "name": "SRHD symmetric two-shock collision",
   "persistent_id": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#NMA-P-000150",
+  "provider": {
+    "organization": "NaN — Numerical Methods Atlas",
+    "url": "https://hrkoyama.github.io/numerical-methods-atlas/"
+  },
   "relationships": [
     {
       "target": "NMA-C-000161",
@@ -274,7 +325,7 @@
 
 # SRHD symmetric two-shock collision
 
-Metadata record describing an atlas problem resource. Source-preserving metadata for problem srhd-collision. See the original record for evidence and limitations.
+NaN metadata entry for the problem "SRHD symmetric two-shock collision". Problem family: fluid. Reading chapter: validation-relativistic. Published availability label: saved-output. Related execution scope (not a general validation claim): SRHD symmetric two-shock collision: Compare a relativistic symmetric collision with independent exact Taub-based conserved cell means; save actual1D x–t fields.
 
 ## Identity and scope
 

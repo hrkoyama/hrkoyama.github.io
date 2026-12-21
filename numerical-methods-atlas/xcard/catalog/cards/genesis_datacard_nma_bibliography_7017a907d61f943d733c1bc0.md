@@ -3,8 +3,15 @@
   "atlas": {
     "bibliographic_key": "10.1107/s1600576717011712",
     "description": {
-      "en": "Primary source for band-symmetry concepts and conventions. Introductory review; no atlas band-structure calculation or irrep assignment has been numerically reproduced."
+      "en": "Metadata record describing an atlas bibliography resource. Primary source for band-symmetry concepts and conventions. Introductory review; no atlas band-structure calculation or irrep assignment has been numerically reproduced. Authors as recorded: Elcoro, L. and Bradlyn, B. and Wang, Z. and Vergniory, M. G. and Cano, J. and Felser, C. and Bernevig, B. A. and Orobengoa, D. and de la Flor, G. and Aroyo, M. I. Publication year: 2017. Publication venue: Journal of Applied Crystallography. DOI: 10.1107/S1600576717011712. This is a bibliographic metadata record; it does not grant access or assert reproduction of the cited work."
     },
+    "discovery_description_sources": [
+      "/atlas/name",
+      "/atlas/records/0/author",
+      "/atlas/records/0/year",
+      "/atlas/records/0/journal",
+      "/atlas/records/0/doi"
+    ],
     "legacy_id": "7017a907d61f943d733c1bc0",
     "metadata_author_scope": "Authors/contact describe the atlas metadata, not authorship of third-party publications or software.",
     "missing_metadata": [
@@ -18,6 +25,9 @@
     },
     "name": {
       "en": "Double crystallographic groups and their representations on the Bilbao Crystallographic Server"
+    },
+    "original_metadata_description": {
+      "en": "Primary source for band-symmetry concepts and conventions. Introductory review; no atlas band-structure calculation or irrep assignment has been numerically reproduced."
     },
     "records": [
       {
@@ -50,7 +60,7 @@
     "urls": {},
     "verification_scope": "Metadata conversion only. Saved results are inherited evidence; no new scientific execution or full-text review."
   },
-  "description": "Metadata record describing an atlas bibliography resource. Primary source for band-symmetry concepts and conventions. Introductory review; no atlas band-structure calculation or irrep assignment has been numerically reproduced.",
+  "description": "Metadata record describing an atlas bibliography resource. Primary source for band-symmetry concepts and conventions. Introductory review; no atlas band-structure calculation or irrep assignment has been numerically reproduced. Authors as recorded: Elcoro, L. and Bradlyn, B. and Wang, Z. and Vergniory, M. G. and Cano, J. and Felser, C. and Bernevig, B. A. and Orobengoa, D. and de la Flor, G. and Aroyo, M. I. Publication year: 2017. Publication venue: Journal of Applied Crystallography. DOI: 10.1107/S1600576717011712. This is a bibliographic metadata record; it does not grant access or assert reproduction of the cited work.",
   "developed_by": [
     "Hiroshi Koyama (NaN metadata)"
   ],
@@ -63,6 +73,12 @@
         "access_level": "Open"
       }
     },
+    "citation": {
+      "scope": "Metadata entry; underlying sources retain their own authorship and citations.",
+      "title": "Double crystallographic groups and their representations on the Bilbao Crystallographic Server",
+      "url": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#nma-bibliography-7017a907d61f943d733c1bc0"
+    },
+    "coverage": "Resource metadata for bibliography 7017a907d61f943d733c1bc0. Original Japanese/English records and scientific evidence scope are retained.",
     "discoverability": {
       "authors": [
         {
@@ -125,11 +141,12 @@
         "updated_date": "2026-12-21"
       },
       "dataset_description": {
-        "dataset_summary": "Metadata record for bibliography 7017a907d61f943d733c1bc0. Original scientific scope and rights are retained.",
+        "dataset_summary": "Metadata record describing an atlas bibliography resource. Primary source for band-symmetry concepts and conventions. Introductory review; no atlas band-structure calculation or irrep assignment has been numerically reproduced. Authors as recorded: Elcoro, L. and Bradlyn, B. and Wang, Z. and Vergniory, M. G. and Cano, J. and Felser, C. and Bernevig, B. A. and Orobengoa, D. and de la Flor, G. and Aroyo, M. I. Publication year: 2017. Publication venue: Journal of Applied Crystallography. DOI: 10.1107/S1600576717011712. This is a bibliographic metadata record; it does not grant access or assert reproduction of the cited work.",
         "keywords": [
           "bibliography",
           "7017a907d61f943d733c1bc0",
-          "Double crystallographic groups and their representations on the Bilbao Crystallographic Server"
+          "Double crystallographic groups and their representations on the Bilbao Crystallographic Server",
+          "nma-bibliography-7017a907d61f943d733c1bc0"
         ]
       },
       "dataset_publisher": {
@@ -159,12 +176,36 @@
         "state": "Published"
       }
     },
+    "encoding": "UTF-8",
+    "formats": [
+      "JSON",
+      "Markdown"
+    ],
+    "product_type": "Data",
+    "schema_fields": [
+      "xCard",
+      "id",
+      "name",
+      "description",
+      "science",
+      "keywords",
+      "developed_by",
+      "persistent_id",
+      "relationships",
+      "io_contract",
+      "extension",
+      "atlas"
+    ],
     "supports_accessibility": "Yes",
     "supports_ai_usability": "No",
     "supports_discoverability": "Yes",
     "supports_governed_use": "No",
     "supports_interoperability": "No",
-    "supports_reusability": "No"
+    "supports_reusability": "No",
+    "use_governance": {
+      "policy_url": "https://hrkoyama.github.io/rights/",
+      "scope": "Consult original per-resource terms before reuse. No blanket permission for AI training or third-party redistribution is inferred."
+    }
   },
   "id": "nma-bibliography-7017a907d61f943d733c1bc0",
   "io_contract": {
@@ -184,11 +225,21 @@
   "keywords": [
     "bibliography",
     "7017a907d61f943d733c1bc0",
-    "Double crystallographic groups and their representations on the Bilbao Crystallographic Server"
+    "Double crystallographic groups and their representations on the Bilbao Crystallographic Server",
+    "nma-bibliography-7017a907d61f943d733c1bc0"
   ],
   "last_updated": "2026-12-21",
+  "license": {
+    "name": "Per-resource terms; no blanket license asserted",
+    "spdx_id": "NOASSERTION",
+    "url": "https://hrkoyama.github.io/rights/"
+  },
   "name": "Double crystallographic groups and their representations on the Bilbao Crystallographic Server",
   "persistent_id": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#nma-bibliography-7017a907d61f943d733c1bc0",
+  "provider": {
+    "organization": "NaN — Numerical Methods Atlas",
+    "url": "https://hrkoyama.github.io/numerical-methods-atlas/"
+  },
   "relationships": [],
   "science": [
     "applied-mathematics",
@@ -205,7 +256,7 @@
 
 # Double crystallographic groups and their representations on the Bilbao Crystallographic Server
 
-Metadata record describing an atlas bibliography resource. Primary source for band-symmetry concepts and conventions. Introductory review; no atlas band-structure calculation or irrep assignment has been numerically reproduced.
+Metadata record describing an atlas bibliography resource. Primary source for band-symmetry concepts and conventions. Introductory review; no atlas band-structure calculation or irrep assignment has been numerically reproduced. Authors as recorded: Elcoro, L. and Bradlyn, B. and Wang, Z. and Vergniory, M. G. and Cano, J. and Felser, C. and Bernevig, B. A. and Orobengoa, D. and de la Flor, G. and Aroyo, M. I. Publication year: 2017. Publication venue: Journal of Applied Crystallography. DOI: 10.1107/S1600576717011712. This is a bibliographic metadata record; it does not grant access or assert reproduction of the cited work.
 
 ## Identity and scope
 

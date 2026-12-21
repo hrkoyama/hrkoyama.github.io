@@ -2,8 +2,21 @@
 {
   "atlas": {
     "description": {
-      "en": "Source-preserving metadata for chapter validation-dae-controls. See the original record for evidence and limitations."
+      "en": "NaN metadata entry for the chapter \"DAE initialization, conservation and constraint drift\". Linked methods: Differential-algebraic equations / DAE; Backward Euler; Armijo-damped Newton; Differential-algebraic equations / DAE; Classical RK4; SHAKE constrained integration; RATTLE constrained integration; Differential-algebraic equations / DAE; Backward Euler; Armijo-damped Newton; Classical RK4. Scope of linked resources: Use coupled Newton with an Armijo search in the same scaled norm, retaining rather than repairing a singular initial guess. Linked equations: Semi-explicit index-one DAE; Constrained planar pendulum; Hamiltonian systems and oscillators; This execution’s formulation and conditions; Semi-explicit index-one DAE; This execution’s formulation and conditions; Robertson chemical kinetics; This execution’s formulation and conditions; Constrained planar pendulum; Hamiltonian systems and oscillators. Scope of linked resources: Small fixed examples expose consistent initialization and separate differential/algebraic residuals; this is not a general-purpose DAE solver. Dimensionless positive branch; differential and algebraic row scales are both one, with the maximum norm. Linked references: Consistent initialization and discrete residuals for an index-one DAE — references and comparison conditions; Consistent initialization and discrete residuals for an index-one DAE; Constrained planar pendulum — references and comparison conditions; Index reduction, constraint drift and explicit stabilization for a pendulum; SHAKE and RATTLE: constraints and momentum ownership; Consistent initialization and discrete residuals for an index-one DAE; Robertson conservation DAE and stored official IDA values; Index reduction, constraint drift and explicit stabilization for a pendulum; Consistent initialization and discrete residuals for an index-one DAE — references and checks; Consistent initialization and discrete residuals for an index-one DAE; Robertson conservation DAE and stored official IDA values — references and checks; Robertson kinetics: initial stiffness and actual error; Robertson conservation DAE and stored official IDA values; Index reduction, constraint drift and explicit stabilization for a pendulum — references and checks; Index reduction, constraint drift and explicit stabilization for a pendulum; SHAKE and RATTLE: constraints and momentum ownership; Robertson kinetics: ODE and conservation DAE — references and comparison conditions; Robertson kinetics: initial stiffness and actual error; Robertson conservation DAE and stored official IDA values. Scope of linked resources: Compare independent Decimal manufactured states, three discrete roots and three fixed grids, checking first-order error and the algebraic constraint. Linked code: Consistent initialization and discrete residuals for an index-one DAE; Index reduction, constraint drift and explicit stabilization for a pendulum; SHAKE and RATTLE: constraints and momentum ownership; Robertson conservation DAE and stored official IDA values. Scope of linked resources: Separate initialization, backward-Euler error and residuals on a known positive index-one DAE branch. Linked figures: Consistent initialization and discrete residuals for an index-one DAE; Constrained planar pendulum; Consistent initialization and discrete residuals for an index-one DAE; Robertson conservation DAE and stored official IDA values; Index reduction, constraint drift and explicit stabilization for a pendulum; Robertson kinetics: ODE and conservation DAE. Scope of linked resources: Representative test-problem figure; the problem page records conditions and provenance."
     },
+    "discovery_description_sources": [
+      "/atlas/name",
+      "/atlas/records/0/resource_navigation/groups/methods",
+      "/atlas/records/0/resource_navigation/groups/methods",
+      "/atlas/records/0/resource_navigation/groups/equations",
+      "/atlas/records/0/resource_navigation/groups/equations",
+      "/atlas/records/0/resource_navigation/groups/references",
+      "/atlas/records/0/resource_navigation/groups/references",
+      "/atlas/records/0/resource_navigation/groups/code",
+      "/atlas/records/0/resource_navigation/groups/code",
+      "/atlas/records/0/resource_navigation/groups/figures",
+      "/atlas/records/0/resource_navigation/groups/figures"
+    ],
     "legacy_id": "validation-dae-controls",
     "metadata_author_scope": "Authors/contact describe the atlas metadata, not authorship of third-party publications or software.",
     "missing_metadata": [
@@ -18,6 +31,9 @@
     "name": {
       "en": "DAE initialization, conservation and constraint drift",
       "ja": "DAEの初期化・保存則・拘束ドリフト"
+    },
+    "original_metadata_description": {
+      "en": "Source-preserving metadata for chapter validation-dae-controls. See the original record for evidence and limitations."
     },
     "records": [
       {
@@ -1029,7 +1045,7 @@
     },
     "verification_scope": "Metadata conversion only. Saved results are inherited evidence; no new scientific execution or full-text review."
   },
-  "description": "Metadata record describing an atlas chapter resource. Source-preserving metadata for chapter validation-dae-controls. See the original record for evidence and limitations.",
+  "description": "NaN metadata entry for the chapter \"DAE initialization, conservation and constraint drift\". Linked methods: Differential-algebraic equations / DAE; Backward Euler; Armijo-damped Newton; Differential-algebraic equations / DAE; Classical RK4; SHAKE constrained integration; RATTLE constrained integration; Differential-algebraic equations / DAE; Backward Euler; Armijo-damped Newton; Classical RK4. Scope of linked resources: Use coupled Newton with an Armijo search in the same scaled norm, retaining rather than repairing a singular initial guess. Linked equations: Semi-explicit index-one DAE; Constrained planar pendulum; Hamiltonian systems and oscillators; This execution’s formulation and conditions; Semi-explicit index-one DAE; This execution’s formulation and conditions; Robertson chemical kinetics; This execution’s formulation and conditions; Constrained planar pendulum; Hamiltonian systems and oscillators. Scope of linked resources: Small fixed examples expose consistent initialization and separate differential/algebraic residuals; this is not a general-purpose DAE solver. Dimensionless positive branch; differential and algebraic row scales are both one, with the maximum norm. Linked references: Consistent initialization and discrete residuals for an index-one DAE — references and comparison conditions; Consistent initialization and discrete residuals for an index-one DAE; Constrained planar pendulum — references and comparison conditions; Index reduction, constraint drift and explicit stabilization for a pendulum; SHAKE and RATTLE: constraints and momentum ownership; Consistent initialization and discrete residuals for an index-one DAE; Robertson conservation DAE and stored official IDA values; Index reduction, constraint drift and explicit stabilization for a pendulum; Consistent initialization and discrete residuals for an index-one DAE — references and checks; Consistent initialization and discrete residuals for an index-one DAE; Robertson conservation DAE and stored official IDA values — references and checks; Robertson kinetics: initial stiffness and actual error; Robertson conservation DAE and stored official IDA values; Index reduction, constraint drift and explicit stabilization for a pendulum — references and checks; Index reduction, constraint drift and explicit stabilization for a pendulum; SHAKE and RATTLE: constraints and momentum ownership; Robertson kinetics: ODE and conservation DAE — references and comparison conditions; Robertson kinetics: initial stiffness and actual error; Robertson conservation DAE and stored official IDA values. Scope of linked resources: Compare independent Decimal manufactured states, three discrete roots and three fixed grids, checking first-order error and the algebraic constraint. Linked code: Consistent initialization and discrete residuals for an index-one DAE; Index reduction, constraint drift and explicit stabilization for a pendulum; SHAKE and RATTLE: constraints and momentum ownership; Robertson conservation DAE and stored official IDA values. Scope of linked resources: Separate initialization, backward-Euler error and residuals on a known positive index-one DAE branch. Linked figures: Consistent initialization and discrete residuals for an index-one DAE; Constrained planar pendulum; Consistent initialization and discrete residuals for an index-one DAE; Robertson conservation DAE and stored official IDA values; Index reduction, constraint drift and explicit stabilization for a pendulum; Robertson kinetics: ODE and conservation DAE. Scope of linked resources: Representative test-problem figure; the problem page records conditions and provenance.",
   "developed_by": [
     "Hiroshi Koyama (NaN metadata)"
   ],
@@ -1042,6 +1058,12 @@
         "access_level": "Open"
       }
     },
+    "citation": {
+      "scope": "Metadata entry; underlying sources retain their own authorship and citations.",
+      "title": "DAE initialization, conservation and constraint drift",
+      "url": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#nma-chapter-validation-dae-controls"
+    },
+    "coverage": "Resource metadata for chapter validation-dae-controls. Original Japanese/English records and scientific evidence scope are retained.",
     "discoverability": {
       "authors": [
         {
@@ -1104,12 +1126,13 @@
         "updated_date": "2026-12-21"
       },
       "dataset_description": {
-        "dataset_summary": "Metadata record for chapter validation-dae-controls. Original scientific scope and rights are retained.",
+        "dataset_summary": "NaN metadata entry for the chapter \"DAE initialization, conservation and constraint drift\". Linked methods: Differential-algebraic equations / DAE; Backward Euler; Armijo-damped Newton; Differential-algebraic equations / DAE; Classical RK4; SHAKE constrained integration; RATTLE constrained integration; Differential-algebraic equations / DAE; Backward Euler; Armijo-damped Newton; Classical RK4. Scope of linked resources: Use coupled Newton with an Armijo search in the same scaled norm, retaining rather than repairing a singular initial guess. Linked equations: Semi-explicit index-one DAE; Constrained planar pendulum; Hamiltonian systems and oscillators; This execution’s formulation and conditions; Semi-explicit index-one DAE; This execution’s formulation and conditions; Robertson chemical kinetics; This execution’s formulation and conditions; Constrained planar pendulum; Hamiltonian systems and oscillators. Scope of linked resources: Small fixed examples expose consistent initialization and separate differential/algebraic residuals; this is not a general-purpose DAE solver. Dimensionless positive branch; differential and algebraic row scales are both one, with the maximum norm. Linked references: Consistent initialization and discrete residuals for an index-one DAE — references and comparison conditions; Consistent initialization and discrete residuals for an index-one DAE; Constrained planar pendulum — references and comparison conditions; Index reduction, constraint drift and explicit stabilization for a pendulum; SHAKE and RATTLE: constraints and momentum ownership; Consistent initialization and discrete residuals for an index-one DAE; Robertson conservation DAE and stored official IDA values; Index reduction, constraint drift and explicit stabilization for a pendulum; Consistent initialization and discrete residuals for an index-one DAE — references and checks; Consistent initialization and discrete residuals for an index-one DAE; Robertson conservation DAE and stored official IDA values — references and checks; Robertson kinetics: initial stiffness and actual error; Robertson conservation DAE and stored official IDA values; Index reduction, constraint drift and explicit stabilization for a pendulum — references and checks; Index reduction, constraint drift and explicit stabilization for a pendulum; SHAKE and RATTLE: constraints and momentum ownership; Robertson kinetics: ODE and conservation DAE — references and comparison conditions; Robertson kinetics: initial stiffness and actual error; Robertson conservation DAE and stored official IDA values. Scope of linked resources: Compare independent Decimal manufactured states, three discrete roots and three fixed grids, checking first-order error and the algebraic constraint. Linked code: Consistent initialization and discrete residuals for an index-one DAE; Index reduction, constraint drift and explicit stabilization for a pendulum; SHAKE and RATTLE: constraints and momentum ownership; Robertson conservation DAE and stored official IDA values. Scope of linked resources: Separate initialization, backward-Euler error and residuals on a known positive index-one DAE branch. Linked figures: Consistent initialization and discrete residuals for an index-one DAE; Constrained planar pendulum; Consistent initialization and discrete residuals for an index-one DAE; Robertson conservation DAE and stored official IDA values; Index reduction, constraint drift and explicit stabilization for a pendulum; Robertson kinetics: ODE and conservation DAE. Scope of linked resources: Representative test-problem figure; the problem page records conditions and provenance.",
         "keywords": [
           "chapter",
           "validation-dae-controls",
           "DAEの初期化・保存則・拘束ドリフト",
-          "DAE initialization, conservation and constraint drift"
+          "DAE initialization, conservation and constraint drift",
+          "nma-chapter-validation-dae-controls"
         ]
       },
       "dataset_publisher": {
@@ -1139,12 +1162,36 @@
         "state": "Published"
       }
     },
+    "encoding": "UTF-8",
+    "formats": [
+      "JSON",
+      "Markdown"
+    ],
+    "product_type": "Data",
+    "schema_fields": [
+      "xCard",
+      "id",
+      "name",
+      "description",
+      "science",
+      "keywords",
+      "developed_by",
+      "persistent_id",
+      "relationships",
+      "io_contract",
+      "extension",
+      "atlas"
+    ],
     "supports_accessibility": "Yes",
     "supports_ai_usability": "No",
     "supports_discoverability": "Yes",
     "supports_governed_use": "No",
     "supports_interoperability": "No",
-    "supports_reusability": "No"
+    "supports_reusability": "No",
+    "use_governance": {
+      "policy_url": "https://hrkoyama.github.io/rights/",
+      "scope": "Consult original per-resource terms before reuse. No blanket permission for AI training or third-party redistribution is inferred."
+    }
   },
   "id": "nma-chapter-validation-dae-controls",
   "io_contract": {
@@ -1165,11 +1212,21 @@
     "chapter",
     "validation-dae-controls",
     "DAEの初期化・保存則・拘束ドリフト",
-    "DAE initialization, conservation and constraint drift"
+    "DAE initialization, conservation and constraint drift",
+    "nma-chapter-validation-dae-controls"
   ],
   "last_updated": "2026-12-21",
+  "license": {
+    "name": "Per-resource terms; no blanket license asserted",
+    "spdx_id": "NOASSERTION",
+    "url": "https://hrkoyama.github.io/rights/"
+  },
   "name": "DAE initialization, conservation and constraint drift",
   "persistent_id": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#nma-chapter-validation-dae-controls",
+  "provider": {
+    "organization": "NaN — Numerical Methods Atlas",
+    "url": "https://hrkoyama.github.io/numerical-methods-atlas/"
+  },
   "relationships": [],
   "science": [
     "applied-mathematics",
@@ -1186,7 +1243,7 @@
 
 # DAE initialization, conservation and constraint drift
 
-Metadata record describing an atlas chapter resource. Source-preserving metadata for chapter validation-dae-controls. See the original record for evidence and limitations.
+NaN metadata entry for the chapter "DAE initialization, conservation and constraint drift". Linked methods: Differential-algebraic equations / DAE; Backward Euler; Armijo-damped Newton; Differential-algebraic equations / DAE; Classical RK4; SHAKE constrained integration; RATTLE constrained integration; Differential-algebraic equations / DAE; Backward Euler; Armijo-damped Newton; Classical RK4. Scope of linked resources: Use coupled Newton with an Armijo search in the same scaled norm, retaining rather than repairing a singular initial guess. Linked equations: Semi-explicit index-one DAE; Constrained planar pendulum; Hamiltonian systems and oscillators; This execution’s formulation and conditions; Semi-explicit index-one DAE; This execution’s formulation and conditions; Robertson chemical kinetics; This execution’s formulation and conditions; Constrained planar pendulum; Hamiltonian systems and oscillators. Scope of linked resources: Small fixed examples expose consistent initialization and separate differential/algebraic residuals; this is not a general-purpose DAE solver. Dimensionless positive branch; differential and algebraic row scales are both one, with the maximum norm. Linked references: Consistent initialization and discrete residuals for an index-one DAE — references and comparison conditions; Consistent initialization and discrete residuals for an index-one DAE; Constrained planar pendulum — references and comparison conditions; Index reduction, constraint drift and explicit stabilization for a pendulum; SHAKE and RATTLE: constraints and momentum ownership; Consistent initialization and discrete residuals for an index-one DAE; Robertson conservation DAE and stored official IDA values; Index reduction, constraint drift and explicit stabilization for a pendulum; Consistent initialization and discrete residuals for an index-one DAE — references and checks; Consistent initialization and discrete residuals for an index-one DAE; Robertson conservation DAE and stored official IDA values — references and checks; Robertson kinetics: initial stiffness and actual error; Robertson conservation DAE and stored official IDA values; Index reduction, constraint drift and explicit stabilization for a pendulum — references and checks; Index reduction, constraint drift and explicit stabilization for a pendulum; SHAKE and RATTLE: constraints and momentum ownership; Robertson kinetics: ODE and conservation DAE — references and comparison conditions; Robertson kinetics: initial stiffness and actual error; Robertson conservation DAE and stored official IDA values. Scope of linked resources: Compare independent Decimal manufactured states, three discrete roots and three fixed grids, checking first-order error and the algebraic constraint. Linked code: Consistent initialization and discrete residuals for an index-one DAE; Index reduction, constraint drift and explicit stabilization for a pendulum; SHAKE and RATTLE: constraints and momentum ownership; Robertson conservation DAE and stored official IDA values. Scope of linked resources: Separate initialization, backward-Euler error and residuals on a known positive index-one DAE branch. Linked figures: Consistent initialization and discrete residuals for an index-one DAE; Constrained planar pendulum; Consistent initialization and discrete residuals for an index-one DAE; Robertson conservation DAE and stored official IDA values; Index reduction, constraint drift and explicit stabilization for a pendulum; Robertson kinetics: ODE and conservation DAE. Scope of linked resources: Representative test-problem figure; the problem page records conditions and provenance.
 
 ## Identity and scope
 

@@ -2,8 +2,20 @@
 {
   "atlas": {
     "description": {
-      "en": "Source-preserving metadata for chapter validation-guderley. See the original record for evidence and limitations."
+      "en": "NaN metadata entry for the chapter \"Guderley converging shock: lightweight spherical-radial verification\". Linked methods: HLL; Heun / SSPRK(2,2); HLL; Heun / SSPRK(2,2). Scope of linked resources: A scoped spherical-shell example with piecewise-constant HLL finite-volume fluxes, shell areas/volumes, the geometric pressure source and physical-time Heun updates. Linked equations: Compressible Euler equations; This execution’s formulation and conditions; Compressible Euler equations. Scope of linked resources: The one-dimensional conservative form. Consult each test for its equation of state, initial data and boundaries. Spherical-radial ideal-gas Euler flow, evolving density, radial momentum and total energy with shell-volume weighting and separately integrating the radial-momentum geometric source. Linked references: Guderley converging shock — references and comparison conditions; Guderley converging shock: eigenvalue and spherical semi-analytic reference; Guderley converging shock: eigenvalue and spherical semi-analytic reference; Guderley converging shock: lightweight spherical-radial verification — references and checks; Guderley converging shock: eigenvalue and spherical semi-analytic reference. Scope of linked resources: The pre-collapse branch of the spherical Guderley similarity solution at gamma=1.4 with a cold uniform upstream state. Eigenvalue shooting, similarity-ODE integration and shock-split shell quadrature make it semi-analytic rather than closed-form exact cell means. Routine replay reuses lambda from the retained qualification, freshly integrating the similarity ODE and quadrature; recomputing the eigenvalue and original ExactPack probes is a separate explicit command. This is an adapter to pinned ExactPack, not an independently implemented similarity evaluator. Collapse at the origin, the reflected shock and general equations of state remain outside this example. Scope of linked resources: An inward spherical Guderley shock in cold stationary gas is evolved from t=-1 to -0.85 on 128/256/512 radial shells. HLL fluxes and Heun steps are checked against a similarity eigenvalue/field, shock trajectory and discrete conservation budgets. Linked figures: Guderley converging shock; Guderley converging shock: lightweight spherical-radial verification. Scope of linked resources: Representative test-problem figure; the problem page records conditions and provenance."
     },
+    "discovery_description_sources": [
+      "/atlas/name",
+      "/atlas/records/0/resource_navigation/groups/methods",
+      "/atlas/records/0/resource_navigation/groups/methods",
+      "/atlas/records/0/resource_navigation/groups/equations",
+      "/atlas/records/0/resource_navigation/groups/equations",
+      "/atlas/records/0/resource_navigation/groups/references",
+      "/atlas/records/0/resource_navigation/groups/references",
+      "/atlas/records/0/resource_navigation/groups/code",
+      "/atlas/records/0/resource_navigation/groups/figures",
+      "/atlas/records/0/resource_navigation/groups/figures"
+    ],
     "legacy_id": "validation-guderley",
     "metadata_author_scope": "Authors/contact describe the atlas metadata, not authorship of third-party publications or software.",
     "missing_metadata": [
@@ -18,6 +30,9 @@
     "name": {
       "en": "Guderley converging shock: lightweight spherical-radial verification",
       "ja": "Guderley収束衝撃波：球対称の軽量検証"
+    },
+    "original_metadata_description": {
+      "en": "Source-preserving metadata for chapter validation-guderley. See the original record for evidence and limitations."
     },
     "records": [
       {
@@ -390,7 +405,7 @@
     },
     "verification_scope": "Metadata conversion only. Saved results are inherited evidence; no new scientific execution or full-text review."
   },
-  "description": "Metadata record describing an atlas chapter resource. Source-preserving metadata for chapter validation-guderley. See the original record for evidence and limitations.",
+  "description": "NaN metadata entry for the chapter \"Guderley converging shock: lightweight spherical-radial verification\". Linked methods: HLL; Heun / SSPRK(2,2); HLL; Heun / SSPRK(2,2). Scope of linked resources: A scoped spherical-shell example with piecewise-constant HLL finite-volume fluxes, shell areas/volumes, the geometric pressure source and physical-time Heun updates. Linked equations: Compressible Euler equations; This execution’s formulation and conditions; Compressible Euler equations. Scope of linked resources: The one-dimensional conservative form. Consult each test for its equation of state, initial data and boundaries. Spherical-radial ideal-gas Euler flow, evolving density, radial momentum and total energy with shell-volume weighting and separately integrating the radial-momentum geometric source. Linked references: Guderley converging shock — references and comparison conditions; Guderley converging shock: eigenvalue and spherical semi-analytic reference; Guderley converging shock: eigenvalue and spherical semi-analytic reference; Guderley converging shock: lightweight spherical-radial verification — references and checks; Guderley converging shock: eigenvalue and spherical semi-analytic reference. Scope of linked resources: The pre-collapse branch of the spherical Guderley similarity solution at gamma=1.4 with a cold uniform upstream state. Eigenvalue shooting, similarity-ODE integration and shock-split shell quadrature make it semi-analytic rather than closed-form exact cell means. Routine replay reuses lambda from the retained qualification, freshly integrating the similarity ODE and quadrature; recomputing the eigenvalue and original ExactPack probes is a separate explicit command. This is an adapter to pinned ExactPack, not an independently implemented similarity evaluator. Collapse at the origin, the reflected shock and general equations of state remain outside this example. Scope of linked resources: An inward spherical Guderley shock in cold stationary gas is evolved from t=-1 to -0.85 on 128/256/512 radial shells. HLL fluxes and Heun steps are checked against a similarity eigenvalue/field, shock trajectory and discrete conservation budgets. Linked figures: Guderley converging shock; Guderley converging shock: lightweight spherical-radial verification. Scope of linked resources: Representative test-problem figure; the problem page records conditions and provenance.",
   "developed_by": [
     "Hiroshi Koyama (NaN metadata)"
   ],
@@ -403,6 +418,12 @@
         "access_level": "Open"
       }
     },
+    "citation": {
+      "scope": "Metadata entry; underlying sources retain their own authorship and citations.",
+      "title": "Guderley converging shock: lightweight spherical-radial verification",
+      "url": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#nma-chapter-validation-guderley"
+    },
+    "coverage": "Resource metadata for chapter validation-guderley. Original Japanese/English records and scientific evidence scope are retained.",
     "discoverability": {
       "authors": [
         {
@@ -465,12 +486,13 @@
         "updated_date": "2026-12-21"
       },
       "dataset_description": {
-        "dataset_summary": "Metadata record for chapter validation-guderley. Original scientific scope and rights are retained.",
+        "dataset_summary": "NaN metadata entry for the chapter \"Guderley converging shock: lightweight spherical-radial verification\". Linked methods: HLL; Heun / SSPRK(2,2); HLL; Heun / SSPRK(2,2). Scope of linked resources: A scoped spherical-shell example with piecewise-constant HLL finite-volume fluxes, shell areas/volumes, the geometric pressure source and physical-time Heun updates. Linked equations: Compressible Euler equations; This execution’s formulation and conditions; Compressible Euler equations. Scope of linked resources: The one-dimensional conservative form. Consult each test for its equation of state, initial data and boundaries. Spherical-radial ideal-gas Euler flow, evolving density, radial momentum and total energy with shell-volume weighting and separately integrating the radial-momentum geometric source. Linked references: Guderley converging shock — references and comparison conditions; Guderley converging shock: eigenvalue and spherical semi-analytic reference; Guderley converging shock: eigenvalue and spherical semi-analytic reference; Guderley converging shock: lightweight spherical-radial verification — references and checks; Guderley converging shock: eigenvalue and spherical semi-analytic reference. Scope of linked resources: The pre-collapse branch of the spherical Guderley similarity solution at gamma=1.4 with a cold uniform upstream state. Eigenvalue shooting, similarity-ODE integration and shock-split shell quadrature make it semi-analytic rather than closed-form exact cell means. Routine replay reuses lambda from the retained qualification, freshly integrating the similarity ODE and quadrature; recomputing the eigenvalue and original ExactPack probes is a separate explicit command. This is an adapter to pinned ExactPack, not an independently implemented similarity evaluator. Collapse at the origin, the reflected shock and general equations of state remain outside this example. Scope of linked resources: An inward spherical Guderley shock in cold stationary gas is evolved from t=-1 to -0.85 on 128/256/512 radial shells. HLL fluxes and Heun steps are checked against a similarity eigenvalue/field, shock trajectory and discrete conservation budgets. Linked figures: Guderley converging shock; Guderley converging shock: lightweight spherical-radial verification. Scope of linked resources: Representative test-problem figure; the problem page records conditions and provenance.",
         "keywords": [
           "chapter",
           "validation-guderley",
           "Guderley収束衝撃波：球対称の軽量検証",
-          "Guderley converging shock: lightweight spherical-radial verification"
+          "Guderley converging shock: lightweight spherical-radial verification",
+          "nma-chapter-validation-guderley"
         ]
       },
       "dataset_publisher": {
@@ -500,12 +522,36 @@
         "state": "Published"
       }
     },
+    "encoding": "UTF-8",
+    "formats": [
+      "JSON",
+      "Markdown"
+    ],
+    "product_type": "Data",
+    "schema_fields": [
+      "xCard",
+      "id",
+      "name",
+      "description",
+      "science",
+      "keywords",
+      "developed_by",
+      "persistent_id",
+      "relationships",
+      "io_contract",
+      "extension",
+      "atlas"
+    ],
     "supports_accessibility": "Yes",
     "supports_ai_usability": "No",
     "supports_discoverability": "Yes",
     "supports_governed_use": "No",
     "supports_interoperability": "No",
-    "supports_reusability": "No"
+    "supports_reusability": "No",
+    "use_governance": {
+      "policy_url": "https://hrkoyama.github.io/rights/",
+      "scope": "Consult original per-resource terms before reuse. No blanket permission for AI training or third-party redistribution is inferred."
+    }
   },
   "id": "nma-chapter-validation-guderley",
   "io_contract": {
@@ -526,11 +572,21 @@
     "chapter",
     "validation-guderley",
     "Guderley収束衝撃波：球対称の軽量検証",
-    "Guderley converging shock: lightweight spherical-radial verification"
+    "Guderley converging shock: lightweight spherical-radial verification",
+    "nma-chapter-validation-guderley"
   ],
   "last_updated": "2026-12-21",
+  "license": {
+    "name": "Per-resource terms; no blanket license asserted",
+    "spdx_id": "NOASSERTION",
+    "url": "https://hrkoyama.github.io/rights/"
+  },
   "name": "Guderley converging shock: lightweight spherical-radial verification",
   "persistent_id": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#nma-chapter-validation-guderley",
+  "provider": {
+    "organization": "NaN — Numerical Methods Atlas",
+    "url": "https://hrkoyama.github.io/numerical-methods-atlas/"
+  },
   "relationships": [],
   "science": [
     "applied-mathematics",
@@ -547,7 +603,7 @@
 
 # Guderley converging shock: lightweight spherical-radial verification
 
-Metadata record describing an atlas chapter resource. Source-preserving metadata for chapter validation-guderley. See the original record for evidence and limitations.
+NaN metadata entry for the chapter "Guderley converging shock: lightweight spherical-radial verification". Linked methods: HLL; Heun / SSPRK(2,2); HLL; Heun / SSPRK(2,2). Scope of linked resources: A scoped spherical-shell example with piecewise-constant HLL finite-volume fluxes, shell areas/volumes, the geometric pressure source and physical-time Heun updates. Linked equations: Compressible Euler equations; This execution’s formulation and conditions; Compressible Euler equations. Scope of linked resources: The one-dimensional conservative form. Consult each test for its equation of state, initial data and boundaries. Spherical-radial ideal-gas Euler flow, evolving density, radial momentum and total energy with shell-volume weighting and separately integrating the radial-momentum geometric source. Linked references: Guderley converging shock — references and comparison conditions; Guderley converging shock: eigenvalue and spherical semi-analytic reference; Guderley converging shock: eigenvalue and spherical semi-analytic reference; Guderley converging shock: lightweight spherical-radial verification — references and checks; Guderley converging shock: eigenvalue and spherical semi-analytic reference. Scope of linked resources: The pre-collapse branch of the spherical Guderley similarity solution at gamma=1.4 with a cold uniform upstream state. Eigenvalue shooting, similarity-ODE integration and shock-split shell quadrature make it semi-analytic rather than closed-form exact cell means. Routine replay reuses lambda from the retained qualification, freshly integrating the similarity ODE and quadrature; recomputing the eigenvalue and original ExactPack probes is a separate explicit command. This is an adapter to pinned ExactPack, not an independently implemented similarity evaluator. Collapse at the origin, the reflected shock and general equations of state remain outside this example. Scope of linked resources: An inward spherical Guderley shock in cold stationary gas is evolved from t=-1 to -0.85 on 128/256/512 radial shells. HLL fluxes and Heun steps are checked against a similarity eigenvalue/field, shock trajectory and discrete conservation budgets. Linked figures: Guderley converging shock; Guderley converging shock: lightweight spherical-radial verification. Scope of linked resources: Representative test-problem figure; the problem page records conditions and provenance.
 
 ## Identity and scope
 

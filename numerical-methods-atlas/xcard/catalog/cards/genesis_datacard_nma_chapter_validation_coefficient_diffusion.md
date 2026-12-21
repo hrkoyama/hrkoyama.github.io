@@ -2,8 +2,20 @@
 {
   "atlas": {
     "description": {
-      "en": "Source-preserving metadata for chapter validation-coefficient-diffusion. See the original record for evidence and limitations."
+      "en": "NaN metadata entry for the chapter \"MG/AMG for coefficient jumps and rotated anisotropy\". Linked methods: Geometric multigrid V-cycle; Algebraic multigrid / AMG; Conjugate gradients; Q1 FEM for scalar diffusion and mapped vector BVPs; Geometric multigrid V-cycle; Algebraic multigrid / AMG; Conjugate gradients; Geometric multigrid V-cycle; Algebraic multigrid / AMG; Conjugate gradients; Q1 FEM for scalar diffusion and mapped vector BVPs. Scope of linked resources: Orthogonal FV with shared harmonic transmissibility. Symmetric Galerkin geometric and coordinate-free SA cycles precondition PCG on identical matrices. Linked equations: Discontinuous and full-tensor diffusion BVP; Discontinuous and full-tensor diffusion BVP; Discontinuous and full-tensor diffusion BVP; This execution’s formulation and conditions; This execution’s formulation and conditions. Scope of linked resources: Separate scalar harmonic-flux FV from full-tensor Q1 with nonzero cross terms. MG and AMG solve the same matrix. Unit square, zero Dirichlet, f=1, diagonal quadrants100/others1, N16/32/64; reference P1 meshes128/192. Linked references: Checkerboard diffusion: shared flux, MG and AMG — references and comparison conditions; Checkerboard diffusion: shared flux, MG and AMG; Rotated diffusion: full-tensor Q1, MG and AMG — references and comparison conditions; Rotated diffusion: full-tensor Q1, MG and AMG; Checkerboard diffusion: shared flux, MG and AMG; Rotated diffusion: full-tensor Q1, MG and AMG; Checkerboard diffusion: shared flux, MG and AMG — references and checks; Checkerboard diffusion: shared flux, MG and AMG; Rotated diffusion: full-tensor Q1, MG and AMG — references and checks; Rotated diffusion: full-tensor Q1, MG and AMG. Scope of linked resources: Nonzero two-material flux patch, residual-aware budget, direct forward/energy errors and independent triangular-P1 grid sensitivity. Scope of linked resources: Compare discontinuous-coefficient FV with independent P1 reference fields, separating linear-system residual/forward errors from continuum error. Linked figures: Checkerboard diffusion: shared flux, MG and AMG; Rotated diffusion: full-tensor Q1, MG and AMG; Checkerboard diffusion: shared flux, MG and AMG; Rotated diffusion: full-tensor Q1, MG and AMG. Scope of linked resources: Representative test-problem figure; the problem page records conditions and provenance."
     },
+    "discovery_description_sources": [
+      "/atlas/name",
+      "/atlas/records/0/resource_navigation/groups/methods",
+      "/atlas/records/0/resource_navigation/groups/methods",
+      "/atlas/records/0/resource_navigation/groups/equations",
+      "/atlas/records/0/resource_navigation/groups/equations",
+      "/atlas/records/0/resource_navigation/groups/references",
+      "/atlas/records/0/resource_navigation/groups/references",
+      "/atlas/records/0/resource_navigation/groups/code",
+      "/atlas/records/0/resource_navigation/groups/figures",
+      "/atlas/records/0/resource_navigation/groups/figures"
+    ],
     "legacy_id": "validation-coefficient-diffusion",
     "metadata_author_scope": "Authors/contact describe the atlas metadata, not authorship of third-party publications or software.",
     "missing_metadata": [
@@ -18,6 +30,9 @@
     "name": {
       "en": "MG/AMG for coefficient jumps and rotated anisotropy",
       "ja": "係数ジャンプ・回転異方性のMG／AMG"
+    },
+    "original_metadata_description": {
+      "en": "Source-preserving metadata for chapter validation-coefficient-diffusion. See the original record for evidence and limitations."
     },
     "records": [
       {
@@ -697,7 +712,7 @@
     },
     "verification_scope": "Metadata conversion only. Saved results are inherited evidence; no new scientific execution or full-text review."
   },
-  "description": "Metadata record describing an atlas chapter resource. Source-preserving metadata for chapter validation-coefficient-diffusion. See the original record for evidence and limitations.",
+  "description": "NaN metadata entry for the chapter \"MG/AMG for coefficient jumps and rotated anisotropy\". Linked methods: Geometric multigrid V-cycle; Algebraic multigrid / AMG; Conjugate gradients; Q1 FEM for scalar diffusion and mapped vector BVPs; Geometric multigrid V-cycle; Algebraic multigrid / AMG; Conjugate gradients; Geometric multigrid V-cycle; Algebraic multigrid / AMG; Conjugate gradients; Q1 FEM for scalar diffusion and mapped vector BVPs. Scope of linked resources: Orthogonal FV with shared harmonic transmissibility. Symmetric Galerkin geometric and coordinate-free SA cycles precondition PCG on identical matrices. Linked equations: Discontinuous and full-tensor diffusion BVP; Discontinuous and full-tensor diffusion BVP; Discontinuous and full-tensor diffusion BVP; This execution’s formulation and conditions; This execution’s formulation and conditions. Scope of linked resources: Separate scalar harmonic-flux FV from full-tensor Q1 with nonzero cross terms. MG and AMG solve the same matrix. Unit square, zero Dirichlet, f=1, diagonal quadrants100/others1, N16/32/64; reference P1 meshes128/192. Linked references: Checkerboard diffusion: shared flux, MG and AMG — references and comparison conditions; Checkerboard diffusion: shared flux, MG and AMG; Rotated diffusion: full-tensor Q1, MG and AMG — references and comparison conditions; Rotated diffusion: full-tensor Q1, MG and AMG; Checkerboard diffusion: shared flux, MG and AMG; Rotated diffusion: full-tensor Q1, MG and AMG; Checkerboard diffusion: shared flux, MG and AMG — references and checks; Checkerboard diffusion: shared flux, MG and AMG; Rotated diffusion: full-tensor Q1, MG and AMG — references and checks; Rotated diffusion: full-tensor Q1, MG and AMG. Scope of linked resources: Nonzero two-material flux patch, residual-aware budget, direct forward/energy errors and independent triangular-P1 grid sensitivity. Scope of linked resources: Compare discontinuous-coefficient FV with independent P1 reference fields, separating linear-system residual/forward errors from continuum error. Linked figures: Checkerboard diffusion: shared flux, MG and AMG; Rotated diffusion: full-tensor Q1, MG and AMG; Checkerboard diffusion: shared flux, MG and AMG; Rotated diffusion: full-tensor Q1, MG and AMG. Scope of linked resources: Representative test-problem figure; the problem page records conditions and provenance.",
   "developed_by": [
     "Hiroshi Koyama (NaN metadata)"
   ],
@@ -710,6 +725,12 @@
         "access_level": "Open"
       }
     },
+    "citation": {
+      "scope": "Metadata entry; underlying sources retain their own authorship and citations.",
+      "title": "MG/AMG for coefficient jumps and rotated anisotropy",
+      "url": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#nma-chapter-validation-coefficient-diffusion"
+    },
+    "coverage": "Resource metadata for chapter validation-coefficient-diffusion. Original Japanese/English records and scientific evidence scope are retained.",
     "discoverability": {
       "authors": [
         {
@@ -772,12 +793,13 @@
         "updated_date": "2026-12-21"
       },
       "dataset_description": {
-        "dataset_summary": "Metadata record for chapter validation-coefficient-diffusion. Original scientific scope and rights are retained.",
+        "dataset_summary": "NaN metadata entry for the chapter \"MG/AMG for coefficient jumps and rotated anisotropy\". Linked methods: Geometric multigrid V-cycle; Algebraic multigrid / AMG; Conjugate gradients; Q1 FEM for scalar diffusion and mapped vector BVPs; Geometric multigrid V-cycle; Algebraic multigrid / AMG; Conjugate gradients; Geometric multigrid V-cycle; Algebraic multigrid / AMG; Conjugate gradients; Q1 FEM for scalar diffusion and mapped vector BVPs. Scope of linked resources: Orthogonal FV with shared harmonic transmissibility. Symmetric Galerkin geometric and coordinate-free SA cycles precondition PCG on identical matrices. Linked equations: Discontinuous and full-tensor diffusion BVP; Discontinuous and full-tensor diffusion BVP; Discontinuous and full-tensor diffusion BVP; This execution’s formulation and conditions; This execution’s formulation and conditions. Scope of linked resources: Separate scalar harmonic-flux FV from full-tensor Q1 with nonzero cross terms. MG and AMG solve the same matrix. Unit square, zero Dirichlet, f=1, diagonal quadrants100/others1, N16/32/64; reference P1 meshes128/192. Linked references: Checkerboard diffusion: shared flux, MG and AMG — references and comparison conditions; Checkerboard diffusion: shared flux, MG and AMG; Rotated diffusion: full-tensor Q1, MG and AMG — references and comparison conditions; Rotated diffusion: full-tensor Q1, MG and AMG; Checkerboard diffusion: shared flux, MG and AMG; Rotated diffusion: full-tensor Q1, MG and AMG; Checkerboard diffusion: shared flux, MG and AMG — references and checks; Checkerboard diffusion: shared flux, MG and AMG; Rotated diffusion: full-tensor Q1, MG and AMG — references and checks; Rotated diffusion: full-tensor Q1, MG and AMG. Scope of linked resources: Nonzero two-material flux patch, residual-aware budget, direct forward/energy errors and independent triangular-P1 grid sensitivity. Scope of linked resources: Compare discontinuous-coefficient FV with independent P1 reference fields, separating linear-system residual/forward errors from continuum error. Linked figures: Checkerboard diffusion: shared flux, MG and AMG; Rotated diffusion: full-tensor Q1, MG and AMG; Checkerboard diffusion: shared flux, MG and AMG; Rotated diffusion: full-tensor Q1, MG and AMG. Scope of linked resources: Representative test-problem figure; the problem page records conditions and provenance.",
         "keywords": [
           "chapter",
           "validation-coefficient-diffusion",
           "係数ジャンプ・回転異方性のMG／AMG",
-          "MG/AMG for coefficient jumps and rotated anisotropy"
+          "MG/AMG for coefficient jumps and rotated anisotropy",
+          "nma-chapter-validation-coefficient-diffusion"
         ]
       },
       "dataset_publisher": {
@@ -807,12 +829,36 @@
         "state": "Published"
       }
     },
+    "encoding": "UTF-8",
+    "formats": [
+      "JSON",
+      "Markdown"
+    ],
+    "product_type": "Data",
+    "schema_fields": [
+      "xCard",
+      "id",
+      "name",
+      "description",
+      "science",
+      "keywords",
+      "developed_by",
+      "persistent_id",
+      "relationships",
+      "io_contract",
+      "extension",
+      "atlas"
+    ],
     "supports_accessibility": "Yes",
     "supports_ai_usability": "No",
     "supports_discoverability": "Yes",
     "supports_governed_use": "No",
     "supports_interoperability": "No",
-    "supports_reusability": "No"
+    "supports_reusability": "No",
+    "use_governance": {
+      "policy_url": "https://hrkoyama.github.io/rights/",
+      "scope": "Consult original per-resource terms before reuse. No blanket permission for AI training or third-party redistribution is inferred."
+    }
   },
   "id": "nma-chapter-validation-coefficient-diffusion",
   "io_contract": {
@@ -833,11 +879,21 @@
     "chapter",
     "validation-coefficient-diffusion",
     "係数ジャンプ・回転異方性のMG／AMG",
-    "MG/AMG for coefficient jumps and rotated anisotropy"
+    "MG/AMG for coefficient jumps and rotated anisotropy",
+    "nma-chapter-validation-coefficient-diffusion"
   ],
   "last_updated": "2026-12-21",
+  "license": {
+    "name": "Per-resource terms; no blanket license asserted",
+    "spdx_id": "NOASSERTION",
+    "url": "https://hrkoyama.github.io/rights/"
+  },
   "name": "MG/AMG for coefficient jumps and rotated anisotropy",
   "persistent_id": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#nma-chapter-validation-coefficient-diffusion",
+  "provider": {
+    "organization": "NaN — Numerical Methods Atlas",
+    "url": "https://hrkoyama.github.io/numerical-methods-atlas/"
+  },
   "relationships": [],
   "science": [
     "applied-mathematics",
@@ -854,7 +910,7 @@
 
 # MG/AMG for coefficient jumps and rotated anisotropy
 
-Metadata record describing an atlas chapter resource. Source-preserving metadata for chapter validation-coefficient-diffusion. See the original record for evidence and limitations.
+NaN metadata entry for the chapter "MG/AMG for coefficient jumps and rotated anisotropy". Linked methods: Geometric multigrid V-cycle; Algebraic multigrid / AMG; Conjugate gradients; Q1 FEM for scalar diffusion and mapped vector BVPs; Geometric multigrid V-cycle; Algebraic multigrid / AMG; Conjugate gradients; Geometric multigrid V-cycle; Algebraic multigrid / AMG; Conjugate gradients; Q1 FEM for scalar diffusion and mapped vector BVPs. Scope of linked resources: Orthogonal FV with shared harmonic transmissibility. Symmetric Galerkin geometric and coordinate-free SA cycles precondition PCG on identical matrices. Linked equations: Discontinuous and full-tensor diffusion BVP; Discontinuous and full-tensor diffusion BVP; Discontinuous and full-tensor diffusion BVP; This execution’s formulation and conditions; This execution’s formulation and conditions. Scope of linked resources: Separate scalar harmonic-flux FV from full-tensor Q1 with nonzero cross terms. MG and AMG solve the same matrix. Unit square, zero Dirichlet, f=1, diagonal quadrants100/others1, N16/32/64; reference P1 meshes128/192. Linked references: Checkerboard diffusion: shared flux, MG and AMG — references and comparison conditions; Checkerboard diffusion: shared flux, MG and AMG; Rotated diffusion: full-tensor Q1, MG and AMG — references and comparison conditions; Rotated diffusion: full-tensor Q1, MG and AMG; Checkerboard diffusion: shared flux, MG and AMG; Rotated diffusion: full-tensor Q1, MG and AMG; Checkerboard diffusion: shared flux, MG and AMG — references and checks; Checkerboard diffusion: shared flux, MG and AMG; Rotated diffusion: full-tensor Q1, MG and AMG — references and checks; Rotated diffusion: full-tensor Q1, MG and AMG. Scope of linked resources: Nonzero two-material flux patch, residual-aware budget, direct forward/energy errors and independent triangular-P1 grid sensitivity. Scope of linked resources: Compare discontinuous-coefficient FV with independent P1 reference fields, separating linear-system residual/forward errors from continuum error. Linked figures: Checkerboard diffusion: shared flux, MG and AMG; Rotated diffusion: full-tensor Q1, MG and AMG; Checkerboard diffusion: shared flux, MG and AMG; Rotated diffusion: full-tensor Q1, MG and AMG. Scope of linked resources: Representative test-problem figure; the problem page records conditions and provenance.
 
 ## Identity and scope
 

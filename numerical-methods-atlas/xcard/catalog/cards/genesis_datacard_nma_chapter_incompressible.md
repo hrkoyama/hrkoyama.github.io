@@ -2,8 +2,20 @@
 {
   "atlas": {
     "description": {
-      "en": "Source-preserving metadata for chapter incompressible. See the original record for evidence and limitations."
+      "en": "NaN metadata entry for the chapter \"Incompressible flow: project with compatible discrete operators\". Linked methods: MAC pressure projection; MAC pressure projection; D2Q9–BGK collision and streaming. Scope of linked resources: Methods explicitly bound to this problem by the common fixed-input execution example. Inspect its input for differences from the figure’s conditions. Linked equations: Incompressible Navier–Stokes; Isothermal lattice BGK; Incompressible Navier–Stokes; This execution’s formulation and conditions. Scope of linked resources: Representative constant-density/viscosity flow. In addition to periodic2D MAC projection/Taylor–Green, a separate release verifies a pressure-eliminated nonperiodic Re100 cavity. Representative equations related to this problem. See the image/problem conditions and each execution example for initial conditions, boundary conditions and parameters. Linked references: Periodic Taylor–Green vortex — references and comparison conditions; Viscous flow / 2D Taylor–Green; LBM Taylor–Green vortex: coupled grid/time/Mach sensitivity; Periodic Taylor–Green vortex: velocity, decay and divergence — references and checks; Viscous flow / 2D Taylor–Green; LBM Taylor–Green vortex: coupled grid/time/Mach sensitivity. Scope of linked resources: Check analytic 2D periodic Taylor–Green velocity/pressure, viscous decay and discrete divergence. The library display is a y=π/4 slice rather than the full 2D computed field. Linked code: Periodic Taylor–Green vortex: velocity, decay and divergence; MAC pressure projection — code and checks; LBM Taylor–Green vortex: coupled grid/time/Mach sensitivity. Scope of linked resources: Use existing two-dimensional MAC projection, centered convection and explicit SSPRK2. Compare analytic decaying vortex on 16²/32²/64² grids and halve CFL on the finest grid. Scope of linked resources: Representative test-problem figure; the problem page records conditions and provenance."
     },
+    "discovery_description_sources": [
+      "/atlas/name",
+      "/atlas/records/0/resource_navigation/groups/methods",
+      "/atlas/records/0/resource_navigation/groups/methods",
+      "/atlas/records/0/resource_navigation/groups/equations",
+      "/atlas/records/0/resource_navigation/groups/equations",
+      "/atlas/records/0/resource_navigation/groups/references",
+      "/atlas/records/0/resource_navigation/groups/references",
+      "/atlas/records/0/resource_navigation/groups/code",
+      "/atlas/records/0/resource_navigation/groups/code",
+      "/atlas/records/0/resource_navigation/groups/figures"
+    ],
     "legacy_id": "incompressible",
     "metadata_author_scope": "Authors/contact describe the atlas metadata, not authorship of third-party publications or software.",
     "missing_metadata": [
@@ -18,6 +30,9 @@
     "name": {
       "en": "Incompressible flow: project with compatible discrete operators",
       "ja": "非圧縮流：整合する離散演算子で射影する"
+    },
+    "original_metadata_description": {
+      "en": "Source-preserving metadata for chapter incompressible. See the original record for evidence and limitations."
     },
     "records": [
       {
@@ -422,7 +437,7 @@
     },
     "verification_scope": "Metadata conversion only. Saved results are inherited evidence; no new scientific execution or full-text review."
   },
-  "description": "Metadata record describing an atlas chapter resource. Source-preserving metadata for chapter incompressible. See the original record for evidence and limitations.",
+  "description": "NaN metadata entry for the chapter \"Incompressible flow: project with compatible discrete operators\". Linked methods: MAC pressure projection; MAC pressure projection; D2Q9–BGK collision and streaming. Scope of linked resources: Methods explicitly bound to this problem by the common fixed-input execution example. Inspect its input for differences from the figure’s conditions. Linked equations: Incompressible Navier–Stokes; Isothermal lattice BGK; Incompressible Navier–Stokes; This execution’s formulation and conditions. Scope of linked resources: Representative constant-density/viscosity flow. In addition to periodic2D MAC projection/Taylor–Green, a separate release verifies a pressure-eliminated nonperiodic Re100 cavity. Representative equations related to this problem. See the image/problem conditions and each execution example for initial conditions, boundary conditions and parameters. Linked references: Periodic Taylor–Green vortex — references and comparison conditions; Viscous flow / 2D Taylor–Green; LBM Taylor–Green vortex: coupled grid/time/Mach sensitivity; Periodic Taylor–Green vortex: velocity, decay and divergence — references and checks; Viscous flow / 2D Taylor–Green; LBM Taylor–Green vortex: coupled grid/time/Mach sensitivity. Scope of linked resources: Check analytic 2D periodic Taylor–Green velocity/pressure, viscous decay and discrete divergence. The library display is a y=π/4 slice rather than the full 2D computed field. Linked code: Periodic Taylor–Green vortex: velocity, decay and divergence; MAC pressure projection — code and checks; LBM Taylor–Green vortex: coupled grid/time/Mach sensitivity. Scope of linked resources: Use existing two-dimensional MAC projection, centered convection and explicit SSPRK2. Compare analytic decaying vortex on 16²/32²/64² grids and halve CFL on the finest grid. Scope of linked resources: Representative test-problem figure; the problem page records conditions and provenance.",
   "developed_by": [
     "Hiroshi Koyama (NaN metadata)"
   ],
@@ -435,6 +450,12 @@
         "access_level": "Open"
       }
     },
+    "citation": {
+      "scope": "Metadata entry; underlying sources retain their own authorship and citations.",
+      "title": "Incompressible flow: project with compatible discrete operators",
+      "url": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#nma-chapter-incompressible"
+    },
+    "coverage": "Resource metadata for chapter incompressible. Original Japanese/English records and scientific evidence scope are retained.",
     "discoverability": {
       "authors": [
         {
@@ -497,12 +518,13 @@
         "updated_date": "2026-12-21"
       },
       "dataset_description": {
-        "dataset_summary": "Metadata record for chapter incompressible. Original scientific scope and rights are retained.",
+        "dataset_summary": "NaN metadata entry for the chapter \"Incompressible flow: project with compatible discrete operators\". Linked methods: MAC pressure projection; MAC pressure projection; D2Q9–BGK collision and streaming. Scope of linked resources: Methods explicitly bound to this problem by the common fixed-input execution example. Inspect its input for differences from the figure’s conditions. Linked equations: Incompressible Navier–Stokes; Isothermal lattice BGK; Incompressible Navier–Stokes; This execution’s formulation and conditions. Scope of linked resources: Representative constant-density/viscosity flow. In addition to periodic2D MAC projection/Taylor–Green, a separate release verifies a pressure-eliminated nonperiodic Re100 cavity. Representative equations related to this problem. See the image/problem conditions and each execution example for initial conditions, boundary conditions and parameters. Linked references: Periodic Taylor–Green vortex — references and comparison conditions; Viscous flow / 2D Taylor–Green; LBM Taylor–Green vortex: coupled grid/time/Mach sensitivity; Periodic Taylor–Green vortex: velocity, decay and divergence — references and checks; Viscous flow / 2D Taylor–Green; LBM Taylor–Green vortex: coupled grid/time/Mach sensitivity. Scope of linked resources: Check analytic 2D periodic Taylor–Green velocity/pressure, viscous decay and discrete divergence. The library display is a y=π/4 slice rather than the full 2D computed field. Linked code: Periodic Taylor–Green vortex: velocity, decay and divergence; MAC pressure projection — code and checks; LBM Taylor–Green vortex: coupled grid/time/Mach sensitivity. Scope of linked resources: Use existing two-dimensional MAC projection, centered convection and explicit SSPRK2. Compare analytic decaying vortex on 16²/32²/64² grids and halve CFL on the finest grid. Scope of linked resources: Representative test-problem figure; the problem page records conditions and provenance.",
         "keywords": [
           "chapter",
           "incompressible",
           "非圧縮流：整合する離散演算子で射影する",
-          "Incompressible flow: project with compatible discrete operators"
+          "Incompressible flow: project with compatible discrete operators",
+          "nma-chapter-incompressible"
         ]
       },
       "dataset_publisher": {
@@ -532,12 +554,36 @@
         "state": "Published"
       }
     },
+    "encoding": "UTF-8",
+    "formats": [
+      "JSON",
+      "Markdown"
+    ],
+    "product_type": "Data",
+    "schema_fields": [
+      "xCard",
+      "id",
+      "name",
+      "description",
+      "science",
+      "keywords",
+      "developed_by",
+      "persistent_id",
+      "relationships",
+      "io_contract",
+      "extension",
+      "atlas"
+    ],
     "supports_accessibility": "Yes",
     "supports_ai_usability": "No",
     "supports_discoverability": "Yes",
     "supports_governed_use": "No",
     "supports_interoperability": "No",
-    "supports_reusability": "No"
+    "supports_reusability": "No",
+    "use_governance": {
+      "policy_url": "https://hrkoyama.github.io/rights/",
+      "scope": "Consult original per-resource terms before reuse. No blanket permission for AI training or third-party redistribution is inferred."
+    }
   },
   "id": "nma-chapter-incompressible",
   "io_contract": {
@@ -558,11 +604,21 @@
     "chapter",
     "incompressible",
     "非圧縮流：整合する離散演算子で射影する",
-    "Incompressible flow: project with compatible discrete operators"
+    "Incompressible flow: project with compatible discrete operators",
+    "nma-chapter-incompressible"
   ],
   "last_updated": "2026-12-21",
+  "license": {
+    "name": "Per-resource terms; no blanket license asserted",
+    "spdx_id": "NOASSERTION",
+    "url": "https://hrkoyama.github.io/rights/"
+  },
   "name": "Incompressible flow: project with compatible discrete operators",
   "persistent_id": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#nma-chapter-incompressible",
+  "provider": {
+    "organization": "NaN — Numerical Methods Atlas",
+    "url": "https://hrkoyama.github.io/numerical-methods-atlas/"
+  },
   "relationships": [],
   "science": [
     "applied-mathematics",
@@ -579,7 +635,7 @@
 
 # Incompressible flow: project with compatible discrete operators
 
-Metadata record describing an atlas chapter resource. Source-preserving metadata for chapter incompressible. See the original record for evidence and limitations.
+NaN metadata entry for the chapter "Incompressible flow: project with compatible discrete operators". Linked methods: MAC pressure projection; MAC pressure projection; D2Q9–BGK collision and streaming. Scope of linked resources: Methods explicitly bound to this problem by the common fixed-input execution example. Inspect its input for differences from the figure’s conditions. Linked equations: Incompressible Navier–Stokes; Isothermal lattice BGK; Incompressible Navier–Stokes; This execution’s formulation and conditions. Scope of linked resources: Representative constant-density/viscosity flow. In addition to periodic2D MAC projection/Taylor–Green, a separate release verifies a pressure-eliminated nonperiodic Re100 cavity. Representative equations related to this problem. See the image/problem conditions and each execution example for initial conditions, boundary conditions and parameters. Linked references: Periodic Taylor–Green vortex — references and comparison conditions; Viscous flow / 2D Taylor–Green; LBM Taylor–Green vortex: coupled grid/time/Mach sensitivity; Periodic Taylor–Green vortex: velocity, decay and divergence — references and checks; Viscous flow / 2D Taylor–Green; LBM Taylor–Green vortex: coupled grid/time/Mach sensitivity. Scope of linked resources: Check analytic 2D periodic Taylor–Green velocity/pressure, viscous decay and discrete divergence. The library display is a y=π/4 slice rather than the full 2D computed field. Linked code: Periodic Taylor–Green vortex: velocity, decay and divergence; MAC pressure projection — code and checks; LBM Taylor–Green vortex: coupled grid/time/Mach sensitivity. Scope of linked resources: Use existing two-dimensional MAC projection, centered convection and explicit SSPRK2. Compare analytic decaying vortex on 16²/32²/64² grids and halve CFL on the finest grid. Scope of linked resources: Representative test-problem figure; the problem page records conditions and provenance.
 
 ## Identity and scope
 

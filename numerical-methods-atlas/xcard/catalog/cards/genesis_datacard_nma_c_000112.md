@@ -2,9 +2,14 @@
 {
   "atlas": {
     "description": {
-      "en": "Map saved periodic-He energies and six-coordinate forces to unchanged independent references and criteria.",
+      "en": "Metadata record describing an atlas case resource. Map saved periodic-He energies and six-coordinate forces to unchanged independent references and criteria. These additional validation supplements are managed separately from the common 22-example registry. Receipts cover independent ZIP extraction, tests and every fixed input within each group. Changes of settings, methods or step sizes do not add independent physical problems. Audit saved six-coordinate FD and Gaussian/PW comparisons; source versions, local-only He GTH, XC/units/cell/electron count fixed. No new k/basis/cutoff scans. Artificial He2,4electrons,5bohr cell. Stored geometry/localGTH version/LDA_X+VWN/Libxc/PySCF/DFTK versions remain fixed in saved-data/periodic-he-reference.json. Energy hartree; force hartree/bohr.",
       "ja": "既存周期Heのエネルギーと6座標力を、保存参照と元の受入基準へ対応付けます。"
     },
+    "discovery_description_sources": [
+      "/atlas/name",
+      "/atlas/records/0/scope",
+      "/atlas/records/0/assumptions"
+    ],
     "identity": {
       "current_revision": "00",
       "id": "NMA-C-000112",
@@ -103,6 +108,10 @@
     "name": {
       "en": "Immutable periodic-helium energy and force reference audit",
       "ja": "保存周期Heエネルギー・力の参照台帳"
+    },
+    "original_metadata_description": {
+      "en": "Map saved periodic-He energies and six-coordinate forces to unchanged independent references and criteria.",
+      "ja": "既存周期Heのエネルギーと6座標力を、保存参照と元の受入基準へ対応付けます。"
     },
     "records": [
       {
@@ -1359,7 +1368,7 @@
     },
     "verification_scope": "Metadata conversion only. Saved results are inherited evidence; no new scientific execution or full-text review."
   },
-  "description": "Metadata record describing an atlas case resource. Map saved periodic-He energies and six-coordinate forces to unchanged independent references and criteria.",
+  "description": "Metadata record describing an atlas case resource. Map saved periodic-He energies and six-coordinate forces to unchanged independent references and criteria. These additional validation supplements are managed separately from the common 22-example registry. Receipts cover independent ZIP extraction, tests and every fixed input within each group. Changes of settings, methods or step sizes do not add independent physical problems. Audit saved six-coordinate FD and Gaussian/PW comparisons; source versions, local-only He GTH, XC/units/cell/electron count fixed. No new k/basis/cutoff scans. Artificial He2,4electrons,5bohr cell. Stored geometry/localGTH version/LDA_X+VWN/Libxc/PySCF/DFTK versions remain fixed in saved-data/periodic-he-reference.json. Energy hartree; force hartree/bohr.",
   "developed_by": [
     "Hiroshi Koyama (NaN metadata)"
   ],
@@ -1372,6 +1381,12 @@
         "access_level": "Open"
       }
     },
+    "citation": {
+      "scope": "Metadata entry; underlying sources retain their own authorship and citations.",
+      "title": "Immutable periodic-helium energy and force reference audit",
+      "url": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#NMA-C-000112"
+    },
+    "coverage": "Resource metadata for case periodic-he-reference-cards. Original Japanese/English records and scientific evidence scope are retained.",
     "discoverability": {
       "authors": [
         {
@@ -1434,14 +1449,15 @@
         "updated_date": "2026-12-21"
       },
       "dataset_description": {
-        "dataset_summary": "Metadata record for case periodic-he-reference-cards. Original scientific scope and rights are retained.",
+        "dataset_summary": "Metadata record describing an atlas case resource. Map saved periodic-He energies and six-coordinate forces to unchanged independent references and criteria. These additional validation supplements are managed separately from the common 22-example registry. Receipts cover independent ZIP extraction, tests and every fixed input within each group. Changes of settings, methods or step sizes do not add independent physical problems. Audit saved six-coordinate FD and Gaussian/PW comparisons; source versions, local-only He GTH, XC/units/cell/electron count fixed. No new k/basis/cutoff scans. Artificial He2,4electrons,5bohr cell. Stored geometry/localGTH version/LDA_X+VWN/Libxc/PySCF/DFTK versions remain fixed in saved-data/periodic-he-reference.json. Energy hartree; force hartree/bohr.",
         "keywords": [
           "case",
           "periodic-he-reference-cards",
           "保存周期Heエネルギー・力の参照台帳",
           "Immutable periodic-helium energy and force reference audit",
           "kohn-sham-dft",
-          "pseudopotentials"
+          "pseudopotentials",
+          "NMA-C-000112"
         ]
       },
       "dataset_publisher": {
@@ -1471,12 +1487,36 @@
         "state": "Published"
       }
     },
+    "encoding": "UTF-8",
+    "formats": [
+      "JSON",
+      "Markdown"
+    ],
+    "product_type": "Data",
+    "schema_fields": [
+      "xCard",
+      "id",
+      "name",
+      "description",
+      "science",
+      "keywords",
+      "developed_by",
+      "persistent_id",
+      "relationships",
+      "io_contract",
+      "extension",
+      "atlas"
+    ],
     "supports_accessibility": "Yes",
     "supports_ai_usability": "No",
     "supports_discoverability": "Yes",
     "supports_governed_use": "No",
     "supports_interoperability": "No",
-    "supports_reusability": "No"
+    "supports_reusability": "No",
+    "use_governance": {
+      "policy_url": "https://hrkoyama.github.io/rights/",
+      "scope": "Consult original per-resource terms before reuse. No blanket permission for AI training or third-party redistribution is inferred."
+    }
   },
   "id": "NMA-C-000112",
   "io_contract": {
@@ -1499,11 +1539,21 @@
     "保存周期Heエネルギー・力の参照台帳",
     "Immutable periodic-helium energy and force reference audit",
     "kohn-sham-dft",
-    "pseudopotentials"
+    "pseudopotentials",
+    "NMA-C-000112"
   ],
   "last_updated": "2026-12-21",
+  "license": {
+    "name": "Per-resource terms; no blanket license asserted",
+    "spdx_id": "NOASSERTION",
+    "url": "https://hrkoyama.github.io/rights/"
+  },
   "name": "Immutable periodic-helium energy and force reference audit",
   "persistent_id": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#NMA-C-000112",
+  "provider": {
+    "organization": "NaN — Numerical Methods Atlas",
+    "url": "https://hrkoyama.github.io/numerical-methods-atlas/"
+  },
   "relationships": [
     {
       "target": "NMA-P-000109",
@@ -1541,7 +1591,7 @@
 
 # Immutable periodic-helium energy and force reference audit
 
-Metadata record describing an atlas case resource. Map saved periodic-He energies and six-coordinate forces to unchanged independent references and criteria.
+Metadata record describing an atlas case resource. Map saved periodic-He energies and six-coordinate forces to unchanged independent references and criteria. These additional validation supplements are managed separately from the common 22-example registry. Receipts cover independent ZIP extraction, tests and every fixed input within each group. Changes of settings, methods or step sizes do not add independent physical problems. Audit saved six-coordinate FD and Gaussian/PW comparisons; source versions, local-only He GTH, XC/units/cell/electron count fixed. No new k/basis/cutoff scans. Artificial He2,4electrons,5bohr cell. Stored geometry/localGTH version/LDA_X+VWN/Libxc/PySCF/DFTK versions remain fixed in saved-data/periodic-he-reference.json. Energy hartree; force hartree/bohr.
 
 ## Identity and scope
 

@@ -2,8 +2,17 @@
 {
   "atlas": {
     "description": {
-      "en": "Source-preserving metadata for reference-solution thermal-landau-damping. See the original record for evidence and limitations."
+      "en": "NaN metadata entry for the reference solution \"Warm PIC linear Landau damping\". vth=omega_p=lambda_D=1,k.5,L4pi,alpha.01,grid32,256spatial strata×128velocity nodes,dt.04,T16,fit[4,12],seeds33001–33004. A separately evolved512-spatial-strata companion changes only particle-space resolution. Small fixed1D1V collisionless electrons with fixed ions. Every positive-weight Gauss-velocity full-f carrier moves. Seed SE/t intervals are conditional on quiet spatial shifts, not iid particle noise or N^(-1/2) convergence. Velocity-quadrature bias has a separate doubling probe. The independent reference is a derived linear continuum IVP, not a second nonlinear Vlasov engine. Late two-stream behavior is diagnostic; no saturation-value gate. Even-grid Nyquist charge is separately reported rather than included in a full-spectrum Gauss claim. Four-shift Student-t intervals are nominal conditional summaries; neither coverage of the exact rate nor total error is established. Fixed-window[4,12] mean gamma−.154881, same-window linear IVP−.153648, dielectric pole−.153359 and mean frequency1.41272.256/512strata rate gap is6.63e-5|gamma|.512is a same-engine sensitivity probe at the baseline amplitude only, not an independent nonlinear engine or an alpha-order proof. Four-shift SE/nominal t intervals exclude discretization bias. Reference type: semi-analytic. Model identifier: vlasov-poisson. Reference formula: D(omega,k)=1+sum_s a_s[1+zeta_s Z(zeta_s)]/k²=0; e(t)=Phi(t)-integral_0^t s Phi(s)e(t-s)ds; Phi=exp[-(kt)²/2]cos(kut). Published parameters: {\"actual_mean_rate\": -0.15488075370071888, \"amplitude\": 0.01, \"drift\": 0, \"dt\": 0.04, \"final_time\": 16, \"fit_window\": [4, 12], \"grid\": 32, \"k\": 0.5, \"reference_dt\": 0.01, \"seeds\": [33001, 33002, 33003, 33004], \"spatial_strata\": 256, \"spatial_strata_probe\": 512, \"velocity_nodes\": 128}."
     },
+    "discovery_description_sources": [
+      "/atlas/name",
+      "/atlas/records/0/assumptions",
+      "/atlas/records/0/reference_scope",
+      "/atlas/records/0/kind",
+      "/atlas/records/0/model",
+      "/atlas/records/0/formula",
+      "/atlas/records/0/parameters"
+    ],
     "legacy_id": "thermal-landau-damping",
     "metadata_author_scope": "Authors/contact describe the atlas metadata, not authorship of third-party publications or software.",
     "missing_metadata": [
@@ -18,6 +27,9 @@
     "name": {
       "en": "Warm PIC linear Landau damping",
       "ja": "温かいPICの線形Landau減衰"
+    },
+    "original_metadata_description": {
+      "en": "Source-preserving metadata for reference-solution thermal-landau-damping. See the original record for evidence and limitations."
     },
     "records": [
       {
@@ -188,7 +200,7 @@
     },
     "verification_scope": "Metadata conversion only. Saved results are inherited evidence; no new scientific execution or full-text review."
   },
-  "description": "Metadata record describing an atlas reference-solution resource. Source-preserving metadata for reference-solution thermal-landau-damping. See the original record for evidence and limitations.",
+  "description": "NaN metadata entry for the reference solution \"Warm PIC linear Landau damping\". vth=omega_p=lambda_D=1,k.5,L4pi,alpha.01,grid32,256spatial strata×128velocity nodes,dt.04,T16,fit[4,12],seeds33001–33004. A separately evolved512-spatial-strata companion changes only particle-space resolution. Small fixed1D1V collisionless electrons with fixed ions. Every positive-weight Gauss-velocity full-f carrier moves. Seed SE/t intervals are conditional on quiet spatial shifts, not iid particle noise or N^(-1/2) convergence. Velocity-quadrature bias has a separate doubling probe. The independent reference is a derived linear continuum IVP, not a second nonlinear Vlasov engine. Late two-stream behavior is diagnostic; no saturation-value gate. Even-grid Nyquist charge is separately reported rather than included in a full-spectrum Gauss claim. Four-shift Student-t intervals are nominal conditional summaries; neither coverage of the exact rate nor total error is established. Fixed-window[4,12] mean gamma−.154881, same-window linear IVP−.153648, dielectric pole−.153359 and mean frequency1.41272.256/512strata rate gap is6.63e-5|gamma|.512is a same-engine sensitivity probe at the baseline amplitude only, not an independent nonlinear engine or an alpha-order proof. Four-shift SE/nominal t intervals exclude discretization bias. Reference type: semi-analytic. Model identifier: vlasov-poisson. Reference formula: D(omega,k)=1+sum_s a_s[1+zeta_s Z(zeta_s)]/k²=0; e(t)=Phi(t)-integral_0^t s Phi(s)e(t-s)ds; Phi=exp[-(kt)²/2]cos(kut). Published parameters: {\"actual_mean_rate\": -0.15488075370071888, \"amplitude\": 0.01, \"drift\": 0, \"dt\": 0.04, \"final_time\": 16, \"fit_window\": [4, 12], \"grid\": 32, \"k\": 0.5, \"reference_dt\": 0.01, \"seeds\": [33001, 33002, 33003, 33004], \"spatial_strata\": 256, \"spatial_strata_probe\": 512, \"velocity_nodes\": 128}.",
   "developed_by": [
     "Hiroshi Koyama (NaN metadata)"
   ],
@@ -201,6 +213,12 @@
         "access_level": "Open"
       }
     },
+    "citation": {
+      "scope": "Metadata entry; underlying sources retain their own authorship and citations.",
+      "title": "Warm PIC linear Landau damping",
+      "url": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#nma-reference-solution-thermal-landau-damping"
+    },
+    "coverage": "Resource metadata for reference-solution thermal-landau-damping. Original Japanese/English records and scientific evidence scope are retained.",
     "discoverability": {
       "authors": [
         {
@@ -263,12 +281,13 @@
         "updated_date": "2026-12-21"
       },
       "dataset_description": {
-        "dataset_summary": "Metadata record for reference-solution thermal-landau-damping. Original scientific scope and rights are retained.",
+        "dataset_summary": "NaN metadata entry for the reference solution \"Warm PIC linear Landau damping\". vth=omega_p=lambda_D=1,k.5,L4pi,alpha.01,grid32,256spatial strata×128velocity nodes,dt.04,T16,fit[4,12],seeds33001–33004. A separately evolved512-spatial-strata companion changes only particle-space resolution. Small fixed1D1V collisionless electrons with fixed ions. Every positive-weight Gauss-velocity full-f carrier moves. Seed SE/t intervals are conditional on quiet spatial shifts, not iid particle noise or N^(-1/2) convergence. Velocity-quadrature bias has a separate doubling probe. The independent reference is a derived linear continuum IVP, not a second nonlinear Vlasov engine. Late two-stream behavior is diagnostic; no saturation-value gate. Even-grid Nyquist charge is separately reported rather than included in a full-spectrum Gauss claim. Four-shift Student-t intervals are nominal conditional summaries; neither coverage of the exact rate nor total error is established. Fixed-window[4,12] mean gamma−.154881, same-window linear IVP−.153648, dielectric pole−.153359 and mean frequency1.41272.256/512strata rate gap is6.63e-5|gamma|.512is a same-engine sensitivity probe at the baseline amplitude only, not an independent nonlinear engine or an alpha-order proof. Four-shift SE/nominal t intervals exclude discretization bias. Reference type: semi-analytic. Model identifier: vlasov-poisson. Reference formula: D(omega,k)=1+sum_s a_s[1+zeta_s Z(zeta_s)]/k²=0; e(t)=Phi(t)-integral_0^t s Phi(s)e(t-s)ds; Phi=exp[-(kt)²/2]cos(kut). Published parameters: {\"actual_mean_rate\": -0.15488075370071888, \"amplitude\": 0.01, \"drift\": 0, \"dt\": 0.04, \"final_time\": 16, \"fit_window\": [4, 12], \"grid\": 32, \"k\": 0.5, \"reference_dt\": 0.01, \"seeds\": [33001, 33002, 33003, 33004], \"spatial_strata\": 256, \"spatial_strata_probe\": 512, \"velocity_nodes\": 128}.",
         "keywords": [
           "reference-solution",
           "thermal-landau-damping",
           "温かいPICの線形Landau減衰",
-          "Warm PIC linear Landau damping"
+          "Warm PIC linear Landau damping",
+          "nma-reference-solution-thermal-landau-damping"
         ]
       },
       "dataset_publisher": {
@@ -298,12 +317,36 @@
         "state": "Published"
       }
     },
+    "encoding": "UTF-8",
+    "formats": [
+      "JSON",
+      "Markdown"
+    ],
+    "product_type": "Data",
+    "schema_fields": [
+      "xCard",
+      "id",
+      "name",
+      "description",
+      "science",
+      "keywords",
+      "developed_by",
+      "persistent_id",
+      "relationships",
+      "io_contract",
+      "extension",
+      "atlas"
+    ],
     "supports_accessibility": "Yes",
     "supports_ai_usability": "No",
     "supports_discoverability": "Yes",
     "supports_governed_use": "No",
     "supports_interoperability": "No",
-    "supports_reusability": "No"
+    "supports_reusability": "No",
+    "use_governance": {
+      "policy_url": "https://hrkoyama.github.io/rights/",
+      "scope": "Consult original per-resource terms before reuse. No blanket permission for AI training or third-party redistribution is inferred."
+    }
   },
   "id": "nma-reference-solution-thermal-landau-damping",
   "io_contract": {
@@ -324,11 +367,21 @@
     "reference-solution",
     "thermal-landau-damping",
     "温かいPICの線形Landau減衰",
-    "Warm PIC linear Landau damping"
+    "Warm PIC linear Landau damping",
+    "nma-reference-solution-thermal-landau-damping"
   ],
   "last_updated": "2026-12-21",
+  "license": {
+    "name": "Per-resource terms; no blanket license asserted",
+    "spdx_id": "NOASSERTION",
+    "url": "https://hrkoyama.github.io/rights/"
+  },
   "name": "Warm PIC linear Landau damping",
   "persistent_id": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#nma-reference-solution-thermal-landau-damping",
+  "provider": {
+    "organization": "NaN — Numerical Methods Atlas",
+    "url": "https://hrkoyama.github.io/numerical-methods-atlas/"
+  },
   "relationships": [],
   "science": [
     "applied-mathematics",
@@ -345,7 +398,7 @@
 
 # Warm PIC linear Landau damping
 
-Metadata record describing an atlas reference-solution resource. Source-preserving metadata for reference-solution thermal-landau-damping. See the original record for evidence and limitations.
+NaN metadata entry for the reference solution "Warm PIC linear Landau damping". vth=omega_p=lambda_D=1,k.5,L4pi,alpha.01,grid32,256spatial strata×128velocity nodes,dt.04,T16,fit[4,12],seeds33001–33004. A separately evolved512-spatial-strata companion changes only particle-space resolution. Small fixed1D1V collisionless electrons with fixed ions. Every positive-weight Gauss-velocity full-f carrier moves. Seed SE/t intervals are conditional on quiet spatial shifts, not iid particle noise or N^(-1/2) convergence. Velocity-quadrature bias has a separate doubling probe. The independent reference is a derived linear continuum IVP, not a second nonlinear Vlasov engine. Late two-stream behavior is diagnostic; no saturation-value gate. Even-grid Nyquist charge is separately reported rather than included in a full-spectrum Gauss claim. Four-shift Student-t intervals are nominal conditional summaries; neither coverage of the exact rate nor total error is established. Fixed-window[4,12] mean gamma−.154881, same-window linear IVP−.153648, dielectric pole−.153359 and mean frequency1.41272.256/512strata rate gap is6.63e-5|gamma|.512is a same-engine sensitivity probe at the baseline amplitude only, not an independent nonlinear engine or an alpha-order proof. Four-shift SE/nominal t intervals exclude discretization bias. Reference type: semi-analytic. Model identifier: vlasov-poisson. Reference formula: D(omega,k)=1+sum_s a_s[1+zeta_s Z(zeta_s)]/k²=0; e(t)=Phi(t)-integral_0^t s Phi(s)e(t-s)ds; Phi=exp[-(kt)²/2]cos(kut). Published parameters: {"actual_mean_rate": -0.15488075370071888, "amplitude": 0.01, "drift": 0, "dt": 0.04, "final_time": 16, "fit_window": [4, 12], "grid": 32, "k": 0.5, "reference_dt": 0.01, "seeds": [33001, 33002, 33003, 33004], "spatial_strata": 256, "spatial_strata_probe": 512, "velocity_nodes": 128}.
 
 ## Identity and scope
 

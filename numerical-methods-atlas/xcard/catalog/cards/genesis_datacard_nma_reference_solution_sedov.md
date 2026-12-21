@@ -2,8 +2,16 @@
 {
   "atlas": {
     "description": {
-      "en": "Source-preserving metadata for reference-solution sedov. See the original record for evidence and limitations."
+      "en": "NaN metadata entry for the reference solution \"Sedov–Taylor point blast: energy-normalized spherical similarity solution\". Ideal-gas Euler in spherical radial symmetry, gamma=5/3, ambient rho0=1 and p0=0, explosion energy E0=1, r in [0,1], t=0.05. The similarity reference describes ideal instantaneous point deposition. Finite-volume runs instead deposit energy inside radius 0.03, with a paired radius-0.015 sensitivity calculation. The reference uses a numerical similarity-ODE integration, a tiny-core regular asymptote and split shell quadrature; it is semi-analytic, not closed-form exact cell means. The gallery picture is a central section of one-dimensional spherical-radial data, not a two-dimensional Cartesian computation. Fixed-radius errors include point-source model discrepancy, so their refinement slope is not a pure spatial order; the paired-radius calculation is only a sensitivity diagnostic. Energy-normalized spherical similarity solution integrated independently of the FV solver. Reference resolution and shell quadrature are checked separately; selected pinned ExactPack point probes are an independent evaluator comparison, not a second numerical Euler engine. Finite deposition radius and grid error remain distinct. The fixed-radius point-source comparison includes model discrepancy; its refinement slope is not a pure spatial order. The paired-radius test does not fully separate deposition and PDE errors. Model identifier: euler. Reference formula: R_s(t)=beta*(E0*t^2/rho0)^(1/5), beta≈1.15166641793; D=2*R_s/(5*t); rho=rho0*G(r/R_s), u=D*V(r/R_s), p=rho0*D^2*P(r/R_s). Published parameters: {\"deposit_radius\": 0.03, \"energy\": 1.0, \"gamma\": 1.6666666666666667, \"geometry_dimension\": 3, \"p0\": 0.0, \"rho0\": 1.0, \"sensitivity_deposit_radius\": 0.015, \"time\": 0.05}."
     },
+    "discovery_description_sources": [
+      "/atlas/name",
+      "/atlas/records/0/assumptions",
+      "/atlas/records/0/reference_scope",
+      "/atlas/records/0/model",
+      "/atlas/records/0/formula",
+      "/atlas/records/0/parameters"
+    ],
     "legacy_id": "sedov",
     "metadata_author_scope": "Authors/contact describe the atlas metadata, not authorship of third-party publications or software.",
     "missing_metadata": [
@@ -18,6 +26,9 @@
     "name": {
       "en": "Sedov–Taylor point blast: energy-normalized spherical similarity solution",
       "ja": "Sedov–Taylorの点爆発：エネルギー正規化した球対称自己相似解"
+    },
+    "original_metadata_description": {
+      "en": "Source-preserving metadata for reference-solution sedov. See the original record for evidence and limitations."
     },
     "records": [
       {
@@ -175,7 +186,7 @@
     },
     "verification_scope": "Metadata conversion only. Saved results are inherited evidence; no new scientific execution or full-text review."
   },
-  "description": "Metadata record describing an atlas reference-solution resource. Source-preserving metadata for reference-solution sedov. See the original record for evidence and limitations.",
+  "description": "NaN metadata entry for the reference solution \"Sedov–Taylor point blast: energy-normalized spherical similarity solution\". Ideal-gas Euler in spherical radial symmetry, gamma=5/3, ambient rho0=1 and p0=0, explosion energy E0=1, r in [0,1], t=0.05. The similarity reference describes ideal instantaneous point deposition. Finite-volume runs instead deposit energy inside radius 0.03, with a paired radius-0.015 sensitivity calculation. The reference uses a numerical similarity-ODE integration, a tiny-core regular asymptote and split shell quadrature; it is semi-analytic, not closed-form exact cell means. The gallery picture is a central section of one-dimensional spherical-radial data, not a two-dimensional Cartesian computation. Fixed-radius errors include point-source model discrepancy, so their refinement slope is not a pure spatial order; the paired-radius calculation is only a sensitivity diagnostic. Energy-normalized spherical similarity solution integrated independently of the FV solver. Reference resolution and shell quadrature are checked separately; selected pinned ExactPack point probes are an independent evaluator comparison, not a second numerical Euler engine. Finite deposition radius and grid error remain distinct. The fixed-radius point-source comparison includes model discrepancy; its refinement slope is not a pure spatial order. The paired-radius test does not fully separate deposition and PDE errors. Model identifier: euler. Reference formula: R_s(t)=beta*(E0*t^2/rho0)^(1/5), beta≈1.15166641793; D=2*R_s/(5*t); rho=rho0*G(r/R_s), u=D*V(r/R_s), p=rho0*D^2*P(r/R_s). Published parameters: {\"deposit_radius\": 0.03, \"energy\": 1.0, \"gamma\": 1.6666666666666667, \"geometry_dimension\": 3, \"p0\": 0.0, \"rho0\": 1.0, \"sensitivity_deposit_radius\": 0.015, \"time\": 0.05}.",
   "developed_by": [
     "Hiroshi Koyama (NaN metadata)"
   ],
@@ -188,6 +199,12 @@
         "access_level": "Open"
       }
     },
+    "citation": {
+      "scope": "Metadata entry; underlying sources retain their own authorship and citations.",
+      "title": "Sedov–Taylor point blast: energy-normalized spherical similarity solution",
+      "url": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#nma-reference-solution-sedov"
+    },
+    "coverage": "Resource metadata for reference-solution sedov. Original Japanese/English records and scientific evidence scope are retained.",
     "discoverability": {
       "authors": [
         {
@@ -250,12 +267,13 @@
         "updated_date": "2026-12-21"
       },
       "dataset_description": {
-        "dataset_summary": "Metadata record for reference-solution sedov. Original scientific scope and rights are retained.",
+        "dataset_summary": "NaN metadata entry for the reference solution \"Sedov–Taylor point blast: energy-normalized spherical similarity solution\". Ideal-gas Euler in spherical radial symmetry, gamma=5/3, ambient rho0=1 and p0=0, explosion energy E0=1, r in [0,1], t=0.05. The similarity reference describes ideal instantaneous point deposition. Finite-volume runs instead deposit energy inside radius 0.03, with a paired radius-0.015 sensitivity calculation. The reference uses a numerical similarity-ODE integration, a tiny-core regular asymptote and split shell quadrature; it is semi-analytic, not closed-form exact cell means. The gallery picture is a central section of one-dimensional spherical-radial data, not a two-dimensional Cartesian computation. Fixed-radius errors include point-source model discrepancy, so their refinement slope is not a pure spatial order; the paired-radius calculation is only a sensitivity diagnostic. Energy-normalized spherical similarity solution integrated independently of the FV solver. Reference resolution and shell quadrature are checked separately; selected pinned ExactPack point probes are an independent evaluator comparison, not a second numerical Euler engine. Finite deposition radius and grid error remain distinct. The fixed-radius point-source comparison includes model discrepancy; its refinement slope is not a pure spatial order. The paired-radius test does not fully separate deposition and PDE errors. Model identifier: euler. Reference formula: R_s(t)=beta*(E0*t^2/rho0)^(1/5), beta≈1.15166641793; D=2*R_s/(5*t); rho=rho0*G(r/R_s), u=D*V(r/R_s), p=rho0*D^2*P(r/R_s). Published parameters: {\"deposit_radius\": 0.03, \"energy\": 1.0, \"gamma\": 1.6666666666666667, \"geometry_dimension\": 3, \"p0\": 0.0, \"rho0\": 1.0, \"sensitivity_deposit_radius\": 0.015, \"time\": 0.05}.",
         "keywords": [
           "reference-solution",
           "sedov",
           "Sedov–Taylorの点爆発：エネルギー正規化した球対称自己相似解",
-          "Sedov–Taylor point blast: energy-normalized spherical similarity solution"
+          "Sedov–Taylor point blast: energy-normalized spherical similarity solution",
+          "nma-reference-solution-sedov"
         ]
       },
       "dataset_publisher": {
@@ -285,12 +303,36 @@
         "state": "Published"
       }
     },
+    "encoding": "UTF-8",
+    "formats": [
+      "JSON",
+      "Markdown"
+    ],
+    "product_type": "Data",
+    "schema_fields": [
+      "xCard",
+      "id",
+      "name",
+      "description",
+      "science",
+      "keywords",
+      "developed_by",
+      "persistent_id",
+      "relationships",
+      "io_contract",
+      "extension",
+      "atlas"
+    ],
     "supports_accessibility": "Yes",
     "supports_ai_usability": "No",
     "supports_discoverability": "Yes",
     "supports_governed_use": "No",
     "supports_interoperability": "No",
-    "supports_reusability": "No"
+    "supports_reusability": "No",
+    "use_governance": {
+      "policy_url": "https://hrkoyama.github.io/rights/",
+      "scope": "Consult original per-resource terms before reuse. No blanket permission for AI training or third-party redistribution is inferred."
+    }
   },
   "id": "nma-reference-solution-sedov",
   "io_contract": {
@@ -311,11 +353,21 @@
     "reference-solution",
     "sedov",
     "Sedov–Taylorの点爆発：エネルギー正規化した球対称自己相似解",
-    "Sedov–Taylor point blast: energy-normalized spherical similarity solution"
+    "Sedov–Taylor point blast: energy-normalized spherical similarity solution",
+    "nma-reference-solution-sedov"
   ],
   "last_updated": "2026-12-21",
+  "license": {
+    "name": "Per-resource terms; no blanket license asserted",
+    "spdx_id": "NOASSERTION",
+    "url": "https://hrkoyama.github.io/rights/"
+  },
   "name": "Sedov–Taylor point blast: energy-normalized spherical similarity solution",
   "persistent_id": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#nma-reference-solution-sedov",
+  "provider": {
+    "organization": "NaN — Numerical Methods Atlas",
+    "url": "https://hrkoyama.github.io/numerical-methods-atlas/"
+  },
   "relationships": [],
   "science": [
     "applied-mathematics",
@@ -332,7 +384,7 @@
 
 # Sedov–Taylor point blast: energy-normalized spherical similarity solution
 
-Metadata record describing an atlas reference-solution resource. Source-preserving metadata for reference-solution sedov. See the original record for evidence and limitations.
+NaN metadata entry for the reference solution "Sedov–Taylor point blast: energy-normalized spherical similarity solution". Ideal-gas Euler in spherical radial symmetry, gamma=5/3, ambient rho0=1 and p0=0, explosion energy E0=1, r in [0,1], t=0.05. The similarity reference describes ideal instantaneous point deposition. Finite-volume runs instead deposit energy inside radius 0.03, with a paired radius-0.015 sensitivity calculation. The reference uses a numerical similarity-ODE integration, a tiny-core regular asymptote and split shell quadrature; it is semi-analytic, not closed-form exact cell means. The gallery picture is a central section of one-dimensional spherical-radial data, not a two-dimensional Cartesian computation. Fixed-radius errors include point-source model discrepancy, so their refinement slope is not a pure spatial order; the paired-radius calculation is only a sensitivity diagnostic. Energy-normalized spherical similarity solution integrated independently of the FV solver. Reference resolution and shell quadrature are checked separately; selected pinned ExactPack point probes are an independent evaluator comparison, not a second numerical Euler engine. Finite deposition radius and grid error remain distinct. The fixed-radius point-source comparison includes model discrepancy; its refinement slope is not a pure spatial order. The paired-radius test does not fully separate deposition and PDE errors. Model identifier: euler. Reference formula: R_s(t)=beta*(E0*t^2/rho0)^(1/5), beta≈1.15166641793; D=2*R_s/(5*t); rho=rho0*G(r/R_s), u=D*V(r/R_s), p=rho0*D^2*P(r/R_s). Published parameters: {"deposit_radius": 0.03, "energy": 1.0, "gamma": 1.6666666666666667, "geometry_dimension": 3, "p0": 0.0, "rho0": 1.0, "sensitivity_deposit_radius": 0.015, "time": 0.05}.
 
 ## Identity and scope
 

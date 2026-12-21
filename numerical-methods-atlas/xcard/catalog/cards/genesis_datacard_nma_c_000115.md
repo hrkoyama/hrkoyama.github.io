@@ -2,9 +2,14 @@
 {
   "atlas": {
     "description": {
-      "en": "Couple electrons to a 1D periodic grid by CIC, solving Poisson and particle motion self-consistently.",
+      "en": "Metadata record describing an atlas case resource. Couple electrons to a 1D periodic grid by CIC, solving Poisson and particle motion self-consistently. These additional validation supplements are managed separately from the common 22-example registry. Receipts cover independent ZIP extraction, tests and every fixed input within each group. Changes of settings, methods or step sizes do not add independent physical problems. Dimensionless length 2pi, electron charge/mass −1, stationary ion density one and plasma frequency one. A quiet start receives a small sinusoidal displacement of amplitude 0.001.",
       "ja": "1次元周期セルの電子をCICで格子と結び、Poisson方程式と粒子運動を自洽に進めます。"
     },
+    "discovery_description_sources": [
+      "/atlas/name",
+      "/atlas/records/0/scope",
+      "/atlas/records/0/assumptions"
+    ],
     "identity": {
       "current_revision": "00",
       "id": "NMA-C-000115",
@@ -83,6 +88,10 @@
     "name": {
       "en": "Cold-plasma oscillation with electrostatic CIC PIC",
       "ja": "CIC静電PICの冷たいプラズマ振動"
+    },
+    "original_metadata_description": {
+      "en": "Couple electrons to a 1D periodic grid by CIC, solving Poisson and particle motion self-consistently.",
+      "ja": "1次元周期セルの電子をCICで格子と結び、Poisson方程式と粒子運動を自洽に進めます。"
     },
     "records": [
       {
@@ -2219,7 +2228,7 @@
     },
     "verification_scope": "Metadata conversion only. Saved results are inherited evidence; no new scientific execution or full-text review."
   },
-  "description": "Metadata record describing an atlas case resource. Couple electrons to a 1D periodic grid by CIC, solving Poisson and particle motion self-consistently.",
+  "description": "Metadata record describing an atlas case resource. Couple electrons to a 1D periodic grid by CIC, solving Poisson and particle motion self-consistently. These additional validation supplements are managed separately from the common 22-example registry. Receipts cover independent ZIP extraction, tests and every fixed input within each group. Changes of settings, methods or step sizes do not add independent physical problems. Dimensionless length 2pi, electron charge/mass −1, stationary ion density one and plasma frequency one. A quiet start receives a small sinusoidal displacement of amplitude 0.001.",
   "developed_by": [
     "Hiroshi Koyama (NaN metadata)"
   ],
@@ -2232,6 +2241,12 @@
         "access_level": "Open"
       }
     },
+    "citation": {
+      "scope": "Metadata entry; underlying sources retain their own authorship and citations.",
+      "title": "Cold-plasma oscillation with electrostatic CIC PIC",
+      "url": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#NMA-C-000115"
+    },
+    "coverage": "Resource metadata for case pic. Original Japanese/English records and scientific evidence scope are retained.",
     "discoverability": {
       "authors": [
         {
@@ -2294,12 +2309,13 @@
         "updated_date": "2026-12-21"
       },
       "dataset_description": {
-        "dataset_summary": "Metadata record for case pic. Original scientific scope and rights are retained.",
+        "dataset_summary": "Metadata record describing an atlas case resource. Couple electrons to a 1D periodic grid by CIC, solving Poisson and particle motion self-consistently. These additional validation supplements are managed separately from the common 22-example registry. Receipts cover independent ZIP extraction, tests and every fixed input within each group. Changes of settings, methods or step sizes do not add independent physical problems. Dimensionless length 2pi, electron charge/mass −1, stationary ion density one and plasma frequency one. A quiet start receives a small sinusoidal displacement of amplitude 0.001.",
         "keywords": [
           "case",
           "pic",
           "CIC静電PICの冷たいプラズマ振動",
-          "Cold-plasma oscillation with electrostatic CIC PIC"
+          "Cold-plasma oscillation with electrostatic CIC PIC",
+          "NMA-C-000115"
         ]
       },
       "dataset_publisher": {
@@ -2329,12 +2345,36 @@
         "state": "Published"
       }
     },
+    "encoding": "UTF-8",
+    "formats": [
+      "JSON",
+      "Markdown"
+    ],
+    "product_type": "Data",
+    "schema_fields": [
+      "xCard",
+      "id",
+      "name",
+      "description",
+      "science",
+      "keywords",
+      "developed_by",
+      "persistent_id",
+      "relationships",
+      "io_contract",
+      "extension",
+      "atlas"
+    ],
     "supports_accessibility": "Yes",
     "supports_ai_usability": "No",
     "supports_discoverability": "Yes",
     "supports_governed_use": "No",
     "supports_interoperability": "No",
-    "supports_reusability": "No"
+    "supports_reusability": "No",
+    "use_governance": {
+      "policy_url": "https://hrkoyama.github.io/rights/",
+      "scope": "Consult original per-resource terms before reuse. No blanket permission for AI training or third-party redistribution is inferred."
+    }
   },
   "id": "NMA-C-000115",
   "io_contract": {
@@ -2355,11 +2395,21 @@
     "case",
     "pic",
     "CIC静電PICの冷たいプラズマ振動",
-    "Cold-plasma oscillation with electrostatic CIC PIC"
+    "Cold-plasma oscillation with electrostatic CIC PIC",
+    "NMA-C-000115"
   ],
   "last_updated": "2026-12-21",
+  "license": {
+    "name": "Per-resource terms; no blanket license asserted",
+    "spdx_id": "NOASSERTION",
+    "url": "https://hrkoyama.github.io/rights/"
+  },
   "name": "Cold-plasma oscillation with electrostatic CIC PIC",
   "persistent_id": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#NMA-C-000115",
+  "provider": {
+    "organization": "NaN — Numerical Methods Atlas",
+    "url": "https://hrkoyama.github.io/numerical-methods-atlas/"
+  },
   "relationships": [
     {
       "target": "NMA-P-000024",
@@ -2392,7 +2442,7 @@
 
 # Cold-plasma oscillation with electrostatic CIC PIC
 
-Metadata record describing an atlas case resource. Couple electrons to a 1D periodic grid by CIC, solving Poisson and particle motion self-consistently.
+Metadata record describing an atlas case resource. Couple electrons to a 1D periodic grid by CIC, solving Poisson and particle motion self-consistently. These additional validation supplements are managed separately from the common 22-example registry. Receipts cover independent ZIP extraction, tests and every fixed input within each group. Changes of settings, methods or step sizes do not add independent physical problems. Dimensionless length 2pi, electron charge/mass −1, stationary ion density one and plasma frequency one. A quiet start receives a small sinusoidal displacement of amplitude 0.001.
 
 ## Identity and scope
 

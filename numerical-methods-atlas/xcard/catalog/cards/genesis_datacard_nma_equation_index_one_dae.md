@@ -2,9 +2,12 @@
 {
   "atlas": {
     "description": {
-      "en": "Small fixed examples expose consistent initialization and separate differential/algebraic residuals; this is not a general-purpose DAE solver.",
+      "en": "Metadata record describing an atlas equation resource. Small fixed examples expose consistent initialization and separate differential/algebraic residuals; this is not a general-purpose DAE solver.",
       "ja": "整合初期化と微分・代数残差を扱う小規模な固定例です。一般DAEソルバーの完成を意味しません。"
     },
+    "discovery_description_sources": [
+      "/atlas/name"
+    ],
     "legacy_id": "index-one-dae",
     "metadata_author_scope": "Authors/contact describe the atlas metadata, not authorship of third-party publications or software.",
     "missing_metadata": [
@@ -19,6 +22,10 @@
     "name": {
       "en": "Semi-explicit index-one DAE",
       "ja": "半陽的index-1 DAE"
+    },
+    "original_metadata_description": {
+      "en": "Small fixed examples expose consistent initialization and separate differential/algebraic residuals; this is not a general-purpose DAE solver.",
+      "ja": "整合初期化と微分・代数残差を扱う小規模な固定例です。一般DAEソルバーの完成を意味しません。"
     },
     "records": [
       {
@@ -77,6 +84,12 @@
         "access_level": "Open"
       }
     },
+    "citation": {
+      "scope": "Metadata entry; underlying sources retain their own authorship and citations.",
+      "title": "Semi-explicit index-one DAE",
+      "url": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#nma-equation-index-one-dae"
+    },
+    "coverage": "Resource metadata for equation index-one-dae. Original Japanese/English records and scientific evidence scope are retained.",
     "discoverability": {
       "authors": [
         {
@@ -139,12 +152,13 @@
         "updated_date": "2026-12-21"
       },
       "dataset_description": {
-        "dataset_summary": "Metadata record for equation index-one-dae. Original scientific scope and rights are retained.",
+        "dataset_summary": "Metadata record describing an atlas equation resource. Small fixed examples expose consistent initialization and separate differential/algebraic residuals; this is not a general-purpose DAE solver.",
         "keywords": [
           "equation",
           "index-one-dae",
           "半陽的index-1 DAE",
-          "Semi-explicit index-one DAE"
+          "Semi-explicit index-one DAE",
+          "nma-equation-index-one-dae"
         ]
       },
       "dataset_publisher": {
@@ -174,12 +188,36 @@
         "state": "Published"
       }
     },
+    "encoding": "UTF-8",
+    "formats": [
+      "JSON",
+      "Markdown"
+    ],
+    "product_type": "Data",
+    "schema_fields": [
+      "xCard",
+      "id",
+      "name",
+      "description",
+      "science",
+      "keywords",
+      "developed_by",
+      "persistent_id",
+      "relationships",
+      "io_contract",
+      "extension",
+      "atlas"
+    ],
     "supports_accessibility": "Yes",
     "supports_ai_usability": "No",
     "supports_discoverability": "Yes",
     "supports_governed_use": "No",
     "supports_interoperability": "No",
-    "supports_reusability": "No"
+    "supports_reusability": "No",
+    "use_governance": {
+      "policy_url": "https://hrkoyama.github.io/rights/",
+      "scope": "Consult original per-resource terms before reuse. No blanket permission for AI training or third-party redistribution is inferred."
+    }
   },
   "id": "nma-equation-index-one-dae",
   "io_contract": {
@@ -200,11 +238,21 @@
     "equation",
     "index-one-dae",
     "半陽的index-1 DAE",
-    "Semi-explicit index-one DAE"
+    "Semi-explicit index-one DAE",
+    "nma-equation-index-one-dae"
   ],
   "last_updated": "2026-12-21",
+  "license": {
+    "name": "Per-resource terms; no blanket license asserted",
+    "spdx_id": "NOASSERTION",
+    "url": "https://hrkoyama.github.io/rights/"
+  },
   "name": "Semi-explicit index-one DAE",
   "persistent_id": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#nma-equation-index-one-dae",
+  "provider": {
+    "organization": "NaN — Numerical Methods Atlas",
+    "url": "https://hrkoyama.github.io/numerical-methods-atlas/"
+  },
   "relationships": [
     {
       "target": "NMA-C-000078",

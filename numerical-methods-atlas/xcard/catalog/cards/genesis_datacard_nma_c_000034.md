@@ -2,9 +2,14 @@
 {
   "atlas": {
     "description": {
-      "en": "Reverse the actual backward-Euler map and compare tangent derivatives, independent high-precision modes and block replay.",
+      "en": "Metadata record describing an atlas case resource. Reverse the actual backward-Euler map and compare tangent derivatives, independent high-precision modes and block replay. These additional validation supplements are managed separately from the common 22-example registry. Receipts cover independent ZIP extraction, tests and every fixed input within each group. Changes of settings, methods or step sizes do not add independent physical problems. Dimensionless x in [0,1], fixed zero Dirichlet endpoints, 7/15 interior nodes and 64/128/256 time steps to T=.1; kappa=.1 and theta=.2. Coordinate transposes include explicit objective h weights.",
       "ja": "後退Eulerの離散写像を実際に逆伝播し、接線・独立高精度mode解・block replayと比較します。"
     },
+    "discovery_description_sources": [
+      "/atlas/name",
+      "/atlas/records/0/scope",
+      "/atlas/records/0/assumptions"
+    ],
     "identity": {
       "current_revision": "00",
       "id": "NMA-C-000034",
@@ -83,6 +88,10 @@
     "name": {
       "en": "Discrete diffusion adjoint and checkpoint replay",
       "ja": "時間離散拡散の随伴とcheckpoint"
+    },
+    "original_metadata_description": {
+      "en": "Reverse the actual backward-Euler map and compare tangent derivatives, independent high-precision modes and block replay.",
+      "ja": "後退Eulerの離散写像を実際に逆伝播し、接線・独立高精度mode解・block replayと比較します。"
     },
     "records": [
       {
@@ -4855,7 +4864,7 @@
     },
     "verification_scope": "Metadata conversion only. Saved results are inherited evidence; no new scientific execution or full-text review."
   },
-  "description": "Metadata record describing an atlas case resource. Reverse the actual backward-Euler map and compare tangent derivatives, independent high-precision modes and block replay.",
+  "description": "Metadata record describing an atlas case resource. Reverse the actual backward-Euler map and compare tangent derivatives, independent high-precision modes and block replay. These additional validation supplements are managed separately from the common 22-example registry. Receipts cover independent ZIP extraction, tests and every fixed input within each group. Changes of settings, methods or step sizes do not add independent physical problems. Dimensionless x in [0,1], fixed zero Dirichlet endpoints, 7/15 interior nodes and 64/128/256 time steps to T=.1; kappa=.1 and theta=.2. Coordinate transposes include explicit objective h weights.",
   "developed_by": [
     "Hiroshi Koyama (NaN metadata)"
   ],
@@ -4868,6 +4877,12 @@
         "access_level": "Open"
       }
     },
+    "citation": {
+      "scope": "Metadata entry; underlying sources retain their own authorship and citations.",
+      "title": "Discrete diffusion adjoint and checkpoint replay",
+      "url": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#NMA-C-000034"
+    },
+    "coverage": "Resource metadata for case diffusion-discrete-adjoint. Original Japanese/English records and scientific evidence scope are retained.",
     "discoverability": {
       "authors": [
         {
@@ -4930,7 +4945,7 @@
         "updated_date": "2026-12-21"
       },
       "dataset_description": {
-        "dataset_summary": "Metadata record for case diffusion-discrete-adjoint. Original scientific scope and rights are retained.",
+        "dataset_summary": "Metadata record describing an atlas case resource. Reverse the actual backward-Euler map and compare tangent derivatives, independent high-precision modes and block replay. These additional validation supplements are managed separately from the common 22-example registry. Receipts cover independent ZIP extraction, tests and every fixed input within each group. Changes of settings, methods or step sizes do not add independent physical problems. Dimensionless x in [0,1], fixed zero Dirichlet endpoints, 7/15 interior nodes and 64/128/256 time steps to T=.1; kappa=.1 and theta=.2. Coordinate transposes include explicit objective h weights.",
         "keywords": [
           "case",
           "diffusion-discrete-adjoint",
@@ -4938,7 +4953,8 @@
           "Discrete diffusion adjoint and checkpoint replay",
           "adjoint",
           "backward-euler",
-          "thomas"
+          "thomas",
+          "NMA-C-000034"
         ]
       },
       "dataset_publisher": {
@@ -4968,12 +4984,36 @@
         "state": "Published"
       }
     },
+    "encoding": "UTF-8",
+    "formats": [
+      "JSON",
+      "Markdown"
+    ],
+    "product_type": "Data",
+    "schema_fields": [
+      "xCard",
+      "id",
+      "name",
+      "description",
+      "science",
+      "keywords",
+      "developed_by",
+      "persistent_id",
+      "relationships",
+      "io_contract",
+      "extension",
+      "atlas"
+    ],
     "supports_accessibility": "Yes",
     "supports_ai_usability": "No",
     "supports_discoverability": "Yes",
     "supports_governed_use": "No",
     "supports_interoperability": "No",
-    "supports_reusability": "No"
+    "supports_reusability": "No",
+    "use_governance": {
+      "policy_url": "https://hrkoyama.github.io/rights/",
+      "scope": "Consult original per-resource terms before reuse. No blanket permission for AI training or third-party redistribution is inferred."
+    }
   },
   "id": "NMA-C-000034",
   "io_contract": {
@@ -4997,11 +5037,21 @@
     "Discrete diffusion adjoint and checkpoint replay",
     "adjoint",
     "backward-euler",
-    "thomas"
+    "thomas",
+    "NMA-C-000034"
   ],
   "last_updated": "2026-12-21",
+  "license": {
+    "name": "Per-resource terms; no blanket license asserted",
+    "spdx_id": "NOASSERTION",
+    "url": "https://hrkoyama.github.io/rights/"
+  },
   "name": "Discrete diffusion adjoint and checkpoint replay",
   "persistent_id": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#NMA-C-000034",
+  "provider": {
+    "organization": "NaN — Numerical Methods Atlas",
+    "url": "https://hrkoyama.github.io/numerical-methods-atlas/"
+  },
   "relationships": [
     {
       "target": "NMA-P-000030",
@@ -5044,7 +5094,7 @@
 
 # Discrete diffusion adjoint and checkpoint replay
 
-Metadata record describing an atlas case resource. Reverse the actual backward-Euler map and compare tangent derivatives, independent high-precision modes and block replay.
+Metadata record describing an atlas case resource. Reverse the actual backward-Euler map and compare tangent derivatives, independent high-precision modes and block replay. These additional validation supplements are managed separately from the common 22-example registry. Receipts cover independent ZIP extraction, tests and every fixed input within each group. Changes of settings, methods or step sizes do not add independent physical problems. Dimensionless x in [0,1], fixed zero Dirichlet endpoints, 7/15 interior nodes and 64/128/256 time steps to T=.1; kappa=.1 and theta=.2. Coordinate transposes include explicit objective h weights.
 
 ## Identity and scope
 

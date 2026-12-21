@@ -2,8 +2,18 @@
 {
   "atlas": {
     "description": {
-      "en": "Source-preserving metadata for chapter nasa-2d. See the original record for evidence and limitations."
+      "en": "NaN metadata entry for the chapter \"NASA 2D verification and validation case catalog\". Linked methods: HLL; MUSCL reconstruction; Minmod; Monotonized central / MC. Scope of linked resources: Methods used by this problem’s stored comparison data or corresponding public checks, rather than added solely for general applicability. Linked equations: Compressible Euler equations. Scope of linked resources: The one-dimensional conservative form. Consult each test for its equation of state, initial data and boundaries. Representative equations related to this problem. See the image/problem conditions and each execution example for initial conditions, boundary conditions and parameters. Linked references: 15-degree wedge shock (Mach variants merged) — references and comparison conditions. Scope of linked resources: Use analytic weak-branch oblique-shock angles and state ratios together with mesh refinement. Inspect the conditions separately for each Mach-number variant. Scope of linked resources: Representative test-problem figure; the problem page records conditions and provenance."
     },
+    "discovery_description_sources": [
+      "/atlas/name",
+      "/atlas/records/0/resource_navigation/groups/methods",
+      "/atlas/records/0/resource_navigation/groups/methods",
+      "/atlas/records/0/resource_navigation/groups/equations",
+      "/atlas/records/0/resource_navigation/groups/equations",
+      "/atlas/records/0/resource_navigation/groups/references",
+      "/atlas/records/0/resource_navigation/groups/references",
+      "/atlas/records/0/resource_navigation/groups/figures"
+    ],
     "legacy_id": "nasa-2d",
     "metadata_author_scope": "Authors/contact describe the atlas metadata, not authorship of third-party publications or software.",
     "missing_metadata": [
@@ -18,6 +28,9 @@
     "name": {
       "en": "NASA 2D verification and validation case catalog",
       "ja": "NASAの2次元検証・妥当性確認問題集"
+    },
+    "original_metadata_description": {
+      "en": "Source-preserving metadata for chapter nasa-2d. See the original record for evidence and limitations."
     },
     "records": [
       {
@@ -253,7 +266,7 @@
     },
     "verification_scope": "Metadata conversion only. Saved results are inherited evidence; no new scientific execution or full-text review."
   },
-  "description": "Metadata record describing an atlas chapter resource. Source-preserving metadata for chapter nasa-2d. See the original record for evidence and limitations.",
+  "description": "NaN metadata entry for the chapter \"NASA 2D verification and validation case catalog\". Linked methods: HLL; MUSCL reconstruction; Minmod; Monotonized central / MC. Scope of linked resources: Methods used by this problem’s stored comparison data or corresponding public checks, rather than added solely for general applicability. Linked equations: Compressible Euler equations. Scope of linked resources: The one-dimensional conservative form. Consult each test for its equation of state, initial data and boundaries. Representative equations related to this problem. See the image/problem conditions and each execution example for initial conditions, boundary conditions and parameters. Linked references: 15-degree wedge shock (Mach variants merged) — references and comparison conditions. Scope of linked resources: Use analytic weak-branch oblique-shock angles and state ratios together with mesh refinement. Inspect the conditions separately for each Mach-number variant. Scope of linked resources: Representative test-problem figure; the problem page records conditions and provenance.",
   "developed_by": [
     "Hiroshi Koyama (NaN metadata)"
   ],
@@ -266,6 +279,12 @@
         "access_level": "Open"
       }
     },
+    "citation": {
+      "scope": "Metadata entry; underlying sources retain their own authorship and citations.",
+      "title": "NASA 2D verification and validation case catalog",
+      "url": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#nma-chapter-nasa-2d"
+    },
+    "coverage": "Resource metadata for chapter nasa-2d. Original Japanese/English records and scientific evidence scope are retained.",
     "discoverability": {
       "authors": [
         {
@@ -328,12 +347,13 @@
         "updated_date": "2026-12-21"
       },
       "dataset_description": {
-        "dataset_summary": "Metadata record for chapter nasa-2d. Original scientific scope and rights are retained.",
+        "dataset_summary": "NaN metadata entry for the chapter \"NASA 2D verification and validation case catalog\". Linked methods: HLL; MUSCL reconstruction; Minmod; Monotonized central / MC. Scope of linked resources: Methods used by this problem’s stored comparison data or corresponding public checks, rather than added solely for general applicability. Linked equations: Compressible Euler equations. Scope of linked resources: The one-dimensional conservative form. Consult each test for its equation of state, initial data and boundaries. Representative equations related to this problem. See the image/problem conditions and each execution example for initial conditions, boundary conditions and parameters. Linked references: 15-degree wedge shock (Mach variants merged) — references and comparison conditions. Scope of linked resources: Use analytic weak-branch oblique-shock angles and state ratios together with mesh refinement. Inspect the conditions separately for each Mach-number variant. Scope of linked resources: Representative test-problem figure; the problem page records conditions and provenance.",
         "keywords": [
           "chapter",
           "nasa-2d",
           "NASAの2次元検証・妥当性確認問題集",
-          "NASA 2D verification and validation case catalog"
+          "NASA 2D verification and validation case catalog",
+          "nma-chapter-nasa-2d"
         ]
       },
       "dataset_publisher": {
@@ -363,12 +383,36 @@
         "state": "Published"
       }
     },
+    "encoding": "UTF-8",
+    "formats": [
+      "JSON",
+      "Markdown"
+    ],
+    "product_type": "Data",
+    "schema_fields": [
+      "xCard",
+      "id",
+      "name",
+      "description",
+      "science",
+      "keywords",
+      "developed_by",
+      "persistent_id",
+      "relationships",
+      "io_contract",
+      "extension",
+      "atlas"
+    ],
     "supports_accessibility": "Yes",
     "supports_ai_usability": "No",
     "supports_discoverability": "Yes",
     "supports_governed_use": "No",
     "supports_interoperability": "No",
-    "supports_reusability": "No"
+    "supports_reusability": "No",
+    "use_governance": {
+      "policy_url": "https://hrkoyama.github.io/rights/",
+      "scope": "Consult original per-resource terms before reuse. No blanket permission for AI training or third-party redistribution is inferred."
+    }
   },
   "id": "nma-chapter-nasa-2d",
   "io_contract": {
@@ -389,11 +433,21 @@
     "chapter",
     "nasa-2d",
     "NASAの2次元検証・妥当性確認問題集",
-    "NASA 2D verification and validation case catalog"
+    "NASA 2D verification and validation case catalog",
+    "nma-chapter-nasa-2d"
   ],
   "last_updated": "2026-12-21",
+  "license": {
+    "name": "Per-resource terms; no blanket license asserted",
+    "spdx_id": "NOASSERTION",
+    "url": "https://hrkoyama.github.io/rights/"
+  },
   "name": "NASA 2D verification and validation case catalog",
   "persistent_id": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#nma-chapter-nasa-2d",
+  "provider": {
+    "organization": "NaN — Numerical Methods Atlas",
+    "url": "https://hrkoyama.github.io/numerical-methods-atlas/"
+  },
   "relationships": [],
   "science": [
     "applied-mathematics",
@@ -410,7 +464,7 @@
 
 # NASA 2D verification and validation case catalog
 
-Metadata record describing an atlas chapter resource. Source-preserving metadata for chapter nasa-2d. See the original record for evidence and limitations.
+NaN metadata entry for the chapter "NASA 2D verification and validation case catalog". Linked methods: HLL; MUSCL reconstruction; Minmod; Monotonized central / MC. Scope of linked resources: Methods used by this problem’s stored comparison data or corresponding public checks, rather than added solely for general applicability. Linked equations: Compressible Euler equations. Scope of linked resources: The one-dimensional conservative form. Consult each test for its equation of state, initial data and boundaries. Representative equations related to this problem. See the image/problem conditions and each execution example for initial conditions, boundary conditions and parameters. Linked references: 15-degree wedge shock (Mach variants merged) — references and comparison conditions. Scope of linked resources: Use analytic weak-branch oblique-shock angles and state ratios together with mesh refinement. Inspect the conditions separately for each Mach-number variant. Scope of linked resources: Representative test-problem figure; the problem page records conditions and provenance.
 
 ## Identity and scope
 

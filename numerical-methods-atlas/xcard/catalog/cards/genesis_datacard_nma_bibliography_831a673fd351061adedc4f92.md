@@ -3,8 +3,14 @@
   "atlas": {
     "bibliographic_key": "10.1088/0067-0049/206/2/21",
     "description": {
-      "en": "Section2.3 PDFp5, equations11–17: localM1 tensor, trace/covariance constraints and chi(reducedflux). Introduction distinction from formalVET also read. Unread limits: No Hyperion/RHD solver or reduced-light-speed/timing validation. InstitutionalPDF endpoint returned401; arXiv original-author copy was read."
+      "en": "Metadata record describing an atlas bibliography resource. Section2.3 PDFp5, equations11–17: localM1 tensor, trace/covariance constraints and chi(reducedflux). Introduction distinction from formalVET also read. Unread limits: No Hyperion/RHD solver or reduced-light-speed/timing validation. InstitutionalPDF endpoint returned401; arXiv original-author copy was read. Authors as recorded: M. Aaron Skinner and Eve C. Ostriker. Publication year: 2013. DOI: 10.1088/0067-0049/206/2/21. This is a bibliographic metadata record; it does not grant access or assert reproduction of the cited work."
     },
+    "discovery_description_sources": [
+      "/atlas/name",
+      "/atlas/records/0/author",
+      "/atlas/records/0/year",
+      "/atlas/records/0/doi"
+    ],
     "legacy_id": "831a673fd351061adedc4f92",
     "metadata_author_scope": "Authors/contact describe the atlas metadata, not authorship of third-party publications or software.",
     "missing_metadata": [
@@ -18,6 +24,9 @@
     },
     "name": {
       "en": "A Two-moment Radiation Hydrodynamics Module in Athena Using a Time-explicit Godunov Method"
+    },
+    "original_metadata_description": {
+      "en": "Section2.3 PDFp5, equations11–17: localM1 tensor, trace/covariance constraints and chi(reducedflux). Introduction distinction from formalVET also read. Unread limits: No Hyperion/RHD solver or reduced-light-speed/timing validation. InstitutionalPDF endpoint returned401; arXiv original-author copy was read."
     },
     "records": [
       {
@@ -81,7 +90,7 @@
     "urls": {},
     "verification_scope": "Metadata conversion only. Saved results are inherited evidence; no new scientific execution or full-text review."
   },
-  "description": "Metadata record describing an atlas bibliography resource. Section2.3 PDFp5, equations11–17: localM1 tensor, trace/covariance constraints and chi(reducedflux). Introduction distinction from formalVET also read. Unread limits: No Hyperion/RHD solver or reduced-light-speed/timing validation. InstitutionalPDF endpoint returned401; arXiv original-author copy was read.",
+  "description": "Metadata record describing an atlas bibliography resource. Section2.3 PDFp5, equations11–17: localM1 tensor, trace/covariance constraints and chi(reducedflux). Introduction distinction from formalVET also read. Unread limits: No Hyperion/RHD solver or reduced-light-speed/timing validation. InstitutionalPDF endpoint returned401; arXiv original-author copy was read. Authors as recorded: M. Aaron Skinner and Eve C. Ostriker. Publication year: 2013. DOI: 10.1088/0067-0049/206/2/21. This is a bibliographic metadata record; it does not grant access or assert reproduction of the cited work.",
   "developed_by": [
     "Hiroshi Koyama (NaN metadata)"
   ],
@@ -94,6 +103,12 @@
         "access_level": "Open"
       }
     },
+    "citation": {
+      "scope": "Metadata entry; underlying sources retain their own authorship and citations.",
+      "title": "A Two-moment Radiation Hydrodynamics Module in Athena Using a Time-explicit Godunov Method",
+      "url": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#nma-bibliography-831a673fd351061adedc4f92"
+    },
+    "coverage": "Resource metadata for bibliography 831a673fd351061adedc4f92. Original Japanese/English records and scientific evidence scope are retained.",
     "discoverability": {
       "authors": [
         {
@@ -156,11 +171,12 @@
         "updated_date": "2026-12-21"
       },
       "dataset_description": {
-        "dataset_summary": "Metadata record for bibliography 831a673fd351061adedc4f92. Original scientific scope and rights are retained.",
+        "dataset_summary": "Metadata record describing an atlas bibliography resource. Section2.3 PDFp5, equations11–17: localM1 tensor, trace/covariance constraints and chi(reducedflux). Introduction distinction from formalVET also read. Unread limits: No Hyperion/RHD solver or reduced-light-speed/timing validation. InstitutionalPDF endpoint returned401; arXiv original-author copy was read. Authors as recorded: M. Aaron Skinner and Eve C. Ostriker. Publication year: 2013. DOI: 10.1088/0067-0049/206/2/21. This is a bibliographic metadata record; it does not grant access or assert reproduction of the cited work.",
         "keywords": [
           "bibliography",
           "831a673fd351061adedc4f92",
-          "A Two-moment Radiation Hydrodynamics Module in Athena Using a Time-explicit Godunov Method"
+          "A Two-moment Radiation Hydrodynamics Module in Athena Using a Time-explicit Godunov Method",
+          "nma-bibliography-831a673fd351061adedc4f92"
         ]
       },
       "dataset_publisher": {
@@ -190,12 +206,36 @@
         "state": "Published"
       }
     },
+    "encoding": "UTF-8",
+    "formats": [
+      "JSON",
+      "Markdown"
+    ],
+    "product_type": "Data",
+    "schema_fields": [
+      "xCard",
+      "id",
+      "name",
+      "description",
+      "science",
+      "keywords",
+      "developed_by",
+      "persistent_id",
+      "relationships",
+      "io_contract",
+      "extension",
+      "atlas"
+    ],
     "supports_accessibility": "Yes",
     "supports_ai_usability": "No",
     "supports_discoverability": "Yes",
     "supports_governed_use": "No",
     "supports_interoperability": "No",
-    "supports_reusability": "No"
+    "supports_reusability": "No",
+    "use_governance": {
+      "policy_url": "https://hrkoyama.github.io/rights/",
+      "scope": "Consult original per-resource terms before reuse. No blanket permission for AI training or third-party redistribution is inferred."
+    }
   },
   "id": "nma-bibliography-831a673fd351061adedc4f92",
   "io_contract": {
@@ -215,11 +255,21 @@
   "keywords": [
     "bibliography",
     "831a673fd351061adedc4f92",
-    "A Two-moment Radiation Hydrodynamics Module in Athena Using a Time-explicit Godunov Method"
+    "A Two-moment Radiation Hydrodynamics Module in Athena Using a Time-explicit Godunov Method",
+    "nma-bibliography-831a673fd351061adedc4f92"
   ],
   "last_updated": "2026-12-21",
+  "license": {
+    "name": "Per-resource terms; no blanket license asserted",
+    "spdx_id": "NOASSERTION",
+    "url": "https://hrkoyama.github.io/rights/"
+  },
   "name": "A Two-moment Radiation Hydrodynamics Module in Athena Using a Time-explicit Godunov Method",
   "persistent_id": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#nma-bibliography-831a673fd351061adedc4f92",
+  "provider": {
+    "organization": "NaN — Numerical Methods Atlas",
+    "url": "https://hrkoyama.github.io/numerical-methods-atlas/"
+  },
   "relationships": [],
   "science": [
     "applied-mathematics",
@@ -236,7 +286,7 @@
 
 # A Two-moment Radiation Hydrodynamics Module in Athena Using a Time-explicit Godunov Method
 
-Metadata record describing an atlas bibliography resource. Section2.3 PDFp5, equations11–17: localM1 tensor, trace/covariance constraints and chi(reducedflux). Introduction distinction from formalVET also read. Unread limits: No Hyperion/RHD solver or reduced-light-speed/timing validation. InstitutionalPDF endpoint returned401; arXiv original-author copy was read.
+Metadata record describing an atlas bibliography resource. Section2.3 PDFp5, equations11–17: localM1 tensor, trace/covariance constraints and chi(reducedflux). Introduction distinction from formalVET also read. Unread limits: No Hyperion/RHD solver or reduced-light-speed/timing validation. InstitutionalPDF endpoint returned401; arXiv original-author copy was read. Authors as recorded: M. Aaron Skinner and Eve C. Ostriker. Publication year: 2013. DOI: 10.1088/0067-0049/206/2/21. This is a bibliographic metadata record; it does not grant access or assert reproduction of the cited work.
 
 ## Identity and scope
 

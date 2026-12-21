@@ -2,8 +2,20 @@
 {
   "atlas": {
     "description": {
-      "en": "Source-preserving metadata for chapter validation-biology-space-controls. See the original record for evidence and limitations."
+      "en": "NaN metadata entry for the chapter \"Biological reaction–diffusion: two-dimensional and boundary controls\". Linked methods: SSPRK(3,3); Dormand–Prince RK45; Crank–Nicolson; Strang splitting; Dormand–Prince RK45; SSPRK(3,3); Dormand–Prince RK45; SSPRK(3,3); Dormand–Prince RK45; Crank–Nicolson; Strang splitting. Scope of linked resources: Use centered second-order differences and SSPRK3 with exact Dirichlet values at every stage. Compare time errors to an independent reference for the same95-unknown semidiscreteODE. Linked equations: Fisher–KPP invasion front; Schnakenberg reaction–diffusion; Keller–Segel chemotaxis; Forced advective Keller–Segel manufactured problem; Forced advective Keller–Segel manufactured problem; This execution’s formulation and conditions; Fisher–KPP invasion front; This execution’s formulation and conditions; Schnakenberg reaction–diffusion; This execution’s formulation and conditions; Keller–Segel chemotaxis. Scope of linked resources: Spatial spread of an invading population or advantageous allele, represented by a reaction–diffusion front. Fisher–KPP is a conventional family name; the independent KPP 1937 original remains an archival follow-up. The exact special speed is not the minimal speed. Not implementation of the entire model family. Fixed cases: Fisher–KPP: a special-speed exact front Use D=r=1,T=1 and the special speed5/√6. Fix spatial/time series on L12 and constant-endpoint boundary rows at L6/12/24. Linked references: Fisher–KPP: a special-speed exact front — references and comparison conditions; Fisher–KPP: a special-speed exact front; Schnakenberg:2D boundaries and initial modes — references and comparison conditions; Schnakenberg:2D boundaries and initial modes; Keller–Segel: a manufactured coupled-flux solution — references and comparison conditions; Keller–Segel: a manufactured coupled-flux solution; Fisher–KPP: a special-speed exact front; Schnakenberg:2D boundaries and initial modes; Keller–Segel: a manufactured coupled-flux solution; Fisher–KPP: a special-speed exact front — references and checks; Fisher–KPP: a special-speed exact front; Schnakenberg:2D boundaries and initial modes — references and checks; Schnakenberg:2D boundaries and initial modes; Keller–Segel: a manufactured coupled-flux solution — references and checks; Keller–Segel: a manufactured coupled-flux solution. Scope of linked resources: Save exact-profile and quarter-contour errors, same-grid time convergence and full/core boundary errors. Distinguish a real-arithmetic discrete barrier from the observed floating-point margin. Scope of linked resources: Separate profile, phase, grid, time and finite-boundary errors. Linked figures: Fisher–KPP: a special-speed exact front; Schnakenberg:2D boundaries and initial modes; Keller–Segel: a manufactured coupled-flux solution; Fisher–KPP: a special-speed exact front; Schnakenberg:2D boundaries and initial modes; Keller–Segel: a manufactured coupled-flux solution. Scope of linked resources: Representative test-problem figure; the problem page records conditions and provenance."
     },
+    "discovery_description_sources": [
+      "/atlas/name",
+      "/atlas/records/0/resource_navigation/groups/methods",
+      "/atlas/records/0/resource_navigation/groups/methods",
+      "/atlas/records/0/resource_navigation/groups/equations",
+      "/atlas/records/0/resource_navigation/groups/equations",
+      "/atlas/records/0/resource_navigation/groups/references",
+      "/atlas/records/0/resource_navigation/groups/references",
+      "/atlas/records/0/resource_navigation/groups/code",
+      "/atlas/records/0/resource_navigation/groups/figures",
+      "/atlas/records/0/resource_navigation/groups/figures"
+    ],
     "legacy_id": "validation-biology-space-controls",
     "metadata_author_scope": "Authors/contact describe the atlas metadata, not authorship of third-party publications or software.",
     "missing_metadata": [
@@ -18,6 +30,9 @@
     "name": {
       "en": "Biological reaction–diffusion: two-dimensional and boundary controls",
       "ja": "生物反応拡散の2次元・境界検証"
+    },
+    "original_metadata_description": {
+      "en": "Source-preserving metadata for chapter validation-biology-space-controls. See the original record for evidence and limitations."
     },
     "records": [
       {
@@ -944,7 +959,7 @@
     },
     "verification_scope": "Metadata conversion only. Saved results are inherited evidence; no new scientific execution or full-text review."
   },
-  "description": "Metadata record describing an atlas chapter resource. Source-preserving metadata for chapter validation-biology-space-controls. See the original record for evidence and limitations.",
+  "description": "NaN metadata entry for the chapter \"Biological reaction–diffusion: two-dimensional and boundary controls\". Linked methods: SSPRK(3,3); Dormand–Prince RK45; Crank–Nicolson; Strang splitting; Dormand–Prince RK45; SSPRK(3,3); Dormand–Prince RK45; SSPRK(3,3); Dormand–Prince RK45; Crank–Nicolson; Strang splitting. Scope of linked resources: Use centered second-order differences and SSPRK3 with exact Dirichlet values at every stage. Compare time errors to an independent reference for the same95-unknown semidiscreteODE. Linked equations: Fisher–KPP invasion front; Schnakenberg reaction–diffusion; Keller–Segel chemotaxis; Forced advective Keller–Segel manufactured problem; Forced advective Keller–Segel manufactured problem; This execution’s formulation and conditions; Fisher–KPP invasion front; This execution’s formulation and conditions; Schnakenberg reaction–diffusion; This execution’s formulation and conditions; Keller–Segel chemotaxis. Scope of linked resources: Spatial spread of an invading population or advantageous allele, represented by a reaction–diffusion front. Fisher–KPP is a conventional family name; the independent KPP 1937 original remains an archival follow-up. The exact special speed is not the minimal speed. Not implementation of the entire model family. Fixed cases: Fisher–KPP: a special-speed exact front Use D=r=1,T=1 and the special speed5/√6. Fix spatial/time series on L12 and constant-endpoint boundary rows at L6/12/24. Linked references: Fisher–KPP: a special-speed exact front — references and comparison conditions; Fisher–KPP: a special-speed exact front; Schnakenberg:2D boundaries and initial modes — references and comparison conditions; Schnakenberg:2D boundaries and initial modes; Keller–Segel: a manufactured coupled-flux solution — references and comparison conditions; Keller–Segel: a manufactured coupled-flux solution; Fisher–KPP: a special-speed exact front; Schnakenberg:2D boundaries and initial modes; Keller–Segel: a manufactured coupled-flux solution; Fisher–KPP: a special-speed exact front — references and checks; Fisher–KPP: a special-speed exact front; Schnakenberg:2D boundaries and initial modes — references and checks; Schnakenberg:2D boundaries and initial modes; Keller–Segel: a manufactured coupled-flux solution — references and checks; Keller–Segel: a manufactured coupled-flux solution. Scope of linked resources: Save exact-profile and quarter-contour errors, same-grid time convergence and full/core boundary errors. Distinguish a real-arithmetic discrete barrier from the observed floating-point margin. Scope of linked resources: Separate profile, phase, grid, time and finite-boundary errors. Linked figures: Fisher–KPP: a special-speed exact front; Schnakenberg:2D boundaries and initial modes; Keller–Segel: a manufactured coupled-flux solution; Fisher–KPP: a special-speed exact front; Schnakenberg:2D boundaries and initial modes; Keller–Segel: a manufactured coupled-flux solution. Scope of linked resources: Representative test-problem figure; the problem page records conditions and provenance.",
   "developed_by": [
     "Hiroshi Koyama (NaN metadata)"
   ],
@@ -957,6 +972,12 @@
         "access_level": "Open"
       }
     },
+    "citation": {
+      "scope": "Metadata entry; underlying sources retain their own authorship and citations.",
+      "title": "Biological reaction–diffusion: two-dimensional and boundary controls",
+      "url": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#nma-chapter-validation-biology-space-controls"
+    },
+    "coverage": "Resource metadata for chapter validation-biology-space-controls. Original Japanese/English records and scientific evidence scope are retained.",
     "discoverability": {
       "authors": [
         {
@@ -1019,12 +1040,13 @@
         "updated_date": "2026-12-21"
       },
       "dataset_description": {
-        "dataset_summary": "Metadata record for chapter validation-biology-space-controls. Original scientific scope and rights are retained.",
+        "dataset_summary": "NaN metadata entry for the chapter \"Biological reaction–diffusion: two-dimensional and boundary controls\". Linked methods: SSPRK(3,3); Dormand–Prince RK45; Crank–Nicolson; Strang splitting; Dormand–Prince RK45; SSPRK(3,3); Dormand–Prince RK45; SSPRK(3,3); Dormand–Prince RK45; Crank–Nicolson; Strang splitting. Scope of linked resources: Use centered second-order differences and SSPRK3 with exact Dirichlet values at every stage. Compare time errors to an independent reference for the same95-unknown semidiscreteODE. Linked equations: Fisher–KPP invasion front; Schnakenberg reaction–diffusion; Keller–Segel chemotaxis; Forced advective Keller–Segel manufactured problem; Forced advective Keller–Segel manufactured problem; This execution’s formulation and conditions; Fisher–KPP invasion front; This execution’s formulation and conditions; Schnakenberg reaction–diffusion; This execution’s formulation and conditions; Keller–Segel chemotaxis. Scope of linked resources: Spatial spread of an invading population or advantageous allele, represented by a reaction–diffusion front. Fisher–KPP is a conventional family name; the independent KPP 1937 original remains an archival follow-up. The exact special speed is not the minimal speed. Not implementation of the entire model family. Fixed cases: Fisher–KPP: a special-speed exact front Use D=r=1,T=1 and the special speed5/√6. Fix spatial/time series on L12 and constant-endpoint boundary rows at L6/12/24. Linked references: Fisher–KPP: a special-speed exact front — references and comparison conditions; Fisher–KPP: a special-speed exact front; Schnakenberg:2D boundaries and initial modes — references and comparison conditions; Schnakenberg:2D boundaries and initial modes; Keller–Segel: a manufactured coupled-flux solution — references and comparison conditions; Keller–Segel: a manufactured coupled-flux solution; Fisher–KPP: a special-speed exact front; Schnakenberg:2D boundaries and initial modes; Keller–Segel: a manufactured coupled-flux solution; Fisher–KPP: a special-speed exact front — references and checks; Fisher–KPP: a special-speed exact front; Schnakenberg:2D boundaries and initial modes — references and checks; Schnakenberg:2D boundaries and initial modes; Keller–Segel: a manufactured coupled-flux solution — references and checks; Keller–Segel: a manufactured coupled-flux solution. Scope of linked resources: Save exact-profile and quarter-contour errors, same-grid time convergence and full/core boundary errors. Distinguish a real-arithmetic discrete barrier from the observed floating-point margin. Scope of linked resources: Separate profile, phase, grid, time and finite-boundary errors. Linked figures: Fisher–KPP: a special-speed exact front; Schnakenberg:2D boundaries and initial modes; Keller–Segel: a manufactured coupled-flux solution; Fisher–KPP: a special-speed exact front; Schnakenberg:2D boundaries and initial modes; Keller–Segel: a manufactured coupled-flux solution. Scope of linked resources: Representative test-problem figure; the problem page records conditions and provenance.",
         "keywords": [
           "chapter",
           "validation-biology-space-controls",
           "生物反応拡散の2次元・境界検証",
-          "Biological reaction–diffusion: two-dimensional and boundary controls"
+          "Biological reaction–diffusion: two-dimensional and boundary controls",
+          "nma-chapter-validation-biology-space-controls"
         ]
       },
       "dataset_publisher": {
@@ -1054,12 +1076,36 @@
         "state": "Published"
       }
     },
+    "encoding": "UTF-8",
+    "formats": [
+      "JSON",
+      "Markdown"
+    ],
+    "product_type": "Data",
+    "schema_fields": [
+      "xCard",
+      "id",
+      "name",
+      "description",
+      "science",
+      "keywords",
+      "developed_by",
+      "persistent_id",
+      "relationships",
+      "io_contract",
+      "extension",
+      "atlas"
+    ],
     "supports_accessibility": "Yes",
     "supports_ai_usability": "No",
     "supports_discoverability": "Yes",
     "supports_governed_use": "No",
     "supports_interoperability": "No",
-    "supports_reusability": "No"
+    "supports_reusability": "No",
+    "use_governance": {
+      "policy_url": "https://hrkoyama.github.io/rights/",
+      "scope": "Consult original per-resource terms before reuse. No blanket permission for AI training or third-party redistribution is inferred."
+    }
   },
   "id": "nma-chapter-validation-biology-space-controls",
   "io_contract": {
@@ -1080,11 +1126,21 @@
     "chapter",
     "validation-biology-space-controls",
     "生物反応拡散の2次元・境界検証",
-    "Biological reaction–diffusion: two-dimensional and boundary controls"
+    "Biological reaction–diffusion: two-dimensional and boundary controls",
+    "nma-chapter-validation-biology-space-controls"
   ],
   "last_updated": "2026-12-21",
+  "license": {
+    "name": "Per-resource terms; no blanket license asserted",
+    "spdx_id": "NOASSERTION",
+    "url": "https://hrkoyama.github.io/rights/"
+  },
   "name": "Biological reaction–diffusion: two-dimensional and boundary controls",
   "persistent_id": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#nma-chapter-validation-biology-space-controls",
+  "provider": {
+    "organization": "NaN — Numerical Methods Atlas",
+    "url": "https://hrkoyama.github.io/numerical-methods-atlas/"
+  },
   "relationships": [],
   "science": [
     "applied-mathematics",
@@ -1101,7 +1157,7 @@
 
 # Biological reaction–diffusion: two-dimensional and boundary controls
 
-Metadata record describing an atlas chapter resource. Source-preserving metadata for chapter validation-biology-space-controls. See the original record for evidence and limitations.
+NaN metadata entry for the chapter "Biological reaction–diffusion: two-dimensional and boundary controls". Linked methods: SSPRK(3,3); Dormand–Prince RK45; Crank–Nicolson; Strang splitting; Dormand–Prince RK45; SSPRK(3,3); Dormand–Prince RK45; SSPRK(3,3); Dormand–Prince RK45; Crank–Nicolson; Strang splitting. Scope of linked resources: Use centered second-order differences and SSPRK3 with exact Dirichlet values at every stage. Compare time errors to an independent reference for the same95-unknown semidiscreteODE. Linked equations: Fisher–KPP invasion front; Schnakenberg reaction–diffusion; Keller–Segel chemotaxis; Forced advective Keller–Segel manufactured problem; Forced advective Keller–Segel manufactured problem; This execution’s formulation and conditions; Fisher–KPP invasion front; This execution’s formulation and conditions; Schnakenberg reaction–diffusion; This execution’s formulation and conditions; Keller–Segel chemotaxis. Scope of linked resources: Spatial spread of an invading population or advantageous allele, represented by a reaction–diffusion front. Fisher–KPP is a conventional family name; the independent KPP 1937 original remains an archival follow-up. The exact special speed is not the minimal speed. Not implementation of the entire model family. Fixed cases: Fisher–KPP: a special-speed exact front Use D=r=1,T=1 and the special speed5/√6. Fix spatial/time series on L12 and constant-endpoint boundary rows at L6/12/24. Linked references: Fisher–KPP: a special-speed exact front — references and comparison conditions; Fisher–KPP: a special-speed exact front; Schnakenberg:2D boundaries and initial modes — references and comparison conditions; Schnakenberg:2D boundaries and initial modes; Keller–Segel: a manufactured coupled-flux solution — references and comparison conditions; Keller–Segel: a manufactured coupled-flux solution; Fisher–KPP: a special-speed exact front; Schnakenberg:2D boundaries and initial modes; Keller–Segel: a manufactured coupled-flux solution; Fisher–KPP: a special-speed exact front — references and checks; Fisher–KPP: a special-speed exact front; Schnakenberg:2D boundaries and initial modes — references and checks; Schnakenberg:2D boundaries and initial modes; Keller–Segel: a manufactured coupled-flux solution — references and checks; Keller–Segel: a manufactured coupled-flux solution. Scope of linked resources: Save exact-profile and quarter-contour errors, same-grid time convergence and full/core boundary errors. Distinguish a real-arithmetic discrete barrier from the observed floating-point margin. Scope of linked resources: Separate profile, phase, grid, time and finite-boundary errors. Linked figures: Fisher–KPP: a special-speed exact front; Schnakenberg:2D boundaries and initial modes; Keller–Segel: a manufactured coupled-flux solution; Fisher–KPP: a special-speed exact front; Schnakenberg:2D boundaries and initial modes; Keller–Segel: a manufactured coupled-flux solution. Scope of linked resources: Representative test-problem figure; the problem page records conditions and provenance.
 
 ## Identity and scope
 

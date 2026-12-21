@@ -2,8 +2,17 @@
 {
   "atlas": {
     "description": {
-      "en": "Source-preserving metadata for reference-solution isotropic-scattering-slab. See the original record for evidence and limitations."
+      "en": "NaN metadata entry for the reference solution \"Isotropically scattering slab: continuous-angle Fredholm flux reference\". Plane-parallel steady optical-depth slab, unit incoming radiance on the left,vacuum incoming on the right,isotropic single-scattering albedo. Incoming hemispherical flux pi; signed-angle J=.5*integral I. Independent continuous-angle Fredholm evaluator,not the primary signed-angle FV sweeps. Exact singular E1diagonal weights; constant/linear scalar bases and selected singular-weight quadratures qualify finite reference sensitivity.78reference checks passed before primary execution. No certified continuum bound or stochastic reference. Reference type: semi-analytic. Model identifier: static-grey-transfer. Reference formula: J(x)=.5*E2(x)+omega/2*integral_0^L E1(|x-y|)J(y)dy; R=2omega*integral J E2(x)dx; T=2E3(L)+2omega*integral J E2(L-x)dx; A=4(1-omega)*integral J dx. Published parameters: {\"albedos\": [0.5, 0.9], \"depths\": [0.5, 3.0], \"normalized_incident_flux\": 1.0, \"reference_constant_cells\": [256, 512, 1024], \"reference_linear_cells\": [256, 512]}."
     },
+    "discovery_description_sources": [
+      "/atlas/name",
+      "/atlas/records/0/assumptions",
+      "/atlas/records/0/reference_scope",
+      "/atlas/records/0/kind",
+      "/atlas/records/0/model",
+      "/atlas/records/0/formula",
+      "/atlas/records/0/parameters"
+    ],
     "legacy_id": "isotropic-scattering-slab",
     "metadata_author_scope": "Authors/contact describe the atlas metadata, not authorship of third-party publications or software.",
     "missing_metadata": [
@@ -18,6 +27,9 @@
     "name": {
       "en": "Isotropically scattering slab: continuous-angle Fredholm flux reference",
       "ja": "等方散乱平板：連続角Fredholm流束参照"
+    },
+    "original_metadata_description": {
+      "en": "Source-preserving metadata for reference-solution isotropic-scattering-slab. See the original record for evidence and limitations."
     },
     "records": [
       {
@@ -171,7 +183,7 @@
     },
     "verification_scope": "Metadata conversion only. Saved results are inherited evidence; no new scientific execution or full-text review."
   },
-  "description": "Metadata record describing an atlas reference-solution resource. Source-preserving metadata for reference-solution isotropic-scattering-slab. See the original record for evidence and limitations.",
+  "description": "NaN metadata entry for the reference solution \"Isotropically scattering slab: continuous-angle Fredholm flux reference\". Plane-parallel steady optical-depth slab, unit incoming radiance on the left,vacuum incoming on the right,isotropic single-scattering albedo. Incoming hemispherical flux pi; signed-angle J=.5*integral I. Independent continuous-angle Fredholm evaluator,not the primary signed-angle FV sweeps. Exact singular E1diagonal weights; constant/linear scalar bases and selected singular-weight quadratures qualify finite reference sensitivity.78reference checks passed before primary execution. No certified continuum bound or stochastic reference. Reference type: semi-analytic. Model identifier: static-grey-transfer. Reference formula: J(x)=.5*E2(x)+omega/2*integral_0^L E1(|x-y|)J(y)dy; R=2omega*integral J E2(x)dx; T=2E3(L)+2omega*integral J E2(L-x)dx; A=4(1-omega)*integral J dx. Published parameters: {\"albedos\": [0.5, 0.9], \"depths\": [0.5, 3.0], \"normalized_incident_flux\": 1.0, \"reference_constant_cells\": [256, 512, 1024], \"reference_linear_cells\": [256, 512]}.",
   "developed_by": [
     "Hiroshi Koyama (NaN metadata)"
   ],
@@ -184,6 +196,12 @@
         "access_level": "Open"
       }
     },
+    "citation": {
+      "scope": "Metadata entry; underlying sources retain their own authorship and citations.",
+      "title": "Isotropically scattering slab: continuous-angle Fredholm flux reference",
+      "url": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#nma-reference-solution-isotropic-scattering-slab"
+    },
+    "coverage": "Resource metadata for reference-solution isotropic-scattering-slab. Original Japanese/English records and scientific evidence scope are retained.",
     "discoverability": {
       "authors": [
         {
@@ -246,12 +264,13 @@
         "updated_date": "2026-12-21"
       },
       "dataset_description": {
-        "dataset_summary": "Metadata record for reference-solution isotropic-scattering-slab. Original scientific scope and rights are retained.",
+        "dataset_summary": "NaN metadata entry for the reference solution \"Isotropically scattering slab: continuous-angle Fredholm flux reference\". Plane-parallel steady optical-depth slab, unit incoming radiance on the left,vacuum incoming on the right,isotropic single-scattering albedo. Incoming hemispherical flux pi; signed-angle J=.5*integral I. Independent continuous-angle Fredholm evaluator,not the primary signed-angle FV sweeps. Exact singular E1diagonal weights; constant/linear scalar bases and selected singular-weight quadratures qualify finite reference sensitivity.78reference checks passed before primary execution. No certified continuum bound or stochastic reference. Reference type: semi-analytic. Model identifier: static-grey-transfer. Reference formula: J(x)=.5*E2(x)+omega/2*integral_0^L E1(|x-y|)J(y)dy; R=2omega*integral J E2(x)dx; T=2E3(L)+2omega*integral J E2(L-x)dx; A=4(1-omega)*integral J dx. Published parameters: {\"albedos\": [0.5, 0.9], \"depths\": [0.5, 3.0], \"normalized_incident_flux\": 1.0, \"reference_constant_cells\": [256, 512, 1024], \"reference_linear_cells\": [256, 512]}.",
         "keywords": [
           "reference-solution",
           "isotropic-scattering-slab",
           "等方散乱平板：連続角Fredholm流束参照",
-          "Isotropically scattering slab: continuous-angle Fredholm flux reference"
+          "Isotropically scattering slab: continuous-angle Fredholm flux reference",
+          "nma-reference-solution-isotropic-scattering-slab"
         ]
       },
       "dataset_publisher": {
@@ -281,12 +300,36 @@
         "state": "Published"
       }
     },
+    "encoding": "UTF-8",
+    "formats": [
+      "JSON",
+      "Markdown"
+    ],
+    "product_type": "Data",
+    "schema_fields": [
+      "xCard",
+      "id",
+      "name",
+      "description",
+      "science",
+      "keywords",
+      "developed_by",
+      "persistent_id",
+      "relationships",
+      "io_contract",
+      "extension",
+      "atlas"
+    ],
     "supports_accessibility": "Yes",
     "supports_ai_usability": "No",
     "supports_discoverability": "Yes",
     "supports_governed_use": "No",
     "supports_interoperability": "No",
-    "supports_reusability": "No"
+    "supports_reusability": "No",
+    "use_governance": {
+      "policy_url": "https://hrkoyama.github.io/rights/",
+      "scope": "Consult original per-resource terms before reuse. No blanket permission for AI training or third-party redistribution is inferred."
+    }
   },
   "id": "nma-reference-solution-isotropic-scattering-slab",
   "io_contract": {
@@ -307,11 +350,21 @@
     "reference-solution",
     "isotropic-scattering-slab",
     "等方散乱平板：連続角Fredholm流束参照",
-    "Isotropically scattering slab: continuous-angle Fredholm flux reference"
+    "Isotropically scattering slab: continuous-angle Fredholm flux reference",
+    "nma-reference-solution-isotropic-scattering-slab"
   ],
   "last_updated": "2026-12-21",
+  "license": {
+    "name": "Per-resource terms; no blanket license asserted",
+    "spdx_id": "NOASSERTION",
+    "url": "https://hrkoyama.github.io/rights/"
+  },
   "name": "Isotropically scattering slab: continuous-angle Fredholm flux reference",
   "persistent_id": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#nma-reference-solution-isotropic-scattering-slab",
+  "provider": {
+    "organization": "NaN — Numerical Methods Atlas",
+    "url": "https://hrkoyama.github.io/numerical-methods-atlas/"
+  },
   "relationships": [],
   "science": [
     "applied-mathematics",
@@ -328,7 +381,7 @@
 
 # Isotropically scattering slab: continuous-angle Fredholm flux reference
 
-Metadata record describing an atlas reference-solution resource. Source-preserving metadata for reference-solution isotropic-scattering-slab. See the original record for evidence and limitations.
+NaN metadata entry for the reference solution "Isotropically scattering slab: continuous-angle Fredholm flux reference". Plane-parallel steady optical-depth slab, unit incoming radiance on the left,vacuum incoming on the right,isotropic single-scattering albedo. Incoming hemispherical flux pi; signed-angle J=.5*integral I. Independent continuous-angle Fredholm evaluator,not the primary signed-angle FV sweeps. Exact singular E1diagonal weights; constant/linear scalar bases and selected singular-weight quadratures qualify finite reference sensitivity.78reference checks passed before primary execution. No certified continuum bound or stochastic reference. Reference type: semi-analytic. Model identifier: static-grey-transfer. Reference formula: J(x)=.5*E2(x)+omega/2*integral_0^L E1(|x-y|)J(y)dy; R=2omega*integral J E2(x)dx; T=2E3(L)+2omega*integral J E2(L-x)dx; A=4(1-omega)*integral J dx. Published parameters: {"albedos": [0.5, 0.9], "depths": [0.5, 3.0], "normalized_incident_flux": 1.0, "reference_constant_cells": [256, 512, 1024], "reference_linear_cells": [256, 512]}.
 
 ## Identity and scope
 

@@ -2,8 +2,16 @@
 {
   "atlas": {
     "description": {
-      "en": "Source-preserving metadata for problem maxwell-collisions. See the original record for evidence and limitations."
+      "en": "NaN metadata entry for the problem \"Conservation and Maxwell relaxation in a homogeneous DSMC collision component\". Problem family: kinetic. Reading chapter: validation-particles. Published availability label: saved-output. Related fixed execution: DSMC collision component: finite-N equilibrium, invariants and statistical error. Related execution scope (not a general validation claim): Conservation and Maxwell relaxation in a homogeneous DSMC collision component: Test conservation and relaxation toward equilibrium through randomized pair collisions of homogeneous Maxwell molecules."
     },
+    "discovery_description_sources": [
+      "/atlas/name",
+      "/atlas/records/0/group",
+      "/atlas/records/0/chapter",
+      "/atlas/records/0/availability",
+      "/atlas/records/0/supplemental_examples/1/name",
+      "card:NMA-C-000038#/atlas/original_metadata_description/en"
+    ],
     "identity": {
       "current_revision": "00",
       "id": "NMA-P-000092",
@@ -45,6 +53,9 @@
     "name": {
       "en": "Conservation and Maxwell relaxation in a homogeneous DSMC collision component",
       "ja": "等質DSMC衝突成分の保存則・Maxwell分布"
+    },
+    "original_metadata_description": {
+      "en": "Source-preserving metadata for problem maxwell-collisions. See the original record for evidence and limitations."
     },
     "records": [
       {
@@ -135,7 +146,7 @@
     "urls": {},
     "verification_scope": "Metadata conversion only. Saved results are inherited evidence; no new scientific execution or full-text review."
   },
-  "description": "Metadata record describing an atlas problem resource. Source-preserving metadata for problem maxwell-collisions. See the original record for evidence and limitations.",
+  "description": "NaN metadata entry for the problem \"Conservation and Maxwell relaxation in a homogeneous DSMC collision component\". Problem family: kinetic. Reading chapter: validation-particles. Published availability label: saved-output. Related fixed execution: DSMC collision component: finite-N equilibrium, invariants and statistical error. Related execution scope (not a general validation claim): Conservation and Maxwell relaxation in a homogeneous DSMC collision component: Test conservation and relaxation toward equilibrium through randomized pair collisions of homogeneous Maxwell molecules.",
   "developed_by": [
     "Hiroshi Koyama (NaN metadata)"
   ],
@@ -148,6 +159,12 @@
         "access_level": "Open"
       }
     },
+    "citation": {
+      "scope": "Metadata entry; underlying sources retain their own authorship and citations.",
+      "title": "Conservation and Maxwell relaxation in a homogeneous DSMC collision component",
+      "url": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#NMA-P-000092"
+    },
+    "coverage": "Resource metadata for problem maxwell-collisions. Original Japanese/English records and scientific evidence scope are retained.",
     "discoverability": {
       "authors": [
         {
@@ -210,12 +227,13 @@
         "updated_date": "2026-12-21"
       },
       "dataset_description": {
-        "dataset_summary": "Metadata record for problem maxwell-collisions. Original scientific scope and rights are retained.",
+        "dataset_summary": "NaN metadata entry for the problem \"Conservation and Maxwell relaxation in a homogeneous DSMC collision component\". Problem family: kinetic. Reading chapter: validation-particles. Published availability label: saved-output. Related fixed execution: DSMC collision component: finite-N equilibrium, invariants and statistical error. Related execution scope (not a general validation claim): Conservation and Maxwell relaxation in a homogeneous DSMC collision component: Test conservation and relaxation toward equilibrium through randomized pair collisions of homogeneous Maxwell molecules.",
         "keywords": [
           "problem",
           "maxwell-collisions",
           "等質DSMC衝突成分の保存則・Maxwell分布",
-          "Conservation and Maxwell relaxation in a homogeneous DSMC collision component"
+          "Conservation and Maxwell relaxation in a homogeneous DSMC collision component",
+          "NMA-P-000092"
         ]
       },
       "dataset_publisher": {
@@ -245,12 +263,36 @@
         "state": "Published"
       }
     },
+    "encoding": "UTF-8",
+    "formats": [
+      "JSON",
+      "Markdown"
+    ],
+    "product_type": "Data",
+    "schema_fields": [
+      "xCard",
+      "id",
+      "name",
+      "description",
+      "science",
+      "keywords",
+      "developed_by",
+      "persistent_id",
+      "relationships",
+      "io_contract",
+      "extension",
+      "atlas"
+    ],
     "supports_accessibility": "Yes",
     "supports_ai_usability": "No",
     "supports_discoverability": "Yes",
     "supports_governed_use": "No",
     "supports_interoperability": "No",
-    "supports_reusability": "No"
+    "supports_reusability": "No",
+    "use_governance": {
+      "policy_url": "https://hrkoyama.github.io/rights/",
+      "scope": "Consult original per-resource terms before reuse. No blanket permission for AI training or third-party redistribution is inferred."
+    }
   },
   "id": "NMA-P-000092",
   "io_contract": {
@@ -271,11 +313,21 @@
     "problem",
     "maxwell-collisions",
     "等質DSMC衝突成分の保存則・Maxwell分布",
-    "Conservation and Maxwell relaxation in a homogeneous DSMC collision component"
+    "Conservation and Maxwell relaxation in a homogeneous DSMC collision component",
+    "NMA-P-000092"
   ],
   "last_updated": "2026-12-21",
+  "license": {
+    "name": "Per-resource terms; no blanket license asserted",
+    "spdx_id": "NOASSERTION",
+    "url": "https://hrkoyama.github.io/rights/"
+  },
   "name": "Conservation and Maxwell relaxation in a homogeneous DSMC collision component",
   "persistent_id": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#NMA-P-000092",
+  "provider": {
+    "organization": "NaN — Numerical Methods Atlas",
+    "url": "https://hrkoyama.github.io/numerical-methods-atlas/"
+  },
   "relationships": [
     {
       "target": "NMA-C-000038",
@@ -303,7 +355,7 @@
 
 # Conservation and Maxwell relaxation in a homogeneous DSMC collision component
 
-Metadata record describing an atlas problem resource. Source-preserving metadata for problem maxwell-collisions. See the original record for evidence and limitations.
+NaN metadata entry for the problem "Conservation and Maxwell relaxation in a homogeneous DSMC collision component". Problem family: kinetic. Reading chapter: validation-particles. Published availability label: saved-output. Related fixed execution: DSMC collision component: finite-N equilibrium, invariants and statistical error. Related execution scope (not a general validation claim): Conservation and Maxwell relaxation in a homogeneous DSMC collision component: Test conservation and relaxation toward equilibrium through randomized pair collisions of homogeneous Maxwell molecules.
 
 ## Identity and scope
 

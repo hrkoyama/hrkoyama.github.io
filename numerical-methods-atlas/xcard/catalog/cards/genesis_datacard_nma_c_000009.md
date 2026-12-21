@@ -2,9 +2,13 @@
 {
   "atlas": {
     "description": {
-      "en": "Static isolated softened-gravity force comparison, not orbital integration, periodic gravity or a timing benchmark.",
+      "en": "Metadata record describing an atlas case resource. Static isolated softened-gravity force comparison, not orbital integration, periodic gravity or a timing benchmark. 192 fixed particles with positive masses; Plummer softening and the complete second-moment term including its trace, compared with direct summation using the identical kernel.",
       "ja": "孤立・軟化重力の静的な力の比較。軌道計算・周期系・実行速度の比較ではありません。"
     },
+    "discovery_description_sources": [
+      "/atlas/name",
+      "/atlas/records/0/assumptions"
+    ],
     "identity": {
       "current_revision": "00",
       "id": "NMA-C-000009",
@@ -94,6 +98,10 @@
     "name": {
       "en": "Barnes–Hut: 192 particles against direct summation",
       "ja": "Barnes–Hut：192粒子と直接和の比較"
+    },
+    "original_metadata_description": {
+      "en": "Static isolated softened-gravity force comparison, not orbital integration, periodic gravity or a timing benchmark.",
+      "ja": "孤立・軟化重力の静的な力の比較。軌道計算・周期系・実行速度の比較ではありません。"
     },
     "records": [
       {
@@ -305,7 +313,7 @@
     },
     "verification_scope": "Metadata conversion only. Saved results are inherited evidence; no new scientific execution or full-text review."
   },
-  "description": "Metadata record describing an atlas case resource. Static isolated softened-gravity force comparison, not orbital integration, periodic gravity or a timing benchmark.",
+  "description": "Metadata record describing an atlas case resource. Static isolated softened-gravity force comparison, not orbital integration, periodic gravity or a timing benchmark. 192 fixed particles with positive masses; Plummer softening and the complete second-moment term including its trace, compared with direct summation using the identical kernel.",
   "developed_by": [
     "Hiroshi Koyama (NaN metadata)"
   ],
@@ -318,6 +326,12 @@
         "access_level": "Open"
       }
     },
+    "citation": {
+      "scope": "Metadata entry; underlying sources retain their own authorship and citations.",
+      "title": "Barnes–Hut: 192 particles against direct summation",
+      "url": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#NMA-C-000009"
+    },
+    "coverage": "Resource metadata for case barnes-hut. Original Japanese/English records and scientific evidence scope are retained.",
     "discoverability": {
       "authors": [
         {
@@ -380,12 +394,13 @@
         "updated_date": "2026-12-21"
       },
       "dataset_description": {
-        "dataset_summary": "Metadata record for case barnes-hut. Original scientific scope and rights are retained.",
+        "dataset_summary": "Metadata record describing an atlas case resource. Static isolated softened-gravity force comparison, not orbital integration, periodic gravity or a timing benchmark. 192 fixed particles with positive masses; Plummer softening and the complete second-moment term including its trace, compared with direct summation using the identical kernel.",
         "keywords": [
           "case",
           "barnes-hut",
           "Barnes–Hut：192粒子と直接和の比較",
-          "Barnes–Hut: 192 particles against direct summation"
+          "Barnes–Hut: 192 particles against direct summation",
+          "NMA-C-000009"
         ]
       },
       "dataset_publisher": {
@@ -415,12 +430,36 @@
         "state": "Published"
       }
     },
+    "encoding": "UTF-8",
+    "formats": [
+      "JSON",
+      "Markdown"
+    ],
+    "product_type": "Data",
+    "schema_fields": [
+      "xCard",
+      "id",
+      "name",
+      "description",
+      "science",
+      "keywords",
+      "developed_by",
+      "persistent_id",
+      "relationships",
+      "io_contract",
+      "extension",
+      "atlas"
+    ],
     "supports_accessibility": "Yes",
     "supports_ai_usability": "No",
     "supports_discoverability": "Yes",
     "supports_governed_use": "No",
     "supports_interoperability": "No",
-    "supports_reusability": "No"
+    "supports_reusability": "No",
+    "use_governance": {
+      "policy_url": "https://hrkoyama.github.io/rights/",
+      "scope": "Consult original per-resource terms before reuse. No blanket permission for AI training or third-party redistribution is inferred."
+    }
   },
   "id": "NMA-C-000009",
   "io_contract": {
@@ -441,11 +480,21 @@
     "case",
     "barnes-hut",
     "Barnes–Hut：192粒子と直接和の比較",
-    "Barnes–Hut: 192 particles against direct summation"
+    "Barnes–Hut: 192 particles against direct summation",
+    "NMA-C-000009"
   ],
   "last_updated": "2026-12-21",
+  "license": {
+    "name": "Per-resource terms; no blanket license asserted",
+    "spdx_id": "NOASSERTION",
+    "url": "https://hrkoyama.github.io/rights/"
+  },
   "name": "Barnes–Hut: 192 particles against direct summation",
   "persistent_id": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#NMA-C-000009",
+  "provider": {
+    "organization": "NaN — Numerical Methods Atlas",
+    "url": "https://hrkoyama.github.io/numerical-methods-atlas/"
+  },
   "relationships": [
     {
       "target": "NMA-P-000069",
@@ -478,7 +527,7 @@
 
 # Barnes–Hut: 192 particles against direct summation
 
-Metadata record describing an atlas case resource. Static isolated softened-gravity force comparison, not orbital integration, periodic gravity or a timing benchmark.
+Metadata record describing an atlas case resource. Static isolated softened-gravity force comparison, not orbital integration, periodic gravity or a timing benchmark. 192 fixed particles with positive masses; Plummer softening and the complete second-moment term including its trace, compared with direct summation using the identical kernel.
 
 ## Identity and scope
 

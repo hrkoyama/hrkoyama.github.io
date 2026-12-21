@@ -2,9 +2,14 @@
 {
   "atlas": {
     "description": {
-      "en": "Check forward-over-reverse HVPs and second-order implicit rules against separate independent references.",
+      "en": "Metadata record describing an atlas case resource. Check forward-over-reverse HVPs and second-order implicit rules against separate independent references. These additional validation supplements are managed separately from the common 22-example registry. Receipts cover independent ZIP extraction, tests and every fixed input within each group. Changes of settings, methods or step sizes do not add independent physical problems. Small fixed real dimensionless inputs; assumptions and scope are limited to the matching contract.",
       "ja": "forward-over-reverse HVPと二階陰関数則を別々の独立参照へ照合します。"
     },
+    "discovery_description_sources": [
+      "/atlas/name",
+      "/atlas/records/0/scope",
+      "/atlas/records/0/assumptions"
+    ],
     "identity": {
       "current_revision": "00",
       "id": "NMA-C-000073",
@@ -83,6 +88,10 @@
     "name": {
       "en": "Hessian-vector products and fixed-state versus implicit derivatives",
       "ja": "HVPと状態固定・陰関数全微分の区別"
+    },
+    "original_metadata_description": {
+      "en": "Check forward-over-reverse HVPs and second-order implicit rules against separate independent references.",
+      "ja": "forward-over-reverse HVPと二階陰関数則を別々の独立参照へ照合します。"
     },
     "records": [
       {
@@ -1788,7 +1797,7 @@
     },
     "verification_scope": "Metadata conversion only. Saved results are inherited evidence; no new scientific execution or full-text review."
   },
-  "description": "Metadata record describing an atlas case resource. Check forward-over-reverse HVPs and second-order implicit rules against separate independent references.",
+  "description": "Metadata record describing an atlas case resource. Check forward-over-reverse HVPs and second-order implicit rules against separate independent references. These additional validation supplements are managed separately from the common 22-example registry. Receipts cover independent ZIP extraction, tests and every fixed input within each group. Changes of settings, methods or step sizes do not add independent physical problems. Small fixed real dimensionless inputs; assumptions and scope are limited to the matching contract.",
   "developed_by": [
     "Hiroshi Koyama (NaN metadata)"
   ],
@@ -1801,6 +1810,12 @@
         "access_level": "Open"
       }
     },
+    "citation": {
+      "scope": "Metadata entry; underlying sources retain their own authorship and citations.",
+      "title": "Hessian-vector products and fixed-state versus implicit derivatives",
+      "url": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#NMA-C-000073"
+    },
+    "coverage": "Resource metadata for case hessian-vector-products. Original Japanese/English records and scientific evidence scope are retained.",
     "discoverability": {
       "authors": [
         {
@@ -1863,13 +1878,14 @@
         "updated_date": "2026-12-21"
       },
       "dataset_description": {
-        "dataset_summary": "Metadata record for case hessian-vector-products. Original scientific scope and rights are retained.",
+        "dataset_summary": "Metadata record describing an atlas case resource. Check forward-over-reverse HVPs and second-order implicit rules against separate independent references. These additional validation supplements are managed separately from the common 22-example registry. Receipts cover independent ZIP extraction, tests and every fixed input within each group. Changes of settings, methods or step sizes do not add independent physical problems. Small fixed real dimensionless inputs; assumptions and scope are limited to the matching contract.",
         "keywords": [
           "case",
           "hessian-vector-products",
           "HVPと状態固定・陰関数全微分の区別",
           "Hessian-vector products and fixed-state versus implicit derivatives",
-          "automatic-differentiation"
+          "automatic-differentiation",
+          "NMA-C-000073"
         ]
       },
       "dataset_publisher": {
@@ -1899,12 +1915,36 @@
         "state": "Published"
       }
     },
+    "encoding": "UTF-8",
+    "formats": [
+      "JSON",
+      "Markdown"
+    ],
+    "product_type": "Data",
+    "schema_fields": [
+      "xCard",
+      "id",
+      "name",
+      "description",
+      "science",
+      "keywords",
+      "developed_by",
+      "persistent_id",
+      "relationships",
+      "io_contract",
+      "extension",
+      "atlas"
+    ],
     "supports_accessibility": "Yes",
     "supports_ai_usability": "No",
     "supports_discoverability": "Yes",
     "supports_governed_use": "No",
     "supports_interoperability": "No",
-    "supports_reusability": "No"
+    "supports_reusability": "No",
+    "use_governance": {
+      "policy_url": "https://hrkoyama.github.io/rights/",
+      "scope": "Consult original per-resource terms before reuse. No blanket permission for AI training or third-party redistribution is inferred."
+    }
   },
   "id": "NMA-C-000073",
   "io_contract": {
@@ -1926,11 +1966,21 @@
     "hessian-vector-products",
     "HVPと状態固定・陰関数全微分の区別",
     "Hessian-vector products and fixed-state versus implicit derivatives",
-    "automatic-differentiation"
+    "automatic-differentiation",
+    "NMA-C-000073"
   ],
   "last_updated": "2026-12-21",
+  "license": {
+    "name": "Per-resource terms; no blanket license asserted",
+    "spdx_id": "NOASSERTION",
+    "url": "https://hrkoyama.github.io/rights/"
+  },
   "name": "Hessian-vector products and fixed-state versus implicit derivatives",
   "persistent_id": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#NMA-C-000073",
+  "provider": {
+    "organization": "NaN — Numerical Methods Atlas",
+    "url": "https://hrkoyama.github.io/numerical-methods-atlas/"
+  },
   "relationships": [
     {
       "target": "NMA-P-000061",
@@ -1963,7 +2013,7 @@
 
 # Hessian-vector products and fixed-state versus implicit derivatives
 
-Metadata record describing an atlas case resource. Check forward-over-reverse HVPs and second-order implicit rules against separate independent references.
+Metadata record describing an atlas case resource. Check forward-over-reverse HVPs and second-order implicit rules against separate independent references. These additional validation supplements are managed separately from the common 22-example registry. Receipts cover independent ZIP extraction, tests and every fixed input within each group. Changes of settings, methods or step sizes do not add independent physical problems. Small fixed real dimensionless inputs; assumptions and scope are limited to the matching contract.
 
 ## Identity and scope
 

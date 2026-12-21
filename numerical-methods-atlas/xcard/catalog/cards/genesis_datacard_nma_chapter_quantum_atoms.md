@@ -2,8 +2,21 @@
 {
   "atlas": {
     "description": {
-      "en": "Source-preserving metadata for chapter quantum-atoms. See the original record for evidence and limitations."
+      "en": "NaN metadata entry for the chapter \"Hydrogenic atoms and helium: runnable validation examples\". Linked methods: Schrodinger eigenproblems; Hartree–Fock; Kohn–Sham density functional theory / DFT; Self-consistent field iteration / SCF; Coulomb and Hartree potentials; LDA, GGA and hybrid functionals; Schrodinger eigenproblems; Schrodinger eigenproblems; Hartree–Fock; Kohn–Sham density functional theory / DFT; Self-consistent field iteration / SCF; Coulomb and Hartree potentials; LDA, GGA and hybrid functionals. Scope of linked resources: Methods explicitly bound to this problem by the common fixed-input execution example. Inspect its input for differences from the figure’s conditions. Linked equations: Stationary electronic Schrödinger equation; Closed-shell Hartree–Fock equations; Local Kohn–Sham DFT; Stationary electronic Schrödinger equation; This execution’s formulation and conditions; Stationary electronic Schrödinger equation; This execution’s formulation and conditions; Closed-shell Hartree–Fock equations; Local Kohn–Sham DFT. Scope of linked resources: Fixed-nuclei nonrelativistic electronic eigenproblems; add nuclear repulsion separately. Preserve the existing hydrogenic radial examples. Additional examples are restricted to one-dimensional box/HO and two-electron FCI in at most3AOs, not general many-electron direct solvers or continuum-exact molecules. Representative equations related to this problem. See the image/problem conditions and each execution example for initial conditions, boundary conditions and parameters. Linked references: Hydrogenic radial eigenproblems — references and comparison conditions; Hydrogenic atoms: analytic references and grid refinement; Hydrogenic formulas and immutable finite-basis helium reference cards; Helium ground state: closed-shell HF and exchange-only LDA — references and comparison conditions; Hydrogenic formulas and immutable finite-basis helium reference cards; Hydrogenic atoms: analytic references and grid refinement; Hydrogenic atoms: analytic references and grid refinement — references and checks; Hydrogenic atoms: analytic references and grid refinement; Hydrogenic formulas and immutable finite-basis helium reference cards; Helium: closed-shell HF and exchange-only LDA — references and checks; Hydrogenic formulas and immutable finite-basis helium reference cards. Scope of linked resources: Compare with analytic hydrogenic eigenenergies/orbitals and separate finite-radius truncation from mesh error using existing fixed inputs and stored results. An analytic reference card now links the existing fixed inputs and saved results: formula, point/time/radial sampling, edition SHA and executable code. This metadata registration is not a new execution. Linked code: Hydrogenic atoms: analytic references and grid refinement; Hydrogenic radial eigenproblems — code and validation status; Helium: closed-shell HF and exchange-only LDA; Hydrogenic formulas and immutable finite-basis helium reference cards; Helium ground state: closed-shell HF and exchange-only LDA — code and validation status. Scope of linked resources: Isolated one-electron H and He⁺: compare 1s, 2s, 2p and 3d energies and radial orbitals against analytic solutions. Not a direct many-electron or molecular solver. Linked figures: Hydrogenic radial eigenproblems; Helium ground state: closed-shell HF and exchange-only LDA. Scope of linked resources: Representative test-problem figure; the problem page records conditions and provenance."
     },
+    "discovery_description_sources": [
+      "/atlas/name",
+      "/atlas/records/0/resource_navigation/groups/methods",
+      "/atlas/records/0/resource_navigation/groups/methods",
+      "/atlas/records/0/resource_navigation/groups/equations",
+      "/atlas/records/0/resource_navigation/groups/equations",
+      "/atlas/records/0/resource_navigation/groups/references",
+      "/atlas/records/0/resource_navigation/groups/references",
+      "/atlas/records/0/resource_navigation/groups/code",
+      "/atlas/records/0/resource_navigation/groups/code",
+      "/atlas/records/0/resource_navigation/groups/figures",
+      "/atlas/records/0/resource_navigation/groups/figures"
+    ],
     "legacy_id": "quantum-atoms",
     "metadata_author_scope": "Authors/contact describe the atlas metadata, not authorship of third-party publications or software.",
     "missing_metadata": [
@@ -18,6 +31,9 @@
     "name": {
       "en": "Hydrogenic atoms and helium: runnable validation examples",
       "ja": "水素型原子とHe：実行・検証例"
+    },
+    "original_metadata_description": {
+      "en": "Source-preserving metadata for chapter quantum-atoms. See the original record for evidence and limitations."
     },
     "records": [
       {
@@ -803,7 +819,7 @@
     },
     "verification_scope": "Metadata conversion only. Saved results are inherited evidence; no new scientific execution or full-text review."
   },
-  "description": "Metadata record describing an atlas chapter resource. Source-preserving metadata for chapter quantum-atoms. See the original record for evidence and limitations.",
+  "description": "NaN metadata entry for the chapter \"Hydrogenic atoms and helium: runnable validation examples\". Linked methods: Schrodinger eigenproblems; Hartree–Fock; Kohn–Sham density functional theory / DFT; Self-consistent field iteration / SCF; Coulomb and Hartree potentials; LDA, GGA and hybrid functionals; Schrodinger eigenproblems; Schrodinger eigenproblems; Hartree–Fock; Kohn–Sham density functional theory / DFT; Self-consistent field iteration / SCF; Coulomb and Hartree potentials; LDA, GGA and hybrid functionals. Scope of linked resources: Methods explicitly bound to this problem by the common fixed-input execution example. Inspect its input for differences from the figure’s conditions. Linked equations: Stationary electronic Schrödinger equation; Closed-shell Hartree–Fock equations; Local Kohn–Sham DFT; Stationary electronic Schrödinger equation; This execution’s formulation and conditions; Stationary electronic Schrödinger equation; This execution’s formulation and conditions; Closed-shell Hartree–Fock equations; Local Kohn–Sham DFT. Scope of linked resources: Fixed-nuclei nonrelativistic electronic eigenproblems; add nuclear repulsion separately. Preserve the existing hydrogenic radial examples. Additional examples are restricted to one-dimensional box/HO and two-electron FCI in at most3AOs, not general many-electron direct solvers or continuum-exact molecules. Representative equations related to this problem. See the image/problem conditions and each execution example for initial conditions, boundary conditions and parameters. Linked references: Hydrogenic radial eigenproblems — references and comparison conditions; Hydrogenic atoms: analytic references and grid refinement; Hydrogenic formulas and immutable finite-basis helium reference cards; Helium ground state: closed-shell HF and exchange-only LDA — references and comparison conditions; Hydrogenic formulas and immutable finite-basis helium reference cards; Hydrogenic atoms: analytic references and grid refinement; Hydrogenic atoms: analytic references and grid refinement — references and checks; Hydrogenic atoms: analytic references and grid refinement; Hydrogenic formulas and immutable finite-basis helium reference cards; Helium: closed-shell HF and exchange-only LDA — references and checks; Hydrogenic formulas and immutable finite-basis helium reference cards. Scope of linked resources: Compare with analytic hydrogenic eigenenergies/orbitals and separate finite-radius truncation from mesh error using existing fixed inputs and stored results. An analytic reference card now links the existing fixed inputs and saved results: formula, point/time/radial sampling, edition SHA and executable code. This metadata registration is not a new execution. Linked code: Hydrogenic atoms: analytic references and grid refinement; Hydrogenic radial eigenproblems — code and validation status; Helium: closed-shell HF and exchange-only LDA; Hydrogenic formulas and immutable finite-basis helium reference cards; Helium ground state: closed-shell HF and exchange-only LDA — code and validation status. Scope of linked resources: Isolated one-electron H and He⁺: compare 1s, 2s, 2p and 3d energies and radial orbitals against analytic solutions. Not a direct many-electron or molecular solver. Linked figures: Hydrogenic radial eigenproblems; Helium ground state: closed-shell HF and exchange-only LDA. Scope of linked resources: Representative test-problem figure; the problem page records conditions and provenance.",
   "developed_by": [
     "Hiroshi Koyama (NaN metadata)"
   ],
@@ -816,6 +832,12 @@
         "access_level": "Open"
       }
     },
+    "citation": {
+      "scope": "Metadata entry; underlying sources retain their own authorship and citations.",
+      "title": "Hydrogenic atoms and helium: runnable validation examples",
+      "url": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#nma-chapter-quantum-atoms"
+    },
+    "coverage": "Resource metadata for chapter quantum-atoms. Original Japanese/English records and scientific evidence scope are retained.",
     "discoverability": {
       "authors": [
         {
@@ -878,12 +900,13 @@
         "updated_date": "2026-12-21"
       },
       "dataset_description": {
-        "dataset_summary": "Metadata record for chapter quantum-atoms. Original scientific scope and rights are retained.",
+        "dataset_summary": "NaN metadata entry for the chapter \"Hydrogenic atoms and helium: runnable validation examples\". Linked methods: Schrodinger eigenproblems; Hartree–Fock; Kohn–Sham density functional theory / DFT; Self-consistent field iteration / SCF; Coulomb and Hartree potentials; LDA, GGA and hybrid functionals; Schrodinger eigenproblems; Schrodinger eigenproblems; Hartree–Fock; Kohn–Sham density functional theory / DFT; Self-consistent field iteration / SCF; Coulomb and Hartree potentials; LDA, GGA and hybrid functionals. Scope of linked resources: Methods explicitly bound to this problem by the common fixed-input execution example. Inspect its input for differences from the figure’s conditions. Linked equations: Stationary electronic Schrödinger equation; Closed-shell Hartree–Fock equations; Local Kohn–Sham DFT; Stationary electronic Schrödinger equation; This execution’s formulation and conditions; Stationary electronic Schrödinger equation; This execution’s formulation and conditions; Closed-shell Hartree–Fock equations; Local Kohn–Sham DFT. Scope of linked resources: Fixed-nuclei nonrelativistic electronic eigenproblems; add nuclear repulsion separately. Preserve the existing hydrogenic radial examples. Additional examples are restricted to one-dimensional box/HO and two-electron FCI in at most3AOs, not general many-electron direct solvers or continuum-exact molecules. Representative equations related to this problem. See the image/problem conditions and each execution example for initial conditions, boundary conditions and parameters. Linked references: Hydrogenic radial eigenproblems — references and comparison conditions; Hydrogenic atoms: analytic references and grid refinement; Hydrogenic formulas and immutable finite-basis helium reference cards; Helium ground state: closed-shell HF and exchange-only LDA — references and comparison conditions; Hydrogenic formulas and immutable finite-basis helium reference cards; Hydrogenic atoms: analytic references and grid refinement; Hydrogenic atoms: analytic references and grid refinement — references and checks; Hydrogenic atoms: analytic references and grid refinement; Hydrogenic formulas and immutable finite-basis helium reference cards; Helium: closed-shell HF and exchange-only LDA — references and checks; Hydrogenic formulas and immutable finite-basis helium reference cards. Scope of linked resources: Compare with analytic hydrogenic eigenenergies/orbitals and separate finite-radius truncation from mesh error using existing fixed inputs and stored results. An analytic reference card now links the existing fixed inputs and saved results: formula, point/time/radial sampling, edition SHA and executable code. This metadata registration is not a new execution. Linked code: Hydrogenic atoms: analytic references and grid refinement; Hydrogenic radial eigenproblems — code and validation status; Helium: closed-shell HF and exchange-only LDA; Hydrogenic formulas and immutable finite-basis helium reference cards; Helium ground state: closed-shell HF and exchange-only LDA — code and validation status. Scope of linked resources: Isolated one-electron H and He⁺: compare 1s, 2s, 2p and 3d energies and radial orbitals against analytic solutions. Not a direct many-electron or molecular solver. Linked figures: Hydrogenic radial eigenproblems; Helium ground state: closed-shell HF and exchange-only LDA. Scope of linked resources: Representative test-problem figure; the problem page records conditions and provenance.",
         "keywords": [
           "chapter",
           "quantum-atoms",
           "水素型原子とHe：実行・検証例",
-          "Hydrogenic atoms and helium: runnable validation examples"
+          "Hydrogenic atoms and helium: runnable validation examples",
+          "nma-chapter-quantum-atoms"
         ]
       },
       "dataset_publisher": {
@@ -913,12 +936,36 @@
         "state": "Published"
       }
     },
+    "encoding": "UTF-8",
+    "formats": [
+      "JSON",
+      "Markdown"
+    ],
+    "product_type": "Data",
+    "schema_fields": [
+      "xCard",
+      "id",
+      "name",
+      "description",
+      "science",
+      "keywords",
+      "developed_by",
+      "persistent_id",
+      "relationships",
+      "io_contract",
+      "extension",
+      "atlas"
+    ],
     "supports_accessibility": "Yes",
     "supports_ai_usability": "No",
     "supports_discoverability": "Yes",
     "supports_governed_use": "No",
     "supports_interoperability": "No",
-    "supports_reusability": "No"
+    "supports_reusability": "No",
+    "use_governance": {
+      "policy_url": "https://hrkoyama.github.io/rights/",
+      "scope": "Consult original per-resource terms before reuse. No blanket permission for AI training or third-party redistribution is inferred."
+    }
   },
   "id": "nma-chapter-quantum-atoms",
   "io_contract": {
@@ -939,11 +986,21 @@
     "chapter",
     "quantum-atoms",
     "水素型原子とHe：実行・検証例",
-    "Hydrogenic atoms and helium: runnable validation examples"
+    "Hydrogenic atoms and helium: runnable validation examples",
+    "nma-chapter-quantum-atoms"
   ],
   "last_updated": "2026-12-21",
+  "license": {
+    "name": "Per-resource terms; no blanket license asserted",
+    "spdx_id": "NOASSERTION",
+    "url": "https://hrkoyama.github.io/rights/"
+  },
   "name": "Hydrogenic atoms and helium: runnable validation examples",
   "persistent_id": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#nma-chapter-quantum-atoms",
+  "provider": {
+    "organization": "NaN — Numerical Methods Atlas",
+    "url": "https://hrkoyama.github.io/numerical-methods-atlas/"
+  },
   "relationships": [],
   "science": [
     "applied-mathematics",
@@ -960,7 +1017,7 @@
 
 # Hydrogenic atoms and helium: runnable validation examples
 
-Metadata record describing an atlas chapter resource. Source-preserving metadata for chapter quantum-atoms. See the original record for evidence and limitations.
+NaN metadata entry for the chapter "Hydrogenic atoms and helium: runnable validation examples". Linked methods: Schrodinger eigenproblems; Hartree–Fock; Kohn–Sham density functional theory / DFT; Self-consistent field iteration / SCF; Coulomb and Hartree potentials; LDA, GGA and hybrid functionals; Schrodinger eigenproblems; Schrodinger eigenproblems; Hartree–Fock; Kohn–Sham density functional theory / DFT; Self-consistent field iteration / SCF; Coulomb and Hartree potentials; LDA, GGA and hybrid functionals. Scope of linked resources: Methods explicitly bound to this problem by the common fixed-input execution example. Inspect its input for differences from the figure’s conditions. Linked equations: Stationary electronic Schrödinger equation; Closed-shell Hartree–Fock equations; Local Kohn–Sham DFT; Stationary electronic Schrödinger equation; This execution’s formulation and conditions; Stationary electronic Schrödinger equation; This execution’s formulation and conditions; Closed-shell Hartree–Fock equations; Local Kohn–Sham DFT. Scope of linked resources: Fixed-nuclei nonrelativistic electronic eigenproblems; add nuclear repulsion separately. Preserve the existing hydrogenic radial examples. Additional examples are restricted to one-dimensional box/HO and two-electron FCI in at most3AOs, not general many-electron direct solvers or continuum-exact molecules. Representative equations related to this problem. See the image/problem conditions and each execution example for initial conditions, boundary conditions and parameters. Linked references: Hydrogenic radial eigenproblems — references and comparison conditions; Hydrogenic atoms: analytic references and grid refinement; Hydrogenic formulas and immutable finite-basis helium reference cards; Helium ground state: closed-shell HF and exchange-only LDA — references and comparison conditions; Hydrogenic formulas and immutable finite-basis helium reference cards; Hydrogenic atoms: analytic references and grid refinement; Hydrogenic atoms: analytic references and grid refinement — references and checks; Hydrogenic atoms: analytic references and grid refinement; Hydrogenic formulas and immutable finite-basis helium reference cards; Helium: closed-shell HF and exchange-only LDA — references and checks; Hydrogenic formulas and immutable finite-basis helium reference cards. Scope of linked resources: Compare with analytic hydrogenic eigenenergies/orbitals and separate finite-radius truncation from mesh error using existing fixed inputs and stored results. An analytic reference card now links the existing fixed inputs and saved results: formula, point/time/radial sampling, edition SHA and executable code. This metadata registration is not a new execution. Linked code: Hydrogenic atoms: analytic references and grid refinement; Hydrogenic radial eigenproblems — code and validation status; Helium: closed-shell HF and exchange-only LDA; Hydrogenic formulas and immutable finite-basis helium reference cards; Helium ground state: closed-shell HF and exchange-only LDA — code and validation status. Scope of linked resources: Isolated one-electron H and He⁺: compare 1s, 2s, 2p and 3d energies and radial orbitals against analytic solutions. Not a direct many-electron or molecular solver. Linked figures: Hydrogenic radial eigenproblems; Helium ground state: closed-shell HF and exchange-only LDA. Scope of linked resources: Representative test-problem figure; the problem page records conditions and provenance.
 
 ## Identity and scope
 

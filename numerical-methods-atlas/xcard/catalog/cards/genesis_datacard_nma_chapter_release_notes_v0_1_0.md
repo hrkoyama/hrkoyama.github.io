@@ -2,8 +2,11 @@
 {
   "atlas": {
     "description": {
-      "en": "Source-preserving metadata for chapter release-notes-v0.1.0. See the original record for evidence and limitations."
+      "en": "NaN metadata entry for the chapter \"v0.1.0 — First edition\"."
     },
+    "discovery_description_sources": [
+      "/atlas/name"
+    ],
     "legacy_id": "release-notes-v0.1.0",
     "metadata_author_scope": "Authors/contact describe the atlas metadata, not authorship of third-party publications or software.",
     "missing_metadata": [
@@ -18,6 +21,9 @@
     "name": {
       "en": "v0.1.0 — First edition",
       "ja": "v0.1.0 初版"
+    },
+    "original_metadata_description": {
+      "en": "Source-preserving metadata for chapter release-notes-v0.1.0. See the original record for evidence and limitations."
     },
     "records": [
       {
@@ -120,7 +126,7 @@
     },
     "verification_scope": "Metadata conversion only. Saved results are inherited evidence; no new scientific execution or full-text review."
   },
-  "description": "Metadata record describing an atlas chapter resource. Source-preserving metadata for chapter release-notes-v0.1.0. See the original record for evidence and limitations.",
+  "description": "NaN metadata entry for the chapter \"v0.1.0 — First edition\".",
   "developed_by": [
     "Hiroshi Koyama (NaN metadata)"
   ],
@@ -133,6 +139,12 @@
         "access_level": "Open"
       }
     },
+    "citation": {
+      "scope": "Metadata entry; underlying sources retain their own authorship and citations.",
+      "title": "v0.1.0 — First edition",
+      "url": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#nma-chapter-release-notes-v0.1.0"
+    },
+    "coverage": "Resource metadata for chapter release-notes-v0.1.0. Original Japanese/English records and scientific evidence scope are retained.",
     "discoverability": {
       "authors": [
         {
@@ -195,12 +207,13 @@
         "updated_date": "2026-12-21"
       },
       "dataset_description": {
-        "dataset_summary": "Metadata record for chapter release-notes-v0.1.0. Original scientific scope and rights are retained.",
+        "dataset_summary": "NaN metadata entry for the chapter \"v0.1.0 — First edition\".",
         "keywords": [
           "chapter",
           "release-notes-v0.1.0",
           "v0.1.0 初版",
-          "v0.1.0 — First edition"
+          "v0.1.0 — First edition",
+          "nma-chapter-release-notes-v0.1.0"
         ]
       },
       "dataset_publisher": {
@@ -230,12 +243,36 @@
         "state": "Published"
       }
     },
+    "encoding": "UTF-8",
+    "formats": [
+      "JSON",
+      "Markdown"
+    ],
+    "product_type": "Data",
+    "schema_fields": [
+      "xCard",
+      "id",
+      "name",
+      "description",
+      "science",
+      "keywords",
+      "developed_by",
+      "persistent_id",
+      "relationships",
+      "io_contract",
+      "extension",
+      "atlas"
+    ],
     "supports_accessibility": "Yes",
     "supports_ai_usability": "No",
     "supports_discoverability": "Yes",
     "supports_governed_use": "No",
     "supports_interoperability": "No",
-    "supports_reusability": "No"
+    "supports_reusability": "No",
+    "use_governance": {
+      "policy_url": "https://hrkoyama.github.io/rights/",
+      "scope": "Consult original per-resource terms before reuse. No blanket permission for AI training or third-party redistribution is inferred."
+    }
   },
   "id": "nma-chapter-release-notes-v0.1.0",
   "io_contract": {
@@ -256,11 +293,21 @@
     "chapter",
     "release-notes-v0.1.0",
     "v0.1.0 初版",
-    "v0.1.0 — First edition"
+    "v0.1.0 — First edition",
+    "nma-chapter-release-notes-v0.1.0"
   ],
   "last_updated": "2026-12-21",
+  "license": {
+    "name": "Per-resource terms; no blanket license asserted",
+    "spdx_id": "NOASSERTION",
+    "url": "https://hrkoyama.github.io/rights/"
+  },
   "name": "v0.1.0 — First edition",
   "persistent_id": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#nma-chapter-release-notes-v0.1.0",
+  "provider": {
+    "organization": "NaN — Numerical Methods Atlas",
+    "url": "https://hrkoyama.github.io/numerical-methods-atlas/"
+  },
   "relationships": [],
   "science": [
     "applied-mathematics",
@@ -277,7 +324,7 @@
 
 # v0.1.0 — First edition
 
-Metadata record describing an atlas chapter resource. Source-preserving metadata for chapter release-notes-v0.1.0. See the original record for evidence and limitations.
+NaN metadata entry for the chapter "v0.1.0 — First edition".
 
 ## Identity and scope
 

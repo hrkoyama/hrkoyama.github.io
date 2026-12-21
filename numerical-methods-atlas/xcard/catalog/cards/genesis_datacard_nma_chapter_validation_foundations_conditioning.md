@@ -2,8 +2,19 @@
 {
   "atlas": {
     "description": {
-      "en": "Source-preserving metadata for chapter validation-foundations-conditioning. See the original record for evidence and limitations."
+      "en": "NaN metadata entry for the chapter \"Numerical foundations: conditioning, residuals, convergence and independent references\". Linked methods: Algebraic multigrid / AMG; QR, SVD and least squares; Krylov eigenvalue solvers; Gaussian and adaptive quadrature. Linked equations: This execution’s formulation and conditions; This execution’s formulation and conditions; This execution’s formulation and conditions; This execution’s formulation and conditions. Scope of linked resources: Reuse the earlier MIT-licensed Atlas educational smoothed-aggregation AMG in a separate source release. Matrix-only hierarchy setup uses strength .08, Jacobi smoothing, fixed relative tolerance 10⁻¹⁰ and at most 180 V-cycles. Sine-transform spectral inversion is reference-side only. Linked references: AMG: conditioning, anisotropy, residual and forward error — references and checks; QR/SVD: prescribed spectra, perturbation gain and numerical rank — references and checks; Krylov eigenvalues: cluster subspaces and nonnormal sensitivity — references and checks; Quadrature: narrow peaks, cancellation, endpoints and estimator blind spots — references and checks. Scope of linked resources: Store true residual, forward error, DST agreement, operator complexity and complete histories. Perturb a maximal-eigenmode RHS in the minimal-eigenmode direction and check the predicted relative amplification κ₂ with direct solves. Isotropic runs must converge; the predeclared anisotropy stress policy permits honestly reported budget exhaustion. A one-cycle control detects nonconvergence. Linked code: AMG: conditioning, anisotropy, residual and forward error; QR/SVD: prescribed spectra, perturbation gain and numerical rank; Krylov eigenvalues: cluster subspaces and nonnormal sensitivity; Quadrature: narrow peaks, cancellation, endpoints and estimator blind spots. Scope of linked resources: Separate condition number from anisotropy on SPD systems of 49, 225 and 961 unknowns. Compare analytic spectra, independent sparse direct solutions and DST diagonalization, and measure how residual translates to forward error. Scope of linked resources: The saved validation figure for this execution itself."
     },
+    "discovery_description_sources": [
+      "/atlas/name",
+      "/atlas/records/0/resource_navigation/groups/methods",
+      "/atlas/records/0/resource_navigation/groups/equations",
+      "/atlas/records/0/resource_navigation/groups/equations",
+      "/atlas/records/0/resource_navigation/groups/references",
+      "/atlas/records/0/resource_navigation/groups/references",
+      "/atlas/records/0/resource_navigation/groups/code",
+      "/atlas/records/0/resource_navigation/groups/code",
+      "/atlas/records/0/resource_navigation/groups/figures"
+    ],
     "legacy_id": "validation-foundations-conditioning",
     "metadata_author_scope": "Authors/contact describe the atlas metadata, not authorship of third-party publications or software.",
     "missing_metadata": [
@@ -18,6 +29,9 @@
     "name": {
       "en": "Numerical foundations: conditioning, residuals, convergence and independent references",
       "ja": "基盤手法：条件数・残差・収束と独立参照"
+    },
+    "original_metadata_description": {
+      "en": "Source-preserving metadata for chapter validation-foundations-conditioning. See the original record for evidence and limitations."
     },
     "records": [
       {
@@ -489,7 +503,7 @@
     },
     "verification_scope": "Metadata conversion only. Saved results are inherited evidence; no new scientific execution or full-text review."
   },
-  "description": "Metadata record describing an atlas chapter resource. Source-preserving metadata for chapter validation-foundations-conditioning. See the original record for evidence and limitations.",
+  "description": "NaN metadata entry for the chapter \"Numerical foundations: conditioning, residuals, convergence and independent references\". Linked methods: Algebraic multigrid / AMG; QR, SVD and least squares; Krylov eigenvalue solvers; Gaussian and adaptive quadrature. Linked equations: This execution’s formulation and conditions; This execution’s formulation and conditions; This execution’s formulation and conditions; This execution’s formulation and conditions. Scope of linked resources: Reuse the earlier MIT-licensed Atlas educational smoothed-aggregation AMG in a separate source release. Matrix-only hierarchy setup uses strength .08, Jacobi smoothing, fixed relative tolerance 10⁻¹⁰ and at most 180 V-cycles. Sine-transform spectral inversion is reference-side only. Linked references: AMG: conditioning, anisotropy, residual and forward error — references and checks; QR/SVD: prescribed spectra, perturbation gain and numerical rank — references and checks; Krylov eigenvalues: cluster subspaces and nonnormal sensitivity — references and checks; Quadrature: narrow peaks, cancellation, endpoints and estimator blind spots — references and checks. Scope of linked resources: Store true residual, forward error, DST agreement, operator complexity and complete histories. Perturb a maximal-eigenmode RHS in the minimal-eigenmode direction and check the predicted relative amplification κ₂ with direct solves. Isotropic runs must converge; the predeclared anisotropy stress policy permits honestly reported budget exhaustion. A one-cycle control detects nonconvergence. Linked code: AMG: conditioning, anisotropy, residual and forward error; QR/SVD: prescribed spectra, perturbation gain and numerical rank; Krylov eigenvalues: cluster subspaces and nonnormal sensitivity; Quadrature: narrow peaks, cancellation, endpoints and estimator blind spots. Scope of linked resources: Separate condition number from anisotropy on SPD systems of 49, 225 and 961 unknowns. Compare analytic spectra, independent sparse direct solutions and DST diagonalization, and measure how residual translates to forward error. Scope of linked resources: The saved validation figure for this execution itself.",
   "developed_by": [
     "Hiroshi Koyama (NaN metadata)"
   ],
@@ -502,6 +516,12 @@
         "access_level": "Open"
       }
     },
+    "citation": {
+      "scope": "Metadata entry; underlying sources retain their own authorship and citations.",
+      "title": "Numerical foundations: conditioning, residuals, convergence and independent references",
+      "url": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#nma-chapter-validation-foundations-conditioning"
+    },
+    "coverage": "Resource metadata for chapter validation-foundations-conditioning. Original Japanese/English records and scientific evidence scope are retained.",
     "discoverability": {
       "authors": [
         {
@@ -564,12 +584,13 @@
         "updated_date": "2026-12-21"
       },
       "dataset_description": {
-        "dataset_summary": "Metadata record for chapter validation-foundations-conditioning. Original scientific scope and rights are retained.",
+        "dataset_summary": "NaN metadata entry for the chapter \"Numerical foundations: conditioning, residuals, convergence and independent references\". Linked methods: Algebraic multigrid / AMG; QR, SVD and least squares; Krylov eigenvalue solvers; Gaussian and adaptive quadrature. Linked equations: This execution’s formulation and conditions; This execution’s formulation and conditions; This execution’s formulation and conditions; This execution’s formulation and conditions. Scope of linked resources: Reuse the earlier MIT-licensed Atlas educational smoothed-aggregation AMG in a separate source release. Matrix-only hierarchy setup uses strength .08, Jacobi smoothing, fixed relative tolerance 10⁻¹⁰ and at most 180 V-cycles. Sine-transform spectral inversion is reference-side only. Linked references: AMG: conditioning, anisotropy, residual and forward error — references and checks; QR/SVD: prescribed spectra, perturbation gain and numerical rank — references and checks; Krylov eigenvalues: cluster subspaces and nonnormal sensitivity — references and checks; Quadrature: narrow peaks, cancellation, endpoints and estimator blind spots — references and checks. Scope of linked resources: Store true residual, forward error, DST agreement, operator complexity and complete histories. Perturb a maximal-eigenmode RHS in the minimal-eigenmode direction and check the predicted relative amplification κ₂ with direct solves. Isotropic runs must converge; the predeclared anisotropy stress policy permits honestly reported budget exhaustion. A one-cycle control detects nonconvergence. Linked code: AMG: conditioning, anisotropy, residual and forward error; QR/SVD: prescribed spectra, perturbation gain and numerical rank; Krylov eigenvalues: cluster subspaces and nonnormal sensitivity; Quadrature: narrow peaks, cancellation, endpoints and estimator blind spots. Scope of linked resources: Separate condition number from anisotropy on SPD systems of 49, 225 and 961 unknowns. Compare analytic spectra, independent sparse direct solutions and DST diagonalization, and measure how residual translates to forward error. Scope of linked resources: The saved validation figure for this execution itself.",
         "keywords": [
           "chapter",
           "validation-foundations-conditioning",
           "基盤手法：条件数・残差・収束と独立参照",
-          "Numerical foundations: conditioning, residuals, convergence and independent references"
+          "Numerical foundations: conditioning, residuals, convergence and independent references",
+          "nma-chapter-validation-foundations-conditioning"
         ]
       },
       "dataset_publisher": {
@@ -599,12 +620,36 @@
         "state": "Published"
       }
     },
+    "encoding": "UTF-8",
+    "formats": [
+      "JSON",
+      "Markdown"
+    ],
+    "product_type": "Data",
+    "schema_fields": [
+      "xCard",
+      "id",
+      "name",
+      "description",
+      "science",
+      "keywords",
+      "developed_by",
+      "persistent_id",
+      "relationships",
+      "io_contract",
+      "extension",
+      "atlas"
+    ],
     "supports_accessibility": "Yes",
     "supports_ai_usability": "No",
     "supports_discoverability": "Yes",
     "supports_governed_use": "No",
     "supports_interoperability": "No",
-    "supports_reusability": "No"
+    "supports_reusability": "No",
+    "use_governance": {
+      "policy_url": "https://hrkoyama.github.io/rights/",
+      "scope": "Consult original per-resource terms before reuse. No blanket permission for AI training or third-party redistribution is inferred."
+    }
   },
   "id": "nma-chapter-validation-foundations-conditioning",
   "io_contract": {
@@ -625,11 +670,21 @@
     "chapter",
     "validation-foundations-conditioning",
     "基盤手法：条件数・残差・収束と独立参照",
-    "Numerical foundations: conditioning, residuals, convergence and independent references"
+    "Numerical foundations: conditioning, residuals, convergence and independent references",
+    "nma-chapter-validation-foundations-conditioning"
   ],
   "last_updated": "2026-12-21",
+  "license": {
+    "name": "Per-resource terms; no blanket license asserted",
+    "spdx_id": "NOASSERTION",
+    "url": "https://hrkoyama.github.io/rights/"
+  },
   "name": "Numerical foundations: conditioning, residuals, convergence and independent references",
   "persistent_id": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#nma-chapter-validation-foundations-conditioning",
+  "provider": {
+    "organization": "NaN — Numerical Methods Atlas",
+    "url": "https://hrkoyama.github.io/numerical-methods-atlas/"
+  },
   "relationships": [],
   "science": [
     "applied-mathematics",
@@ -646,7 +701,7 @@
 
 # Numerical foundations: conditioning, residuals, convergence and independent references
 
-Metadata record describing an atlas chapter resource. Source-preserving metadata for chapter validation-foundations-conditioning. See the original record for evidence and limitations.
+NaN metadata entry for the chapter "Numerical foundations: conditioning, residuals, convergence and independent references". Linked methods: Algebraic multigrid / AMG; QR, SVD and least squares; Krylov eigenvalue solvers; Gaussian and adaptive quadrature. Linked equations: This execution’s formulation and conditions; This execution’s formulation and conditions; This execution’s formulation and conditions; This execution’s formulation and conditions. Scope of linked resources: Reuse the earlier MIT-licensed Atlas educational smoothed-aggregation AMG in a separate source release. Matrix-only hierarchy setup uses strength .08, Jacobi smoothing, fixed relative tolerance 10⁻¹⁰ and at most 180 V-cycles. Sine-transform spectral inversion is reference-side only. Linked references: AMG: conditioning, anisotropy, residual and forward error — references and checks; QR/SVD: prescribed spectra, perturbation gain and numerical rank — references and checks; Krylov eigenvalues: cluster subspaces and nonnormal sensitivity — references and checks; Quadrature: narrow peaks, cancellation, endpoints and estimator blind spots — references and checks. Scope of linked resources: Store true residual, forward error, DST agreement, operator complexity and complete histories. Perturb a maximal-eigenmode RHS in the minimal-eigenmode direction and check the predicted relative amplification κ₂ with direct solves. Isotropic runs must converge; the predeclared anisotropy stress policy permits honestly reported budget exhaustion. A one-cycle control detects nonconvergence. Linked code: AMG: conditioning, anisotropy, residual and forward error; QR/SVD: prescribed spectra, perturbation gain and numerical rank; Krylov eigenvalues: cluster subspaces and nonnormal sensitivity; Quadrature: narrow peaks, cancellation, endpoints and estimator blind spots. Scope of linked resources: Separate condition number from anisotropy on SPD systems of 49, 225 and 961 unknowns. Compare analytic spectra, independent sparse direct solutions and DST diagonalization, and measure how residual translates to forward error. Scope of linked resources: The saved validation figure for this execution itself.
 
 ## Identity and scope
 

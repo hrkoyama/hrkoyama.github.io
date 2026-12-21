@@ -2,8 +2,16 @@
 {
   "atlas": {
     "description": {
-      "en": "Source-preserving metadata for problem forward-step. See the original record for evidence and limitations."
+      "en": "NaN metadata entry for the problem \"Mach-3 forward-facing step\". Problem family: fluid. Reading chapter: validation-forward-step. Published availability label: saved-output. Related fixed execution: Mach3 forward step: wall budgets and grid verification. Related execution scope (not a general validation claim): Mach3 forward step: wall budgets and grid verification: Actual2D Euler finite volumes evolve60x20,120x40 and240x80 meshes toT4, comparing separately implemented MUSCL finite-grid references. Actual numerical wall fluxes, including the vertical and horizontal step faces, close all four conserved budgets. Figures and code explicitly use the variant without corner entropy correction."
     },
+    "discovery_description_sources": [
+      "/atlas/name",
+      "/atlas/records/0/group",
+      "/atlas/records/0/chapter",
+      "/atlas/records/0/availability",
+      "/atlas/records/0/supplemental_examples/0/name",
+      "card:NMA-C-000054#/atlas/original_metadata_description/en"
+    ],
     "identity": {
       "current_revision": "00",
       "id": "NMA-P-000046",
@@ -45,6 +53,9 @@
     "name": {
       "en": "Mach-3 forward-facing step",
       "ja": "Mach 3前向きステップ"
+    },
+    "original_metadata_description": {
+      "en": "Source-preserving metadata for problem forward-step. See the original record for evidence and limitations."
     },
     "records": [
       {
@@ -130,7 +141,7 @@
     "urls": {},
     "verification_scope": "Metadata conversion only. Saved results are inherited evidence; no new scientific execution or full-text review."
   },
-  "description": "Metadata record describing an atlas problem resource. Source-preserving metadata for problem forward-step. See the original record for evidence and limitations.",
+  "description": "NaN metadata entry for the problem \"Mach-3 forward-facing step\". Problem family: fluid. Reading chapter: validation-forward-step. Published availability label: saved-output. Related fixed execution: Mach3 forward step: wall budgets and grid verification. Related execution scope (not a general validation claim): Mach3 forward step: wall budgets and grid verification: Actual2D Euler finite volumes evolve60x20,120x40 and240x80 meshes toT4, comparing separately implemented MUSCL finite-grid references. Actual numerical wall fluxes, including the vertical and horizontal step faces, close all four conserved budgets. Figures and code explicitly use the variant without corner entropy correction.",
   "developed_by": [
     "Hiroshi Koyama (NaN metadata)"
   ],
@@ -143,6 +154,12 @@
         "access_level": "Open"
       }
     },
+    "citation": {
+      "scope": "Metadata entry; underlying sources retain their own authorship and citations.",
+      "title": "Mach-3 forward-facing step",
+      "url": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#NMA-P-000046"
+    },
+    "coverage": "Resource metadata for problem forward-step. Original Japanese/English records and scientific evidence scope are retained.",
     "discoverability": {
       "authors": [
         {
@@ -205,12 +222,13 @@
         "updated_date": "2026-12-21"
       },
       "dataset_description": {
-        "dataset_summary": "Metadata record for problem forward-step. Original scientific scope and rights are retained.",
+        "dataset_summary": "NaN metadata entry for the problem \"Mach-3 forward-facing step\". Problem family: fluid. Reading chapter: validation-forward-step. Published availability label: saved-output. Related fixed execution: Mach3 forward step: wall budgets and grid verification. Related execution scope (not a general validation claim): Mach3 forward step: wall budgets and grid verification: Actual2D Euler finite volumes evolve60x20,120x40 and240x80 meshes toT4, comparing separately implemented MUSCL finite-grid references. Actual numerical wall fluxes, including the vertical and horizontal step faces, close all four conserved budgets. Figures and code explicitly use the variant without corner entropy correction.",
         "keywords": [
           "problem",
           "forward-step",
           "Mach 3前向きステップ",
-          "Mach-3 forward-facing step"
+          "Mach-3 forward-facing step",
+          "NMA-P-000046"
         ]
       },
       "dataset_publisher": {
@@ -240,12 +258,36 @@
         "state": "Published"
       }
     },
+    "encoding": "UTF-8",
+    "formats": [
+      "JSON",
+      "Markdown"
+    ],
+    "product_type": "Data",
+    "schema_fields": [
+      "xCard",
+      "id",
+      "name",
+      "description",
+      "science",
+      "keywords",
+      "developed_by",
+      "persistent_id",
+      "relationships",
+      "io_contract",
+      "extension",
+      "atlas"
+    ],
     "supports_accessibility": "Yes",
     "supports_ai_usability": "No",
     "supports_discoverability": "Yes",
     "supports_governed_use": "No",
     "supports_interoperability": "No",
-    "supports_reusability": "No"
+    "supports_reusability": "No",
+    "use_governance": {
+      "policy_url": "https://hrkoyama.github.io/rights/",
+      "scope": "Consult original per-resource terms before reuse. No blanket permission for AI training or third-party redistribution is inferred."
+    }
   },
   "id": "NMA-P-000046",
   "io_contract": {
@@ -266,11 +308,21 @@
     "problem",
     "forward-step",
     "Mach 3前向きステップ",
-    "Mach-3 forward-facing step"
+    "Mach-3 forward-facing step",
+    "NMA-P-000046"
   ],
   "last_updated": "2026-12-21",
+  "license": {
+    "name": "Per-resource terms; no blanket license asserted",
+    "spdx_id": "NOASSERTION",
+    "url": "https://hrkoyama.github.io/rights/"
+  },
   "name": "Mach-3 forward-facing step",
   "persistent_id": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#NMA-P-000046",
+  "provider": {
+    "organization": "NaN — Numerical Methods Atlas",
+    "url": "https://hrkoyama.github.io/numerical-methods-atlas/"
+  },
   "relationships": [
     {
       "target": "NMA-C-000054",
@@ -293,7 +345,7 @@
 
 # Mach-3 forward-facing step
 
-Metadata record describing an atlas problem resource. Source-preserving metadata for problem forward-step. See the original record for evidence and limitations.
+NaN metadata entry for the problem "Mach-3 forward-facing step". Problem family: fluid. Reading chapter: validation-forward-step. Published availability label: saved-output. Related fixed execution: Mach3 forward step: wall budgets and grid verification. Related execution scope (not a general validation claim): Mach3 forward step: wall budgets and grid verification: Actual2D Euler finite volumes evolve60x20,120x40 and240x80 meshes toT4, comparing separately implemented MUSCL finite-grid references. Actual numerical wall fluxes, including the vertical and horizontal step faces, close all four conserved budgets. Figures and code explicitly use the variant without corner entropy correction.
 
 ## Identity and scope
 

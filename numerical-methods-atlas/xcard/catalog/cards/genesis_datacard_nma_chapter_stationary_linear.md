@@ -2,8 +2,14 @@
 {
   "atlas": {
     "description": {
-      "en": "Source-preserving metadata for chapter stationary-linear. See the original record for evidence and limitations."
+      "en": "NaN metadata entry for the chapter \"Thomas, Jacobi, Gauss–Seidel, SOR and multigrid on one Ax=b\". Linked methods: Thomas tridiagonal elimination; Jacobi iteration; Gauss–Seidel iteration; Successive over-relaxation / SOR; Red-black Gauss–Seidel; Geometric multigrid V-cycle. Linked code: 1D Poisson: Dirichlet sine solution and second-order refinement; Poisson PINN: independent grid error; Jacobian-free Newton–Krylov with analytic, central-FD and directional-AD products; Discrete diffusion adjoint and checkpoint replay; Thomas tridiagonal elimination — code and checks; Jacobi iteration — code and checks; Gauss–Seidel iteration — code and checks; Successive over-relaxation / SOR — code and checks; Red-black Gauss–Seidel — code and checks; 2D Poisson: CG, multigrid and P1 FEM; Checkerboard diffusion: shared flux, MG and AMG; Rotated diffusion: full-tensor Q1, MG and AMG; Geometric multigrid V-cycle — code and checks. Scope of linked resources: Use the existing Thomas kernel for −u''=π²sin(πx) with 15/31/63 interior nodes; separately check analytic sin(πx), a recomputed discrete residual and halving-grid refinement."
     },
+    "discovery_description_sources": [
+      "/atlas/name",
+      "/atlas/records/0/resource_navigation/groups/methods",
+      "/atlas/records/0/resource_navigation/groups/code",
+      "/atlas/records/0/resource_navigation/groups/code"
+    ],
     "legacy_id": "stationary-linear",
     "metadata_author_scope": "Authors/contact describe the atlas metadata, not authorship of third-party publications or software.",
     "missing_metadata": [
@@ -18,6 +24,9 @@
     "name": {
       "en": "Thomas, Jacobi, Gauss–Seidel, SOR and multigrid on one Ax=b",
       "ja": "同じAx=bからThomas・Jacobi・Gauss–Seidel・SOR・マルチグリッドを比べる"
+    },
+    "original_metadata_description": {
+      "en": "Source-preserving metadata for chapter stationary-linear. See the original record for evidence and limitations."
     },
     "records": [
       {
@@ -455,7 +464,7 @@
     },
     "verification_scope": "Metadata conversion only. Saved results are inherited evidence; no new scientific execution or full-text review."
   },
-  "description": "Metadata record describing an atlas chapter resource. Source-preserving metadata for chapter stationary-linear. See the original record for evidence and limitations.",
+  "description": "NaN metadata entry for the chapter \"Thomas, Jacobi, Gauss–Seidel, SOR and multigrid on one Ax=b\". Linked methods: Thomas tridiagonal elimination; Jacobi iteration; Gauss–Seidel iteration; Successive over-relaxation / SOR; Red-black Gauss–Seidel; Geometric multigrid V-cycle. Linked code: 1D Poisson: Dirichlet sine solution and second-order refinement; Poisson PINN: independent grid error; Jacobian-free Newton–Krylov with analytic, central-FD and directional-AD products; Discrete diffusion adjoint and checkpoint replay; Thomas tridiagonal elimination — code and checks; Jacobi iteration — code and checks; Gauss–Seidel iteration — code and checks; Successive over-relaxation / SOR — code and checks; Red-black Gauss–Seidel — code and checks; 2D Poisson: CG, multigrid and P1 FEM; Checkerboard diffusion: shared flux, MG and AMG; Rotated diffusion: full-tensor Q1, MG and AMG; Geometric multigrid V-cycle — code and checks. Scope of linked resources: Use the existing Thomas kernel for −u''=π²sin(πx) with 15/31/63 interior nodes; separately check analytic sin(πx), a recomputed discrete residual and halving-grid refinement.",
   "developed_by": [
     "Hiroshi Koyama (NaN metadata)"
   ],
@@ -468,6 +477,12 @@
         "access_level": "Open"
       }
     },
+    "citation": {
+      "scope": "Metadata entry; underlying sources retain their own authorship and citations.",
+      "title": "Thomas, Jacobi, Gauss–Seidel, SOR and multigrid on one Ax=b",
+      "url": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#nma-chapter-stationary-linear"
+    },
+    "coverage": "Resource metadata for chapter stationary-linear. Original Japanese/English records and scientific evidence scope are retained.",
     "discoverability": {
       "authors": [
         {
@@ -530,12 +545,13 @@
         "updated_date": "2026-12-21"
       },
       "dataset_description": {
-        "dataset_summary": "Metadata record for chapter stationary-linear. Original scientific scope and rights are retained.",
+        "dataset_summary": "NaN metadata entry for the chapter \"Thomas, Jacobi, Gauss–Seidel, SOR and multigrid on one Ax=b\". Linked methods: Thomas tridiagonal elimination; Jacobi iteration; Gauss–Seidel iteration; Successive over-relaxation / SOR; Red-black Gauss–Seidel; Geometric multigrid V-cycle. Linked code: 1D Poisson: Dirichlet sine solution and second-order refinement; Poisson PINN: independent grid error; Jacobian-free Newton–Krylov with analytic, central-FD and directional-AD products; Discrete diffusion adjoint and checkpoint replay; Thomas tridiagonal elimination — code and checks; Jacobi iteration — code and checks; Gauss–Seidel iteration — code and checks; Successive over-relaxation / SOR — code and checks; Red-black Gauss–Seidel — code and checks; 2D Poisson: CG, multigrid and P1 FEM; Checkerboard diffusion: shared flux, MG and AMG; Rotated diffusion: full-tensor Q1, MG and AMG; Geometric multigrid V-cycle — code and checks. Scope of linked resources: Use the existing Thomas kernel for −u''=π²sin(πx) with 15/31/63 interior nodes; separately check analytic sin(πx), a recomputed discrete residual and halving-grid refinement.",
         "keywords": [
           "chapter",
           "stationary-linear",
           "同じAx=bからThomas・Jacobi・Gauss–Seidel・SOR・マルチグリッドを比べる",
-          "Thomas, Jacobi, Gauss–Seidel, SOR and multigrid on one Ax=b"
+          "Thomas, Jacobi, Gauss–Seidel, SOR and multigrid on one Ax=b",
+          "nma-chapter-stationary-linear"
         ]
       },
       "dataset_publisher": {
@@ -565,12 +581,36 @@
         "state": "Published"
       }
     },
+    "encoding": "UTF-8",
+    "formats": [
+      "JSON",
+      "Markdown"
+    ],
+    "product_type": "Data",
+    "schema_fields": [
+      "xCard",
+      "id",
+      "name",
+      "description",
+      "science",
+      "keywords",
+      "developed_by",
+      "persistent_id",
+      "relationships",
+      "io_contract",
+      "extension",
+      "atlas"
+    ],
     "supports_accessibility": "Yes",
     "supports_ai_usability": "No",
     "supports_discoverability": "Yes",
     "supports_governed_use": "No",
     "supports_interoperability": "No",
-    "supports_reusability": "No"
+    "supports_reusability": "No",
+    "use_governance": {
+      "policy_url": "https://hrkoyama.github.io/rights/",
+      "scope": "Consult original per-resource terms before reuse. No blanket permission for AI training or third-party redistribution is inferred."
+    }
   },
   "id": "nma-chapter-stationary-linear",
   "io_contract": {
@@ -591,11 +631,21 @@
     "chapter",
     "stationary-linear",
     "同じAx=bからThomas・Jacobi・Gauss–Seidel・SOR・マルチグリッドを比べる",
-    "Thomas, Jacobi, Gauss–Seidel, SOR and multigrid on one Ax=b"
+    "Thomas, Jacobi, Gauss–Seidel, SOR and multigrid on one Ax=b",
+    "nma-chapter-stationary-linear"
   ],
   "last_updated": "2026-12-21",
+  "license": {
+    "name": "Per-resource terms; no blanket license asserted",
+    "spdx_id": "NOASSERTION",
+    "url": "https://hrkoyama.github.io/rights/"
+  },
   "name": "Thomas, Jacobi, Gauss–Seidel, SOR and multigrid on one Ax=b",
   "persistent_id": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#nma-chapter-stationary-linear",
+  "provider": {
+    "organization": "NaN — Numerical Methods Atlas",
+    "url": "https://hrkoyama.github.io/numerical-methods-atlas/"
+  },
   "relationships": [],
   "science": [
     "applied-mathematics",
@@ -612,7 +662,7 @@
 
 # Thomas, Jacobi, Gauss–Seidel, SOR and multigrid on one Ax=b
 
-Metadata record describing an atlas chapter resource. Source-preserving metadata for chapter stationary-linear. See the original record for evidence and limitations.
+NaN metadata entry for the chapter "Thomas, Jacobi, Gauss–Seidel, SOR and multigrid on one Ax=b". Linked methods: Thomas tridiagonal elimination; Jacobi iteration; Gauss–Seidel iteration; Successive over-relaxation / SOR; Red-black Gauss–Seidel; Geometric multigrid V-cycle. Linked code: 1D Poisson: Dirichlet sine solution and second-order refinement; Poisson PINN: independent grid error; Jacobian-free Newton–Krylov with analytic, central-FD and directional-AD products; Discrete diffusion adjoint and checkpoint replay; Thomas tridiagonal elimination — code and checks; Jacobi iteration — code and checks; Gauss–Seidel iteration — code and checks; Successive over-relaxation / SOR — code and checks; Red-black Gauss–Seidel — code and checks; 2D Poisson: CG, multigrid and P1 FEM; Checkerboard diffusion: shared flux, MG and AMG; Rotated diffusion: full-tensor Q1, MG and AMG; Geometric multigrid V-cycle — code and checks. Scope of linked resources: Use the existing Thomas kernel for −u''=π²sin(πx) with 15/31/63 interior nodes; separately check analytic sin(πx), a recomputed discrete residual and halving-grid refinement.
 
 ## Identity and scope
 

@@ -2,8 +2,20 @@
 {
   "atlas": {
     "description": {
-      "en": "Source-preserving metadata for chapter validation-maxwell-lorentz. See the original record for evidence and limitations."
+      "en": "NaN metadata entry for the chapter \"Oblique s/p incidence on a Lorentz-dispersive slab\". Linked methods: Yee finite-difference time-domain method; Two-step leapfrog; Implicit midpoint; Yee finite-difference time-domain method; Two-step leapfrog; Implicit midpoint. Scope of linked resources: Use the single-ky Yee spatial operator and local implicit-midpoint Lorentz ADE. Couple both p-polarized electric components to polarization, and remove incident propagation with a matched vacuum pulse on the same grid. Accumulate direct Ohmic and material-damping work separately from modified energy. Linked equations: Passive Lorentz–Ohmic Maxwell fields; Passive Lorentz–Ohmic Maxwell fields; This execution’s formulation and conditions. Scope of linked resources: A single passive Lorentz pole with positive material energy and direct Ohmic/gamma work. The representative equations are three-dimensional; the implemented solver is the two-dimensional s/p component restriction at one periodic ky. Numerical PML work is not identified with physical dissipation. Use a two-dimensional field restricted to periodic transverse wave number ky = 4 and c = 1. The slab [4, 5] has epsilon_inf = 1.5, delta_epsilon = 0.75, omega_0 = 9, gamma = 0.5 and sigma = 0.04. Outer vacuum ends at PEC caps [-24, 36]; T = 60. Linked references: Oblique s/p incidence on a Lorentz-dispersive slab — references and comparison conditions; Complex oblique Fresnel coefficients and direct Lorentz-slab loss; Complex oblique Fresnel coefficients and direct Lorentz-slab loss; Oblique s/p incidence on a Lorentz-dispersive slab — references and checks; Complex oblique Fresnel coefficients and direct Lorentz-slab loss. Scope of linked resources: Measure omega = 5.1/6/6.9 from 12 actual material/vacuum evolutions across three resolutions and both polarizations. Check an independent finite-window vacuum geometric sum, complex Fresnel coefficients, direct volume dissipation, all-step PEC budgets and final monitor tails. Scope of linked resources: Measure complex r/t, power fractions and direct dissipation from actual finite-pulse evolutions and compare them with complex Fresnel slab references. Linked figures: Oblique s/p incidence on a Lorentz-dispersive slab; Oblique s/p incidence on a Lorentz-dispersive slab. Scope of linked resources: Representative test-problem figure; the problem page records conditions and provenance."
     },
+    "discovery_description_sources": [
+      "/atlas/name",
+      "/atlas/records/0/resource_navigation/groups/methods",
+      "/atlas/records/0/resource_navigation/groups/methods",
+      "/atlas/records/0/resource_navigation/groups/equations",
+      "/atlas/records/0/resource_navigation/groups/equations",
+      "/atlas/records/0/resource_navigation/groups/references",
+      "/atlas/records/0/resource_navigation/groups/references",
+      "/atlas/records/0/resource_navigation/groups/code",
+      "/atlas/records/0/resource_navigation/groups/figures",
+      "/atlas/records/0/resource_navigation/groups/figures"
+    ],
     "legacy_id": "validation-maxwell-lorentz",
     "metadata_author_scope": "Authors/contact describe the atlas metadata, not authorship of third-party publications or software.",
     "missing_metadata": [
@@ -18,6 +30,9 @@
     "name": {
       "en": "Oblique s/p incidence on a Lorentz-dispersive slab",
       "ja": "Lorentz分散板へのs/p斜め入射"
+    },
+    "original_metadata_description": {
+      "en": "Source-preserving metadata for chapter validation-maxwell-lorentz. See the original record for evidence and limitations."
     },
     "records": [
       {
@@ -422,7 +437,7 @@
     },
     "verification_scope": "Metadata conversion only. Saved results are inherited evidence; no new scientific execution or full-text review."
   },
-  "description": "Metadata record describing an atlas chapter resource. Source-preserving metadata for chapter validation-maxwell-lorentz. See the original record for evidence and limitations.",
+  "description": "NaN metadata entry for the chapter \"Oblique s/p incidence on a Lorentz-dispersive slab\". Linked methods: Yee finite-difference time-domain method; Two-step leapfrog; Implicit midpoint; Yee finite-difference time-domain method; Two-step leapfrog; Implicit midpoint. Scope of linked resources: Use the single-ky Yee spatial operator and local implicit-midpoint Lorentz ADE. Couple both p-polarized electric components to polarization, and remove incident propagation with a matched vacuum pulse on the same grid. Accumulate direct Ohmic and material-damping work separately from modified energy. Linked equations: Passive Lorentz–Ohmic Maxwell fields; Passive Lorentz–Ohmic Maxwell fields; This execution’s formulation and conditions. Scope of linked resources: A single passive Lorentz pole with positive material energy and direct Ohmic/gamma work. The representative equations are three-dimensional; the implemented solver is the two-dimensional s/p component restriction at one periodic ky. Numerical PML work is not identified with physical dissipation. Use a two-dimensional field restricted to periodic transverse wave number ky = 4 and c = 1. The slab [4, 5] has epsilon_inf = 1.5, delta_epsilon = 0.75, omega_0 = 9, gamma = 0.5 and sigma = 0.04. Outer vacuum ends at PEC caps [-24, 36]; T = 60. Linked references: Oblique s/p incidence on a Lorentz-dispersive slab — references and comparison conditions; Complex oblique Fresnel coefficients and direct Lorentz-slab loss; Complex oblique Fresnel coefficients and direct Lorentz-slab loss; Oblique s/p incidence on a Lorentz-dispersive slab — references and checks; Complex oblique Fresnel coefficients and direct Lorentz-slab loss. Scope of linked resources: Measure omega = 5.1/6/6.9 from 12 actual material/vacuum evolutions across three resolutions and both polarizations. Check an independent finite-window vacuum geometric sum, complex Fresnel coefficients, direct volume dissipation, all-step PEC budgets and final monitor tails. Scope of linked resources: Measure complex r/t, power fractions and direct dissipation from actual finite-pulse evolutions and compare them with complex Fresnel slab references. Linked figures: Oblique s/p incidence on a Lorentz-dispersive slab; Oblique s/p incidence on a Lorentz-dispersive slab. Scope of linked resources: Representative test-problem figure; the problem page records conditions and provenance.",
   "developed_by": [
     "Hiroshi Koyama (NaN metadata)"
   ],
@@ -435,6 +450,12 @@
         "access_level": "Open"
       }
     },
+    "citation": {
+      "scope": "Metadata entry; underlying sources retain their own authorship and citations.",
+      "title": "Oblique s/p incidence on a Lorentz-dispersive slab",
+      "url": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#nma-chapter-validation-maxwell-lorentz"
+    },
+    "coverage": "Resource metadata for chapter validation-maxwell-lorentz. Original Japanese/English records and scientific evidence scope are retained.",
     "discoverability": {
       "authors": [
         {
@@ -497,12 +518,13 @@
         "updated_date": "2026-12-21"
       },
       "dataset_description": {
-        "dataset_summary": "Metadata record for chapter validation-maxwell-lorentz. Original scientific scope and rights are retained.",
+        "dataset_summary": "NaN metadata entry for the chapter \"Oblique s/p incidence on a Lorentz-dispersive slab\". Linked methods: Yee finite-difference time-domain method; Two-step leapfrog; Implicit midpoint; Yee finite-difference time-domain method; Two-step leapfrog; Implicit midpoint. Scope of linked resources: Use the single-ky Yee spatial operator and local implicit-midpoint Lorentz ADE. Couple both p-polarized electric components to polarization, and remove incident propagation with a matched vacuum pulse on the same grid. Accumulate direct Ohmic and material-damping work separately from modified energy. Linked equations: Passive Lorentz–Ohmic Maxwell fields; Passive Lorentz–Ohmic Maxwell fields; This execution’s formulation and conditions. Scope of linked resources: A single passive Lorentz pole with positive material energy and direct Ohmic/gamma work. The representative equations are three-dimensional; the implemented solver is the two-dimensional s/p component restriction at one periodic ky. Numerical PML work is not identified with physical dissipation. Use a two-dimensional field restricted to periodic transverse wave number ky = 4 and c = 1. The slab [4, 5] has epsilon_inf = 1.5, delta_epsilon = 0.75, omega_0 = 9, gamma = 0.5 and sigma = 0.04. Outer vacuum ends at PEC caps [-24, 36]; T = 60. Linked references: Oblique s/p incidence on a Lorentz-dispersive slab — references and comparison conditions; Complex oblique Fresnel coefficients and direct Lorentz-slab loss; Complex oblique Fresnel coefficients and direct Lorentz-slab loss; Oblique s/p incidence on a Lorentz-dispersive slab — references and checks; Complex oblique Fresnel coefficients and direct Lorentz-slab loss. Scope of linked resources: Measure omega = 5.1/6/6.9 from 12 actual material/vacuum evolutions across three resolutions and both polarizations. Check an independent finite-window vacuum geometric sum, complex Fresnel coefficients, direct volume dissipation, all-step PEC budgets and final monitor tails. Scope of linked resources: Measure complex r/t, power fractions and direct dissipation from actual finite-pulse evolutions and compare them with complex Fresnel slab references. Linked figures: Oblique s/p incidence on a Lorentz-dispersive slab; Oblique s/p incidence on a Lorentz-dispersive slab. Scope of linked resources: Representative test-problem figure; the problem page records conditions and provenance.",
         "keywords": [
           "chapter",
           "validation-maxwell-lorentz",
           "Lorentz分散板へのs/p斜め入射",
-          "Oblique s/p incidence on a Lorentz-dispersive slab"
+          "Oblique s/p incidence on a Lorentz-dispersive slab",
+          "nma-chapter-validation-maxwell-lorentz"
         ]
       },
       "dataset_publisher": {
@@ -532,12 +554,36 @@
         "state": "Published"
       }
     },
+    "encoding": "UTF-8",
+    "formats": [
+      "JSON",
+      "Markdown"
+    ],
+    "product_type": "Data",
+    "schema_fields": [
+      "xCard",
+      "id",
+      "name",
+      "description",
+      "science",
+      "keywords",
+      "developed_by",
+      "persistent_id",
+      "relationships",
+      "io_contract",
+      "extension",
+      "atlas"
+    ],
     "supports_accessibility": "Yes",
     "supports_ai_usability": "No",
     "supports_discoverability": "Yes",
     "supports_governed_use": "No",
     "supports_interoperability": "No",
-    "supports_reusability": "No"
+    "supports_reusability": "No",
+    "use_governance": {
+      "policy_url": "https://hrkoyama.github.io/rights/",
+      "scope": "Consult original per-resource terms before reuse. No blanket permission for AI training or third-party redistribution is inferred."
+    }
   },
   "id": "nma-chapter-validation-maxwell-lorentz",
   "io_contract": {
@@ -558,11 +604,21 @@
     "chapter",
     "validation-maxwell-lorentz",
     "Lorentz分散板へのs/p斜め入射",
-    "Oblique s/p incidence on a Lorentz-dispersive slab"
+    "Oblique s/p incidence on a Lorentz-dispersive slab",
+    "nma-chapter-validation-maxwell-lorentz"
   ],
   "last_updated": "2026-12-21",
+  "license": {
+    "name": "Per-resource terms; no blanket license asserted",
+    "spdx_id": "NOASSERTION",
+    "url": "https://hrkoyama.github.io/rights/"
+  },
   "name": "Oblique s/p incidence on a Lorentz-dispersive slab",
   "persistent_id": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#nma-chapter-validation-maxwell-lorentz",
+  "provider": {
+    "organization": "NaN — Numerical Methods Atlas",
+    "url": "https://hrkoyama.github.io/numerical-methods-atlas/"
+  },
   "relationships": [],
   "science": [
     "applied-mathematics",
@@ -579,7 +635,7 @@
 
 # Oblique s/p incidence on a Lorentz-dispersive slab
 
-Metadata record describing an atlas chapter resource. Source-preserving metadata for chapter validation-maxwell-lorentz. See the original record for evidence and limitations.
+NaN metadata entry for the chapter "Oblique s/p incidence on a Lorentz-dispersive slab". Linked methods: Yee finite-difference time-domain method; Two-step leapfrog; Implicit midpoint; Yee finite-difference time-domain method; Two-step leapfrog; Implicit midpoint. Scope of linked resources: Use the single-ky Yee spatial operator and local implicit-midpoint Lorentz ADE. Couple both p-polarized electric components to polarization, and remove incident propagation with a matched vacuum pulse on the same grid. Accumulate direct Ohmic and material-damping work separately from modified energy. Linked equations: Passive Lorentz–Ohmic Maxwell fields; Passive Lorentz–Ohmic Maxwell fields; This execution’s formulation and conditions. Scope of linked resources: A single passive Lorentz pole with positive material energy and direct Ohmic/gamma work. The representative equations are three-dimensional; the implemented solver is the two-dimensional s/p component restriction at one periodic ky. Numerical PML work is not identified with physical dissipation. Use a two-dimensional field restricted to periodic transverse wave number ky = 4 and c = 1. The slab [4, 5] has epsilon_inf = 1.5, delta_epsilon = 0.75, omega_0 = 9, gamma = 0.5 and sigma = 0.04. Outer vacuum ends at PEC caps [-24, 36]; T = 60. Linked references: Oblique s/p incidence on a Lorentz-dispersive slab — references and comparison conditions; Complex oblique Fresnel coefficients and direct Lorentz-slab loss; Complex oblique Fresnel coefficients and direct Lorentz-slab loss; Oblique s/p incidence on a Lorentz-dispersive slab — references and checks; Complex oblique Fresnel coefficients and direct Lorentz-slab loss. Scope of linked resources: Measure omega = 5.1/6/6.9 from 12 actual material/vacuum evolutions across three resolutions and both polarizations. Check an independent finite-window vacuum geometric sum, complex Fresnel coefficients, direct volume dissipation, all-step PEC budgets and final monitor tails. Scope of linked resources: Measure complex r/t, power fractions and direct dissipation from actual finite-pulse evolutions and compare them with complex Fresnel slab references. Linked figures: Oblique s/p incidence on a Lorentz-dispersive slab; Oblique s/p incidence on a Lorentz-dispersive slab. Scope of linked resources: Representative test-problem figure; the problem page records conditions and provenance.
 
 ## Identity and scope
 

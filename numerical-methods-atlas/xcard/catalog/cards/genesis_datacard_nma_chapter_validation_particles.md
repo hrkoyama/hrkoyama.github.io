@@ -2,8 +2,21 @@
 {
   "atlas": {
     "description": {
-      "en": "Source-preserving metadata for chapter validation-particles. See the original record for evidence and limitations."
+      "en": "NaN metadata entry for the chapter \"Particles, electrostatics, kinetic and radiative transport\". Linked methods: Ewald summation; Particle mesh Ewald / PME; Smooth particle mesh Ewald / SPME; Fast multipole translations; Particle-in-cell / PIC; Cloud-in-cell assignment and interpolation; Velocity Verlet / particle leapfrog; DSMC and kinetic transport; Radiation transport and moment methods; Ewald summation; Particle mesh Ewald / PME; Smooth particle mesh Ewald / SPME; Fast multipole translations; Particle-in-cell / PIC; DSMC and kinetic transport; Radiation transport and moment methods. Scope of linked resources: Methods from explicitly bound supplementary examples and, where present, the common execution example. No release for a different problem is borrowed. Linked equations: Poisson / Laplace equations; Poisson / Laplace equations; Poisson / Laplace equations; Electrostatic Vlasov–Poisson equations; This execution’s formulation and conditions; This execution’s formulation and conditions; This execution’s formulation and conditions; This execution’s formulation and conditions; This execution’s formulation and conditions; This execution’s formulation and conditions. Scope of linked resources: Elliptic boundary-value problems: check sign conventions, iterative solvers, sparse matrices and boundaries. The link is the electrostatic Poisson/Laplace field. This is neutral periodic Coulomb Ewald/PME, not an interchange of gravitational masses, signs or boundaries. Linked references: Neutral periodic charges: Ewald and smooth PME — references and comparison conditions; 2D logarithmic FMM with M2M, M2L and L2L — references and comparison conditions; Cold-plasma oscillation with electrostatic CIC PIC — references and comparison conditions; Independently coded PIC spatial pipeline; Conservation and Maxwell relaxation in a homogeneous DSMC collision component — references and comparison conditions; Discrete-ordinate radiation transport through an absorbing slab — references and comparison conditions; Neutral-cell Ewald sums and an independent theta integral — references and checks; Mesh/order convergence of B-spline smooth PME — references and checks; 2D logarithmic FMM with M2M, M2L and L2L — references and checks; Cold-plasma oscillation with electrostatic CIC PIC — references and checks; Independently coded PIC spatial pipeline; Conservation and Maxwell relaxation in a homogeneous DSMC collision component — references and checks; Discrete-ordinate radiation transport through an absorbing slab — references and checks. Scope of linked resources: Check converged Ewald sums for identical neutral periodic charges/conventions, force finite differences and cutoff/mesh refinement. Boundaries and interactions differ from isolated gravitational direct sums. The companion compares energy and every force for the same neutral eight-charge cubic tin-foil cell against a separately implemented theta integral and its own refinement. SPME uses B-spline energy gradients; original Lagrange PME and exact momentum conservation are not claimed. Linked code: Neutral-cell Ewald sums and an independent theta integral; Mesh/order convergence of B-spline smooth PME; Ewald: asymmetric-cell energies and forces versus independent theta integration; SPME: mesh, interpolation order, mesh phase and conservation; 2D logarithmic FMM with M2M, M2L and L2L; FMM: direct and analytic references, order and tree depth; Cold-plasma oscillation with electrostatic CIC PIC; PIC: mesh/time convergence, invariants and particle noise; Independently coded PIC spatial pipeline; Conservation and Maxwell relaxation in a homogeneous DSMC collision component; DSMC collision component: finite-N equilibrium, invariants and statistical error; Discrete-ordinate radiation transport through an absorbing slab; Radiation transport: space/angle convergence and photon statistics. Scope of linked resources: Implement real-space, reciprocal-space and self Ewald terms for neutral 3D periodic Coulomb charges; vary splitting and cutoffs. Linked figures: Neutral periodic charges: Ewald and smooth PME; 2D logarithmic FMM with M2M, M2L and L2L; Cold-plasma oscillation with electrostatic CIC PIC; Conservation and Maxwell relaxation in a homogeneous DSMC collision component; Discrete-ordinate radiation transport through an absorbing slab; Neutral-cell Ewald sums and an independent theta integral; Mesh/order convergence of B-spline smooth PME; 2D logarithmic FMM with M2M, M2L and L2L; Cold-plasma oscillation with electrostatic CIC PIC; Conservation and Maxwell relaxation in a homogeneous DSMC collision component; Discrete-ordinate radiation transport through an absorbing slab. Scope of linked resources: Representative test-problem figure; the problem page records conditions and provenance."
     },
+    "discovery_description_sources": [
+      "/atlas/name",
+      "/atlas/records/0/resource_navigation/groups/methods",
+      "/atlas/records/0/resource_navigation/groups/methods",
+      "/atlas/records/0/resource_navigation/groups/equations",
+      "/atlas/records/0/resource_navigation/groups/equations",
+      "/atlas/records/0/resource_navigation/groups/references",
+      "/atlas/records/0/resource_navigation/groups/references",
+      "/atlas/records/0/resource_navigation/groups/code",
+      "/atlas/records/0/resource_navigation/groups/code",
+      "/atlas/records/0/resource_navigation/groups/figures",
+      "/atlas/records/0/resource_navigation/groups/figures"
+    ],
     "legacy_id": "validation-particles",
     "metadata_author_scope": "Authors/contact describe the atlas metadata, not authorship of third-party publications or software.",
     "missing_metadata": [
@@ -18,6 +31,9 @@
     "name": {
       "en": "Particles, electrostatics, kinetic and radiative transport",
       "ja": "粒子・静電場・運動論・輻射輸送"
+    },
+    "original_metadata_description": {
+      "en": "Source-preserving metadata for chapter validation-particles. See the original record for evidence and limitations."
     },
     "records": [
       {
@@ -1288,7 +1304,7 @@
     },
     "verification_scope": "Metadata conversion only. Saved results are inherited evidence; no new scientific execution or full-text review."
   },
-  "description": "Metadata record describing an atlas chapter resource. Source-preserving metadata for chapter validation-particles. See the original record for evidence and limitations.",
+  "description": "NaN metadata entry for the chapter \"Particles, electrostatics, kinetic and radiative transport\". Linked methods: Ewald summation; Particle mesh Ewald / PME; Smooth particle mesh Ewald / SPME; Fast multipole translations; Particle-in-cell / PIC; Cloud-in-cell assignment and interpolation; Velocity Verlet / particle leapfrog; DSMC and kinetic transport; Radiation transport and moment methods; Ewald summation; Particle mesh Ewald / PME; Smooth particle mesh Ewald / SPME; Fast multipole translations; Particle-in-cell / PIC; DSMC and kinetic transport; Radiation transport and moment methods. Scope of linked resources: Methods from explicitly bound supplementary examples and, where present, the common execution example. No release for a different problem is borrowed. Linked equations: Poisson / Laplace equations; Poisson / Laplace equations; Poisson / Laplace equations; Electrostatic Vlasov–Poisson equations; This execution’s formulation and conditions; This execution’s formulation and conditions; This execution’s formulation and conditions; This execution’s formulation and conditions; This execution’s formulation and conditions; This execution’s formulation and conditions. Scope of linked resources: Elliptic boundary-value problems: check sign conventions, iterative solvers, sparse matrices and boundaries. The link is the electrostatic Poisson/Laplace field. This is neutral periodic Coulomb Ewald/PME, not an interchange of gravitational masses, signs or boundaries. Linked references: Neutral periodic charges: Ewald and smooth PME — references and comparison conditions; 2D logarithmic FMM with M2M, M2L and L2L — references and comparison conditions; Cold-plasma oscillation with electrostatic CIC PIC — references and comparison conditions; Independently coded PIC spatial pipeline; Conservation and Maxwell relaxation in a homogeneous DSMC collision component — references and comparison conditions; Discrete-ordinate radiation transport through an absorbing slab — references and comparison conditions; Neutral-cell Ewald sums and an independent theta integral — references and checks; Mesh/order convergence of B-spline smooth PME — references and checks; 2D logarithmic FMM with M2M, M2L and L2L — references and checks; Cold-plasma oscillation with electrostatic CIC PIC — references and checks; Independently coded PIC spatial pipeline; Conservation and Maxwell relaxation in a homogeneous DSMC collision component — references and checks; Discrete-ordinate radiation transport through an absorbing slab — references and checks. Scope of linked resources: Check converged Ewald sums for identical neutral periodic charges/conventions, force finite differences and cutoff/mesh refinement. Boundaries and interactions differ from isolated gravitational direct sums. The companion compares energy and every force for the same neutral eight-charge cubic tin-foil cell against a separately implemented theta integral and its own refinement. SPME uses B-spline energy gradients; original Lagrange PME and exact momentum conservation are not claimed. Linked code: Neutral-cell Ewald sums and an independent theta integral; Mesh/order convergence of B-spline smooth PME; Ewald: asymmetric-cell energies and forces versus independent theta integration; SPME: mesh, interpolation order, mesh phase and conservation; 2D logarithmic FMM with M2M, M2L and L2L; FMM: direct and analytic references, order and tree depth; Cold-plasma oscillation with electrostatic CIC PIC; PIC: mesh/time convergence, invariants and particle noise; Independently coded PIC spatial pipeline; Conservation and Maxwell relaxation in a homogeneous DSMC collision component; DSMC collision component: finite-N equilibrium, invariants and statistical error; Discrete-ordinate radiation transport through an absorbing slab; Radiation transport: space/angle convergence and photon statistics. Scope of linked resources: Implement real-space, reciprocal-space and self Ewald terms for neutral 3D periodic Coulomb charges; vary splitting and cutoffs. Linked figures: Neutral periodic charges: Ewald and smooth PME; 2D logarithmic FMM with M2M, M2L and L2L; Cold-plasma oscillation with electrostatic CIC PIC; Conservation and Maxwell relaxation in a homogeneous DSMC collision component; Discrete-ordinate radiation transport through an absorbing slab; Neutral-cell Ewald sums and an independent theta integral; Mesh/order convergence of B-spline smooth PME; 2D logarithmic FMM with M2M, M2L and L2L; Cold-plasma oscillation with electrostatic CIC PIC; Conservation and Maxwell relaxation in a homogeneous DSMC collision component; Discrete-ordinate radiation transport through an absorbing slab. Scope of linked resources: Representative test-problem figure; the problem page records conditions and provenance.",
   "developed_by": [
     "Hiroshi Koyama (NaN metadata)"
   ],
@@ -1301,6 +1317,12 @@
         "access_level": "Open"
       }
     },
+    "citation": {
+      "scope": "Metadata entry; underlying sources retain their own authorship and citations.",
+      "title": "Particles, electrostatics, kinetic and radiative transport",
+      "url": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#nma-chapter-validation-particles"
+    },
+    "coverage": "Resource metadata for chapter validation-particles. Original Japanese/English records and scientific evidence scope are retained.",
     "discoverability": {
       "authors": [
         {
@@ -1363,12 +1385,13 @@
         "updated_date": "2026-12-21"
       },
       "dataset_description": {
-        "dataset_summary": "Metadata record for chapter validation-particles. Original scientific scope and rights are retained.",
+        "dataset_summary": "NaN metadata entry for the chapter \"Particles, electrostatics, kinetic and radiative transport\". Linked methods: Ewald summation; Particle mesh Ewald / PME; Smooth particle mesh Ewald / SPME; Fast multipole translations; Particle-in-cell / PIC; Cloud-in-cell assignment and interpolation; Velocity Verlet / particle leapfrog; DSMC and kinetic transport; Radiation transport and moment methods; Ewald summation; Particle mesh Ewald / PME; Smooth particle mesh Ewald / SPME; Fast multipole translations; Particle-in-cell / PIC; DSMC and kinetic transport; Radiation transport and moment methods. Scope of linked resources: Methods from explicitly bound supplementary examples and, where present, the common execution example. No release for a different problem is borrowed. Linked equations: Poisson / Laplace equations; Poisson / Laplace equations; Poisson / Laplace equations; Electrostatic Vlasov–Poisson equations; This execution’s formulation and conditions; This execution’s formulation and conditions; This execution’s formulation and conditions; This execution’s formulation and conditions; This execution’s formulation and conditions; This execution’s formulation and conditions. Scope of linked resources: Elliptic boundary-value problems: check sign conventions, iterative solvers, sparse matrices and boundaries. The link is the electrostatic Poisson/Laplace field. This is neutral periodic Coulomb Ewald/PME, not an interchange of gravitational masses, signs or boundaries. Linked references: Neutral periodic charges: Ewald and smooth PME — references and comparison conditions; 2D logarithmic FMM with M2M, M2L and L2L — references and comparison conditions; Cold-plasma oscillation with electrostatic CIC PIC — references and comparison conditions; Independently coded PIC spatial pipeline; Conservation and Maxwell relaxation in a homogeneous DSMC collision component — references and comparison conditions; Discrete-ordinate radiation transport through an absorbing slab — references and comparison conditions; Neutral-cell Ewald sums and an independent theta integral — references and checks; Mesh/order convergence of B-spline smooth PME — references and checks; 2D logarithmic FMM with M2M, M2L and L2L — references and checks; Cold-plasma oscillation with electrostatic CIC PIC — references and checks; Independently coded PIC spatial pipeline; Conservation and Maxwell relaxation in a homogeneous DSMC collision component — references and checks; Discrete-ordinate radiation transport through an absorbing slab — references and checks. Scope of linked resources: Check converged Ewald sums for identical neutral periodic charges/conventions, force finite differences and cutoff/mesh refinement. Boundaries and interactions differ from isolated gravitational direct sums. The companion compares energy and every force for the same neutral eight-charge cubic tin-foil cell against a separately implemented theta integral and its own refinement. SPME uses B-spline energy gradients; original Lagrange PME and exact momentum conservation are not claimed. Linked code: Neutral-cell Ewald sums and an independent theta integral; Mesh/order convergence of B-spline smooth PME; Ewald: asymmetric-cell energies and forces versus independent theta integration; SPME: mesh, interpolation order, mesh phase and conservation; 2D logarithmic FMM with M2M, M2L and L2L; FMM: direct and analytic references, order and tree depth; Cold-plasma oscillation with electrostatic CIC PIC; PIC: mesh/time convergence, invariants and particle noise; Independently coded PIC spatial pipeline; Conservation and Maxwell relaxation in a homogeneous DSMC collision component; DSMC collision component: finite-N equilibrium, invariants and statistical error; Discrete-ordinate radiation transport through an absorbing slab; Radiation transport: space/angle convergence and photon statistics. Scope of linked resources: Implement real-space, reciprocal-space and self Ewald terms for neutral 3D periodic Coulomb charges; vary splitting and cutoffs. Linked figures: Neutral periodic charges: Ewald and smooth PME; 2D logarithmic FMM with M2M, M2L and L2L; Cold-plasma oscillation with electrostatic CIC PIC; Conservation and Maxwell relaxation in a homogeneous DSMC collision component; Discrete-ordinate radiation transport through an absorbing slab; Neutral-cell Ewald sums and an independent theta integral; Mesh/order convergence of B-spline smooth PME; 2D logarithmic FMM with M2M, M2L and L2L; Cold-plasma oscillation with electrostatic CIC PIC; Conservation and Maxwell relaxation in a homogeneous DSMC collision component; Discrete-ordinate radiation transport through an absorbing slab. Scope of linked resources: Representative test-problem figure; the problem page records conditions and provenance.",
         "keywords": [
           "chapter",
           "validation-particles",
           "粒子・静電場・運動論・輻射輸送",
-          "Particles, electrostatics, kinetic and radiative transport"
+          "Particles, electrostatics, kinetic and radiative transport",
+          "nma-chapter-validation-particles"
         ]
       },
       "dataset_publisher": {
@@ -1398,12 +1421,36 @@
         "state": "Published"
       }
     },
+    "encoding": "UTF-8",
+    "formats": [
+      "JSON",
+      "Markdown"
+    ],
+    "product_type": "Data",
+    "schema_fields": [
+      "xCard",
+      "id",
+      "name",
+      "description",
+      "science",
+      "keywords",
+      "developed_by",
+      "persistent_id",
+      "relationships",
+      "io_contract",
+      "extension",
+      "atlas"
+    ],
     "supports_accessibility": "Yes",
     "supports_ai_usability": "No",
     "supports_discoverability": "Yes",
     "supports_governed_use": "No",
     "supports_interoperability": "No",
-    "supports_reusability": "No"
+    "supports_reusability": "No",
+    "use_governance": {
+      "policy_url": "https://hrkoyama.github.io/rights/",
+      "scope": "Consult original per-resource terms before reuse. No blanket permission for AI training or third-party redistribution is inferred."
+    }
   },
   "id": "nma-chapter-validation-particles",
   "io_contract": {
@@ -1424,11 +1471,21 @@
     "chapter",
     "validation-particles",
     "粒子・静電場・運動論・輻射輸送",
-    "Particles, electrostatics, kinetic and radiative transport"
+    "Particles, electrostatics, kinetic and radiative transport",
+    "nma-chapter-validation-particles"
   ],
   "last_updated": "2026-12-21",
+  "license": {
+    "name": "Per-resource terms; no blanket license asserted",
+    "spdx_id": "NOASSERTION",
+    "url": "https://hrkoyama.github.io/rights/"
+  },
   "name": "Particles, electrostatics, kinetic and radiative transport",
   "persistent_id": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#nma-chapter-validation-particles",
+  "provider": {
+    "organization": "NaN — Numerical Methods Atlas",
+    "url": "https://hrkoyama.github.io/numerical-methods-atlas/"
+  },
   "relationships": [],
   "science": [
     "applied-mathematics",
@@ -1445,7 +1502,7 @@
 
 # Particles, electrostatics, kinetic and radiative transport
 
-Metadata record describing an atlas chapter resource. Source-preserving metadata for chapter validation-particles. See the original record for evidence and limitations.
+NaN metadata entry for the chapter "Particles, electrostatics, kinetic and radiative transport". Linked methods: Ewald summation; Particle mesh Ewald / PME; Smooth particle mesh Ewald / SPME; Fast multipole translations; Particle-in-cell / PIC; Cloud-in-cell assignment and interpolation; Velocity Verlet / particle leapfrog; DSMC and kinetic transport; Radiation transport and moment methods; Ewald summation; Particle mesh Ewald / PME; Smooth particle mesh Ewald / SPME; Fast multipole translations; Particle-in-cell / PIC; DSMC and kinetic transport; Radiation transport and moment methods. Scope of linked resources: Methods from explicitly bound supplementary examples and, where present, the common execution example. No release for a different problem is borrowed. Linked equations: Poisson / Laplace equations; Poisson / Laplace equations; Poisson / Laplace equations; Electrostatic Vlasov–Poisson equations; This execution’s formulation and conditions; This execution’s formulation and conditions; This execution’s formulation and conditions; This execution’s formulation and conditions; This execution’s formulation and conditions; This execution’s formulation and conditions. Scope of linked resources: Elliptic boundary-value problems: check sign conventions, iterative solvers, sparse matrices and boundaries. The link is the electrostatic Poisson/Laplace field. This is neutral periodic Coulomb Ewald/PME, not an interchange of gravitational masses, signs or boundaries. Linked references: Neutral periodic charges: Ewald and smooth PME — references and comparison conditions; 2D logarithmic FMM with M2M, M2L and L2L — references and comparison conditions; Cold-plasma oscillation with electrostatic CIC PIC — references and comparison conditions; Independently coded PIC spatial pipeline; Conservation and Maxwell relaxation in a homogeneous DSMC collision component — references and comparison conditions; Discrete-ordinate radiation transport through an absorbing slab — references and comparison conditions; Neutral-cell Ewald sums and an independent theta integral — references and checks; Mesh/order convergence of B-spline smooth PME — references and checks; 2D logarithmic FMM with M2M, M2L and L2L — references and checks; Cold-plasma oscillation with electrostatic CIC PIC — references and checks; Independently coded PIC spatial pipeline; Conservation and Maxwell relaxation in a homogeneous DSMC collision component — references and checks; Discrete-ordinate radiation transport through an absorbing slab — references and checks. Scope of linked resources: Check converged Ewald sums for identical neutral periodic charges/conventions, force finite differences and cutoff/mesh refinement. Boundaries and interactions differ from isolated gravitational direct sums. The companion compares energy and every force for the same neutral eight-charge cubic tin-foil cell against a separately implemented theta integral and its own refinement. SPME uses B-spline energy gradients; original Lagrange PME and exact momentum conservation are not claimed. Linked code: Neutral-cell Ewald sums and an independent theta integral; Mesh/order convergence of B-spline smooth PME; Ewald: asymmetric-cell energies and forces versus independent theta integration; SPME: mesh, interpolation order, mesh phase and conservation; 2D logarithmic FMM with M2M, M2L and L2L; FMM: direct and analytic references, order and tree depth; Cold-plasma oscillation with electrostatic CIC PIC; PIC: mesh/time convergence, invariants and particle noise; Independently coded PIC spatial pipeline; Conservation and Maxwell relaxation in a homogeneous DSMC collision component; DSMC collision component: finite-N equilibrium, invariants and statistical error; Discrete-ordinate radiation transport through an absorbing slab; Radiation transport: space/angle convergence and photon statistics. Scope of linked resources: Implement real-space, reciprocal-space and self Ewald terms for neutral 3D periodic Coulomb charges; vary splitting and cutoffs. Linked figures: Neutral periodic charges: Ewald and smooth PME; 2D logarithmic FMM with M2M, M2L and L2L; Cold-plasma oscillation with electrostatic CIC PIC; Conservation and Maxwell relaxation in a homogeneous DSMC collision component; Discrete-ordinate radiation transport through an absorbing slab; Neutral-cell Ewald sums and an independent theta integral; Mesh/order convergence of B-spline smooth PME; 2D logarithmic FMM with M2M, M2L and L2L; Cold-plasma oscillation with electrostatic CIC PIC; Conservation and Maxwell relaxation in a homogeneous DSMC collision component; Discrete-ordinate radiation transport through an absorbing slab. Scope of linked resources: Representative test-problem figure; the problem page records conditions and provenance.
 
 ## Identity and scope
 

@@ -3,8 +3,14 @@
   "atlas": {
     "bibliographic_key": "10.1016/j.jcp.2022.111747",
     "description": {
-      "en": "Introduction PDFpp1–3 on independent HO/LO discretizations, finite-mesh moment differences and conservation; no numerical tables adopted. Unread limits: No claim of reproducing high-orderDG, preconditioner performance or large-mesh studies."
+      "en": "Metadata record describing an atlas bibliography resource. Introduction PDFpp1–3 on independent HO/LO discretizations, finite-mesh moment differences and conservation; no numerical tables adopted. Unread limits: No claim of reproducing high-orderDG, preconditioner performance or large-mesh studies. Authors as recorded: Samuel Olivier and Will Pazner and Terry S. Haut and Ben C. Yee. Publication year: 2023. DOI: 10.1016/j.jcp.2022.111747. This is a bibliographic metadata record; it does not grant access or assert reproduction of the cited work."
     },
+    "discovery_description_sources": [
+      "/atlas/name",
+      "/atlas/records/0/author",
+      "/atlas/records/0/year",
+      "/atlas/records/0/doi"
+    ],
     "legacy_id": "f914e16e0e7a25e8b1f167ef",
     "metadata_author_scope": "Authors/contact describe the atlas metadata, not authorship of third-party publications or software.",
     "missing_metadata": [
@@ -18,6 +24,9 @@
     },
     "name": {
       "en": "A Family of Independent Variable Eddington Factor Methods with Efficient Preconditioned Iterative Solvers"
+    },
+    "original_metadata_description": {
+      "en": "Introduction PDFpp1–3 on independent HO/LO discretizations, finite-mesh moment differences and conservation; no numerical tables adopted. Unread limits: No claim of reproducing high-orderDG, preconditioner performance or large-mesh studies."
     },
     "records": [
       {
@@ -81,7 +90,7 @@
     "urls": {},
     "verification_scope": "Metadata conversion only. Saved results are inherited evidence; no new scientific execution or full-text review."
   },
-  "description": "Metadata record describing an atlas bibliography resource. Introduction PDFpp1–3 on independent HO/LO discretizations, finite-mesh moment differences and conservation; no numerical tables adopted. Unread limits: No claim of reproducing high-orderDG, preconditioner performance or large-mesh studies.",
+  "description": "Metadata record describing an atlas bibliography resource. Introduction PDFpp1–3 on independent HO/LO discretizations, finite-mesh moment differences and conservation; no numerical tables adopted. Unread limits: No claim of reproducing high-orderDG, preconditioner performance or large-mesh studies. Authors as recorded: Samuel Olivier and Will Pazner and Terry S. Haut and Ben C. Yee. Publication year: 2023. DOI: 10.1016/j.jcp.2022.111747. This is a bibliographic metadata record; it does not grant access or assert reproduction of the cited work.",
   "developed_by": [
     "Hiroshi Koyama (NaN metadata)"
   ],
@@ -94,6 +103,12 @@
         "access_level": "Open"
       }
     },
+    "citation": {
+      "scope": "Metadata entry; underlying sources retain their own authorship and citations.",
+      "title": "A Family of Independent Variable Eddington Factor Methods with Efficient Preconditioned Iterative Solvers",
+      "url": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#nma-bibliography-f914e16e0e7a25e8b1f167ef"
+    },
+    "coverage": "Resource metadata for bibliography f914e16e0e7a25e8b1f167ef. Original Japanese/English records and scientific evidence scope are retained.",
     "discoverability": {
       "authors": [
         {
@@ -156,11 +171,12 @@
         "updated_date": "2026-12-21"
       },
       "dataset_description": {
-        "dataset_summary": "Metadata record for bibliography f914e16e0e7a25e8b1f167ef. Original scientific scope and rights are retained.",
+        "dataset_summary": "Metadata record describing an atlas bibliography resource. Introduction PDFpp1–3 on independent HO/LO discretizations, finite-mesh moment differences and conservation; no numerical tables adopted. Unread limits: No claim of reproducing high-orderDG, preconditioner performance or large-mesh studies. Authors as recorded: Samuel Olivier and Will Pazner and Terry S. Haut and Ben C. Yee. Publication year: 2023. DOI: 10.1016/j.jcp.2022.111747. This is a bibliographic metadata record; it does not grant access or assert reproduction of the cited work.",
         "keywords": [
           "bibliography",
           "f914e16e0e7a25e8b1f167ef",
-          "A Family of Independent Variable Eddington Factor Methods with Efficient Preconditioned Iterative Solvers"
+          "A Family of Independent Variable Eddington Factor Methods with Efficient Preconditioned Iterative Solvers",
+          "nma-bibliography-f914e16e0e7a25e8b1f167ef"
         ]
       },
       "dataset_publisher": {
@@ -190,12 +206,36 @@
         "state": "Published"
       }
     },
+    "encoding": "UTF-8",
+    "formats": [
+      "JSON",
+      "Markdown"
+    ],
+    "product_type": "Data",
+    "schema_fields": [
+      "xCard",
+      "id",
+      "name",
+      "description",
+      "science",
+      "keywords",
+      "developed_by",
+      "persistent_id",
+      "relationships",
+      "io_contract",
+      "extension",
+      "atlas"
+    ],
     "supports_accessibility": "Yes",
     "supports_ai_usability": "No",
     "supports_discoverability": "Yes",
     "supports_governed_use": "No",
     "supports_interoperability": "No",
-    "supports_reusability": "No"
+    "supports_reusability": "No",
+    "use_governance": {
+      "policy_url": "https://hrkoyama.github.io/rights/",
+      "scope": "Consult original per-resource terms before reuse. No blanket permission for AI training or third-party redistribution is inferred."
+    }
   },
   "id": "nma-bibliography-f914e16e0e7a25e8b1f167ef",
   "io_contract": {
@@ -215,11 +255,21 @@
   "keywords": [
     "bibliography",
     "f914e16e0e7a25e8b1f167ef",
-    "A Family of Independent Variable Eddington Factor Methods with Efficient Preconditioned Iterative Solvers"
+    "A Family of Independent Variable Eddington Factor Methods with Efficient Preconditioned Iterative Solvers",
+    "nma-bibliography-f914e16e0e7a25e8b1f167ef"
   ],
   "last_updated": "2026-12-21",
+  "license": {
+    "name": "Per-resource terms; no blanket license asserted",
+    "spdx_id": "NOASSERTION",
+    "url": "https://hrkoyama.github.io/rights/"
+  },
   "name": "A Family of Independent Variable Eddington Factor Methods with Efficient Preconditioned Iterative Solvers",
   "persistent_id": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#nma-bibliography-f914e16e0e7a25e8b1f167ef",
+  "provider": {
+    "organization": "NaN — Numerical Methods Atlas",
+    "url": "https://hrkoyama.github.io/numerical-methods-atlas/"
+  },
   "relationships": [],
   "science": [
     "applied-mathematics",
@@ -236,7 +286,7 @@
 
 # A Family of Independent Variable Eddington Factor Methods with Efficient Preconditioned Iterative Solvers
 
-Metadata record describing an atlas bibliography resource. Introduction PDFpp1–3 on independent HO/LO discretizations, finite-mesh moment differences and conservation; no numerical tables adopted. Unread limits: No claim of reproducing high-orderDG, preconditioner performance or large-mesh studies.
+Metadata record describing an atlas bibliography resource. Introduction PDFpp1–3 on independent HO/LO discretizations, finite-mesh moment differences and conservation; no numerical tables adopted. Unread limits: No claim of reproducing high-orderDG, preconditioner performance or large-mesh studies. Authors as recorded: Samuel Olivier and Will Pazner and Terry S. Haut and Ben C. Yee. Publication year: 2023. DOI: 10.1016/j.jcp.2022.111747. This is a bibliographic metadata record; it does not grant access or assert reproduction of the cited work.
 
 ## Identity and scope
 

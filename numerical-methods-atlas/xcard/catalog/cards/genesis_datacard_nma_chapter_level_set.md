@@ -2,8 +2,20 @@
 {
   "atlas": {
     "description": {
-      "en": "Source-preserving metadata for chapter level-set. See the original record for evidence and limitations."
+      "en": "NaN metadata entry for the chapter \"Level sets: moving interfaces and comparison with VOF\". Linked methods: Level-set method; Volume-of-fluid / VOF; Heun / SSPRK(2,2); WENO5-JS; Level-set method. Scope of linked resources: Dedicated2D ENO2/Heun level-set advection. Optional simple Godunov redistancing retains measured area changes; no VOF implementation is assigned. Linked equations: Level-set interface advection; Level-set interface advection; This execution’s formulation and conditions; This execution’s formulation and conditions. Scope of linked resources: Nonconservative transport of an implicit zero-contour interface. Dedicated circle translation and rigid rotation distinguish this from VOF fraction transport. Analytic circle center motion and signed distance provide references for translation and off-center rigid rotation. Interface/area errors of both modes are measured; this is not a VOF or two-phase fluid execution. Linked references: Advection of a level-set circle — references and comparison conditions; 2D level-set circle translation: interface, area and redistancing: analytic signed-distance reference; 2D rigid rotation of an off-center level-set circle: analytic signed-distance reference; 2D level-set circle translation: interface, area and redistancing: analytic signed-distance reference; 2D rigid rotation of an off-center level-set circle: analytic signed-distance reference; 2D level-set circle translation: interface, area and redistancing — references and checks; 2D level-set circle translation: interface, area and redistancing: analytic signed-distance reference; 2D rigid rotation of an off-center level-set circle: analytic signed-distance reference; 2D rigid rotation of an off-center level-set circle — references and checks; 2D level-set circle translation: interface, area and redistancing: analytic signed-distance reference; 2D rigid rotation of an off-center level-set circle: analytic signed-distance reference. Linked code: 2D level-set circle translation: interface, area and redistancing; 2D rigid rotation of an off-center level-set circle; Level-set method — code and checks. Scope of linked resources: Translate a radius.15 circle from(.3,.35) at velocity(.2,.1) toT=1. ENO2/Heun on32²/64²/128² grids compares optional redistancing, intermediate interfaces, geometric area and coupled grid/time refinement. Linked figures: Advection of a level-set circle; 2D level-set circle translation: interface, area and redistancing; 2D rigid rotation of an off-center level-set circle. Scope of linked resources: Representative test-problem figure; the problem page records conditions and provenance."
     },
+    "discovery_description_sources": [
+      "/atlas/name",
+      "/atlas/records/0/resource_navigation/groups/methods",
+      "/atlas/records/0/resource_navigation/groups/methods",
+      "/atlas/records/0/resource_navigation/groups/equations",
+      "/atlas/records/0/resource_navigation/groups/equations",
+      "/atlas/records/0/resource_navigation/groups/references",
+      "/atlas/records/0/resource_navigation/groups/code",
+      "/atlas/records/0/resource_navigation/groups/code",
+      "/atlas/records/0/resource_navigation/groups/figures",
+      "/atlas/records/0/resource_navigation/groups/figures"
+    ],
     "legacy_id": "level-set",
     "metadata_author_scope": "Authors/contact describe the atlas metadata, not authorship of third-party publications or software.",
     "missing_metadata": [
@@ -18,6 +30,9 @@
     "name": {
       "en": "Level sets: moving interfaces and comparison with VOF",
       "ja": "レベルセット法：動く界面とVOFとの比較"
+    },
+    "original_metadata_description": {
+      "en": "Source-preserving metadata for chapter level-set. See the original record for evidence and limitations."
     },
     "records": [
       {
@@ -596,7 +611,7 @@
     },
     "verification_scope": "Metadata conversion only. Saved results are inherited evidence; no new scientific execution or full-text review."
   },
-  "description": "Metadata record describing an atlas chapter resource. Source-preserving metadata for chapter level-set. See the original record for evidence and limitations.",
+  "description": "NaN metadata entry for the chapter \"Level sets: moving interfaces and comparison with VOF\". Linked methods: Level-set method; Volume-of-fluid / VOF; Heun / SSPRK(2,2); WENO5-JS; Level-set method. Scope of linked resources: Dedicated2D ENO2/Heun level-set advection. Optional simple Godunov redistancing retains measured area changes; no VOF implementation is assigned. Linked equations: Level-set interface advection; Level-set interface advection; This execution’s formulation and conditions; This execution’s formulation and conditions. Scope of linked resources: Nonconservative transport of an implicit zero-contour interface. Dedicated circle translation and rigid rotation distinguish this from VOF fraction transport. Analytic circle center motion and signed distance provide references for translation and off-center rigid rotation. Interface/area errors of both modes are measured; this is not a VOF or two-phase fluid execution. Linked references: Advection of a level-set circle — references and comparison conditions; 2D level-set circle translation: interface, area and redistancing: analytic signed-distance reference; 2D rigid rotation of an off-center level-set circle: analytic signed-distance reference; 2D level-set circle translation: interface, area and redistancing: analytic signed-distance reference; 2D rigid rotation of an off-center level-set circle: analytic signed-distance reference; 2D level-set circle translation: interface, area and redistancing — references and checks; 2D level-set circle translation: interface, area and redistancing: analytic signed-distance reference; 2D rigid rotation of an off-center level-set circle: analytic signed-distance reference; 2D rigid rotation of an off-center level-set circle — references and checks; 2D level-set circle translation: interface, area and redistancing: analytic signed-distance reference; 2D rigid rotation of an off-center level-set circle: analytic signed-distance reference. Linked code: 2D level-set circle translation: interface, area and redistancing; 2D rigid rotation of an off-center level-set circle; Level-set method — code and checks. Scope of linked resources: Translate a radius.15 circle from(.3,.35) at velocity(.2,.1) toT=1. ENO2/Heun on32²/64²/128² grids compares optional redistancing, intermediate interfaces, geometric area and coupled grid/time refinement. Linked figures: Advection of a level-set circle; 2D level-set circle translation: interface, area and redistancing; 2D rigid rotation of an off-center level-set circle. Scope of linked resources: Representative test-problem figure; the problem page records conditions and provenance.",
   "developed_by": [
     "Hiroshi Koyama (NaN metadata)"
   ],
@@ -609,6 +624,12 @@
         "access_level": "Open"
       }
     },
+    "citation": {
+      "scope": "Metadata entry; underlying sources retain their own authorship and citations.",
+      "title": "Level sets: moving interfaces and comparison with VOF",
+      "url": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#nma-chapter-level-set"
+    },
+    "coverage": "Resource metadata for chapter level-set. Original Japanese/English records and scientific evidence scope are retained.",
     "discoverability": {
       "authors": [
         {
@@ -671,12 +692,13 @@
         "updated_date": "2026-12-21"
       },
       "dataset_description": {
-        "dataset_summary": "Metadata record for chapter level-set. Original scientific scope and rights are retained.",
+        "dataset_summary": "NaN metadata entry for the chapter \"Level sets: moving interfaces and comparison with VOF\". Linked methods: Level-set method; Volume-of-fluid / VOF; Heun / SSPRK(2,2); WENO5-JS; Level-set method. Scope of linked resources: Dedicated2D ENO2/Heun level-set advection. Optional simple Godunov redistancing retains measured area changes; no VOF implementation is assigned. Linked equations: Level-set interface advection; Level-set interface advection; This execution’s formulation and conditions; This execution’s formulation and conditions. Scope of linked resources: Nonconservative transport of an implicit zero-contour interface. Dedicated circle translation and rigid rotation distinguish this from VOF fraction transport. Analytic circle center motion and signed distance provide references for translation and off-center rigid rotation. Interface/area errors of both modes are measured; this is not a VOF or two-phase fluid execution. Linked references: Advection of a level-set circle — references and comparison conditions; 2D level-set circle translation: interface, area and redistancing: analytic signed-distance reference; 2D rigid rotation of an off-center level-set circle: analytic signed-distance reference; 2D level-set circle translation: interface, area and redistancing: analytic signed-distance reference; 2D rigid rotation of an off-center level-set circle: analytic signed-distance reference; 2D level-set circle translation: interface, area and redistancing — references and checks; 2D level-set circle translation: interface, area and redistancing: analytic signed-distance reference; 2D rigid rotation of an off-center level-set circle: analytic signed-distance reference; 2D rigid rotation of an off-center level-set circle — references and checks; 2D level-set circle translation: interface, area and redistancing: analytic signed-distance reference; 2D rigid rotation of an off-center level-set circle: analytic signed-distance reference. Linked code: 2D level-set circle translation: interface, area and redistancing; 2D rigid rotation of an off-center level-set circle; Level-set method — code and checks. Scope of linked resources: Translate a radius.15 circle from(.3,.35) at velocity(.2,.1) toT=1. ENO2/Heun on32²/64²/128² grids compares optional redistancing, intermediate interfaces, geometric area and coupled grid/time refinement. Linked figures: Advection of a level-set circle; 2D level-set circle translation: interface, area and redistancing; 2D rigid rotation of an off-center level-set circle. Scope of linked resources: Representative test-problem figure; the problem page records conditions and provenance.",
         "keywords": [
           "chapter",
           "level-set",
           "レベルセット法：動く界面とVOFとの比較",
-          "Level sets: moving interfaces and comparison with VOF"
+          "Level sets: moving interfaces and comparison with VOF",
+          "nma-chapter-level-set"
         ]
       },
       "dataset_publisher": {
@@ -706,12 +728,36 @@
         "state": "Published"
       }
     },
+    "encoding": "UTF-8",
+    "formats": [
+      "JSON",
+      "Markdown"
+    ],
+    "product_type": "Data",
+    "schema_fields": [
+      "xCard",
+      "id",
+      "name",
+      "description",
+      "science",
+      "keywords",
+      "developed_by",
+      "persistent_id",
+      "relationships",
+      "io_contract",
+      "extension",
+      "atlas"
+    ],
     "supports_accessibility": "Yes",
     "supports_ai_usability": "No",
     "supports_discoverability": "Yes",
     "supports_governed_use": "No",
     "supports_interoperability": "No",
-    "supports_reusability": "No"
+    "supports_reusability": "No",
+    "use_governance": {
+      "policy_url": "https://hrkoyama.github.io/rights/",
+      "scope": "Consult original per-resource terms before reuse. No blanket permission for AI training or third-party redistribution is inferred."
+    }
   },
   "id": "nma-chapter-level-set",
   "io_contract": {
@@ -732,11 +778,21 @@
     "chapter",
     "level-set",
     "レベルセット法：動く界面とVOFとの比較",
-    "Level sets: moving interfaces and comparison with VOF"
+    "Level sets: moving interfaces and comparison with VOF",
+    "nma-chapter-level-set"
   ],
   "last_updated": "2026-12-21",
+  "license": {
+    "name": "Per-resource terms; no blanket license asserted",
+    "spdx_id": "NOASSERTION",
+    "url": "https://hrkoyama.github.io/rights/"
+  },
   "name": "Level sets: moving interfaces and comparison with VOF",
   "persistent_id": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#nma-chapter-level-set",
+  "provider": {
+    "organization": "NaN — Numerical Methods Atlas",
+    "url": "https://hrkoyama.github.io/numerical-methods-atlas/"
+  },
   "relationships": [],
   "science": [
     "applied-mathematics",
@@ -753,7 +809,7 @@
 
 # Level sets: moving interfaces and comparison with VOF
 
-Metadata record describing an atlas chapter resource. Source-preserving metadata for chapter level-set. See the original record for evidence and limitations.
+NaN metadata entry for the chapter "Level sets: moving interfaces and comparison with VOF". Linked methods: Level-set method; Volume-of-fluid / VOF; Heun / SSPRK(2,2); WENO5-JS; Level-set method. Scope of linked resources: Dedicated2D ENO2/Heun level-set advection. Optional simple Godunov redistancing retains measured area changes; no VOF implementation is assigned. Linked equations: Level-set interface advection; Level-set interface advection; This execution’s formulation and conditions; This execution’s formulation and conditions. Scope of linked resources: Nonconservative transport of an implicit zero-contour interface. Dedicated circle translation and rigid rotation distinguish this from VOF fraction transport. Analytic circle center motion and signed distance provide references for translation and off-center rigid rotation. Interface/area errors of both modes are measured; this is not a VOF or two-phase fluid execution. Linked references: Advection of a level-set circle — references and comparison conditions; 2D level-set circle translation: interface, area and redistancing: analytic signed-distance reference; 2D rigid rotation of an off-center level-set circle: analytic signed-distance reference; 2D level-set circle translation: interface, area and redistancing: analytic signed-distance reference; 2D rigid rotation of an off-center level-set circle: analytic signed-distance reference; 2D level-set circle translation: interface, area and redistancing — references and checks; 2D level-set circle translation: interface, area and redistancing: analytic signed-distance reference; 2D rigid rotation of an off-center level-set circle: analytic signed-distance reference; 2D rigid rotation of an off-center level-set circle — references and checks; 2D level-set circle translation: interface, area and redistancing: analytic signed-distance reference; 2D rigid rotation of an off-center level-set circle: analytic signed-distance reference. Linked code: 2D level-set circle translation: interface, area and redistancing; 2D rigid rotation of an off-center level-set circle; Level-set method — code and checks. Scope of linked resources: Translate a radius.15 circle from(.3,.35) at velocity(.2,.1) toT=1. ENO2/Heun on32²/64²/128² grids compares optional redistancing, intermediate interfaces, geometric area and coupled grid/time refinement. Linked figures: Advection of a level-set circle; 2D level-set circle translation: interface, area and redistancing; 2D rigid rotation of an off-center level-set circle. Scope of linked resources: Representative test-problem figure; the problem page records conditions and provenance.
 
 ## Identity and scope
 

@@ -2,8 +2,16 @@
 {
   "atlas": {
     "description": {
-      "en": "Source-preserving metadata for reference-solution bfgs-lbfgs-controls. See the original record for evidence and limitations."
+      "en": "NaN metadata entry for the reference solution \"Analytic known minima and the current limited-memory action\". Dimensionless unconstrained algebraic optimization uses an eight-dimensional SPD quadratic and three Rosenbrock starts. L-BFGS retains only the current last three pairs. There is no physical PDE boundary condition. Known analytic minima and gradients are references. L-BFGS actions are checked by a separate dense oracle initialized with the current gamma0 I and only the currently retained last three pairs in chronological order, distinct from all-history BFGS. The selected original weak-Wolfe discussion differs from the strong-Wolfe policy here; Fletcher 1970 full text remains unread. No exact n-step termination or general global-convergence guarantee. Model identifier: finite-dimensional-optimization. Reference formula: f_Q=\\tfrac12(x-x_*)^TA(x-x_*),\\quad x_*=(1,-1,\\ldots)^T;\\quad f_R=100(y-x^2)^2+(1-x)^2,\\quad (x_*,y_*)=(1,1);\\quad H_+=(I-\\rho sy^T)H(I-\\rho ys^T)+\\rho ss^T. Published parameters: {\"Rosenbrock_dimension\": 2, \"Rosenbrock_starts\": 3, \"case_id\": \"bfgs-lbfgs-controls\", \"fixed_fits\": 16, \"inputs_sha256\": \"dca8cf2a84355ebbb881bc17232923c5fa0ee16f34c7d2a8a8c58da702e9b3b1\", \"limited_memory_pairs\": 3, \"public_inputs\": {\"edition\": \"2026-11-24\", \"json_pointer\": \"/case66\", \"member\": \"inputs.json\", \"registry_group\": \"inverse-optimization\", \"sha256\": \"dca8cf2a84355ebbb881bc17232923c5fa0ee16f34c7d2a8a8c58da702e9b3b1\", \"url\": \"https://hrkoyama.github.io/code/validated-examples/2026-11-24/inverse-optimization/inputs.json\"}, \"quadratic_dimension\": 8}."
     },
+    "discovery_description_sources": [
+      "/atlas/name",
+      "/atlas/records/0/assumptions",
+      "/atlas/records/0/reference_scope",
+      "/atlas/records/0/model",
+      "/atlas/records/0/formula",
+      "/atlas/records/0/parameters"
+    ],
     "legacy_id": "bfgs-lbfgs-controls",
     "metadata_author_scope": "Authors/contact describe the atlas metadata, not authorship of third-party publications or software.",
     "missing_metadata": [
@@ -18,6 +26,9 @@
     "name": {
       "en": "Analytic known minima and the current limited-memory action",
       "ja": "既知最小点と現在の有限記憶作用に対する解析参照"
+    },
+    "original_metadata_description": {
+      "en": "Source-preserving metadata for reference-solution bfgs-lbfgs-controls. See the original record for evidence and limitations."
     },
     "records": [
       {
@@ -215,7 +226,7 @@
     },
     "verification_scope": "Metadata conversion only. Saved results are inherited evidence; no new scientific execution or full-text review."
   },
-  "description": "Metadata record describing an atlas reference-solution resource. Source-preserving metadata for reference-solution bfgs-lbfgs-controls. See the original record for evidence and limitations.",
+  "description": "NaN metadata entry for the reference solution \"Analytic known minima and the current limited-memory action\". Dimensionless unconstrained algebraic optimization uses an eight-dimensional SPD quadratic and three Rosenbrock starts. L-BFGS retains only the current last three pairs. There is no physical PDE boundary condition. Known analytic minima and gradients are references. L-BFGS actions are checked by a separate dense oracle initialized with the current gamma0 I and only the currently retained last three pairs in chronological order, distinct from all-history BFGS. The selected original weak-Wolfe discussion differs from the strong-Wolfe policy here; Fletcher 1970 full text remains unread. No exact n-step termination or general global-convergence guarantee. Model identifier: finite-dimensional-optimization. Reference formula: f_Q=\\tfrac12(x-x_*)^TA(x-x_*),\\quad x_*=(1,-1,\\ldots)^T;\\quad f_R=100(y-x^2)^2+(1-x)^2,\\quad (x_*,y_*)=(1,1);\\quad H_+=(I-\\rho sy^T)H(I-\\rho ys^T)+\\rho ss^T. Published parameters: {\"Rosenbrock_dimension\": 2, \"Rosenbrock_starts\": 3, \"case_id\": \"bfgs-lbfgs-controls\", \"fixed_fits\": 16, \"inputs_sha256\": \"dca8cf2a84355ebbb881bc17232923c5fa0ee16f34c7d2a8a8c58da702e9b3b1\", \"limited_memory_pairs\": 3, \"public_inputs\": {\"edition\": \"2026-11-24\", \"json_pointer\": \"/case66\", \"member\": \"inputs.json\", \"registry_group\": \"inverse-optimization\", \"sha256\": \"dca8cf2a84355ebbb881bc17232923c5fa0ee16f34c7d2a8a8c58da702e9b3b1\", \"url\": \"https://hrkoyama.github.io/code/validated-examples/2026-11-24/inverse-optimization/inputs.json\"}, \"quadratic_dimension\": 8}.",
   "developed_by": [
     "Hiroshi Koyama (NaN metadata)"
   ],
@@ -228,6 +239,12 @@
         "access_level": "Open"
       }
     },
+    "citation": {
+      "scope": "Metadata entry; underlying sources retain their own authorship and citations.",
+      "title": "Analytic known minima and the current limited-memory action",
+      "url": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#nma-reference-solution-bfgs-lbfgs-controls"
+    },
+    "coverage": "Resource metadata for reference-solution bfgs-lbfgs-controls. Original Japanese/English records and scientific evidence scope are retained.",
     "discoverability": {
       "authors": [
         {
@@ -290,12 +307,13 @@
         "updated_date": "2026-12-21"
       },
       "dataset_description": {
-        "dataset_summary": "Metadata record for reference-solution bfgs-lbfgs-controls. Original scientific scope and rights are retained.",
+        "dataset_summary": "NaN metadata entry for the reference solution \"Analytic known minima and the current limited-memory action\". Dimensionless unconstrained algebraic optimization uses an eight-dimensional SPD quadratic and three Rosenbrock starts. L-BFGS retains only the current last three pairs. There is no physical PDE boundary condition. Known analytic minima and gradients are references. L-BFGS actions are checked by a separate dense oracle initialized with the current gamma0 I and only the currently retained last three pairs in chronological order, distinct from all-history BFGS. The selected original weak-Wolfe discussion differs from the strong-Wolfe policy here; Fletcher 1970 full text remains unread. No exact n-step termination or general global-convergence guarantee. Model identifier: finite-dimensional-optimization. Reference formula: f_Q=\\tfrac12(x-x_*)^TA(x-x_*),\\quad x_*=(1,-1,\\ldots)^T;\\quad f_R=100(y-x^2)^2+(1-x)^2,\\quad (x_*,y_*)=(1,1);\\quad H_+=(I-\\rho sy^T)H(I-\\rho ys^T)+\\rho ss^T. Published parameters: {\"Rosenbrock_dimension\": 2, \"Rosenbrock_starts\": 3, \"case_id\": \"bfgs-lbfgs-controls\", \"fixed_fits\": 16, \"inputs_sha256\": \"dca8cf2a84355ebbb881bc17232923c5fa0ee16f34c7d2a8a8c58da702e9b3b1\", \"limited_memory_pairs\": 3, \"public_inputs\": {\"edition\": \"2026-11-24\", \"json_pointer\": \"/case66\", \"member\": \"inputs.json\", \"registry_group\": \"inverse-optimization\", \"sha256\": \"dca8cf2a84355ebbb881bc17232923c5fa0ee16f34c7d2a8a8c58da702e9b3b1\", \"url\": \"https://hrkoyama.github.io/code/validated-examples/2026-11-24/inverse-optimization/inputs.json\"}, \"quadratic_dimension\": 8}.",
         "keywords": [
           "reference-solution",
           "bfgs-lbfgs-controls",
           "既知最小点と現在の有限記憶作用に対する解析参照",
-          "Analytic known minima and the current limited-memory action"
+          "Analytic known minima and the current limited-memory action",
+          "nma-reference-solution-bfgs-lbfgs-controls"
         ]
       },
       "dataset_publisher": {
@@ -325,12 +343,36 @@
         "state": "Published"
       }
     },
+    "encoding": "UTF-8",
+    "formats": [
+      "JSON",
+      "Markdown"
+    ],
+    "product_type": "Data",
+    "schema_fields": [
+      "xCard",
+      "id",
+      "name",
+      "description",
+      "science",
+      "keywords",
+      "developed_by",
+      "persistent_id",
+      "relationships",
+      "io_contract",
+      "extension",
+      "atlas"
+    ],
     "supports_accessibility": "Yes",
     "supports_ai_usability": "No",
     "supports_discoverability": "Yes",
     "supports_governed_use": "No",
     "supports_interoperability": "No",
-    "supports_reusability": "No"
+    "supports_reusability": "No",
+    "use_governance": {
+      "policy_url": "https://hrkoyama.github.io/rights/",
+      "scope": "Consult original per-resource terms before reuse. No blanket permission for AI training or third-party redistribution is inferred."
+    }
   },
   "id": "nma-reference-solution-bfgs-lbfgs-controls",
   "io_contract": {
@@ -351,11 +393,21 @@
     "reference-solution",
     "bfgs-lbfgs-controls",
     "既知最小点と現在の有限記憶作用に対する解析参照",
-    "Analytic known minima and the current limited-memory action"
+    "Analytic known minima and the current limited-memory action",
+    "nma-reference-solution-bfgs-lbfgs-controls"
   ],
   "last_updated": "2026-12-21",
+  "license": {
+    "name": "Per-resource terms; no blanket license asserted",
+    "spdx_id": "NOASSERTION",
+    "url": "https://hrkoyama.github.io/rights/"
+  },
   "name": "Analytic known minima and the current limited-memory action",
   "persistent_id": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#nma-reference-solution-bfgs-lbfgs-controls",
+  "provider": {
+    "organization": "NaN — Numerical Methods Atlas",
+    "url": "https://hrkoyama.github.io/numerical-methods-atlas/"
+  },
   "relationships": [],
   "science": [
     "applied-mathematics",
@@ -372,7 +424,7 @@
 
 # Analytic known minima and the current limited-memory action
 
-Metadata record describing an atlas reference-solution resource. Source-preserving metadata for reference-solution bfgs-lbfgs-controls. See the original record for evidence and limitations.
+NaN metadata entry for the reference solution "Analytic known minima and the current limited-memory action". Dimensionless unconstrained algebraic optimization uses an eight-dimensional SPD quadratic and three Rosenbrock starts. L-BFGS retains only the current last three pairs. There is no physical PDE boundary condition. Known analytic minima and gradients are references. L-BFGS actions are checked by a separate dense oracle initialized with the current gamma0 I and only the currently retained last three pairs in chronological order, distinct from all-history BFGS. The selected original weak-Wolfe discussion differs from the strong-Wolfe policy here; Fletcher 1970 full text remains unread. No exact n-step termination or general global-convergence guarantee. Model identifier: finite-dimensional-optimization. Reference formula: f_Q=\tfrac12(x-x_*)^TA(x-x_*),\quad x_*=(1,-1,\ldots)^T;\quad f_R=100(y-x^2)^2+(1-x)^2,\quad (x_*,y_*)=(1,1);\quad H_+=(I-\rho sy^T)H(I-\rho ys^T)+\rho ss^T. Published parameters: {"Rosenbrock_dimension": 2, "Rosenbrock_starts": 3, "case_id": "bfgs-lbfgs-controls", "fixed_fits": 16, "inputs_sha256": "dca8cf2a84355ebbb881bc17232923c5fa0ee16f34c7d2a8a8c58da702e9b3b1", "limited_memory_pairs": 3, "public_inputs": {"edition": "2026-11-24", "json_pointer": "/case66", "member": "inputs.json", "registry_group": "inverse-optimization", "sha256": "dca8cf2a84355ebbb881bc17232923c5fa0ee16f34c7d2a8a8c58da702e9b3b1", "url": "https://hrkoyama.github.io/code/validated-examples/2026-11-24/inverse-optimization/inputs.json"}, "quadratic_dimension": 8}.
 
 ## Identity and scope
 

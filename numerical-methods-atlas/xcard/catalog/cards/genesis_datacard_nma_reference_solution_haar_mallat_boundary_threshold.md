@@ -2,8 +2,17 @@
 {
   "atlas": {
     "description": {
-      "en": "Source-preserving metadata for reference-solution haar-mallat-boundary-threshold. See the original record for evidence and limitations."
+      "en": "NaN metadata entry for the reference solution \"Haar multiresolution: boundaries, shifts and thresholds\". At each odd-length level append the first sample for periodic extension or the last for symmetric extension, then crop during synthesis. Apply threshold 0.2 only to detail coefficients. Use twelve analyses and thirty-six reconstructions. Check independent matrices, Fraction/Decimal coefficients, perfect reconstruction and squared L2 errors. Require the orthogonal error identity only at length 32; retain level-by-level padding energy at length 17. Limited to Haar, without longer filters or image compression. General symmetric extension is not assumed orthonormal. Shift invariance is not required; shift-dependent differences are retained. Reference type: analytic. Model identifier: discrete-haar-transform. Reference formula: a_{\\ell+1,k}=\\frac{a_{\\ell,2k}+a_{\\ell,2k+1}}{\\sqrt2},\\quad d_{\\ell+1,k}=\\frac{a_{\\ell,2k}-a_{\\ell,2k+1}}{\\sqrt2};\\quad E_{\\rm after}=E_{\\rm before}+p_\\ell^2,\\quad \\|e\\|_2^2=\\|\\Delta c\\|_2^2\\ \\text{for the square orthogonal case only}. Published parameters: {\"analysis_records\": 12, \"case_id\": \"haar-mallat-boundary-threshold\", \"inputs_sha256\": \"1b25d6d4161e19c1208819b010042eb568f68549e513a14a500884f630745217\", \"lengths\": [17, 32], \"levels\": 3, \"norm_convention\": \"Unweighted squared sequence L2 norm; odd padding is not assumed orthonormal\", \"public_inputs\": {\"edition\": \"2026-11-25\", \"json_pointer\": \"/cases/haar-mallat-boundary-threshold\", \"member\": \"inputs.json\", \"registry_group\": \"approximation-controls\", \"sha256\": \"1b25d6d4161e19c1208819b010042eb568f68549e513a14a500884f630745217\", \"url\": \"https://hrkoyama.github.io/code/validated-examples/2026-11-25/approximation-controls/inputs.json\"}, \"reconstruction_records\": 36}."
     },
+    "discovery_description_sources": [
+      "/atlas/name",
+      "/atlas/records/0/assumptions",
+      "/atlas/records/0/reference_scope",
+      "/atlas/records/0/kind",
+      "/atlas/records/0/model",
+      "/atlas/records/0/formula",
+      "/atlas/records/0/parameters"
+    ],
     "legacy_id": "haar-mallat-boundary-threshold",
     "metadata_author_scope": "Authors/contact describe the atlas metadata, not authorship of third-party publications or software.",
     "missing_metadata": [
@@ -18,6 +27,9 @@
     "name": {
       "en": "Haar multiresolution: boundaries, shifts and thresholds",
       "ja": "Haar多重解像度の境界・シフト・閾値"
+    },
+    "original_metadata_description": {
+      "en": "Source-preserving metadata for reference-solution haar-mallat-boundary-threshold. See the original record for evidence and limitations."
     },
     "records": [
       {
@@ -195,7 +207,7 @@
     },
     "verification_scope": "Metadata conversion only. Saved results are inherited evidence; no new scientific execution or full-text review."
   },
-  "description": "Metadata record describing an atlas reference-solution resource. Source-preserving metadata for reference-solution haar-mallat-boundary-threshold. See the original record for evidence and limitations.",
+  "description": "NaN metadata entry for the reference solution \"Haar multiresolution: boundaries, shifts and thresholds\". At each odd-length level append the first sample for periodic extension or the last for symmetric extension, then crop during synthesis. Apply threshold 0.2 only to detail coefficients. Use twelve analyses and thirty-six reconstructions. Check independent matrices, Fraction/Decimal coefficients, perfect reconstruction and squared L2 errors. Require the orthogonal error identity only at length 32; retain level-by-level padding energy at length 17. Limited to Haar, without longer filters or image compression. General symmetric extension is not assumed orthonormal. Shift invariance is not required; shift-dependent differences are retained. Reference type: analytic. Model identifier: discrete-haar-transform. Reference formula: a_{\\ell+1,k}=\\frac{a_{\\ell,2k}+a_{\\ell,2k+1}}{\\sqrt2},\\quad d_{\\ell+1,k}=\\frac{a_{\\ell,2k}-a_{\\ell,2k+1}}{\\sqrt2};\\quad E_{\\rm after}=E_{\\rm before}+p_\\ell^2,\\quad \\|e\\|_2^2=\\|\\Delta c\\|_2^2\\ \\text{for the square orthogonal case only}. Published parameters: {\"analysis_records\": 12, \"case_id\": \"haar-mallat-boundary-threshold\", \"inputs_sha256\": \"1b25d6d4161e19c1208819b010042eb568f68549e513a14a500884f630745217\", \"lengths\": [17, 32], \"levels\": 3, \"norm_convention\": \"Unweighted squared sequence L2 norm; odd padding is not assumed orthonormal\", \"public_inputs\": {\"edition\": \"2026-11-25\", \"json_pointer\": \"/cases/haar-mallat-boundary-threshold\", \"member\": \"inputs.json\", \"registry_group\": \"approximation-controls\", \"sha256\": \"1b25d6d4161e19c1208819b010042eb568f68549e513a14a500884f630745217\", \"url\": \"https://hrkoyama.github.io/code/validated-examples/2026-11-25/approximation-controls/inputs.json\"}, \"reconstruction_records\": 36}.",
   "developed_by": [
     "Hiroshi Koyama (NaN metadata)"
   ],
@@ -208,6 +220,12 @@
         "access_level": "Open"
       }
     },
+    "citation": {
+      "scope": "Metadata entry; underlying sources retain their own authorship and citations.",
+      "title": "Haar multiresolution: boundaries, shifts and thresholds",
+      "url": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#nma-reference-solution-haar-mallat-boundary-threshold"
+    },
+    "coverage": "Resource metadata for reference-solution haar-mallat-boundary-threshold. Original Japanese/English records and scientific evidence scope are retained.",
     "discoverability": {
       "authors": [
         {
@@ -270,12 +288,13 @@
         "updated_date": "2026-12-21"
       },
       "dataset_description": {
-        "dataset_summary": "Metadata record for reference-solution haar-mallat-boundary-threshold. Original scientific scope and rights are retained.",
+        "dataset_summary": "NaN metadata entry for the reference solution \"Haar multiresolution: boundaries, shifts and thresholds\". At each odd-length level append the first sample for periodic extension or the last for symmetric extension, then crop during synthesis. Apply threshold 0.2 only to detail coefficients. Use twelve analyses and thirty-six reconstructions. Check independent matrices, Fraction/Decimal coefficients, perfect reconstruction and squared L2 errors. Require the orthogonal error identity only at length 32; retain level-by-level padding energy at length 17. Limited to Haar, without longer filters or image compression. General symmetric extension is not assumed orthonormal. Shift invariance is not required; shift-dependent differences are retained. Reference type: analytic. Model identifier: discrete-haar-transform. Reference formula: a_{\\ell+1,k}=\\frac{a_{\\ell,2k}+a_{\\ell,2k+1}}{\\sqrt2},\\quad d_{\\ell+1,k}=\\frac{a_{\\ell,2k}-a_{\\ell,2k+1}}{\\sqrt2};\\quad E_{\\rm after}=E_{\\rm before}+p_\\ell^2,\\quad \\|e\\|_2^2=\\|\\Delta c\\|_2^2\\ \\text{for the square orthogonal case only}. Published parameters: {\"analysis_records\": 12, \"case_id\": \"haar-mallat-boundary-threshold\", \"inputs_sha256\": \"1b25d6d4161e19c1208819b010042eb568f68549e513a14a500884f630745217\", \"lengths\": [17, 32], \"levels\": 3, \"norm_convention\": \"Unweighted squared sequence L2 norm; odd padding is not assumed orthonormal\", \"public_inputs\": {\"edition\": \"2026-11-25\", \"json_pointer\": \"/cases/haar-mallat-boundary-threshold\", \"member\": \"inputs.json\", \"registry_group\": \"approximation-controls\", \"sha256\": \"1b25d6d4161e19c1208819b010042eb568f68549e513a14a500884f630745217\", \"url\": \"https://hrkoyama.github.io/code/validated-examples/2026-11-25/approximation-controls/inputs.json\"}, \"reconstruction_records\": 36}.",
         "keywords": [
           "reference-solution",
           "haar-mallat-boundary-threshold",
           "Haar多重解像度の境界・シフト・閾値",
-          "Haar multiresolution: boundaries, shifts and thresholds"
+          "Haar multiresolution: boundaries, shifts and thresholds",
+          "nma-reference-solution-haar-mallat-boundary-threshold"
         ]
       },
       "dataset_publisher": {
@@ -305,12 +324,36 @@
         "state": "Published"
       }
     },
+    "encoding": "UTF-8",
+    "formats": [
+      "JSON",
+      "Markdown"
+    ],
+    "product_type": "Data",
+    "schema_fields": [
+      "xCard",
+      "id",
+      "name",
+      "description",
+      "science",
+      "keywords",
+      "developed_by",
+      "persistent_id",
+      "relationships",
+      "io_contract",
+      "extension",
+      "atlas"
+    ],
     "supports_accessibility": "Yes",
     "supports_ai_usability": "No",
     "supports_discoverability": "Yes",
     "supports_governed_use": "No",
     "supports_interoperability": "No",
-    "supports_reusability": "No"
+    "supports_reusability": "No",
+    "use_governance": {
+      "policy_url": "https://hrkoyama.github.io/rights/",
+      "scope": "Consult original per-resource terms before reuse. No blanket permission for AI training or third-party redistribution is inferred."
+    }
   },
   "id": "nma-reference-solution-haar-mallat-boundary-threshold",
   "io_contract": {
@@ -331,11 +374,21 @@
     "reference-solution",
     "haar-mallat-boundary-threshold",
     "Haar多重解像度の境界・シフト・閾値",
-    "Haar multiresolution: boundaries, shifts and thresholds"
+    "Haar multiresolution: boundaries, shifts and thresholds",
+    "nma-reference-solution-haar-mallat-boundary-threshold"
   ],
   "last_updated": "2026-12-21",
+  "license": {
+    "name": "Per-resource terms; no blanket license asserted",
+    "spdx_id": "NOASSERTION",
+    "url": "https://hrkoyama.github.io/rights/"
+  },
   "name": "Haar multiresolution: boundaries, shifts and thresholds",
   "persistent_id": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#nma-reference-solution-haar-mallat-boundary-threshold",
+  "provider": {
+    "organization": "NaN — Numerical Methods Atlas",
+    "url": "https://hrkoyama.github.io/numerical-methods-atlas/"
+  },
   "relationships": [],
   "science": [
     "applied-mathematics",
@@ -352,7 +405,7 @@
 
 # Haar multiresolution: boundaries, shifts and thresholds
 
-Metadata record describing an atlas reference-solution resource. Source-preserving metadata for reference-solution haar-mallat-boundary-threshold. See the original record for evidence and limitations.
+NaN metadata entry for the reference solution "Haar multiresolution: boundaries, shifts and thresholds". At each odd-length level append the first sample for periodic extension or the last for symmetric extension, then crop during synthesis. Apply threshold 0.2 only to detail coefficients. Use twelve analyses and thirty-six reconstructions. Check independent matrices, Fraction/Decimal coefficients, perfect reconstruction and squared L2 errors. Require the orthogonal error identity only at length 32; retain level-by-level padding energy at length 17. Limited to Haar, without longer filters or image compression. General symmetric extension is not assumed orthonormal. Shift invariance is not required; shift-dependent differences are retained. Reference type: analytic. Model identifier: discrete-haar-transform. Reference formula: a_{\ell+1,k}=\frac{a_{\ell,2k}+a_{\ell,2k+1}}{\sqrt2},\quad d_{\ell+1,k}=\frac{a_{\ell,2k}-a_{\ell,2k+1}}{\sqrt2};\quad E_{\rm after}=E_{\rm before}+p_\ell^2,\quad \|e\|_2^2=\|\Delta c\|_2^2\ \text{for the square orthogonal case only}. Published parameters: {"analysis_records": 12, "case_id": "haar-mallat-boundary-threshold", "inputs_sha256": "1b25d6d4161e19c1208819b010042eb568f68549e513a14a500884f630745217", "lengths": [17, 32], "levels": 3, "norm_convention": "Unweighted squared sequence L2 norm; odd padding is not assumed orthonormal", "public_inputs": {"edition": "2026-11-25", "json_pointer": "/cases/haar-mallat-boundary-threshold", "member": "inputs.json", "registry_group": "approximation-controls", "sha256": "1b25d6d4161e19c1208819b010042eb568f68549e513a14a500884f630745217", "url": "https://hrkoyama.github.io/code/validated-examples/2026-11-25/approximation-controls/inputs.json"}, "reconstruction_records": 36}.
 
 ## Identity and scope
 

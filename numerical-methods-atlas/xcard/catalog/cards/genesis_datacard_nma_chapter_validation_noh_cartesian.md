@@ -2,8 +2,21 @@
 {
   "atlas": {
     "description": {
-      "en": "Source-preserving metadata for chapter validation-noh-cartesian. See the original record for evidence and limitations."
+      "en": "NaN metadata entry for the chapter \"Noh:2D Cartesian flow and grid orientation error\". Linked methods: Rusanov / local Lax–Friedrichs flux; Heun / SSPRK(2,2); MUSCL reconstruction; Minmod; Rusanov / local Lax–Friedrichs flux; Heun / SSPRK(2,2). Scope of linked resources: Rusanov/Heun are used in both radial1D and new Cartesian2D runs. MUSCL/minmod apply only to the earlier spherical series; the new2D reconstruction is piecewise constant. Linked equations: Compressible Euler equations; This execution’s formulation and conditions; Compressible Euler equations. Scope of linked resources: The one-dimensional conservative form. Consult each test for its equation of state, initial data and boundaries. Planar/cylindrical/spherical radial Euler and actual2D Cartesian Euler. The2D edition has no geometric source, radial reduction or symmetry boundary; all four edges prescribe cold inflow. Linked references: Noh problem: cold converging flow and outward shock — references and comparison conditions; Noh cold-inflow shock: planar, cylindrical and spherical symmetry; Noh problem: an actual 2D Cartesian Euler calculation — references and checks; Noh cold-inflow shock: planar, cylindrical and spherical symmetry. Scope of linked resources: Analytic reference for the same Noh problem.1D uses exact conserved-volume means;2D uses density means from shock-split Cartesian cell quadrature. Distinguish points/cell means and p(mean U)/mean p. Linked code: Noh shocks: zero-pressure planar, cylindrical and spherical flow; Noh problem: an actual 2D Cartesian Euler calculation. Scope of linked resources: An original small 1D finite-volume code solves zero-pressure Noh flow in planar, cylindrical and spherical symmetry. Grids 64/128/256/512 measure full-domain error, origin heating, shock location and budgets, and compare spherical boundary-inflow time-quadrature error with its analytic identity. Linked figures: Noh problem: cold converging flow and outward shock; Noh problem: an actual 2D Cartesian Euler calculation. Scope of linked resources: Representative test-problem figure; the problem page records conditions and provenance."
     },
+    "discovery_description_sources": [
+      "/atlas/name",
+      "/atlas/records/0/resource_navigation/groups/methods",
+      "/atlas/records/0/resource_navigation/groups/methods",
+      "/atlas/records/0/resource_navigation/groups/equations",
+      "/atlas/records/0/resource_navigation/groups/equations",
+      "/atlas/records/0/resource_navigation/groups/references",
+      "/atlas/records/0/resource_navigation/groups/references",
+      "/atlas/records/0/resource_navigation/groups/code",
+      "/atlas/records/0/resource_navigation/groups/code",
+      "/atlas/records/0/resource_navigation/groups/figures",
+      "/atlas/records/0/resource_navigation/groups/figures"
+    ],
     "legacy_id": "validation-noh-cartesian",
     "metadata_author_scope": "Authors/contact describe the atlas metadata, not authorship of third-party publications or software.",
     "missing_metadata": [
@@ -18,6 +31,9 @@
     "name": {
       "en": "Noh:2D Cartesian flow and grid orientation error",
       "ja": "Noh問題：2次元Cartesianと格子方向の誤差"
+    },
+    "original_metadata_description": {
+      "en": "Source-preserving metadata for chapter validation-noh-cartesian. See the original record for evidence and limitations."
     },
     "records": [
       {
@@ -432,7 +448,7 @@
     },
     "verification_scope": "Metadata conversion only. Saved results are inherited evidence; no new scientific execution or full-text review."
   },
-  "description": "Metadata record describing an atlas chapter resource. Source-preserving metadata for chapter validation-noh-cartesian. See the original record for evidence and limitations.",
+  "description": "NaN metadata entry for the chapter \"Noh:2D Cartesian flow and grid orientation error\". Linked methods: Rusanov / local Lax–Friedrichs flux; Heun / SSPRK(2,2); MUSCL reconstruction; Minmod; Rusanov / local Lax–Friedrichs flux; Heun / SSPRK(2,2). Scope of linked resources: Rusanov/Heun are used in both radial1D and new Cartesian2D runs. MUSCL/minmod apply only to the earlier spherical series; the new2D reconstruction is piecewise constant. Linked equations: Compressible Euler equations; This execution’s formulation and conditions; Compressible Euler equations. Scope of linked resources: The one-dimensional conservative form. Consult each test for its equation of state, initial data and boundaries. Planar/cylindrical/spherical radial Euler and actual2D Cartesian Euler. The2D edition has no geometric source, radial reduction or symmetry boundary; all four edges prescribe cold inflow. Linked references: Noh problem: cold converging flow and outward shock — references and comparison conditions; Noh cold-inflow shock: planar, cylindrical and spherical symmetry; Noh problem: an actual 2D Cartesian Euler calculation — references and checks; Noh cold-inflow shock: planar, cylindrical and spherical symmetry. Scope of linked resources: Analytic reference for the same Noh problem.1D uses exact conserved-volume means;2D uses density means from shock-split Cartesian cell quadrature. Distinguish points/cell means and p(mean U)/mean p. Linked code: Noh shocks: zero-pressure planar, cylindrical and spherical flow; Noh problem: an actual 2D Cartesian Euler calculation. Scope of linked resources: An original small 1D finite-volume code solves zero-pressure Noh flow in planar, cylindrical and spherical symmetry. Grids 64/128/256/512 measure full-domain error, origin heating, shock location and budgets, and compare spherical boundary-inflow time-quadrature error with its analytic identity. Linked figures: Noh problem: cold converging flow and outward shock; Noh problem: an actual 2D Cartesian Euler calculation. Scope of linked resources: Representative test-problem figure; the problem page records conditions and provenance.",
   "developed_by": [
     "Hiroshi Koyama (NaN metadata)"
   ],
@@ -445,6 +461,12 @@
         "access_level": "Open"
       }
     },
+    "citation": {
+      "scope": "Metadata entry; underlying sources retain their own authorship and citations.",
+      "title": "Noh:2D Cartesian flow and grid orientation error",
+      "url": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#nma-chapter-validation-noh-cartesian"
+    },
+    "coverage": "Resource metadata for chapter validation-noh-cartesian. Original Japanese/English records and scientific evidence scope are retained.",
     "discoverability": {
       "authors": [
         {
@@ -507,12 +529,13 @@
         "updated_date": "2026-12-21"
       },
       "dataset_description": {
-        "dataset_summary": "Metadata record for chapter validation-noh-cartesian. Original scientific scope and rights are retained.",
+        "dataset_summary": "NaN metadata entry for the chapter \"Noh:2D Cartesian flow and grid orientation error\". Linked methods: Rusanov / local Lax–Friedrichs flux; Heun / SSPRK(2,2); MUSCL reconstruction; Minmod; Rusanov / local Lax–Friedrichs flux; Heun / SSPRK(2,2). Scope of linked resources: Rusanov/Heun are used in both radial1D and new Cartesian2D runs. MUSCL/minmod apply only to the earlier spherical series; the new2D reconstruction is piecewise constant. Linked equations: Compressible Euler equations; This execution’s formulation and conditions; Compressible Euler equations. Scope of linked resources: The one-dimensional conservative form. Consult each test for its equation of state, initial data and boundaries. Planar/cylindrical/spherical radial Euler and actual2D Cartesian Euler. The2D edition has no geometric source, radial reduction or symmetry boundary; all four edges prescribe cold inflow. Linked references: Noh problem: cold converging flow and outward shock — references and comparison conditions; Noh cold-inflow shock: planar, cylindrical and spherical symmetry; Noh problem: an actual 2D Cartesian Euler calculation — references and checks; Noh cold-inflow shock: planar, cylindrical and spherical symmetry. Scope of linked resources: Analytic reference for the same Noh problem.1D uses exact conserved-volume means;2D uses density means from shock-split Cartesian cell quadrature. Distinguish points/cell means and p(mean U)/mean p. Linked code: Noh shocks: zero-pressure planar, cylindrical and spherical flow; Noh problem: an actual 2D Cartesian Euler calculation. Scope of linked resources: An original small 1D finite-volume code solves zero-pressure Noh flow in planar, cylindrical and spherical symmetry. Grids 64/128/256/512 measure full-domain error, origin heating, shock location and budgets, and compare spherical boundary-inflow time-quadrature error with its analytic identity. Linked figures: Noh problem: cold converging flow and outward shock; Noh problem: an actual 2D Cartesian Euler calculation. Scope of linked resources: Representative test-problem figure; the problem page records conditions and provenance.",
         "keywords": [
           "chapter",
           "validation-noh-cartesian",
           "Noh問題：2次元Cartesianと格子方向の誤差",
-          "Noh:2D Cartesian flow and grid orientation error"
+          "Noh:2D Cartesian flow and grid orientation error",
+          "nma-chapter-validation-noh-cartesian"
         ]
       },
       "dataset_publisher": {
@@ -542,12 +565,36 @@
         "state": "Published"
       }
     },
+    "encoding": "UTF-8",
+    "formats": [
+      "JSON",
+      "Markdown"
+    ],
+    "product_type": "Data",
+    "schema_fields": [
+      "xCard",
+      "id",
+      "name",
+      "description",
+      "science",
+      "keywords",
+      "developed_by",
+      "persistent_id",
+      "relationships",
+      "io_contract",
+      "extension",
+      "atlas"
+    ],
     "supports_accessibility": "Yes",
     "supports_ai_usability": "No",
     "supports_discoverability": "Yes",
     "supports_governed_use": "No",
     "supports_interoperability": "No",
-    "supports_reusability": "No"
+    "supports_reusability": "No",
+    "use_governance": {
+      "policy_url": "https://hrkoyama.github.io/rights/",
+      "scope": "Consult original per-resource terms before reuse. No blanket permission for AI training or third-party redistribution is inferred."
+    }
   },
   "id": "nma-chapter-validation-noh-cartesian",
   "io_contract": {
@@ -568,11 +615,21 @@
     "chapter",
     "validation-noh-cartesian",
     "Noh問題：2次元Cartesianと格子方向の誤差",
-    "Noh:2D Cartesian flow and grid orientation error"
+    "Noh:2D Cartesian flow and grid orientation error",
+    "nma-chapter-validation-noh-cartesian"
   ],
   "last_updated": "2026-12-21",
+  "license": {
+    "name": "Per-resource terms; no blanket license asserted",
+    "spdx_id": "NOASSERTION",
+    "url": "https://hrkoyama.github.io/rights/"
+  },
   "name": "Noh:2D Cartesian flow and grid orientation error",
   "persistent_id": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#nma-chapter-validation-noh-cartesian",
+  "provider": {
+    "organization": "NaN — Numerical Methods Atlas",
+    "url": "https://hrkoyama.github.io/numerical-methods-atlas/"
+  },
   "relationships": [],
   "science": [
     "applied-mathematics",
@@ -589,7 +646,7 @@
 
 # Noh:2D Cartesian flow and grid orientation error
 
-Metadata record describing an atlas chapter resource. Source-preserving metadata for chapter validation-noh-cartesian. See the original record for evidence and limitations.
+NaN metadata entry for the chapter "Noh:2D Cartesian flow and grid orientation error". Linked methods: Rusanov / local Lax–Friedrichs flux; Heun / SSPRK(2,2); MUSCL reconstruction; Minmod; Rusanov / local Lax–Friedrichs flux; Heun / SSPRK(2,2). Scope of linked resources: Rusanov/Heun are used in both radial1D and new Cartesian2D runs. MUSCL/minmod apply only to the earlier spherical series; the new2D reconstruction is piecewise constant. Linked equations: Compressible Euler equations; This execution’s formulation and conditions; Compressible Euler equations. Scope of linked resources: The one-dimensional conservative form. Consult each test for its equation of state, initial data and boundaries. Planar/cylindrical/spherical radial Euler and actual2D Cartesian Euler. The2D edition has no geometric source, radial reduction or symmetry boundary; all four edges prescribe cold inflow. Linked references: Noh problem: cold converging flow and outward shock — references and comparison conditions; Noh cold-inflow shock: planar, cylindrical and spherical symmetry; Noh problem: an actual 2D Cartesian Euler calculation — references and checks; Noh cold-inflow shock: planar, cylindrical and spherical symmetry. Scope of linked resources: Analytic reference for the same Noh problem.1D uses exact conserved-volume means;2D uses density means from shock-split Cartesian cell quadrature. Distinguish points/cell means and p(mean U)/mean p. Linked code: Noh shocks: zero-pressure planar, cylindrical and spherical flow; Noh problem: an actual 2D Cartesian Euler calculation. Scope of linked resources: An original small 1D finite-volume code solves zero-pressure Noh flow in planar, cylindrical and spherical symmetry. Grids 64/128/256/512 measure full-domain error, origin heating, shock location and budgets, and compare spherical boundary-inflow time-quadrature error with its analytic identity. Linked figures: Noh problem: cold converging flow and outward shock; Noh problem: an actual 2D Cartesian Euler calculation. Scope of linked resources: Representative test-problem figure; the problem page records conditions and provenance.
 
 ## Identity and scope
 

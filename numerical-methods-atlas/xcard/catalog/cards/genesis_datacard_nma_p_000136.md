@@ -2,8 +2,15 @@
 {
   "atlas": {
     "description": {
-      "en": "Source-preserving metadata for problem saltzman-ale-piston. See the original record for evidence and limitations."
+      "en": "NaN metadata entry for the problem \"Saltzman-type skew-grid piston: 2D Euler and ALE\". Problem family: fluid. Reading chapter: validation-continuum-particle-controls. Published availability label: saved-output. Related execution scope (not a general validation claim): Saltzman-type skew-grid piston: 2D Euler and ALE: Tan–Lv–Zhu2023 Example8 e0=1e-4 initialvariant. PrescribedaffineALEmesh, not theirWENO/materialLagrangian/remap scheme. Finitepressure RH cellaverages."
     },
+    "discovery_description_sources": [
+      "/atlas/name",
+      "/atlas/records/0/group",
+      "/atlas/records/0/chapter",
+      "/atlas/records/0/availability",
+      "card:NMA-C-000143#/atlas/original_metadata_description/en"
+    ],
     "identity": {
       "current_revision": "00",
       "id": "NMA-P-000136",
@@ -45,6 +52,9 @@
     "name": {
       "en": "Saltzman-type skew-grid piston: 2D Euler and ALE",
       "ja": "Saltzman型の歪み格子ピストン：2次元EulerとALE"
+    },
+    "original_metadata_description": {
+      "en": "Source-preserving metadata for problem saltzman-ale-piston. See the original record for evidence and limitations."
     },
     "records": [
       {
@@ -111,7 +121,7 @@
     "urls": {},
     "verification_scope": "Metadata conversion only. Saved results are inherited evidence; no new scientific execution or full-text review."
   },
-  "description": "Metadata record describing an atlas problem resource. Source-preserving metadata for problem saltzman-ale-piston. See the original record for evidence and limitations.",
+  "description": "NaN metadata entry for the problem \"Saltzman-type skew-grid piston: 2D Euler and ALE\". Problem family: fluid. Reading chapter: validation-continuum-particle-controls. Published availability label: saved-output. Related execution scope (not a general validation claim): Saltzman-type skew-grid piston: 2D Euler and ALE: Tan–Lv–Zhu2023 Example8 e0=1e-4 initialvariant. PrescribedaffineALEmesh, not theirWENO/materialLagrangian/remap scheme. Finitepressure RH cellaverages.",
   "developed_by": [
     "Hiroshi Koyama (NaN metadata)"
   ],
@@ -124,6 +134,12 @@
         "access_level": "Open"
       }
     },
+    "citation": {
+      "scope": "Metadata entry; underlying sources retain their own authorship and citations.",
+      "title": "Saltzman-type skew-grid piston: 2D Euler and ALE",
+      "url": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#NMA-P-000136"
+    },
+    "coverage": "Resource metadata for problem saltzman-ale-piston. Original Japanese/English records and scientific evidence scope are retained.",
     "discoverability": {
       "authors": [
         {
@@ -186,12 +202,13 @@
         "updated_date": "2026-12-21"
       },
       "dataset_description": {
-        "dataset_summary": "Metadata record for problem saltzman-ale-piston. Original scientific scope and rights are retained.",
+        "dataset_summary": "NaN metadata entry for the problem \"Saltzman-type skew-grid piston: 2D Euler and ALE\". Problem family: fluid. Reading chapter: validation-continuum-particle-controls. Published availability label: saved-output. Related execution scope (not a general validation claim): Saltzman-type skew-grid piston: 2D Euler and ALE: Tan–Lv–Zhu2023 Example8 e0=1e-4 initialvariant. PrescribedaffineALEmesh, not theirWENO/materialLagrangian/remap scheme. Finitepressure RH cellaverages.",
         "keywords": [
           "problem",
           "saltzman-ale-piston",
           "Saltzman型の歪み格子ピストン：2次元EulerとALE",
-          "Saltzman-type skew-grid piston: 2D Euler and ALE"
+          "Saltzman-type skew-grid piston: 2D Euler and ALE",
+          "NMA-P-000136"
         ]
       },
       "dataset_publisher": {
@@ -221,12 +238,36 @@
         "state": "Published"
       }
     },
+    "encoding": "UTF-8",
+    "formats": [
+      "JSON",
+      "Markdown"
+    ],
+    "product_type": "Data",
+    "schema_fields": [
+      "xCard",
+      "id",
+      "name",
+      "description",
+      "science",
+      "keywords",
+      "developed_by",
+      "persistent_id",
+      "relationships",
+      "io_contract",
+      "extension",
+      "atlas"
+    ],
     "supports_accessibility": "Yes",
     "supports_ai_usability": "No",
     "supports_discoverability": "Yes",
     "supports_governed_use": "No",
     "supports_interoperability": "No",
-    "supports_reusability": "No"
+    "supports_reusability": "No",
+    "use_governance": {
+      "policy_url": "https://hrkoyama.github.io/rights/",
+      "scope": "Consult original per-resource terms before reuse. No blanket permission for AI training or third-party redistribution is inferred."
+    }
   },
   "id": "NMA-P-000136",
   "io_contract": {
@@ -247,11 +288,21 @@
     "problem",
     "saltzman-ale-piston",
     "Saltzman型の歪み格子ピストン：2次元EulerとALE",
-    "Saltzman-type skew-grid piston: 2D Euler and ALE"
+    "Saltzman-type skew-grid piston: 2D Euler and ALE",
+    "NMA-P-000136"
   ],
   "last_updated": "2026-12-21",
+  "license": {
+    "name": "Per-resource terms; no blanket license asserted",
+    "spdx_id": "NOASSERTION",
+    "url": "https://hrkoyama.github.io/rights/"
+  },
   "name": "Saltzman-type skew-grid piston: 2D Euler and ALE",
   "persistent_id": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#NMA-P-000136",
+  "provider": {
+    "organization": "NaN — Numerical Methods Atlas",
+    "url": "https://hrkoyama.github.io/numerical-methods-atlas/"
+  },
   "relationships": [
     {
       "target": "NMA-C-000143",
@@ -274,7 +325,7 @@
 
 # Saltzman-type skew-grid piston: 2D Euler and ALE
 
-Metadata record describing an atlas problem resource. Source-preserving metadata for problem saltzman-ale-piston. See the original record for evidence and limitations.
+NaN metadata entry for the problem "Saltzman-type skew-grid piston: 2D Euler and ALE". Problem family: fluid. Reading chapter: validation-continuum-particle-controls. Published availability label: saved-output. Related execution scope (not a general validation claim): Saltzman-type skew-grid piston: 2D Euler and ALE: Tan–Lv–Zhu2023 Example8 e0=1e-4 initialvariant. PrescribedaffineALEmesh, not theirWENO/materialLagrangian/remap scheme. Finitepressure RH cellaverages.
 
 ## Identity and scope
 

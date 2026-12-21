@@ -2,9 +2,13 @@
 {
   "atlas": {
     "description": {
-      "en": "Interpolate from nodal values with Lagrange cardinal functions. The example covers interval GLL/equispaced nodes, triangle P1/P2, quadrilateral Qₚ products, and exact versus GLL-quadrature-lumped mass.",
+      "en": "Metadata record describing an atlas method resource. Interpolate from nodal values with Lagrange cardinal functions. The example covers interval GLL/equispaced nodes, triangle P1/P2, quadrilateral Qₚ products, and exact versus GLL-quadrature-lumped mass. High-degree Vandermonde solves face conditioning limits and are not a replacement for stable barycentric tabulation or a general high-order element library. High-degree equispaced interpolation can exhibit Runge behavior. The rank-one exact/lumped GLL mass difference concerns the unweighted affine interval, not arbitrary triangles.",
       "ja": "節点でδᵢⱼとなるLagrange基底により、関数を節点値から補間する。公開実装は区間のGLL/等間隔節点、三角形P1/P2、四角形Qₚの積基底と、GLLの厳密質量・求積集中質量の差を扱う。"
     },
+    "discovery_description_sources": [
+      "/atlas/name",
+      "/atlas/records/0/limitations"
+    ],
     "legacy_id": "nodal-basis",
     "metadata_author_scope": "Authors/contact describe the atlas metadata, not authorship of third-party publications or software.",
     "missing_metadata": [
@@ -19,6 +23,10 @@
     "name": {
       "en": "Lagrange nodal basis / GLL collocation",
       "ja": "Lagrange節点基底・GLL選点法"
+    },
+    "original_metadata_description": {
+      "en": "Interpolate from nodal values with Lagrange cardinal functions. The example covers interval GLL/equispaced nodes, triangle P1/P2, quadrilateral Qₚ products, and exact versus GLL-quadrature-lumped mass.",
+      "ja": "節点でδᵢⱼとなるLagrange基底により、関数を節点値から補間する。公開実装は区間のGLL/等間隔節点、三角形P1/P2、四角形Qₚの積基底と、GLLの厳密質量・求積集中質量の差を扱う。"
     },
     "records": [
       {
@@ -212,7 +220,7 @@
     },
     "verification_scope": "Metadata conversion only. Saved results are inherited evidence; no new scientific execution or full-text review."
   },
-  "description": "Metadata record describing an atlas method resource. Interpolate from nodal values with Lagrange cardinal functions. The example covers interval GLL/equispaced nodes, triangle P1/P2, quadrilateral Qₚ products, and exact versus GLL-quadrature-lumped mass.",
+  "description": "Metadata record describing an atlas method resource. Interpolate from nodal values with Lagrange cardinal functions. The example covers interval GLL/equispaced nodes, triangle P1/P2, quadrilateral Qₚ products, and exact versus GLL-quadrature-lumped mass. High-degree Vandermonde solves face conditioning limits and are not a replacement for stable barycentric tabulation or a general high-order element library. High-degree equispaced interpolation can exhibit Runge behavior. The rank-one exact/lumped GLL mass difference concerns the unweighted affine interval, not arbitrary triangles.",
   "developed_by": [
     "Hiroshi Koyama (NaN metadata)"
   ],
@@ -225,6 +233,12 @@
         "access_level": "Open"
       }
     },
+    "citation": {
+      "scope": "Metadata entry; underlying sources retain their own authorship and citations.",
+      "title": "Lagrange nodal basis / GLL collocation",
+      "url": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#nma-method-nodal-basis"
+    },
+    "coverage": "Resource metadata for method nodal-basis. Original Japanese/English records and scientific evidence scope are retained.",
     "discoverability": {
       "authors": [
         {
@@ -287,7 +301,7 @@
         "updated_date": "2026-12-21"
       },
       "dataset_description": {
-        "dataset_summary": "Metadata record for method nodal-basis. Original scientific scope and rights are retained.",
+        "dataset_summary": "Metadata record describing an atlas method resource. Interpolate from nodal values with Lagrange cardinal functions. The example covers interval GLL/equispaced nodes, triangle P1/P2, quadrilateral Qₚ products, and exact versus GLL-quadrature-lumped mass. High-degree Vandermonde solves face conditioning limits and are not a replacement for stable barycentric tabulation or a general high-order element library. High-degree equispaced interpolation can exhibit Runge behavior. The rank-one exact/lumped GLL mass difference concerns the unweighted affine interval, not arbitrary triangles.",
         "keywords": [
           "method",
           "nodal-basis",
@@ -298,7 +312,8 @@
           "ラグランジュ基底",
           "節点基底",
           "GLL",
-          "Gauss-Lobatto-Legendre"
+          "Gauss-Lobatto-Legendre",
+          "nma-method-nodal-basis"
         ]
       },
       "dataset_publisher": {
@@ -328,12 +343,36 @@
         "state": "Published"
       }
     },
+    "encoding": "UTF-8",
+    "formats": [
+      "JSON",
+      "Markdown"
+    ],
+    "product_type": "Data",
+    "schema_fields": [
+      "xCard",
+      "id",
+      "name",
+      "description",
+      "science",
+      "keywords",
+      "developed_by",
+      "persistent_id",
+      "relationships",
+      "io_contract",
+      "extension",
+      "atlas"
+    ],
     "supports_accessibility": "Yes",
     "supports_ai_usability": "No",
     "supports_discoverability": "Yes",
     "supports_governed_use": "No",
     "supports_interoperability": "No",
-    "supports_reusability": "No"
+    "supports_reusability": "No",
+    "use_governance": {
+      "policy_url": "https://hrkoyama.github.io/rights/",
+      "scope": "Consult original per-resource terms before reuse. No blanket permission for AI training or third-party redistribution is inferred."
+    }
   },
   "id": "nma-method-nodal-basis",
   "io_contract": {
@@ -360,11 +399,21 @@
     "ラグランジュ基底",
     "節点基底",
     "GLL",
-    "Gauss-Lobatto-Legendre"
+    "Gauss-Lobatto-Legendre",
+    "nma-method-nodal-basis"
   ],
   "last_updated": "2026-12-21",
+  "license": {
+    "name": "Per-resource terms; no blanket license asserted",
+    "spdx_id": "NOASSERTION",
+    "url": "https://hrkoyama.github.io/rights/"
+  },
   "name": "Lagrange nodal basis / GLL collocation",
   "persistent_id": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#nma-method-nodal-basis",
+  "provider": {
+    "organization": "NaN — Numerical Methods Atlas",
+    "url": "https://hrkoyama.github.io/numerical-methods-atlas/"
+  },
   "relationships": [],
   "science": [
     "applied-mathematics",
@@ -381,7 +430,7 @@
 
 # Lagrange nodal basis / GLL collocation
 
-Metadata record describing an atlas method resource. Interpolate from nodal values with Lagrange cardinal functions. The example covers interval GLL/equispaced nodes, triangle P1/P2, quadrilateral Qₚ products, and exact versus GLL-quadrature-lumped mass.
+Metadata record describing an atlas method resource. Interpolate from nodal values with Lagrange cardinal functions. The example covers interval GLL/equispaced nodes, triangle P1/P2, quadrilateral Qₚ products, and exact versus GLL-quadrature-lumped mass. High-degree Vandermonde solves face conditioning limits and are not a replacement for stable barycentric tabulation or a general high-order element library. High-degree equispaced interpolation can exhibit Runge behavior. The rank-one exact/lumped GLL mass difference concerns the unweighted affine interval, not arbitrary triangles.
 
 ## Identity and scope
 

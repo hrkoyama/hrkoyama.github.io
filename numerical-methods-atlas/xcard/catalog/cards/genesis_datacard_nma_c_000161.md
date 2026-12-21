@@ -2,9 +2,14 @@
 {
   "atlas": {
     "description": {
-      "en": "Compare a relativistic symmetric collision with independent exact Taub-based conserved cell means; save actual1D x–t fields.",
+      "en": "Metadata record describing an atlas case resource. Compare a relativistic symmetric collision with independent exact Taub-based conserved cell means; save actual1D x–t fields. These additional validation supplements are managed separately from the common 22-example registry. Receipts cover independent ZIP extraction, tests and every fixed input within each group. Changes of settings, methods or step sizes do not add independent physical problems. c=1,gamma5/3,rho1,p.1,opposite normal v±.3,B0. Domain[0,1], initial jump .5,t=.3,96/192/384 cells. Constant extrapolation boundaries before shocks reach endpoints.",
       "ja": "相対論的な対称衝突を、独立なTaub関係から得る厳密な保存量セル平均と比較し、実際の1D時空間場を保存します。"
     },
+    "discovery_description_sources": [
+      "/atlas/name",
+      "/atlas/records/0/scope",
+      "/atlas/records/0/assumptions"
+    ],
     "identity": {
       "current_revision": "00",
       "id": "NMA-C-000161",
@@ -83,6 +88,10 @@
     "name": {
       "en": "SRHD symmetric two-shock collision",
       "ja": "SRHDの対称二衝撃波衝突"
+    },
+    "original_metadata_description": {
+      "en": "Compare a relativistic symmetric collision with independent exact Taub-based conserved cell means; save actual1D x–t fields.",
+      "ja": "相対論的な対称衝突を、独立なTaub関係から得る厳密な保存量セル平均と比較し、実際の1D時空間場を保存します。"
     },
     "records": [
       {
@@ -1539,7 +1548,7 @@
     },
     "verification_scope": "Metadata conversion only. Saved results are inherited evidence; no new scientific execution or full-text review."
   },
-  "description": "Metadata record describing an atlas case resource. Compare a relativistic symmetric collision with independent exact Taub-based conserved cell means; save actual1D x–t fields.",
+  "description": "Metadata record describing an atlas case resource. Compare a relativistic symmetric collision with independent exact Taub-based conserved cell means; save actual1D x–t fields. These additional validation supplements are managed separately from the common 22-example registry. Receipts cover independent ZIP extraction, tests and every fixed input within each group. Changes of settings, methods or step sizes do not add independent physical problems. c=1,gamma5/3,rho1,p.1,opposite normal v±.3,B0. Domain[0,1], initial jump .5,t=.3,96/192/384 cells. Constant extrapolation boundaries before shocks reach endpoints.",
   "developed_by": [
     "Hiroshi Koyama (NaN metadata)"
   ],
@@ -1552,6 +1561,12 @@
         "access_level": "Open"
       }
     },
+    "citation": {
+      "scope": "Metadata entry; underlying sources retain their own authorship and citations.",
+      "title": "SRHD symmetric two-shock collision",
+      "url": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#NMA-C-000161"
+    },
+    "coverage": "Resource metadata for case srhd-collision. Original Japanese/English records and scientific evidence scope are retained.",
     "discoverability": {
       "authors": [
         {
@@ -1614,7 +1629,7 @@
         "updated_date": "2026-12-21"
       },
       "dataset_description": {
-        "dataset_summary": "Metadata record for case srhd-collision. Original scientific scope and rights are retained.",
+        "dataset_summary": "Metadata record describing an atlas case resource. Compare a relativistic symmetric collision with independent exact Taub-based conserved cell means; save actual1D x–t fields. These additional validation supplements are managed separately from the common 22-example registry. Receipts cover independent ZIP extraction, tests and every fixed input within each group. Changes of settings, methods or step sizes do not add independent physical problems. c=1,gamma5/3,rho1,p.1,opposite normal v±.3,B0. Domain[0,1], initial jump .5,t=.3,96/192/384 cells. Constant extrapolation boundaries before shocks reach endpoints.",
         "keywords": [
           "case",
           "srhd-collision",
@@ -1623,7 +1638,8 @@
           "hll",
           "muscl",
           "minmod",
-          "ssprk33"
+          "ssprk33",
+          "NMA-C-000161"
         ]
       },
       "dataset_publisher": {
@@ -1653,12 +1669,36 @@
         "state": "Published"
       }
     },
+    "encoding": "UTF-8",
+    "formats": [
+      "JSON",
+      "Markdown"
+    ],
+    "product_type": "Data",
+    "schema_fields": [
+      "xCard",
+      "id",
+      "name",
+      "description",
+      "science",
+      "keywords",
+      "developed_by",
+      "persistent_id",
+      "relationships",
+      "io_contract",
+      "extension",
+      "atlas"
+    ],
     "supports_accessibility": "Yes",
     "supports_ai_usability": "No",
     "supports_discoverability": "Yes",
     "supports_governed_use": "No",
     "supports_interoperability": "No",
-    "supports_reusability": "No"
+    "supports_reusability": "No",
+    "use_governance": {
+      "policy_url": "https://hrkoyama.github.io/rights/",
+      "scope": "Consult original per-resource terms before reuse. No blanket permission for AI training or third-party redistribution is inferred."
+    }
   },
   "id": "NMA-C-000161",
   "io_contract": {
@@ -1683,11 +1723,21 @@
     "hll",
     "muscl",
     "minmod",
-    "ssprk33"
+    "ssprk33",
+    "NMA-C-000161"
   ],
   "last_updated": "2026-12-21",
+  "license": {
+    "name": "Per-resource terms; no blanket license asserted",
+    "spdx_id": "NOASSERTION",
+    "url": "https://hrkoyama.github.io/rights/"
+  },
   "name": "SRHD symmetric two-shock collision",
   "persistent_id": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#NMA-C-000161",
+  "provider": {
+    "organization": "NaN — Numerical Methods Atlas",
+    "url": "https://hrkoyama.github.io/numerical-methods-atlas/"
+  },
   "relationships": [
     {
       "target": "NMA-P-000150",
@@ -1735,7 +1785,7 @@
 
 # SRHD symmetric two-shock collision
 
-Metadata record describing an atlas case resource. Compare a relativistic symmetric collision with independent exact Taub-based conserved cell means; save actual1D x–t fields.
+Metadata record describing an atlas case resource. Compare a relativistic symmetric collision with independent exact Taub-based conserved cell means; save actual1D x–t fields. These additional validation supplements are managed separately from the common 22-example registry. Receipts cover independent ZIP extraction, tests and every fixed input within each group. Changes of settings, methods or step sizes do not add independent physical problems. c=1,gamma5/3,rho1,p.1,opposite normal v±.3,B0. Domain[0,1], initial jump .5,t=.3,96/192/384 cells. Constant extrapolation boundaries before shocks reach endpoints.
 
 ## Identity and scope
 

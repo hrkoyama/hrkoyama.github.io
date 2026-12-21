@@ -2,8 +2,20 @@
 {
   "atlas": {
     "description": {
-      "en": "Source-preserving metadata for chapter validation-maxwell-grazing. See the original record for evidence and limitations."
+      "en": "NaN metadata entry for the chapter \"Long-time grazing PML in a dispersive medium\". Linked methods: Yee finite-difference time-domain method; Two-step leapfrog; Implicit midpoint; Yee finite-difference time-domain method; Two-step leapfrog; Implicit midpoint. Scope of linked resources: Couple Yee and midpoint ADE updates to a trapezoidal derivative-memory filter at native times. Separate positive physical dissipation from signed numerical PML work, retaining all physical and auxiliary states. Linked equations: Passive Lorentz–Ohmic Maxwell fields; This execution’s formulation and conditions; Passive Lorentz–Ohmic Maxwell fields. Scope of linked resources: A single passive Lorentz pole with positive material energy and direct Ohmic/gamma work. The representative equations are three-dimensional; the implemented solver is the two-dimensional s/p component restriction at one periodic ky. Numerical PML work is not identified with physical dissipation. Use c = 1 and a homogeneous Lorentz medium with epsilon_inf = 1, delta_epsilon = 0.2 and omega_0 = 12 continuing through the PML. Joint refinement uses 512/768/1024 cells and peaks 6/9/12. The normal coarse control has peak 6; the damped fine companion has peak 12. Length 64, layer thickness 12, center 32, width 4 and carrier 6 are fixed. Linked references: Long-time grazing PML in a dispersive medium — references and comparison conditions; Isolated same-grid reference for a long grazing dispersive packet; Isolated same-grid reference for a long grazing dispersive packet; Long-time grazing PML in a dispersive medium — references and checks; Isolated same-grid reference for a long grazing dispersive packet. Scope of linked resources: Use five long trajectories: three joint grid/layer-strength resolutions, a normal control and a weakly damped companion. Reuse the byte-bound no-PML reference only after checking every unchanged reference argument. Retain the old 13 test bodies and add two parameter-policy/peak-12 work regressions; all original 44 long-trajectory gates remain unchanged. Scope of linked resources: Evolve a finite packet with an 80-degree central phase angle to T = 700, isolating boundary error against a no-PML reference on the same grid. Linked figures: Long-time grazing PML in a dispersive medium; Long-time grazing PML in a dispersive medium. Scope of linked resources: Representative test-problem figure; the problem page records conditions and provenance."
     },
+    "discovery_description_sources": [
+      "/atlas/name",
+      "/atlas/records/0/resource_navigation/groups/methods",
+      "/atlas/records/0/resource_navigation/groups/methods",
+      "/atlas/records/0/resource_navigation/groups/equations",
+      "/atlas/records/0/resource_navigation/groups/equations",
+      "/atlas/records/0/resource_navigation/groups/references",
+      "/atlas/records/0/resource_navigation/groups/references",
+      "/atlas/records/0/resource_navigation/groups/code",
+      "/atlas/records/0/resource_navigation/groups/figures",
+      "/atlas/records/0/resource_navigation/groups/figures"
+    ],
     "legacy_id": "validation-maxwell-grazing",
     "metadata_author_scope": "Authors/contact describe the atlas metadata, not authorship of third-party publications or software.",
     "missing_metadata": [
@@ -18,6 +30,9 @@
     "name": {
       "en": "Long-time grazing PML in a dispersive medium",
       "ja": "分散媒質の浅い入射角と長時間PML"
+    },
+    "original_metadata_description": {
+      "en": "Source-preserving metadata for chapter validation-maxwell-grazing. See the original record for evidence and limitations."
     },
     "records": [
       {
@@ -422,7 +437,7 @@
     },
     "verification_scope": "Metadata conversion only. Saved results are inherited evidence; no new scientific execution or full-text review."
   },
-  "description": "Metadata record describing an atlas chapter resource. Source-preserving metadata for chapter validation-maxwell-grazing. See the original record for evidence and limitations.",
+  "description": "NaN metadata entry for the chapter \"Long-time grazing PML in a dispersive medium\". Linked methods: Yee finite-difference time-domain method; Two-step leapfrog; Implicit midpoint; Yee finite-difference time-domain method; Two-step leapfrog; Implicit midpoint. Scope of linked resources: Couple Yee and midpoint ADE updates to a trapezoidal derivative-memory filter at native times. Separate positive physical dissipation from signed numerical PML work, retaining all physical and auxiliary states. Linked equations: Passive Lorentz–Ohmic Maxwell fields; This execution’s formulation and conditions; Passive Lorentz–Ohmic Maxwell fields. Scope of linked resources: A single passive Lorentz pole with positive material energy and direct Ohmic/gamma work. The representative equations are three-dimensional; the implemented solver is the two-dimensional s/p component restriction at one periodic ky. Numerical PML work is not identified with physical dissipation. Use c = 1 and a homogeneous Lorentz medium with epsilon_inf = 1, delta_epsilon = 0.2 and omega_0 = 12 continuing through the PML. Joint refinement uses 512/768/1024 cells and peaks 6/9/12. The normal coarse control has peak 6; the damped fine companion has peak 12. Length 64, layer thickness 12, center 32, width 4 and carrier 6 are fixed. Linked references: Long-time grazing PML in a dispersive medium — references and comparison conditions; Isolated same-grid reference for a long grazing dispersive packet; Isolated same-grid reference for a long grazing dispersive packet; Long-time grazing PML in a dispersive medium — references and checks; Isolated same-grid reference for a long grazing dispersive packet. Scope of linked resources: Use five long trajectories: three joint grid/layer-strength resolutions, a normal control and a weakly damped companion. Reuse the byte-bound no-PML reference only after checking every unchanged reference argument. Retain the old 13 test bodies and add two parameter-policy/peak-12 work regressions; all original 44 long-trajectory gates remain unchanged. Scope of linked resources: Evolve a finite packet with an 80-degree central phase angle to T = 700, isolating boundary error against a no-PML reference on the same grid. Linked figures: Long-time grazing PML in a dispersive medium; Long-time grazing PML in a dispersive medium. Scope of linked resources: Representative test-problem figure; the problem page records conditions and provenance.",
   "developed_by": [
     "Hiroshi Koyama (NaN metadata)"
   ],
@@ -435,6 +450,12 @@
         "access_level": "Open"
       }
     },
+    "citation": {
+      "scope": "Metadata entry; underlying sources retain their own authorship and citations.",
+      "title": "Long-time grazing PML in a dispersive medium",
+      "url": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#nma-chapter-validation-maxwell-grazing"
+    },
+    "coverage": "Resource metadata for chapter validation-maxwell-grazing. Original Japanese/English records and scientific evidence scope are retained.",
     "discoverability": {
       "authors": [
         {
@@ -497,12 +518,13 @@
         "updated_date": "2026-12-21"
       },
       "dataset_description": {
-        "dataset_summary": "Metadata record for chapter validation-maxwell-grazing. Original scientific scope and rights are retained.",
+        "dataset_summary": "NaN metadata entry for the chapter \"Long-time grazing PML in a dispersive medium\". Linked methods: Yee finite-difference time-domain method; Two-step leapfrog; Implicit midpoint; Yee finite-difference time-domain method; Two-step leapfrog; Implicit midpoint. Scope of linked resources: Couple Yee and midpoint ADE updates to a trapezoidal derivative-memory filter at native times. Separate positive physical dissipation from signed numerical PML work, retaining all physical and auxiliary states. Linked equations: Passive Lorentz–Ohmic Maxwell fields; This execution’s formulation and conditions; Passive Lorentz–Ohmic Maxwell fields. Scope of linked resources: A single passive Lorentz pole with positive material energy and direct Ohmic/gamma work. The representative equations are three-dimensional; the implemented solver is the two-dimensional s/p component restriction at one periodic ky. Numerical PML work is not identified with physical dissipation. Use c = 1 and a homogeneous Lorentz medium with epsilon_inf = 1, delta_epsilon = 0.2 and omega_0 = 12 continuing through the PML. Joint refinement uses 512/768/1024 cells and peaks 6/9/12. The normal coarse control has peak 6; the damped fine companion has peak 12. Length 64, layer thickness 12, center 32, width 4 and carrier 6 are fixed. Linked references: Long-time grazing PML in a dispersive medium — references and comparison conditions; Isolated same-grid reference for a long grazing dispersive packet; Isolated same-grid reference for a long grazing dispersive packet; Long-time grazing PML in a dispersive medium — references and checks; Isolated same-grid reference for a long grazing dispersive packet. Scope of linked resources: Use five long trajectories: three joint grid/layer-strength resolutions, a normal control and a weakly damped companion. Reuse the byte-bound no-PML reference only after checking every unchanged reference argument. Retain the old 13 test bodies and add two parameter-policy/peak-12 work regressions; all original 44 long-trajectory gates remain unchanged. Scope of linked resources: Evolve a finite packet with an 80-degree central phase angle to T = 700, isolating boundary error against a no-PML reference on the same grid. Linked figures: Long-time grazing PML in a dispersive medium; Long-time grazing PML in a dispersive medium. Scope of linked resources: Representative test-problem figure; the problem page records conditions and provenance.",
         "keywords": [
           "chapter",
           "validation-maxwell-grazing",
           "分散媒質の浅い入射角と長時間PML",
-          "Long-time grazing PML in a dispersive medium"
+          "Long-time grazing PML in a dispersive medium",
+          "nma-chapter-validation-maxwell-grazing"
         ]
       },
       "dataset_publisher": {
@@ -532,12 +554,36 @@
         "state": "Published"
       }
     },
+    "encoding": "UTF-8",
+    "formats": [
+      "JSON",
+      "Markdown"
+    ],
+    "product_type": "Data",
+    "schema_fields": [
+      "xCard",
+      "id",
+      "name",
+      "description",
+      "science",
+      "keywords",
+      "developed_by",
+      "persistent_id",
+      "relationships",
+      "io_contract",
+      "extension",
+      "atlas"
+    ],
     "supports_accessibility": "Yes",
     "supports_ai_usability": "No",
     "supports_discoverability": "Yes",
     "supports_governed_use": "No",
     "supports_interoperability": "No",
-    "supports_reusability": "No"
+    "supports_reusability": "No",
+    "use_governance": {
+      "policy_url": "https://hrkoyama.github.io/rights/",
+      "scope": "Consult original per-resource terms before reuse. No blanket permission for AI training or third-party redistribution is inferred."
+    }
   },
   "id": "nma-chapter-validation-maxwell-grazing",
   "io_contract": {
@@ -558,11 +604,21 @@
     "chapter",
     "validation-maxwell-grazing",
     "分散媒質の浅い入射角と長時間PML",
-    "Long-time grazing PML in a dispersive medium"
+    "Long-time grazing PML in a dispersive medium",
+    "nma-chapter-validation-maxwell-grazing"
   ],
   "last_updated": "2026-12-21",
+  "license": {
+    "name": "Per-resource terms; no blanket license asserted",
+    "spdx_id": "NOASSERTION",
+    "url": "https://hrkoyama.github.io/rights/"
+  },
   "name": "Long-time grazing PML in a dispersive medium",
   "persistent_id": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#nma-chapter-validation-maxwell-grazing",
+  "provider": {
+    "organization": "NaN — Numerical Methods Atlas",
+    "url": "https://hrkoyama.github.io/numerical-methods-atlas/"
+  },
   "relationships": [],
   "science": [
     "applied-mathematics",
@@ -579,7 +635,7 @@
 
 # Long-time grazing PML in a dispersive medium
 
-Metadata record describing an atlas chapter resource. Source-preserving metadata for chapter validation-maxwell-grazing. See the original record for evidence and limitations.
+NaN metadata entry for the chapter "Long-time grazing PML in a dispersive medium". Linked methods: Yee finite-difference time-domain method; Two-step leapfrog; Implicit midpoint; Yee finite-difference time-domain method; Two-step leapfrog; Implicit midpoint. Scope of linked resources: Couple Yee and midpoint ADE updates to a trapezoidal derivative-memory filter at native times. Separate positive physical dissipation from signed numerical PML work, retaining all physical and auxiliary states. Linked equations: Passive Lorentz–Ohmic Maxwell fields; This execution’s formulation and conditions; Passive Lorentz–Ohmic Maxwell fields. Scope of linked resources: A single passive Lorentz pole with positive material energy and direct Ohmic/gamma work. The representative equations are three-dimensional; the implemented solver is the two-dimensional s/p component restriction at one periodic ky. Numerical PML work is not identified with physical dissipation. Use c = 1 and a homogeneous Lorentz medium with epsilon_inf = 1, delta_epsilon = 0.2 and omega_0 = 12 continuing through the PML. Joint refinement uses 512/768/1024 cells and peaks 6/9/12. The normal coarse control has peak 6; the damped fine companion has peak 12. Length 64, layer thickness 12, center 32, width 4 and carrier 6 are fixed. Linked references: Long-time grazing PML in a dispersive medium — references and comparison conditions; Isolated same-grid reference for a long grazing dispersive packet; Isolated same-grid reference for a long grazing dispersive packet; Long-time grazing PML in a dispersive medium — references and checks; Isolated same-grid reference for a long grazing dispersive packet. Scope of linked resources: Use five long trajectories: three joint grid/layer-strength resolutions, a normal control and a weakly damped companion. Reuse the byte-bound no-PML reference only after checking every unchanged reference argument. Retain the old 13 test bodies and add two parameter-policy/peak-12 work regressions; all original 44 long-trajectory gates remain unchanged. Scope of linked resources: Evolve a finite packet with an 80-degree central phase angle to T = 700, isolating boundary error against a no-PML reference on the same grid. Linked figures: Long-time grazing PML in a dispersive medium; Long-time grazing PML in a dispersive medium. Scope of linked resources: Representative test-problem figure; the problem page records conditions and provenance.
 
 ## Identity and scope
 

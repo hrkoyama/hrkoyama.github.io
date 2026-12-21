@@ -2,8 +2,19 @@
 {
   "atlas": {
     "description": {
-      "en": "Source-preserving metadata for chapter validation-biology. See the original record for evidence and limitations."
+      "en": "NaN metadata entry for the chapter \"Independent validation of nonlinear reaction–diffusion and pattern formation\". Linked methods: Centered spatial difference; Implicit midpoint. Linked equations: This execution’s formulation and conditions; This execution’s formulation and conditions. Scope of linked resources: Strang-compose exact half-step diffusion of the FD matrix, diagonalized by FFT with symbol −4sin²(πk/N)/dx², and a full implicit-midpoint reaction step solved by local2×2 Newton iterations. FFT does not change FD space into spectral space. Fail on nonconvergence/budget excess; never clip concentrations. Linked references: Finite-amplitude Schnakenberg transient: nonlinearity and independent reference — references and checks; Near-saturated Schnakenberg pattern: near-stationarity and grid/time convergence — references and checks. Scope of linked resources: Compare raw L1/L2/L∞ with a spatially independent cosine Fourier–Galerkin/Radau reference (K32/64/96, cubic projection M=4(K+1)>4K, analytic Jacobian). Separately check K and ODE-tolerance sensitivity. Measure time order against a separately implemented Radau integration of the SAME FD semidiscretization. Norms are per-species mean-absolute/RMS/maximum, then the worse species. Record source/sink balance, every-step positive concentrations, initially absent k≥5 (first allowed k6 here), and departure from linearization. Convergence norms and reference sensitivities are assessed at the fixed final time; intermediate snapshot errors are separate evolution diagnostics. Linked code: Finite-amplitude Schnakenberg transient: nonlinearity and independent reference; Near-saturated Schnakenberg pattern: near-stationarity and grid/time convergence. Scope of linked resources: Validate a finite-amplitude reaction-diffusion transient to t=8 with an independent Fourier–Galerkin reference, grid/time convergence and newly generated harmonics. Scope of linked resources: The saved validation figure for this execution itself."
     },
+    "discovery_description_sources": [
+      "/atlas/name",
+      "/atlas/records/0/resource_navigation/groups/methods",
+      "/atlas/records/0/resource_navigation/groups/equations",
+      "/atlas/records/0/resource_navigation/groups/equations",
+      "/atlas/records/0/resource_navigation/groups/references",
+      "/atlas/records/0/resource_navigation/groups/references",
+      "/atlas/records/0/resource_navigation/groups/code",
+      "/atlas/records/0/resource_navigation/groups/code",
+      "/atlas/records/0/resource_navigation/groups/figures"
+    ],
     "legacy_id": "validation-biology",
     "metadata_author_scope": "Authors/contact describe the atlas metadata, not authorship of third-party publications or software.",
     "missing_metadata": [
@@ -18,6 +29,9 @@
     "name": {
       "en": "Independent validation of nonlinear reaction–diffusion and pattern formation",
       "ja": "非線形反応拡散・パターン形成の独立検証"
+    },
+    "original_metadata_description": {
+      "en": "Source-preserving metadata for chapter validation-biology. See the original record for evidence and limitations."
     },
     "records": [
       {
@@ -309,7 +323,7 @@
     },
     "verification_scope": "Metadata conversion only. Saved results are inherited evidence; no new scientific execution or full-text review."
   },
-  "description": "Metadata record describing an atlas chapter resource. Source-preserving metadata for chapter validation-biology. See the original record for evidence and limitations.",
+  "description": "NaN metadata entry for the chapter \"Independent validation of nonlinear reaction–diffusion and pattern formation\". Linked methods: Centered spatial difference; Implicit midpoint. Linked equations: This execution’s formulation and conditions; This execution’s formulation and conditions. Scope of linked resources: Strang-compose exact half-step diffusion of the FD matrix, diagonalized by FFT with symbol −4sin²(πk/N)/dx², and a full implicit-midpoint reaction step solved by local2×2 Newton iterations. FFT does not change FD space into spectral space. Fail on nonconvergence/budget excess; never clip concentrations. Linked references: Finite-amplitude Schnakenberg transient: nonlinearity and independent reference — references and checks; Near-saturated Schnakenberg pattern: near-stationarity and grid/time convergence — references and checks. Scope of linked resources: Compare raw L1/L2/L∞ with a spatially independent cosine Fourier–Galerkin/Radau reference (K32/64/96, cubic projection M=4(K+1)>4K, analytic Jacobian). Separately check K and ODE-tolerance sensitivity. Measure time order against a separately implemented Radau integration of the SAME FD semidiscretization. Norms are per-species mean-absolute/RMS/maximum, then the worse species. Record source/sink balance, every-step positive concentrations, initially absent k≥5 (first allowed k6 here), and departure from linearization. Convergence norms and reference sensitivities are assessed at the fixed final time; intermediate snapshot errors are separate evolution diagnostics. Linked code: Finite-amplitude Schnakenberg transient: nonlinearity and independent reference; Near-saturated Schnakenberg pattern: near-stationarity and grid/time convergence. Scope of linked resources: Validate a finite-amplitude reaction-diffusion transient to t=8 with an independent Fourier–Galerkin reference, grid/time convergence and newly generated harmonics. Scope of linked resources: The saved validation figure for this execution itself.",
   "developed_by": [
     "Hiroshi Koyama (NaN metadata)"
   ],
@@ -322,6 +336,12 @@
         "access_level": "Open"
       }
     },
+    "citation": {
+      "scope": "Metadata entry; underlying sources retain their own authorship and citations.",
+      "title": "Independent validation of nonlinear reaction–diffusion and pattern formation",
+      "url": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#nma-chapter-validation-biology"
+    },
+    "coverage": "Resource metadata for chapter validation-biology. Original Japanese/English records and scientific evidence scope are retained.",
     "discoverability": {
       "authors": [
         {
@@ -384,12 +404,13 @@
         "updated_date": "2026-12-21"
       },
       "dataset_description": {
-        "dataset_summary": "Metadata record for chapter validation-biology. Original scientific scope and rights are retained.",
+        "dataset_summary": "NaN metadata entry for the chapter \"Independent validation of nonlinear reaction–diffusion and pattern formation\". Linked methods: Centered spatial difference; Implicit midpoint. Linked equations: This execution’s formulation and conditions; This execution’s formulation and conditions. Scope of linked resources: Strang-compose exact half-step diffusion of the FD matrix, diagonalized by FFT with symbol −4sin²(πk/N)/dx², and a full implicit-midpoint reaction step solved by local2×2 Newton iterations. FFT does not change FD space into spectral space. Fail on nonconvergence/budget excess; never clip concentrations. Linked references: Finite-amplitude Schnakenberg transient: nonlinearity and independent reference — references and checks; Near-saturated Schnakenberg pattern: near-stationarity and grid/time convergence — references and checks. Scope of linked resources: Compare raw L1/L2/L∞ with a spatially independent cosine Fourier–Galerkin/Radau reference (K32/64/96, cubic projection M=4(K+1)>4K, analytic Jacobian). Separately check K and ODE-tolerance sensitivity. Measure time order against a separately implemented Radau integration of the SAME FD semidiscretization. Norms are per-species mean-absolute/RMS/maximum, then the worse species. Record source/sink balance, every-step positive concentrations, initially absent k≥5 (first allowed k6 here), and departure from linearization. Convergence norms and reference sensitivities are assessed at the fixed final time; intermediate snapshot errors are separate evolution diagnostics. Linked code: Finite-amplitude Schnakenberg transient: nonlinearity and independent reference; Near-saturated Schnakenberg pattern: near-stationarity and grid/time convergence. Scope of linked resources: Validate a finite-amplitude reaction-diffusion transient to t=8 with an independent Fourier–Galerkin reference, grid/time convergence and newly generated harmonics. Scope of linked resources: The saved validation figure for this execution itself.",
         "keywords": [
           "chapter",
           "validation-biology",
           "非線形反応拡散・パターン形成の独立検証",
-          "Independent validation of nonlinear reaction–diffusion and pattern formation"
+          "Independent validation of nonlinear reaction–diffusion and pattern formation",
+          "nma-chapter-validation-biology"
         ]
       },
       "dataset_publisher": {
@@ -419,12 +440,36 @@
         "state": "Published"
       }
     },
+    "encoding": "UTF-8",
+    "formats": [
+      "JSON",
+      "Markdown"
+    ],
+    "product_type": "Data",
+    "schema_fields": [
+      "xCard",
+      "id",
+      "name",
+      "description",
+      "science",
+      "keywords",
+      "developed_by",
+      "persistent_id",
+      "relationships",
+      "io_contract",
+      "extension",
+      "atlas"
+    ],
     "supports_accessibility": "Yes",
     "supports_ai_usability": "No",
     "supports_discoverability": "Yes",
     "supports_governed_use": "No",
     "supports_interoperability": "No",
-    "supports_reusability": "No"
+    "supports_reusability": "No",
+    "use_governance": {
+      "policy_url": "https://hrkoyama.github.io/rights/",
+      "scope": "Consult original per-resource terms before reuse. No blanket permission for AI training or third-party redistribution is inferred."
+    }
   },
   "id": "nma-chapter-validation-biology",
   "io_contract": {
@@ -445,11 +490,21 @@
     "chapter",
     "validation-biology",
     "非線形反応拡散・パターン形成の独立検証",
-    "Independent validation of nonlinear reaction–diffusion and pattern formation"
+    "Independent validation of nonlinear reaction–diffusion and pattern formation",
+    "nma-chapter-validation-biology"
   ],
   "last_updated": "2026-12-21",
+  "license": {
+    "name": "Per-resource terms; no blanket license asserted",
+    "spdx_id": "NOASSERTION",
+    "url": "https://hrkoyama.github.io/rights/"
+  },
   "name": "Independent validation of nonlinear reaction–diffusion and pattern formation",
   "persistent_id": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#nma-chapter-validation-biology",
+  "provider": {
+    "organization": "NaN — Numerical Methods Atlas",
+    "url": "https://hrkoyama.github.io/numerical-methods-atlas/"
+  },
   "relationships": [],
   "science": [
     "applied-mathematics",
@@ -466,7 +521,7 @@
 
 # Independent validation of nonlinear reaction–diffusion and pattern formation
 
-Metadata record describing an atlas chapter resource. Source-preserving metadata for chapter validation-biology. See the original record for evidence and limitations.
+NaN metadata entry for the chapter "Independent validation of nonlinear reaction–diffusion and pattern formation". Linked methods: Centered spatial difference; Implicit midpoint. Linked equations: This execution’s formulation and conditions; This execution’s formulation and conditions. Scope of linked resources: Strang-compose exact half-step diffusion of the FD matrix, diagonalized by FFT with symbol −4sin²(πk/N)/dx², and a full implicit-midpoint reaction step solved by local2×2 Newton iterations. FFT does not change FD space into spectral space. Fail on nonconvergence/budget excess; never clip concentrations. Linked references: Finite-amplitude Schnakenberg transient: nonlinearity and independent reference — references and checks; Near-saturated Schnakenberg pattern: near-stationarity and grid/time convergence — references and checks. Scope of linked resources: Compare raw L1/L2/L∞ with a spatially independent cosine Fourier–Galerkin/Radau reference (K32/64/96, cubic projection M=4(K+1)>4K, analytic Jacobian). Separately check K and ODE-tolerance sensitivity. Measure time order against a separately implemented Radau integration of the SAME FD semidiscretization. Norms are per-species mean-absolute/RMS/maximum, then the worse species. Record source/sink balance, every-step positive concentrations, initially absent k≥5 (first allowed k6 here), and departure from linearization. Convergence norms and reference sensitivities are assessed at the fixed final time; intermediate snapshot errors are separate evolution diagnostics. Linked code: Finite-amplitude Schnakenberg transient: nonlinearity and independent reference; Near-saturated Schnakenberg pattern: near-stationarity and grid/time convergence. Scope of linked resources: Validate a finite-amplitude reaction-diffusion transient to t=8 with an independent Fourier–Galerkin reference, grid/time convergence and newly generated harmonics. Scope of linked resources: The saved validation figure for this execution itself.
 
 ## Identity and scope
 

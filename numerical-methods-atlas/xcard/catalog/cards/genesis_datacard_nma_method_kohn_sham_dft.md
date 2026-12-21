@@ -2,9 +2,13 @@
 {
   "atlas": {
     "description": {
-      "en": "Solve self-consistently for electron density using noninteracting orbitals and an exchange-correlation functional. The isolated-He example uses Dirac exchange only; the fixed periodic-He PySCF workflow adds VWN5 correlation.",
+      "en": "Metadata record describing an atlas method resource. Solve self-consistently for electron density using noninteracting orbitals and an exchange-correlation functional. The isolated-He example uses Dirac exchange only; the fixed periodic-He PySCF workflow adds VWN5 correlation. Atomic/molecular example scope: Separate exact-functional theory from the adopted Dirac exchange-only approximation. LDA correlation, GGA, meta-GGA, hybrids, spin polarization, molecules, periodic bands and excitations are not implemented. Grid convergence or agreement with an independent implementation of the same model does not establish functional accuracy. KS eigenvalues are not generally excitation energies. A separate PySCF periodic-He driver additionally uses VWN5 correlation and periodic k-point quadrature.",
       "ja": "非相互作用軌道と交換相関汎関数で電子密度を自己無撞着に求める。孤立HeはDirac交換のみ、固定周期HeはPySCFによるLDA交換＋VWN5相関の限定例を公開。"
     },
+    "discovery_description_sources": [
+      "/atlas/name",
+      "/atlas/records/0/limitations"
+    ],
     "legacy_id": "kohn-sham-dft",
     "metadata_author_scope": "Authors/contact describe the atlas metadata, not authorship of third-party publications or software.",
     "missing_metadata": [
@@ -19,6 +23,10 @@
     "name": {
       "en": "Kohn–Sham density functional theory / DFT",
       "ja": "Kohn–Sham密度汎関数法"
+    },
+    "original_metadata_description": {
+      "en": "Solve self-consistently for electron density using noninteracting orbitals and an exchange-correlation functional. The isolated-He example uses Dirac exchange only; the fixed periodic-He PySCF workflow adds VWN5 correlation.",
+      "ja": "非相互作用軌道と交換相関汎関数で電子密度を自己無撞着に求める。孤立HeはDirac交換のみ、固定周期HeはPySCFによるLDA交換＋VWN5相関の限定例を公開。"
     },
     "records": [
       {
@@ -345,7 +353,7 @@
     },
     "verification_scope": "Metadata conversion only. Saved results are inherited evidence; no new scientific execution or full-text review."
   },
-  "description": "Metadata record describing an atlas method resource. Solve self-consistently for electron density using noninteracting orbitals and an exchange-correlation functional. The isolated-He example uses Dirac exchange only; the fixed periodic-He PySCF workflow adds VWN5 correlation.",
+  "description": "Metadata record describing an atlas method resource. Solve self-consistently for electron density using noninteracting orbitals and an exchange-correlation functional. The isolated-He example uses Dirac exchange only; the fixed periodic-He PySCF workflow adds VWN5 correlation. Atomic/molecular example scope: Separate exact-functional theory from the adopted Dirac exchange-only approximation. LDA correlation, GGA, meta-GGA, hybrids, spin polarization, molecules, periodic bands and excitations are not implemented. Grid convergence or agreement with an independent implementation of the same model does not establish functional accuracy. KS eigenvalues are not generally excitation energies. A separate PySCF periodic-He driver additionally uses VWN5 correlation and periodic k-point quadrature.",
   "developed_by": [
     "Hiroshi Koyama (NaN metadata)"
   ],
@@ -358,6 +366,12 @@
         "access_level": "Open"
       }
     },
+    "citation": {
+      "scope": "Metadata entry; underlying sources retain their own authorship and citations.",
+      "title": "Kohn–Sham density functional theory / DFT",
+      "url": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#nma-method-kohn-sham-dft"
+    },
+    "coverage": "Resource metadata for method kohn-sham-dft. Original Japanese/English records and scientific evidence scope are retained.",
     "discoverability": {
       "authors": [
         {
@@ -420,7 +434,7 @@
         "updated_date": "2026-12-21"
       },
       "dataset_description": {
-        "dataset_summary": "Metadata record for method kohn-sham-dft. Original scientific scope and rights are retained.",
+        "dataset_summary": "Metadata record describing an atlas method resource. Solve self-consistently for electron density using noninteracting orbitals and an exchange-correlation functional. The isolated-He example uses Dirac exchange only; the fixed periodic-He PySCF workflow adds VWN5 correlation. Atomic/molecular example scope: Separate exact-functional theory from the adopted Dirac exchange-only approximation. LDA correlation, GGA, meta-GGA, hybrids, spin polarization, molecules, periodic bands and excitations are not implemented. Grid convergence or agreement with an independent implementation of the same model does not establish functional accuracy. KS eigenvalues are not generally excitation energies. A separate PySCF periodic-He driver additionally uses VWN5 correlation and periodic k-point quadrature.",
         "keywords": [
           "method",
           "kohn-sham-dft",
@@ -430,7 +444,8 @@
           "密度汎関数法",
           "密度汎関数理論",
           "コーン・シャム",
-          "density functional theory"
+          "density functional theory",
+          "nma-method-kohn-sham-dft"
         ]
       },
       "dataset_publisher": {
@@ -460,12 +475,36 @@
         "state": "Published"
       }
     },
+    "encoding": "UTF-8",
+    "formats": [
+      "JSON",
+      "Markdown"
+    ],
+    "product_type": "Data",
+    "schema_fields": [
+      "xCard",
+      "id",
+      "name",
+      "description",
+      "science",
+      "keywords",
+      "developed_by",
+      "persistent_id",
+      "relationships",
+      "io_contract",
+      "extension",
+      "atlas"
+    ],
     "supports_accessibility": "Yes",
     "supports_ai_usability": "No",
     "supports_discoverability": "Yes",
     "supports_governed_use": "No",
     "supports_interoperability": "No",
-    "supports_reusability": "No"
+    "supports_reusability": "No",
+    "use_governance": {
+      "policy_url": "https://hrkoyama.github.io/rights/",
+      "scope": "Consult original per-resource terms before reuse. No blanket permission for AI training or third-party redistribution is inferred."
+    }
   },
   "id": "nma-method-kohn-sham-dft",
   "io_contract": {
@@ -491,11 +530,21 @@
     "密度汎関数法",
     "密度汎関数理論",
     "コーン・シャム",
-    "density functional theory"
+    "density functional theory",
+    "nma-method-kohn-sham-dft"
   ],
   "last_updated": "2026-12-21",
+  "license": {
+    "name": "Per-resource terms; no blanket license asserted",
+    "spdx_id": "NOASSERTION",
+    "url": "https://hrkoyama.github.io/rights/"
+  },
   "name": "Kohn–Sham density functional theory / DFT",
   "persistent_id": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#nma-method-kohn-sham-dft",
+  "provider": {
+    "organization": "NaN — Numerical Methods Atlas",
+    "url": "https://hrkoyama.github.io/numerical-methods-atlas/"
+  },
   "relationships": [],
   "science": [
     "applied-mathematics",
@@ -512,7 +561,7 @@
 
 # Kohn–Sham density functional theory / DFT
 
-Metadata record describing an atlas method resource. Solve self-consistently for electron density using noninteracting orbitals and an exchange-correlation functional. The isolated-He example uses Dirac exchange only; the fixed periodic-He PySCF workflow adds VWN5 correlation.
+Metadata record describing an atlas method resource. Solve self-consistently for electron density using noninteracting orbitals and an exchange-correlation functional. The isolated-He example uses Dirac exchange only; the fixed periodic-He PySCF workflow adds VWN5 correlation. Atomic/molecular example scope: Separate exact-functional theory from the adopted Dirac exchange-only approximation. LDA correlation, GGA, meta-GGA, hybrids, spin polarization, molecules, periodic bands and excitations are not implemented. Grid convergence or agreement with an independent implementation of the same model does not establish functional accuracy. KS eigenvalues are not generally excitation energies. A separate PySCF periodic-He driver additionally uses VWN5 correlation and periodic k-point quadrature.
 
 ## Identity and scope
 

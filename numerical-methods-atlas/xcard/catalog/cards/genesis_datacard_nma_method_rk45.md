@@ -2,9 +2,13 @@
 {
   "atlas": {
     "description": {
-      "en": "Explicit time integration combines an embedded 5(4) error estimator, adaptive steps, a quartic continuous extension and directed events.",
+      "en": "Metadata record describing an atlas method resource. Explicit time integration combines an embedded 5(4) error estimator, adaptive steps, a quartic continuous extension and directed events. No general guarantee is provided for stiff systems, tangential roots, multiple crossings per step or reset systems. Local tolerances are not global error bounds.",
       "ja": "埋込み5(4)誤差推定と刻み制御、4次の連続拡張、向き付きイベントを組み合わせる陽的時間積分です。"
     },
+    "discovery_description_sources": [
+      "/atlas/name",
+      "/atlas/records/0/limitations"
+    ],
     "legacy_id": "rk45",
     "metadata_author_scope": "Authors/contact describe the atlas metadata, not authorship of third-party publications or software.",
     "missing_metadata": [
@@ -19,6 +23,10 @@
     "name": {
       "en": "Dormand–Prince RK45",
       "ja": "Dormand–Prince RK45"
+    },
+    "original_metadata_description": {
+      "en": "Explicit time integration combines an embedded 5(4) error estimator, adaptive steps, a quartic continuous extension and directed events.",
+      "ja": "埋込み5(4)誤差推定と刻み制御、4次の連続拡張、向き付きイベントを組み合わせる陽的時間積分です。"
     },
     "records": [
       {
@@ -205,7 +213,7 @@
     },
     "verification_scope": "Metadata conversion only. Saved results are inherited evidence; no new scientific execution or full-text review."
   },
-  "description": "Metadata record describing an atlas method resource. Explicit time integration combines an embedded 5(4) error estimator, adaptive steps, a quartic continuous extension and directed events.",
+  "description": "Metadata record describing an atlas method resource. Explicit time integration combines an embedded 5(4) error estimator, adaptive steps, a quartic continuous extension and directed events. No general guarantee is provided for stiff systems, tangential roots, multiple crossings per step or reset systems. Local tolerances are not global error bounds.",
   "developed_by": [
     "Hiroshi Koyama (NaN metadata)"
   ],
@@ -218,6 +226,12 @@
         "access_level": "Open"
       }
     },
+    "citation": {
+      "scope": "Metadata entry; underlying sources retain their own authorship and citations.",
+      "title": "Dormand–Prince RK45",
+      "url": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#nma-method-rk45"
+    },
+    "coverage": "Resource metadata for method rk45. Original Japanese/English records and scientific evidence scope are retained.",
     "discoverability": {
       "authors": [
         {
@@ -280,7 +294,7 @@
         "updated_date": "2026-12-21"
       },
       "dataset_description": {
-        "dataset_summary": "Metadata record for method rk45. Original scientific scope and rights are retained.",
+        "dataset_summary": "Metadata record describing an atlas method resource. Explicit time integration combines an embedded 5(4) error estimator, adaptive steps, a quartic continuous extension and directed events. No general guarantee is provided for stiff systems, tangential roots, multiple crossings per step or reset systems. Local tolerances are not global error bounds.",
         "keywords": [
           "method",
           "rk45",
@@ -288,7 +302,8 @@
           "RK45",
           "Dormand-Prince 5(4)",
           "DOPRI5",
-          "埋込みRunge–Kutta"
+          "埋込みRunge–Kutta",
+          "nma-method-rk45"
         ]
       },
       "dataset_publisher": {
@@ -318,12 +333,36 @@
         "state": "Published"
       }
     },
+    "encoding": "UTF-8",
+    "formats": [
+      "JSON",
+      "Markdown"
+    ],
+    "product_type": "Data",
+    "schema_fields": [
+      "xCard",
+      "id",
+      "name",
+      "description",
+      "science",
+      "keywords",
+      "developed_by",
+      "persistent_id",
+      "relationships",
+      "io_contract",
+      "extension",
+      "atlas"
+    ],
     "supports_accessibility": "Yes",
     "supports_ai_usability": "No",
     "supports_discoverability": "Yes",
     "supports_governed_use": "No",
     "supports_interoperability": "No",
-    "supports_reusability": "No"
+    "supports_reusability": "No",
+    "use_governance": {
+      "policy_url": "https://hrkoyama.github.io/rights/",
+      "scope": "Consult original per-resource terms before reuse. No blanket permission for AI training or third-party redistribution is inferred."
+    }
   },
   "id": "nma-method-rk45",
   "io_contract": {
@@ -347,11 +386,21 @@
     "RK45",
     "Dormand-Prince 5(4)",
     "DOPRI5",
-    "埋込みRunge–Kutta"
+    "埋込みRunge–Kutta",
+    "nma-method-rk45"
   ],
   "last_updated": "2026-12-21",
+  "license": {
+    "name": "Per-resource terms; no blanket license asserted",
+    "spdx_id": "NOASSERTION",
+    "url": "https://hrkoyama.github.io/rights/"
+  },
   "name": "Dormand–Prince RK45",
   "persistent_id": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#nma-method-rk45",
+  "provider": {
+    "organization": "NaN — Numerical Methods Atlas",
+    "url": "https://hrkoyama.github.io/numerical-methods-atlas/"
+  },
   "relationships": [],
   "science": [
     "applied-mathematics",
@@ -368,7 +417,7 @@
 
 # Dormand–Prince RK45
 
-Metadata record describing an atlas method resource. Explicit time integration combines an embedded 5(4) error estimator, adaptive steps, a quartic continuous extension and directed events.
+Metadata record describing an atlas method resource. Explicit time integration combines an embedded 5(4) error estimator, adaptive steps, a quartic continuous extension and directed events. No general guarantee is provided for stiff systems, tangential roots, multiple crossings per step or reset systems. Local tolerances are not global error bounds.
 
 ## Identity and scope
 

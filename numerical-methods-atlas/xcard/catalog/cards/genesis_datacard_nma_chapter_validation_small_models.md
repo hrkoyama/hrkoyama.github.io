@@ -2,8 +2,21 @@
 {
   "atlas": {
     "description": {
-      "en": "Source-preserving metadata for chapter validation-small-models. See the original record for evidence and limitations."
+      "en": "NaN metadata entry for the chapter \"Small learned models and independently checked biological ODEs\". Linked methods: L-stable SDIRK2; Adaptive SDIRK2 / step doubling; Armijo-damped Newton; Classical RK4; Classical RK4; Classical RK4; PINNs and neural operators; Thomas tridiagonal elimination; L-stable SDIRK2; Adaptive SDIRK2 / step doubling; Armijo-damped Newton; Classical RK4. Scope of linked resources: Integrate all four states with SDIRK2 step doubling, using the same weighted L∞ residual for Newton convergence and Armijo backtracking. Evolve the reduced Michaelis–Menten equation separately with RK4 in θ, keeping integration error distinct from model-reduction error. Linked equations: Michaelis–Menten and full enzyme kinetics; Lotka–Volterra predator–prey; Closed SEIR compartment model; Closed SEIR compartment model; This execution’s formulation and conditions; Poisson / Laplace equations; This execution’s formulation and conditions; Heat / diffusion equation; This execution’s formulation and conditions; Michaelis–Menten and full enzyme kinetics; This execution’s formulation and conditions; Lotka–Volterra predator–prey; This execution’s formulation and conditions. Scope of linked resources: Enzyme saturation; the full mass-action system resolves the transient complex C, while the rate law eliminates a fast variable. The 1913 rapid-equilibrium interpretation and the 1925 quasi-steady-state derivation must remain distinct. Scoped executed example: These two small-ε fixed-rate examples are educational. ε is a scale ratio, not itself a certified QSSA error bound. The θ≥0.02 window is not a proof that the initial layer has ended, and the calculation is not an in-vivo prediction. Use the closed dimensionless reaction E+S⇌C→E+P with k₁=10, k₋₁=k₂=1, S₀=1, C₀=P₀=0 and E₀=0.01 or 0.002. Then Kₘ=0.2, ε=E₀/(Kₘ+S₀)=1/120 or 1/600, and θ=E₀t ranges from 0 to 0.5. Linked references: Enzyme conservation and QSSA — references and comparison conditions; Enzyme conservation and QSSA; Lotka–Volterra invariant and positivity — references and comparison conditions; Lotka–Volterra invariant and positivity; SEIR conservation and initial linearization — references and comparison conditions; SEIR conservation and initial linearization; Poisson PINN: independent grid error; Tiny FNO on held-out heat problems; Enzyme conservation and QSSA; Lotka–Volterra invariant and positivity; SEIR conservation and initial linearization; Poisson PINN: independent grid error — references and checks; Poisson / manufactured sine; Poisson PINN: independent grid error; Tiny FNO on held-out heat problems — references and checks; Heat / Fourier-mode decay; Tiny FNO on held-out heat problems; Enzyme conservation and QSSA — references and checks; Enzyme conservation and QSSA; Lotka–Volterra invariant and positivity — references and checks; Lotka–Volterra invariant and positivity; SEIR conservation and initial linearization — references and checks; SEIR conservation and initial linearization; 1D Poisson / smooth Dirichlet manufactured solutions — references and comparison conditions; Poisson / manufactured sine; Poisson PINN: independent grid error; Periodic Fourier-mode heat decay — references and comparison conditions; Heat / Fourier-mode decay; Tiny FNO on held-out heat problems. Scope of linked resources: Compare with independent full-system Radau/BDF references and an implicit scalar identity for the reduced equation. Check E+C=E₀, S+C+P=1, positivity and actual acceptance, rejection and Newton work. Retain both all-time errors including the initial layer and errors on the declared θ≥0.02 window. Linked code: Enzyme conservation and QSSA; Lotka–Volterra invariant and positivity; SEIR conservation and initial linearization; Poisson PINN: independent grid error; Tiny FNO on held-out heat problems; 1D Poisson / smooth Dirichlet manufactured solutions — code and validation status; Periodic Fourier-mode heat decay — code and validation status. Scope of linked resources: Separate the initial layer, integration error and QSSA modeling error in a four-state enzyme mechanism. Linked figures: Enzyme conservation and QSSA; Lotka–Volterra invariant and positivity; SEIR conservation and initial linearization; Poisson PINN: independent grid error; Tiny FNO on held-out heat problems; Enzyme conservation and QSSA; Lotka–Volterra invariant and positivity; SEIR conservation and initial linearization; 1D Poisson / smooth Dirichlet manufactured solutions; Periodic Fourier-mode heat decay. Scope of linked resources: Representative test-problem figure; the problem page records conditions and provenance."
     },
+    "discovery_description_sources": [
+      "/atlas/name",
+      "/atlas/records/0/resource_navigation/groups/methods",
+      "/atlas/records/0/resource_navigation/groups/methods",
+      "/atlas/records/0/resource_navigation/groups/equations",
+      "/atlas/records/0/resource_navigation/groups/equations",
+      "/atlas/records/0/resource_navigation/groups/references",
+      "/atlas/records/0/resource_navigation/groups/references",
+      "/atlas/records/0/resource_navigation/groups/code",
+      "/atlas/records/0/resource_navigation/groups/code",
+      "/atlas/records/0/resource_navigation/groups/figures",
+      "/atlas/records/0/resource_navigation/groups/figures"
+    ],
     "legacy_id": "validation-small-models",
     "metadata_author_scope": "Authors/contact describe the atlas metadata, not authorship of third-party publications or software.",
     "missing_metadata": [
@@ -18,6 +31,9 @@
     "name": {
       "en": "Small learned models and independently checked biological ODEs",
       "ja": "小型学習モデルと生物ODEの独立検証"
+    },
+    "original_metadata_description": {
+      "en": "Source-preserving metadata for chapter validation-small-models. See the original record for evidence and limitations."
     },
     "records": [
       {
@@ -1417,7 +1433,7 @@
     },
     "verification_scope": "Metadata conversion only. Saved results are inherited evidence; no new scientific execution or full-text review."
   },
-  "description": "Metadata record describing an atlas chapter resource. Source-preserving metadata for chapter validation-small-models. See the original record for evidence and limitations.",
+  "description": "NaN metadata entry for the chapter \"Small learned models and independently checked biological ODEs\". Linked methods: L-stable SDIRK2; Adaptive SDIRK2 / step doubling; Armijo-damped Newton; Classical RK4; Classical RK4; Classical RK4; PINNs and neural operators; Thomas tridiagonal elimination; L-stable SDIRK2; Adaptive SDIRK2 / step doubling; Armijo-damped Newton; Classical RK4. Scope of linked resources: Integrate all four states with SDIRK2 step doubling, using the same weighted L∞ residual for Newton convergence and Armijo backtracking. Evolve the reduced Michaelis–Menten equation separately with RK4 in θ, keeping integration error distinct from model-reduction error. Linked equations: Michaelis–Menten and full enzyme kinetics; Lotka–Volterra predator–prey; Closed SEIR compartment model; Closed SEIR compartment model; This execution’s formulation and conditions; Poisson / Laplace equations; This execution’s formulation and conditions; Heat / diffusion equation; This execution’s formulation and conditions; Michaelis–Menten and full enzyme kinetics; This execution’s formulation and conditions; Lotka–Volterra predator–prey; This execution’s formulation and conditions. Scope of linked resources: Enzyme saturation; the full mass-action system resolves the transient complex C, while the rate law eliminates a fast variable. The 1913 rapid-equilibrium interpretation and the 1925 quasi-steady-state derivation must remain distinct. Scoped executed example: These two small-ε fixed-rate examples are educational. ε is a scale ratio, not itself a certified QSSA error bound. The θ≥0.02 window is not a proof that the initial layer has ended, and the calculation is not an in-vivo prediction. Use the closed dimensionless reaction E+S⇌C→E+P with k₁=10, k₋₁=k₂=1, S₀=1, C₀=P₀=0 and E₀=0.01 or 0.002. Then Kₘ=0.2, ε=E₀/(Kₘ+S₀)=1/120 or 1/600, and θ=E₀t ranges from 0 to 0.5. Linked references: Enzyme conservation and QSSA — references and comparison conditions; Enzyme conservation and QSSA; Lotka–Volterra invariant and positivity — references and comparison conditions; Lotka–Volterra invariant and positivity; SEIR conservation and initial linearization — references and comparison conditions; SEIR conservation and initial linearization; Poisson PINN: independent grid error; Tiny FNO on held-out heat problems; Enzyme conservation and QSSA; Lotka–Volterra invariant and positivity; SEIR conservation and initial linearization; Poisson PINN: independent grid error — references and checks; Poisson / manufactured sine; Poisson PINN: independent grid error; Tiny FNO on held-out heat problems — references and checks; Heat / Fourier-mode decay; Tiny FNO on held-out heat problems; Enzyme conservation and QSSA — references and checks; Enzyme conservation and QSSA; Lotka–Volterra invariant and positivity — references and checks; Lotka–Volterra invariant and positivity; SEIR conservation and initial linearization — references and checks; SEIR conservation and initial linearization; 1D Poisson / smooth Dirichlet manufactured solutions — references and comparison conditions; Poisson / manufactured sine; Poisson PINN: independent grid error; Periodic Fourier-mode heat decay — references and comparison conditions; Heat / Fourier-mode decay; Tiny FNO on held-out heat problems. Scope of linked resources: Compare with independent full-system Radau/BDF references and an implicit scalar identity for the reduced equation. Check E+C=E₀, S+C+P=1, positivity and actual acceptance, rejection and Newton work. Retain both all-time errors including the initial layer and errors on the declared θ≥0.02 window. Linked code: Enzyme conservation and QSSA; Lotka–Volterra invariant and positivity; SEIR conservation and initial linearization; Poisson PINN: independent grid error; Tiny FNO on held-out heat problems; 1D Poisson / smooth Dirichlet manufactured solutions — code and validation status; Periodic Fourier-mode heat decay — code and validation status. Scope of linked resources: Separate the initial layer, integration error and QSSA modeling error in a four-state enzyme mechanism. Linked figures: Enzyme conservation and QSSA; Lotka–Volterra invariant and positivity; SEIR conservation and initial linearization; Poisson PINN: independent grid error; Tiny FNO on held-out heat problems; Enzyme conservation and QSSA; Lotka–Volterra invariant and positivity; SEIR conservation and initial linearization; 1D Poisson / smooth Dirichlet manufactured solutions; Periodic Fourier-mode heat decay. Scope of linked resources: Representative test-problem figure; the problem page records conditions and provenance.",
   "developed_by": [
     "Hiroshi Koyama (NaN metadata)"
   ],
@@ -1430,6 +1446,12 @@
         "access_level": "Open"
       }
     },
+    "citation": {
+      "scope": "Metadata entry; underlying sources retain their own authorship and citations.",
+      "title": "Small learned models and independently checked biological ODEs",
+      "url": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#nma-chapter-validation-small-models"
+    },
+    "coverage": "Resource metadata for chapter validation-small-models. Original Japanese/English records and scientific evidence scope are retained.",
     "discoverability": {
       "authors": [
         {
@@ -1492,12 +1514,13 @@
         "updated_date": "2026-12-21"
       },
       "dataset_description": {
-        "dataset_summary": "Metadata record for chapter validation-small-models. Original scientific scope and rights are retained.",
+        "dataset_summary": "NaN metadata entry for the chapter \"Small learned models and independently checked biological ODEs\". Linked methods: L-stable SDIRK2; Adaptive SDIRK2 / step doubling; Armijo-damped Newton; Classical RK4; Classical RK4; Classical RK4; PINNs and neural operators; Thomas tridiagonal elimination; L-stable SDIRK2; Adaptive SDIRK2 / step doubling; Armijo-damped Newton; Classical RK4. Scope of linked resources: Integrate all four states with SDIRK2 step doubling, using the same weighted L∞ residual for Newton convergence and Armijo backtracking. Evolve the reduced Michaelis–Menten equation separately with RK4 in θ, keeping integration error distinct from model-reduction error. Linked equations: Michaelis–Menten and full enzyme kinetics; Lotka–Volterra predator–prey; Closed SEIR compartment model; Closed SEIR compartment model; This execution’s formulation and conditions; Poisson / Laplace equations; This execution’s formulation and conditions; Heat / diffusion equation; This execution’s formulation and conditions; Michaelis–Menten and full enzyme kinetics; This execution’s formulation and conditions; Lotka–Volterra predator–prey; This execution’s formulation and conditions. Scope of linked resources: Enzyme saturation; the full mass-action system resolves the transient complex C, while the rate law eliminates a fast variable. The 1913 rapid-equilibrium interpretation and the 1925 quasi-steady-state derivation must remain distinct. Scoped executed example: These two small-ε fixed-rate examples are educational. ε is a scale ratio, not itself a certified QSSA error bound. The θ≥0.02 window is not a proof that the initial layer has ended, and the calculation is not an in-vivo prediction. Use the closed dimensionless reaction E+S⇌C→E+P with k₁=10, k₋₁=k₂=1, S₀=1, C₀=P₀=0 and E₀=0.01 or 0.002. Then Kₘ=0.2, ε=E₀/(Kₘ+S₀)=1/120 or 1/600, and θ=E₀t ranges from 0 to 0.5. Linked references: Enzyme conservation and QSSA — references and comparison conditions; Enzyme conservation and QSSA; Lotka–Volterra invariant and positivity — references and comparison conditions; Lotka–Volterra invariant and positivity; SEIR conservation and initial linearization — references and comparison conditions; SEIR conservation and initial linearization; Poisson PINN: independent grid error; Tiny FNO on held-out heat problems; Enzyme conservation and QSSA; Lotka–Volterra invariant and positivity; SEIR conservation and initial linearization; Poisson PINN: independent grid error — references and checks; Poisson / manufactured sine; Poisson PINN: independent grid error; Tiny FNO on held-out heat problems — references and checks; Heat / Fourier-mode decay; Tiny FNO on held-out heat problems; Enzyme conservation and QSSA — references and checks; Enzyme conservation and QSSA; Lotka–Volterra invariant and positivity — references and checks; Lotka–Volterra invariant and positivity; SEIR conservation and initial linearization — references and checks; SEIR conservation and initial linearization; 1D Poisson / smooth Dirichlet manufactured solutions — references and comparison conditions; Poisson / manufactured sine; Poisson PINN: independent grid error; Periodic Fourier-mode heat decay — references and comparison conditions; Heat / Fourier-mode decay; Tiny FNO on held-out heat problems. Scope of linked resources: Compare with independent full-system Radau/BDF references and an implicit scalar identity for the reduced equation. Check E+C=E₀, S+C+P=1, positivity and actual acceptance, rejection and Newton work. Retain both all-time errors including the initial layer and errors on the declared θ≥0.02 window. Linked code: Enzyme conservation and QSSA; Lotka–Volterra invariant and positivity; SEIR conservation and initial linearization; Poisson PINN: independent grid error; Tiny FNO on held-out heat problems; 1D Poisson / smooth Dirichlet manufactured solutions — code and validation status; Periodic Fourier-mode heat decay — code and validation status. Scope of linked resources: Separate the initial layer, integration error and QSSA modeling error in a four-state enzyme mechanism. Linked figures: Enzyme conservation and QSSA; Lotka–Volterra invariant and positivity; SEIR conservation and initial linearization; Poisson PINN: independent grid error; Tiny FNO on held-out heat problems; Enzyme conservation and QSSA; Lotka–Volterra invariant and positivity; SEIR conservation and initial linearization; 1D Poisson / smooth Dirichlet manufactured solutions; Periodic Fourier-mode heat decay. Scope of linked resources: Representative test-problem figure; the problem page records conditions and provenance.",
         "keywords": [
           "chapter",
           "validation-small-models",
           "小型学習モデルと生物ODEの独立検証",
-          "Small learned models and independently checked biological ODEs"
+          "Small learned models and independently checked biological ODEs",
+          "nma-chapter-validation-small-models"
         ]
       },
       "dataset_publisher": {
@@ -1527,12 +1550,36 @@
         "state": "Published"
       }
     },
+    "encoding": "UTF-8",
+    "formats": [
+      "JSON",
+      "Markdown"
+    ],
+    "product_type": "Data",
+    "schema_fields": [
+      "xCard",
+      "id",
+      "name",
+      "description",
+      "science",
+      "keywords",
+      "developed_by",
+      "persistent_id",
+      "relationships",
+      "io_contract",
+      "extension",
+      "atlas"
+    ],
     "supports_accessibility": "Yes",
     "supports_ai_usability": "No",
     "supports_discoverability": "Yes",
     "supports_governed_use": "No",
     "supports_interoperability": "No",
-    "supports_reusability": "No"
+    "supports_reusability": "No",
+    "use_governance": {
+      "policy_url": "https://hrkoyama.github.io/rights/",
+      "scope": "Consult original per-resource terms before reuse. No blanket permission for AI training or third-party redistribution is inferred."
+    }
   },
   "id": "nma-chapter-validation-small-models",
   "io_contract": {
@@ -1553,11 +1600,21 @@
     "chapter",
     "validation-small-models",
     "小型学習モデルと生物ODEの独立検証",
-    "Small learned models and independently checked biological ODEs"
+    "Small learned models and independently checked biological ODEs",
+    "nma-chapter-validation-small-models"
   ],
   "last_updated": "2026-12-21",
+  "license": {
+    "name": "Per-resource terms; no blanket license asserted",
+    "spdx_id": "NOASSERTION",
+    "url": "https://hrkoyama.github.io/rights/"
+  },
   "name": "Small learned models and independently checked biological ODEs",
   "persistent_id": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#nma-chapter-validation-small-models",
+  "provider": {
+    "organization": "NaN — Numerical Methods Atlas",
+    "url": "https://hrkoyama.github.io/numerical-methods-atlas/"
+  },
   "relationships": [],
   "science": [
     "applied-mathematics",
@@ -1574,7 +1631,7 @@
 
 # Small learned models and independently checked biological ODEs
 
-Metadata record describing an atlas chapter resource. Source-preserving metadata for chapter validation-small-models. See the original record for evidence and limitations.
+NaN metadata entry for the chapter "Small learned models and independently checked biological ODEs". Linked methods: L-stable SDIRK2; Adaptive SDIRK2 / step doubling; Armijo-damped Newton; Classical RK4; Classical RK4; Classical RK4; PINNs and neural operators; Thomas tridiagonal elimination; L-stable SDIRK2; Adaptive SDIRK2 / step doubling; Armijo-damped Newton; Classical RK4. Scope of linked resources: Integrate all four states with SDIRK2 step doubling, using the same weighted L∞ residual for Newton convergence and Armijo backtracking. Evolve the reduced Michaelis–Menten equation separately with RK4 in θ, keeping integration error distinct from model-reduction error. Linked equations: Michaelis–Menten and full enzyme kinetics; Lotka–Volterra predator–prey; Closed SEIR compartment model; Closed SEIR compartment model; This execution’s formulation and conditions; Poisson / Laplace equations; This execution’s formulation and conditions; Heat / diffusion equation; This execution’s formulation and conditions; Michaelis–Menten and full enzyme kinetics; This execution’s formulation and conditions; Lotka–Volterra predator–prey; This execution’s formulation and conditions. Scope of linked resources: Enzyme saturation; the full mass-action system resolves the transient complex C, while the rate law eliminates a fast variable. The 1913 rapid-equilibrium interpretation and the 1925 quasi-steady-state derivation must remain distinct. Scoped executed example: These two small-ε fixed-rate examples are educational. ε is a scale ratio, not itself a certified QSSA error bound. The θ≥0.02 window is not a proof that the initial layer has ended, and the calculation is not an in-vivo prediction. Use the closed dimensionless reaction E+S⇌C→E+P with k₁=10, k₋₁=k₂=1, S₀=1, C₀=P₀=0 and E₀=0.01 or 0.002. Then Kₘ=0.2, ε=E₀/(Kₘ+S₀)=1/120 or 1/600, and θ=E₀t ranges from 0 to 0.5. Linked references: Enzyme conservation and QSSA — references and comparison conditions; Enzyme conservation and QSSA; Lotka–Volterra invariant and positivity — references and comparison conditions; Lotka–Volterra invariant and positivity; SEIR conservation and initial linearization — references and comparison conditions; SEIR conservation and initial linearization; Poisson PINN: independent grid error; Tiny FNO on held-out heat problems; Enzyme conservation and QSSA; Lotka–Volterra invariant and positivity; SEIR conservation and initial linearization; Poisson PINN: independent grid error — references and checks; Poisson / manufactured sine; Poisson PINN: independent grid error; Tiny FNO on held-out heat problems — references and checks; Heat / Fourier-mode decay; Tiny FNO on held-out heat problems; Enzyme conservation and QSSA — references and checks; Enzyme conservation and QSSA; Lotka–Volterra invariant and positivity — references and checks; Lotka–Volterra invariant and positivity; SEIR conservation and initial linearization — references and checks; SEIR conservation and initial linearization; 1D Poisson / smooth Dirichlet manufactured solutions — references and comparison conditions; Poisson / manufactured sine; Poisson PINN: independent grid error; Periodic Fourier-mode heat decay — references and comparison conditions; Heat / Fourier-mode decay; Tiny FNO on held-out heat problems. Scope of linked resources: Compare with independent full-system Radau/BDF references and an implicit scalar identity for the reduced equation. Check E+C=E₀, S+C+P=1, positivity and actual acceptance, rejection and Newton work. Retain both all-time errors including the initial layer and errors on the declared θ≥0.02 window. Linked code: Enzyme conservation and QSSA; Lotka–Volterra invariant and positivity; SEIR conservation and initial linearization; Poisson PINN: independent grid error; Tiny FNO on held-out heat problems; 1D Poisson / smooth Dirichlet manufactured solutions — code and validation status; Periodic Fourier-mode heat decay — code and validation status. Scope of linked resources: Separate the initial layer, integration error and QSSA modeling error in a four-state enzyme mechanism. Linked figures: Enzyme conservation and QSSA; Lotka–Volterra invariant and positivity; SEIR conservation and initial linearization; Poisson PINN: independent grid error; Tiny FNO on held-out heat problems; Enzyme conservation and QSSA; Lotka–Volterra invariant and positivity; SEIR conservation and initial linearization; 1D Poisson / smooth Dirichlet manufactured solutions; Periodic Fourier-mode heat decay. Scope of linked resources: Representative test-problem figure; the problem page records conditions and provenance.
 
 ## Identity and scope
 

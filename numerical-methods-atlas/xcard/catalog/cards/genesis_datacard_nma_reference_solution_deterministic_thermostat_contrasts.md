@@ -2,8 +2,17 @@
 {
   "atlas": {
     "description": {
-      "en": "Source-preserving metadata for reference-solution deterministic-thermostat-contrasts. See the original record for evidence and limitations."
+      "en": "NaN metadata entry for the reference solution \"NH,chains,weak coupling and fixed-speed contrasts\". Fix unit masses,kBT1,frequencies1/1.7 and quartic0/.2. Compare NH1,NHC3,Berendsen and fixed-speed baths at two couplings/two steps with256canonical and128heated replicas. Dimensionless, unit masses, kBT=1, frequencies 1/1.7; Q1=2tau², Qj=tau². Two-mode initial-value problem without spatial boundaries; fixed canonical/heated ensembles. Separately test physical reversal,Hext derivative,phi1,local weak-coupling inverses and noninjective rescaling. Retain four distributions,fluctuations,signed correlations and unresolved DKW precision at time20. This authored splitting is not a full LAMMPS/MKT reproduction. Time20does not prove mixing/equilibration; correct mean temperature alone does not establish canonical sampling or general ergodicity. Reference type: semi-analytic. Model identifier: finite-mode-thermostat-model. Reference formula: \\dot p=-\\nabla U-\\xi_1p,\\quad\\dot\\xi_1=(2K-fT)/Q_1-\\xi_2\\xi_1;\\quad H_{ext}=H+\\sum_jQ_j\\xi_j^2/2+fT\\eta_1+T\\sum_{j>1}\\eta_j. Published parameters: {\"case_id\": \"deterministic-thermostat-contrasts\", \"case_input_keys\": [\"deterministic\", \"correlation_resolution\"], \"inputs_sha256\": \"31c649cecb7a69704ac44dbabeb86ef2fa4f79f941b9902fbe602f402571247d\", \"public_inputs\": {\"edition\": \"2026-11-25\", \"json_pointer\": \"/deterministic\", \"member\": \"inputs.json\", \"registry_group\": \"thermostat-constraint-controls\", \"sha256\": \"31c649cecb7a69704ac44dbabeb86ef2fa4f79f941b9902fbe602f402571247d\", \"url\": \"https://hrkoyama.github.io/code/validated-examples/2026-11-25/thermostat-constraint-controls/inputs.json\"}}."
     },
+    "discovery_description_sources": [
+      "/atlas/name",
+      "/atlas/records/0/assumptions",
+      "/atlas/records/0/reference_scope",
+      "/atlas/records/0/kind",
+      "/atlas/records/0/model",
+      "/atlas/records/0/formula",
+      "/atlas/records/0/parameters"
+    ],
     "legacy_id": "deterministic-thermostat-contrasts",
     "metadata_author_scope": "Authors/contact describe the atlas metadata, not authorship of third-party publications or software.",
     "missing_metadata": [
@@ -18,6 +27,9 @@
     "name": {
       "en": "NH,chains,weak coupling and fixed-speed contrasts",
       "ja": "NH・chain・弱結合・速度固定の比較"
+    },
+    "original_metadata_description": {
+      "en": "Source-preserving metadata for reference-solution deterministic-thermostat-contrasts. See the original record for evidence and limitations."
     },
     "records": [
       {
@@ -225,7 +237,7 @@
     },
     "verification_scope": "Metadata conversion only. Saved results are inherited evidence; no new scientific execution or full-text review."
   },
-  "description": "Metadata record describing an atlas reference-solution resource. Source-preserving metadata for reference-solution deterministic-thermostat-contrasts. See the original record for evidence and limitations.",
+  "description": "NaN metadata entry for the reference solution \"NH,chains,weak coupling and fixed-speed contrasts\". Fix unit masses,kBT1,frequencies1/1.7 and quartic0/.2. Compare NH1,NHC3,Berendsen and fixed-speed baths at two couplings/two steps with256canonical and128heated replicas. Dimensionless, unit masses, kBT=1, frequencies 1/1.7; Q1=2tau², Qj=tau². Two-mode initial-value problem without spatial boundaries; fixed canonical/heated ensembles. Separately test physical reversal,Hext derivative,phi1,local weak-coupling inverses and noninjective rescaling. Retain four distributions,fluctuations,signed correlations and unresolved DKW precision at time20. This authored splitting is not a full LAMMPS/MKT reproduction. Time20does not prove mixing/equilibration; correct mean temperature alone does not establish canonical sampling or general ergodicity. Reference type: semi-analytic. Model identifier: finite-mode-thermostat-model. Reference formula: \\dot p=-\\nabla U-\\xi_1p,\\quad\\dot\\xi_1=(2K-fT)/Q_1-\\xi_2\\xi_1;\\quad H_{ext}=H+\\sum_jQ_j\\xi_j^2/2+fT\\eta_1+T\\sum_{j>1}\\eta_j. Published parameters: {\"case_id\": \"deterministic-thermostat-contrasts\", \"case_input_keys\": [\"deterministic\", \"correlation_resolution\"], \"inputs_sha256\": \"31c649cecb7a69704ac44dbabeb86ef2fa4f79f941b9902fbe602f402571247d\", \"public_inputs\": {\"edition\": \"2026-11-25\", \"json_pointer\": \"/deterministic\", \"member\": \"inputs.json\", \"registry_group\": \"thermostat-constraint-controls\", \"sha256\": \"31c649cecb7a69704ac44dbabeb86ef2fa4f79f941b9902fbe602f402571247d\", \"url\": \"https://hrkoyama.github.io/code/validated-examples/2026-11-25/thermostat-constraint-controls/inputs.json\"}}.",
   "developed_by": [
     "Hiroshi Koyama (NaN metadata)"
   ],
@@ -238,6 +250,12 @@
         "access_level": "Open"
       }
     },
+    "citation": {
+      "scope": "Metadata entry; underlying sources retain their own authorship and citations.",
+      "title": "NH,chains,weak coupling and fixed-speed contrasts",
+      "url": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#nma-reference-solution-deterministic-thermostat-contrasts"
+    },
+    "coverage": "Resource metadata for reference-solution deterministic-thermostat-contrasts. Original Japanese/English records and scientific evidence scope are retained.",
     "discoverability": {
       "authors": [
         {
@@ -300,12 +318,13 @@
         "updated_date": "2026-12-21"
       },
       "dataset_description": {
-        "dataset_summary": "Metadata record for reference-solution deterministic-thermostat-contrasts. Original scientific scope and rights are retained.",
+        "dataset_summary": "NaN metadata entry for the reference solution \"NH,chains,weak coupling and fixed-speed contrasts\". Fix unit masses,kBT1,frequencies1/1.7 and quartic0/.2. Compare NH1,NHC3,Berendsen and fixed-speed baths at two couplings/two steps with256canonical and128heated replicas. Dimensionless, unit masses, kBT=1, frequencies 1/1.7; Q1=2tau², Qj=tau². Two-mode initial-value problem without spatial boundaries; fixed canonical/heated ensembles. Separately test physical reversal,Hext derivative,phi1,local weak-coupling inverses and noninjective rescaling. Retain four distributions,fluctuations,signed correlations and unresolved DKW precision at time20. This authored splitting is not a full LAMMPS/MKT reproduction. Time20does not prove mixing/equilibration; correct mean temperature alone does not establish canonical sampling or general ergodicity. Reference type: semi-analytic. Model identifier: finite-mode-thermostat-model. Reference formula: \\dot p=-\\nabla U-\\xi_1p,\\quad\\dot\\xi_1=(2K-fT)/Q_1-\\xi_2\\xi_1;\\quad H_{ext}=H+\\sum_jQ_j\\xi_j^2/2+fT\\eta_1+T\\sum_{j>1}\\eta_j. Published parameters: {\"case_id\": \"deterministic-thermostat-contrasts\", \"case_input_keys\": [\"deterministic\", \"correlation_resolution\"], \"inputs_sha256\": \"31c649cecb7a69704ac44dbabeb86ef2fa4f79f941b9902fbe602f402571247d\", \"public_inputs\": {\"edition\": \"2026-11-25\", \"json_pointer\": \"/deterministic\", \"member\": \"inputs.json\", \"registry_group\": \"thermostat-constraint-controls\", \"sha256\": \"31c649cecb7a69704ac44dbabeb86ef2fa4f79f941b9902fbe602f402571247d\", \"url\": \"https://hrkoyama.github.io/code/validated-examples/2026-11-25/thermostat-constraint-controls/inputs.json\"}}.",
         "keywords": [
           "reference-solution",
           "deterministic-thermostat-contrasts",
           "NH・chain・弱結合・速度固定の比較",
-          "NH,chains,weak coupling and fixed-speed contrasts"
+          "NH,chains,weak coupling and fixed-speed contrasts",
+          "nma-reference-solution-deterministic-thermostat-contrasts"
         ]
       },
       "dataset_publisher": {
@@ -335,12 +354,36 @@
         "state": "Published"
       }
     },
+    "encoding": "UTF-8",
+    "formats": [
+      "JSON",
+      "Markdown"
+    ],
+    "product_type": "Data",
+    "schema_fields": [
+      "xCard",
+      "id",
+      "name",
+      "description",
+      "science",
+      "keywords",
+      "developed_by",
+      "persistent_id",
+      "relationships",
+      "io_contract",
+      "extension",
+      "atlas"
+    ],
     "supports_accessibility": "Yes",
     "supports_ai_usability": "No",
     "supports_discoverability": "Yes",
     "supports_governed_use": "No",
     "supports_interoperability": "No",
-    "supports_reusability": "No"
+    "supports_reusability": "No",
+    "use_governance": {
+      "policy_url": "https://hrkoyama.github.io/rights/",
+      "scope": "Consult original per-resource terms before reuse. No blanket permission for AI training or third-party redistribution is inferred."
+    }
   },
   "id": "nma-reference-solution-deterministic-thermostat-contrasts",
   "io_contract": {
@@ -361,11 +404,21 @@
     "reference-solution",
     "deterministic-thermostat-contrasts",
     "NH・chain・弱結合・速度固定の比較",
-    "NH,chains,weak coupling and fixed-speed contrasts"
+    "NH,chains,weak coupling and fixed-speed contrasts",
+    "nma-reference-solution-deterministic-thermostat-contrasts"
   ],
   "last_updated": "2026-12-21",
+  "license": {
+    "name": "Per-resource terms; no blanket license asserted",
+    "spdx_id": "NOASSERTION",
+    "url": "https://hrkoyama.github.io/rights/"
+  },
   "name": "NH,chains,weak coupling and fixed-speed contrasts",
   "persistent_id": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#nma-reference-solution-deterministic-thermostat-contrasts",
+  "provider": {
+    "organization": "NaN — Numerical Methods Atlas",
+    "url": "https://hrkoyama.github.io/numerical-methods-atlas/"
+  },
   "relationships": [],
   "science": [
     "applied-mathematics",
@@ -382,7 +435,7 @@
 
 # NH,chains,weak coupling and fixed-speed contrasts
 
-Metadata record describing an atlas reference-solution resource. Source-preserving metadata for reference-solution deterministic-thermostat-contrasts. See the original record for evidence and limitations.
+NaN metadata entry for the reference solution "NH,chains,weak coupling and fixed-speed contrasts". Fix unit masses,kBT1,frequencies1/1.7 and quartic0/.2. Compare NH1,NHC3,Berendsen and fixed-speed baths at two couplings/two steps with256canonical and128heated replicas. Dimensionless, unit masses, kBT=1, frequencies 1/1.7; Q1=2tau², Qj=tau². Two-mode initial-value problem without spatial boundaries; fixed canonical/heated ensembles. Separately test physical reversal,Hext derivative,phi1,local weak-coupling inverses and noninjective rescaling. Retain four distributions,fluctuations,signed correlations and unresolved DKW precision at time20. This authored splitting is not a full LAMMPS/MKT reproduction. Time20does not prove mixing/equilibration; correct mean temperature alone does not establish canonical sampling or general ergodicity. Reference type: semi-analytic. Model identifier: finite-mode-thermostat-model. Reference formula: \dot p=-\nabla U-\xi_1p,\quad\dot\xi_1=(2K-fT)/Q_1-\xi_2\xi_1;\quad H_{ext}=H+\sum_jQ_j\xi_j^2/2+fT\eta_1+T\sum_{j>1}\eta_j. Published parameters: {"case_id": "deterministic-thermostat-contrasts", "case_input_keys": ["deterministic", "correlation_resolution"], "inputs_sha256": "31c649cecb7a69704ac44dbabeb86ef2fa4f79f941b9902fbe602f402571247d", "public_inputs": {"edition": "2026-11-25", "json_pointer": "/deterministic", "member": "inputs.json", "registry_group": "thermostat-constraint-controls", "sha256": "31c649cecb7a69704ac44dbabeb86ef2fa4f79f941b9902fbe602f402571247d", "url": "https://hrkoyama.github.io/code/validated-examples/2026-11-25/thermostat-constraint-controls/inputs.json"}}.
 
 ## Identity and scope
 

@@ -2,9 +2,14 @@
 {
   "atlas": {
     "description": {
-      "en": "Nine adaptive GK rows and twenty-four fixed DE sums are compared.",
+      "en": "Metadata record describing an atlas case resource. Nine adaptive GK rows and twenty-four fixed DE sums are compared. These additional validation supplements are managed separately from the common 22-example registry. Receipts cover independent ZIP extraction, tests and every fixed input within each group. Changes of settings, methods or step sizes do not add independent physical problems. Integrate exp(x), x^(-1/3) and -log(x) on[0,1], with h from1/2 to1/16 and cutoffs3/4.",
       "ja": "9本の適応GKと24本の固定DE和を比較します。"
     },
+    "discovery_description_sources": [
+      "/atlas/name",
+      "/atlas/records/0/scope",
+      "/atlas/records/0/assumptions"
+    ],
     "identity": {
       "current_revision": "00",
       "id": "NMA-C-000060",
@@ -92,6 +97,10 @@
     "name": {
       "en": "G7/K15 and finite-interval tanh-sinh",
       "ja": "G7/K15と有限区間tanh-sinh"
+    },
+    "original_metadata_description": {
+      "en": "Nine adaptive GK rows and twenty-four fixed DE sums are compared.",
+      "ja": "9本の適応GKと24本の固定DE和を比較します。"
     },
     "records": [
       {
@@ -2340,7 +2349,7 @@
     },
     "verification_scope": "Metadata conversion only. Saved results are inherited evidence; no new scientific execution or full-text review."
   },
-  "description": "Metadata record describing an atlas case resource. Nine adaptive GK rows and twenty-four fixed DE sums are compared.",
+  "description": "Metadata record describing an atlas case resource. Nine adaptive GK rows and twenty-four fixed DE sums are compared. These additional validation supplements are managed separately from the common 22-example registry. Receipts cover independent ZIP extraction, tests and every fixed input within each group. Changes of settings, methods or step sizes do not add independent physical problems. Integrate exp(x), x^(-1/3) and -log(x) on[0,1], with h from1/2 to1/16 and cutoffs3/4.",
   "developed_by": [
     "Hiroshi Koyama (NaN metadata)"
   ],
@@ -2353,6 +2362,12 @@
         "access_level": "Open"
       }
     },
+    "citation": {
+      "scope": "Metadata entry; underlying sources retain their own authorship and citations.",
+      "title": "G7/K15 and finite-interval tanh-sinh",
+      "url": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#NMA-C-000060"
+    },
+    "coverage": "Resource metadata for case gk15-double-exponential. Original Japanese/English records and scientific evidence scope are retained.",
     "discoverability": {
       "authors": [
         {
@@ -2415,7 +2430,7 @@
         "updated_date": "2026-12-21"
       },
       "dataset_description": {
-        "dataset_summary": "Metadata record for case gk15-double-exponential. Original scientific scope and rights are retained.",
+        "dataset_summary": "Metadata record describing an atlas case resource. Nine adaptive GK rows and twenty-four fixed DE sums are compared. These additional validation supplements are managed separately from the common 22-example registry. Receipts cover independent ZIP extraction, tests and every fixed input within each group. Changes of settings, methods or step sizes do not add independent physical problems. Integrate exp(x), x^(-1/3) and -log(x) on[0,1], with h from1/2 to1/16 and cutoffs3/4.",
         "keywords": [
           "case",
           "gk15-double-exponential",
@@ -2423,7 +2438,8 @@
           "G7/K15 and finite-interval tanh-sinh",
           "quadrature",
           "gauss-kronrod",
-          "tanh-sinh"
+          "tanh-sinh",
+          "NMA-C-000060"
         ]
       },
       "dataset_publisher": {
@@ -2453,12 +2469,36 @@
         "state": "Published"
       }
     },
+    "encoding": "UTF-8",
+    "formats": [
+      "JSON",
+      "Markdown"
+    ],
+    "product_type": "Data",
+    "schema_fields": [
+      "xCard",
+      "id",
+      "name",
+      "description",
+      "science",
+      "keywords",
+      "developed_by",
+      "persistent_id",
+      "relationships",
+      "io_contract",
+      "extension",
+      "atlas"
+    ],
     "supports_accessibility": "Yes",
     "supports_ai_usability": "No",
     "supports_discoverability": "Yes",
     "supports_governed_use": "No",
     "supports_interoperability": "No",
-    "supports_reusability": "No"
+    "supports_reusability": "No",
+    "use_governance": {
+      "policy_url": "https://hrkoyama.github.io/rights/",
+      "scope": "Consult original per-resource terms before reuse. No blanket permission for AI training or third-party redistribution is inferred."
+    }
   },
   "id": "NMA-C-000060",
   "io_contract": {
@@ -2482,11 +2522,21 @@
     "G7/K15 and finite-interval tanh-sinh",
     "quadrature",
     "gauss-kronrod",
-    "tanh-sinh"
+    "tanh-sinh",
+    "NMA-C-000060"
   ],
   "last_updated": "2026-12-21",
+  "license": {
+    "name": "Per-resource terms; no blanket license asserted",
+    "spdx_id": "NOASSERTION",
+    "url": "https://hrkoyama.github.io/rights/"
+  },
   "name": "G7/K15 and finite-interval tanh-sinh",
   "persistent_id": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#NMA-C-000060",
+  "provider": {
+    "organization": "NaN — Numerical Methods Atlas",
+    "url": "https://hrkoyama.github.io/numerical-methods-atlas/"
+  },
   "relationships": [
     {
       "target": "NMA-P-000049",
@@ -2529,7 +2579,7 @@
 
 # G7/K15 and finite-interval tanh-sinh
 
-Metadata record describing an atlas case resource. Nine adaptive GK rows and twenty-four fixed DE sums are compared.
+Metadata record describing an atlas case resource. Nine adaptive GK rows and twenty-four fixed DE sums are compared. These additional validation supplements are managed separately from the common 22-example registry. Receipts cover independent ZIP extraction, tests and every fixed input within each group. Changes of settings, methods or step sizes do not add independent physical problems. Integrate exp(x), x^(-1/3) and -log(x) on[0,1], with h from1/2 to1/16 and cutoffs3/4.
 
 ## Identity and scope
 

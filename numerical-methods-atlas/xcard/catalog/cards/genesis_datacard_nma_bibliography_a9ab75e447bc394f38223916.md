@@ -3,8 +3,16 @@
   "atlas": {
     "bibliographic_key": "10.1109/tap.1966.1138693",
     "description": {
-      "en": "Bibliographic identity checked against the DOI registration on 2026-11-22. Relevant abstracts or selected passages are separately identified in the detailed-reading source notes; this is not a claim of a full-paper audit or numerical reproduction."
+      "en": "Metadata record describing an atlas bibliography resource. Bibliographic identity checked against the DOI registration on 2026-11-22. Relevant abstracts or selected passages are separately identified in the detailed-reading source notes; this is not a claim of a full-paper audit or numerical reproduction. Authors as recorded: Kane Yee. Publication year: 1966. Publication venue: IEEE Transactions on Antennas and Propagation. DOI: 10.1109/tap.1966.1138693. Recorded source review scope: Consulted original paper pages 302–304 reproduced in Appendix A, PDF pages 73–75: TM update equations (14a–c), staggered placement and PEC tangential electric boundary. Modern strict CFL and energy claims use Bekmambetova et al. instead of the historical Yee stability statement. This is a bibliographic metadata record; it does not grant access or assert reproduction of the cited work."
     },
+    "discovery_description_sources": [
+      "/atlas/name",
+      "/atlas/records/0/author",
+      "/atlas/records/0/year",
+      "/atlas/records/0/journal",
+      "/atlas/records/0/doi",
+      "/atlas/records/0/source_review/scope"
+    ],
     "legacy_id": "a9ab75e447bc394f38223916",
     "metadata_author_scope": "Authors/contact describe the atlas metadata, not authorship of third-party publications or software.",
     "missing_metadata": [
@@ -18,6 +26,9 @@
     },
     "name": {
       "en": "Numerical solution of initial boundary value problems involving maxwell's equations in isotropic media"
+    },
+    "original_metadata_description": {
+      "en": "Bibliographic identity checked against the DOI registration on 2026-11-22. Relevant abstracts or selected passages are separately identified in the detailed-reading source notes; this is not a claim of a full-paper audit or numerical reproduction."
     },
     "records": [
       {
@@ -82,7 +93,7 @@
     "urls": {},
     "verification_scope": "Metadata conversion only. Saved results are inherited evidence; no new scientific execution or full-text review."
   },
-  "description": "Metadata record describing an atlas bibliography resource. Bibliographic identity checked against the DOI registration on 2026-11-22. Relevant abstracts or selected passages are separately identified in the detailed-reading source notes; this is not a claim of a full-paper audit or numerical reproduction.",
+  "description": "Metadata record describing an atlas bibliography resource. Bibliographic identity checked against the DOI registration on 2026-11-22. Relevant abstracts or selected passages are separately identified in the detailed-reading source notes; this is not a claim of a full-paper audit or numerical reproduction. Authors as recorded: Kane Yee. Publication year: 1966. Publication venue: IEEE Transactions on Antennas and Propagation. DOI: 10.1109/tap.1966.1138693. Recorded source review scope: Consulted original paper pages 302–304 reproduced in Appendix A, PDF pages 73–75: TM update equations (14a–c), staggered placement and PEC tangential electric boundary. Modern strict CFL and energy claims use Bekmambetova et al. instead of the historical Yee stability statement. This is a bibliographic metadata record; it does not grant access or assert reproduction of the cited work.",
   "developed_by": [
     "Hiroshi Koyama (NaN metadata)"
   ],
@@ -95,6 +106,12 @@
         "access_level": "Open"
       }
     },
+    "citation": {
+      "scope": "Metadata entry; underlying sources retain their own authorship and citations.",
+      "title": "Numerical solution of initial boundary value problems involving maxwell's equations in isotropic media",
+      "url": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#nma-bibliography-a9ab75e447bc394f38223916"
+    },
+    "coverage": "Resource metadata for bibliography a9ab75e447bc394f38223916. Original Japanese/English records and scientific evidence scope are retained.",
     "discoverability": {
       "authors": [
         {
@@ -157,11 +174,12 @@
         "updated_date": "2026-12-21"
       },
       "dataset_description": {
-        "dataset_summary": "Metadata record for bibliography a9ab75e447bc394f38223916. Original scientific scope and rights are retained.",
+        "dataset_summary": "Metadata record describing an atlas bibliography resource. Bibliographic identity checked against the DOI registration on 2026-11-22. Relevant abstracts or selected passages are separately identified in the detailed-reading source notes; this is not a claim of a full-paper audit or numerical reproduction. Authors as recorded: Kane Yee. Publication year: 1966. Publication venue: IEEE Transactions on Antennas and Propagation. DOI: 10.1109/tap.1966.1138693. Recorded source review scope: Consulted original paper pages 302–304 reproduced in Appendix A, PDF pages 73–75: TM update equations (14a–c), staggered placement and PEC tangential electric boundary. Modern strict CFL and energy claims use Bekmambetova et al. instead of the historical Yee stability statement. This is a bibliographic metadata record; it does not grant access or assert reproduction of the cited work.",
         "keywords": [
           "bibliography",
           "a9ab75e447bc394f38223916",
-          "Numerical solution of initial boundary value problems involving maxwell's equations in isotropic media"
+          "Numerical solution of initial boundary value problems involving maxwell's equations in isotropic media",
+          "nma-bibliography-a9ab75e447bc394f38223916"
         ]
       },
       "dataset_publisher": {
@@ -191,12 +209,36 @@
         "state": "Published"
       }
     },
+    "encoding": "UTF-8",
+    "formats": [
+      "JSON",
+      "Markdown"
+    ],
+    "product_type": "Data",
+    "schema_fields": [
+      "xCard",
+      "id",
+      "name",
+      "description",
+      "science",
+      "keywords",
+      "developed_by",
+      "persistent_id",
+      "relationships",
+      "io_contract",
+      "extension",
+      "atlas"
+    ],
     "supports_accessibility": "Yes",
     "supports_ai_usability": "No",
     "supports_discoverability": "Yes",
     "supports_governed_use": "No",
     "supports_interoperability": "No",
-    "supports_reusability": "No"
+    "supports_reusability": "No",
+    "use_governance": {
+      "policy_url": "https://hrkoyama.github.io/rights/",
+      "scope": "Consult original per-resource terms before reuse. No blanket permission for AI training or third-party redistribution is inferred."
+    }
   },
   "id": "nma-bibliography-a9ab75e447bc394f38223916",
   "io_contract": {
@@ -216,11 +258,21 @@
   "keywords": [
     "bibliography",
     "a9ab75e447bc394f38223916",
-    "Numerical solution of initial boundary value problems involving maxwell's equations in isotropic media"
+    "Numerical solution of initial boundary value problems involving maxwell's equations in isotropic media",
+    "nma-bibliography-a9ab75e447bc394f38223916"
   ],
   "last_updated": "2026-12-21",
+  "license": {
+    "name": "Per-resource terms; no blanket license asserted",
+    "spdx_id": "NOASSERTION",
+    "url": "https://hrkoyama.github.io/rights/"
+  },
   "name": "Numerical solution of initial boundary value problems involving maxwell's equations in isotropic media",
   "persistent_id": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#nma-bibliography-a9ab75e447bc394f38223916",
+  "provider": {
+    "organization": "NaN — Numerical Methods Atlas",
+    "url": "https://hrkoyama.github.io/numerical-methods-atlas/"
+  },
   "relationships": [],
   "science": [
     "applied-mathematics",
@@ -237,7 +289,7 @@
 
 # Numerical solution of initial boundary value problems involving maxwell's equations in isotropic media
 
-Metadata record describing an atlas bibliography resource. Bibliographic identity checked against the DOI registration on 2026-11-22. Relevant abstracts or selected passages are separately identified in the detailed-reading source notes; this is not a claim of a full-paper audit or numerical reproduction.
+Metadata record describing an atlas bibliography resource. Bibliographic identity checked against the DOI registration on 2026-11-22. Relevant abstracts or selected passages are separately identified in the detailed-reading source notes; this is not a claim of a full-paper audit or numerical reproduction. Authors as recorded: Kane Yee. Publication year: 1966. Publication venue: IEEE Transactions on Antennas and Propagation. DOI: 10.1109/tap.1966.1138693. Recorded source review scope: Consulted original paper pages 302–304 reproduced in Appendix A, PDF pages 73–75: TM update equations (14a–c), staggered placement and PEC tangential electric boundary. Modern strict CFL and energy claims use Bekmambetova et al. instead of the historical Yee stability statement. This is a bibliographic metadata record; it does not grant access or assert reproduction of the cited work.
 
 ## Identity and scope
 

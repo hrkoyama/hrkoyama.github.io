@@ -2,8 +2,19 @@
 {
   "atlas": {
     "description": {
-      "en": "Source-preserving metadata for chapter validation-fmm3d. See the original record for evidence and limitations."
+      "en": "NaN metadata entry for the chapter \"3D1/r kernels: expansions,trees and force checks\". Linked methods: Fast multipole translations; Fast multipole translations. Scope of linked resources: Actual upward/downward translations, physical local-basis gradients and near P2P; audit unique nonself ownership and nonzero complete translation contributions. Linked equations: Gravitational particle model; This execution’s formulation and conditions; Gravitational particle model. Scope of linked resources: Isolated Plummer-softened forces and periodic mean-subtracted Poisson are distinct boundary problems. Public examples check static forces and kernels, not coupled self-gravitating flow evolution. Isolated-Gm/r,G1,64equal masses,p3/5/7. Main levels forced; adaptive case alone usescapacity8/maxdepth3. Linked references: Actual3D1/r FMM: multilevel translations, force and ownership — references and comparison conditions; Actual3D1/r FMM: multilevel translations, force and ownership; Actual3D1/r FMM: multilevel translations, force and ownership; Actual3D1/r FMM: multilevel translations, force and ownership — references and checks; Actual3D1/r FMM: multilevel translations, force and ownership. Scope of linked resources: Separate finite6source exact goldens, independent Cartesian sums, order/actual-depth comparisons, mixed-depth capped ownership and rigid transformation. Scope of linked resources: Run uncompressed Chebyshev FMM at actual leaf levels2/3 and a separate adaptive configuration; compare independent direct potentials and accelerations. Scope of linked resources: Representative test-problem figure; the problem page records conditions and provenance."
     },
+    "discovery_description_sources": [
+      "/atlas/name",
+      "/atlas/records/0/resource_navigation/groups/methods",
+      "/atlas/records/0/resource_navigation/groups/methods",
+      "/atlas/records/0/resource_navigation/groups/equations",
+      "/atlas/records/0/resource_navigation/groups/equations",
+      "/atlas/records/0/resource_navigation/groups/references",
+      "/atlas/records/0/resource_navigation/groups/references",
+      "/atlas/records/0/resource_navigation/groups/code",
+      "/atlas/records/0/resource_navigation/groups/figures"
+    ],
     "legacy_id": "validation-fmm3d",
     "metadata_author_scope": "Authors/contact describe the atlas metadata, not authorship of third-party publications or software.",
     "missing_metadata": [
@@ -18,6 +29,9 @@
     "name": {
       "en": "3D1/r kernels: expansions,trees and force checks",
       "ja": "3Dの1/r核：展開・木・力の検証"
+    },
+    "original_metadata_description": {
+      "en": "Source-preserving metadata for chapter validation-fmm3d. See the original record for evidence and limitations."
     },
     "records": [
       {
@@ -358,7 +372,7 @@
     },
     "verification_scope": "Metadata conversion only. Saved results are inherited evidence; no new scientific execution or full-text review."
   },
-  "description": "Metadata record describing an atlas chapter resource. Source-preserving metadata for chapter validation-fmm3d. See the original record for evidence and limitations.",
+  "description": "NaN metadata entry for the chapter \"3D1/r kernels: expansions,trees and force checks\". Linked methods: Fast multipole translations; Fast multipole translations. Scope of linked resources: Actual upward/downward translations, physical local-basis gradients and near P2P; audit unique nonself ownership and nonzero complete translation contributions. Linked equations: Gravitational particle model; This execution’s formulation and conditions; Gravitational particle model. Scope of linked resources: Isolated Plummer-softened forces and periodic mean-subtracted Poisson are distinct boundary problems. Public examples check static forces and kernels, not coupled self-gravitating flow evolution. Isolated-Gm/r,G1,64equal masses,p3/5/7. Main levels forced; adaptive case alone usescapacity8/maxdepth3. Linked references: Actual3D1/r FMM: multilevel translations, force and ownership — references and comparison conditions; Actual3D1/r FMM: multilevel translations, force and ownership; Actual3D1/r FMM: multilevel translations, force and ownership; Actual3D1/r FMM: multilevel translations, force and ownership — references and checks; Actual3D1/r FMM: multilevel translations, force and ownership. Scope of linked resources: Separate finite6source exact goldens, independent Cartesian sums, order/actual-depth comparisons, mixed-depth capped ownership and rigid transformation. Scope of linked resources: Run uncompressed Chebyshev FMM at actual leaf levels2/3 and a separate adaptive configuration; compare independent direct potentials and accelerations. Scope of linked resources: Representative test-problem figure; the problem page records conditions and provenance.",
   "developed_by": [
     "Hiroshi Koyama (NaN metadata)"
   ],
@@ -371,6 +385,12 @@
         "access_level": "Open"
       }
     },
+    "citation": {
+      "scope": "Metadata entry; underlying sources retain their own authorship and citations.",
+      "title": "3D1/r kernels: expansions,trees and force checks",
+      "url": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#nma-chapter-validation-fmm3d"
+    },
+    "coverage": "Resource metadata for chapter validation-fmm3d. Original Japanese/English records and scientific evidence scope are retained.",
     "discoverability": {
       "authors": [
         {
@@ -433,12 +453,13 @@
         "updated_date": "2026-12-21"
       },
       "dataset_description": {
-        "dataset_summary": "Metadata record for chapter validation-fmm3d. Original scientific scope and rights are retained.",
+        "dataset_summary": "NaN metadata entry for the chapter \"3D1/r kernels: expansions,trees and force checks\". Linked methods: Fast multipole translations; Fast multipole translations. Scope of linked resources: Actual upward/downward translations, physical local-basis gradients and near P2P; audit unique nonself ownership and nonzero complete translation contributions. Linked equations: Gravitational particle model; This execution’s formulation and conditions; Gravitational particle model. Scope of linked resources: Isolated Plummer-softened forces and periodic mean-subtracted Poisson are distinct boundary problems. Public examples check static forces and kernels, not coupled self-gravitating flow evolution. Isolated-Gm/r,G1,64equal masses,p3/5/7. Main levels forced; adaptive case alone usescapacity8/maxdepth3. Linked references: Actual3D1/r FMM: multilevel translations, force and ownership — references and comparison conditions; Actual3D1/r FMM: multilevel translations, force and ownership; Actual3D1/r FMM: multilevel translations, force and ownership; Actual3D1/r FMM: multilevel translations, force and ownership — references and checks; Actual3D1/r FMM: multilevel translations, force and ownership. Scope of linked resources: Separate finite6source exact goldens, independent Cartesian sums, order/actual-depth comparisons, mixed-depth capped ownership and rigid transformation. Scope of linked resources: Run uncompressed Chebyshev FMM at actual leaf levels2/3 and a separate adaptive configuration; compare independent direct potentials and accelerations. Scope of linked resources: Representative test-problem figure; the problem page records conditions and provenance.",
         "keywords": [
           "chapter",
           "validation-fmm3d",
           "3Dの1/r核：展開・木・力の検証",
-          "3D1/r kernels: expansions,trees and force checks"
+          "3D1/r kernels: expansions,trees and force checks",
+          "nma-chapter-validation-fmm3d"
         ]
       },
       "dataset_publisher": {
@@ -468,12 +489,36 @@
         "state": "Published"
       }
     },
+    "encoding": "UTF-8",
+    "formats": [
+      "JSON",
+      "Markdown"
+    ],
+    "product_type": "Data",
+    "schema_fields": [
+      "xCard",
+      "id",
+      "name",
+      "description",
+      "science",
+      "keywords",
+      "developed_by",
+      "persistent_id",
+      "relationships",
+      "io_contract",
+      "extension",
+      "atlas"
+    ],
     "supports_accessibility": "Yes",
     "supports_ai_usability": "No",
     "supports_discoverability": "Yes",
     "supports_governed_use": "No",
     "supports_interoperability": "No",
-    "supports_reusability": "No"
+    "supports_reusability": "No",
+    "use_governance": {
+      "policy_url": "https://hrkoyama.github.io/rights/",
+      "scope": "Consult original per-resource terms before reuse. No blanket permission for AI training or third-party redistribution is inferred."
+    }
   },
   "id": "nma-chapter-validation-fmm3d",
   "io_contract": {
@@ -494,11 +539,21 @@
     "chapter",
     "validation-fmm3d",
     "3Dの1/r核：展開・木・力の検証",
-    "3D1/r kernels: expansions,trees and force checks"
+    "3D1/r kernels: expansions,trees and force checks",
+    "nma-chapter-validation-fmm3d"
   ],
   "last_updated": "2026-12-21",
+  "license": {
+    "name": "Per-resource terms; no blanket license asserted",
+    "spdx_id": "NOASSERTION",
+    "url": "https://hrkoyama.github.io/rights/"
+  },
   "name": "3D1/r kernels: expansions,trees and force checks",
   "persistent_id": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#nma-chapter-validation-fmm3d",
+  "provider": {
+    "organization": "NaN — Numerical Methods Atlas",
+    "url": "https://hrkoyama.github.io/numerical-methods-atlas/"
+  },
   "relationships": [],
   "science": [
     "applied-mathematics",
@@ -515,7 +570,7 @@
 
 # 3D1/r kernels: expansions,trees and force checks
 
-Metadata record describing an atlas chapter resource. Source-preserving metadata for chapter validation-fmm3d. See the original record for evidence and limitations.
+NaN metadata entry for the chapter "3D1/r kernels: expansions,trees and force checks". Linked methods: Fast multipole translations; Fast multipole translations. Scope of linked resources: Actual upward/downward translations, physical local-basis gradients and near P2P; audit unique nonself ownership and nonzero complete translation contributions. Linked equations: Gravitational particle model; This execution’s formulation and conditions; Gravitational particle model. Scope of linked resources: Isolated Plummer-softened forces and periodic mean-subtracted Poisson are distinct boundary problems. Public examples check static forces and kernels, not coupled self-gravitating flow evolution. Isolated-Gm/r,G1,64equal masses,p3/5/7. Main levels forced; adaptive case alone usescapacity8/maxdepth3. Linked references: Actual3D1/r FMM: multilevel translations, force and ownership — references and comparison conditions; Actual3D1/r FMM: multilevel translations, force and ownership; Actual3D1/r FMM: multilevel translations, force and ownership; Actual3D1/r FMM: multilevel translations, force and ownership — references and checks; Actual3D1/r FMM: multilevel translations, force and ownership. Scope of linked resources: Separate finite6source exact goldens, independent Cartesian sums, order/actual-depth comparisons, mixed-depth capped ownership and rigid transformation. Scope of linked resources: Run uncompressed Chebyshev FMM at actual leaf levels2/3 and a separate adaptive configuration; compare independent direct potentials and accelerations. Scope of linked resources: Representative test-problem figure; the problem page records conditions and provenance.
 
 ## Identity and scope
 

@@ -2,9 +2,13 @@
 {
   "atlas": {
     "description": {
-      "en": "A Verlet-type discrete map enforces position and velocity constraints. Newton residuals, time reversal and time-discretization error are measured separately.",
+      "en": "Metadata record describing an atlas method resource. A Verlet-type discrete map enforces position and velocity constraints. Newton residuals, time reversal and time-discretization error are measured separately. Geometric structure concerns the map on the constraint manifold. This does not imply exact energy conservation or a guarantee for arbitrary constraints and solver tolerances. Numerical Jacobians provide a limited diagnostic.",
       "ja": "位置と速度の拘束をVerlet型の段階で満たす離散写像です。Newton残差、時間反転、時間離散誤差を分けて測ります。"
     },
+    "discovery_description_sources": [
+      "/atlas/name",
+      "/atlas/records/0/limitations"
+    ],
     "legacy_id": "rattle",
     "metadata_author_scope": "Authors/contact describe the atlas metadata, not authorship of third-party publications or software.",
     "missing_metadata": [
@@ -19,6 +23,10 @@
     "name": {
       "en": "RATTLE constrained integration",
       "ja": "RATTLE拘束積分"
+    },
+    "original_metadata_description": {
+      "en": "A Verlet-type discrete map enforces position and velocity constraints. Newton residuals, time reversal and time-discretization error are measured separately.",
+      "ja": "位置と速度の拘束をVerlet型の段階で満たす離散写像です。Newton残差、時間反転、時間離散誤差を分けて測ります。"
     },
     "records": [
       {
@@ -153,7 +161,7 @@
     },
     "verification_scope": "Metadata conversion only. Saved results are inherited evidence; no new scientific execution or full-text review."
   },
-  "description": "Metadata record describing an atlas method resource. A Verlet-type discrete map enforces position and velocity constraints. Newton residuals, time reversal and time-discretization error are measured separately.",
+  "description": "Metadata record describing an atlas method resource. A Verlet-type discrete map enforces position and velocity constraints. Newton residuals, time reversal and time-discretization error are measured separately. Geometric structure concerns the map on the constraint manifold. This does not imply exact energy conservation or a guarantee for arbitrary constraints and solver tolerances. Numerical Jacobians provide a limited diagnostic.",
   "developed_by": [
     "Hiroshi Koyama (NaN metadata)"
   ],
@@ -166,6 +174,12 @@
         "access_level": "Open"
       }
     },
+    "citation": {
+      "scope": "Metadata entry; underlying sources retain their own authorship and citations.",
+      "title": "RATTLE constrained integration",
+      "url": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#nma-method-rattle"
+    },
+    "coverage": "Resource metadata for method rattle. Original Japanese/English records and scientific evidence scope are retained.",
     "discoverability": {
       "authors": [
         {
@@ -228,14 +242,15 @@
         "updated_date": "2026-12-21"
       },
       "dataset_description": {
-        "dataset_summary": "Metadata record for method rattle. Original scientific scope and rights are retained.",
+        "dataset_summary": "Metadata record describing an atlas method resource. A Verlet-type discrete map enforces position and velocity constraints. Newton residuals, time reversal and time-discretization error are measured separately. Geometric structure concerns the map on the constraint manifold. This does not imply exact energy conservation or a guarantee for arbitrary constraints and solver tolerances. Numerical Jacobians provide a limited diagnostic.",
         "keywords": [
           "method",
           "rattle",
           "RATTLE拘束積分",
           "RATTLE constrained integration",
           "RATTLE",
-          "RATTLE algorithm"
+          "RATTLE algorithm",
+          "nma-method-rattle"
         ]
       },
       "dataset_publisher": {
@@ -265,12 +280,36 @@
         "state": "Published"
       }
     },
+    "encoding": "UTF-8",
+    "formats": [
+      "JSON",
+      "Markdown"
+    ],
+    "product_type": "Data",
+    "schema_fields": [
+      "xCard",
+      "id",
+      "name",
+      "description",
+      "science",
+      "keywords",
+      "developed_by",
+      "persistent_id",
+      "relationships",
+      "io_contract",
+      "extension",
+      "atlas"
+    ],
     "supports_accessibility": "Yes",
     "supports_ai_usability": "No",
     "supports_discoverability": "Yes",
     "supports_governed_use": "No",
     "supports_interoperability": "No",
-    "supports_reusability": "No"
+    "supports_reusability": "No",
+    "use_governance": {
+      "policy_url": "https://hrkoyama.github.io/rights/",
+      "scope": "Consult original per-resource terms before reuse. No blanket permission for AI training or third-party redistribution is inferred."
+    }
   },
   "id": "nma-method-rattle",
   "io_contract": {
@@ -293,11 +332,21 @@
     "RATTLE拘束積分",
     "RATTLE constrained integration",
     "RATTLE",
-    "RATTLE algorithm"
+    "RATTLE algorithm",
+    "nma-method-rattle"
   ],
   "last_updated": "2026-12-21",
+  "license": {
+    "name": "Per-resource terms; no blanket license asserted",
+    "spdx_id": "NOASSERTION",
+    "url": "https://hrkoyama.github.io/rights/"
+  },
   "name": "RATTLE constrained integration",
   "persistent_id": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#nma-method-rattle",
+  "provider": {
+    "organization": "NaN — Numerical Methods Atlas",
+    "url": "https://hrkoyama.github.io/numerical-methods-atlas/"
+  },
   "relationships": [],
   "science": [
     "applied-mathematics",
@@ -314,7 +363,7 @@
 
 # RATTLE constrained integration
 
-Metadata record describing an atlas method resource. A Verlet-type discrete map enforces position and velocity constraints. Newton residuals, time reversal and time-discretization error are measured separately.
+Metadata record describing an atlas method resource. A Verlet-type discrete map enforces position and velocity constraints. Newton residuals, time reversal and time-discretization error are measured separately. Geometric structure concerns the map on the constraint manifold. This does not imply exact energy conservation or a guarantee for arbitrary constraints and solver tolerances. Numerical Jacobians provide a limited diagnostic.
 
 ## Identity and scope
 

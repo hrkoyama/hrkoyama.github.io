@@ -2,9 +2,12 @@
 {
   "atlas": {
     "description": {
-      "en": "Representative ideal-conductivity form combining matter/EM stress-energy, magnetic constraints and geometry. Consult the chapter for closure and spacetime choices. Literature-only.",
+      "en": "Metadata record describing an atlas equation resource. Representative ideal-conductivity form combining matter/EM stress-energy, magnetic constraints and geometry. Consult the chapter for closure and spacetime choices. Literature-only.",
       "ja": "理想電気伝導の代表形。物質と電磁場の応力エネルギー、磁場制約、計量を組み合わせます。状態方程式・時空の扱いを含む完全系は解説先へ。文献解説のみ。"
     },
+    "discovery_description_sources": [
+      "/atlas/name"
+    ],
     "legacy_id": "grmhd",
     "metadata_author_scope": "Authors/contact describe the atlas metadata, not authorship of third-party publications or software.",
     "missing_metadata": [
@@ -19,6 +22,10 @@
     "name": {
       "en": "General-relativistic MHD (GRMHD)",
       "ja": "一般相対論的MHD（GRMHD）"
+    },
+    "original_metadata_description": {
+      "en": "Representative ideal-conductivity form combining matter/EM stress-energy, magnetic constraints and geometry. Consult the chapter for closure and spacetime choices. Literature-only.",
+      "ja": "理想電気伝導の代表形。物質と電磁場の応力エネルギー、磁場制約、計量を組み合わせます。状態方程式・時空の扱いを含む完全系は解説先へ。文献解説のみ。"
     },
     "records": [
       {
@@ -73,6 +80,12 @@
         "access_level": "Open"
       }
     },
+    "citation": {
+      "scope": "Metadata entry; underlying sources retain their own authorship and citations.",
+      "title": "General-relativistic MHD (GRMHD)",
+      "url": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#nma-equation-grmhd"
+    },
+    "coverage": "Resource metadata for equation grmhd. Original Japanese/English records and scientific evidence scope are retained.",
     "discoverability": {
       "authors": [
         {
@@ -135,12 +148,13 @@
         "updated_date": "2026-12-21"
       },
       "dataset_description": {
-        "dataset_summary": "Metadata record for equation grmhd. Original scientific scope and rights are retained.",
+        "dataset_summary": "Metadata record describing an atlas equation resource. Representative ideal-conductivity form combining matter/EM stress-energy, magnetic constraints and geometry. Consult the chapter for closure and spacetime choices. Literature-only.",
         "keywords": [
           "equation",
           "grmhd",
           "一般相対論的MHD（GRMHD）",
-          "General-relativistic MHD (GRMHD)"
+          "General-relativistic MHD (GRMHD)",
+          "nma-equation-grmhd"
         ]
       },
       "dataset_publisher": {
@@ -170,12 +184,36 @@
         "state": "Published"
       }
     },
+    "encoding": "UTF-8",
+    "formats": [
+      "JSON",
+      "Markdown"
+    ],
+    "product_type": "Data",
+    "schema_fields": [
+      "xCard",
+      "id",
+      "name",
+      "description",
+      "science",
+      "keywords",
+      "developed_by",
+      "persistent_id",
+      "relationships",
+      "io_contract",
+      "extension",
+      "atlas"
+    ],
     "supports_accessibility": "Yes",
     "supports_ai_usability": "No",
     "supports_discoverability": "Yes",
     "supports_governed_use": "No",
     "supports_interoperability": "No",
-    "supports_reusability": "No"
+    "supports_reusability": "No",
+    "use_governance": {
+      "policy_url": "https://hrkoyama.github.io/rights/",
+      "scope": "Consult original per-resource terms before reuse. No blanket permission for AI training or third-party redistribution is inferred."
+    }
   },
   "id": "nma-equation-grmhd",
   "io_contract": {
@@ -196,11 +234,21 @@
     "equation",
     "grmhd",
     "一般相対論的MHD（GRMHD）",
-    "General-relativistic MHD (GRMHD)"
+    "General-relativistic MHD (GRMHD)",
+    "nma-equation-grmhd"
   ],
   "last_updated": "2026-12-21",
+  "license": {
+    "name": "Per-resource terms; no blanket license asserted",
+    "spdx_id": "NOASSERTION",
+    "url": "https://hrkoyama.github.io/rights/"
+  },
   "name": "General-relativistic MHD (GRMHD)",
   "persistent_id": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#nma-equation-grmhd",
+  "provider": {
+    "organization": "NaN — Numerical Methods Atlas",
+    "url": "https://hrkoyama.github.io/numerical-methods-atlas/"
+  },
   "relationships": [],
   "science": [
     "applied-mathematics",

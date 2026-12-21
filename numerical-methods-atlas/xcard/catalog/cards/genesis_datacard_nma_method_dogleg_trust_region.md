@@ -2,9 +2,13 @@
 {
   "atlas": {
     "description": {
-      "en": "Fixed small nonlinear systems separate the original residual from a left-scaled merit and check a Euclidean Cauchy–Gauss–Newton dogleg with every rejected trial retained.",
+      "en": "Metadata record describing an atlas method resource. Fixed small nonlinear systems separate the original residual from a left-scaled merit and check a Euclidean Cauchy–Gauss–Newton dogleg with every rejected trial retained. Only six required-root controls and declared diagnostic starts are covered. No exact optimal trust-region subproblem, all-start guarantee, PETSc implementation equivalence or large-scale performance is claimed.",
       "ja": "固定した小非線形系で、原残差と左スケールmeritを分け、Euclidean Cauchy–Gauss–Newton doglegと全拒否試行を検証します。"
     },
+    "discovery_description_sources": [
+      "/atlas/name",
+      "/atlas/records/0/limitations"
+    ],
     "legacy_id": "dogleg-trust-region",
     "metadata_author_scope": "Authors/contact describe the atlas metadata, not authorship of third-party publications or software.",
     "missing_metadata": [
@@ -19,6 +23,10 @@
     "name": {
       "en": "Dogleg trust regions for fixed small systems",
       "ja": "小固定系のdogleg信頼領域法"
+    },
+    "original_metadata_description": {
+      "en": "Fixed small nonlinear systems separate the original residual from a left-scaled merit and check a Euclidean Cauchy–Gauss–Newton dogleg with every rejected trial retained.",
+      "ja": "固定した小非線形系で、原残差と左スケールmeritを分け、Euclidean Cauchy–Gauss–Newton doglegと全拒否試行を検証します。"
     },
     "records": [
       {
@@ -153,7 +161,7 @@
     },
     "verification_scope": "Metadata conversion only. Saved results are inherited evidence; no new scientific execution or full-text review."
   },
-  "description": "Metadata record describing an atlas method resource. Fixed small nonlinear systems separate the original residual from a left-scaled merit and check a Euclidean Cauchy–Gauss–Newton dogleg with every rejected trial retained.",
+  "description": "Metadata record describing an atlas method resource. Fixed small nonlinear systems separate the original residual from a left-scaled merit and check a Euclidean Cauchy–Gauss–Newton dogleg with every rejected trial retained. Only six required-root controls and declared diagnostic starts are covered. No exact optimal trust-region subproblem, all-start guarantee, PETSc implementation equivalence or large-scale performance is claimed.",
   "developed_by": [
     "Hiroshi Koyama (NaN metadata)"
   ],
@@ -166,6 +174,12 @@
         "access_level": "Open"
       }
     },
+    "citation": {
+      "scope": "Metadata entry; underlying sources retain their own authorship and citations.",
+      "title": "Dogleg trust regions for fixed small systems",
+      "url": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#nma-method-dogleg-trust-region"
+    },
+    "coverage": "Resource metadata for method dogleg-trust-region. Original Japanese/English records and scientific evidence scope are retained.",
     "discoverability": {
       "authors": [
         {
@@ -228,7 +242,7 @@
         "updated_date": "2026-12-21"
       },
       "dataset_description": {
-        "dataset_summary": "Metadata record for method dogleg-trust-region. Original scientific scope and rights are retained.",
+        "dataset_summary": "Metadata record describing an atlas method resource. Fixed small nonlinear systems separate the original residual from a left-scaled merit and check a Euclidean Cauchy–Gauss–Newton dogleg with every rejected trial retained. Only six required-root controls and declared diagnostic starts are covered. No exact optimal trust-region subproblem, all-start guarantee, PETSc implementation equivalence or large-scale performance is claimed.",
         "keywords": [
           "method",
           "dogleg-trust-region",
@@ -238,7 +252,8 @@
           "dogleg",
           "ドッグレッグ",
           "trust region",
-          "Cauchy Gauss Newton"
+          "Cauchy Gauss Newton",
+          "nma-method-dogleg-trust-region"
         ]
       },
       "dataset_publisher": {
@@ -268,12 +283,36 @@
         "state": "Published"
       }
     },
+    "encoding": "UTF-8",
+    "formats": [
+      "JSON",
+      "Markdown"
+    ],
+    "product_type": "Data",
+    "schema_fields": [
+      "xCard",
+      "id",
+      "name",
+      "description",
+      "science",
+      "keywords",
+      "developed_by",
+      "persistent_id",
+      "relationships",
+      "io_contract",
+      "extension",
+      "atlas"
+    ],
     "supports_accessibility": "Yes",
     "supports_ai_usability": "No",
     "supports_discoverability": "Yes",
     "supports_governed_use": "No",
     "supports_interoperability": "No",
-    "supports_reusability": "No"
+    "supports_reusability": "No",
+    "use_governance": {
+      "policy_url": "https://hrkoyama.github.io/rights/",
+      "scope": "Consult original per-resource terms before reuse. No blanket permission for AI training or third-party redistribution is inferred."
+    }
   },
   "id": "nma-method-dogleg-trust-region",
   "io_contract": {
@@ -299,11 +338,21 @@
     "dogleg",
     "ドッグレッグ",
     "trust region",
-    "Cauchy Gauss Newton"
+    "Cauchy Gauss Newton",
+    "nma-method-dogleg-trust-region"
   ],
   "last_updated": "2026-12-21",
+  "license": {
+    "name": "Per-resource terms; no blanket license asserted",
+    "spdx_id": "NOASSERTION",
+    "url": "https://hrkoyama.github.io/rights/"
+  },
   "name": "Dogleg trust regions for fixed small systems",
   "persistent_id": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#nma-method-dogleg-trust-region",
+  "provider": {
+    "organization": "NaN — Numerical Methods Atlas",
+    "url": "https://hrkoyama.github.io/numerical-methods-atlas/"
+  },
   "relationships": [],
   "science": [
     "applied-mathematics",
@@ -320,7 +369,7 @@
 
 # Dogleg trust regions for fixed small systems
 
-Metadata record describing an atlas method resource. Fixed small nonlinear systems separate the original residual from a left-scaled merit and check a Euclidean Cauchy–Gauss–Newton dogleg with every rejected trial retained.
+Metadata record describing an atlas method resource. Fixed small nonlinear systems separate the original residual from a left-scaled merit and check a Euclidean Cauchy–Gauss–Newton dogleg with every rejected trial retained. Only six required-root controls and declared diagnostic starts are covered. No exact optimal trust-region subproblem, all-start guarantee, PETSc implementation equivalence or large-scale performance is claimed.
 
 ## Identity and scope
 

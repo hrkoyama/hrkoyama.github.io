@@ -2,8 +2,16 @@
 {
   "atlas": {
     "description": {
-      "en": "Source-preserving metadata for reference-solution cylinder-mie2d. See the original record for evidence and limitations."
+      "en": "NaN metadata entry for the reference solution \"Exterior series and scattering width of a dielectric cylinder\". Lossless infinite cylinder, Ez polarization, c = epsilon0 = mu0 = 1, radius 0.25, epsilon = 2.25 and vacuum wavelength 1. The analytical field is exterior to the exact circle. Independent ordinary cylindrical Bessel/Hankel boundary algebra and NIST Wronskian controls. Compare the analytical exterior field and total scattering width with actual finite-grid Yee fields. The extinction identity only checks the reference; it is not an additional measured FDTD observable. The exact circle differs from the declared staircase geometry. Retain the original coarse two-point collocation failure; a separate four-point diagnostic uses the unchanged 2% analytic-flux criterion. Model identifier: maxwell. Reference formula: E_z^{\\mathrm{sca}}=\\sum_n i^n a_nH_n^{(1)}(kr)e^{in\\theta},\\quad\\Sigma_{\\mathrm{sca}}=4\\sum_n|a_n|^2/k. Published parameters: {\"burn_periods\": 32, \"contours\": [1.0, 1.5], \"courant\": 0.6, \"epsilon\": 2.25, \"id\": \"cylinder-mie2d\", \"length\": 6.0, \"omega\": 6.283185307179586, \"pml_order\": 3, \"pml_peak\": 12.0, \"pml_thickness\": 1.0, \"ppw\": [12, 18, 24], \"radius\": 0.25, \"sample_periods\": 8}."
     },
+    "discovery_description_sources": [
+      "/atlas/name",
+      "/atlas/records/0/assumptions",
+      "/atlas/records/0/reference_scope",
+      "/atlas/records/0/model",
+      "/atlas/records/0/formula",
+      "/atlas/records/0/parameters"
+    ],
     "legacy_id": "cylinder-mie2d",
     "metadata_author_scope": "Authors/contact describe the atlas metadata, not authorship of third-party publications or software.",
     "missing_metadata": [
@@ -18,6 +26,9 @@
     "name": {
       "en": "Exterior series and scattering width of a dielectric cylinder",
       "ja": "誘電体円柱の外部級数と散乱幅"
+    },
+    "original_metadata_description": {
+      "en": "Source-preserving metadata for reference-solution cylinder-mie2d. See the original record for evidence and limitations."
     },
     "records": [
       {
@@ -189,7 +200,7 @@
     },
     "verification_scope": "Metadata conversion only. Saved results are inherited evidence; no new scientific execution or full-text review."
   },
-  "description": "Metadata record describing an atlas reference-solution resource. Source-preserving metadata for reference-solution cylinder-mie2d. See the original record for evidence and limitations.",
+  "description": "NaN metadata entry for the reference solution \"Exterior series and scattering width of a dielectric cylinder\". Lossless infinite cylinder, Ez polarization, c = epsilon0 = mu0 = 1, radius 0.25, epsilon = 2.25 and vacuum wavelength 1. The analytical field is exterior to the exact circle. Independent ordinary cylindrical Bessel/Hankel boundary algebra and NIST Wronskian controls. Compare the analytical exterior field and total scattering width with actual finite-grid Yee fields. The extinction identity only checks the reference; it is not an additional measured FDTD observable. The exact circle differs from the declared staircase geometry. Retain the original coarse two-point collocation failure; a separate four-point diagnostic uses the unchanged 2% analytic-flux criterion. Model identifier: maxwell. Reference formula: E_z^{\\mathrm{sca}}=\\sum_n i^n a_nH_n^{(1)}(kr)e^{in\\theta},\\quad\\Sigma_{\\mathrm{sca}}=4\\sum_n|a_n|^2/k. Published parameters: {\"burn_periods\": 32, \"contours\": [1.0, 1.5], \"courant\": 0.6, \"epsilon\": 2.25, \"id\": \"cylinder-mie2d\", \"length\": 6.0, \"omega\": 6.283185307179586, \"pml_order\": 3, \"pml_peak\": 12.0, \"pml_thickness\": 1.0, \"ppw\": [12, 18, 24], \"radius\": 0.25, \"sample_periods\": 8}.",
   "developed_by": [
     "Hiroshi Koyama (NaN metadata)"
   ],
@@ -202,6 +213,12 @@
         "access_level": "Open"
       }
     },
+    "citation": {
+      "scope": "Metadata entry; underlying sources retain their own authorship and citations.",
+      "title": "Exterior series and scattering width of a dielectric cylinder",
+      "url": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#nma-reference-solution-cylinder-mie2d"
+    },
+    "coverage": "Resource metadata for reference-solution cylinder-mie2d. Original Japanese/English records and scientific evidence scope are retained.",
     "discoverability": {
       "authors": [
         {
@@ -264,12 +281,13 @@
         "updated_date": "2026-12-21"
       },
       "dataset_description": {
-        "dataset_summary": "Metadata record for reference-solution cylinder-mie2d. Original scientific scope and rights are retained.",
+        "dataset_summary": "NaN metadata entry for the reference solution \"Exterior series and scattering width of a dielectric cylinder\". Lossless infinite cylinder, Ez polarization, c = epsilon0 = mu0 = 1, radius 0.25, epsilon = 2.25 and vacuum wavelength 1. The analytical field is exterior to the exact circle. Independent ordinary cylindrical Bessel/Hankel boundary algebra and NIST Wronskian controls. Compare the analytical exterior field and total scattering width with actual finite-grid Yee fields. The extinction identity only checks the reference; it is not an additional measured FDTD observable. The exact circle differs from the declared staircase geometry. Retain the original coarse two-point collocation failure; a separate four-point diagnostic uses the unchanged 2% analytic-flux criterion. Model identifier: maxwell. Reference formula: E_z^{\\mathrm{sca}}=\\sum_n i^n a_nH_n^{(1)}(kr)e^{in\\theta},\\quad\\Sigma_{\\mathrm{sca}}=4\\sum_n|a_n|^2/k. Published parameters: {\"burn_periods\": 32, \"contours\": [1.0, 1.5], \"courant\": 0.6, \"epsilon\": 2.25, \"id\": \"cylinder-mie2d\", \"length\": 6.0, \"omega\": 6.283185307179586, \"pml_order\": 3, \"pml_peak\": 12.0, \"pml_thickness\": 1.0, \"ppw\": [12, 18, 24], \"radius\": 0.25, \"sample_periods\": 8}.",
         "keywords": [
           "reference-solution",
           "cylinder-mie2d",
           "誘電体円柱の外部級数と散乱幅",
-          "Exterior series and scattering width of a dielectric cylinder"
+          "Exterior series and scattering width of a dielectric cylinder",
+          "nma-reference-solution-cylinder-mie2d"
         ]
       },
       "dataset_publisher": {
@@ -299,12 +317,36 @@
         "state": "Published"
       }
     },
+    "encoding": "UTF-8",
+    "formats": [
+      "JSON",
+      "Markdown"
+    ],
+    "product_type": "Data",
+    "schema_fields": [
+      "xCard",
+      "id",
+      "name",
+      "description",
+      "science",
+      "keywords",
+      "developed_by",
+      "persistent_id",
+      "relationships",
+      "io_contract",
+      "extension",
+      "atlas"
+    ],
     "supports_accessibility": "Yes",
     "supports_ai_usability": "No",
     "supports_discoverability": "Yes",
     "supports_governed_use": "No",
     "supports_interoperability": "No",
-    "supports_reusability": "No"
+    "supports_reusability": "No",
+    "use_governance": {
+      "policy_url": "https://hrkoyama.github.io/rights/",
+      "scope": "Consult original per-resource terms before reuse. No blanket permission for AI training or third-party redistribution is inferred."
+    }
   },
   "id": "nma-reference-solution-cylinder-mie2d",
   "io_contract": {
@@ -325,11 +367,21 @@
     "reference-solution",
     "cylinder-mie2d",
     "誘電体円柱の外部級数と散乱幅",
-    "Exterior series and scattering width of a dielectric cylinder"
+    "Exterior series and scattering width of a dielectric cylinder",
+    "nma-reference-solution-cylinder-mie2d"
   ],
   "last_updated": "2026-12-21",
+  "license": {
+    "name": "Per-resource terms; no blanket license asserted",
+    "spdx_id": "NOASSERTION",
+    "url": "https://hrkoyama.github.io/rights/"
+  },
   "name": "Exterior series and scattering width of a dielectric cylinder",
   "persistent_id": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#nma-reference-solution-cylinder-mie2d",
+  "provider": {
+    "organization": "NaN — Numerical Methods Atlas",
+    "url": "https://hrkoyama.github.io/numerical-methods-atlas/"
+  },
   "relationships": [],
   "science": [
     "applied-mathematics",
@@ -346,7 +398,7 @@
 
 # Exterior series and scattering width of a dielectric cylinder
 
-Metadata record describing an atlas reference-solution resource. Source-preserving metadata for reference-solution cylinder-mie2d. See the original record for evidence and limitations.
+NaN metadata entry for the reference solution "Exterior series and scattering width of a dielectric cylinder". Lossless infinite cylinder, Ez polarization, c = epsilon0 = mu0 = 1, radius 0.25, epsilon = 2.25 and vacuum wavelength 1. The analytical field is exterior to the exact circle. Independent ordinary cylindrical Bessel/Hankel boundary algebra and NIST Wronskian controls. Compare the analytical exterior field and total scattering width with actual finite-grid Yee fields. The extinction identity only checks the reference; it is not an additional measured FDTD observable. The exact circle differs from the declared staircase geometry. Retain the original coarse two-point collocation failure; a separate four-point diagnostic uses the unchanged 2% analytic-flux criterion. Model identifier: maxwell. Reference formula: E_z^{\mathrm{sca}}=\sum_n i^n a_nH_n^{(1)}(kr)e^{in\theta},\quad\Sigma_{\mathrm{sca}}=4\sum_n|a_n|^2/k. Published parameters: {"burn_periods": 32, "contours": [1.0, 1.5], "courant": 0.6, "epsilon": 2.25, "id": "cylinder-mie2d", "length": 6.0, "omega": 6.283185307179586, "pml_order": 3, "pml_peak": 12.0, "pml_thickness": 1.0, "ppw": [12, 18, 24], "radius": 0.25, "sample_periods": 8}.
 
 ## Identity and scope
 

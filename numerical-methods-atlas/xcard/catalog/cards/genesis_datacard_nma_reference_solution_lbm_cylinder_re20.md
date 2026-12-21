@@ -2,8 +2,17 @@
 {
   "atlas": {
     "description": {
-      "en": "Source-preserving metadata for reference-solution lbm-cylinder-re20. See the original record for evidence and limitations."
+      "en": "NaN metadata entry for the reference solution \"Actual LBM cylinderRe20: Schäfer–Turek geometry anddeclared outlet\". [0,2.2]x[0,.41],center(.2,.2),R.05,nu.001,rho1,mean.2/peak.3/Re20. dx.01/.005,xwet221/441,yhalfway41/82,dt=dx/6,T30,18k/36ksteps. Parabolic inlet;all-nine poststream NEE outletwithrho1andadjacent-interiorvelocity. Original1996two-dimensional steady benchmark estimated intervals,not exact error bounds. The original paper permits an outlet choice; this kinetic outlet is declared separately from later FEATflow do-nothing data. Force/pressure/recirculation comparisons apply to this fixed low-Re case,not arbitrary curved-wall accuracy. CurrentR4fixedboundaryscope:quadraticcirclelinks;forcylinderall9poststreamNEEreservoir,notlaterdo-nothing. Allpriorfailedarraysretained. Components87and29PASSaredistinctfrommainacceptance;R3annularpFAILisretainedandR4primarycylindermainpassedall33originalgates;independentpublicZIPrerunisseparate. Reference type: numerical-reference. Model identifier: navier-stokes. Reference formula: Re=Umean D/nu=20; CD=2Fx/(rho Umean^2 D); CL=2Fy/(rho Umean^2 D); delta p=p(.15,.2)-p(.25,.2). Published parameters: {\"annulus\": {\"N\": [80, 160, 240], \"T\": 4, \"inner_speed\": 0.02, \"nu\": 0.01, \"tau\": 0.7}, \"cylinder\": {\"T\": 30, \"dx\": [0.01, 0.005], \"late_checkpoints\": [26, 28, 30], \"mean_U\": 0.2, \"nu\": 0.001, \"peak_U\": 0.3}, \"group\": \"lbm-curved-boundary\", \"schema_version\": 1}."
     },
+    "discovery_description_sources": [
+      "/atlas/name",
+      "/atlas/records/0/assumptions",
+      "/atlas/records/0/reference_scope",
+      "/atlas/records/0/kind",
+      "/atlas/records/0/model",
+      "/atlas/records/0/formula",
+      "/atlas/records/0/parameters"
+    ],
     "legacy_id": "lbm-cylinder-re20",
     "metadata_author_scope": "Authors/contact describe the atlas metadata, not authorship of third-party publications or software.",
     "missing_metadata": [
@@ -18,6 +27,9 @@
     "name": {
       "en": "Actual LBM cylinderRe20: Schäfer–Turek geometry anddeclared outlet",
       "ja": "実LBMのRe20円柱流：Schäfer–Turek形状と明示した流出境界"
+    },
+    "original_metadata_description": {
+      "en": "Source-preserving metadata for reference-solution lbm-cylinder-re20. See the original record for evidence and limitations."
     },
     "records": [
       {
@@ -212,7 +224,7 @@
     },
     "verification_scope": "Metadata conversion only. Saved results are inherited evidence; no new scientific execution or full-text review."
   },
-  "description": "Metadata record describing an atlas reference-solution resource. Source-preserving metadata for reference-solution lbm-cylinder-re20. See the original record for evidence and limitations.",
+  "description": "NaN metadata entry for the reference solution \"Actual LBM cylinderRe20: Schäfer–Turek geometry anddeclared outlet\". [0,2.2]x[0,.41],center(.2,.2),R.05,nu.001,rho1,mean.2/peak.3/Re20. dx.01/.005,xwet221/441,yhalfway41/82,dt=dx/6,T30,18k/36ksteps. Parabolic inlet;all-nine poststream NEE outletwithrho1andadjacent-interiorvelocity. Original1996two-dimensional steady benchmark estimated intervals,not exact error bounds. The original paper permits an outlet choice; this kinetic outlet is declared separately from later FEATflow do-nothing data. Force/pressure/recirculation comparisons apply to this fixed low-Re case,not arbitrary curved-wall accuracy. CurrentR4fixedboundaryscope:quadraticcirclelinks;forcylinderall9poststreamNEEreservoir,notlaterdo-nothing. Allpriorfailedarraysretained. Components87and29PASSaredistinctfrommainacceptance;R3annularpFAILisretainedandR4primarycylindermainpassedall33originalgates;independentpublicZIPrerunisseparate. Reference type: numerical-reference. Model identifier: navier-stokes. Reference formula: Re=Umean D/nu=20; CD=2Fx/(rho Umean^2 D); CL=2Fy/(rho Umean^2 D); delta p=p(.15,.2)-p(.25,.2). Published parameters: {\"annulus\": {\"N\": [80, 160, 240], \"T\": 4, \"inner_speed\": 0.02, \"nu\": 0.01, \"tau\": 0.7}, \"cylinder\": {\"T\": 30, \"dx\": [0.01, 0.005], \"late_checkpoints\": [26, 28, 30], \"mean_U\": 0.2, \"nu\": 0.001, \"peak_U\": 0.3}, \"group\": \"lbm-curved-boundary\", \"schema_version\": 1}.",
   "developed_by": [
     "Hiroshi Koyama (NaN metadata)"
   ],
@@ -225,6 +237,12 @@
         "access_level": "Open"
       }
     },
+    "citation": {
+      "scope": "Metadata entry; underlying sources retain their own authorship and citations.",
+      "title": "Actual LBM cylinderRe20: Schäfer–Turek geometry anddeclared outlet",
+      "url": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#nma-reference-solution-lbm-cylinder-re20"
+    },
+    "coverage": "Resource metadata for reference-solution lbm-cylinder-re20. Original Japanese/English records and scientific evidence scope are retained.",
     "discoverability": {
       "authors": [
         {
@@ -287,12 +305,13 @@
         "updated_date": "2026-12-21"
       },
       "dataset_description": {
-        "dataset_summary": "Metadata record for reference-solution lbm-cylinder-re20. Original scientific scope and rights are retained.",
+        "dataset_summary": "NaN metadata entry for the reference solution \"Actual LBM cylinderRe20: Schäfer–Turek geometry anddeclared outlet\". [0,2.2]x[0,.41],center(.2,.2),R.05,nu.001,rho1,mean.2/peak.3/Re20. dx.01/.005,xwet221/441,yhalfway41/82,dt=dx/6,T30,18k/36ksteps. Parabolic inlet;all-nine poststream NEE outletwithrho1andadjacent-interiorvelocity. Original1996two-dimensional steady benchmark estimated intervals,not exact error bounds. The original paper permits an outlet choice; this kinetic outlet is declared separately from later FEATflow do-nothing data. Force/pressure/recirculation comparisons apply to this fixed low-Re case,not arbitrary curved-wall accuracy. CurrentR4fixedboundaryscope:quadraticcirclelinks;forcylinderall9poststreamNEEreservoir,notlaterdo-nothing. Allpriorfailedarraysretained. Components87and29PASSaredistinctfrommainacceptance;R3annularpFAILisretainedandR4primarycylindermainpassedall33originalgates;independentpublicZIPrerunisseparate. Reference type: numerical-reference. Model identifier: navier-stokes. Reference formula: Re=Umean D/nu=20; CD=2Fx/(rho Umean^2 D); CL=2Fy/(rho Umean^2 D); delta p=p(.15,.2)-p(.25,.2). Published parameters: {\"annulus\": {\"N\": [80, 160, 240], \"T\": 4, \"inner_speed\": 0.02, \"nu\": 0.01, \"tau\": 0.7}, \"cylinder\": {\"T\": 30, \"dx\": [0.01, 0.005], \"late_checkpoints\": [26, 28, 30], \"mean_U\": 0.2, \"nu\": 0.001, \"peak_U\": 0.3}, \"group\": \"lbm-curved-boundary\", \"schema_version\": 1}.",
         "keywords": [
           "reference-solution",
           "lbm-cylinder-re20",
           "実LBMのRe20円柱流：Schäfer–Turek形状と明示した流出境界",
-          "Actual LBM cylinderRe20: Schäfer–Turek geometry anddeclared outlet"
+          "Actual LBM cylinderRe20: Schäfer–Turek geometry anddeclared outlet",
+          "nma-reference-solution-lbm-cylinder-re20"
         ]
       },
       "dataset_publisher": {
@@ -322,12 +341,36 @@
         "state": "Published"
       }
     },
+    "encoding": "UTF-8",
+    "formats": [
+      "JSON",
+      "Markdown"
+    ],
+    "product_type": "Data",
+    "schema_fields": [
+      "xCard",
+      "id",
+      "name",
+      "description",
+      "science",
+      "keywords",
+      "developed_by",
+      "persistent_id",
+      "relationships",
+      "io_contract",
+      "extension",
+      "atlas"
+    ],
     "supports_accessibility": "Yes",
     "supports_ai_usability": "No",
     "supports_discoverability": "Yes",
     "supports_governed_use": "No",
     "supports_interoperability": "No",
-    "supports_reusability": "No"
+    "supports_reusability": "No",
+    "use_governance": {
+      "policy_url": "https://hrkoyama.github.io/rights/",
+      "scope": "Consult original per-resource terms before reuse. No blanket permission for AI training or third-party redistribution is inferred."
+    }
   },
   "id": "nma-reference-solution-lbm-cylinder-re20",
   "io_contract": {
@@ -348,11 +391,21 @@
     "reference-solution",
     "lbm-cylinder-re20",
     "実LBMのRe20円柱流：Schäfer–Turek形状と明示した流出境界",
-    "Actual LBM cylinderRe20: Schäfer–Turek geometry anddeclared outlet"
+    "Actual LBM cylinderRe20: Schäfer–Turek geometry anddeclared outlet",
+    "nma-reference-solution-lbm-cylinder-re20"
   ],
   "last_updated": "2026-12-21",
+  "license": {
+    "name": "Per-resource terms; no blanket license asserted",
+    "spdx_id": "NOASSERTION",
+    "url": "https://hrkoyama.github.io/rights/"
+  },
   "name": "Actual LBM cylinderRe20: Schäfer–Turek geometry anddeclared outlet",
   "persistent_id": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#nma-reference-solution-lbm-cylinder-re20",
+  "provider": {
+    "organization": "NaN — Numerical Methods Atlas",
+    "url": "https://hrkoyama.github.io/numerical-methods-atlas/"
+  },
   "relationships": [],
   "science": [
     "applied-mathematics",
@@ -369,7 +422,7 @@
 
 # Actual LBM cylinderRe20: Schäfer–Turek geometry anddeclared outlet
 
-Metadata record describing an atlas reference-solution resource. Source-preserving metadata for reference-solution lbm-cylinder-re20. See the original record for evidence and limitations.
+NaN metadata entry for the reference solution "Actual LBM cylinderRe20: Schäfer–Turek geometry anddeclared outlet". [0,2.2]x[0,.41],center(.2,.2),R.05,nu.001,rho1,mean.2/peak.3/Re20. dx.01/.005,xwet221/441,yhalfway41/82,dt=dx/6,T30,18k/36ksteps. Parabolic inlet;all-nine poststream NEE outletwithrho1andadjacent-interiorvelocity. Original1996two-dimensional steady benchmark estimated intervals,not exact error bounds. The original paper permits an outlet choice; this kinetic outlet is declared separately from later FEATflow do-nothing data. Force/pressure/recirculation comparisons apply to this fixed low-Re case,not arbitrary curved-wall accuracy. CurrentR4fixedboundaryscope:quadraticcirclelinks;forcylinderall9poststreamNEEreservoir,notlaterdo-nothing. Allpriorfailedarraysretained. Components87and29PASSaredistinctfrommainacceptance;R3annularpFAILisretainedandR4primarycylindermainpassedall33originalgates;independentpublicZIPrerunisseparate. Reference type: numerical-reference. Model identifier: navier-stokes. Reference formula: Re=Umean D/nu=20; CD=2Fx/(rho Umean^2 D); CL=2Fy/(rho Umean^2 D); delta p=p(.15,.2)-p(.25,.2). Published parameters: {"annulus": {"N": [80, 160, 240], "T": 4, "inner_speed": 0.02, "nu": 0.01, "tau": 0.7}, "cylinder": {"T": 30, "dx": [0.01, 0.005], "late_checkpoints": [26, 28, 30], "mean_U": 0.2, "nu": 0.001, "peak_U": 0.3}, "group": "lbm-curved-boundary", "schema_version": 1}.
 
 ## Identity and scope
 

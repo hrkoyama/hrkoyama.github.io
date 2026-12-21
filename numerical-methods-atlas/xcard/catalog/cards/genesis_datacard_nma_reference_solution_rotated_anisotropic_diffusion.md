@@ -2,8 +2,17 @@
 {
   "atlas": {
     "description": {
-      "en": "Source-preserving metadata for reference-solution rotated-anisotropic-diffusion. See the original record for evidence and limitations."
+      "en": "NaN metadata entry for the reference solution \"Rotated diffusion: full-tensor Q1, MG and AMG\". Unit square, zero Dirichlet, K=R(pi/6)diag(1,.01)R^T, exact sin(pi x)sin(pi y), N16/32/64. u=xy,f=-2Kxy patch, analytic-flux source, integrated L2/energy error,4/6point quadrature sensitivity and direct-solve comparison. One angle/anisotropy only. Scalar TPFA is not extended to rotated tensors; arbitrary-tensor robustness is not established. Reference type: manufactured. Model identifier: tensor-diffusion. Reference formula: -\\nabla\\cdot(K\\nabla u)=f,\\quad K=R(\\pi/6)\\operatorname{diag}(1,.01)R^T; f=\\pi^2(K_{xx}+K_{yy})\\sin\\pi x\\sin\\pi y-2\\pi^2K_{xy}\\cos\\pi x\\cos\\pi y. Published parameters: {\"angle_pi_units\": 0.16666666666666666, \"primary_grids\": [16, 32, 64], \"tensor_eigenvalues\": [1, 0.01]}."
     },
+    "discovery_description_sources": [
+      "/atlas/name",
+      "/atlas/records/0/assumptions",
+      "/atlas/records/0/reference_scope",
+      "/atlas/records/0/kind",
+      "/atlas/records/0/model",
+      "/atlas/records/0/formula",
+      "/atlas/records/0/parameters"
+    ],
     "legacy_id": "rotated-anisotropic-diffusion",
     "metadata_author_scope": "Authors/contact describe the atlas metadata, not authorship of third-party publications or software.",
     "missing_metadata": [
@@ -18,6 +27,9 @@
     "name": {
       "en": "Rotated diffusion: full-tensor Q1, MG and AMG",
       "ja": "回転異方性拡散：完全テンソルQ1とMG・AMG"
+    },
+    "original_metadata_description": {
+      "en": "Source-preserving metadata for reference-solution rotated-anisotropic-diffusion. See the original record for evidence and limitations."
     },
     "records": [
       {
@@ -181,7 +193,7 @@
     },
     "verification_scope": "Metadata conversion only. Saved results are inherited evidence; no new scientific execution or full-text review."
   },
-  "description": "Metadata record describing an atlas reference-solution resource. Source-preserving metadata for reference-solution rotated-anisotropic-diffusion. See the original record for evidence and limitations.",
+  "description": "NaN metadata entry for the reference solution \"Rotated diffusion: full-tensor Q1, MG and AMG\". Unit square, zero Dirichlet, K=R(pi/6)diag(1,.01)R^T, exact sin(pi x)sin(pi y), N16/32/64. u=xy,f=-2Kxy patch, analytic-flux source, integrated L2/energy error,4/6point quadrature sensitivity and direct-solve comparison. One angle/anisotropy only. Scalar TPFA is not extended to rotated tensors; arbitrary-tensor robustness is not established. Reference type: manufactured. Model identifier: tensor-diffusion. Reference formula: -\\nabla\\cdot(K\\nabla u)=f,\\quad K=R(\\pi/6)\\operatorname{diag}(1,.01)R^T; f=\\pi^2(K_{xx}+K_{yy})\\sin\\pi x\\sin\\pi y-2\\pi^2K_{xy}\\cos\\pi x\\cos\\pi y. Published parameters: {\"angle_pi_units\": 0.16666666666666666, \"primary_grids\": [16, 32, 64], \"tensor_eigenvalues\": [1, 0.01]}.",
   "developed_by": [
     "Hiroshi Koyama (NaN metadata)"
   ],
@@ -194,6 +206,12 @@
         "access_level": "Open"
       }
     },
+    "citation": {
+      "scope": "Metadata entry; underlying sources retain their own authorship and citations.",
+      "title": "Rotated diffusion: full-tensor Q1, MG and AMG",
+      "url": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#nma-reference-solution-rotated-anisotropic-diffusion"
+    },
+    "coverage": "Resource metadata for reference-solution rotated-anisotropic-diffusion. Original Japanese/English records and scientific evidence scope are retained.",
     "discoverability": {
       "authors": [
         {
@@ -256,12 +274,13 @@
         "updated_date": "2026-12-21"
       },
       "dataset_description": {
-        "dataset_summary": "Metadata record for reference-solution rotated-anisotropic-diffusion. Original scientific scope and rights are retained.",
+        "dataset_summary": "NaN metadata entry for the reference solution \"Rotated diffusion: full-tensor Q1, MG and AMG\". Unit square, zero Dirichlet, K=R(pi/6)diag(1,.01)R^T, exact sin(pi x)sin(pi y), N16/32/64. u=xy,f=-2Kxy patch, analytic-flux source, integrated L2/energy error,4/6point quadrature sensitivity and direct-solve comparison. One angle/anisotropy only. Scalar TPFA is not extended to rotated tensors; arbitrary-tensor robustness is not established. Reference type: manufactured. Model identifier: tensor-diffusion. Reference formula: -\\nabla\\cdot(K\\nabla u)=f,\\quad K=R(\\pi/6)\\operatorname{diag}(1,.01)R^T; f=\\pi^2(K_{xx}+K_{yy})\\sin\\pi x\\sin\\pi y-2\\pi^2K_{xy}\\cos\\pi x\\cos\\pi y. Published parameters: {\"angle_pi_units\": 0.16666666666666666, \"primary_grids\": [16, 32, 64], \"tensor_eigenvalues\": [1, 0.01]}.",
         "keywords": [
           "reference-solution",
           "rotated-anisotropic-diffusion",
           "回転異方性拡散：完全テンソルQ1とMG・AMG",
-          "Rotated diffusion: full-tensor Q1, MG and AMG"
+          "Rotated diffusion: full-tensor Q1, MG and AMG",
+          "nma-reference-solution-rotated-anisotropic-diffusion"
         ]
       },
       "dataset_publisher": {
@@ -291,12 +310,36 @@
         "state": "Published"
       }
     },
+    "encoding": "UTF-8",
+    "formats": [
+      "JSON",
+      "Markdown"
+    ],
+    "product_type": "Data",
+    "schema_fields": [
+      "xCard",
+      "id",
+      "name",
+      "description",
+      "science",
+      "keywords",
+      "developed_by",
+      "persistent_id",
+      "relationships",
+      "io_contract",
+      "extension",
+      "atlas"
+    ],
     "supports_accessibility": "Yes",
     "supports_ai_usability": "No",
     "supports_discoverability": "Yes",
     "supports_governed_use": "No",
     "supports_interoperability": "No",
-    "supports_reusability": "No"
+    "supports_reusability": "No",
+    "use_governance": {
+      "policy_url": "https://hrkoyama.github.io/rights/",
+      "scope": "Consult original per-resource terms before reuse. No blanket permission for AI training or third-party redistribution is inferred."
+    }
   },
   "id": "nma-reference-solution-rotated-anisotropic-diffusion",
   "io_contract": {
@@ -317,11 +360,21 @@
     "reference-solution",
     "rotated-anisotropic-diffusion",
     "回転異方性拡散：完全テンソルQ1とMG・AMG",
-    "Rotated diffusion: full-tensor Q1, MG and AMG"
+    "Rotated diffusion: full-tensor Q1, MG and AMG",
+    "nma-reference-solution-rotated-anisotropic-diffusion"
   ],
   "last_updated": "2026-12-21",
+  "license": {
+    "name": "Per-resource terms; no blanket license asserted",
+    "spdx_id": "NOASSERTION",
+    "url": "https://hrkoyama.github.io/rights/"
+  },
   "name": "Rotated diffusion: full-tensor Q1, MG and AMG",
   "persistent_id": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#nma-reference-solution-rotated-anisotropic-diffusion",
+  "provider": {
+    "organization": "NaN — Numerical Methods Atlas",
+    "url": "https://hrkoyama.github.io/numerical-methods-atlas/"
+  },
   "relationships": [],
   "science": [
     "applied-mathematics",
@@ -338,7 +391,7 @@
 
 # Rotated diffusion: full-tensor Q1, MG and AMG
 
-Metadata record describing an atlas reference-solution resource. Source-preserving metadata for reference-solution rotated-anisotropic-diffusion. See the original record for evidence and limitations.
+NaN metadata entry for the reference solution "Rotated diffusion: full-tensor Q1, MG and AMG". Unit square, zero Dirichlet, K=R(pi/6)diag(1,.01)R^T, exact sin(pi x)sin(pi y), N16/32/64. u=xy,f=-2Kxy patch, analytic-flux source, integrated L2/energy error,4/6point quadrature sensitivity and direct-solve comparison. One angle/anisotropy only. Scalar TPFA is not extended to rotated tensors; arbitrary-tensor robustness is not established. Reference type: manufactured. Model identifier: tensor-diffusion. Reference formula: -\nabla\cdot(K\nabla u)=f,\quad K=R(\pi/6)\operatorname{diag}(1,.01)R^T; f=\pi^2(K_{xx}+K_{yy})\sin\pi x\sin\pi y-2\pi^2K_{xy}\cos\pi x\cos\pi y. Published parameters: {"angle_pi_units": 0.16666666666666666, "primary_grids": [16, 32, 64], "tensor_eigenvalues": [1, 0.01]}.
 
 ## Identity and scope
 

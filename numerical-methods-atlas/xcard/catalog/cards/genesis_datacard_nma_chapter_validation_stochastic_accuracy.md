@@ -2,8 +2,20 @@
 {
   "atlas": {
     "description": {
-      "en": "Source-preserving metadata for chapter validation-stochastic-accuracy. See the original record for evidence and limitations."
+      "en": "NaN metadata entry for the chapter \"Weak/strong SDE errors and sampling uncertainty\". Linked methods: Stochastic differential equations. Linked equations: Scalar Ito diffusion: GBM and OU; This execution’s formulation and conditions; This execution’s formulation and conditions; This execution’s formulation and conditions. Scope of linked resources: Scalar SDEs with deterministic initial states. Separate weak moment bias,strong errors on shared Brownian paths and finite-sample MCSE. OU is a related bath-component check,not the full harmonic Langevin system. Linked references: GBM weak bias and Monte Carlo error; OU weak moments with joint Brownian coupling; Milstein and EM on identical Brownian paths; GBM weak bias and Monte Carlo error — references and checks; GBM weak bias and Monte Carlo error; Milstein and EM on identical Brownian paths; OU weak moments with joint Brownian coupling — references and checks; OU weak moments with joint Brownian coupling; Milstein and EM on identical Brownian paths — references and checks; GBM weak bias and Monte Carlo error; Milstein and EM on identical Brownian paths; Itô SDE: strong convergence with coupled Brownian paths — references and comparison conditions; GBM weak bias and Monte Carlo error; Milstein and EM on identical Brownian paths; Langevin thermostat: canonical distributions, timestep bias and correlation — references and comparison conditions; OU weak moments with joint Brownian coupling. Scope of linked resources: Analytic reference dX=.5Xdt+.4XdW,X0=1;dimensionlessT1;8/16/32/64steps;32independent seeds×1024paths. Unbounded state,no clipping. Linked code: GBM weak bias and Monte Carlo error; OU weak moments with joint Brownian coupling; Milstein and EM on identical Brownian paths; Itô SDE: strong convergence with coupled Brownian paths — code and validation status. Scope of linked resources: Separate continuous truth,exact discrete EM expectation,paired-path weak difference and MCSE. Linked figures: GBM weak bias and Monte Carlo error; OU weak moments with joint Brownian coupling; Milstein and EM on identical Brownian paths; Itô SDE: strong convergence with coupled Brownian paths; Langevin thermostat: canonical distributions, timestep bias and correlation. Scope of linked resources: The saved validation figure for this execution itself."
     },
+    "discovery_description_sources": [
+      "/atlas/name",
+      "/atlas/records/0/resource_navigation/groups/methods",
+      "/atlas/records/0/resource_navigation/groups/equations",
+      "/atlas/records/0/resource_navigation/groups/equations",
+      "/atlas/records/0/resource_navigation/groups/references",
+      "/atlas/records/0/resource_navigation/groups/references",
+      "/atlas/records/0/resource_navigation/groups/code",
+      "/atlas/records/0/resource_navigation/groups/code",
+      "/atlas/records/0/resource_navigation/groups/figures",
+      "/atlas/records/0/resource_navigation/groups/figures"
+    ],
     "legacy_id": "validation-stochastic-accuracy",
     "metadata_author_scope": "Authors/contact describe the atlas metadata, not authorship of third-party publications or software.",
     "missing_metadata": [
@@ -18,6 +30,9 @@
     "name": {
       "en": "Weak/strong SDE errors and sampling uncertainty",
       "ja": "SDEの弱誤差・強誤差と標本誤差"
+    },
+    "original_metadata_description": {
+      "en": "Source-preserving metadata for chapter validation-stochastic-accuracy. See the original record for evidence and limitations."
     },
     "records": [
       {
@@ -693,7 +708,7 @@
     },
     "verification_scope": "Metadata conversion only. Saved results are inherited evidence; no new scientific execution or full-text review."
   },
-  "description": "Metadata record describing an atlas chapter resource. Source-preserving metadata for chapter validation-stochastic-accuracy. See the original record for evidence and limitations.",
+  "description": "NaN metadata entry for the chapter \"Weak/strong SDE errors and sampling uncertainty\". Linked methods: Stochastic differential equations. Linked equations: Scalar Ito diffusion: GBM and OU; This execution’s formulation and conditions; This execution’s formulation and conditions; This execution’s formulation and conditions. Scope of linked resources: Scalar SDEs with deterministic initial states. Separate weak moment bias,strong errors on shared Brownian paths and finite-sample MCSE. OU is a related bath-component check,not the full harmonic Langevin system. Linked references: GBM weak bias and Monte Carlo error; OU weak moments with joint Brownian coupling; Milstein and EM on identical Brownian paths; GBM weak bias and Monte Carlo error — references and checks; GBM weak bias and Monte Carlo error; Milstein and EM on identical Brownian paths; OU weak moments with joint Brownian coupling — references and checks; OU weak moments with joint Brownian coupling; Milstein and EM on identical Brownian paths — references and checks; GBM weak bias and Monte Carlo error; Milstein and EM on identical Brownian paths; Itô SDE: strong convergence with coupled Brownian paths — references and comparison conditions; GBM weak bias and Monte Carlo error; Milstein and EM on identical Brownian paths; Langevin thermostat: canonical distributions, timestep bias and correlation — references and comparison conditions; OU weak moments with joint Brownian coupling. Scope of linked resources: Analytic reference dX=.5Xdt+.4XdW,X0=1;dimensionlessT1;8/16/32/64steps;32independent seeds×1024paths. Unbounded state,no clipping. Linked code: GBM weak bias and Monte Carlo error; OU weak moments with joint Brownian coupling; Milstein and EM on identical Brownian paths; Itô SDE: strong convergence with coupled Brownian paths — code and validation status. Scope of linked resources: Separate continuous truth,exact discrete EM expectation,paired-path weak difference and MCSE. Linked figures: GBM weak bias and Monte Carlo error; OU weak moments with joint Brownian coupling; Milstein and EM on identical Brownian paths; Itô SDE: strong convergence with coupled Brownian paths; Langevin thermostat: canonical distributions, timestep bias and correlation. Scope of linked resources: The saved validation figure for this execution itself.",
   "developed_by": [
     "Hiroshi Koyama (NaN metadata)"
   ],
@@ -706,6 +721,12 @@
         "access_level": "Open"
       }
     },
+    "citation": {
+      "scope": "Metadata entry; underlying sources retain their own authorship and citations.",
+      "title": "Weak/strong SDE errors and sampling uncertainty",
+      "url": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#nma-chapter-validation-stochastic-accuracy"
+    },
+    "coverage": "Resource metadata for chapter validation-stochastic-accuracy. Original Japanese/English records and scientific evidence scope are retained.",
     "discoverability": {
       "authors": [
         {
@@ -768,12 +789,13 @@
         "updated_date": "2026-12-21"
       },
       "dataset_description": {
-        "dataset_summary": "Metadata record for chapter validation-stochastic-accuracy. Original scientific scope and rights are retained.",
+        "dataset_summary": "NaN metadata entry for the chapter \"Weak/strong SDE errors and sampling uncertainty\". Linked methods: Stochastic differential equations. Linked equations: Scalar Ito diffusion: GBM and OU; This execution’s formulation and conditions; This execution’s formulation and conditions; This execution’s formulation and conditions. Scope of linked resources: Scalar SDEs with deterministic initial states. Separate weak moment bias,strong errors on shared Brownian paths and finite-sample MCSE. OU is a related bath-component check,not the full harmonic Langevin system. Linked references: GBM weak bias and Monte Carlo error; OU weak moments with joint Brownian coupling; Milstein and EM on identical Brownian paths; GBM weak bias and Monte Carlo error — references and checks; GBM weak bias and Monte Carlo error; Milstein and EM on identical Brownian paths; OU weak moments with joint Brownian coupling — references and checks; OU weak moments with joint Brownian coupling; Milstein and EM on identical Brownian paths — references and checks; GBM weak bias and Monte Carlo error; Milstein and EM on identical Brownian paths; Itô SDE: strong convergence with coupled Brownian paths — references and comparison conditions; GBM weak bias and Monte Carlo error; Milstein and EM on identical Brownian paths; Langevin thermostat: canonical distributions, timestep bias and correlation — references and comparison conditions; OU weak moments with joint Brownian coupling. Scope of linked resources: Analytic reference dX=.5Xdt+.4XdW,X0=1;dimensionlessT1;8/16/32/64steps;32independent seeds×1024paths. Unbounded state,no clipping. Linked code: GBM weak bias and Monte Carlo error; OU weak moments with joint Brownian coupling; Milstein and EM on identical Brownian paths; Itô SDE: strong convergence with coupled Brownian paths — code and validation status. Scope of linked resources: Separate continuous truth,exact discrete EM expectation,paired-path weak difference and MCSE. Linked figures: GBM weak bias and Monte Carlo error; OU weak moments with joint Brownian coupling; Milstein and EM on identical Brownian paths; Itô SDE: strong convergence with coupled Brownian paths; Langevin thermostat: canonical distributions, timestep bias and correlation. Scope of linked resources: The saved validation figure for this execution itself.",
         "keywords": [
           "chapter",
           "validation-stochastic-accuracy",
           "SDEの弱誤差・強誤差と標本誤差",
-          "Weak/strong SDE errors and sampling uncertainty"
+          "Weak/strong SDE errors and sampling uncertainty",
+          "nma-chapter-validation-stochastic-accuracy"
         ]
       },
       "dataset_publisher": {
@@ -803,12 +825,36 @@
         "state": "Published"
       }
     },
+    "encoding": "UTF-8",
+    "formats": [
+      "JSON",
+      "Markdown"
+    ],
+    "product_type": "Data",
+    "schema_fields": [
+      "xCard",
+      "id",
+      "name",
+      "description",
+      "science",
+      "keywords",
+      "developed_by",
+      "persistent_id",
+      "relationships",
+      "io_contract",
+      "extension",
+      "atlas"
+    ],
     "supports_accessibility": "Yes",
     "supports_ai_usability": "No",
     "supports_discoverability": "Yes",
     "supports_governed_use": "No",
     "supports_interoperability": "No",
-    "supports_reusability": "No"
+    "supports_reusability": "No",
+    "use_governance": {
+      "policy_url": "https://hrkoyama.github.io/rights/",
+      "scope": "Consult original per-resource terms before reuse. No blanket permission for AI training or third-party redistribution is inferred."
+    }
   },
   "id": "nma-chapter-validation-stochastic-accuracy",
   "io_contract": {
@@ -829,11 +875,21 @@
     "chapter",
     "validation-stochastic-accuracy",
     "SDEの弱誤差・強誤差と標本誤差",
-    "Weak/strong SDE errors and sampling uncertainty"
+    "Weak/strong SDE errors and sampling uncertainty",
+    "nma-chapter-validation-stochastic-accuracy"
   ],
   "last_updated": "2026-12-21",
+  "license": {
+    "name": "Per-resource terms; no blanket license asserted",
+    "spdx_id": "NOASSERTION",
+    "url": "https://hrkoyama.github.io/rights/"
+  },
   "name": "Weak/strong SDE errors and sampling uncertainty",
   "persistent_id": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#nma-chapter-validation-stochastic-accuracy",
+  "provider": {
+    "organization": "NaN — Numerical Methods Atlas",
+    "url": "https://hrkoyama.github.io/numerical-methods-atlas/"
+  },
   "relationships": [],
   "science": [
     "applied-mathematics",
@@ -850,7 +906,7 @@
 
 # Weak/strong SDE errors and sampling uncertainty
 
-Metadata record describing an atlas chapter resource. Source-preserving metadata for chapter validation-stochastic-accuracy. See the original record for evidence and limitations.
+NaN metadata entry for the chapter "Weak/strong SDE errors and sampling uncertainty". Linked methods: Stochastic differential equations. Linked equations: Scalar Ito diffusion: GBM and OU; This execution’s formulation and conditions; This execution’s formulation and conditions; This execution’s formulation and conditions. Scope of linked resources: Scalar SDEs with deterministic initial states. Separate weak moment bias,strong errors on shared Brownian paths and finite-sample MCSE. OU is a related bath-component check,not the full harmonic Langevin system. Linked references: GBM weak bias and Monte Carlo error; OU weak moments with joint Brownian coupling; Milstein and EM on identical Brownian paths; GBM weak bias and Monte Carlo error — references and checks; GBM weak bias and Monte Carlo error; Milstein and EM on identical Brownian paths; OU weak moments with joint Brownian coupling — references and checks; OU weak moments with joint Brownian coupling; Milstein and EM on identical Brownian paths — references and checks; GBM weak bias and Monte Carlo error; Milstein and EM on identical Brownian paths; Itô SDE: strong convergence with coupled Brownian paths — references and comparison conditions; GBM weak bias and Monte Carlo error; Milstein and EM on identical Brownian paths; Langevin thermostat: canonical distributions, timestep bias and correlation — references and comparison conditions; OU weak moments with joint Brownian coupling. Scope of linked resources: Analytic reference dX=.5Xdt+.4XdW,X0=1;dimensionlessT1;8/16/32/64steps;32independent seeds×1024paths. Unbounded state,no clipping. Linked code: GBM weak bias and Monte Carlo error; OU weak moments with joint Brownian coupling; Milstein and EM on identical Brownian paths; Itô SDE: strong convergence with coupled Brownian paths — code and validation status. Scope of linked resources: Separate continuous truth,exact discrete EM expectation,paired-path weak difference and MCSE. Linked figures: GBM weak bias and Monte Carlo error; OU weak moments with joint Brownian coupling; Milstein and EM on identical Brownian paths; Itô SDE: strong convergence with coupled Brownian paths; Langevin thermostat: canonical distributions, timestep bias and correlation. Scope of linked resources: The saved validation figure for this execution itself.
 
 ## Identity and scope
 

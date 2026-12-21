@@ -2,8 +2,16 @@
 {
   "atlas": {
     "description": {
-      "en": "Source-preserving metadata for reference-solution ou-weak-moments. See the original record for evidence and limitations."
+      "en": "NaN metadata entry for the reference solution \"OU weak moments with joint Brownian coupling\". dX=1.5(.2-X)dt+.8dW,X0=.7;dimensionlessT1;8/16/32/64steps;32independent seeds×1024paths. Unbounded state,no clipping. Independent authored analytic continuous/discrete/mixed moments; Decimal80/120 and independent positive integral/covariance qualifiers. Shared Brownian coupling is declared. Scalar state×time, not2Dphysical space; finite stochastic precision is not a deterministic bound. State distributions have unbounded support; listed bounds are time interval or finite viewing windows,not imposed state boundaries. Model identifier: scalar-ito-diffusion. Reference formula: dX_t=\\kappa(\\theta-X_t)\\,dt+\\sigma\\,dW_t; b_p(h)=\\mathbb E[X_h(T)^p]-\\mathbb E[X(T)^p],\\quad p=1,2; \\operatorname{Cov}(J_h,\\Delta W)=(1-e^{-\\kappa h})/\\kappa. Published parameters: {\"T\": 1.0, \"initial\": 0.7, \"kappa\": 1.5, \"kind\": \"ou\", \"paths_per_batch\": 1024, \"seeds\": [44101, 44102, 44103, 44104, 44105, 44106, 44107, 44108, 44109, 44110, 44111, 44112, 44113, 44114, 44115, 44116, 44117, 44118, 44119, 44120, 44121, 44122, 44123, 44124, 44125, 44126, 44127, 44128, 44129, 44130, 44131, 44132], \"sigma\": 0.8, \"steps\": [8, 16, 32, 64], \"theta\": 0.2}."
     },
+    "discovery_description_sources": [
+      "/atlas/name",
+      "/atlas/records/0/assumptions",
+      "/atlas/records/0/reference_scope",
+      "/atlas/records/0/model",
+      "/atlas/records/0/formula",
+      "/atlas/records/0/parameters"
+    ],
     "legacy_id": "ou-weak-moments",
     "metadata_author_scope": "Authors/contact describe the atlas metadata, not authorship of third-party publications or software.",
     "missing_metadata": [
@@ -18,6 +26,9 @@
     "name": {
       "en": "OU weak moments with joint Brownian coupling",
       "ja": "OUのweakモーメントと同時Brownian結合"
+    },
+    "original_metadata_description": {
+      "en": "Source-preserving metadata for reference-solution ou-weak-moments. See the original record for evidence and limitations."
     },
     "records": [
       {
@@ -243,7 +254,7 @@
     },
     "verification_scope": "Metadata conversion only. Saved results are inherited evidence; no new scientific execution or full-text review."
   },
-  "description": "Metadata record describing an atlas reference-solution resource. Source-preserving metadata for reference-solution ou-weak-moments. See the original record for evidence and limitations.",
+  "description": "NaN metadata entry for the reference solution \"OU weak moments with joint Brownian coupling\". dX=1.5(.2-X)dt+.8dW,X0=.7;dimensionlessT1;8/16/32/64steps;32independent seeds×1024paths. Unbounded state,no clipping. Independent authored analytic continuous/discrete/mixed moments; Decimal80/120 and independent positive integral/covariance qualifiers. Shared Brownian coupling is declared. Scalar state×time, not2Dphysical space; finite stochastic precision is not a deterministic bound. State distributions have unbounded support; listed bounds are time interval or finite viewing windows,not imposed state boundaries. Model identifier: scalar-ito-diffusion. Reference formula: dX_t=\\kappa(\\theta-X_t)\\,dt+\\sigma\\,dW_t; b_p(h)=\\mathbb E[X_h(T)^p]-\\mathbb E[X(T)^p],\\quad p=1,2; \\operatorname{Cov}(J_h,\\Delta W)=(1-e^{-\\kappa h})/\\kappa. Published parameters: {\"T\": 1.0, \"initial\": 0.7, \"kappa\": 1.5, \"kind\": \"ou\", \"paths_per_batch\": 1024, \"seeds\": [44101, 44102, 44103, 44104, 44105, 44106, 44107, 44108, 44109, 44110, 44111, 44112, 44113, 44114, 44115, 44116, 44117, 44118, 44119, 44120, 44121, 44122, 44123, 44124, 44125, 44126, 44127, 44128, 44129, 44130, 44131, 44132], \"sigma\": 0.8, \"steps\": [8, 16, 32, 64], \"theta\": 0.2}.",
   "developed_by": [
     "Hiroshi Koyama (NaN metadata)"
   ],
@@ -256,6 +267,12 @@
         "access_level": "Open"
       }
     },
+    "citation": {
+      "scope": "Metadata entry; underlying sources retain their own authorship and citations.",
+      "title": "OU weak moments with joint Brownian coupling",
+      "url": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#nma-reference-solution-ou-weak-moments"
+    },
+    "coverage": "Resource metadata for reference-solution ou-weak-moments. Original Japanese/English records and scientific evidence scope are retained.",
     "discoverability": {
       "authors": [
         {
@@ -318,12 +335,13 @@
         "updated_date": "2026-12-21"
       },
       "dataset_description": {
-        "dataset_summary": "Metadata record for reference-solution ou-weak-moments. Original scientific scope and rights are retained.",
+        "dataset_summary": "NaN metadata entry for the reference solution \"OU weak moments with joint Brownian coupling\". dX=1.5(.2-X)dt+.8dW,X0=.7;dimensionlessT1;8/16/32/64steps;32independent seeds×1024paths. Unbounded state,no clipping. Independent authored analytic continuous/discrete/mixed moments; Decimal80/120 and independent positive integral/covariance qualifiers. Shared Brownian coupling is declared. Scalar state×time, not2Dphysical space; finite stochastic precision is not a deterministic bound. State distributions have unbounded support; listed bounds are time interval or finite viewing windows,not imposed state boundaries. Model identifier: scalar-ito-diffusion. Reference formula: dX_t=\\kappa(\\theta-X_t)\\,dt+\\sigma\\,dW_t; b_p(h)=\\mathbb E[X_h(T)^p]-\\mathbb E[X(T)^p],\\quad p=1,2; \\operatorname{Cov}(J_h,\\Delta W)=(1-e^{-\\kappa h})/\\kappa. Published parameters: {\"T\": 1.0, \"initial\": 0.7, \"kappa\": 1.5, \"kind\": \"ou\", \"paths_per_batch\": 1024, \"seeds\": [44101, 44102, 44103, 44104, 44105, 44106, 44107, 44108, 44109, 44110, 44111, 44112, 44113, 44114, 44115, 44116, 44117, 44118, 44119, 44120, 44121, 44122, 44123, 44124, 44125, 44126, 44127, 44128, 44129, 44130, 44131, 44132], \"sigma\": 0.8, \"steps\": [8, 16, 32, 64], \"theta\": 0.2}.",
         "keywords": [
           "reference-solution",
           "ou-weak-moments",
           "OUのweakモーメントと同時Brownian結合",
-          "OU weak moments with joint Brownian coupling"
+          "OU weak moments with joint Brownian coupling",
+          "nma-reference-solution-ou-weak-moments"
         ]
       },
       "dataset_publisher": {
@@ -353,12 +371,36 @@
         "state": "Published"
       }
     },
+    "encoding": "UTF-8",
+    "formats": [
+      "JSON",
+      "Markdown"
+    ],
+    "product_type": "Data",
+    "schema_fields": [
+      "xCard",
+      "id",
+      "name",
+      "description",
+      "science",
+      "keywords",
+      "developed_by",
+      "persistent_id",
+      "relationships",
+      "io_contract",
+      "extension",
+      "atlas"
+    ],
     "supports_accessibility": "Yes",
     "supports_ai_usability": "No",
     "supports_discoverability": "Yes",
     "supports_governed_use": "No",
     "supports_interoperability": "No",
-    "supports_reusability": "No"
+    "supports_reusability": "No",
+    "use_governance": {
+      "policy_url": "https://hrkoyama.github.io/rights/",
+      "scope": "Consult original per-resource terms before reuse. No blanket permission for AI training or third-party redistribution is inferred."
+    }
   },
   "id": "nma-reference-solution-ou-weak-moments",
   "io_contract": {
@@ -379,11 +421,21 @@
     "reference-solution",
     "ou-weak-moments",
     "OUのweakモーメントと同時Brownian結合",
-    "OU weak moments with joint Brownian coupling"
+    "OU weak moments with joint Brownian coupling",
+    "nma-reference-solution-ou-weak-moments"
   ],
   "last_updated": "2026-12-21",
+  "license": {
+    "name": "Per-resource terms; no blanket license asserted",
+    "spdx_id": "NOASSERTION",
+    "url": "https://hrkoyama.github.io/rights/"
+  },
   "name": "OU weak moments with joint Brownian coupling",
   "persistent_id": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#nma-reference-solution-ou-weak-moments",
+  "provider": {
+    "organization": "NaN — Numerical Methods Atlas",
+    "url": "https://hrkoyama.github.io/numerical-methods-atlas/"
+  },
   "relationships": [],
   "science": [
     "applied-mathematics",
@@ -400,7 +452,7 @@
 
 # OU weak moments with joint Brownian coupling
 
-Metadata record describing an atlas reference-solution resource. Source-preserving metadata for reference-solution ou-weak-moments. See the original record for evidence and limitations.
+NaN metadata entry for the reference solution "OU weak moments with joint Brownian coupling". dX=1.5(.2-X)dt+.8dW,X0=.7;dimensionlessT1;8/16/32/64steps;32independent seeds×1024paths. Unbounded state,no clipping. Independent authored analytic continuous/discrete/mixed moments; Decimal80/120 and independent positive integral/covariance qualifiers. Shared Brownian coupling is declared. Scalar state×time, not2Dphysical space; finite stochastic precision is not a deterministic bound. State distributions have unbounded support; listed bounds are time interval or finite viewing windows,not imposed state boundaries. Model identifier: scalar-ito-diffusion. Reference formula: dX_t=\kappa(\theta-X_t)\,dt+\sigma\,dW_t; b_p(h)=\mathbb E[X_h(T)^p]-\mathbb E[X(T)^p],\quad p=1,2; \operatorname{Cov}(J_h,\Delta W)=(1-e^{-\kappa h})/\kappa. Published parameters: {"T": 1.0, "initial": 0.7, "kappa": 1.5, "kind": "ou", "paths_per_batch": 1024, "seeds": [44101, 44102, 44103, 44104, 44105, 44106, 44107, 44108, 44109, 44110, 44111, 44112, 44113, 44114, 44115, 44116, 44117, 44118, 44119, 44120, 44121, 44122, 44123, 44124, 44125, 44126, 44127, 44128, 44129, 44130, 44131, 44132], "sigma": 0.8, "steps": [8, 16, 32, 64], "theta": 0.2}.
 
 ## Identity and scope
 

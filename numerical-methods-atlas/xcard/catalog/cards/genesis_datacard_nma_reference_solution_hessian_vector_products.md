@@ -2,8 +2,17 @@
 {
   "atlas": {
     "description": {
-      "en": "Source-preserving metadata for reference-solution hessian-vector-products. See the original record for evidence and limitations."
+      "en": "NaN metadata entry for the reference solution \"Independent references for fixed-state HVPs and second-order implicit rules\". Use a four-variable dyadic quadratic and fixed-state Bratu energies of sizes 7 and 31. A separate positive implicit branch u²-theta=0 is solved at theta 4 from initial u 3, distinguishing fixed-state partials from total derivatives. References are rational Qv, an independently evaluated fixed-state Bratu stencil formula, and an oracle-only square-root family with rational values at theta 4. The primary solves F/R1/R2 without embedding that family. These are not continuum PDE solutions, general reduced inverse Hessians or derivatives of a finite Newton trace. Reference type: analytic. Model identifier: finite-dimensional-nonlinear-map. Reference formula: Hv=D(\\nabla f)(x)v;\\quad H_Bv=h(A_hv-\\lambda e^u\\odot v);\\quad 2us=1,\\quad 2ut+2s^2=0,\\quad j^{\\prime\\prime}=0.2+s^2+(u-1)t. Published parameters: {\"Bratu_state_sizes\": [7, 31], \"case_id\": \"hessian-vector-products\", \"implicit_initial_u\": 3, \"implicit_theta\": 4, \"inputs_sha256\": \"760e23bd914d37ebab5142bc741a2d443207d7d2c6d0a8630031439ecfedec2e\", \"public_inputs\": {\"edition\": \"2026-11-24\", \"json_pointer\": \"/HVP\", \"member\": \"inputs.json\", \"registry_group\": \"reverse-higher-ad\", \"sha256\": \"760e23bd914d37ebab5142bc741a2d443207d7d2c6d0a8630031439ecfedec2e\", \"url\": \"https://hrkoyama.github.io/code/validated-examples/2026-11-24/reverse-higher-ad/inputs.json\"}, \"quadratic_dimension\": 4}."
     },
+    "discovery_description_sources": [
+      "/atlas/name",
+      "/atlas/records/0/assumptions",
+      "/atlas/records/0/reference_scope",
+      "/atlas/records/0/kind",
+      "/atlas/records/0/model",
+      "/atlas/records/0/formula",
+      "/atlas/records/0/parameters"
+    ],
     "legacy_id": "hessian-vector-products",
     "metadata_author_scope": "Authors/contact describe the atlas metadata, not authorship of third-party publications or software.",
     "missing_metadata": [
@@ -18,6 +27,9 @@
     "name": {
       "en": "Independent references for fixed-state HVPs and second-order implicit rules",
       "ja": "固定状態HVPと二階陰関数則の独立参照"
+    },
+    "original_metadata_description": {
+      "en": "Source-preserving metadata for reference-solution hessian-vector-products. See the original record for evidence and limitations."
     },
     "records": [
       {
@@ -180,7 +192,7 @@
     },
     "verification_scope": "Metadata conversion only. Saved results are inherited evidence; no new scientific execution or full-text review."
   },
-  "description": "Metadata record describing an atlas reference-solution resource. Source-preserving metadata for reference-solution hessian-vector-products. See the original record for evidence and limitations.",
+  "description": "NaN metadata entry for the reference solution \"Independent references for fixed-state HVPs and second-order implicit rules\". Use a four-variable dyadic quadratic and fixed-state Bratu energies of sizes 7 and 31. A separate positive implicit branch u²-theta=0 is solved at theta 4 from initial u 3, distinguishing fixed-state partials from total derivatives. References are rational Qv, an independently evaluated fixed-state Bratu stencil formula, and an oracle-only square-root family with rational values at theta 4. The primary solves F/R1/R2 without embedding that family. These are not continuum PDE solutions, general reduced inverse Hessians or derivatives of a finite Newton trace. Reference type: analytic. Model identifier: finite-dimensional-nonlinear-map. Reference formula: Hv=D(\\nabla f)(x)v;\\quad H_Bv=h(A_hv-\\lambda e^u\\odot v);\\quad 2us=1,\\quad 2ut+2s^2=0,\\quad j^{\\prime\\prime}=0.2+s^2+(u-1)t. Published parameters: {\"Bratu_state_sizes\": [7, 31], \"case_id\": \"hessian-vector-products\", \"implicit_initial_u\": 3, \"implicit_theta\": 4, \"inputs_sha256\": \"760e23bd914d37ebab5142bc741a2d443207d7d2c6d0a8630031439ecfedec2e\", \"public_inputs\": {\"edition\": \"2026-11-24\", \"json_pointer\": \"/HVP\", \"member\": \"inputs.json\", \"registry_group\": \"reverse-higher-ad\", \"sha256\": \"760e23bd914d37ebab5142bc741a2d443207d7d2c6d0a8630031439ecfedec2e\", \"url\": \"https://hrkoyama.github.io/code/validated-examples/2026-11-24/reverse-higher-ad/inputs.json\"}, \"quadratic_dimension\": 4}.",
   "developed_by": [
     "Hiroshi Koyama (NaN metadata)"
   ],
@@ -193,6 +205,12 @@
         "access_level": "Open"
       }
     },
+    "citation": {
+      "scope": "Metadata entry; underlying sources retain their own authorship and citations.",
+      "title": "Independent references for fixed-state HVPs and second-order implicit rules",
+      "url": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#nma-reference-solution-hessian-vector-products"
+    },
+    "coverage": "Resource metadata for reference-solution hessian-vector-products. Original Japanese/English records and scientific evidence scope are retained.",
     "discoverability": {
       "authors": [
         {
@@ -255,12 +273,13 @@
         "updated_date": "2026-12-21"
       },
       "dataset_description": {
-        "dataset_summary": "Metadata record for reference-solution hessian-vector-products. Original scientific scope and rights are retained.",
+        "dataset_summary": "NaN metadata entry for the reference solution \"Independent references for fixed-state HVPs and second-order implicit rules\". Use a four-variable dyadic quadratic and fixed-state Bratu energies of sizes 7 and 31. A separate positive implicit branch u²-theta=0 is solved at theta 4 from initial u 3, distinguishing fixed-state partials from total derivatives. References are rational Qv, an independently evaluated fixed-state Bratu stencil formula, and an oracle-only square-root family with rational values at theta 4. The primary solves F/R1/R2 without embedding that family. These are not continuum PDE solutions, general reduced inverse Hessians or derivatives of a finite Newton trace. Reference type: analytic. Model identifier: finite-dimensional-nonlinear-map. Reference formula: Hv=D(\\nabla f)(x)v;\\quad H_Bv=h(A_hv-\\lambda e^u\\odot v);\\quad 2us=1,\\quad 2ut+2s^2=0,\\quad j^{\\prime\\prime}=0.2+s^2+(u-1)t. Published parameters: {\"Bratu_state_sizes\": [7, 31], \"case_id\": \"hessian-vector-products\", \"implicit_initial_u\": 3, \"implicit_theta\": 4, \"inputs_sha256\": \"760e23bd914d37ebab5142bc741a2d443207d7d2c6d0a8630031439ecfedec2e\", \"public_inputs\": {\"edition\": \"2026-11-24\", \"json_pointer\": \"/HVP\", \"member\": \"inputs.json\", \"registry_group\": \"reverse-higher-ad\", \"sha256\": \"760e23bd914d37ebab5142bc741a2d443207d7d2c6d0a8630031439ecfedec2e\", \"url\": \"https://hrkoyama.github.io/code/validated-examples/2026-11-24/reverse-higher-ad/inputs.json\"}, \"quadratic_dimension\": 4}.",
         "keywords": [
           "reference-solution",
           "hessian-vector-products",
           "固定状態HVPと二階陰関数則の独立参照",
-          "Independent references for fixed-state HVPs and second-order implicit rules"
+          "Independent references for fixed-state HVPs and second-order implicit rules",
+          "nma-reference-solution-hessian-vector-products"
         ]
       },
       "dataset_publisher": {
@@ -290,12 +309,36 @@
         "state": "Published"
       }
     },
+    "encoding": "UTF-8",
+    "formats": [
+      "JSON",
+      "Markdown"
+    ],
+    "product_type": "Data",
+    "schema_fields": [
+      "xCard",
+      "id",
+      "name",
+      "description",
+      "science",
+      "keywords",
+      "developed_by",
+      "persistent_id",
+      "relationships",
+      "io_contract",
+      "extension",
+      "atlas"
+    ],
     "supports_accessibility": "Yes",
     "supports_ai_usability": "No",
     "supports_discoverability": "Yes",
     "supports_governed_use": "No",
     "supports_interoperability": "No",
-    "supports_reusability": "No"
+    "supports_reusability": "No",
+    "use_governance": {
+      "policy_url": "https://hrkoyama.github.io/rights/",
+      "scope": "Consult original per-resource terms before reuse. No blanket permission for AI training or third-party redistribution is inferred."
+    }
   },
   "id": "nma-reference-solution-hessian-vector-products",
   "io_contract": {
@@ -316,11 +359,21 @@
     "reference-solution",
     "hessian-vector-products",
     "固定状態HVPと二階陰関数則の独立参照",
-    "Independent references for fixed-state HVPs and second-order implicit rules"
+    "Independent references for fixed-state HVPs and second-order implicit rules",
+    "nma-reference-solution-hessian-vector-products"
   ],
   "last_updated": "2026-12-21",
+  "license": {
+    "name": "Per-resource terms; no blanket license asserted",
+    "spdx_id": "NOASSERTION",
+    "url": "https://hrkoyama.github.io/rights/"
+  },
   "name": "Independent references for fixed-state HVPs and second-order implicit rules",
   "persistent_id": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#nma-reference-solution-hessian-vector-products",
+  "provider": {
+    "organization": "NaN — Numerical Methods Atlas",
+    "url": "https://hrkoyama.github.io/numerical-methods-atlas/"
+  },
   "relationships": [],
   "science": [
     "applied-mathematics",
@@ -337,7 +390,7 @@
 
 # Independent references for fixed-state HVPs and second-order implicit rules
 
-Metadata record describing an atlas reference-solution resource. Source-preserving metadata for reference-solution hessian-vector-products. See the original record for evidence and limitations.
+NaN metadata entry for the reference solution "Independent references for fixed-state HVPs and second-order implicit rules". Use a four-variable dyadic quadratic and fixed-state Bratu energies of sizes 7 and 31. A separate positive implicit branch u²-theta=0 is solved at theta 4 from initial u 3, distinguishing fixed-state partials from total derivatives. References are rational Qv, an independently evaluated fixed-state Bratu stencil formula, and an oracle-only square-root family with rational values at theta 4. The primary solves F/R1/R2 without embedding that family. These are not continuum PDE solutions, general reduced inverse Hessians or derivatives of a finite Newton trace. Reference type: analytic. Model identifier: finite-dimensional-nonlinear-map. Reference formula: Hv=D(\nabla f)(x)v;\quad H_Bv=h(A_hv-\lambda e^u\odot v);\quad 2us=1,\quad 2ut+2s^2=0,\quad j^{\prime\prime}=0.2+s^2+(u-1)t. Published parameters: {"Bratu_state_sizes": [7, 31], "case_id": "hessian-vector-products", "implicit_initial_u": 3, "implicit_theta": 4, "inputs_sha256": "760e23bd914d37ebab5142bc741a2d443207d7d2c6d0a8630031439ecfedec2e", "public_inputs": {"edition": "2026-11-24", "json_pointer": "/HVP", "member": "inputs.json", "registry_group": "reverse-higher-ad", "sha256": "760e23bd914d37ebab5142bc741a2d443207d7d2c6d0a8630031439ecfedec2e", "url": "https://hrkoyama.github.io/code/validated-examples/2026-11-24/reverse-higher-ad/inputs.json"}, "quadratic_dimension": 4}.
 
 ## Identity and scope
 

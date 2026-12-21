@@ -2,9 +2,14 @@
 {
   "atlas": {
     "description": {
-      "en": "Full 2D Euler finite volumes evolve the existing Double Mach initial/boundary data to T=.2 on64x16,128x32 and256x64 cells. Compare a separately written finite-grid reference, actual boundary-flux budgets, an upper incident-front position and a fixed near-wall region.",
+      "en": "Metadata record describing an atlas case resource. Full 2D Euler finite volumes evolve the existing Double Mach initial/boundary data to T=.2 on64x16,128x32 and256x64 cells. Compare a separately written finite-grid reference, actual boundary-flux budgets, an upper incident-front position and a fixed near-wall region. These additional validation supplements are managed separately from the common 22-example registry. Receipts cover independent ZIP extraction, tests and every fixed input within each group. Changes of settings, methods or step sizes do not add independent physical problems. Nondimensional[0,4]x[0,1], gamma1.4, Mach10. Shock footx=1/6, angle60degrees; postshock(rho,u,v,p)=(8,8.25sqrt(3)/2,-4.125,116.5), upstream(1.4,0,0,1). Initial cells are classified by their centers, not exact cut-cell means. Left postshock inflow, right zero-gradient, bottom postshock forx<1/6 and slip wall otherwise; top postshock forx<1/6+(1+20t)/sqrt(3).",
       "ja": "既存のDouble Mach反射と同じ初期値・境界を使い、64×16・128×32・256×64の実2D Euler有限体積計算をT=.2まで実行します。別実装の有限格子参照との差、実際の境界流束収支、上部の入射衝撃位置と壁近傍を比較します。"
     },
+    "discovery_description_sources": [
+      "/atlas/name",
+      "/atlas/records/0/scope",
+      "/atlas/records/0/assumptions"
+    ],
     "identity": {
       "current_revision": "00",
       "id": "NMA-C-000036",
@@ -83,6 +88,10 @@
     "name": {
       "en": "Double Mach reflection: lightweight grid verification",
       "ja": "Double Mach反射：多格子の軽量検証"
+    },
+    "original_metadata_description": {
+      "en": "Full 2D Euler finite volumes evolve the existing Double Mach initial/boundary data to T=.2 on64x16,128x32 and256x64 cells. Compare a separately written finite-grid reference, actual boundary-flux budgets, an upper incident-front position and a fixed near-wall region.",
+      "ja": "既存のDouble Mach反射と同じ初期値・境界を使い、64×16・128×32・256×64の実2D Euler有限体積計算をT=.2まで実行します。別実装の有限格子参照との差、実際の境界流束収支、上部の入射衝撃位置と壁近傍を比較します。"
     },
     "records": [
       {
@@ -1807,7 +1816,7 @@
     },
     "verification_scope": "Metadata conversion only. Saved results are inherited evidence; no new scientific execution or full-text review."
   },
-  "description": "Metadata record describing an atlas case resource. Full 2D Euler finite volumes evolve the existing Double Mach initial/boundary data to T=.2 on64x16,128x32 and256x64 cells. Compare a separately written finite-grid reference, actual boundary-flux budgets, an upper incident-front position and a fixed near-wall region.",
+  "description": "Metadata record describing an atlas case resource. Full 2D Euler finite volumes evolve the existing Double Mach initial/boundary data to T=.2 on64x16,128x32 and256x64 cells. Compare a separately written finite-grid reference, actual boundary-flux budgets, an upper incident-front position and a fixed near-wall region. These additional validation supplements are managed separately from the common 22-example registry. Receipts cover independent ZIP extraction, tests and every fixed input within each group. Changes of settings, methods or step sizes do not add independent physical problems. Nondimensional[0,4]x[0,1], gamma1.4, Mach10. Shock footx=1/6, angle60degrees; postshock(rho,u,v,p)=(8,8.25sqrt(3)/2,-4.125,116.5), upstream(1.4,0,0,1). Initial cells are classified by their centers, not exact cut-cell means. Left postshock inflow, right zero-gradient, bottom postshock forx<1/6 and slip wall otherwise; top postshock forx<1/6+(1+20t)/sqrt(3).",
   "developed_by": [
     "Hiroshi Koyama (NaN metadata)"
   ],
@@ -1820,6 +1829,12 @@
         "access_level": "Open"
       }
     },
+    "citation": {
+      "scope": "Metadata entry; underlying sources retain their own authorship and citations.",
+      "title": "Double Mach reflection: lightweight grid verification",
+      "url": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#NMA-C-000036"
+    },
+    "coverage": "Resource metadata for case double-mach-reflection. Original Japanese/English records and scientific evidence scope are retained.",
     "discoverability": {
       "authors": [
         {
@@ -1882,14 +1897,15 @@
         "updated_date": "2026-12-21"
       },
       "dataset_description": {
-        "dataset_summary": "Metadata record for case double-mach-reflection. Original scientific scope and rights are retained.",
+        "dataset_summary": "Metadata record describing an atlas case resource. Full 2D Euler finite volumes evolve the existing Double Mach initial/boundary data to T=.2 on64x16,128x32 and256x64 cells. Compare a separately written finite-grid reference, actual boundary-flux budgets, an upper incident-front position and a fixed near-wall region. These additional validation supplements are managed separately from the common 22-example registry. Receipts cover independent ZIP extraction, tests and every fixed input within each group. Changes of settings, methods or step sizes do not add independent physical problems. Nondimensional[0,4]x[0,1], gamma1.4, Mach10. Shock footx=1/6, angle60degrees; postshock(rho,u,v,p)=(8,8.25sqrt(3)/2,-4.125,116.5), upstream(1.4,0,0,1). Initial cells are classified by their centers, not exact cut-cell means. Left postshock inflow, right zero-gradient, bottom postshock forx<1/6 and slip wall otherwise; top postshock forx<1/6+(1+20t)/sqrt(3).",
         "keywords": [
           "case",
           "double-mach-reflection",
           "Double Mach反射：多格子の軽量検証",
           "Double Mach reflection: lightweight grid verification",
           "hll",
-          "heun"
+          "heun",
+          "NMA-C-000036"
         ]
       },
       "dataset_publisher": {
@@ -1919,12 +1935,36 @@
         "state": "Published"
       }
     },
+    "encoding": "UTF-8",
+    "formats": [
+      "JSON",
+      "Markdown"
+    ],
+    "product_type": "Data",
+    "schema_fields": [
+      "xCard",
+      "id",
+      "name",
+      "description",
+      "science",
+      "keywords",
+      "developed_by",
+      "persistent_id",
+      "relationships",
+      "io_contract",
+      "extension",
+      "atlas"
+    ],
     "supports_accessibility": "Yes",
     "supports_ai_usability": "No",
     "supports_discoverability": "Yes",
     "supports_governed_use": "No",
     "supports_interoperability": "No",
-    "supports_reusability": "No"
+    "supports_reusability": "No",
+    "use_governance": {
+      "policy_url": "https://hrkoyama.github.io/rights/",
+      "scope": "Consult original per-resource terms before reuse. No blanket permission for AI training or third-party redistribution is inferred."
+    }
   },
   "id": "NMA-C-000036",
   "io_contract": {
@@ -1947,11 +1987,21 @@
     "Double Mach反射：多格子の軽量検証",
     "Double Mach reflection: lightweight grid verification",
     "hll",
-    "heun"
+    "heun",
+    "NMA-C-000036"
   ],
   "last_updated": "2026-12-21",
+  "license": {
+    "name": "Per-resource terms; no blanket license asserted",
+    "spdx_id": "NOASSERTION",
+    "url": "https://hrkoyama.github.io/rights/"
+  },
   "name": "Double Mach reflection: lightweight grid verification",
   "persistent_id": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#NMA-C-000036",
+  "provider": {
+    "organization": "NaN — Numerical Methods Atlas",
+    "url": "https://hrkoyama.github.io/numerical-methods-atlas/"
+  },
   "relationships": [
     {
       "target": "NMA-P-000032",
@@ -1989,7 +2039,7 @@
 
 # Double Mach reflection: lightweight grid verification
 
-Metadata record describing an atlas case resource. Full 2D Euler finite volumes evolve the existing Double Mach initial/boundary data to T=.2 on64x16,128x32 and256x64 cells. Compare a separately written finite-grid reference, actual boundary-flux budgets, an upper incident-front position and a fixed near-wall region.
+Metadata record describing an atlas case resource. Full 2D Euler finite volumes evolve the existing Double Mach initial/boundary data to T=.2 on64x16,128x32 and256x64 cells. Compare a separately written finite-grid reference, actual boundary-flux budgets, an upper incident-front position and a fixed near-wall region. These additional validation supplements are managed separately from the common 22-example registry. Receipts cover independent ZIP extraction, tests and every fixed input within each group. Changes of settings, methods or step sizes do not add independent physical problems. Nondimensional[0,4]x[0,1], gamma1.4, Mach10. Shock footx=1/6, angle60degrees; postshock(rho,u,v,p)=(8,8.25sqrt(3)/2,-4.125,116.5), upstream(1.4,0,0,1). Initial cells are classified by their centers, not exact cut-cell means. Left postshock inflow, right zero-gradient, bottom postshock forx<1/6 and slip wall otherwise; top postshock forx<1/6+(1+20t)/sqrt(3).
 
 ## Identity and scope
 

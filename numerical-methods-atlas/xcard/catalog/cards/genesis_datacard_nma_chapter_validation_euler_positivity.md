@@ -2,8 +2,18 @@
 {
   "atlas": {
     "description": {
-      "en": "Source-preserving metadata for chapter validation-euler-positivity. See the original record for evidence and limitations."
+      "en": "NaN metadata entry for the chapter \"Euler double rarefaction: positivity at every stage\". Linked methods: Lax–Friedrichs; MUSCL reconstruction; Mean-preserving positive-state scaling; SSPRK(3,3). Linked equations: This execution’s formulation and conditions; Compressible Euler equations. Scope of linked resources: Unlimited conservative central linear reconstruction is scaled toward its mean with one common theta per cell until both endpoint densities/pressures are positive. The two endpoint mean remains the original conserved mean. Shared LF FE updates are combined by SSPRK(3,3), reconstructing/limiting before every flux stage. Epsilon1e-13 is a reconstruction target, not an injected density/energy floor. No average repair or hidden time-step retries are used. Linked references: Euler double rarefaction: positivity at every stage — references and checks; Euler / double rarefaction. Scope of linked resources: Freeze 27 unit tests and 73 gates over three grids before execution. Retain negative raw endpoint pressures, then separately measure limited endpoints, FE means, SSP convex means, theta and all three boundary-flux conservation budgets. Cross-check the closed symmetric fan against the prior independent logarithmic-pressure root evaluator; record errors/refinement against conserved Gauss8/16 cell means. Scope of linked resources: Evolve the existing strong double rarefaction on 128/256/512 cells, connecting mean-preserving positivity scaling to MUSCL, global LF fluxes and SSPRK(3,3). Log density, pressure and boundary budgets for every FE substep and SSP convex combination. Scope of linked resources: The saved validation figure for this execution itself."
     },
+    "discovery_description_sources": [
+      "/atlas/name",
+      "/atlas/records/0/resource_navigation/groups/methods",
+      "/atlas/records/0/resource_navigation/groups/equations",
+      "/atlas/records/0/resource_navigation/groups/equations",
+      "/atlas/records/0/resource_navigation/groups/references",
+      "/atlas/records/0/resource_navigation/groups/references",
+      "/atlas/records/0/resource_navigation/groups/code",
+      "/atlas/records/0/resource_navigation/groups/figures"
+    ],
     "legacy_id": "validation-euler-positivity",
     "metadata_author_scope": "Authors/contact describe the atlas metadata, not authorship of third-party publications or software.",
     "missing_metadata": [
@@ -18,6 +28,9 @@
     "name": {
       "en": "Euler double rarefaction: positivity at every stage",
       "ja": "Euler二重膨張波：段階ごとの正値性"
+    },
+    "original_metadata_description": {
+      "en": "Source-preserving metadata for chapter validation-euler-positivity. See the original record for evidence and limitations."
     },
     "records": [
       {
@@ -291,7 +304,7 @@
     },
     "verification_scope": "Metadata conversion only. Saved results are inherited evidence; no new scientific execution or full-text review."
   },
-  "description": "Metadata record describing an atlas chapter resource. Source-preserving metadata for chapter validation-euler-positivity. See the original record for evidence and limitations.",
+  "description": "NaN metadata entry for the chapter \"Euler double rarefaction: positivity at every stage\". Linked methods: Lax–Friedrichs; MUSCL reconstruction; Mean-preserving positive-state scaling; SSPRK(3,3). Linked equations: This execution’s formulation and conditions; Compressible Euler equations. Scope of linked resources: Unlimited conservative central linear reconstruction is scaled toward its mean with one common theta per cell until both endpoint densities/pressures are positive. The two endpoint mean remains the original conserved mean. Shared LF FE updates are combined by SSPRK(3,3), reconstructing/limiting before every flux stage. Epsilon1e-13 is a reconstruction target, not an injected density/energy floor. No average repair or hidden time-step retries are used. Linked references: Euler double rarefaction: positivity at every stage — references and checks; Euler / double rarefaction. Scope of linked resources: Freeze 27 unit tests and 73 gates over three grids before execution. Retain negative raw endpoint pressures, then separately measure limited endpoints, FE means, SSP convex means, theta and all three boundary-flux conservation budgets. Cross-check the closed symmetric fan against the prior independent logarithmic-pressure root evaluator; record errors/refinement against conserved Gauss8/16 cell means. Scope of linked resources: Evolve the existing strong double rarefaction on 128/256/512 cells, connecting mean-preserving positivity scaling to MUSCL, global LF fluxes and SSPRK(3,3). Log density, pressure and boundary budgets for every FE substep and SSP convex combination. Scope of linked resources: The saved validation figure for this execution itself.",
   "developed_by": [
     "Hiroshi Koyama (NaN metadata)"
   ],
@@ -304,6 +317,12 @@
         "access_level": "Open"
       }
     },
+    "citation": {
+      "scope": "Metadata entry; underlying sources retain their own authorship and citations.",
+      "title": "Euler double rarefaction: positivity at every stage",
+      "url": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#nma-chapter-validation-euler-positivity"
+    },
+    "coverage": "Resource metadata for chapter validation-euler-positivity. Original Japanese/English records and scientific evidence scope are retained.",
     "discoverability": {
       "authors": [
         {
@@ -366,12 +385,13 @@
         "updated_date": "2026-12-21"
       },
       "dataset_description": {
-        "dataset_summary": "Metadata record for chapter validation-euler-positivity. Original scientific scope and rights are retained.",
+        "dataset_summary": "NaN metadata entry for the chapter \"Euler double rarefaction: positivity at every stage\". Linked methods: Lax–Friedrichs; MUSCL reconstruction; Mean-preserving positive-state scaling; SSPRK(3,3). Linked equations: This execution’s formulation and conditions; Compressible Euler equations. Scope of linked resources: Unlimited conservative central linear reconstruction is scaled toward its mean with one common theta per cell until both endpoint densities/pressures are positive. The two endpoint mean remains the original conserved mean. Shared LF FE updates are combined by SSPRK(3,3), reconstructing/limiting before every flux stage. Epsilon1e-13 is a reconstruction target, not an injected density/energy floor. No average repair or hidden time-step retries are used. Linked references: Euler double rarefaction: positivity at every stage — references and checks; Euler / double rarefaction. Scope of linked resources: Freeze 27 unit tests and 73 gates over three grids before execution. Retain negative raw endpoint pressures, then separately measure limited endpoints, FE means, SSP convex means, theta and all three boundary-flux conservation budgets. Cross-check the closed symmetric fan against the prior independent logarithmic-pressure root evaluator; record errors/refinement against conserved Gauss8/16 cell means. Scope of linked resources: Evolve the existing strong double rarefaction on 128/256/512 cells, connecting mean-preserving positivity scaling to MUSCL, global LF fluxes and SSPRK(3,3). Log density, pressure and boundary budgets for every FE substep and SSP convex combination. Scope of linked resources: The saved validation figure for this execution itself.",
         "keywords": [
           "chapter",
           "validation-euler-positivity",
           "Euler二重膨張波：段階ごとの正値性",
-          "Euler double rarefaction: positivity at every stage"
+          "Euler double rarefaction: positivity at every stage",
+          "nma-chapter-validation-euler-positivity"
         ]
       },
       "dataset_publisher": {
@@ -401,12 +421,36 @@
         "state": "Published"
       }
     },
+    "encoding": "UTF-8",
+    "formats": [
+      "JSON",
+      "Markdown"
+    ],
+    "product_type": "Data",
+    "schema_fields": [
+      "xCard",
+      "id",
+      "name",
+      "description",
+      "science",
+      "keywords",
+      "developed_by",
+      "persistent_id",
+      "relationships",
+      "io_contract",
+      "extension",
+      "atlas"
+    ],
     "supports_accessibility": "Yes",
     "supports_ai_usability": "No",
     "supports_discoverability": "Yes",
     "supports_governed_use": "No",
     "supports_interoperability": "No",
-    "supports_reusability": "No"
+    "supports_reusability": "No",
+    "use_governance": {
+      "policy_url": "https://hrkoyama.github.io/rights/",
+      "scope": "Consult original per-resource terms before reuse. No blanket permission for AI training or third-party redistribution is inferred."
+    }
   },
   "id": "nma-chapter-validation-euler-positivity",
   "io_contract": {
@@ -427,11 +471,21 @@
     "chapter",
     "validation-euler-positivity",
     "Euler二重膨張波：段階ごとの正値性",
-    "Euler double rarefaction: positivity at every stage"
+    "Euler double rarefaction: positivity at every stage",
+    "nma-chapter-validation-euler-positivity"
   ],
   "last_updated": "2026-12-21",
+  "license": {
+    "name": "Per-resource terms; no blanket license asserted",
+    "spdx_id": "NOASSERTION",
+    "url": "https://hrkoyama.github.io/rights/"
+  },
   "name": "Euler double rarefaction: positivity at every stage",
   "persistent_id": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#nma-chapter-validation-euler-positivity",
+  "provider": {
+    "organization": "NaN — Numerical Methods Atlas",
+    "url": "https://hrkoyama.github.io/numerical-methods-atlas/"
+  },
   "relationships": [],
   "science": [
     "applied-mathematics",
@@ -448,7 +502,7 @@
 
 # Euler double rarefaction: positivity at every stage
 
-Metadata record describing an atlas chapter resource. Source-preserving metadata for chapter validation-euler-positivity. See the original record for evidence and limitations.
+NaN metadata entry for the chapter "Euler double rarefaction: positivity at every stage". Linked methods: Lax–Friedrichs; MUSCL reconstruction; Mean-preserving positive-state scaling; SSPRK(3,3). Linked equations: This execution’s formulation and conditions; Compressible Euler equations. Scope of linked resources: Unlimited conservative central linear reconstruction is scaled toward its mean with one common theta per cell until both endpoint densities/pressures are positive. The two endpoint mean remains the original conserved mean. Shared LF FE updates are combined by SSPRK(3,3), reconstructing/limiting before every flux stage. Epsilon1e-13 is a reconstruction target, not an injected density/energy floor. No average repair or hidden time-step retries are used. Linked references: Euler double rarefaction: positivity at every stage — references and checks; Euler / double rarefaction. Scope of linked resources: Freeze 27 unit tests and 73 gates over three grids before execution. Retain negative raw endpoint pressures, then separately measure limited endpoints, FE means, SSP convex means, theta and all three boundary-flux conservation budgets. Cross-check the closed symmetric fan against the prior independent logarithmic-pressure root evaluator; record errors/refinement against conserved Gauss8/16 cell means. Scope of linked resources: Evolve the existing strong double rarefaction on 128/256/512 cells, connecting mean-preserving positivity scaling to MUSCL, global LF fluxes and SSPRK(3,3). Log density, pressure and boundary budgets for every FE substep and SSP convex combination. Scope of linked resources: The saved validation figure for this execution itself.
 
 ## Identity and scope
 

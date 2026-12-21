@@ -2,9 +2,13 @@
 {
   "atlas": {
     "description": {
-      "en": "Evolve the one-dimensional γ=2 ideal-MHD shock tube with Bx=0.75 to t=0.1. Compare 64/128-cell HLLD/MC/SSPRK2 with a 512-cell numerical reference, recording density, pressure, longitudinal field, balances and fallback counts.",
+      "en": "Metadata record describing an atlas case resource. Evolve the one-dimensional γ=2 ideal-MHD shock tube with Bx=0.75 to t=0.1. Compare 64/128-cell HLLD/MC/SSPRK2 with a 512-cell numerical reference, recording density, pressure, longitudinal field, balances and fallback counts. μ0=1, with left/right (ρ,vx,vy,vz,p,Bx,By,Bz)=(1,0,0,0,1,0.75,1,0)/(0.125,0,0,0,0.1,0.75,−1,0). The initial jump x=0.5 is face-aligned. JSON must match the unchanged solve_1d benchmark definition; altered physical definitions are rejected. CFL=0.35.",
       "ja": "γ=2、Bx=0.75の1次元理想MHD衝撃波管をt=0.1まで計算。HLLD＋MC＋SSPRK2の64/128セルを512セルの数値参照と比較し、密度・圧力・縦磁場・保存収支・切替回数を記録する。"
     },
+    "discovery_description_sources": [
+      "/atlas/name",
+      "/atlas/records/0/assumptions"
+    ],
     "identity": {
       "current_revision": "00",
       "id": "NMA-C-000019",
@@ -94,6 +98,10 @@
     "name": {
       "en": "Brio–Wu: HLLD and a conservatively restricted numerical reference",
       "ja": "Brio–Wu：HLLDと保存的に粗視化した数値参照"
+    },
+    "original_metadata_description": {
+      "en": "Evolve the one-dimensional γ=2 ideal-MHD shock tube with Bx=0.75 to t=0.1. Compare 64/128-cell HLLD/MC/SSPRK2 with a 512-cell numerical reference, recording density, pressure, longitudinal field, balances and fallback counts.",
+      "ja": "γ=2、Bx=0.75の1次元理想MHD衝撃波管をt=0.1まで計算。HLLD＋MC＋SSPRK2の64/128セルを512セルの数値参照と比較し、密度・圧力・縦磁場・保存収支・切替回数を記録する。"
     },
     "records": [
       {
@@ -385,7 +393,7 @@
     },
     "verification_scope": "Metadata conversion only. Saved results are inherited evidence; no new scientific execution or full-text review."
   },
-  "description": "Metadata record describing an atlas case resource. Evolve the one-dimensional γ=2 ideal-MHD shock tube with Bx=0.75 to t=0.1. Compare 64/128-cell HLLD/MC/SSPRK2 with a 512-cell numerical reference, recording density, pressure, longitudinal field, balances and fallback counts.",
+  "description": "Metadata record describing an atlas case resource. Evolve the one-dimensional γ=2 ideal-MHD shock tube with Bx=0.75 to t=0.1. Compare 64/128-cell HLLD/MC/SSPRK2 with a 512-cell numerical reference, recording density, pressure, longitudinal field, balances and fallback counts. μ0=1, with left/right (ρ,vx,vy,vz,p,Bx,By,Bz)=(1,0,0,0,1,0.75,1,0)/(0.125,0,0,0,0.1,0.75,−1,0). The initial jump x=0.5 is face-aligned. JSON must match the unchanged solve_1d benchmark definition; altered physical definitions are rejected. CFL=0.35.",
   "developed_by": [
     "Hiroshi Koyama (NaN metadata)"
   ],
@@ -398,6 +406,12 @@
         "access_level": "Open"
       }
     },
+    "citation": {
+      "scope": "Metadata entry; underlying sources retain their own authorship and citations.",
+      "title": "Brio–Wu: HLLD and a conservatively restricted numerical reference",
+      "url": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#NMA-C-000019"
+    },
+    "coverage": "Resource metadata for case brio-wu. Original Japanese/English records and scientific evidence scope are retained.",
     "discoverability": {
       "authors": [
         {
@@ -460,14 +474,15 @@
         "updated_date": "2026-12-21"
       },
       "dataset_description": {
-        "dataset_summary": "Metadata record for case brio-wu. Original scientific scope and rights are retained.",
+        "dataset_summary": "Metadata record describing an atlas case resource. Evolve the one-dimensional γ=2 ideal-MHD shock tube with Bx=0.75 to t=0.1. Compare 64/128-cell HLLD/MC/SSPRK2 with a 512-cell numerical reference, recording density, pressure, longitudinal field, balances and fallback counts. μ0=1, with left/right (ρ,vx,vy,vz,p,Bx,By,Bz)=(1,0,0,0,1,0.75,1,0)/(0.125,0,0,0,0.1,0.75,−1,0). The initial jump x=0.5 is face-aligned. JSON must match the unchanged solve_1d benchmark definition; altered physical definitions are rejected. CFL=0.35.",
         "keywords": [
           "case",
           "brio-wu",
           "Brio–Wu：HLLDと保存的に粗視化した数値参照",
           "Brio–Wu: HLLD and a conservatively restricted numerical reference",
           "hlld",
-          "muscl"
+          "muscl",
+          "NMA-C-000019"
         ]
       },
       "dataset_publisher": {
@@ -497,12 +512,36 @@
         "state": "Published"
       }
     },
+    "encoding": "UTF-8",
+    "formats": [
+      "JSON",
+      "Markdown"
+    ],
+    "product_type": "Data",
+    "schema_fields": [
+      "xCard",
+      "id",
+      "name",
+      "description",
+      "science",
+      "keywords",
+      "developed_by",
+      "persistent_id",
+      "relationships",
+      "io_contract",
+      "extension",
+      "atlas"
+    ],
     "supports_accessibility": "Yes",
     "supports_ai_usability": "No",
     "supports_discoverability": "Yes",
     "supports_governed_use": "No",
     "supports_interoperability": "No",
-    "supports_reusability": "No"
+    "supports_reusability": "No",
+    "use_governance": {
+      "policy_url": "https://hrkoyama.github.io/rights/",
+      "scope": "Consult original per-resource terms before reuse. No blanket permission for AI training or third-party redistribution is inferred."
+    }
   },
   "id": "NMA-C-000019",
   "io_contract": {
@@ -525,11 +564,21 @@
     "Brio–Wu：HLLDと保存的に粗視化した数値参照",
     "Brio–Wu: HLLD and a conservatively restricted numerical reference",
     "hlld",
-    "muscl"
+    "muscl",
+    "NMA-C-000019"
   ],
   "last_updated": "2026-12-21",
+  "license": {
+    "name": "Per-resource terms; no blanket license asserted",
+    "spdx_id": "NOASSERTION",
+    "url": "https://hrkoyama.github.io/rights/"
+  },
   "name": "Brio–Wu: HLLD and a conservatively restricted numerical reference",
   "persistent_id": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#NMA-C-000019",
+  "provider": {
+    "organization": "NaN — Numerical Methods Atlas",
+    "url": "https://hrkoyama.github.io/numerical-methods-atlas/"
+  },
   "relationships": [
     {
       "target": "NMA-P-000017",
@@ -567,7 +616,7 @@
 
 # Brio–Wu: HLLD and a conservatively restricted numerical reference
 
-Metadata record describing an atlas case resource. Evolve the one-dimensional γ=2 ideal-MHD shock tube with Bx=0.75 to t=0.1. Compare 64/128-cell HLLD/MC/SSPRK2 with a 512-cell numerical reference, recording density, pressure, longitudinal field, balances and fallback counts.
+Metadata record describing an atlas case resource. Evolve the one-dimensional γ=2 ideal-MHD shock tube with Bx=0.75 to t=0.1. Compare 64/128-cell HLLD/MC/SSPRK2 with a 512-cell numerical reference, recording density, pressure, longitudinal field, balances and fallback counts. μ0=1, with left/right (ρ,vx,vy,vz,p,Bx,By,Bz)=(1,0,0,0,1,0.75,1,0)/(0.125,0,0,0,0.1,0.75,−1,0). The initial jump x=0.5 is face-aligned. JSON must match the unchanged solve_1d benchmark definition; altered physical definitions are rejected. CFL=0.35.
 
 ## Identity and scope
 

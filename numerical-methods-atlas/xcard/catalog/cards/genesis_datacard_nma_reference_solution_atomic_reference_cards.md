@@ -2,8 +2,17 @@
 {
   "atlas": {
     "description": {
-      "en": "Source-preserving metadata for reference-solution atomic-reference-cards. See the original record for evidence and limitations."
+      "en": "NaN metadata entry for the reference solution \"Hydrogenic formulas and immutable finite-basis helium reference cards\". Three saved 40-function He reference rows, hydrogenic analytic equations, p versus n and finite-grid/basis/model limits. Energies in hartree, radius in bohr; u in bohr^-1/2, p in bohr^-1 and n in bohr^-3. Three saved rows each use40basis functions, not40computed rows. Each of three saved rows uses40 uncontracted functions. Check exact values and electron counts without rerunning SCF or independent references. Curation and saved-value audit only: zero new SCF/independent-reference runs. No correlated-exact He, complete-basis limit or full orbital rerun claim. Reference type: numerical-reference. Model identifier: stationary-schrodinger. Reference formula: E_n=-\\frac{Z^2}{2n^2},\\quad H_lu=-\\frac12u^{\\prime\\prime}+\\left[\\frac{l(l+1)}{2r^2}-\\frac Zr\\right]u;\\quad \\Psi=u(r)Y_{lm}/r,\\quad\\int|u|^2\\,dr=1,\\quad p_{\\rm He}(r)=2|u|^2,\\quad n_{\\rm He}(r)=\\frac{p_{\\rm He}(r)}{4\\pi r^2};\\quad \\int p_{\\rm He}(r)\\,dr=\\int n_{\\rm He}(\\mathbf r)\\,d^3r=2,\\quad E_x^{\\rm HF}=-E_H/2\\ \\text{one-orbital restricted Hartree--Fock He only}. Published parameters: {\"case_id\": \"atomic-reference-cards\", \"case_input_keys\": [], \"inputs_sha256\": \"36f9b4b9293e5b34d554014134fbce6c31ec11a09a50d1bb5179e9dcb1cee21a\", \"public_inputs\": {\"edition\": \"2026-11-25\", \"json_pointer\": \"\", \"member\": \"inputs.json\", \"registry_group\": \"quantum-small\", \"sha256\": \"36f9b4b9293e5b34d554014134fbce6c31ec11a09a50d1bb5179e9dcb1cee21a\", \"url\": \"https://hrkoyama.github.io/code/validated-examples/2026-11-25/quantum-small/inputs.json\"}}."
     },
+    "discovery_description_sources": [
+      "/atlas/name",
+      "/atlas/records/0/assumptions",
+      "/atlas/records/0/reference_scope",
+      "/atlas/records/0/kind",
+      "/atlas/records/0/model",
+      "/atlas/records/0/formula",
+      "/atlas/records/0/parameters"
+    ],
     "legacy_id": "atomic-reference-cards",
     "metadata_author_scope": "Authors/contact describe the atlas metadata, not authorship of third-party publications or software.",
     "missing_metadata": [
@@ -18,6 +27,9 @@
     "name": {
       "en": "Hydrogenic formulas and immutable finite-basis helium reference cards",
       "ja": "H/Heの式・密度・固定参照カード"
+    },
+    "original_metadata_description": {
+      "en": "Source-preserving metadata for reference-solution atomic-reference-cards. See the original record for evidence and limitations."
     },
     "records": [
       {
@@ -260,7 +272,7 @@
     },
     "verification_scope": "Metadata conversion only. Saved results are inherited evidence; no new scientific execution or full-text review."
   },
-  "description": "Metadata record describing an atlas reference-solution resource. Source-preserving metadata for reference-solution atomic-reference-cards. See the original record for evidence and limitations.",
+  "description": "NaN metadata entry for the reference solution \"Hydrogenic formulas and immutable finite-basis helium reference cards\". Three saved 40-function He reference rows, hydrogenic analytic equations, p versus n and finite-grid/basis/model limits. Energies in hartree, radius in bohr; u in bohr^-1/2, p in bohr^-1 and n in bohr^-3. Three saved rows each use40basis functions, not40computed rows. Each of three saved rows uses40 uncontracted functions. Check exact values and electron counts without rerunning SCF or independent references. Curation and saved-value audit only: zero new SCF/independent-reference runs. No correlated-exact He, complete-basis limit or full orbital rerun claim. Reference type: numerical-reference. Model identifier: stationary-schrodinger. Reference formula: E_n=-\\frac{Z^2}{2n^2},\\quad H_lu=-\\frac12u^{\\prime\\prime}+\\left[\\frac{l(l+1)}{2r^2}-\\frac Zr\\right]u;\\quad \\Psi=u(r)Y_{lm}/r,\\quad\\int|u|^2\\,dr=1,\\quad p_{\\rm He}(r)=2|u|^2,\\quad n_{\\rm He}(r)=\\frac{p_{\\rm He}(r)}{4\\pi r^2};\\quad \\int p_{\\rm He}(r)\\,dr=\\int n_{\\rm He}(\\mathbf r)\\,d^3r=2,\\quad E_x^{\\rm HF}=-E_H/2\\ \\text{one-orbital restricted Hartree--Fock He only}. Published parameters: {\"case_id\": \"atomic-reference-cards\", \"case_input_keys\": [], \"inputs_sha256\": \"36f9b4b9293e5b34d554014134fbce6c31ec11a09a50d1bb5179e9dcb1cee21a\", \"public_inputs\": {\"edition\": \"2026-11-25\", \"json_pointer\": \"\", \"member\": \"inputs.json\", \"registry_group\": \"quantum-small\", \"sha256\": \"36f9b4b9293e5b34d554014134fbce6c31ec11a09a50d1bb5179e9dcb1cee21a\", \"url\": \"https://hrkoyama.github.io/code/validated-examples/2026-11-25/quantum-small/inputs.json\"}}.",
   "developed_by": [
     "Hiroshi Koyama (NaN metadata)"
   ],
@@ -273,6 +285,12 @@
         "access_level": "Open"
       }
     },
+    "citation": {
+      "scope": "Metadata entry; underlying sources retain their own authorship and citations.",
+      "title": "Hydrogenic formulas and immutable finite-basis helium reference cards",
+      "url": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#nma-reference-solution-atomic-reference-cards"
+    },
+    "coverage": "Resource metadata for reference-solution atomic-reference-cards. Original Japanese/English records and scientific evidence scope are retained.",
     "discoverability": {
       "authors": [
         {
@@ -335,12 +353,13 @@
         "updated_date": "2026-12-21"
       },
       "dataset_description": {
-        "dataset_summary": "Metadata record for reference-solution atomic-reference-cards. Original scientific scope and rights are retained.",
+        "dataset_summary": "NaN metadata entry for the reference solution \"Hydrogenic formulas and immutable finite-basis helium reference cards\". Three saved 40-function He reference rows, hydrogenic analytic equations, p versus n and finite-grid/basis/model limits. Energies in hartree, radius in bohr; u in bohr^-1/2, p in bohr^-1 and n in bohr^-3. Three saved rows each use40basis functions, not40computed rows. Each of three saved rows uses40 uncontracted functions. Check exact values and electron counts without rerunning SCF or independent references. Curation and saved-value audit only: zero new SCF/independent-reference runs. No correlated-exact He, complete-basis limit or full orbital rerun claim. Reference type: numerical-reference. Model identifier: stationary-schrodinger. Reference formula: E_n=-\\frac{Z^2}{2n^2},\\quad H_lu=-\\frac12u^{\\prime\\prime}+\\left[\\frac{l(l+1)}{2r^2}-\\frac Zr\\right]u;\\quad \\Psi=u(r)Y_{lm}/r,\\quad\\int|u|^2\\,dr=1,\\quad p_{\\rm He}(r)=2|u|^2,\\quad n_{\\rm He}(r)=\\frac{p_{\\rm He}(r)}{4\\pi r^2};\\quad \\int p_{\\rm He}(r)\\,dr=\\int n_{\\rm He}(\\mathbf r)\\,d^3r=2,\\quad E_x^{\\rm HF}=-E_H/2\\ \\text{one-orbital restricted Hartree--Fock He only}. Published parameters: {\"case_id\": \"atomic-reference-cards\", \"case_input_keys\": [], \"inputs_sha256\": \"36f9b4b9293e5b34d554014134fbce6c31ec11a09a50d1bb5179e9dcb1cee21a\", \"public_inputs\": {\"edition\": \"2026-11-25\", \"json_pointer\": \"\", \"member\": \"inputs.json\", \"registry_group\": \"quantum-small\", \"sha256\": \"36f9b4b9293e5b34d554014134fbce6c31ec11a09a50d1bb5179e9dcb1cee21a\", \"url\": \"https://hrkoyama.github.io/code/validated-examples/2026-11-25/quantum-small/inputs.json\"}}.",
         "keywords": [
           "reference-solution",
           "atomic-reference-cards",
           "H/Heの式・密度・固定参照カード",
-          "Hydrogenic formulas and immutable finite-basis helium reference cards"
+          "Hydrogenic formulas and immutable finite-basis helium reference cards",
+          "nma-reference-solution-atomic-reference-cards"
         ]
       },
       "dataset_publisher": {
@@ -370,12 +389,36 @@
         "state": "Published"
       }
     },
+    "encoding": "UTF-8",
+    "formats": [
+      "JSON",
+      "Markdown"
+    ],
+    "product_type": "Data",
+    "schema_fields": [
+      "xCard",
+      "id",
+      "name",
+      "description",
+      "science",
+      "keywords",
+      "developed_by",
+      "persistent_id",
+      "relationships",
+      "io_contract",
+      "extension",
+      "atlas"
+    ],
     "supports_accessibility": "Yes",
     "supports_ai_usability": "No",
     "supports_discoverability": "Yes",
     "supports_governed_use": "No",
     "supports_interoperability": "No",
-    "supports_reusability": "No"
+    "supports_reusability": "No",
+    "use_governance": {
+      "policy_url": "https://hrkoyama.github.io/rights/",
+      "scope": "Consult original per-resource terms before reuse. No blanket permission for AI training or third-party redistribution is inferred."
+    }
   },
   "id": "nma-reference-solution-atomic-reference-cards",
   "io_contract": {
@@ -396,11 +439,21 @@
     "reference-solution",
     "atomic-reference-cards",
     "H/Heの式・密度・固定参照カード",
-    "Hydrogenic formulas and immutable finite-basis helium reference cards"
+    "Hydrogenic formulas and immutable finite-basis helium reference cards",
+    "nma-reference-solution-atomic-reference-cards"
   ],
   "last_updated": "2026-12-21",
+  "license": {
+    "name": "Per-resource terms; no blanket license asserted",
+    "spdx_id": "NOASSERTION",
+    "url": "https://hrkoyama.github.io/rights/"
+  },
   "name": "Hydrogenic formulas and immutable finite-basis helium reference cards",
   "persistent_id": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#nma-reference-solution-atomic-reference-cards",
+  "provider": {
+    "organization": "NaN — Numerical Methods Atlas",
+    "url": "https://hrkoyama.github.io/numerical-methods-atlas/"
+  },
   "relationships": [],
   "science": [
     "applied-mathematics",
@@ -417,7 +470,7 @@
 
 # Hydrogenic formulas and immutable finite-basis helium reference cards
 
-Metadata record describing an atlas reference-solution resource. Source-preserving metadata for reference-solution atomic-reference-cards. See the original record for evidence and limitations.
+NaN metadata entry for the reference solution "Hydrogenic formulas and immutable finite-basis helium reference cards". Three saved 40-function He reference rows, hydrogenic analytic equations, p versus n and finite-grid/basis/model limits. Energies in hartree, radius in bohr; u in bohr^-1/2, p in bohr^-1 and n in bohr^-3. Three saved rows each use40basis functions, not40computed rows. Each of three saved rows uses40 uncontracted functions. Check exact values and electron counts without rerunning SCF or independent references. Curation and saved-value audit only: zero new SCF/independent-reference runs. No correlated-exact He, complete-basis limit or full orbital rerun claim. Reference type: numerical-reference. Model identifier: stationary-schrodinger. Reference formula: E_n=-\frac{Z^2}{2n^2},\quad H_lu=-\frac12u^{\prime\prime}+\left[\frac{l(l+1)}{2r^2}-\frac Zr\right]u;\quad \Psi=u(r)Y_{lm}/r,\quad\int|u|^2\,dr=1,\quad p_{\rm He}(r)=2|u|^2,\quad n_{\rm He}(r)=\frac{p_{\rm He}(r)}{4\pi r^2};\quad \int p_{\rm He}(r)\,dr=\int n_{\rm He}(\mathbf r)\,d^3r=2,\quad E_x^{\rm HF}=-E_H/2\ \text{one-orbital restricted Hartree--Fock He only}. Published parameters: {"case_id": "atomic-reference-cards", "case_input_keys": [], "inputs_sha256": "36f9b4b9293e5b34d554014134fbce6c31ec11a09a50d1bb5179e9dcb1cee21a", "public_inputs": {"edition": "2026-11-25", "json_pointer": "", "member": "inputs.json", "registry_group": "quantum-small", "sha256": "36f9b4b9293e5b34d554014134fbce6c31ec11a09a50d1bb5179e9dcb1cee21a", "url": "https://hrkoyama.github.io/code/validated-examples/2026-11-25/quantum-small/inputs.json"}}.
 
 ## Identity and scope
 

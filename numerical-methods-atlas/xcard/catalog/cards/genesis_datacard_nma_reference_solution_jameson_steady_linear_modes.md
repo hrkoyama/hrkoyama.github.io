@@ -2,8 +2,17 @@
 {
   "atlas": {
     "description": {
-      "en": "Source-preserving metadata for reference-solution jameson-steady-linear-modes. See the original record for evidence and limitations."
+      "en": "NaN metadata entry for the reference solution \"Real-space mode damping with steady multistage RK\". A fixed dimensionless sixteen-node periodic linear residual; pseudo-time is an iteration parameter. Retain all 41 original numerical targets and their actual decisions. Only the expanding-control absolute residual goal is a separate study outcome; the other 40 requirements and faithful recomputation from saved arrays remain mandatory. Limited to a fixed linear example; no JST compressible flux, nonlinear fourth-order RK or all-start convergence claim. Verification of this study does not mean that all original numerical targets were met. Reference type: analytic. Model identifier: linear-evolution-system. Reference formula: Y_j=u_n-alpha_j*dtau*(A*Y_(j-1)-b);\\quad P(z)=1+z+z^2/2+z^3/6+z^4/24; lambda_4=9+2i, lambda_8=17. Published parameters: {\"case_id\": \"jameson-steady-linear-modes\", \"inputs_sha256\": \"7f5afd4ad594265d55f34b0ebce95fc5fdd9e66c11b88a4df5f802e8688fb072\", \"public_inputs\": {\"edition\": \"2026-11-24\", \"json_pointer\": \"/jameson-steady-linear-modes\", \"member\": \"inputs.json\", \"registry_group\": \"steady-rk\", \"sha256\": \"7f5afd4ad594265d55f34b0ebce95fc5fdd9e66c11b88a4df5f802e8688fb072\", \"url\": \"https://hrkoyama.github.io/code/validated-examples/2026-11-24/steady-rk/inputs.json\"}}."
     },
+    "discovery_description_sources": [
+      "/atlas/name",
+      "/atlas/records/0/assumptions",
+      "/atlas/records/0/reference_scope",
+      "/atlas/records/0/kind",
+      "/atlas/records/0/model",
+      "/atlas/records/0/formula",
+      "/atlas/records/0/parameters"
+    ],
     "legacy_id": "jameson-steady-linear-modes",
     "metadata_author_scope": "Authors/contact describe the atlas metadata, not authorship of third-party publications or software.",
     "missing_metadata": [
@@ -18,6 +27,9 @@
     "name": {
       "en": "Real-space mode damping with steady multistage RK",
       "ja": "定常多段RKの実空間モード減衰"
+    },
+    "original_metadata_description": {
+      "en": "Source-preserving metadata for reference-solution jameson-steady-linear-modes. See the original record for evidence and limitations."
     },
     "records": [
       {
@@ -162,7 +174,7 @@
     },
     "verification_scope": "Metadata conversion only. Saved results are inherited evidence; no new scientific execution or full-text review."
   },
-  "description": "Metadata record describing an atlas reference-solution resource. Source-preserving metadata for reference-solution jameson-steady-linear-modes. See the original record for evidence and limitations.",
+  "description": "NaN metadata entry for the reference solution \"Real-space mode damping with steady multistage RK\". A fixed dimensionless sixteen-node periodic linear residual; pseudo-time is an iteration parameter. Retain all 41 original numerical targets and their actual decisions. Only the expanding-control absolute residual goal is a separate study outcome; the other 40 requirements and faithful recomputation from saved arrays remain mandatory. Limited to a fixed linear example; no JST compressible flux, nonlinear fourth-order RK or all-start convergence claim. Verification of this study does not mean that all original numerical targets were met. Reference type: analytic. Model identifier: linear-evolution-system. Reference formula: Y_j=u_n-alpha_j*dtau*(A*Y_(j-1)-b);\\quad P(z)=1+z+z^2/2+z^3/6+z^4/24; lambda_4=9+2i, lambda_8=17. Published parameters: {\"case_id\": \"jameson-steady-linear-modes\", \"inputs_sha256\": \"7f5afd4ad594265d55f34b0ebce95fc5fdd9e66c11b88a4df5f802e8688fb072\", \"public_inputs\": {\"edition\": \"2026-11-24\", \"json_pointer\": \"/jameson-steady-linear-modes\", \"member\": \"inputs.json\", \"registry_group\": \"steady-rk\", \"sha256\": \"7f5afd4ad594265d55f34b0ebce95fc5fdd9e66c11b88a4df5f802e8688fb072\", \"url\": \"https://hrkoyama.github.io/code/validated-examples/2026-11-24/steady-rk/inputs.json\"}}.",
   "developed_by": [
     "Hiroshi Koyama (NaN metadata)"
   ],
@@ -175,6 +187,12 @@
         "access_level": "Open"
       }
     },
+    "citation": {
+      "scope": "Metadata entry; underlying sources retain their own authorship and citations.",
+      "title": "Real-space mode damping with steady multistage RK",
+      "url": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#nma-reference-solution-jameson-steady-linear-modes"
+    },
+    "coverage": "Resource metadata for reference-solution jameson-steady-linear-modes. Original Japanese/English records and scientific evidence scope are retained.",
     "discoverability": {
       "authors": [
         {
@@ -237,12 +255,13 @@
         "updated_date": "2026-12-21"
       },
       "dataset_description": {
-        "dataset_summary": "Metadata record for reference-solution jameson-steady-linear-modes. Original scientific scope and rights are retained.",
+        "dataset_summary": "NaN metadata entry for the reference solution \"Real-space mode damping with steady multistage RK\". A fixed dimensionless sixteen-node periodic linear residual; pseudo-time is an iteration parameter. Retain all 41 original numerical targets and their actual decisions. Only the expanding-control absolute residual goal is a separate study outcome; the other 40 requirements and faithful recomputation from saved arrays remain mandatory. Limited to a fixed linear example; no JST compressible flux, nonlinear fourth-order RK or all-start convergence claim. Verification of this study does not mean that all original numerical targets were met. Reference type: analytic. Model identifier: linear-evolution-system. Reference formula: Y_j=u_n-alpha_j*dtau*(A*Y_(j-1)-b);\\quad P(z)=1+z+z^2/2+z^3/6+z^4/24; lambda_4=9+2i, lambda_8=17. Published parameters: {\"case_id\": \"jameson-steady-linear-modes\", \"inputs_sha256\": \"7f5afd4ad594265d55f34b0ebce95fc5fdd9e66c11b88a4df5f802e8688fb072\", \"public_inputs\": {\"edition\": \"2026-11-24\", \"json_pointer\": \"/jameson-steady-linear-modes\", \"member\": \"inputs.json\", \"registry_group\": \"steady-rk\", \"sha256\": \"7f5afd4ad594265d55f34b0ebce95fc5fdd9e66c11b88a4df5f802e8688fb072\", \"url\": \"https://hrkoyama.github.io/code/validated-examples/2026-11-24/steady-rk/inputs.json\"}}.",
         "keywords": [
           "reference-solution",
           "jameson-steady-linear-modes",
           "定常多段RKの実空間モード減衰",
-          "Real-space mode damping with steady multistage RK"
+          "Real-space mode damping with steady multistage RK",
+          "nma-reference-solution-jameson-steady-linear-modes"
         ]
       },
       "dataset_publisher": {
@@ -272,12 +291,36 @@
         "state": "Published"
       }
     },
+    "encoding": "UTF-8",
+    "formats": [
+      "JSON",
+      "Markdown"
+    ],
+    "product_type": "Data",
+    "schema_fields": [
+      "xCard",
+      "id",
+      "name",
+      "description",
+      "science",
+      "keywords",
+      "developed_by",
+      "persistent_id",
+      "relationships",
+      "io_contract",
+      "extension",
+      "atlas"
+    ],
     "supports_accessibility": "Yes",
     "supports_ai_usability": "No",
     "supports_discoverability": "Yes",
     "supports_governed_use": "No",
     "supports_interoperability": "No",
-    "supports_reusability": "No"
+    "supports_reusability": "No",
+    "use_governance": {
+      "policy_url": "https://hrkoyama.github.io/rights/",
+      "scope": "Consult original per-resource terms before reuse. No blanket permission for AI training or third-party redistribution is inferred."
+    }
   },
   "id": "nma-reference-solution-jameson-steady-linear-modes",
   "io_contract": {
@@ -298,11 +341,21 @@
     "reference-solution",
     "jameson-steady-linear-modes",
     "定常多段RKの実空間モード減衰",
-    "Real-space mode damping with steady multistage RK"
+    "Real-space mode damping with steady multistage RK",
+    "nma-reference-solution-jameson-steady-linear-modes"
   ],
   "last_updated": "2026-12-21",
+  "license": {
+    "name": "Per-resource terms; no blanket license asserted",
+    "spdx_id": "NOASSERTION",
+    "url": "https://hrkoyama.github.io/rights/"
+  },
   "name": "Real-space mode damping with steady multistage RK",
   "persistent_id": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#nma-reference-solution-jameson-steady-linear-modes",
+  "provider": {
+    "organization": "NaN — Numerical Methods Atlas",
+    "url": "https://hrkoyama.github.io/numerical-methods-atlas/"
+  },
   "relationships": [],
   "science": [
     "applied-mathematics",
@@ -319,7 +372,7 @@
 
 # Real-space mode damping with steady multistage RK
 
-Metadata record describing an atlas reference-solution resource. Source-preserving metadata for reference-solution jameson-steady-linear-modes. See the original record for evidence and limitations.
+NaN metadata entry for the reference solution "Real-space mode damping with steady multistage RK". A fixed dimensionless sixteen-node periodic linear residual; pseudo-time is an iteration parameter. Retain all 41 original numerical targets and their actual decisions. Only the expanding-control absolute residual goal is a separate study outcome; the other 40 requirements and faithful recomputation from saved arrays remain mandatory. Limited to a fixed linear example; no JST compressible flux, nonlinear fourth-order RK or all-start convergence claim. Verification of this study does not mean that all original numerical targets were met. Reference type: analytic. Model identifier: linear-evolution-system. Reference formula: Y_j=u_n-alpha_j*dtau*(A*Y_(j-1)-b);\quad P(z)=1+z+z^2/2+z^3/6+z^4/24; lambda_4=9+2i, lambda_8=17. Published parameters: {"case_id": "jameson-steady-linear-modes", "inputs_sha256": "7f5afd4ad594265d55f34b0ebce95fc5fdd9e66c11b88a4df5f802e8688fb072", "public_inputs": {"edition": "2026-11-24", "json_pointer": "/jameson-steady-linear-modes", "member": "inputs.json", "registry_group": "steady-rk", "sha256": "7f5afd4ad594265d55f34b0ebce95fc5fdd9e66c11b88a4df5f802e8688fb072", "url": "https://hrkoyama.github.io/code/validated-examples/2026-11-24/steady-rk/inputs.json"}}.
 
 ## Identity and scope
 

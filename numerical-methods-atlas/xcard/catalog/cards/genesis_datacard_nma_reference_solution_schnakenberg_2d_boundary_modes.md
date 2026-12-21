@@ -2,8 +2,17 @@
 {
   "atlas": {
     "description": {
-      "en": "Source-preserving metadata for reference-solution schnakenberg-2d-boundary-modes. See the original record for evidence and limitations."
+      "en": "NaN metadata entry for the reference solution \"Schnakenberg:2D boundaries and initial modes\". On[0,2π]² toT2,use a.1,b.9,Du.01,Dv1. Compare three perturbations of(1,.9),12/24/48cell grids and fixed nonperiodic boundary conditions. Dimensionless square [0,2pi]², diffusion coefficients 0.01 and 1. Single/mixed Neumann modes and a single mode with equilibrium Dirichlet data. Check continuum/discrete linear symbols, corner-face ownership, equilibrium and mass ledgers. Separate K/Q/tolerance sensitivity; unqualified references leave related accuracy/order unresolved. Use the new finer reference for accuracy goals only after the same absolute/relative criteria pass; the original failed qualification is retained. This short small-amplitude study does not establish general pattern selection, mature patterns or reproduction of original figures. Finite reference differences are not rigorous continuum error bounds. The original K12/18 Dirichlet reference failed qualification and remains visible. One reviewed K24/32 extension passed unchanged gates; these are finite sensitivity indicators, not rigorous continuum bounds. Temporal order remains unresolved. Reference type: numerical-reference. Model identifier: bio-schnakenberg. Reference formula: u_t=.01\\Delta u+.1-u+u^2v,\\qquad v_t=\\Delta v+.9-u^2v. Published parameters: {\"case_id\": \"schnakenberg-2d-boundary-modes\", \"case_input_keys\": [\"Schnakenberg\", \"Schnakenberg_reference_rows\", \"Schnakenberg_D_reference_extension_rows\"], \"inputs_sha256\": \"96095517a632f1706713360c82ce01c6d4b68682faa96fecae11e46cb87a1b80\", \"public_inputs\": {\"edition\": \"2026-11-25\", \"json_pointer\": \"/Schnakenberg\", \"member\": \"inputs.json\", \"registry_group\": \"biology-space-controls\", \"sha256\": \"96095517a632f1706713360c82ce01c6d4b68682faa96fecae11e46cb87a1b80\", \"url\": \"https://hrkoyama.github.io/code/validated-examples/2026-11-25/biology-space-controls/inputs.json\"}}."
     },
+    "discovery_description_sources": [
+      "/atlas/name",
+      "/atlas/records/0/assumptions",
+      "/atlas/records/0/reference_scope",
+      "/atlas/records/0/kind",
+      "/atlas/records/0/model",
+      "/atlas/records/0/formula",
+      "/atlas/records/0/parameters"
+    ],
     "legacy_id": "schnakenberg-2d-boundary-modes",
     "metadata_author_scope": "Authors/contact describe the atlas metadata, not authorship of third-party publications or software.",
     "missing_metadata": [
@@ -18,6 +27,9 @@
     "name": {
       "en": "Schnakenberg:2D boundaries and initial modes",
       "ja": "Schnakenberg：2D境界と初期モード"
+    },
+    "original_metadata_description": {
+      "en": "Source-preserving metadata for reference-solution schnakenberg-2d-boundary-modes. See the original record for evidence and limitations."
     },
     "records": [
       {
@@ -171,7 +183,7 @@
     },
     "verification_scope": "Metadata conversion only. Saved results are inherited evidence; no new scientific execution or full-text review."
   },
-  "description": "Metadata record describing an atlas reference-solution resource. Source-preserving metadata for reference-solution schnakenberg-2d-boundary-modes. See the original record for evidence and limitations.",
+  "description": "NaN metadata entry for the reference solution \"Schnakenberg:2D boundaries and initial modes\". On[0,2π]² toT2,use a.1,b.9,Du.01,Dv1. Compare three perturbations of(1,.9),12/24/48cell grids and fixed nonperiodic boundary conditions. Dimensionless square [0,2pi]², diffusion coefficients 0.01 and 1. Single/mixed Neumann modes and a single mode with equilibrium Dirichlet data. Check continuum/discrete linear symbols, corner-face ownership, equilibrium and mass ledgers. Separate K/Q/tolerance sensitivity; unqualified references leave related accuracy/order unresolved. Use the new finer reference for accuracy goals only after the same absolute/relative criteria pass; the original failed qualification is retained. This short small-amplitude study does not establish general pattern selection, mature patterns or reproduction of original figures. Finite reference differences are not rigorous continuum error bounds. The original K12/18 Dirichlet reference failed qualification and remains visible. One reviewed K24/32 extension passed unchanged gates; these are finite sensitivity indicators, not rigorous continuum bounds. Temporal order remains unresolved. Reference type: numerical-reference. Model identifier: bio-schnakenberg. Reference formula: u_t=.01\\Delta u+.1-u+u^2v,\\qquad v_t=\\Delta v+.9-u^2v. Published parameters: {\"case_id\": \"schnakenberg-2d-boundary-modes\", \"case_input_keys\": [\"Schnakenberg\", \"Schnakenberg_reference_rows\", \"Schnakenberg_D_reference_extension_rows\"], \"inputs_sha256\": \"96095517a632f1706713360c82ce01c6d4b68682faa96fecae11e46cb87a1b80\", \"public_inputs\": {\"edition\": \"2026-11-25\", \"json_pointer\": \"/Schnakenberg\", \"member\": \"inputs.json\", \"registry_group\": \"biology-space-controls\", \"sha256\": \"96095517a632f1706713360c82ce01c6d4b68682faa96fecae11e46cb87a1b80\", \"url\": \"https://hrkoyama.github.io/code/validated-examples/2026-11-25/biology-space-controls/inputs.json\"}}.",
   "developed_by": [
     "Hiroshi Koyama (NaN metadata)"
   ],
@@ -184,6 +196,12 @@
         "access_level": "Open"
       }
     },
+    "citation": {
+      "scope": "Metadata entry; underlying sources retain their own authorship and citations.",
+      "title": "Schnakenberg:2D boundaries and initial modes",
+      "url": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#nma-reference-solution-schnakenberg-2d-boundary-modes"
+    },
+    "coverage": "Resource metadata for reference-solution schnakenberg-2d-boundary-modes. Original Japanese/English records and scientific evidence scope are retained.",
     "discoverability": {
       "authors": [
         {
@@ -246,12 +264,13 @@
         "updated_date": "2026-12-21"
       },
       "dataset_description": {
-        "dataset_summary": "Metadata record for reference-solution schnakenberg-2d-boundary-modes. Original scientific scope and rights are retained.",
+        "dataset_summary": "NaN metadata entry for the reference solution \"Schnakenberg:2D boundaries and initial modes\". On[0,2π]² toT2,use a.1,b.9,Du.01,Dv1. Compare three perturbations of(1,.9),12/24/48cell grids and fixed nonperiodic boundary conditions. Dimensionless square [0,2pi]², diffusion coefficients 0.01 and 1. Single/mixed Neumann modes and a single mode with equilibrium Dirichlet data. Check continuum/discrete linear symbols, corner-face ownership, equilibrium and mass ledgers. Separate K/Q/tolerance sensitivity; unqualified references leave related accuracy/order unresolved. Use the new finer reference for accuracy goals only after the same absolute/relative criteria pass; the original failed qualification is retained. This short small-amplitude study does not establish general pattern selection, mature patterns or reproduction of original figures. Finite reference differences are not rigorous continuum error bounds. The original K12/18 Dirichlet reference failed qualification and remains visible. One reviewed K24/32 extension passed unchanged gates; these are finite sensitivity indicators, not rigorous continuum bounds. Temporal order remains unresolved. Reference type: numerical-reference. Model identifier: bio-schnakenberg. Reference formula: u_t=.01\\Delta u+.1-u+u^2v,\\qquad v_t=\\Delta v+.9-u^2v. Published parameters: {\"case_id\": \"schnakenberg-2d-boundary-modes\", \"case_input_keys\": [\"Schnakenberg\", \"Schnakenberg_reference_rows\", \"Schnakenberg_D_reference_extension_rows\"], \"inputs_sha256\": \"96095517a632f1706713360c82ce01c6d4b68682faa96fecae11e46cb87a1b80\", \"public_inputs\": {\"edition\": \"2026-11-25\", \"json_pointer\": \"/Schnakenberg\", \"member\": \"inputs.json\", \"registry_group\": \"biology-space-controls\", \"sha256\": \"96095517a632f1706713360c82ce01c6d4b68682faa96fecae11e46cb87a1b80\", \"url\": \"https://hrkoyama.github.io/code/validated-examples/2026-11-25/biology-space-controls/inputs.json\"}}.",
         "keywords": [
           "reference-solution",
           "schnakenberg-2d-boundary-modes",
           "Schnakenberg：2D境界と初期モード",
-          "Schnakenberg:2D boundaries and initial modes"
+          "Schnakenberg:2D boundaries and initial modes",
+          "nma-reference-solution-schnakenberg-2d-boundary-modes"
         ]
       },
       "dataset_publisher": {
@@ -281,12 +300,36 @@
         "state": "Published"
       }
     },
+    "encoding": "UTF-8",
+    "formats": [
+      "JSON",
+      "Markdown"
+    ],
+    "product_type": "Data",
+    "schema_fields": [
+      "xCard",
+      "id",
+      "name",
+      "description",
+      "science",
+      "keywords",
+      "developed_by",
+      "persistent_id",
+      "relationships",
+      "io_contract",
+      "extension",
+      "atlas"
+    ],
     "supports_accessibility": "Yes",
     "supports_ai_usability": "No",
     "supports_discoverability": "Yes",
     "supports_governed_use": "No",
     "supports_interoperability": "No",
-    "supports_reusability": "No"
+    "supports_reusability": "No",
+    "use_governance": {
+      "policy_url": "https://hrkoyama.github.io/rights/",
+      "scope": "Consult original per-resource terms before reuse. No blanket permission for AI training or third-party redistribution is inferred."
+    }
   },
   "id": "nma-reference-solution-schnakenberg-2d-boundary-modes",
   "io_contract": {
@@ -307,11 +350,21 @@
     "reference-solution",
     "schnakenberg-2d-boundary-modes",
     "Schnakenberg：2D境界と初期モード",
-    "Schnakenberg:2D boundaries and initial modes"
+    "Schnakenberg:2D boundaries and initial modes",
+    "nma-reference-solution-schnakenberg-2d-boundary-modes"
   ],
   "last_updated": "2026-12-21",
+  "license": {
+    "name": "Per-resource terms; no blanket license asserted",
+    "spdx_id": "NOASSERTION",
+    "url": "https://hrkoyama.github.io/rights/"
+  },
   "name": "Schnakenberg:2D boundaries and initial modes",
   "persistent_id": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#nma-reference-solution-schnakenberg-2d-boundary-modes",
+  "provider": {
+    "organization": "NaN — Numerical Methods Atlas",
+    "url": "https://hrkoyama.github.io/numerical-methods-atlas/"
+  },
   "relationships": [],
   "science": [
     "applied-mathematics",
@@ -328,7 +381,7 @@
 
 # Schnakenberg:2D boundaries and initial modes
 
-Metadata record describing an atlas reference-solution resource. Source-preserving metadata for reference-solution schnakenberg-2d-boundary-modes. See the original record for evidence and limitations.
+NaN metadata entry for the reference solution "Schnakenberg:2D boundaries and initial modes". On[0,2π]² toT2,use a.1,b.9,Du.01,Dv1. Compare three perturbations of(1,.9),12/24/48cell grids and fixed nonperiodic boundary conditions. Dimensionless square [0,2pi]², diffusion coefficients 0.01 and 1. Single/mixed Neumann modes and a single mode with equilibrium Dirichlet data. Check continuum/discrete linear symbols, corner-face ownership, equilibrium and mass ledgers. Separate K/Q/tolerance sensitivity; unqualified references leave related accuracy/order unresolved. Use the new finer reference for accuracy goals only after the same absolute/relative criteria pass; the original failed qualification is retained. This short small-amplitude study does not establish general pattern selection, mature patterns or reproduction of original figures. Finite reference differences are not rigorous continuum error bounds. The original K12/18 Dirichlet reference failed qualification and remains visible. One reviewed K24/32 extension passed unchanged gates; these are finite sensitivity indicators, not rigorous continuum bounds. Temporal order remains unresolved. Reference type: numerical-reference. Model identifier: bio-schnakenberg. Reference formula: u_t=.01\Delta u+.1-u+u^2v,\qquad v_t=\Delta v+.9-u^2v. Published parameters: {"case_id": "schnakenberg-2d-boundary-modes", "case_input_keys": ["Schnakenberg", "Schnakenberg_reference_rows", "Schnakenberg_D_reference_extension_rows"], "inputs_sha256": "96095517a632f1706713360c82ce01c6d4b68682faa96fecae11e46cb87a1b80", "public_inputs": {"edition": "2026-11-25", "json_pointer": "/Schnakenberg", "member": "inputs.json", "registry_group": "biology-space-controls", "sha256": "96095517a632f1706713360c82ce01c6d4b68682faa96fecae11e46cb87a1b80", "url": "https://hrkoyama.github.io/code/validated-examples/2026-11-25/biology-space-controls/inputs.json"}}.
 
 ## Identity and scope
 

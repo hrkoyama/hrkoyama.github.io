@@ -2,8 +2,15 @@
 {
   "atlas": {
     "description": {
-      "en": "Source-preserving metadata for catalog atlas-forces-reading. See the original record for evidence and limitations."
+      "en": "NaN metadata entry for the catalog \"atlas-forces-reading\". Authoritative public JSON registry: catalog/atlas-forces-reading.json. From DFT to atomic forces: finite differences, independent references, force convergence and the BOMD interface. This educational verification uses a fixed cell, a local He GTH potential and spin-unpolarized LDA. It is an execution and validation driver using PySCF analytic nuclear gradients, rather than a new electronic-structure engine. Agreement for this configuration does not validate other elements, nonlocal pseudopotentials, stress, long BOMD trajectories or thermostats. Structured registry sections: title; intro; scope; methods; reading_only_methods; package; keywords; sections; formulas; references; scoped_md_examples. The exact source bytes and original registry structure remain available through the recorded path and SHA-256."
     },
+    "discovery_description_sources": [
+      "/atlas/name",
+      "/atlas/records/0/path",
+      "source:catalog/atlas-forces-reading.json#/title",
+      "source:catalog/atlas-forces-reading.json#/scope",
+      "source:catalog/atlas-forces-reading.json#"
+    ],
     "legacy_id": "atlas-forces-reading",
     "metadata_author_scope": "Authors/contact describe the atlas metadata, not authorship of third-party publications or software.",
     "missing_metadata": [
@@ -18,6 +25,9 @@
     "name": {
       "en": "atlas-forces-reading",
       "ja": "atlas-forces-reading"
+    },
+    "original_metadata_description": {
+      "en": "Source-preserving metadata for catalog atlas-forces-reading. See the original record for evidence and limitations."
     },
     "records": [
       {
@@ -42,7 +52,7 @@
     "urls": {},
     "verification_scope": "Metadata conversion only. Saved results are inherited evidence; no new scientific execution or full-text review."
   },
-  "description": "Metadata record describing an atlas catalog resource. Source-preserving metadata for catalog atlas-forces-reading. See the original record for evidence and limitations.",
+  "description": "NaN metadata entry for the catalog \"atlas-forces-reading\". Authoritative public JSON registry: catalog/atlas-forces-reading.json. From DFT to atomic forces: finite differences, independent references, force convergence and the BOMD interface. This educational verification uses a fixed cell, a local He GTH potential and spin-unpolarized LDA. It is an execution and validation driver using PySCF analytic nuclear gradients, rather than a new electronic-structure engine. Agreement for this configuration does not validate other elements, nonlocal pseudopotentials, stress, long BOMD trajectories or thermostats. Structured registry sections: title; intro; scope; methods; reading_only_methods; package; keywords; sections; formulas; references; scoped_md_examples. The exact source bytes and original registry structure remain available through the recorded path and SHA-256.",
   "developed_by": [
     "Hiroshi Koyama (NaN metadata)"
   ],
@@ -55,6 +65,12 @@
         "access_level": "Open"
       }
     },
+    "citation": {
+      "scope": "Metadata entry; underlying sources retain their own authorship and citations.",
+      "title": "atlas-forces-reading",
+      "url": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#nma-catalog-atlas-forces-reading"
+    },
+    "coverage": "Resource metadata for catalog atlas-forces-reading. Original Japanese/English records and scientific evidence scope are retained.",
     "discoverability": {
       "authors": [
         {
@@ -117,10 +133,11 @@
         "updated_date": "2026-12-21"
       },
       "dataset_description": {
-        "dataset_summary": "Metadata record for catalog atlas-forces-reading. Original scientific scope and rights are retained.",
+        "dataset_summary": "NaN metadata entry for the catalog \"atlas-forces-reading\". Authoritative public JSON registry: catalog/atlas-forces-reading.json. From DFT to atomic forces: finite differences, independent references, force convergence and the BOMD interface. This educational verification uses a fixed cell, a local He GTH potential and spin-unpolarized LDA. It is an execution and validation driver using PySCF analytic nuclear gradients, rather than a new electronic-structure engine. Agreement for this configuration does not validate other elements, nonlocal pseudopotentials, stress, long BOMD trajectories or thermostats. Structured registry sections: title; intro; scope; methods; reading_only_methods; package; keywords; sections; formulas; references; scoped_md_examples. The exact source bytes and original registry structure remain available through the recorded path and SHA-256.",
         "keywords": [
           "catalog",
-          "atlas-forces-reading"
+          "atlas-forces-reading",
+          "nma-catalog-atlas-forces-reading"
         ]
       },
       "dataset_publisher": {
@@ -150,12 +167,36 @@
         "state": "Published"
       }
     },
+    "encoding": "UTF-8",
+    "formats": [
+      "JSON",
+      "Markdown"
+    ],
+    "product_type": "Data",
+    "schema_fields": [
+      "xCard",
+      "id",
+      "name",
+      "description",
+      "science",
+      "keywords",
+      "developed_by",
+      "persistent_id",
+      "relationships",
+      "io_contract",
+      "extension",
+      "atlas"
+    ],
     "supports_accessibility": "Yes",
     "supports_ai_usability": "No",
     "supports_discoverability": "Yes",
     "supports_governed_use": "No",
     "supports_interoperability": "No",
-    "supports_reusability": "No"
+    "supports_reusability": "No",
+    "use_governance": {
+      "policy_url": "https://hrkoyama.github.io/rights/",
+      "scope": "Consult original per-resource terms before reuse. No blanket permission for AI training or third-party redistribution is inferred."
+    }
   },
   "id": "nma-catalog-atlas-forces-reading",
   "io_contract": {
@@ -174,11 +215,21 @@
   },
   "keywords": [
     "catalog",
-    "atlas-forces-reading"
+    "atlas-forces-reading",
+    "nma-catalog-atlas-forces-reading"
   ],
   "last_updated": "2026-12-21",
+  "license": {
+    "name": "Per-resource terms; no blanket license asserted",
+    "spdx_id": "NOASSERTION",
+    "url": "https://hrkoyama.github.io/rights/"
+  },
   "name": "atlas-forces-reading",
   "persistent_id": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#nma-catalog-atlas-forces-reading",
+  "provider": {
+    "organization": "NaN — Numerical Methods Atlas",
+    "url": "https://hrkoyama.github.io/numerical-methods-atlas/"
+  },
   "relationships": [],
   "science": [
     "applied-mathematics",
@@ -195,7 +246,7 @@
 
 # atlas-forces-reading
 
-Metadata record describing an atlas catalog resource. Source-preserving metadata for catalog atlas-forces-reading. See the original record for evidence and limitations.
+NaN metadata entry for the catalog "atlas-forces-reading". Authoritative public JSON registry: catalog/atlas-forces-reading.json. From DFT to atomic forces: finite differences, independent references, force convergence and the BOMD interface. This educational verification uses a fixed cell, a local He GTH potential and spin-unpolarized LDA. It is an execution and validation driver using PySCF analytic nuclear gradients, rather than a new electronic-structure engine. Agreement for this configuration does not validate other elements, nonlocal pseudopotentials, stress, long BOMD trajectories or thermostats. Structured registry sections: title; intro; scope; methods; reading_only_methods; package; keywords; sections; formulas; references; scoped_md_examples. The exact source bytes and original registry structure remain available through the recorded path and SHA-256.
 
 ## Identity and scope
 

@@ -2,8 +2,20 @@
 {
   "atlas": {
     "description": {
-      "en": "Source-preserving metadata for chapter limiters. See the original record for evidence and limitations."
+      "en": "NaN metadata entry for the chapter \"Slope limiters: minmod, Superbee, MC, van Leer, and van Albada\". Linked methods: Minmod; Superbee; Monotonized central / MC; Van Leer limiter; Clipped Van Albada limiter; Cubic-Hermite CIP; MUSCL reconstruction; Minmod; Superbee; Monotonized central / MC; Van Leer limiter; Clipped Van Albada limiter; Upwind finite differences; TVB modified minmod. Scope of linked resources: Methods used by the stored square-wave CIP and limiter comparisons. Linked equations: Linear advection. Scope of linked resources: Transport at constant speed a: translation, numerical diffusion and stability. Representative equations related to this problem. See the image/problem conditions and each execution example for initial conditions, boundary conditions and parameters. Linked references: Periodic square-wave advection — references and comparison conditions; Advection / sine translation. Scope of linked resources: The standard is periodic translation of the discontinuous square profile. The library sine wave uses different initial data for the same transport model. Linked code: Noh shocks: zero-pressure planar, cylindrical and spherical flow; Zalesak-type 2D rotation: conservation, bounds and shape error; SRHD symmetric two-shock collision; SRMHD finite-amplitude circularly polarized Alfvén wave; Minmod — code and checks; Superbee — code and checks; Monotonized central / MC — code and checks; Van Leer limiter — code and checks; Clipped Van Albada limiter — code and checks. Scope of linked resources: An original small 1D finite-volume code solves zero-pressure Noh flow in planar, cylindrical and spherical symmetry. Grids 64/128/256/512 measure full-domain error, origin heating, shock location and budgets, and compare spherical boundary-inflow time-quadrature error with its analytic identity. Scope of linked resources: Representative test-problem figure; the problem page records conditions and provenance."
     },
+    "discovery_description_sources": [
+      "/atlas/name",
+      "/atlas/records/0/resource_navigation/groups/methods",
+      "/atlas/records/0/resource_navigation/groups/methods",
+      "/atlas/records/0/resource_navigation/groups/equations",
+      "/atlas/records/0/resource_navigation/groups/equations",
+      "/atlas/records/0/resource_navigation/groups/references",
+      "/atlas/records/0/resource_navigation/groups/references",
+      "/atlas/records/0/resource_navigation/groups/code",
+      "/atlas/records/0/resource_navigation/groups/code",
+      "/atlas/records/0/resource_navigation/groups/figures"
+    ],
     "legacy_id": "limiters",
     "metadata_author_scope": "Authors/contact describe the atlas metadata, not authorship of third-party publications or software.",
     "missing_metadata": [
@@ -18,6 +30,9 @@
     "name": {
       "en": "Slope limiters: minmod, Superbee, MC, van Leer, and van Albada",
       "ja": "勾配制限：minmod、Superbee、MC、van Leer、van Albada"
+    },
+    "original_metadata_description": {
+      "en": "Source-preserving metadata for chapter limiters. See the original record for evidence and limitations."
     },
     "records": [
       {
@@ -605,7 +620,7 @@
     },
     "verification_scope": "Metadata conversion only. Saved results are inherited evidence; no new scientific execution or full-text review."
   },
-  "description": "Metadata record describing an atlas chapter resource. Source-preserving metadata for chapter limiters. See the original record for evidence and limitations.",
+  "description": "NaN metadata entry for the chapter \"Slope limiters: minmod, Superbee, MC, van Leer, and van Albada\". Linked methods: Minmod; Superbee; Monotonized central / MC; Van Leer limiter; Clipped Van Albada limiter; Cubic-Hermite CIP; MUSCL reconstruction; Minmod; Superbee; Monotonized central / MC; Van Leer limiter; Clipped Van Albada limiter; Upwind finite differences; TVB modified minmod. Scope of linked resources: Methods used by the stored square-wave CIP and limiter comparisons. Linked equations: Linear advection. Scope of linked resources: Transport at constant speed a: translation, numerical diffusion and stability. Representative equations related to this problem. See the image/problem conditions and each execution example for initial conditions, boundary conditions and parameters. Linked references: Periodic square-wave advection — references and comparison conditions; Advection / sine translation. Scope of linked resources: The standard is periodic translation of the discontinuous square profile. The library sine wave uses different initial data for the same transport model. Linked code: Noh shocks: zero-pressure planar, cylindrical and spherical flow; Zalesak-type 2D rotation: conservation, bounds and shape error; SRHD symmetric two-shock collision; SRMHD finite-amplitude circularly polarized Alfvén wave; Minmod — code and checks; Superbee — code and checks; Monotonized central / MC — code and checks; Van Leer limiter — code and checks; Clipped Van Albada limiter — code and checks. Scope of linked resources: An original small 1D finite-volume code solves zero-pressure Noh flow in planar, cylindrical and spherical symmetry. Grids 64/128/256/512 measure full-domain error, origin heating, shock location and budgets, and compare spherical boundary-inflow time-quadrature error with its analytic identity. Scope of linked resources: Representative test-problem figure; the problem page records conditions and provenance.",
   "developed_by": [
     "Hiroshi Koyama (NaN metadata)"
   ],
@@ -618,6 +633,12 @@
         "access_level": "Open"
       }
     },
+    "citation": {
+      "scope": "Metadata entry; underlying sources retain their own authorship and citations.",
+      "title": "Slope limiters: minmod, Superbee, MC, van Leer, and van Albada",
+      "url": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#nma-chapter-limiters"
+    },
+    "coverage": "Resource metadata for chapter limiters. Original Japanese/English records and scientific evidence scope are retained.",
     "discoverability": {
       "authors": [
         {
@@ -680,12 +701,13 @@
         "updated_date": "2026-12-21"
       },
       "dataset_description": {
-        "dataset_summary": "Metadata record for chapter limiters. Original scientific scope and rights are retained.",
+        "dataset_summary": "NaN metadata entry for the chapter \"Slope limiters: minmod, Superbee, MC, van Leer, and van Albada\". Linked methods: Minmod; Superbee; Monotonized central / MC; Van Leer limiter; Clipped Van Albada limiter; Cubic-Hermite CIP; MUSCL reconstruction; Minmod; Superbee; Monotonized central / MC; Van Leer limiter; Clipped Van Albada limiter; Upwind finite differences; TVB modified minmod. Scope of linked resources: Methods used by the stored square-wave CIP and limiter comparisons. Linked equations: Linear advection. Scope of linked resources: Transport at constant speed a: translation, numerical diffusion and stability. Representative equations related to this problem. See the image/problem conditions and each execution example for initial conditions, boundary conditions and parameters. Linked references: Periodic square-wave advection — references and comparison conditions; Advection / sine translation. Scope of linked resources: The standard is periodic translation of the discontinuous square profile. The library sine wave uses different initial data for the same transport model. Linked code: Noh shocks: zero-pressure planar, cylindrical and spherical flow; Zalesak-type 2D rotation: conservation, bounds and shape error; SRHD symmetric two-shock collision; SRMHD finite-amplitude circularly polarized Alfvén wave; Minmod — code and checks; Superbee — code and checks; Monotonized central / MC — code and checks; Van Leer limiter — code and checks; Clipped Van Albada limiter — code and checks. Scope of linked resources: An original small 1D finite-volume code solves zero-pressure Noh flow in planar, cylindrical and spherical symmetry. Grids 64/128/256/512 measure full-domain error, origin heating, shock location and budgets, and compare spherical boundary-inflow time-quadrature error with its analytic identity. Scope of linked resources: Representative test-problem figure; the problem page records conditions and provenance.",
         "keywords": [
           "chapter",
           "limiters",
           "勾配制限：minmod、Superbee、MC、van Leer、van Albada",
-          "Slope limiters: minmod, Superbee, MC, van Leer, and van Albada"
+          "Slope limiters: minmod, Superbee, MC, van Leer, and van Albada",
+          "nma-chapter-limiters"
         ]
       },
       "dataset_publisher": {
@@ -715,12 +737,36 @@
         "state": "Published"
       }
     },
+    "encoding": "UTF-8",
+    "formats": [
+      "JSON",
+      "Markdown"
+    ],
+    "product_type": "Data",
+    "schema_fields": [
+      "xCard",
+      "id",
+      "name",
+      "description",
+      "science",
+      "keywords",
+      "developed_by",
+      "persistent_id",
+      "relationships",
+      "io_contract",
+      "extension",
+      "atlas"
+    ],
     "supports_accessibility": "Yes",
     "supports_ai_usability": "No",
     "supports_discoverability": "Yes",
     "supports_governed_use": "No",
     "supports_interoperability": "No",
-    "supports_reusability": "No"
+    "supports_reusability": "No",
+    "use_governance": {
+      "policy_url": "https://hrkoyama.github.io/rights/",
+      "scope": "Consult original per-resource terms before reuse. No blanket permission for AI training or third-party redistribution is inferred."
+    }
   },
   "id": "nma-chapter-limiters",
   "io_contract": {
@@ -741,11 +787,21 @@
     "chapter",
     "limiters",
     "勾配制限：minmod、Superbee、MC、van Leer、van Albada",
-    "Slope limiters: minmod, Superbee, MC, van Leer, and van Albada"
+    "Slope limiters: minmod, Superbee, MC, van Leer, and van Albada",
+    "nma-chapter-limiters"
   ],
   "last_updated": "2026-12-21",
+  "license": {
+    "name": "Per-resource terms; no blanket license asserted",
+    "spdx_id": "NOASSERTION",
+    "url": "https://hrkoyama.github.io/rights/"
+  },
   "name": "Slope limiters: minmod, Superbee, MC, van Leer, and van Albada",
   "persistent_id": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#nma-chapter-limiters",
+  "provider": {
+    "organization": "NaN — Numerical Methods Atlas",
+    "url": "https://hrkoyama.github.io/numerical-methods-atlas/"
+  },
   "relationships": [],
   "science": [
     "applied-mathematics",
@@ -762,7 +818,7 @@
 
 # Slope limiters: minmod, Superbee, MC, van Leer, and van Albada
 
-Metadata record describing an atlas chapter resource. Source-preserving metadata for chapter limiters. See the original record for evidence and limitations.
+NaN metadata entry for the chapter "Slope limiters: minmod, Superbee, MC, van Leer, and van Albada". Linked methods: Minmod; Superbee; Monotonized central / MC; Van Leer limiter; Clipped Van Albada limiter; Cubic-Hermite CIP; MUSCL reconstruction; Minmod; Superbee; Monotonized central / MC; Van Leer limiter; Clipped Van Albada limiter; Upwind finite differences; TVB modified minmod. Scope of linked resources: Methods used by the stored square-wave CIP and limiter comparisons. Linked equations: Linear advection. Scope of linked resources: Transport at constant speed a: translation, numerical diffusion and stability. Representative equations related to this problem. See the image/problem conditions and each execution example for initial conditions, boundary conditions and parameters. Linked references: Periodic square-wave advection — references and comparison conditions; Advection / sine translation. Scope of linked resources: The standard is periodic translation of the discontinuous square profile. The library sine wave uses different initial data for the same transport model. Linked code: Noh shocks: zero-pressure planar, cylindrical and spherical flow; Zalesak-type 2D rotation: conservation, bounds and shape error; SRHD symmetric two-shock collision; SRMHD finite-amplitude circularly polarized Alfvén wave; Minmod — code and checks; Superbee — code and checks; Monotonized central / MC — code and checks; Van Leer limiter — code and checks; Clipped Van Albada limiter — code and checks. Scope of linked resources: An original small 1D finite-volume code solves zero-pressure Noh flow in planar, cylindrical and spherical symmetry. Grids 64/128/256/512 measure full-domain error, origin heating, shock location and budgets, and compare spherical boundary-inflow time-quadrature error with its analytic identity. Scope of linked resources: Representative test-problem figure; the problem page records conditions and provenance.
 
 ## Identity and scope
 

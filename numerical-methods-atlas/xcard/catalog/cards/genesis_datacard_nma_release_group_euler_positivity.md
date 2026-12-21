@@ -2,8 +2,15 @@
 {
   "atlas": {
     "description": {
-      "en": "Source-preserving metadata for release-group euler-positivity. See the original record for evidence and limitations."
+      "en": "NaN metadata entry for the release group \"Euler double rarefaction: positivity at every stage\". A one-dimensional MUSCL finite-volume Euler double rarefaction combines Lax–Friedrichs fluxes, SSPRK(3,3) and mean-preserving positive-state scaling at each stage. Check the admissible CFL, density/pressure in cell means and face states, and conservation budgets from actual shared boundary fluxes separately. Published edition: 2026-11-23-r2. Fixed case identifiers: euler-double-rarefaction-positivity. Tests reported by the existing release record: 27."
     },
+    "discovery_description_sources": [
+      "/atlas/name",
+      "/atlas/records/0/intro",
+      "/atlas/records/0/edition",
+      "/atlas/records/0/case_ids",
+      "/atlas/records/0/passed_tests"
+    ],
     "legacy_id": "euler-positivity",
     "metadata_author_scope": "Authors/contact describe the atlas metadata, not authorship of third-party publications or software.",
     "missing_metadata": [
@@ -18,6 +25,9 @@
     "name": {
       "en": "Euler double rarefaction: positivity at every stage",
       "ja": "Euler二重膨張波：段階ごとの正値性"
+    },
+    "original_metadata_description": {
+      "en": "Source-preserving metadata for release-group euler-positivity. See the original record for evidence and limitations."
     },
     "records": [
       {
@@ -60,7 +70,7 @@
     "urls": {},
     "verification_scope": "Metadata conversion only. Saved results are inherited evidence; no new scientific execution or full-text review."
   },
-  "description": "Metadata record describing an atlas release-group resource. Source-preserving metadata for release-group euler-positivity. See the original record for evidence and limitations.",
+  "description": "NaN metadata entry for the release group \"Euler double rarefaction: positivity at every stage\". A one-dimensional MUSCL finite-volume Euler double rarefaction combines Lax–Friedrichs fluxes, SSPRK(3,3) and mean-preserving positive-state scaling at each stage. Check the admissible CFL, density/pressure in cell means and face states, and conservation budgets from actual shared boundary fluxes separately. Published edition: 2026-11-23-r2. Fixed case identifiers: euler-double-rarefaction-positivity. Tests reported by the existing release record: 27.",
   "developed_by": [
     "Hiroshi Koyama (NaN metadata)"
   ],
@@ -73,6 +83,12 @@
         "access_level": "Open"
       }
     },
+    "citation": {
+      "scope": "Metadata entry; underlying sources retain their own authorship and citations.",
+      "title": "Euler double rarefaction: positivity at every stage",
+      "url": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#nma-release-group-euler-positivity"
+    },
+    "coverage": "Resource metadata for release-group euler-positivity. Original Japanese/English records and scientific evidence scope are retained.",
     "discoverability": {
       "authors": [
         {
@@ -135,12 +151,13 @@
         "updated_date": "2026-12-21"
       },
       "dataset_description": {
-        "dataset_summary": "Metadata record for release-group euler-positivity. Original scientific scope and rights are retained.",
+        "dataset_summary": "NaN metadata entry for the release group \"Euler double rarefaction: positivity at every stage\". A one-dimensional MUSCL finite-volume Euler double rarefaction combines Lax–Friedrichs fluxes, SSPRK(3,3) and mean-preserving positive-state scaling at each stage. Check the admissible CFL, density/pressure in cell means and face states, and conservation budgets from actual shared boundary fluxes separately. Published edition: 2026-11-23-r2. Fixed case identifiers: euler-double-rarefaction-positivity. Tests reported by the existing release record: 27.",
         "keywords": [
           "release-group",
           "euler-positivity",
           "Euler二重膨張波：段階ごとの正値性",
-          "Euler double rarefaction: positivity at every stage"
+          "Euler double rarefaction: positivity at every stage",
+          "nma-release-group-euler-positivity"
         ]
       },
       "dataset_publisher": {
@@ -170,12 +187,36 @@
         "state": "Published"
       }
     },
+    "encoding": "UTF-8",
+    "formats": [
+      "JSON",
+      "Markdown"
+    ],
+    "product_type": "Data",
+    "schema_fields": [
+      "xCard",
+      "id",
+      "name",
+      "description",
+      "science",
+      "keywords",
+      "developed_by",
+      "persistent_id",
+      "relationships",
+      "io_contract",
+      "extension",
+      "atlas"
+    ],
     "supports_accessibility": "Yes",
     "supports_ai_usability": "No",
     "supports_discoverability": "Yes",
     "supports_governed_use": "No",
     "supports_interoperability": "No",
-    "supports_reusability": "No"
+    "supports_reusability": "No",
+    "use_governance": {
+      "policy_url": "https://hrkoyama.github.io/rights/",
+      "scope": "Consult original per-resource terms before reuse. No blanket permission for AI training or third-party redistribution is inferred."
+    }
   },
   "id": "nma-release-group-euler-positivity",
   "io_contract": {
@@ -196,11 +237,21 @@
     "release-group",
     "euler-positivity",
     "Euler二重膨張波：段階ごとの正値性",
-    "Euler double rarefaction: positivity at every stage"
+    "Euler double rarefaction: positivity at every stage",
+    "nma-release-group-euler-positivity"
   ],
   "last_updated": "2026-12-21",
+  "license": {
+    "name": "Per-resource terms; no blanket license asserted",
+    "spdx_id": "NOASSERTION",
+    "url": "https://hrkoyama.github.io/rights/"
+  },
   "name": "Euler double rarefaction: positivity at every stage",
   "persistent_id": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#nma-release-group-euler-positivity",
+  "provider": {
+    "organization": "NaN — Numerical Methods Atlas",
+    "url": "https://hrkoyama.github.io/numerical-methods-atlas/"
+  },
   "relationships": [],
   "science": [
     "applied-mathematics",
@@ -217,7 +268,7 @@
 
 # Euler double rarefaction: positivity at every stage
 
-Metadata record describing an atlas release-group resource. Source-preserving metadata for release-group euler-positivity. See the original record for evidence and limitations.
+NaN metadata entry for the release group "Euler double rarefaction: positivity at every stage". A one-dimensional MUSCL finite-volume Euler double rarefaction combines Lax–Friedrichs fluxes, SSPRK(3,3) and mean-preserving positive-state scaling at each stage. Check the admissible CFL, density/pressure in cell means and face states, and conservation budgets from actual shared boundary fluxes separately. Published edition: 2026-11-23-r2. Fixed case identifiers: euler-double-rarefaction-positivity. Tests reported by the existing release record: 27.
 
 ## Identity and scope
 

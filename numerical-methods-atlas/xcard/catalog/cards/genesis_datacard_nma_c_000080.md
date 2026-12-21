@@ -2,9 +2,14 @@
 {
   "atlas": {
     "description": {
-      "en": "Apply four steady residual stages on a periodic grid, separating damping, neutrality and amplification of discrete modes. The retained first run missed the original absolute residual goal in the expanding control.",
+      "en": "Metadata record describing an atlas case resource. Apply four steady residual stages on a periodic grid, separating damping, neutrality and amplification of discrete modes. The retained first run missed the original absolute residual goal in the expanding control. These additional validation supplements are managed separately from the common 22-example registry. Receipts cover independent ZIP extraction, tests and every fixed input within each group. Changes of settings, methods or step sizes do not add independent physical problems. A fixed dimensionless sixteen-node periodic linear residual; pseudo-time is an iteration parameter.",
       "ja": "周期格子の実残差に4段定常反復を適用し、離散モードの減衰・中立・増幅を区別します。 初回の増幅制御では元の絶対残差目標が未達でした。"
     },
+    "discovery_description_sources": [
+      "/atlas/name",
+      "/atlas/records/0/scope",
+      "/atlas/records/0/assumptions"
+    ],
     "identity": {
       "current_revision": "00",
       "id": "NMA-C-000080",
@@ -83,6 +88,10 @@
     "name": {
       "en": "Real-space mode damping with steady multistage RK",
       "ja": "定常多段RKの実空間モード減衰"
+    },
+    "original_metadata_description": {
+      "en": "Apply four steady residual stages on a periodic grid, separating damping, neutrality and amplification of discrete modes. The retained first run missed the original absolute residual goal in the expanding control.",
+      "ja": "周期格子の実残差に4段定常反復を適用し、離散モードの減衰・中立・増幅を区別します。 初回の増幅制御では元の絶対残差目標が未達でした。"
     },
     "records": [
       {
@@ -1472,7 +1481,7 @@
     },
     "verification_scope": "Metadata conversion only. Saved results are inherited evidence; no new scientific execution or full-text review."
   },
-  "description": "Metadata record describing an atlas case resource. Apply four steady residual stages on a periodic grid, separating damping, neutrality and amplification of discrete modes. The retained first run missed the original absolute residual goal in the expanding control.",
+  "description": "Metadata record describing an atlas case resource. Apply four steady residual stages on a periodic grid, separating damping, neutrality and amplification of discrete modes. The retained first run missed the original absolute residual goal in the expanding control. These additional validation supplements are managed separately from the common 22-example registry. Receipts cover independent ZIP extraction, tests and every fixed input within each group. Changes of settings, methods or step sizes do not add independent physical problems. A fixed dimensionless sixteen-node periodic linear residual; pseudo-time is an iteration parameter.",
   "developed_by": [
     "Hiroshi Koyama (NaN metadata)"
   ],
@@ -1485,6 +1494,12 @@
         "access_level": "Open"
       }
     },
+    "citation": {
+      "scope": "Metadata entry; underlying sources retain their own authorship and citations.",
+      "title": "Real-space mode damping with steady multistage RK",
+      "url": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#NMA-C-000080"
+    },
+    "coverage": "Resource metadata for case jameson-steady-linear-modes. Original Japanese/English records and scientific evidence scope are retained.",
     "discoverability": {
       "authors": [
         {
@@ -1547,13 +1562,14 @@
         "updated_date": "2026-12-21"
       },
       "dataset_description": {
-        "dataset_summary": "Metadata record for case jameson-steady-linear-modes. Original scientific scope and rights are retained.",
+        "dataset_summary": "Metadata record describing an atlas case resource. Apply four steady residual stages on a periodic grid, separating damping, neutrality and amplification of discrete modes. The retained first run missed the original absolute residual goal in the expanding control. These additional validation supplements are managed separately from the common 22-example registry. Receipts cover independent ZIP extraction, tests and every fixed input within each group. Changes of settings, methods or step sizes do not add independent physical problems. A fixed dimensionless sixteen-node periodic linear residual; pseudo-time is an iteration parameter.",
         "keywords": [
           "case",
           "jameson-steady-linear-modes",
           "定常多段RKの実空間モード減衰",
           "Real-space mode damping with steady multistage RK",
-          "jameson-steady-rk"
+          "jameson-steady-rk",
+          "NMA-C-000080"
         ]
       },
       "dataset_publisher": {
@@ -1583,12 +1599,36 @@
         "state": "Published"
       }
     },
+    "encoding": "UTF-8",
+    "formats": [
+      "JSON",
+      "Markdown"
+    ],
+    "product_type": "Data",
+    "schema_fields": [
+      "xCard",
+      "id",
+      "name",
+      "description",
+      "science",
+      "keywords",
+      "developed_by",
+      "persistent_id",
+      "relationships",
+      "io_contract",
+      "extension",
+      "atlas"
+    ],
     "supports_accessibility": "Yes",
     "supports_ai_usability": "No",
     "supports_discoverability": "Yes",
     "supports_governed_use": "No",
     "supports_interoperability": "No",
-    "supports_reusability": "No"
+    "supports_reusability": "No",
+    "use_governance": {
+      "policy_url": "https://hrkoyama.github.io/rights/",
+      "scope": "Consult original per-resource terms before reuse. No blanket permission for AI training or third-party redistribution is inferred."
+    }
   },
   "id": "NMA-C-000080",
   "io_contract": {
@@ -1610,11 +1650,21 @@
     "jameson-steady-linear-modes",
     "定常多段RKの実空間モード減衰",
     "Real-space mode damping with steady multistage RK",
-    "jameson-steady-rk"
+    "jameson-steady-rk",
+    "NMA-C-000080"
   ],
   "last_updated": "2026-12-21",
+  "license": {
+    "name": "Per-resource terms; no blanket license asserted",
+    "spdx_id": "NOASSERTION",
+    "url": "https://hrkoyama.github.io/rights/"
+  },
   "name": "Real-space mode damping with steady multistage RK",
   "persistent_id": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#NMA-C-000080",
+  "provider": {
+    "organization": "NaN — Numerical Methods Atlas",
+    "url": "https://hrkoyama.github.io/numerical-methods-atlas/"
+  },
   "relationships": [
     {
       "target": "NMA-P-000072",
@@ -1647,7 +1697,7 @@
 
 # Real-space mode damping with steady multistage RK
 
-Metadata record describing an atlas case resource. Apply four steady residual stages on a periodic grid, separating damping, neutrality and amplification of discrete modes. The retained first run missed the original absolute residual goal in the expanding control.
+Metadata record describing an atlas case resource. Apply four steady residual stages on a periodic grid, separating damping, neutrality and amplification of discrete modes. The retained first run missed the original absolute residual goal in the expanding control. These additional validation supplements are managed separately from the common 22-example registry. Receipts cover independent ZIP extraction, tests and every fixed input within each group. Changes of settings, methods or step sizes do not add independent physical problems. A fixed dimensionless sixteen-node periodic linear residual; pseudo-time is an iteration parameter.
 
 ## Identity and scope
 

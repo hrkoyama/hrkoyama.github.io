@@ -2,8 +2,21 @@
 {
   "atlas": {
     "description": {
-      "en": "Source-preserving metadata for chapter mhd. See the original record for evidence and limitations."
+      "en": "NaN metadata entry for the chapter \"MHD: constrained transport and divergence cleaning\". Linked methods: Constrained transport / CT; GLM divergence cleaning; HLLD MHD Riemann solver; MUSCL reconstruction; Heun / SSPRK(2,2); HLLD MHD Riemann solver; MUSCL reconstruction; HLLD MHD Riemann solver; HLLE / Einfeldt wave speeds; MUSCL reconstruction; Heun / SSPRK(2,2); Constrained transport / CT; GLM divergence cleaning; HLLD MHD Riemann solver; HLLE / Einfeldt wave speeds; MUSCL reconstruction; Heun / SSPRK(2,2); HLLD MHD Riemann solver; MUSCL reconstruction. Scope of linked resources: Methods from explicitly bound supplementary examples and, where present, the common execution example. No release for a different problem is borrowed. Linked equations: Ideal magnetohydrodynamics; Ideal magnetohydrodynamics; Ideal magnetohydrodynamics; Ideal magnetohydrodynamics; Ideal magnetohydrodynamics; This execution’s formulation and conditions. Scope of linked resources: Representative ideal MHD with magnetic permeability set to one. E is total thermal, kinetic and magnetic energy density. Follow CT/GLM, divergence conventions and HLLD tests. Representative equations related to this problem. See the image/problem conditions and each execution example for initial conditions, boundary conditions and parameters. Linked references: Orszag–Tang vortex (CT/GLM/error variants merged) — references and comparison conditions; Late Orszag-Tang: independent finite-grid density/pressure reference; Brio–Wu shock tube — references and comparison conditions; Circularly polarized Alfvén wave — references and comparison conditions; Circular Alfven wave: analytic full-state conserved cell means; Magnetic field-loop advection — references and comparison conditions; Magnetic loop: pinned independent Athena++ final-field reference; Brio–Wu: HLLD and a conservatively restricted numerical reference — references and checks. Scope of linked resources: Check conservation, divergence appropriate to each discrete layout, and separately run Athena++ numerical references. These are not exact solutions of the nonlinear MHD problem. Freeze 47 pytest checks and12 primary runs before execution. Separate three grids and a finest-grid half-dt probe; retain stage positivity/finiteness, conservation, Courant number and five actual field snapshots. Qualify Athena++ with two grids and a half-CFL probe. Conservatively restrict final conserved states and separate reference sensitivity from primary error. Common-cell divergence and primary native-face divergence are distinct checks. Linked code: Orszag–Tang: CT, GLM and independent Athena++; Orszag–Tang: matched CT/GLM and converged independent references; Late Orszag-Tang: independent reference and compression structure; Brio–Wu: HLLD and a conservatively restricted numerical reference; Brio–Wu against an independent HLLD implementation; Circular Alfven wave: full-state refinement; Magnetic loop: independent 2D reference and refinement. Scope of linked resources: Compare CT and GLM density, magnetic field, conservation and div B for the same periodic Orszag–Tang data, against separately executed Athena++. Linked figures: Orszag–Tang vortex (CT/GLM/error variants merged); Brio–Wu shock tube; Circularly polarized Alfvén wave; Magnetic field-loop advection. Scope of linked resources: Representative test-problem figure; the problem page records conditions and provenance."
     },
+    "discovery_description_sources": [
+      "/atlas/name",
+      "/atlas/records/0/resource_navigation/groups/methods",
+      "/atlas/records/0/resource_navigation/groups/methods",
+      "/atlas/records/0/resource_navigation/groups/equations",
+      "/atlas/records/0/resource_navigation/groups/equations",
+      "/atlas/records/0/resource_navigation/groups/references",
+      "/atlas/records/0/resource_navigation/groups/references",
+      "/atlas/records/0/resource_navigation/groups/code",
+      "/atlas/records/0/resource_navigation/groups/code",
+      "/atlas/records/0/resource_navigation/groups/figures",
+      "/atlas/records/0/resource_navigation/groups/figures"
+    ],
     "legacy_id": "mhd",
     "metadata_author_scope": "Authors/contact describe the atlas metadata, not authorship of third-party publications or software.",
     "missing_metadata": [
@@ -18,6 +31,9 @@
     "name": {
       "en": "MHD: constrained transport and divergence cleaning",
       "ja": "MHD：制約輸送法と発散クリーニング"
+    },
+    "original_metadata_description": {
+      "en": "Source-preserving metadata for chapter mhd. See the original record for evidence and limitations."
     },
     "records": [
       {
@@ -930,7 +946,7 @@
     },
     "verification_scope": "Metadata conversion only. Saved results are inherited evidence; no new scientific execution or full-text review."
   },
-  "description": "Metadata record describing an atlas chapter resource. Source-preserving metadata for chapter mhd. See the original record for evidence and limitations.",
+  "description": "NaN metadata entry for the chapter \"MHD: constrained transport and divergence cleaning\". Linked methods: Constrained transport / CT; GLM divergence cleaning; HLLD MHD Riemann solver; MUSCL reconstruction; Heun / SSPRK(2,2); HLLD MHD Riemann solver; MUSCL reconstruction; HLLD MHD Riemann solver; HLLE / Einfeldt wave speeds; MUSCL reconstruction; Heun / SSPRK(2,2); Constrained transport / CT; GLM divergence cleaning; HLLD MHD Riemann solver; HLLE / Einfeldt wave speeds; MUSCL reconstruction; Heun / SSPRK(2,2); HLLD MHD Riemann solver; MUSCL reconstruction. Scope of linked resources: Methods from explicitly bound supplementary examples and, where present, the common execution example. No release for a different problem is borrowed. Linked equations: Ideal magnetohydrodynamics; Ideal magnetohydrodynamics; Ideal magnetohydrodynamics; Ideal magnetohydrodynamics; Ideal magnetohydrodynamics; This execution’s formulation and conditions. Scope of linked resources: Representative ideal MHD with magnetic permeability set to one. E is total thermal, kinetic and magnetic energy density. Follow CT/GLM, divergence conventions and HLLD tests. Representative equations related to this problem. See the image/problem conditions and each execution example for initial conditions, boundary conditions and parameters. Linked references: Orszag–Tang vortex (CT/GLM/error variants merged) — references and comparison conditions; Late Orszag-Tang: independent finite-grid density/pressure reference; Brio–Wu shock tube — references and comparison conditions; Circularly polarized Alfvén wave — references and comparison conditions; Circular Alfven wave: analytic full-state conserved cell means; Magnetic field-loop advection — references and comparison conditions; Magnetic loop: pinned independent Athena++ final-field reference; Brio–Wu: HLLD and a conservatively restricted numerical reference — references and checks. Scope of linked resources: Check conservation, divergence appropriate to each discrete layout, and separately run Athena++ numerical references. These are not exact solutions of the nonlinear MHD problem. Freeze 47 pytest checks and12 primary runs before execution. Separate three grids and a finest-grid half-dt probe; retain stage positivity/finiteness, conservation, Courant number and five actual field snapshots. Qualify Athena++ with two grids and a half-CFL probe. Conservatively restrict final conserved states and separate reference sensitivity from primary error. Common-cell divergence and primary native-face divergence are distinct checks. Linked code: Orszag–Tang: CT, GLM and independent Athena++; Orszag–Tang: matched CT/GLM and converged independent references; Late Orszag-Tang: independent reference and compression structure; Brio–Wu: HLLD and a conservatively restricted numerical reference; Brio–Wu against an independent HLLD implementation; Circular Alfven wave: full-state refinement; Magnetic loop: independent 2D reference and refinement. Scope of linked resources: Compare CT and GLM density, magnetic field, conservation and div B for the same periodic Orszag–Tang data, against separately executed Athena++. Linked figures: Orszag–Tang vortex (CT/GLM/error variants merged); Brio–Wu shock tube; Circularly polarized Alfvén wave; Magnetic field-loop advection. Scope of linked resources: Representative test-problem figure; the problem page records conditions and provenance.",
   "developed_by": [
     "Hiroshi Koyama (NaN metadata)"
   ],
@@ -943,6 +959,12 @@
         "access_level": "Open"
       }
     },
+    "citation": {
+      "scope": "Metadata entry; underlying sources retain their own authorship and citations.",
+      "title": "MHD: constrained transport and divergence cleaning",
+      "url": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#nma-chapter-mhd"
+    },
+    "coverage": "Resource metadata for chapter mhd. Original Japanese/English records and scientific evidence scope are retained.",
     "discoverability": {
       "authors": [
         {
@@ -1005,12 +1027,13 @@
         "updated_date": "2026-12-21"
       },
       "dataset_description": {
-        "dataset_summary": "Metadata record for chapter mhd. Original scientific scope and rights are retained.",
+        "dataset_summary": "NaN metadata entry for the chapter \"MHD: constrained transport and divergence cleaning\". Linked methods: Constrained transport / CT; GLM divergence cleaning; HLLD MHD Riemann solver; MUSCL reconstruction; Heun / SSPRK(2,2); HLLD MHD Riemann solver; MUSCL reconstruction; HLLD MHD Riemann solver; HLLE / Einfeldt wave speeds; MUSCL reconstruction; Heun / SSPRK(2,2); Constrained transport / CT; GLM divergence cleaning; HLLD MHD Riemann solver; HLLE / Einfeldt wave speeds; MUSCL reconstruction; Heun / SSPRK(2,2); HLLD MHD Riemann solver; MUSCL reconstruction. Scope of linked resources: Methods from explicitly bound supplementary examples and, where present, the common execution example. No release for a different problem is borrowed. Linked equations: Ideal magnetohydrodynamics; Ideal magnetohydrodynamics; Ideal magnetohydrodynamics; Ideal magnetohydrodynamics; Ideal magnetohydrodynamics; This execution’s formulation and conditions. Scope of linked resources: Representative ideal MHD with magnetic permeability set to one. E is total thermal, kinetic and magnetic energy density. Follow CT/GLM, divergence conventions and HLLD tests. Representative equations related to this problem. See the image/problem conditions and each execution example for initial conditions, boundary conditions and parameters. Linked references: Orszag–Tang vortex (CT/GLM/error variants merged) — references and comparison conditions; Late Orszag-Tang: independent finite-grid density/pressure reference; Brio–Wu shock tube — references and comparison conditions; Circularly polarized Alfvén wave — references and comparison conditions; Circular Alfven wave: analytic full-state conserved cell means; Magnetic field-loop advection — references and comparison conditions; Magnetic loop: pinned independent Athena++ final-field reference; Brio–Wu: HLLD and a conservatively restricted numerical reference — references and checks. Scope of linked resources: Check conservation, divergence appropriate to each discrete layout, and separately run Athena++ numerical references. These are not exact solutions of the nonlinear MHD problem. Freeze 47 pytest checks and12 primary runs before execution. Separate three grids and a finest-grid half-dt probe; retain stage positivity/finiteness, conservation, Courant number and five actual field snapshots. Qualify Athena++ with two grids and a half-CFL probe. Conservatively restrict final conserved states and separate reference sensitivity from primary error. Common-cell divergence and primary native-face divergence are distinct checks. Linked code: Orszag–Tang: CT, GLM and independent Athena++; Orszag–Tang: matched CT/GLM and converged independent references; Late Orszag-Tang: independent reference and compression structure; Brio–Wu: HLLD and a conservatively restricted numerical reference; Brio–Wu against an independent HLLD implementation; Circular Alfven wave: full-state refinement; Magnetic loop: independent 2D reference and refinement. Scope of linked resources: Compare CT and GLM density, magnetic field, conservation and div B for the same periodic Orszag–Tang data, against separately executed Athena++. Linked figures: Orszag–Tang vortex (CT/GLM/error variants merged); Brio–Wu shock tube; Circularly polarized Alfvén wave; Magnetic field-loop advection. Scope of linked resources: Representative test-problem figure; the problem page records conditions and provenance.",
         "keywords": [
           "chapter",
           "mhd",
           "MHD：制約輸送法と発散クリーニング",
-          "MHD: constrained transport and divergence cleaning"
+          "MHD: constrained transport and divergence cleaning",
+          "nma-chapter-mhd"
         ]
       },
       "dataset_publisher": {
@@ -1040,12 +1063,36 @@
         "state": "Published"
       }
     },
+    "encoding": "UTF-8",
+    "formats": [
+      "JSON",
+      "Markdown"
+    ],
+    "product_type": "Data",
+    "schema_fields": [
+      "xCard",
+      "id",
+      "name",
+      "description",
+      "science",
+      "keywords",
+      "developed_by",
+      "persistent_id",
+      "relationships",
+      "io_contract",
+      "extension",
+      "atlas"
+    ],
     "supports_accessibility": "Yes",
     "supports_ai_usability": "No",
     "supports_discoverability": "Yes",
     "supports_governed_use": "No",
     "supports_interoperability": "No",
-    "supports_reusability": "No"
+    "supports_reusability": "No",
+    "use_governance": {
+      "policy_url": "https://hrkoyama.github.io/rights/",
+      "scope": "Consult original per-resource terms before reuse. No blanket permission for AI training or third-party redistribution is inferred."
+    }
   },
   "id": "nma-chapter-mhd",
   "io_contract": {
@@ -1066,11 +1113,21 @@
     "chapter",
     "mhd",
     "MHD：制約輸送法と発散クリーニング",
-    "MHD: constrained transport and divergence cleaning"
+    "MHD: constrained transport and divergence cleaning",
+    "nma-chapter-mhd"
   ],
   "last_updated": "2026-12-21",
+  "license": {
+    "name": "Per-resource terms; no blanket license asserted",
+    "spdx_id": "NOASSERTION",
+    "url": "https://hrkoyama.github.io/rights/"
+  },
   "name": "MHD: constrained transport and divergence cleaning",
   "persistent_id": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#nma-chapter-mhd",
+  "provider": {
+    "organization": "NaN — Numerical Methods Atlas",
+    "url": "https://hrkoyama.github.io/numerical-methods-atlas/"
+  },
   "relationships": [],
   "science": [
     "applied-mathematics",
@@ -1087,7 +1144,7 @@
 
 # MHD: constrained transport and divergence cleaning
 
-Metadata record describing an atlas chapter resource. Source-preserving metadata for chapter mhd. See the original record for evidence and limitations.
+NaN metadata entry for the chapter "MHD: constrained transport and divergence cleaning". Linked methods: Constrained transport / CT; GLM divergence cleaning; HLLD MHD Riemann solver; MUSCL reconstruction; Heun / SSPRK(2,2); HLLD MHD Riemann solver; MUSCL reconstruction; HLLD MHD Riemann solver; HLLE / Einfeldt wave speeds; MUSCL reconstruction; Heun / SSPRK(2,2); Constrained transport / CT; GLM divergence cleaning; HLLD MHD Riemann solver; HLLE / Einfeldt wave speeds; MUSCL reconstruction; Heun / SSPRK(2,2); HLLD MHD Riemann solver; MUSCL reconstruction. Scope of linked resources: Methods from explicitly bound supplementary examples and, where present, the common execution example. No release for a different problem is borrowed. Linked equations: Ideal magnetohydrodynamics; Ideal magnetohydrodynamics; Ideal magnetohydrodynamics; Ideal magnetohydrodynamics; Ideal magnetohydrodynamics; This execution’s formulation and conditions. Scope of linked resources: Representative ideal MHD with magnetic permeability set to one. E is total thermal, kinetic and magnetic energy density. Follow CT/GLM, divergence conventions and HLLD tests. Representative equations related to this problem. See the image/problem conditions and each execution example for initial conditions, boundary conditions and parameters. Linked references: Orszag–Tang vortex (CT/GLM/error variants merged) — references and comparison conditions; Late Orszag-Tang: independent finite-grid density/pressure reference; Brio–Wu shock tube — references and comparison conditions; Circularly polarized Alfvén wave — references and comparison conditions; Circular Alfven wave: analytic full-state conserved cell means; Magnetic field-loop advection — references and comparison conditions; Magnetic loop: pinned independent Athena++ final-field reference; Brio–Wu: HLLD and a conservatively restricted numerical reference — references and checks. Scope of linked resources: Check conservation, divergence appropriate to each discrete layout, and separately run Athena++ numerical references. These are not exact solutions of the nonlinear MHD problem. Freeze 47 pytest checks and12 primary runs before execution. Separate three grids and a finest-grid half-dt probe; retain stage positivity/finiteness, conservation, Courant number and five actual field snapshots. Qualify Athena++ with two grids and a half-CFL probe. Conservatively restrict final conserved states and separate reference sensitivity from primary error. Common-cell divergence and primary native-face divergence are distinct checks. Linked code: Orszag–Tang: CT, GLM and independent Athena++; Orszag–Tang: matched CT/GLM and converged independent references; Late Orszag-Tang: independent reference and compression structure; Brio–Wu: HLLD and a conservatively restricted numerical reference; Brio–Wu against an independent HLLD implementation; Circular Alfven wave: full-state refinement; Magnetic loop: independent 2D reference and refinement. Scope of linked resources: Compare CT and GLM density, magnetic field, conservation and div B for the same periodic Orszag–Tang data, against separately executed Athena++. Linked figures: Orszag–Tang vortex (CT/GLM/error variants merged); Brio–Wu shock tube; Circularly polarized Alfvén wave; Magnetic field-loop advection. Scope of linked resources: Representative test-problem figure; the problem page records conditions and provenance.
 
 ## Identity and scope
 

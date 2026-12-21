@@ -2,8 +2,17 @@
 {
   "atlas": {
     "description": {
-      "en": "Source-preserving metadata for reference-solution tensor-smolyak-dimensions. See the original record for evidence and limitations."
+      "en": "NaN metadata entry for the reference solution \"Tensor and Smolyak controls in two to four dimensions\". The integration domain is[0,1]^d for d2/3/4; tensor levels1/2/3 and sparse levels1/2/3/4. Analytic integrals are distinct from companion Delta/combination assembly; interaction underresolution at L<d remains visible. No general error monotonicity, positive-weight or cost-superiority claim; these are integration coordinates, not a physical PDE space. Reference type: analytic. Model identifier: definite-integrals. Reference formula: \\int_{[0,1]^d}\\prod_{j=1}^de^{a_jx_j}\\,d\\mathbf x=\\prod_{j=1}^d\\frac{e^{a_j}-1}{a_j},\\quad\\int_{[0,1]^d}\\prod_{j=1}^d(x_j-1/2)^2\\,d\\mathbf x=12^{-d};\\quad A_L=\\sum_{|\\ell|_1\\le L}\\bigotimes_{j=1}^d(Q_{\\ell_j}-Q_{\\ell_j-1}),\\quad Q_{-1}=0. Published parameters: {\"case_id\": \"tensor-smolyak-dimensions\", \"inputs_sha256\": \"256fb2326fe3c907ac1a0b5131bf86d55b024e7c49cdac30ff23db1250c868d1\", \"integration_dimensions\": [2, 3, 4], \"integration_domain\": \"[0,1]^d\", \"primary_row_filter\": {\"case_id\": \"tensor-smolyak-dimensions\"}, \"public_inputs\": {\"edition\": \"2026-11-25\", \"json_pointer\": \"\", \"member\": \"inputs.json\", \"registry_group\": \"quadrature-controls\", \"sha256\": \"256fb2326fe3c907ac1a0b5131bf86d55b024e7c49cdac30ff23db1250c868d1\", \"url\": \"https://hrkoyama.github.io/code/validated-examples/2026-11-25/quadrature-controls/inputs.json\"}, \"sparse_levels\": [1, 2, 3, 4], \"tensor_levels\": [1, 2, 3]}."
     },
+    "discovery_description_sources": [
+      "/atlas/name",
+      "/atlas/records/0/assumptions",
+      "/atlas/records/0/reference_scope",
+      "/atlas/records/0/kind",
+      "/atlas/records/0/model",
+      "/atlas/records/0/formula",
+      "/atlas/records/0/parameters"
+    ],
     "legacy_id": "tensor-smolyak-dimensions",
     "metadata_author_scope": "Authors/contact describe the atlas metadata, not authorship of third-party publications or software.",
     "missing_metadata": [
@@ -18,6 +27,9 @@
     "name": {
       "en": "Tensor and Smolyak controls in two to four dimensions",
       "ja": "2〜4次元テンソル・Smolyak対照"
+    },
+    "original_metadata_description": {
+      "en": "Source-preserving metadata for reference-solution tensor-smolyak-dimensions. See the original record for evidence and limitations."
     },
     "records": [
       {
@@ -188,7 +200,7 @@
     },
     "verification_scope": "Metadata conversion only. Saved results are inherited evidence; no new scientific execution or full-text review."
   },
-  "description": "Metadata record describing an atlas reference-solution resource. Source-preserving metadata for reference-solution tensor-smolyak-dimensions. See the original record for evidence and limitations.",
+  "description": "NaN metadata entry for the reference solution \"Tensor and Smolyak controls in two to four dimensions\". The integration domain is[0,1]^d for d2/3/4; tensor levels1/2/3 and sparse levels1/2/3/4. Analytic integrals are distinct from companion Delta/combination assembly; interaction underresolution at L<d remains visible. No general error monotonicity, positive-weight or cost-superiority claim; these are integration coordinates, not a physical PDE space. Reference type: analytic. Model identifier: definite-integrals. Reference formula: \\int_{[0,1]^d}\\prod_{j=1}^de^{a_jx_j}\\,d\\mathbf x=\\prod_{j=1}^d\\frac{e^{a_j}-1}{a_j},\\quad\\int_{[0,1]^d}\\prod_{j=1}^d(x_j-1/2)^2\\,d\\mathbf x=12^{-d};\\quad A_L=\\sum_{|\\ell|_1\\le L}\\bigotimes_{j=1}^d(Q_{\\ell_j}-Q_{\\ell_j-1}),\\quad Q_{-1}=0. Published parameters: {\"case_id\": \"tensor-smolyak-dimensions\", \"inputs_sha256\": \"256fb2326fe3c907ac1a0b5131bf86d55b024e7c49cdac30ff23db1250c868d1\", \"integration_dimensions\": [2, 3, 4], \"integration_domain\": \"[0,1]^d\", \"primary_row_filter\": {\"case_id\": \"tensor-smolyak-dimensions\"}, \"public_inputs\": {\"edition\": \"2026-11-25\", \"json_pointer\": \"\", \"member\": \"inputs.json\", \"registry_group\": \"quadrature-controls\", \"sha256\": \"256fb2326fe3c907ac1a0b5131bf86d55b024e7c49cdac30ff23db1250c868d1\", \"url\": \"https://hrkoyama.github.io/code/validated-examples/2026-11-25/quadrature-controls/inputs.json\"}, \"sparse_levels\": [1, 2, 3, 4], \"tensor_levels\": [1, 2, 3]}.",
   "developed_by": [
     "Hiroshi Koyama (NaN metadata)"
   ],
@@ -201,6 +213,12 @@
         "access_level": "Open"
       }
     },
+    "citation": {
+      "scope": "Metadata entry; underlying sources retain their own authorship and citations.",
+      "title": "Tensor and Smolyak controls in two to four dimensions",
+      "url": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#nma-reference-solution-tensor-smolyak-dimensions"
+    },
+    "coverage": "Resource metadata for reference-solution tensor-smolyak-dimensions. Original Japanese/English records and scientific evidence scope are retained.",
     "discoverability": {
       "authors": [
         {
@@ -263,12 +281,13 @@
         "updated_date": "2026-12-21"
       },
       "dataset_description": {
-        "dataset_summary": "Metadata record for reference-solution tensor-smolyak-dimensions. Original scientific scope and rights are retained.",
+        "dataset_summary": "NaN metadata entry for the reference solution \"Tensor and Smolyak controls in two to four dimensions\". The integration domain is[0,1]^d for d2/3/4; tensor levels1/2/3 and sparse levels1/2/3/4. Analytic integrals are distinct from companion Delta/combination assembly; interaction underresolution at L<d remains visible. No general error monotonicity, positive-weight or cost-superiority claim; these are integration coordinates, not a physical PDE space. Reference type: analytic. Model identifier: definite-integrals. Reference formula: \\int_{[0,1]^d}\\prod_{j=1}^de^{a_jx_j}\\,d\\mathbf x=\\prod_{j=1}^d\\frac{e^{a_j}-1}{a_j},\\quad\\int_{[0,1]^d}\\prod_{j=1}^d(x_j-1/2)^2\\,d\\mathbf x=12^{-d};\\quad A_L=\\sum_{|\\ell|_1\\le L}\\bigotimes_{j=1}^d(Q_{\\ell_j}-Q_{\\ell_j-1}),\\quad Q_{-1}=0. Published parameters: {\"case_id\": \"tensor-smolyak-dimensions\", \"inputs_sha256\": \"256fb2326fe3c907ac1a0b5131bf86d55b024e7c49cdac30ff23db1250c868d1\", \"integration_dimensions\": [2, 3, 4], \"integration_domain\": \"[0,1]^d\", \"primary_row_filter\": {\"case_id\": \"tensor-smolyak-dimensions\"}, \"public_inputs\": {\"edition\": \"2026-11-25\", \"json_pointer\": \"\", \"member\": \"inputs.json\", \"registry_group\": \"quadrature-controls\", \"sha256\": \"256fb2326fe3c907ac1a0b5131bf86d55b024e7c49cdac30ff23db1250c868d1\", \"url\": \"https://hrkoyama.github.io/code/validated-examples/2026-11-25/quadrature-controls/inputs.json\"}, \"sparse_levels\": [1, 2, 3, 4], \"tensor_levels\": [1, 2, 3]}.",
         "keywords": [
           "reference-solution",
           "tensor-smolyak-dimensions",
           "2〜4次元テンソル・Smolyak対照",
-          "Tensor and Smolyak controls in two to four dimensions"
+          "Tensor and Smolyak controls in two to four dimensions",
+          "nma-reference-solution-tensor-smolyak-dimensions"
         ]
       },
       "dataset_publisher": {
@@ -298,12 +317,36 @@
         "state": "Published"
       }
     },
+    "encoding": "UTF-8",
+    "formats": [
+      "JSON",
+      "Markdown"
+    ],
+    "product_type": "Data",
+    "schema_fields": [
+      "xCard",
+      "id",
+      "name",
+      "description",
+      "science",
+      "keywords",
+      "developed_by",
+      "persistent_id",
+      "relationships",
+      "io_contract",
+      "extension",
+      "atlas"
+    ],
     "supports_accessibility": "Yes",
     "supports_ai_usability": "No",
     "supports_discoverability": "Yes",
     "supports_governed_use": "No",
     "supports_interoperability": "No",
-    "supports_reusability": "No"
+    "supports_reusability": "No",
+    "use_governance": {
+      "policy_url": "https://hrkoyama.github.io/rights/",
+      "scope": "Consult original per-resource terms before reuse. No blanket permission for AI training or third-party redistribution is inferred."
+    }
   },
   "id": "nma-reference-solution-tensor-smolyak-dimensions",
   "io_contract": {
@@ -324,11 +367,21 @@
     "reference-solution",
     "tensor-smolyak-dimensions",
     "2〜4次元テンソル・Smolyak対照",
-    "Tensor and Smolyak controls in two to four dimensions"
+    "Tensor and Smolyak controls in two to four dimensions",
+    "nma-reference-solution-tensor-smolyak-dimensions"
   ],
   "last_updated": "2026-12-21",
+  "license": {
+    "name": "Per-resource terms; no blanket license asserted",
+    "spdx_id": "NOASSERTION",
+    "url": "https://hrkoyama.github.io/rights/"
+  },
   "name": "Tensor and Smolyak controls in two to four dimensions",
   "persistent_id": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#nma-reference-solution-tensor-smolyak-dimensions",
+  "provider": {
+    "organization": "NaN — Numerical Methods Atlas",
+    "url": "https://hrkoyama.github.io/numerical-methods-atlas/"
+  },
   "relationships": [],
   "science": [
     "applied-mathematics",
@@ -345,7 +398,7 @@
 
 # Tensor and Smolyak controls in two to four dimensions
 
-Metadata record describing an atlas reference-solution resource. Source-preserving metadata for reference-solution tensor-smolyak-dimensions. See the original record for evidence and limitations.
+NaN metadata entry for the reference solution "Tensor and Smolyak controls in two to four dimensions". The integration domain is[0,1]^d for d2/3/4; tensor levels1/2/3 and sparse levels1/2/3/4. Analytic integrals are distinct from companion Delta/combination assembly; interaction underresolution at L<d remains visible. No general error monotonicity, positive-weight or cost-superiority claim; these are integration coordinates, not a physical PDE space. Reference type: analytic. Model identifier: definite-integrals. Reference formula: \int_{[0,1]^d}\prod_{j=1}^de^{a_jx_j}\,d\mathbf x=\prod_{j=1}^d\frac{e^{a_j}-1}{a_j},\quad\int_{[0,1]^d}\prod_{j=1}^d(x_j-1/2)^2\,d\mathbf x=12^{-d};\quad A_L=\sum_{|\ell|_1\le L}\bigotimes_{j=1}^d(Q_{\ell_j}-Q_{\ell_j-1}),\quad Q_{-1}=0. Published parameters: {"case_id": "tensor-smolyak-dimensions", "inputs_sha256": "256fb2326fe3c907ac1a0b5131bf86d55b024e7c49cdac30ff23db1250c868d1", "integration_dimensions": [2, 3, 4], "integration_domain": "[0,1]^d", "primary_row_filter": {"case_id": "tensor-smolyak-dimensions"}, "public_inputs": {"edition": "2026-11-25", "json_pointer": "", "member": "inputs.json", "registry_group": "quadrature-controls", "sha256": "256fb2326fe3c907ac1a0b5131bf86d55b024e7c49cdac30ff23db1250c868d1", "url": "https://hrkoyama.github.io/code/validated-examples/2026-11-25/quadrature-controls/inputs.json"}, "sparse_levels": [1, 2, 3, 4], "tensor_levels": [1, 2, 3]}.
 
 ## Identity and scope
 

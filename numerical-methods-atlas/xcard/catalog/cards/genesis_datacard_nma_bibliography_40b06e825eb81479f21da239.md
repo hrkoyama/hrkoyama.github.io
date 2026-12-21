@@ -3,8 +3,14 @@
   "atlas": {
     "bibliographic_key": "https://www.imm.dtu.dk/~pcha/regutools/rtv4manual.pdf",
     "description": {
-      "en": "Author-maintained software manual; not the original proposal of Tikhonov regularization. Its linear least-squares formulations support the stated local spectral and quadratic-penalty interpretation; the Bratu fit is an independent nonlinear implementation."
+      "en": "Metadata record describing an atlas bibliography resource. Author-maintained software manual; not the original proposal of Tikhonov regularization. Its linear least-squares formulations support the stated local spectral and quadratic-penalty interpretation; the Bratu fit is an independent nonlinear implementation. Authors as recorded: Per Christian Hansen. Publication year: 2008. Recorded source review scope: Consulted Section 2.3.1, printed pages 13–14 (SVD and weak directions), Section 2.7.1, printed page 25 (augmented Tikhonov least squares) and the tikhonov reference, printed page 114 (nonzero prior). No reproduction of the MATLAB package or transfer of linear uniqueness results to the nonlinear Bratu problem is claimed. This is a bibliographic metadata record; it does not grant access or assert reproduction of the cited work."
     },
+    "discovery_description_sources": [
+      "/atlas/name",
+      "/atlas/records/0/author",
+      "/atlas/records/0/year",
+      "/atlas/records/0/source_review/scope"
+    ],
     "legacy_id": "40b06e825eb81479f21da239",
     "metadata_author_scope": "Authors/contact describe the atlas metadata, not authorship of third-party publications or software.",
     "missing_metadata": [
@@ -18,6 +24,9 @@
     },
     "name": {
       "en": "Regularization Tools: A Matlab Package for Analysis and Solution of Discrete Ill-Posed Problems, Version 4.1"
+    },
+    "original_metadata_description": {
+      "en": "Author-maintained software manual; not the original proposal of Tikhonov regularization. Its linear least-squares formulations support the stated local spectral and quadratic-penalty interpretation; the Bratu fit is an independent nonlinear implementation."
     },
     "records": [
       {
@@ -55,7 +64,7 @@
     "urls": {},
     "verification_scope": "Metadata conversion only. Saved results are inherited evidence; no new scientific execution or full-text review."
   },
-  "description": "Metadata record describing an atlas bibliography resource. Author-maintained software manual; not the original proposal of Tikhonov regularization. Its linear least-squares formulations support the stated local spectral and quadratic-penalty interpretation; the Bratu fit is an independent nonlinear implementation.",
+  "description": "Metadata record describing an atlas bibliography resource. Author-maintained software manual; not the original proposal of Tikhonov regularization. Its linear least-squares formulations support the stated local spectral and quadratic-penalty interpretation; the Bratu fit is an independent nonlinear implementation. Authors as recorded: Per Christian Hansen. Publication year: 2008. Recorded source review scope: Consulted Section 2.3.1, printed pages 13–14 (SVD and weak directions), Section 2.7.1, printed page 25 (augmented Tikhonov least squares) and the tikhonov reference, printed page 114 (nonzero prior). No reproduction of the MATLAB package or transfer of linear uniqueness results to the nonlinear Bratu problem is claimed. This is a bibliographic metadata record; it does not grant access or assert reproduction of the cited work.",
   "developed_by": [
     "Hiroshi Koyama (NaN metadata)"
   ],
@@ -68,6 +77,12 @@
         "access_level": "Open"
       }
     },
+    "citation": {
+      "scope": "Metadata entry; underlying sources retain their own authorship and citations.",
+      "title": "Regularization Tools: A Matlab Package for Analysis and Solution of Discrete Ill-Posed Problems, Version 4.1",
+      "url": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#nma-bibliography-40b06e825eb81479f21da239"
+    },
+    "coverage": "Resource metadata for bibliography 40b06e825eb81479f21da239. Original Japanese/English records and scientific evidence scope are retained.",
     "discoverability": {
       "authors": [
         {
@@ -130,11 +145,12 @@
         "updated_date": "2026-12-21"
       },
       "dataset_description": {
-        "dataset_summary": "Metadata record for bibliography 40b06e825eb81479f21da239. Original scientific scope and rights are retained.",
+        "dataset_summary": "Metadata record describing an atlas bibliography resource. Author-maintained software manual; not the original proposal of Tikhonov regularization. Its linear least-squares formulations support the stated local spectral and quadratic-penalty interpretation; the Bratu fit is an independent nonlinear implementation. Authors as recorded: Per Christian Hansen. Publication year: 2008. Recorded source review scope: Consulted Section 2.3.1, printed pages 13–14 (SVD and weak directions), Section 2.7.1, printed page 25 (augmented Tikhonov least squares) and the tikhonov reference, printed page 114 (nonzero prior). No reproduction of the MATLAB package or transfer of linear uniqueness results to the nonlinear Bratu problem is claimed. This is a bibliographic metadata record; it does not grant access or assert reproduction of the cited work.",
         "keywords": [
           "bibliography",
           "40b06e825eb81479f21da239",
-          "Regularization Tools: A Matlab Package for Analysis and Solution of Discrete Ill-Posed Problems, Version 4.1"
+          "Regularization Tools: A Matlab Package for Analysis and Solution of Discrete Ill-Posed Problems, Version 4.1",
+          "nma-bibliography-40b06e825eb81479f21da239"
         ]
       },
       "dataset_publisher": {
@@ -164,12 +180,36 @@
         "state": "Published"
       }
     },
+    "encoding": "UTF-8",
+    "formats": [
+      "JSON",
+      "Markdown"
+    ],
+    "product_type": "Data",
+    "schema_fields": [
+      "xCard",
+      "id",
+      "name",
+      "description",
+      "science",
+      "keywords",
+      "developed_by",
+      "persistent_id",
+      "relationships",
+      "io_contract",
+      "extension",
+      "atlas"
+    ],
     "supports_accessibility": "Yes",
     "supports_ai_usability": "No",
     "supports_discoverability": "Yes",
     "supports_governed_use": "No",
     "supports_interoperability": "No",
-    "supports_reusability": "No"
+    "supports_reusability": "No",
+    "use_governance": {
+      "policy_url": "https://hrkoyama.github.io/rights/",
+      "scope": "Consult original per-resource terms before reuse. No blanket permission for AI training or third-party redistribution is inferred."
+    }
   },
   "id": "nma-bibliography-40b06e825eb81479f21da239",
   "io_contract": {
@@ -189,11 +229,21 @@
   "keywords": [
     "bibliography",
     "40b06e825eb81479f21da239",
-    "Regularization Tools: A Matlab Package for Analysis and Solution of Discrete Ill-Posed Problems, Version 4.1"
+    "Regularization Tools: A Matlab Package for Analysis and Solution of Discrete Ill-Posed Problems, Version 4.1",
+    "nma-bibliography-40b06e825eb81479f21da239"
   ],
   "last_updated": "2026-12-21",
+  "license": {
+    "name": "Per-resource terms; no blanket license asserted",
+    "spdx_id": "NOASSERTION",
+    "url": "https://hrkoyama.github.io/rights/"
+  },
   "name": "Regularization Tools: A Matlab Package for Analysis and Solution of Discrete Ill-Posed Problems, Version 4.1",
   "persistent_id": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#nma-bibliography-40b06e825eb81479f21da239",
+  "provider": {
+    "organization": "NaN — Numerical Methods Atlas",
+    "url": "https://hrkoyama.github.io/numerical-methods-atlas/"
+  },
   "relationships": [],
   "science": [
     "applied-mathematics",
@@ -210,7 +260,7 @@
 
 # Regularization Tools: A Matlab Package for Analysis and Solution of Discrete Ill-Posed Problems, Version 4.1
 
-Metadata record describing an atlas bibliography resource. Author-maintained software manual; not the original proposal of Tikhonov regularization. Its linear least-squares formulations support the stated local spectral and quadratic-penalty interpretation; the Bratu fit is an independent nonlinear implementation.
+Metadata record describing an atlas bibliography resource. Author-maintained software manual; not the original proposal of Tikhonov regularization. Its linear least-squares formulations support the stated local spectral and quadratic-penalty interpretation; the Bratu fit is an independent nonlinear implementation. Authors as recorded: Per Christian Hansen. Publication year: 2008. Recorded source review scope: Consulted Section 2.3.1, printed pages 13–14 (SVD and weak directions), Section 2.7.1, printed page 25 (augmented Tikhonov least squares) and the tikhonov reference, printed page 114 (nonzero prior). No reproduction of the MATLAB package or transfer of linear uniqueness results to the nonlinear Bratu problem is claimed. This is a bibliographic metadata record; it does not grant access or assert reproduction of the cited work.
 
 ## Identity and scope
 

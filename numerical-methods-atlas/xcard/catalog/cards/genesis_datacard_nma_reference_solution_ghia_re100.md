@@ -2,8 +2,17 @@
 {
   "atlas": {
     "description": {
-      "en": "Source-preserving metadata for reference-solution ghia-re100. See the original record for evidence and limitations."
+      "en": "NaN metadata entry for the reference solution \"Ghia Re100: original finite-grid velocity centerlines\". Unit square,Re100,unit top lid and stationary other walls. Transcribe17points each of u(.5,y) and v(x,.5) after direct inspection of original TablesI/II Re100 columns, preserving printed four-decimal coordinates. Separately compare the grid primary vortex(.6172,.7344) from TableV. These rounded finite-grid numerical tables are neither continuum exact values nor outputs from the present solver. Selected original pages were visually inspected; PDF delivery URL/SHA are recorded separately. No PDF is redistributed. The present centered-FD/Heun/Thom solver differs from original CSI-MG; these data do not reference cavity pressure. Reference type: numerical-reference. Model identifier: navier-stokes. Reference formula: u_ref(.5,y_j),v_ref(x_j,.5): original TablesI/II Re100; primary vortex(x,y)=(.6172,.7344): TableV. Published parameters: {\"computed_nodes\": [17, 33, 65], \"primary_vortex\": [0.6172, 0.7344], \"reynolds\": 100, \"velocity_points_per_component\": 17}."
     },
+    "discovery_description_sources": [
+      "/atlas/name",
+      "/atlas/records/0/assumptions",
+      "/atlas/records/0/reference_scope",
+      "/atlas/records/0/kind",
+      "/atlas/records/0/model",
+      "/atlas/records/0/formula",
+      "/atlas/records/0/parameters"
+    ],
     "legacy_id": "ghia-re100",
     "metadata_author_scope": "Authors/contact describe the atlas metadata, not authorship of third-party publications or software.",
     "missing_metadata": [
@@ -18,6 +27,9 @@
     "name": {
       "en": "Ghia Re100: original finite-grid velocity centerlines",
       "ja": "Ghia Re100：原著の有限格子速度中心線"
+    },
+    "original_metadata_description": {
+      "en": "Source-preserving metadata for reference-solution ghia-re100. See the original record for evidence and limitations."
     },
     "records": [
       {
@@ -194,7 +206,7 @@
     },
     "verification_scope": "Metadata conversion only. Saved results are inherited evidence; no new scientific execution or full-text review."
   },
-  "description": "Metadata record describing an atlas reference-solution resource. Source-preserving metadata for reference-solution ghia-re100. See the original record for evidence and limitations.",
+  "description": "NaN metadata entry for the reference solution \"Ghia Re100: original finite-grid velocity centerlines\". Unit square,Re100,unit top lid and stationary other walls. Transcribe17points each of u(.5,y) and v(x,.5) after direct inspection of original TablesI/II Re100 columns, preserving printed four-decimal coordinates. Separately compare the grid primary vortex(.6172,.7344) from TableV. These rounded finite-grid numerical tables are neither continuum exact values nor outputs from the present solver. Selected original pages were visually inspected; PDF delivery URL/SHA are recorded separately. No PDF is redistributed. The present centered-FD/Heun/Thom solver differs from original CSI-MG; these data do not reference cavity pressure. Reference type: numerical-reference. Model identifier: navier-stokes. Reference formula: u_ref(.5,y_j),v_ref(x_j,.5): original TablesI/II Re100; primary vortex(x,y)=(.6172,.7344): TableV. Published parameters: {\"computed_nodes\": [17, 33, 65], \"primary_vortex\": [0.6172, 0.7344], \"reynolds\": 100, \"velocity_points_per_component\": 17}.",
   "developed_by": [
     "Hiroshi Koyama (NaN metadata)"
   ],
@@ -207,6 +219,12 @@
         "access_level": "Open"
       }
     },
+    "citation": {
+      "scope": "Metadata entry; underlying sources retain their own authorship and citations.",
+      "title": "Ghia Re100: original finite-grid velocity centerlines",
+      "url": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#nma-reference-solution-ghia-re100"
+    },
+    "coverage": "Resource metadata for reference-solution ghia-re100. Original Japanese/English records and scientific evidence scope are retained.",
     "discoverability": {
       "authors": [
         {
@@ -269,12 +287,13 @@
         "updated_date": "2026-12-21"
       },
       "dataset_description": {
-        "dataset_summary": "Metadata record for reference-solution ghia-re100. Original scientific scope and rights are retained.",
+        "dataset_summary": "NaN metadata entry for the reference solution \"Ghia Re100: original finite-grid velocity centerlines\". Unit square,Re100,unit top lid and stationary other walls. Transcribe17points each of u(.5,y) and v(x,.5) after direct inspection of original TablesI/II Re100 columns, preserving printed four-decimal coordinates. Separately compare the grid primary vortex(.6172,.7344) from TableV. These rounded finite-grid numerical tables are neither continuum exact values nor outputs from the present solver. Selected original pages were visually inspected; PDF delivery URL/SHA are recorded separately. No PDF is redistributed. The present centered-FD/Heun/Thom solver differs from original CSI-MG; these data do not reference cavity pressure. Reference type: numerical-reference. Model identifier: navier-stokes. Reference formula: u_ref(.5,y_j),v_ref(x_j,.5): original TablesI/II Re100; primary vortex(x,y)=(.6172,.7344): TableV. Published parameters: {\"computed_nodes\": [17, 33, 65], \"primary_vortex\": [0.6172, 0.7344], \"reynolds\": 100, \"velocity_points_per_component\": 17}.",
         "keywords": [
           "reference-solution",
           "ghia-re100",
           "Ghia Re100：原著の有限格子速度中心線",
-          "Ghia Re100: original finite-grid velocity centerlines"
+          "Ghia Re100: original finite-grid velocity centerlines",
+          "nma-reference-solution-ghia-re100"
         ]
       },
       "dataset_publisher": {
@@ -304,12 +323,36 @@
         "state": "Published"
       }
     },
+    "encoding": "UTF-8",
+    "formats": [
+      "JSON",
+      "Markdown"
+    ],
+    "product_type": "Data",
+    "schema_fields": [
+      "xCard",
+      "id",
+      "name",
+      "description",
+      "science",
+      "keywords",
+      "developed_by",
+      "persistent_id",
+      "relationships",
+      "io_contract",
+      "extension",
+      "atlas"
+    ],
     "supports_accessibility": "Yes",
     "supports_ai_usability": "No",
     "supports_discoverability": "Yes",
     "supports_governed_use": "No",
     "supports_interoperability": "No",
-    "supports_reusability": "No"
+    "supports_reusability": "No",
+    "use_governance": {
+      "policy_url": "https://hrkoyama.github.io/rights/",
+      "scope": "Consult original per-resource terms before reuse. No blanket permission for AI training or third-party redistribution is inferred."
+    }
   },
   "id": "nma-reference-solution-ghia-re100",
   "io_contract": {
@@ -330,11 +373,21 @@
     "reference-solution",
     "ghia-re100",
     "Ghia Re100：原著の有限格子速度中心線",
-    "Ghia Re100: original finite-grid velocity centerlines"
+    "Ghia Re100: original finite-grid velocity centerlines",
+    "nma-reference-solution-ghia-re100"
   ],
   "last_updated": "2026-12-21",
+  "license": {
+    "name": "Per-resource terms; no blanket license asserted",
+    "spdx_id": "NOASSERTION",
+    "url": "https://hrkoyama.github.io/rights/"
+  },
   "name": "Ghia Re100: original finite-grid velocity centerlines",
   "persistent_id": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#nma-reference-solution-ghia-re100",
+  "provider": {
+    "organization": "NaN — Numerical Methods Atlas",
+    "url": "https://hrkoyama.github.io/numerical-methods-atlas/"
+  },
   "relationships": [],
   "science": [
     "applied-mathematics",
@@ -351,7 +404,7 @@
 
 # Ghia Re100: original finite-grid velocity centerlines
 
-Metadata record describing an atlas reference-solution resource. Source-preserving metadata for reference-solution ghia-re100. See the original record for evidence and limitations.
+NaN metadata entry for the reference solution "Ghia Re100: original finite-grid velocity centerlines". Unit square,Re100,unit top lid and stationary other walls. Transcribe17points each of u(.5,y) and v(x,.5) after direct inspection of original TablesI/II Re100 columns, preserving printed four-decimal coordinates. Separately compare the grid primary vortex(.6172,.7344) from TableV. These rounded finite-grid numerical tables are neither continuum exact values nor outputs from the present solver. Selected original pages were visually inspected; PDF delivery URL/SHA are recorded separately. No PDF is redistributed. The present centered-FD/Heun/Thom solver differs from original CSI-MG; these data do not reference cavity pressure. Reference type: numerical-reference. Model identifier: navier-stokes. Reference formula: u_ref(.5,y_j),v_ref(x_j,.5): original TablesI/II Re100; primary vortex(x,y)=(.6172,.7344): TableV. Published parameters: {"computed_nodes": [17, 33, 65], "primary_vortex": [0.6172, 0.7344], "reynolds": 100, "velocity_points_per_component": 17}.
 
 ## Identity and scope
 

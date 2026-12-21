@@ -2,9 +2,12 @@
 {
   "atlas": {
     "description": {
-      "en": "One dimensionless population. Compare RK4 with the analytic solution at every output time; check nonnegativity and time refinement. Excludes reaction–diffusion and multispecies models.",
+      "en": "Metadata record describing an atlas case resource. One dimensionless population. Compare RK4 with the analytic solution at every output time; check nonnegativity and time refinement. Excludes reaction–diffusion and multispecies models.",
       "ja": "無次元の単一個体群。RK4を全出力時刻で解析解と比較し、非負性と刻み幅の収束を確認。反応拡散・複数種は対象外。"
     },
+    "discovery_description_sources": [
+      "/atlas/name"
+    ],
     "identity": {
       "current_revision": "00",
       "id": "NMA-C-000094",
@@ -89,6 +92,10 @@
     "name": {
       "en": "Logistic growth: analytic solution and time refinement",
       "ja": "ロジスティック増殖：解析解と刻み幅の収束"
+    },
+    "original_metadata_description": {
+      "en": "One dimensionless population. Compare RK4 with the analytic solution at every output time; check nonnegativity and time refinement. Excludes reaction–diffusion and multispecies models.",
+      "ja": "無次元の単一個体群。RK4を全出力時刻で解析解と比較し、非負性と刻み幅の収束を確認。反応拡散・複数種は対象外。"
     },
     "records": [
       {
@@ -304,6 +311,12 @@
         "access_level": "Open"
       }
     },
+    "citation": {
+      "scope": "Metadata entry; underlying sources retain their own authorship and citations.",
+      "title": "Logistic growth: analytic solution and time refinement",
+      "url": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#NMA-C-000094"
+    },
+    "coverage": "Resource metadata for case logistic-growth. Original Japanese/English records and scientific evidence scope are retained.",
     "discoverability": {
       "authors": [
         {
@@ -366,13 +379,14 @@
         "updated_date": "2026-12-21"
       },
       "dataset_description": {
-        "dataset_summary": "Metadata record for case logistic-growth. Original scientific scope and rights are retained.",
+        "dataset_summary": "Metadata record describing an atlas case resource. One dimensionless population. Compare RK4 with the analytic solution at every output time; check nonnegativity and time refinement. Excludes reaction–diffusion and multispecies models.",
         "keywords": [
           "case",
           "logistic-growth",
           "ロジスティック増殖：解析解と刻み幅の収束",
           "Logistic growth: analytic solution and time refinement",
-          "rk4"
+          "rk4",
+          "NMA-C-000094"
         ]
       },
       "dataset_publisher": {
@@ -402,12 +416,36 @@
         "state": "Published"
       }
     },
+    "encoding": "UTF-8",
+    "formats": [
+      "JSON",
+      "Markdown"
+    ],
+    "product_type": "Data",
+    "schema_fields": [
+      "xCard",
+      "id",
+      "name",
+      "description",
+      "science",
+      "keywords",
+      "developed_by",
+      "persistent_id",
+      "relationships",
+      "io_contract",
+      "extension",
+      "atlas"
+    ],
     "supports_accessibility": "Yes",
     "supports_ai_usability": "No",
     "supports_discoverability": "Yes",
     "supports_governed_use": "No",
     "supports_interoperability": "No",
-    "supports_reusability": "No"
+    "supports_reusability": "No",
+    "use_governance": {
+      "policy_url": "https://hrkoyama.github.io/rights/",
+      "scope": "Consult original per-resource terms before reuse. No blanket permission for AI training or third-party redistribution is inferred."
+    }
   },
   "id": "NMA-C-000094",
   "io_contract": {
@@ -429,11 +467,21 @@
     "logistic-growth",
     "ロジスティック増殖：解析解と刻み幅の収束",
     "Logistic growth: analytic solution and time refinement",
-    "rk4"
+    "rk4",
+    "NMA-C-000094"
   ],
   "last_updated": "2026-12-21",
+  "license": {
+    "name": "Per-resource terms; no blanket license asserted",
+    "spdx_id": "NOASSERTION",
+    "url": "https://hrkoyama.github.io/rights/"
+  },
   "name": "Logistic growth: analytic solution and time refinement",
   "persistent_id": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#NMA-C-000094",
+  "provider": {
+    "organization": "NaN — Numerical Methods Atlas",
+    "url": "https://hrkoyama.github.io/numerical-methods-atlas/"
+  },
   "relationships": [
     {
       "target": "NMA-P-000086",

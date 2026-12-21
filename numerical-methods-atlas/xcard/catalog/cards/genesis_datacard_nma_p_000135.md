@@ -2,8 +2,15 @@
 {
   "atlas": {
     "description": {
-      "en": "Source-preserving metadata for problem runge-barycentric-clenshaw. See the original record for evidence and limitations."
+      "en": "NaN metadata entry for the problem \"Runge interpolation: nodes, representation and rounding\". Problem family: approximation. Reading chapter: validation-approximation-controls. Published availability label: saved-output. Related execution scope (not a general validation claim): Runge interpolation: nodes, representation and rounding: Interpolate the Runge and absolute-value functions on fixed equispaced and Lobatto-like nodes, and compare with Clenshaw evaluation."
     },
+    "discovery_description_sources": [
+      "/atlas/name",
+      "/atlas/records/0/group",
+      "/atlas/records/0/chapter",
+      "/atlas/records/0/availability",
+      "card:NMA-C-000141#/atlas/original_metadata_description/en"
+    ],
     "identity": {
       "current_revision": "00",
       "id": "NMA-P-000135",
@@ -45,6 +52,9 @@
     "name": {
       "en": "Runge interpolation: nodes, representation and rounding",
       "ja": "節点・表現・丸めを分けるRunge補間"
+    },
+    "original_metadata_description": {
+      "en": "Source-preserving metadata for problem runge-barycentric-clenshaw. See the original record for evidence and limitations."
     },
     "records": [
       {
@@ -111,7 +121,7 @@
     "urls": {},
     "verification_scope": "Metadata conversion only. Saved results are inherited evidence; no new scientific execution or full-text review."
   },
-  "description": "Metadata record describing an atlas problem resource. Source-preserving metadata for problem runge-barycentric-clenshaw. See the original record for evidence and limitations.",
+  "description": "NaN metadata entry for the problem \"Runge interpolation: nodes, representation and rounding\". Problem family: approximation. Reading chapter: validation-approximation-controls. Published availability label: saved-output. Related execution scope (not a general validation claim): Runge interpolation: nodes, representation and rounding: Interpolate the Runge and absolute-value functions on fixed equispaced and Lobatto-like nodes, and compare with Clenshaw evaluation.",
   "developed_by": [
     "Hiroshi Koyama (NaN metadata)"
   ],
@@ -124,6 +134,12 @@
         "access_level": "Open"
       }
     },
+    "citation": {
+      "scope": "Metadata entry; underlying sources retain their own authorship and citations.",
+      "title": "Runge interpolation: nodes, representation and rounding",
+      "url": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#NMA-P-000135"
+    },
+    "coverage": "Resource metadata for problem runge-barycentric-clenshaw. Original Japanese/English records and scientific evidence scope are retained.",
     "discoverability": {
       "authors": [
         {
@@ -186,12 +202,13 @@
         "updated_date": "2026-12-21"
       },
       "dataset_description": {
-        "dataset_summary": "Metadata record for problem runge-barycentric-clenshaw. Original scientific scope and rights are retained.",
+        "dataset_summary": "NaN metadata entry for the problem \"Runge interpolation: nodes, representation and rounding\". Problem family: approximation. Reading chapter: validation-approximation-controls. Published availability label: saved-output. Related execution scope (not a general validation claim): Runge interpolation: nodes, representation and rounding: Interpolate the Runge and absolute-value functions on fixed equispaced and Lobatto-like nodes, and compare with Clenshaw evaluation.",
         "keywords": [
           "problem",
           "runge-barycentric-clenshaw",
           "節点・表現・丸めを分けるRunge補間",
-          "Runge interpolation: nodes, representation and rounding"
+          "Runge interpolation: nodes, representation and rounding",
+          "NMA-P-000135"
         ]
       },
       "dataset_publisher": {
@@ -221,12 +238,36 @@
         "state": "Published"
       }
     },
+    "encoding": "UTF-8",
+    "formats": [
+      "JSON",
+      "Markdown"
+    ],
+    "product_type": "Data",
+    "schema_fields": [
+      "xCard",
+      "id",
+      "name",
+      "description",
+      "science",
+      "keywords",
+      "developed_by",
+      "persistent_id",
+      "relationships",
+      "io_contract",
+      "extension",
+      "atlas"
+    ],
     "supports_accessibility": "Yes",
     "supports_ai_usability": "No",
     "supports_discoverability": "Yes",
     "supports_governed_use": "No",
     "supports_interoperability": "No",
-    "supports_reusability": "No"
+    "supports_reusability": "No",
+    "use_governance": {
+      "policy_url": "https://hrkoyama.github.io/rights/",
+      "scope": "Consult original per-resource terms before reuse. No blanket permission for AI training or third-party redistribution is inferred."
+    }
   },
   "id": "NMA-P-000135",
   "io_contract": {
@@ -247,11 +288,21 @@
     "problem",
     "runge-barycentric-clenshaw",
     "節点・表現・丸めを分けるRunge補間",
-    "Runge interpolation: nodes, representation and rounding"
+    "Runge interpolation: nodes, representation and rounding",
+    "NMA-P-000135"
   ],
   "last_updated": "2026-12-21",
+  "license": {
+    "name": "Per-resource terms; no blanket license asserted",
+    "spdx_id": "NOASSERTION",
+    "url": "https://hrkoyama.github.io/rights/"
+  },
   "name": "Runge interpolation: nodes, representation and rounding",
   "persistent_id": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#NMA-P-000135",
+  "provider": {
+    "organization": "NaN — Numerical Methods Atlas",
+    "url": "https://hrkoyama.github.io/numerical-methods-atlas/"
+  },
   "relationships": [
     {
       "target": "NMA-C-000141",
@@ -274,7 +325,7 @@
 
 # Runge interpolation: nodes, representation and rounding
 
-Metadata record describing an atlas problem resource. Source-preserving metadata for problem runge-barycentric-clenshaw. See the original record for evidence and limitations.
+NaN metadata entry for the problem "Runge interpolation: nodes, representation and rounding". Problem family: approximation. Reading chapter: validation-approximation-controls. Published availability label: saved-output. Related execution scope (not a general validation claim): Runge interpolation: nodes, representation and rounding: Interpolate the Runge and absolute-value functions on fixed equispaced and Lobatto-like nodes, and compare with Clenshaw evaluation.
 
 ## Identity and scope
 

@@ -3,8 +3,13 @@
   "atlas": {
     "bibliographic_key": "https://netlib.org/lapack/lug/node83.html",
     "description": {
-      "en": "Checked backward versus forward error, the residual-angle dependence of least-squares sensitivity, and numerical-rank truncation controlled by RCOND."
+      "en": "Metadata record describing an atlas bibliography resource. Checked backward versus forward error, the residual-angle dependence of least-squares sensitivity, and numerical-rank truncation controlled by RCOND. Authors as recorded: LAPACK authors. Publication year: 1999. This is a bibliographic metadata record; it does not grant access or assert reproduction of the cited work."
     },
+    "discovery_description_sources": [
+      "/atlas/name",
+      "/atlas/records/0/author",
+      "/atlas/records/0/year"
+    ],
     "legacy_id": "ed40b53732aea3e9195b083f",
     "metadata_author_scope": "Authors/contact describe the atlas metadata, not authorship of third-party publications or software.",
     "missing_metadata": [
@@ -18,6 +23,9 @@
     },
     "name": {
       "en": "Further Details: Error Bounds for Linear Least Squares Problems"
+    },
+    "original_metadata_description": {
+      "en": "Checked backward versus forward error, the residual-angle dependence of least-squares sensitivity, and numerical-rank truncation controlled by RCOND."
     },
     "records": [
       {
@@ -75,7 +83,7 @@
     "urls": {},
     "verification_scope": "Metadata conversion only. Saved results are inherited evidence; no new scientific execution or full-text review."
   },
-  "description": "Metadata record describing an atlas bibliography resource. Checked backward versus forward error, the residual-angle dependence of least-squares sensitivity, and numerical-rank truncation controlled by RCOND.",
+  "description": "Metadata record describing an atlas bibliography resource. Checked backward versus forward error, the residual-angle dependence of least-squares sensitivity, and numerical-rank truncation controlled by RCOND. Authors as recorded: LAPACK authors. Publication year: 1999. This is a bibliographic metadata record; it does not grant access or assert reproduction of the cited work.",
   "developed_by": [
     "Hiroshi Koyama (NaN metadata)"
   ],
@@ -88,6 +96,12 @@
         "access_level": "Open"
       }
     },
+    "citation": {
+      "scope": "Metadata entry; underlying sources retain their own authorship and citations.",
+      "title": "Further Details: Error Bounds for Linear Least Squares Problems",
+      "url": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#nma-bibliography-ed40b53732aea3e9195b083f"
+    },
+    "coverage": "Resource metadata for bibliography ed40b53732aea3e9195b083f. Original Japanese/English records and scientific evidence scope are retained.",
     "discoverability": {
       "authors": [
         {
@@ -150,11 +164,12 @@
         "updated_date": "2026-12-21"
       },
       "dataset_description": {
-        "dataset_summary": "Metadata record for bibliography ed40b53732aea3e9195b083f. Original scientific scope and rights are retained.",
+        "dataset_summary": "Metadata record describing an atlas bibliography resource. Checked backward versus forward error, the residual-angle dependence of least-squares sensitivity, and numerical-rank truncation controlled by RCOND. Authors as recorded: LAPACK authors. Publication year: 1999. This is a bibliographic metadata record; it does not grant access or assert reproduction of the cited work.",
         "keywords": [
           "bibliography",
           "ed40b53732aea3e9195b083f",
-          "Further Details: Error Bounds for Linear Least Squares Problems"
+          "Further Details: Error Bounds for Linear Least Squares Problems",
+          "nma-bibliography-ed40b53732aea3e9195b083f"
         ]
       },
       "dataset_publisher": {
@@ -184,12 +199,36 @@
         "state": "Published"
       }
     },
+    "encoding": "UTF-8",
+    "formats": [
+      "JSON",
+      "Markdown"
+    ],
+    "product_type": "Data",
+    "schema_fields": [
+      "xCard",
+      "id",
+      "name",
+      "description",
+      "science",
+      "keywords",
+      "developed_by",
+      "persistent_id",
+      "relationships",
+      "io_contract",
+      "extension",
+      "atlas"
+    ],
     "supports_accessibility": "Yes",
     "supports_ai_usability": "No",
     "supports_discoverability": "Yes",
     "supports_governed_use": "No",
     "supports_interoperability": "No",
-    "supports_reusability": "No"
+    "supports_reusability": "No",
+    "use_governance": {
+      "policy_url": "https://hrkoyama.github.io/rights/",
+      "scope": "Consult original per-resource terms before reuse. No blanket permission for AI training or third-party redistribution is inferred."
+    }
   },
   "id": "nma-bibliography-ed40b53732aea3e9195b083f",
   "io_contract": {
@@ -209,11 +248,21 @@
   "keywords": [
     "bibliography",
     "ed40b53732aea3e9195b083f",
-    "Further Details: Error Bounds for Linear Least Squares Problems"
+    "Further Details: Error Bounds for Linear Least Squares Problems",
+    "nma-bibliography-ed40b53732aea3e9195b083f"
   ],
   "last_updated": "2026-12-21",
+  "license": {
+    "name": "Per-resource terms; no blanket license asserted",
+    "spdx_id": "NOASSERTION",
+    "url": "https://hrkoyama.github.io/rights/"
+  },
   "name": "Further Details: Error Bounds for Linear Least Squares Problems",
   "persistent_id": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#nma-bibliography-ed40b53732aea3e9195b083f",
+  "provider": {
+    "organization": "NaN — Numerical Methods Atlas",
+    "url": "https://hrkoyama.github.io/numerical-methods-atlas/"
+  },
   "relationships": [],
   "science": [
     "applied-mathematics",
@@ -230,7 +279,7 @@
 
 # Further Details: Error Bounds for Linear Least Squares Problems
 
-Metadata record describing an atlas bibliography resource. Checked backward versus forward error, the residual-angle dependence of least-squares sensitivity, and numerical-rank truncation controlled by RCOND.
+Metadata record describing an atlas bibliography resource. Checked backward versus forward error, the residual-angle dependence of least-squares sensitivity, and numerical-rank truncation controlled by RCOND. Authors as recorded: LAPACK authors. Publication year: 1999. This is a bibliographic metadata record; it does not grant access or assert reproduction of the cited work.
 
 ## Identity and scope
 

@@ -2,8 +2,17 @@
 {
   "atlas": {
     "description": {
-      "en": "Source-preserving metadata for reference-solution postshock-orszag-tang. See the original record for evidence and limitations."
+      "en": "NaN metadata entry for the reference solution \"Late Orszag-Tang: independent finite-grid density/pressure reference\". gamma5/3,periodic[-.5,.5]²,rho25/(36pi),p5/(12pi),vx=sin2piy,vy=-sin2pix,Az=(cos4pix-2cos2piy)/(4pi sqrt4pi),16/32/64² cells. This does not reproduce the original incompressible viscous/resistive model. Run official Athena++ at128²/256² and finest-grid half CFL to T.2. Conservatively restrict final conserved variables before computing pressure; pressure is not averaged separately. Executed independent MHD-engine finite-grid reference, distinct from the1979 incompressible viscous/resistive model and an exact solution. Reference increments are30.81%/29.83% of primary density/pressure error. Contrast7.14315 diagnoses late compression, not mathematical shock formation. Reference native-face divergence was not measured. Reference type: numerical-reference. Model identifier: mhd. Reference formula: rho0=25/(36*pi); p0=5/(12*pi); v=(sin(2*pi*y),-sin(2*pi*x),0); Az=(cos(4*pi*x)-2*cos(2*pi*y))/(4*pi*sqrt(4*pi)); T=.2. Published parameters: {\"gamma\": 1.6666666666666667, \"primary_grids\": [16, 32, 64], \"reference_cfl\": [0.3, 0.15], \"reference_commit\": \"1395e2f543f4368d448cb1a2cf92ba1f910e3416\", \"reference_comparison_times\": [0.2], \"reference_grids\": [128, 256], \"time\": 0.2}."
     },
+    "discovery_description_sources": [
+      "/atlas/name",
+      "/atlas/records/0/assumptions",
+      "/atlas/records/0/reference_scope",
+      "/atlas/records/0/kind",
+      "/atlas/records/0/model",
+      "/atlas/records/0/formula",
+      "/atlas/records/0/parameters"
+    ],
     "legacy_id": "postshock-orszag-tang",
     "metadata_author_scope": "Authors/contact describe the atlas metadata, not authorship of third-party publications or software.",
     "missing_metadata": [
@@ -18,6 +27,9 @@
     "name": {
       "en": "Late Orszag-Tang: independent finite-grid density/pressure reference",
       "ja": "後期Orszag–Tang：独立有限格子の密度・圧力参照"
+    },
+    "original_metadata_description": {
+      "en": "Source-preserving metadata for reference-solution postshock-orszag-tang. See the original record for evidence and limitations."
     },
     "records": [
       {
@@ -249,7 +261,7 @@
     },
     "verification_scope": "Metadata conversion only. Saved results are inherited evidence; no new scientific execution or full-text review."
   },
-  "description": "Metadata record describing an atlas reference-solution resource. Source-preserving metadata for reference-solution postshock-orszag-tang. See the original record for evidence and limitations.",
+  "description": "NaN metadata entry for the reference solution \"Late Orszag-Tang: independent finite-grid density/pressure reference\". gamma5/3,periodic[-.5,.5]²,rho25/(36pi),p5/(12pi),vx=sin2piy,vy=-sin2pix,Az=(cos4pix-2cos2piy)/(4pi sqrt4pi),16/32/64² cells. This does not reproduce the original incompressible viscous/resistive model. Run official Athena++ at128²/256² and finest-grid half CFL to T.2. Conservatively restrict final conserved variables before computing pressure; pressure is not averaged separately. Executed independent MHD-engine finite-grid reference, distinct from the1979 incompressible viscous/resistive model and an exact solution. Reference increments are30.81%/29.83% of primary density/pressure error. Contrast7.14315 diagnoses late compression, not mathematical shock formation. Reference native-face divergence was not measured. Reference type: numerical-reference. Model identifier: mhd. Reference formula: rho0=25/(36*pi); p0=5/(12*pi); v=(sin(2*pi*y),-sin(2*pi*x),0); Az=(cos(4*pi*x)-2*cos(2*pi*y))/(4*pi*sqrt(4*pi)); T=.2. Published parameters: {\"gamma\": 1.6666666666666667, \"primary_grids\": [16, 32, 64], \"reference_cfl\": [0.3, 0.15], \"reference_commit\": \"1395e2f543f4368d448cb1a2cf92ba1f910e3416\", \"reference_comparison_times\": [0.2], \"reference_grids\": [128, 256], \"time\": 0.2}.",
   "developed_by": [
     "Hiroshi Koyama (NaN metadata)"
   ],
@@ -262,6 +274,12 @@
         "access_level": "Open"
       }
     },
+    "citation": {
+      "scope": "Metadata entry; underlying sources retain their own authorship and citations.",
+      "title": "Late Orszag-Tang: independent finite-grid density/pressure reference",
+      "url": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#nma-reference-solution-postshock-orszag-tang"
+    },
+    "coverage": "Resource metadata for reference-solution postshock-orszag-tang. Original Japanese/English records and scientific evidence scope are retained.",
     "discoverability": {
       "authors": [
         {
@@ -324,12 +342,13 @@
         "updated_date": "2026-12-21"
       },
       "dataset_description": {
-        "dataset_summary": "Metadata record for reference-solution postshock-orszag-tang. Original scientific scope and rights are retained.",
+        "dataset_summary": "NaN metadata entry for the reference solution \"Late Orszag-Tang: independent finite-grid density/pressure reference\". gamma5/3,periodic[-.5,.5]²,rho25/(36pi),p5/(12pi),vx=sin2piy,vy=-sin2pix,Az=(cos4pix-2cos2piy)/(4pi sqrt4pi),16/32/64² cells. This does not reproduce the original incompressible viscous/resistive model. Run official Athena++ at128²/256² and finest-grid half CFL to T.2. Conservatively restrict final conserved variables before computing pressure; pressure is not averaged separately. Executed independent MHD-engine finite-grid reference, distinct from the1979 incompressible viscous/resistive model and an exact solution. Reference increments are30.81%/29.83% of primary density/pressure error. Contrast7.14315 diagnoses late compression, not mathematical shock formation. Reference native-face divergence was not measured. Reference type: numerical-reference. Model identifier: mhd. Reference formula: rho0=25/(36*pi); p0=5/(12*pi); v=(sin(2*pi*y),-sin(2*pi*x),0); Az=(cos(4*pi*x)-2*cos(2*pi*y))/(4*pi*sqrt(4*pi)); T=.2. Published parameters: {\"gamma\": 1.6666666666666667, \"primary_grids\": [16, 32, 64], \"reference_cfl\": [0.3, 0.15], \"reference_commit\": \"1395e2f543f4368d448cb1a2cf92ba1f910e3416\", \"reference_comparison_times\": [0.2], \"reference_grids\": [128, 256], \"time\": 0.2}.",
         "keywords": [
           "reference-solution",
           "postshock-orszag-tang",
           "後期Orszag–Tang：独立有限格子の密度・圧力参照",
-          "Late Orszag-Tang: independent finite-grid density/pressure reference"
+          "Late Orszag-Tang: independent finite-grid density/pressure reference",
+          "nma-reference-solution-postshock-orszag-tang"
         ]
       },
       "dataset_publisher": {
@@ -359,12 +378,36 @@
         "state": "Published"
       }
     },
+    "encoding": "UTF-8",
+    "formats": [
+      "JSON",
+      "Markdown"
+    ],
+    "product_type": "Data",
+    "schema_fields": [
+      "xCard",
+      "id",
+      "name",
+      "description",
+      "science",
+      "keywords",
+      "developed_by",
+      "persistent_id",
+      "relationships",
+      "io_contract",
+      "extension",
+      "atlas"
+    ],
     "supports_accessibility": "Yes",
     "supports_ai_usability": "No",
     "supports_discoverability": "Yes",
     "supports_governed_use": "No",
     "supports_interoperability": "No",
-    "supports_reusability": "No"
+    "supports_reusability": "No",
+    "use_governance": {
+      "policy_url": "https://hrkoyama.github.io/rights/",
+      "scope": "Consult original per-resource terms before reuse. No blanket permission for AI training or third-party redistribution is inferred."
+    }
   },
   "id": "nma-reference-solution-postshock-orszag-tang",
   "io_contract": {
@@ -385,11 +428,21 @@
     "reference-solution",
     "postshock-orszag-tang",
     "後期Orszag–Tang：独立有限格子の密度・圧力参照",
-    "Late Orszag-Tang: independent finite-grid density/pressure reference"
+    "Late Orszag-Tang: independent finite-grid density/pressure reference",
+    "nma-reference-solution-postshock-orszag-tang"
   ],
   "last_updated": "2026-12-21",
+  "license": {
+    "name": "Per-resource terms; no blanket license asserted",
+    "spdx_id": "NOASSERTION",
+    "url": "https://hrkoyama.github.io/rights/"
+  },
   "name": "Late Orszag-Tang: independent finite-grid density/pressure reference",
   "persistent_id": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#nma-reference-solution-postshock-orszag-tang",
+  "provider": {
+    "organization": "NaN — Numerical Methods Atlas",
+    "url": "https://hrkoyama.github.io/numerical-methods-atlas/"
+  },
   "relationships": [],
   "science": [
     "applied-mathematics",
@@ -406,7 +459,7 @@
 
 # Late Orszag-Tang: independent finite-grid density/pressure reference
 
-Metadata record describing an atlas reference-solution resource. Source-preserving metadata for reference-solution postshock-orszag-tang. See the original record for evidence and limitations.
+NaN metadata entry for the reference solution "Late Orszag-Tang: independent finite-grid density/pressure reference". gamma5/3,periodic[-.5,.5]²,rho25/(36pi),p5/(12pi),vx=sin2piy,vy=-sin2pix,Az=(cos4pix-2cos2piy)/(4pi sqrt4pi),16/32/64² cells. This does not reproduce the original incompressible viscous/resistive model. Run official Athena++ at128²/256² and finest-grid half CFL to T.2. Conservatively restrict final conserved variables before computing pressure; pressure is not averaged separately. Executed independent MHD-engine finite-grid reference, distinct from the1979 incompressible viscous/resistive model and an exact solution. Reference increments are30.81%/29.83% of primary density/pressure error. Contrast7.14315 diagnoses late compression, not mathematical shock formation. Reference native-face divergence was not measured. Reference type: numerical-reference. Model identifier: mhd. Reference formula: rho0=25/(36*pi); p0=5/(12*pi); v=(sin(2*pi*y),-sin(2*pi*x),0); Az=(cos(4*pi*x)-2*cos(2*pi*y))/(4*pi*sqrt(4*pi)); T=.2. Published parameters: {"gamma": 1.6666666666666667, "primary_grids": [16, 32, 64], "reference_cfl": [0.3, 0.15], "reference_commit": "1395e2f543f4368d448cb1a2cf92ba1f910e3416", "reference_comparison_times": [0.2], "reference_grids": [128, 256], "time": 0.2}.
 
 ## Identity and scope
 

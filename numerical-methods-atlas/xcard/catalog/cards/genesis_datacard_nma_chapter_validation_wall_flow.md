@@ -2,8 +2,21 @@
 {
   "atlas": {
     "description": {
-      "en": "Source-preserving metadata for chapter validation-wall-flow. See the original record for evidence and limitations."
+      "en": "NaN metadata entry for the chapter \"Nonperiodic walls: cavity and manufactured flow\". Linked methods: Centered spatial difference; Heun / SSPRK(2,2); D2Q9–BGK collision and streaming; Centered spatial difference; Heun / SSPRK(2,2); Centered spatial difference; Heun / SSPRK(2,2). Scope of linked resources: Advance vorticity transport with centered differences and Heun. Each stage solves−Delta_h psi=omega using a nonperiodic Dirichlet DST, then formsu=psi_y,v=−psi_x. Use local first-order Thom wall vorticity; this is an independent method, not Ghia CSI-MG or its higher-order wall formula. Linked equations: Incompressible Navier–Stokes; Isothermal lattice BGK; Forced incompressible flow and wall manufactured solutions; Forced incompressible flow and wall manufactured solutions; This execution’s formulation and conditions; Incompressible Navier–Stokes; This execution’s formulation and conditions. Scope of linked resources: Representative constant-density/viscosity flow. In addition to periodic2D MAC projection/Taylor–Green, a separate release verifies a pressure-eliminated nonperiodic Re100 cavity. Dimensionless unit square, viscosity.01, lid speed1, Re100. Top interior nodes haveu1; other walls and all four corners have zero velocity. Psi0 on every wall; initial interior vorticity0. Reapply Thom wall vorticity at every Heun stage. Linked references: Re100 lid-driven cavity — references and comparison conditions; Ghia Re100: original finite-grid velocity centerlines; LBM Re100 cavity: actual2D fields and Ghia centerlines; Manufactured incompressible flow with nonperiodic walls — references and comparison conditions; Wall manufactured solution: polynomial velocity and separate pressure operator; Ghia Re100: original finite-grid velocity centerlines; Wall manufactured solution: polynomial velocity and separate pressure operator; Re100 lid-driven cavity: Ghia centerline comparison — references and checks; Ghia Re100: original finite-grid velocity centerlines; LBM Re100 cavity: actual2D fields and Ghia centerlines; Nonperiodic wall MMS: velocity, shear and pressure operator — references and checks; Wall manufactured solution: polynomial velocity and separate pressure operator. Scope of linked resources: Freeze21 pytest checks and94group gates. Linearly interpolate to17points per velocity transcribed after direct visual reading of original TablesI/II, printed398–399. Require finest component maximum errors≤.03, refinement decrease and steady residual≤1e−7. Also check primary-vortex grid location from TableV, wall values, Poisson residual and discrete divergence. Linked code: Re100 lid-driven cavity: Ghia centerline comparison; LBM Re100 cavity: actual2D fields and Ghia centerlines; Nonperiodic wall MMS: velocity, shear and pressure operator. Scope of linked resources: March a real nonperiodic 2D viscous incompressible solver to steady state on 17/33/65 node grids and compare against original Ghia centerlines. Retain streamlines, grid vortex center, true PDE residual and discrete divergence. Linked figures: Re100 lid-driven cavity; Manufactured incompressible flow with nonperiodic walls; Re100 lid-driven cavity: Ghia centerline comparison; Nonperiodic wall MMS: velocity, shear and pressure operator. Scope of linked resources: Representative test-problem figure; the problem page records conditions and provenance."
     },
+    "discovery_description_sources": [
+      "/atlas/name",
+      "/atlas/records/0/resource_navigation/groups/methods",
+      "/atlas/records/0/resource_navigation/groups/methods",
+      "/atlas/records/0/resource_navigation/groups/equations",
+      "/atlas/records/0/resource_navigation/groups/equations",
+      "/atlas/records/0/resource_navigation/groups/references",
+      "/atlas/records/0/resource_navigation/groups/references",
+      "/atlas/records/0/resource_navigation/groups/code",
+      "/atlas/records/0/resource_navigation/groups/code",
+      "/atlas/records/0/resource_navigation/groups/figures",
+      "/atlas/records/0/resource_navigation/groups/figures"
+    ],
     "legacy_id": "validation-wall-flow",
     "metadata_author_scope": "Authors/contact describe the atlas metadata, not authorship of third-party publications or software.",
     "missing_metadata": [
@@ -18,6 +31,9 @@
     "name": {
       "en": "Nonperiodic walls: cavity and manufactured flow",
       "ja": "非周期壁面：キャビティと製造解"
+    },
+    "original_metadata_description": {
+      "en": "Source-preserving metadata for chapter validation-wall-flow. See the original record for evidence and limitations."
     },
     "records": [
       {
@@ -718,7 +734,7 @@
     },
     "verification_scope": "Metadata conversion only. Saved results are inherited evidence; no new scientific execution or full-text review."
   },
-  "description": "Metadata record describing an atlas chapter resource. Source-preserving metadata for chapter validation-wall-flow. See the original record for evidence and limitations.",
+  "description": "NaN metadata entry for the chapter \"Nonperiodic walls: cavity and manufactured flow\". Linked methods: Centered spatial difference; Heun / SSPRK(2,2); D2Q9–BGK collision and streaming; Centered spatial difference; Heun / SSPRK(2,2); Centered spatial difference; Heun / SSPRK(2,2). Scope of linked resources: Advance vorticity transport with centered differences and Heun. Each stage solves−Delta_h psi=omega using a nonperiodic Dirichlet DST, then formsu=psi_y,v=−psi_x. Use local first-order Thom wall vorticity; this is an independent method, not Ghia CSI-MG or its higher-order wall formula. Linked equations: Incompressible Navier–Stokes; Isothermal lattice BGK; Forced incompressible flow and wall manufactured solutions; Forced incompressible flow and wall manufactured solutions; This execution’s formulation and conditions; Incompressible Navier–Stokes; This execution’s formulation and conditions. Scope of linked resources: Representative constant-density/viscosity flow. In addition to periodic2D MAC projection/Taylor–Green, a separate release verifies a pressure-eliminated nonperiodic Re100 cavity. Dimensionless unit square, viscosity.01, lid speed1, Re100. Top interior nodes haveu1; other walls and all four corners have zero velocity. Psi0 on every wall; initial interior vorticity0. Reapply Thom wall vorticity at every Heun stage. Linked references: Re100 lid-driven cavity — references and comparison conditions; Ghia Re100: original finite-grid velocity centerlines; LBM Re100 cavity: actual2D fields and Ghia centerlines; Manufactured incompressible flow with nonperiodic walls — references and comparison conditions; Wall manufactured solution: polynomial velocity and separate pressure operator; Ghia Re100: original finite-grid velocity centerlines; Wall manufactured solution: polynomial velocity and separate pressure operator; Re100 lid-driven cavity: Ghia centerline comparison — references and checks; Ghia Re100: original finite-grid velocity centerlines; LBM Re100 cavity: actual2D fields and Ghia centerlines; Nonperiodic wall MMS: velocity, shear and pressure operator — references and checks; Wall manufactured solution: polynomial velocity and separate pressure operator. Scope of linked resources: Freeze21 pytest checks and94group gates. Linearly interpolate to17points per velocity transcribed after direct visual reading of original TablesI/II, printed398–399. Require finest component maximum errors≤.03, refinement decrease and steady residual≤1e−7. Also check primary-vortex grid location from TableV, wall values, Poisson residual and discrete divergence. Linked code: Re100 lid-driven cavity: Ghia centerline comparison; LBM Re100 cavity: actual2D fields and Ghia centerlines; Nonperiodic wall MMS: velocity, shear and pressure operator. Scope of linked resources: March a real nonperiodic 2D viscous incompressible solver to steady state on 17/33/65 node grids and compare against original Ghia centerlines. Retain streamlines, grid vortex center, true PDE residual and discrete divergence. Linked figures: Re100 lid-driven cavity; Manufactured incompressible flow with nonperiodic walls; Re100 lid-driven cavity: Ghia centerline comparison; Nonperiodic wall MMS: velocity, shear and pressure operator. Scope of linked resources: Representative test-problem figure; the problem page records conditions and provenance.",
   "developed_by": [
     "Hiroshi Koyama (NaN metadata)"
   ],
@@ -731,6 +747,12 @@
         "access_level": "Open"
       }
     },
+    "citation": {
+      "scope": "Metadata entry; underlying sources retain their own authorship and citations.",
+      "title": "Nonperiodic walls: cavity and manufactured flow",
+      "url": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#nma-chapter-validation-wall-flow"
+    },
+    "coverage": "Resource metadata for chapter validation-wall-flow. Original Japanese/English records and scientific evidence scope are retained.",
     "discoverability": {
       "authors": [
         {
@@ -793,12 +815,13 @@
         "updated_date": "2026-12-21"
       },
       "dataset_description": {
-        "dataset_summary": "Metadata record for chapter validation-wall-flow. Original scientific scope and rights are retained.",
+        "dataset_summary": "NaN metadata entry for the chapter \"Nonperiodic walls: cavity and manufactured flow\". Linked methods: Centered spatial difference; Heun / SSPRK(2,2); D2Q9–BGK collision and streaming; Centered spatial difference; Heun / SSPRK(2,2); Centered spatial difference; Heun / SSPRK(2,2). Scope of linked resources: Advance vorticity transport with centered differences and Heun. Each stage solves−Delta_h psi=omega using a nonperiodic Dirichlet DST, then formsu=psi_y,v=−psi_x. Use local first-order Thom wall vorticity; this is an independent method, not Ghia CSI-MG or its higher-order wall formula. Linked equations: Incompressible Navier–Stokes; Isothermal lattice BGK; Forced incompressible flow and wall manufactured solutions; Forced incompressible flow and wall manufactured solutions; This execution’s formulation and conditions; Incompressible Navier–Stokes; This execution’s formulation and conditions. Scope of linked resources: Representative constant-density/viscosity flow. In addition to periodic2D MAC projection/Taylor–Green, a separate release verifies a pressure-eliminated nonperiodic Re100 cavity. Dimensionless unit square, viscosity.01, lid speed1, Re100. Top interior nodes haveu1; other walls and all four corners have zero velocity. Psi0 on every wall; initial interior vorticity0. Reapply Thom wall vorticity at every Heun stage. Linked references: Re100 lid-driven cavity — references and comparison conditions; Ghia Re100: original finite-grid velocity centerlines; LBM Re100 cavity: actual2D fields and Ghia centerlines; Manufactured incompressible flow with nonperiodic walls — references and comparison conditions; Wall manufactured solution: polynomial velocity and separate pressure operator; Ghia Re100: original finite-grid velocity centerlines; Wall manufactured solution: polynomial velocity and separate pressure operator; Re100 lid-driven cavity: Ghia centerline comparison — references and checks; Ghia Re100: original finite-grid velocity centerlines; LBM Re100 cavity: actual2D fields and Ghia centerlines; Nonperiodic wall MMS: velocity, shear and pressure operator — references and checks; Wall manufactured solution: polynomial velocity and separate pressure operator. Scope of linked resources: Freeze21 pytest checks and94group gates. Linearly interpolate to17points per velocity transcribed after direct visual reading of original TablesI/II, printed398–399. Require finest component maximum errors≤.03, refinement decrease and steady residual≤1e−7. Also check primary-vortex grid location from TableV, wall values, Poisson residual and discrete divergence. Linked code: Re100 lid-driven cavity: Ghia centerline comparison; LBM Re100 cavity: actual2D fields and Ghia centerlines; Nonperiodic wall MMS: velocity, shear and pressure operator. Scope of linked resources: March a real nonperiodic 2D viscous incompressible solver to steady state on 17/33/65 node grids and compare against original Ghia centerlines. Retain streamlines, grid vortex center, true PDE residual and discrete divergence. Linked figures: Re100 lid-driven cavity; Manufactured incompressible flow with nonperiodic walls; Re100 lid-driven cavity: Ghia centerline comparison; Nonperiodic wall MMS: velocity, shear and pressure operator. Scope of linked resources: Representative test-problem figure; the problem page records conditions and provenance.",
         "keywords": [
           "chapter",
           "validation-wall-flow",
           "非周期壁面：キャビティと製造解",
-          "Nonperiodic walls: cavity and manufactured flow"
+          "Nonperiodic walls: cavity and manufactured flow",
+          "nma-chapter-validation-wall-flow"
         ]
       },
       "dataset_publisher": {
@@ -828,12 +851,36 @@
         "state": "Published"
       }
     },
+    "encoding": "UTF-8",
+    "formats": [
+      "JSON",
+      "Markdown"
+    ],
+    "product_type": "Data",
+    "schema_fields": [
+      "xCard",
+      "id",
+      "name",
+      "description",
+      "science",
+      "keywords",
+      "developed_by",
+      "persistent_id",
+      "relationships",
+      "io_contract",
+      "extension",
+      "atlas"
+    ],
     "supports_accessibility": "Yes",
     "supports_ai_usability": "No",
     "supports_discoverability": "Yes",
     "supports_governed_use": "No",
     "supports_interoperability": "No",
-    "supports_reusability": "No"
+    "supports_reusability": "No",
+    "use_governance": {
+      "policy_url": "https://hrkoyama.github.io/rights/",
+      "scope": "Consult original per-resource terms before reuse. No blanket permission for AI training or third-party redistribution is inferred."
+    }
   },
   "id": "nma-chapter-validation-wall-flow",
   "io_contract": {
@@ -854,11 +901,21 @@
     "chapter",
     "validation-wall-flow",
     "非周期壁面：キャビティと製造解",
-    "Nonperiodic walls: cavity and manufactured flow"
+    "Nonperiodic walls: cavity and manufactured flow",
+    "nma-chapter-validation-wall-flow"
   ],
   "last_updated": "2026-12-21",
+  "license": {
+    "name": "Per-resource terms; no blanket license asserted",
+    "spdx_id": "NOASSERTION",
+    "url": "https://hrkoyama.github.io/rights/"
+  },
   "name": "Nonperiodic walls: cavity and manufactured flow",
   "persistent_id": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#nma-chapter-validation-wall-flow",
+  "provider": {
+    "organization": "NaN — Numerical Methods Atlas",
+    "url": "https://hrkoyama.github.io/numerical-methods-atlas/"
+  },
   "relationships": [],
   "science": [
     "applied-mathematics",
@@ -875,7 +932,7 @@
 
 # Nonperiodic walls: cavity and manufactured flow
 
-Metadata record describing an atlas chapter resource. Source-preserving metadata for chapter validation-wall-flow. See the original record for evidence and limitations.
+NaN metadata entry for the chapter "Nonperiodic walls: cavity and manufactured flow". Linked methods: Centered spatial difference; Heun / SSPRK(2,2); D2Q9–BGK collision and streaming; Centered spatial difference; Heun / SSPRK(2,2); Centered spatial difference; Heun / SSPRK(2,2). Scope of linked resources: Advance vorticity transport with centered differences and Heun. Each stage solves−Delta_h psi=omega using a nonperiodic Dirichlet DST, then formsu=psi_y,v=−psi_x. Use local first-order Thom wall vorticity; this is an independent method, not Ghia CSI-MG or its higher-order wall formula. Linked equations: Incompressible Navier–Stokes; Isothermal lattice BGK; Forced incompressible flow and wall manufactured solutions; Forced incompressible flow and wall manufactured solutions; This execution’s formulation and conditions; Incompressible Navier–Stokes; This execution’s formulation and conditions. Scope of linked resources: Representative constant-density/viscosity flow. In addition to periodic2D MAC projection/Taylor–Green, a separate release verifies a pressure-eliminated nonperiodic Re100 cavity. Dimensionless unit square, viscosity.01, lid speed1, Re100. Top interior nodes haveu1; other walls and all four corners have zero velocity. Psi0 on every wall; initial interior vorticity0. Reapply Thom wall vorticity at every Heun stage. Linked references: Re100 lid-driven cavity — references and comparison conditions; Ghia Re100: original finite-grid velocity centerlines; LBM Re100 cavity: actual2D fields and Ghia centerlines; Manufactured incompressible flow with nonperiodic walls — references and comparison conditions; Wall manufactured solution: polynomial velocity and separate pressure operator; Ghia Re100: original finite-grid velocity centerlines; Wall manufactured solution: polynomial velocity and separate pressure operator; Re100 lid-driven cavity: Ghia centerline comparison — references and checks; Ghia Re100: original finite-grid velocity centerlines; LBM Re100 cavity: actual2D fields and Ghia centerlines; Nonperiodic wall MMS: velocity, shear and pressure operator — references and checks; Wall manufactured solution: polynomial velocity and separate pressure operator. Scope of linked resources: Freeze21 pytest checks and94group gates. Linearly interpolate to17points per velocity transcribed after direct visual reading of original TablesI/II, printed398–399. Require finest component maximum errors≤.03, refinement decrease and steady residual≤1e−7. Also check primary-vortex grid location from TableV, wall values, Poisson residual and discrete divergence. Linked code: Re100 lid-driven cavity: Ghia centerline comparison; LBM Re100 cavity: actual2D fields and Ghia centerlines; Nonperiodic wall MMS: velocity, shear and pressure operator. Scope of linked resources: March a real nonperiodic 2D viscous incompressible solver to steady state on 17/33/65 node grids and compare against original Ghia centerlines. Retain streamlines, grid vortex center, true PDE residual and discrete divergence. Linked figures: Re100 lid-driven cavity; Manufactured incompressible flow with nonperiodic walls; Re100 lid-driven cavity: Ghia centerline comparison; Nonperiodic wall MMS: velocity, shear and pressure operator. Scope of linked resources: Representative test-problem figure; the problem page records conditions and provenance.
 
 ## Identity and scope
 

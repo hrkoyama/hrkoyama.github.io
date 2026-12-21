@@ -2,9 +2,14 @@
 {
   "atlas": {
     "description": {
-      "en": "Compare shock–density-wave interaction against separately executed Athena++ reference data rather than a finer grid of the same Python code.",
+      "en": "Metadata record describing an atlas case resource. Compare shock–density-wave interaction against separately executed Athena++ reference data rather than a finer grid of the same Python code. These additional validation supplements are managed separately from the common 22-example registry. Receipts cover independent ZIP extraction, tests and every fixed input within each group. Changes of settings, methods or step sizes do not add independent physical problems. gamma=1.4, [-5,5], t=1.8. For x<-4, (rho,u,p)=(3.857143,2.629369,10.33333); to the right rho=1+0.2sin5x,u=0,p=1.",
       "ja": "衝撃波と密度正弦波の相互作用を、同じPython実装の細格子ではなく、別に実行したAthena++の参照と照合します。"
     },
+    "discovery_description_sources": [
+      "/atlas/name",
+      "/atlas/records/0/scope",
+      "/atlas/records/0/assumptions"
+    ],
     "identity": {
       "current_revision": "00",
       "id": "NMA-C-000151",
@@ -83,6 +88,10 @@
     "name": {
       "en": "Shu–Osher: independent reference and mesh refinement",
       "ja": "Shu–Osher：独立参照と格子収束"
+    },
+    "original_metadata_description": {
+      "en": "Compare shock–density-wave interaction against separately executed Athena++ reference data rather than a finer grid of the same Python code.",
+      "ja": "衝撃波と密度正弦波の相互作用を、同じPython実装の細格子ではなく、別に実行したAthena++の参照と照合します。"
     },
     "records": [
       {
@@ -1277,7 +1286,7 @@
     },
     "verification_scope": "Metadata conversion only. Saved results are inherited evidence; no new scientific execution or full-text review."
   },
-  "description": "Metadata record describing an atlas case resource. Compare shock–density-wave interaction against separately executed Athena++ reference data rather than a finer grid of the same Python code.",
+  "description": "Metadata record describing an atlas case resource. Compare shock–density-wave interaction against separately executed Athena++ reference data rather than a finer grid of the same Python code. These additional validation supplements are managed separately from the common 22-example registry. Receipts cover independent ZIP extraction, tests and every fixed input within each group. Changes of settings, methods or step sizes do not add independent physical problems. gamma=1.4, [-5,5], t=1.8. For x<-4, (rho,u,p)=(3.857143,2.629369,10.33333); to the right rho=1+0.2sin5x,u=0,p=1.",
   "developed_by": [
     "Hiroshi Koyama (NaN metadata)"
   ],
@@ -1290,6 +1299,12 @@
         "access_level": "Open"
       }
     },
+    "citation": {
+      "scope": "Metadata entry; underlying sources retain their own authorship and citations.",
+      "title": "Shu–Osher: independent reference and mesh refinement",
+      "url": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#NMA-C-000151"
+    },
+    "coverage": "Resource metadata for case shu-independent. Original Japanese/English records and scientific evidence scope are retained.",
     "discoverability": {
       "authors": [
         {
@@ -1352,13 +1367,14 @@
         "updated_date": "2026-12-21"
       },
       "dataset_description": {
-        "dataset_summary": "Metadata record for case shu-independent. Original scientific scope and rights are retained.",
+        "dataset_summary": "Metadata record describing an atlas case resource. Compare shock–density-wave interaction against separately executed Athena++ reference data rather than a finer grid of the same Python code. These additional validation supplements are managed separately from the common 22-example registry. Receipts cover independent ZIP extraction, tests and every fixed input within each group. Changes of settings, methods or step sizes do not add independent physical problems. gamma=1.4, [-5,5], t=1.8. For x<-4, (rho,u,p)=(3.857143,2.629369,10.33333); to the right rho=1+0.2sin5x,u=0,p=1.",
         "keywords": [
           "case",
           "shu-independent",
           "Shu–Osher：独立参照と格子収束",
           "Shu–Osher: independent reference and mesh refinement",
-          "muscl"
+          "muscl",
+          "NMA-C-000151"
         ]
       },
       "dataset_publisher": {
@@ -1388,12 +1404,36 @@
         "state": "Published"
       }
     },
+    "encoding": "UTF-8",
+    "formats": [
+      "JSON",
+      "Markdown"
+    ],
+    "product_type": "Data",
+    "schema_fields": [
+      "xCard",
+      "id",
+      "name",
+      "description",
+      "science",
+      "keywords",
+      "developed_by",
+      "persistent_id",
+      "relationships",
+      "io_contract",
+      "extension",
+      "atlas"
+    ],
     "supports_accessibility": "Yes",
     "supports_ai_usability": "No",
     "supports_discoverability": "Yes",
     "supports_governed_use": "No",
     "supports_interoperability": "No",
-    "supports_reusability": "No"
+    "supports_reusability": "No",
+    "use_governance": {
+      "policy_url": "https://hrkoyama.github.io/rights/",
+      "scope": "Consult original per-resource terms before reuse. No blanket permission for AI training or third-party redistribution is inferred."
+    }
   },
   "id": "NMA-C-000151",
   "io_contract": {
@@ -1415,11 +1455,21 @@
     "shu-independent",
     "Shu–Osher：独立参照と格子収束",
     "Shu–Osher: independent reference and mesh refinement",
-    "muscl"
+    "muscl",
+    "NMA-C-000151"
   ],
   "last_updated": "2026-12-21",
+  "license": {
+    "name": "Per-resource terms; no blanket license asserted",
+    "spdx_id": "NOASSERTION",
+    "url": "https://hrkoyama.github.io/rights/"
+  },
   "name": "Shu–Osher: independent reference and mesh refinement",
   "persistent_id": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#NMA-C-000151",
+  "provider": {
+    "organization": "NaN — Numerical Methods Atlas",
+    "url": "https://hrkoyama.github.io/numerical-methods-atlas/"
+  },
   "relationships": [
     {
       "target": "NMA-P-000141",
@@ -1452,7 +1502,7 @@
 
 # Shu–Osher: independent reference and mesh refinement
 
-Metadata record describing an atlas case resource. Compare shock–density-wave interaction against separately executed Athena++ reference data rather than a finer grid of the same Python code.
+Metadata record describing an atlas case resource. Compare shock–density-wave interaction against separately executed Athena++ reference data rather than a finer grid of the same Python code. These additional validation supplements are managed separately from the common 22-example registry. Receipts cover independent ZIP extraction, tests and every fixed input within each group. Changes of settings, methods or step sizes do not add independent physical problems. gamma=1.4, [-5,5], t=1.8. For x<-4, (rho,u,p)=(3.857143,2.629369,10.33333); to the right rho=1+0.2sin5x,u=0,p=1.
 
 ## Identity and scope
 

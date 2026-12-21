@@ -2,9 +2,13 @@
 {
   "atlas": {
     "description": {
-      "en": "Construct directional dissipation using a velocity-jump frame. Distinguish Ren (2003), Nishikawa–Kitamura (2008) and related Roe–Nishikawa et al. (2005) research, and state the scope of the published HLLE/Roe experiment.",
+      "en": "Metadata record describing an atlas method resource. Construct directional dissipation using a velocity-jump frame. Distinguish Ren (2003), Nishikawa–Kitamura (2008) and related Roe–Nishikawa et al. (2005) research, and state the scope of the published HLLE/Roe experiment. See the chapter and implementation for equations, boundaries and checked scope. Educational examples are not complete general-purpose solvers.",
       "ja": "速度差に合わせた方向と直交方向で散逸を組む回転ハイブリッド法。Ren（2003）、西川–北村（2008）、Roe・西川ら（2005）の関連研究を区別し、公開HLLE/Roe実験の範囲を明示します。"
     },
+    "discovery_description_sources": [
+      "/atlas/name",
+      "/atlas/records/0/limitations"
+    ],
     "legacy_id": "rotated-hybrid",
     "metadata_author_scope": "Authors/contact describe the atlas metadata, not authorship of third-party publications or software.",
     "missing_metadata": [
@@ -19,6 +23,10 @@
     "name": {
       "en": "Rotated-hybrid Riemann solver",
       "ja": "回転ハイブリッド・リーマンソルバー"
+    },
+    "original_metadata_description": {
+      "en": "Construct directional dissipation using a velocity-jump frame. Distinguish Ren (2003), Nishikawa–Kitamura (2008) and related Roe–Nishikawa et al. (2005) research, and state the scope of the published HLLE/Roe experiment.",
+      "ja": "速度差に合わせた方向と直交方向で散逸を組む回転ハイブリッド法。Ren（2003）、西川–北村（2008）、Roe・西川ら（2005）の関連研究を区別し、公開HLLE/Roe実験の範囲を明示します。"
     },
     "records": [
       {
@@ -110,7 +118,7 @@
     },
     "verification_scope": "Metadata conversion only. Saved results are inherited evidence; no new scientific execution or full-text review."
   },
-  "description": "Metadata record describing an atlas method resource. Construct directional dissipation using a velocity-jump frame. Distinguish Ren (2003), Nishikawa–Kitamura (2008) and related Roe–Nishikawa et al. (2005) research, and state the scope of the published HLLE/Roe experiment.",
+  "description": "Metadata record describing an atlas method resource. Construct directional dissipation using a velocity-jump frame. Distinguish Ren (2003), Nishikawa–Kitamura (2008) and related Roe–Nishikawa et al. (2005) research, and state the scope of the published HLLE/Roe experiment. See the chapter and implementation for equations, boundaries and checked scope. Educational examples are not complete general-purpose solvers.",
   "developed_by": [
     "Hiroshi Koyama (NaN metadata)"
   ],
@@ -123,6 +131,12 @@
         "access_level": "Open"
       }
     },
+    "citation": {
+      "scope": "Metadata entry; underlying sources retain their own authorship and citations.",
+      "title": "Rotated-hybrid Riemann solver",
+      "url": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#nma-method-rotated-hybrid"
+    },
+    "coverage": "Resource metadata for method rotated-hybrid. Original Japanese/English records and scientific evidence scope are retained.",
     "discoverability": {
       "authors": [
         {
@@ -185,7 +199,7 @@
         "updated_date": "2026-12-21"
       },
       "dataset_description": {
-        "dataset_summary": "Metadata record for method rotated-hybrid. Original scientific scope and rights are retained.",
+        "dataset_summary": "Metadata record describing an atlas method resource. Construct directional dissipation using a velocity-jump frame. Distinguish Ren (2003), Nishikawa–Kitamura (2008) and related Roe–Nishikawa et al. (2005) research, and state the scope of the published HLLE/Roe experiment. See the chapter and implementation for equations, boundaries and checked scope. Educational examples are not complete general-purpose solvers.",
         "keywords": [
           "method",
           "rotated-hybrid",
@@ -194,7 +208,8 @@
           "rotated Riemann solver",
           "rotated hybrid Riemann solver",
           "回転リーマンソルバー",
-          "rotated-hybrid solver"
+          "rotated-hybrid solver",
+          "nma-method-rotated-hybrid"
         ]
       },
       "dataset_publisher": {
@@ -224,12 +239,36 @@
         "state": "Published"
       }
     },
+    "encoding": "UTF-8",
+    "formats": [
+      "JSON",
+      "Markdown"
+    ],
+    "product_type": "Data",
+    "schema_fields": [
+      "xCard",
+      "id",
+      "name",
+      "description",
+      "science",
+      "keywords",
+      "developed_by",
+      "persistent_id",
+      "relationships",
+      "io_contract",
+      "extension",
+      "atlas"
+    ],
     "supports_accessibility": "Yes",
     "supports_ai_usability": "No",
     "supports_discoverability": "Yes",
     "supports_governed_use": "No",
     "supports_interoperability": "No",
-    "supports_reusability": "No"
+    "supports_reusability": "No",
+    "use_governance": {
+      "policy_url": "https://hrkoyama.github.io/rights/",
+      "scope": "Consult original per-resource terms before reuse. No blanket permission for AI training or third-party redistribution is inferred."
+    }
   },
   "id": "nma-method-rotated-hybrid",
   "io_contract": {
@@ -254,11 +293,21 @@
     "rotated Riemann solver",
     "rotated hybrid Riemann solver",
     "回転リーマンソルバー",
-    "rotated-hybrid solver"
+    "rotated-hybrid solver",
+    "nma-method-rotated-hybrid"
   ],
   "last_updated": "2026-12-21",
+  "license": {
+    "name": "Per-resource terms; no blanket license asserted",
+    "spdx_id": "NOASSERTION",
+    "url": "https://hrkoyama.github.io/rights/"
+  },
   "name": "Rotated-hybrid Riemann solver",
   "persistent_id": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#nma-method-rotated-hybrid",
+  "provider": {
+    "organization": "NaN — Numerical Methods Atlas",
+    "url": "https://hrkoyama.github.io/numerical-methods-atlas/"
+  },
   "relationships": [],
   "science": [
     "applied-mathematics",
@@ -275,7 +324,7 @@
 
 # Rotated-hybrid Riemann solver
 
-Metadata record describing an atlas method resource. Construct directional dissipation using a velocity-jump frame. Distinguish Ren (2003), Nishikawa–Kitamura (2008) and related Roe–Nishikawa et al. (2005) research, and state the scope of the published HLLE/Roe experiment.
+Metadata record describing an atlas method resource. Construct directional dissipation using a velocity-jump frame. Distinguish Ren (2003), Nishikawa–Kitamura (2008) and related Roe–Nishikawa et al. (2005) research, and state the scope of the published HLLE/Roe experiment. See the chapter and implementation for equations, boundaries and checked scope. Educational examples are not complete general-purpose solvers.
 
 ## Identity and scope
 

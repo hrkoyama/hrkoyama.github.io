@@ -2,8 +2,17 @@
 {
   "atlas": {
     "description": {
-      "en": "Source-preserving metadata for reference-solution dispersive-grazing-pml. See the original record for evidence and limitations."
+      "en": "NaN metadata entry for the reference solution \"Isolated same-grid reference for a long grazing dispersive packet\". The homogeneous Lorentz medium continues through the PML: epsilon_inf = 1, delta_epsilon = 0.2, omega_0 = 12, gamma = 0 or 0.005. An Ez-polarized finite-kx Gaussian has carrier omega = 6 and central phase angle 80 degrees. Joint grid/layer refinement uses peaks 6/9/12 on 512/768/1024 cells; the normal control uses 6 and damped fine companion 12. Final time is 700. An independent 5 × 5 no-PML Fourier update matrix solves the constitutive block by LU instead of the primary scalar elimination, then propagates its eigenmodes. Compare periodic boxes of length 2048 and 4096 at every requested native point and time before cache use. The same discretization and initialization intentionally isolate boundary error from bulk dispersion; this is not an independent continuum time integrator. A separate continuum scalar root is only a carrier-dispersion diagnostic. Small operator checks and finite long trajectories are not a general dispersive-PML stability proof. The revised family changes grid and layer strength together; it is not a fixed-PML spatial-order test. The first fixed-peak experiment and its two unmet ratio gates remain retained. Reference type: numerical-reference. Model identifier: maxwell-lorentz. Reference formula: \\widehat U^n(k_x)=M(k_x,\\Delta t)^n\\widehat U^0(k_x),\\quad K_y=2\\sin(k_y\\Delta y/2)/\\Delta y. Published parameters: {\"angle_degrees\": 80.0, \"carrier\": 6.0, \"cells\": [512, 768, 1024], \"center\": 32.0, \"courant\": 0.6, \"damping_companion_gamma\": 0.005, \"envelope_sigma_x\": 4.0, \"final_time\": 700.0, \"id\": \"dispersive-grazing-pml\", \"length\": 64.0, \"material\": {\"delta_epsilon\": 0.2, \"epsilon_inf\": 1.0, \"gamma\": 0.0, \"omega0\": 12.0, \"sigma\": 0.0}, \"memory\": \"trapezoidal derivative filter; independent new variant; old endpoint-held source unchanged\", \"normal_control_cells\": 512, \"ny\": [16, 24, 32], \"pml_order\": 3, \"pml_peak\": 6.0, \"pml_peak_by_cells\": {\"1024\": 12.0, \"512\": 6.0, \"768\": 9.0}, \"pml_thickness\": 12.0, \"reference_frequency_scope\": \"Finite Gaussian kx-band carrier80deg, not a strictly monochromatic80deg or5.98-6.02-only packet\", \"reference_lengths\": [2048.0, 4096.0], \"snapshots\": 5, \"spectral_cutoff_sigma\": 9.0}."
     },
+    "discovery_description_sources": [
+      "/atlas/name",
+      "/atlas/records/0/assumptions",
+      "/atlas/records/0/reference_scope",
+      "/atlas/records/0/kind",
+      "/atlas/records/0/model",
+      "/atlas/records/0/formula",
+      "/atlas/records/0/parameters"
+    ],
     "legacy_id": "dispersive-grazing-pml",
     "metadata_author_scope": "Authors/contact describe the atlas metadata, not authorship of third-party publications or software.",
     "missing_metadata": [
@@ -18,6 +27,9 @@
     "name": {
       "en": "Isolated same-grid reference for a long grazing dispersive packet",
       "ja": "浅角度分散波束の長時間・同格子孤立境界参照"
+    },
+    "original_metadata_description": {
+      "en": "Source-preserving metadata for reference-solution dispersive-grazing-pml. See the original record for evidence and limitations."
     },
     "records": [
       {
@@ -209,7 +221,7 @@
     },
     "verification_scope": "Metadata conversion only. Saved results are inherited evidence; no new scientific execution or full-text review."
   },
-  "description": "Metadata record describing an atlas reference-solution resource. Source-preserving metadata for reference-solution dispersive-grazing-pml. See the original record for evidence and limitations.",
+  "description": "NaN metadata entry for the reference solution \"Isolated same-grid reference for a long grazing dispersive packet\". The homogeneous Lorentz medium continues through the PML: epsilon_inf = 1, delta_epsilon = 0.2, omega_0 = 12, gamma = 0 or 0.005. An Ez-polarized finite-kx Gaussian has carrier omega = 6 and central phase angle 80 degrees. Joint grid/layer refinement uses peaks 6/9/12 on 512/768/1024 cells; the normal control uses 6 and damped fine companion 12. Final time is 700. An independent 5 × 5 no-PML Fourier update matrix solves the constitutive block by LU instead of the primary scalar elimination, then propagates its eigenmodes. Compare periodic boxes of length 2048 and 4096 at every requested native point and time before cache use. The same discretization and initialization intentionally isolate boundary error from bulk dispersion; this is not an independent continuum time integrator. A separate continuum scalar root is only a carrier-dispersion diagnostic. Small operator checks and finite long trajectories are not a general dispersive-PML stability proof. The revised family changes grid and layer strength together; it is not a fixed-PML spatial-order test. The first fixed-peak experiment and its two unmet ratio gates remain retained. Reference type: numerical-reference. Model identifier: maxwell-lorentz. Reference formula: \\widehat U^n(k_x)=M(k_x,\\Delta t)^n\\widehat U^0(k_x),\\quad K_y=2\\sin(k_y\\Delta y/2)/\\Delta y. Published parameters: {\"angle_degrees\": 80.0, \"carrier\": 6.0, \"cells\": [512, 768, 1024], \"center\": 32.0, \"courant\": 0.6, \"damping_companion_gamma\": 0.005, \"envelope_sigma_x\": 4.0, \"final_time\": 700.0, \"id\": \"dispersive-grazing-pml\", \"length\": 64.0, \"material\": {\"delta_epsilon\": 0.2, \"epsilon_inf\": 1.0, \"gamma\": 0.0, \"omega0\": 12.0, \"sigma\": 0.0}, \"memory\": \"trapezoidal derivative filter; independent new variant; old endpoint-held source unchanged\", \"normal_control_cells\": 512, \"ny\": [16, 24, 32], \"pml_order\": 3, \"pml_peak\": 6.0, \"pml_peak_by_cells\": {\"1024\": 12.0, \"512\": 6.0, \"768\": 9.0}, \"pml_thickness\": 12.0, \"reference_frequency_scope\": \"Finite Gaussian kx-band carrier80deg, not a strictly monochromatic80deg or5.98-6.02-only packet\", \"reference_lengths\": [2048.0, 4096.0], \"snapshots\": 5, \"spectral_cutoff_sigma\": 9.0}.",
   "developed_by": [
     "Hiroshi Koyama (NaN metadata)"
   ],
@@ -222,6 +234,12 @@
         "access_level": "Open"
       }
     },
+    "citation": {
+      "scope": "Metadata entry; underlying sources retain their own authorship and citations.",
+      "title": "Isolated same-grid reference for a long grazing dispersive packet",
+      "url": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#nma-reference-solution-dispersive-grazing-pml"
+    },
+    "coverage": "Resource metadata for reference-solution dispersive-grazing-pml. Original Japanese/English records and scientific evidence scope are retained.",
     "discoverability": {
       "authors": [
         {
@@ -284,12 +302,13 @@
         "updated_date": "2026-12-21"
       },
       "dataset_description": {
-        "dataset_summary": "Metadata record for reference-solution dispersive-grazing-pml. Original scientific scope and rights are retained.",
+        "dataset_summary": "NaN metadata entry for the reference solution \"Isolated same-grid reference for a long grazing dispersive packet\". The homogeneous Lorentz medium continues through the PML: epsilon_inf = 1, delta_epsilon = 0.2, omega_0 = 12, gamma = 0 or 0.005. An Ez-polarized finite-kx Gaussian has carrier omega = 6 and central phase angle 80 degrees. Joint grid/layer refinement uses peaks 6/9/12 on 512/768/1024 cells; the normal control uses 6 and damped fine companion 12. Final time is 700. An independent 5 × 5 no-PML Fourier update matrix solves the constitutive block by LU instead of the primary scalar elimination, then propagates its eigenmodes. Compare periodic boxes of length 2048 and 4096 at every requested native point and time before cache use. The same discretization and initialization intentionally isolate boundary error from bulk dispersion; this is not an independent continuum time integrator. A separate continuum scalar root is only a carrier-dispersion diagnostic. Small operator checks and finite long trajectories are not a general dispersive-PML stability proof. The revised family changes grid and layer strength together; it is not a fixed-PML spatial-order test. The first fixed-peak experiment and its two unmet ratio gates remain retained. Reference type: numerical-reference. Model identifier: maxwell-lorentz. Reference formula: \\widehat U^n(k_x)=M(k_x,\\Delta t)^n\\widehat U^0(k_x),\\quad K_y=2\\sin(k_y\\Delta y/2)/\\Delta y. Published parameters: {\"angle_degrees\": 80.0, \"carrier\": 6.0, \"cells\": [512, 768, 1024], \"center\": 32.0, \"courant\": 0.6, \"damping_companion_gamma\": 0.005, \"envelope_sigma_x\": 4.0, \"final_time\": 700.0, \"id\": \"dispersive-grazing-pml\", \"length\": 64.0, \"material\": {\"delta_epsilon\": 0.2, \"epsilon_inf\": 1.0, \"gamma\": 0.0, \"omega0\": 12.0, \"sigma\": 0.0}, \"memory\": \"trapezoidal derivative filter; independent new variant; old endpoint-held source unchanged\", \"normal_control_cells\": 512, \"ny\": [16, 24, 32], \"pml_order\": 3, \"pml_peak\": 6.0, \"pml_peak_by_cells\": {\"1024\": 12.0, \"512\": 6.0, \"768\": 9.0}, \"pml_thickness\": 12.0, \"reference_frequency_scope\": \"Finite Gaussian kx-band carrier80deg, not a strictly monochromatic80deg or5.98-6.02-only packet\", \"reference_lengths\": [2048.0, 4096.0], \"snapshots\": 5, \"spectral_cutoff_sigma\": 9.0}.",
         "keywords": [
           "reference-solution",
           "dispersive-grazing-pml",
           "浅角度分散波束の長時間・同格子孤立境界参照",
-          "Isolated same-grid reference for a long grazing dispersive packet"
+          "Isolated same-grid reference for a long grazing dispersive packet",
+          "nma-reference-solution-dispersive-grazing-pml"
         ]
       },
       "dataset_publisher": {
@@ -319,12 +338,36 @@
         "state": "Published"
       }
     },
+    "encoding": "UTF-8",
+    "formats": [
+      "JSON",
+      "Markdown"
+    ],
+    "product_type": "Data",
+    "schema_fields": [
+      "xCard",
+      "id",
+      "name",
+      "description",
+      "science",
+      "keywords",
+      "developed_by",
+      "persistent_id",
+      "relationships",
+      "io_contract",
+      "extension",
+      "atlas"
+    ],
     "supports_accessibility": "Yes",
     "supports_ai_usability": "No",
     "supports_discoverability": "Yes",
     "supports_governed_use": "No",
     "supports_interoperability": "No",
-    "supports_reusability": "No"
+    "supports_reusability": "No",
+    "use_governance": {
+      "policy_url": "https://hrkoyama.github.io/rights/",
+      "scope": "Consult original per-resource terms before reuse. No blanket permission for AI training or third-party redistribution is inferred."
+    }
   },
   "id": "nma-reference-solution-dispersive-grazing-pml",
   "io_contract": {
@@ -345,11 +388,21 @@
     "reference-solution",
     "dispersive-grazing-pml",
     "浅角度分散波束の長時間・同格子孤立境界参照",
-    "Isolated same-grid reference for a long grazing dispersive packet"
+    "Isolated same-grid reference for a long grazing dispersive packet",
+    "nma-reference-solution-dispersive-grazing-pml"
   ],
   "last_updated": "2026-12-21",
+  "license": {
+    "name": "Per-resource terms; no blanket license asserted",
+    "spdx_id": "NOASSERTION",
+    "url": "https://hrkoyama.github.io/rights/"
+  },
   "name": "Isolated same-grid reference for a long grazing dispersive packet",
   "persistent_id": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#nma-reference-solution-dispersive-grazing-pml",
+  "provider": {
+    "organization": "NaN — Numerical Methods Atlas",
+    "url": "https://hrkoyama.github.io/numerical-methods-atlas/"
+  },
   "relationships": [],
   "science": [
     "applied-mathematics",
@@ -366,7 +419,7 @@
 
 # Isolated same-grid reference for a long grazing dispersive packet
 
-Metadata record describing an atlas reference-solution resource. Source-preserving metadata for reference-solution dispersive-grazing-pml. See the original record for evidence and limitations.
+NaN metadata entry for the reference solution "Isolated same-grid reference for a long grazing dispersive packet". The homogeneous Lorentz medium continues through the PML: epsilon_inf = 1, delta_epsilon = 0.2, omega_0 = 12, gamma = 0 or 0.005. An Ez-polarized finite-kx Gaussian has carrier omega = 6 and central phase angle 80 degrees. Joint grid/layer refinement uses peaks 6/9/12 on 512/768/1024 cells; the normal control uses 6 and damped fine companion 12. Final time is 700. An independent 5 × 5 no-PML Fourier update matrix solves the constitutive block by LU instead of the primary scalar elimination, then propagates its eigenmodes. Compare periodic boxes of length 2048 and 4096 at every requested native point and time before cache use. The same discretization and initialization intentionally isolate boundary error from bulk dispersion; this is not an independent continuum time integrator. A separate continuum scalar root is only a carrier-dispersion diagnostic. Small operator checks and finite long trajectories are not a general dispersive-PML stability proof. The revised family changes grid and layer strength together; it is not a fixed-PML spatial-order test. The first fixed-peak experiment and its two unmet ratio gates remain retained. Reference type: numerical-reference. Model identifier: maxwell-lorentz. Reference formula: \widehat U^n(k_x)=M(k_x,\Delta t)^n\widehat U^0(k_x),\quad K_y=2\sin(k_y\Delta y/2)/\Delta y. Published parameters: {"angle_degrees": 80.0, "carrier": 6.0, "cells": [512, 768, 1024], "center": 32.0, "courant": 0.6, "damping_companion_gamma": 0.005, "envelope_sigma_x": 4.0, "final_time": 700.0, "id": "dispersive-grazing-pml", "length": 64.0, "material": {"delta_epsilon": 0.2, "epsilon_inf": 1.0, "gamma": 0.0, "omega0": 12.0, "sigma": 0.0}, "memory": "trapezoidal derivative filter; independent new variant; old endpoint-held source unchanged", "normal_control_cells": 512, "ny": [16, 24, 32], "pml_order": 3, "pml_peak": 6.0, "pml_peak_by_cells": {"1024": 12.0, "512": 6.0, "768": 9.0}, "pml_thickness": 12.0, "reference_frequency_scope": "Finite Gaussian kx-band carrier80deg, not a strictly monochromatic80deg or5.98-6.02-only packet", "reference_lengths": [2048.0, 4096.0], "snapshots": 5, "spectral_cutoff_sigma": 9.0}.
 
 ## Identity and scope
 

@@ -2,9 +2,14 @@
 {
   "atlas": {
     "description": {
-      "en": "Assemble actual2D Neumann/Robin faces and compare the manufactured field and boundary flux.",
+      "en": "Metadata record describing an atlas case resource. Assemble actual2D Neumann/Robin faces and compare the manufactured field and boundary flux. These additional validation supplements are managed separately from the common 22-example registry. Receipts cover independent ZIP extraction, tests and every fixed input within each group. Changes of settings, methods or step sizes do not add independent physical problems. Unit square N16/32/64; cosine-plus-linear exact field. x walls Neumann±1; y walls analytic Robin alpha1,beta.5.",
       "ja": "2D PoissonのNeumann/Robin面を実際に組み、連続製造解と境界fluxを照合します。"
     },
+    "discovery_description_sources": [
+      "/atlas/name",
+      "/atlas/records/0/scope",
+      "/atlas/records/0/assumptions"
+    ],
     "identity": {
       "current_revision": "00",
       "id": "NMA-C-000123",
@@ -83,6 +88,10 @@
     "name": {
       "en": "2D mixed Robin MMS and boundary flux",
       "ja": "2D混合Robinの製造解と境界流束"
+    },
+    "original_metadata_description": {
+      "en": "Assemble actual2D Neumann/Robin faces and compare the manufactured field and boundary flux.",
+      "ja": "2D PoissonのNeumann/Robin面を実際に組み、連続製造解と境界fluxを照合します。"
     },
     "records": [
       {
@@ -1359,7 +1368,7 @@
     },
     "verification_scope": "Metadata conversion only. Saved results are inherited evidence; no new scientific execution or full-text review."
   },
-  "description": "Metadata record describing an atlas case resource. Assemble actual2D Neumann/Robin faces and compare the manufactured field and boundary flux.",
+  "description": "Metadata record describing an atlas case resource. Assemble actual2D Neumann/Robin faces and compare the manufactured field and boundary flux. These additional validation supplements are managed separately from the common 22-example registry. Receipts cover independent ZIP extraction, tests and every fixed input within each group. Changes of settings, methods or step sizes do not add independent physical problems. Unit square N16/32/64; cosine-plus-linear exact field. x walls Neumann±1; y walls analytic Robin alpha1,beta.5.",
   "developed_by": [
     "Hiroshi Koyama (NaN metadata)"
   ],
@@ -1372,6 +1381,12 @@
         "access_level": "Open"
       }
     },
+    "citation": {
+      "scope": "Metadata entry; underlying sources retain their own authorship and citations.",
+      "title": "2D mixed Robin MMS and boundary flux",
+      "url": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#NMA-C-000123"
+    },
+    "coverage": "Resource metadata for case poisson-robin. Original Japanese/English records and scientific evidence scope are retained.",
     "discoverability": {
       "authors": [
         {
@@ -1434,13 +1449,14 @@
         "updated_date": "2026-12-21"
       },
       "dataset_description": {
-        "dataset_summary": "Metadata record for case poisson-robin. Original scientific scope and rights are retained.",
+        "dataset_summary": "Metadata record describing an atlas case resource. Assemble actual2D Neumann/Robin faces and compare the manufactured field and boundary flux. These additional validation supplements are managed separately from the common 22-example registry. Receipts cover independent ZIP extraction, tests and every fixed input within each group. Changes of settings, methods or step sizes do not add independent physical problems. Unit square N16/32/64; cosine-plus-linear exact field. x walls Neumann±1; y walls analytic Robin alpha1,beta.5.",
         "keywords": [
           "case",
           "poisson-robin",
           "2D混合Robinの製造解と境界流束",
           "2D mixed Robin MMS and boundary flux",
-          "centered-difference"
+          "centered-difference",
+          "NMA-C-000123"
         ]
       },
       "dataset_publisher": {
@@ -1470,12 +1486,36 @@
         "state": "Published"
       }
     },
+    "encoding": "UTF-8",
+    "formats": [
+      "JSON",
+      "Markdown"
+    ],
+    "product_type": "Data",
+    "schema_fields": [
+      "xCard",
+      "id",
+      "name",
+      "description",
+      "science",
+      "keywords",
+      "developed_by",
+      "persistent_id",
+      "relationships",
+      "io_contract",
+      "extension",
+      "atlas"
+    ],
     "supports_accessibility": "Yes",
     "supports_ai_usability": "No",
     "supports_discoverability": "Yes",
     "supports_governed_use": "No",
     "supports_interoperability": "No",
-    "supports_reusability": "No"
+    "supports_reusability": "No",
+    "use_governance": {
+      "policy_url": "https://hrkoyama.github.io/rights/",
+      "scope": "Consult original per-resource terms before reuse. No blanket permission for AI training or third-party redistribution is inferred."
+    }
   },
   "id": "NMA-C-000123",
   "io_contract": {
@@ -1497,11 +1537,21 @@
     "poisson-robin",
     "2D混合Robinの製造解と境界流束",
     "2D mixed Robin MMS and boundary flux",
-    "centered-difference"
+    "centered-difference",
+    "NMA-C-000123"
   ],
   "last_updated": "2026-12-21",
+  "license": {
+    "name": "Per-resource terms; no blanket license asserted",
+    "spdx_id": "NOASSERTION",
+    "url": "https://hrkoyama.github.io/rights/"
+  },
   "name": "2D mixed Robin MMS and boundary flux",
   "persistent_id": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#NMA-C-000123",
+  "provider": {
+    "organization": "NaN — Numerical Methods Atlas",
+    "url": "https://hrkoyama.github.io/numerical-methods-atlas/"
+  },
   "relationships": [
     {
       "target": "NMA-P-000123",
@@ -1534,7 +1584,7 @@
 
 # 2D mixed Robin MMS and boundary flux
 
-Metadata record describing an atlas case resource. Assemble actual2D Neumann/Robin faces and compare the manufactured field and boundary flux.
+Metadata record describing an atlas case resource. Assemble actual2D Neumann/Robin faces and compare the manufactured field and boundary flux. These additional validation supplements are managed separately from the common 22-example registry. Receipts cover independent ZIP extraction, tests and every fixed input within each group. Changes of settings, methods or step sizes do not add independent physical problems. Unit square N16/32/64; cosine-plus-linear exact field. x walls Neumann±1; y walls analytic Robin alpha1,beta.5.
 
 ## Identity and scope
 

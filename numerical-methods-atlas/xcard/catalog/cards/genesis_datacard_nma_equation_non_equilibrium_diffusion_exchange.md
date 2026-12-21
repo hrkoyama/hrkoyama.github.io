@@ -2,9 +2,12 @@
 {
   "atlas": {
     "description": {
-      "en": "x=sqrt(3)kappa*z,distinct from x=kappa*z in1997 transport. Boundary data and references remain separate; non-unit-epsilon closed cells are separate controls.",
+      "en": "Metadata record describing an atlas equation resource. x=sqrt(3)kappa*z,distinct from x=kappa*z in1997 transport. Boundary data and references remain separate; non-unit-epsilon closed cells are separate controls.",
       "ja": "x=√3κz。1997輸送のx=κzとは規格化も境界・参照も分けます。非単位epsilonの閉セル検査を別に行います。"
     },
+    "discovery_description_sources": [
+      "/atlas/name"
+    ],
     "legacy_id": "non-equilibrium-diffusion-exchange",
     "metadata_author_scope": "Authors/contact describe the atlas metadata, not authorship of third-party publications or software.",
     "missing_metadata": [
@@ -19,6 +22,10 @@
     "name": {
       "en": "Su–Olson1996 non-equilibrium diffusion and material exchange",
       "ja": "Su–Olson1996の非平衡拡散・物質交換"
+    },
+    "original_metadata_description": {
+      "en": "x=sqrt(3)kappa*z,distinct from x=kappa*z in1997 transport. Boundary data and references remain separate; non-unit-epsilon closed cells are separate controls.",
+      "ja": "x=√3κz。1997輸送のx=κzとは規格化も境界・参照も分けます。非単位epsilonの閉セル検査を別に行います。"
     },
     "records": [
       {
@@ -75,6 +82,12 @@
         "access_level": "Open"
       }
     },
+    "citation": {
+      "scope": "Metadata entry; underlying sources retain their own authorship and citations.",
+      "title": "Su–Olson1996 non-equilibrium diffusion and material exchange",
+      "url": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#nma-equation-non-equilibrium-diffusion-exchange"
+    },
+    "coverage": "Resource metadata for equation non-equilibrium-diffusion-exchange. Original Japanese/English records and scientific evidence scope are retained.",
     "discoverability": {
       "authors": [
         {
@@ -137,12 +150,13 @@
         "updated_date": "2026-12-21"
       },
       "dataset_description": {
-        "dataset_summary": "Metadata record for equation non-equilibrium-diffusion-exchange. Original scientific scope and rights are retained.",
+        "dataset_summary": "Metadata record describing an atlas equation resource. x=sqrt(3)kappa*z,distinct from x=kappa*z in1997 transport. Boundary data and references remain separate; non-unit-epsilon closed cells are separate controls.",
         "keywords": [
           "equation",
           "non-equilibrium-diffusion-exchange",
           "Su–Olson1996の非平衡拡散・物質交換",
-          "Su–Olson1996 non-equilibrium diffusion and material exchange"
+          "Su–Olson1996 non-equilibrium diffusion and material exchange",
+          "nma-equation-non-equilibrium-diffusion-exchange"
         ]
       },
       "dataset_publisher": {
@@ -172,12 +186,36 @@
         "state": "Published"
       }
     },
+    "encoding": "UTF-8",
+    "formats": [
+      "JSON",
+      "Markdown"
+    ],
+    "product_type": "Data",
+    "schema_fields": [
+      "xCard",
+      "id",
+      "name",
+      "description",
+      "science",
+      "keywords",
+      "developed_by",
+      "persistent_id",
+      "relationships",
+      "io_contract",
+      "extension",
+      "atlas"
+    ],
     "supports_accessibility": "Yes",
     "supports_ai_usability": "No",
     "supports_discoverability": "Yes",
     "supports_governed_use": "No",
     "supports_interoperability": "No",
-    "supports_reusability": "No"
+    "supports_reusability": "No",
+    "use_governance": {
+      "policy_url": "https://hrkoyama.github.io/rights/",
+      "scope": "Consult original per-resource terms before reuse. No blanket permission for AI training or third-party redistribution is inferred."
+    }
   },
   "id": "nma-equation-non-equilibrium-diffusion-exchange",
   "io_contract": {
@@ -198,11 +236,21 @@
     "equation",
     "non-equilibrium-diffusion-exchange",
     "Su–Olson1996の非平衡拡散・物質交換",
-    "Su–Olson1996 non-equilibrium diffusion and material exchange"
+    "Su–Olson1996 non-equilibrium diffusion and material exchange",
+    "nma-equation-non-equilibrium-diffusion-exchange"
   ],
   "last_updated": "2026-12-21",
+  "license": {
+    "name": "Per-resource terms; no blanket license asserted",
+    "spdx_id": "NOASSERTION",
+    "url": "https://hrkoyama.github.io/rights/"
+  },
   "name": "Su–Olson1996 non-equilibrium diffusion and material exchange",
   "persistent_id": "https://hrkoyama.github.io/numerical-methods-atlas/xcard/catalog/?lang=en#nma-equation-non-equilibrium-diffusion-exchange",
+  "provider": {
+    "organization": "NaN — Numerical Methods Atlas",
+    "url": "https://hrkoyama.github.io/numerical-methods-atlas/"
+  },
   "relationships": [
     {
       "target": "NMA-C-000165",
